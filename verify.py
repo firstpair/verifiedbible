@@ -319,6 +319,8 @@ def verify():
             assert not {'micah','jacob'}.intersection(row['people']),row['theorem']
         if all(ref.startswith(('1Jn.', '2Jn.', '3Jn.')) for ref in row['refs']):
             assert 'john' not in row['people'],row['theorem']  # John the Baptist
+        if 'Rev.2.20' in row['refs'] and all(r.startswith('Rev.') for r in row['refs']):
+            assert 'jezebel' not in row['people'],row['theorem']
         if 'jacob' in row['people']:
             assert any(ref.startswith('Mat.1.') for ref in row['refs']),row['theorem']
     print(len(keys),'catalog keys checked,',len(shared),'shared with Talmud')

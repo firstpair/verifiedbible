@@ -3782,6 +3782,7 @@ def «jewish» : Entry := ⟨.spelling, "jewish"⟩
 def «jews» : Entry := ⟨.spelling, "jews"⟩
 def «jezabad» : Entry := ⟨.spelling, "jezabad"⟩
 def «jezabel» : Entry := ⟨.spelling, "jezabel"⟩
+def «jezabel-thyatira» : Talmud.Person := ⟨"bible/jezabel-thyatira"⟩
 def «jezaniah» : Talmud.Person := ⟨"bible/jezaniah"⟩
 def «jezatha» : Entry := ⟨.spelling, "jezatha"⟩
 def «jezebel» : Talmud.Person := Talmud.Catalog.«jezebel»
