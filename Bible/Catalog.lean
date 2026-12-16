@@ -1531,6 +1531,7 @@ def «cedma» : Entry := ⟨.spelling, "cedma"⟩
 def «cedmihel» : Entry := ⟨.spelling, "cedmihel"⟩
 def «cedmonites» : Entry := ⟨.spelling, "cedmonites"⟩
 def «cedron» : Entry := ⟨.spelling, "cedron"⟩
+def «cedron-town» : Entry := ⟨.place, "cedron-town"⟩
 def «ceelatha» : Entry := ⟨.spelling, "ceelatha"⟩
 def «ceila» : Entry := ⟨.spelling, "ceila"⟩
 def «celai» : Entry := ⟨.spelling, "celai"⟩

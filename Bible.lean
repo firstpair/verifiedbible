@@ -56,3 +56,6 @@ import Bible.FourRivers
 import Bible.BeyondTheRiver
 import Bible.Nile
 import Bible.NileAgreements
+import Bible.BrookAgreements
+import Bible.BrookCrossings
+import Bible.BorderStreams

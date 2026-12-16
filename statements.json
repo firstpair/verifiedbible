@@ -1939,6 +1939,584 @@
     "axioms": []
   },
   {
+    "theorem": "Bible.BorderStreams.years",
+    "people": [
+      "zered"
+    ],
+    "refs": [
+      "Num.21.12",
+      "Deu.2.13",
+      "Deu.2.14"
+    ],
+    "title": "Does arriving at the Zered date every earlier camp?",
+    "note": "The account gives thirty-eight years from Cadesbarne to the crossing. A stop before the crossing can divide that interval in more than one way.",
+    "proof": "theorem years (before after : Nat) (h : before + after = 38) : before ≤ 38 ∧ after ≤ 38 ∧ ∃ x y : Nat, x + y = 38 ∧ x ≠ before := by\n  refine ⟨by omega, by omega, ?_⟩\n  by_cases b : before = 0\n  · exact ⟨38,0,rfl,by omega⟩\n  · exact ⟨0,38,rfl,Ne.symm b⟩",
+    "type": "(before after : Nat) (h : before + after = 38) : before ≤ 38 ∧ after ≤ 38 ∧ ∃ x y : Nat, x + y = 38 ∧ x ≠ before",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L6",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BorderStreams.approach",
+    "people": [
+      "arnon",
+      "jephthah",
+      "balak"
+    ],
+    "refs": [
+      "Num.21.13",
+      "Num.21.15",
+      "Num.22.36",
+      "Jdg.11.18",
+      "Jdg.11.19"
+    ],
+    "title": "Does reaching a border imply entering Moab?",
+    "note": "Jephthah distinguishes the camp across the Arnon from entry into Moab. Balak later comes out to a border town. A meeting on the boundary alone gives no proof of entry.",
+    "proof": "theorem approach (atEdge entered : Prop) (edge : atEdge) (outside : ¬ entered) : ¬ (atEdge → entered) := by\n  exact fun h => outside (h edge)",
+    "type": "(atEdge entered : Prop) (edge : atEdge) (outside : ¬ entered) : ¬ (atEdge → entered)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L14",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BorderStreams.prior",
+    "people": [
+      "arnon",
+      "jabbok",
+      "sihon",
+      "jephthah"
+    ],
+    "refs": [
+      "Num.21.24",
+      "Num.21.26",
+      "Num.21.28",
+      "Jdg.11.19",
+      "Jdg.11.21",
+      "Jdg.11.22"
+    ],
+    "title": "Who held the land immediately before Israel acquired it?",
+    "note": "Model the reported succession of holders. A previous Moabite claim and the immediate Amorrite predecessor answer different questions. The ordering alone settles no question about rightful ownership.",
+    "proof": "theorem prior {Holder : Type} (moab sihon israel : Holder) (h : moab ≠ sihon) :\n    [moab,sihon,israel][1]? = some sihon ∧ [moab,sihon,israel][1]? ≠ some moab := by\n  simp [Ne.symm h]",
+    "type": "{Holder : Type} (moab sihon israel : Holder) (h : moab ≠ sihon) :\n    [moab,sihon,israel][1]? = some sihon ∧ [moab,sihon,israel][1]? ≠ some moab",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L19",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BorderStreams.limits",
+    "people": [
+      "arnon",
+      "jabbok"
+    ],
+    "refs": [
+      "Deu.2.24",
+      "Deu.2.36",
+      "Deu.2.37",
+      "Deu.3.16",
+      "Jos.12.2"
+    ],
+    "title": "Does the report of taking every town include the Ammonite bank?",
+    "note": "Restrict the universal claim to the towns in the campaign. If a town on the Jabbok was left untouched, the universal claim itself excludes it from that domain.",
+    "proof": "theorem limits {Town : Type} (campaign taken : Town → Prop) (all : ∀ x, campaign x → taken x)\n    (bank : Town) (untouched : ¬ taken bank) : ¬ campaign bank := by\n  exact fun h => untouched (all bank h)",
+    "type": "{Town : Type} (campaign taken : Town → Prop) (all : ∀ x, campaign x → taken x)\n    (bank : Town) (untouched : ¬ taken bank) : ¬ campaign bank",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L25",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BorderStreams.nested",
+    "people": [
+      "arnon"
+    ],
+    "refs": [
+      "Deu.3.8",
+      "Deu.3.12",
+      "Deu.4.48",
+      "Jos.13.9",
+      "Jos.13.16"
+    ],
+    "title": "Does a common starting point make two territories equal?",
+    "note": "The regional survey and the tribal allotment both start at Aroer. Model them as intervals with that common origin. A shorter reach gives a strict inclusion even with a shared first point.",
+    "proof": "theorem nested (start localEnd farEnd : Nat) (h : start ≤ localEnd) (k : localEnd < farEnd) :\n    (∀ p, start ≤ p ∧ p ≤ localEnd → start ≤ p ∧ p ≤ farEnd) ∧\n    ∃ p, start ≤ p ∧ p ≤ farEnd ∧ ¬ p ≤ localEnd := by\n  exact ⟨fun _ hp => ⟨hp.1, Nat.le_trans hp.2 (Nat.le_of_lt k)⟩, farEnd, by omega⟩",
+    "type": "(start localEnd farEnd : Nat) (h : start ≤ localEnd) (k : localEnd < farEnd) :\n    (∀ p, start ≤ p ∧ p ≤ localEnd → start ≤ p ∧ p ≤ farEnd) ∧\n    ∃ p, start ≤ p ∧ p ≤ farEnd ∧ ¬ p ≤ localEnd",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L31",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BorderStreams.moab",
+    "people": [
+      "arnon",
+      "brook-of-the-willows"
+    ],
+    "refs": [
+      "Isa.15.7",
+      "Isa.16.2",
+      "Jer.48.20"
+    ],
+    "title": "Which details distinguish the movements in the Moab oracles?",
+    "note": "Isaiah describes movement toward the willows and compares people at the crossing to displaced birds. Jeremiah commands that news be told at the Arnon. Announcing displacement at a place does not imply that every hearer fled through it.",
+    "proof": "theorem moab (told fled : Prop) (news : told) (stayed : ¬ fled) : ¬ (told → fled) := by\n  exact fun rule => stayed (rule news)",
+    "type": "(told fled : Prop) (news : told) (stayed : ¬ fled) : ¬ (told → fled)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L38",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BorderStreams.ending",
+    "people": [
+      "brook-of-egypt"
+    ],
+    "refs": [
+      "Num.34.5",
+      "Jos.15.4",
+      "Jos.15.47"
+    ],
+    "title": "Is the torrent the last point in both southern boundary lists?",
+    "note": "The detailed lists go from Asemona to the torrent and on to the sea. The coastal towns are described by the same two water landmarks. The intermediate landmark and the terminus play different roles.",
+    "proof": "theorem ending {Site : Type} (asemona brook sea : Site) (h : brook ≠ sea) :\n    [asemona,brook,sea].getLast? = some sea ∧ [asemona,brook,sea].getLast? ≠ some brook := by\n  simp [Ne.symm h]",
+    "type": "{Site : Type} (asemona brook sea : Site) (h : brook ≠ sea) :\n    [asemona,brook,sea].getLast? = some sea ∧ [asemona,brook,sea].getLast? ≠ some brook",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L43",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BorderStreams.terms",
+    "people": [
+      "brook-of-egypt",
+      "brook-of-the-arabah"
+    ],
+    "refs": [
+      "Jos.13.3",
+      "Amo.6.15",
+      "2Ch.7.8"
+    ],
+    "title": "How much does a shared endpoint establish about a boundary?",
+    "note": "Joshua uses an Egyptian watercourse as a limit. Amos and Chronicles both mention Emath but name different torrents. If the other endpoints differ, sharing Emath cannot identify the two spans.",
+    "proof": "theorem terms {Site : Type} (emath egypt desert : Site) : (emath,egypt) = (emath,desert) ↔ egypt = desert := by\n  simp",
+    "type": "{Site : Type} (emath egypt desert : Site) : (emath,egypt) = (emath,desert) ↔ egypt = desert",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L49",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BorderStreams.feast",
+    "people": [
+      "brook-of-egypt",
+      "solomon"
+    ],
+    "refs": [
+      "1Ki.8.65",
+      "2Ch.7.8",
+      "2Ch.7.9"
+    ],
+    "title": "How can the assembly from Emath to Egypt keep a seven-day and a fourteen-day observance?",
+    "note": "Chronicles distinguishes dedication from the festival. Counting both successive seven-day periods explains the combined duration in Kings.",
+    "proof": "theorem feast (dedication feast : Nat) (d : dedication = 7) (f : feast = 7) : dedication + feast = 14 ∧ feast < dedication + feast := by\n  omega",
+    "type": "(dedication feast : Nat) (d : dedication = 7) (f : feast = 7) : dedication + feast = 14 ∧ feast < dedication + feast",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L54",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BorderStreams.south",
+    "people": [
+      "brook-of-egypt",
+      "ezekiel"
+    ],
+    "refs": [
+      "Ezk.47.19",
+      "Ezk.48.28"
+    ],
+    "title": "Does the shorter description of Gad’s edge preserve the outer points?",
+    "note": "Compare the Douay lists by dropping the intermediate torrent from the longer list. Thamar, Cades and the sea remain in order.",
+    "proof": "theorem south {Site : Type} (thamar cades torrent sea : Site) :\n    [thamar,cades,torrent,sea].eraseIdx 2 = [thamar,cades,sea] := by\n  rfl",
+    "type": "{Site : Type} (thamar cades torrent sea : Site) :\n    [thamar,cades,torrent,sea].eraseIdx 2 = [thamar,cades,sea]",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BorderStreams.lean#L59",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookAgreements.territory",
+    "people": [
+      "arnon",
+      "sihon"
+    ],
+    "refs": [
+      "Num.21.26"
+    ],
+    "title": "Why does taking territory from a king’s hand admit a reading about possession?",
+    "note": "The Hebrew uses hand where the Douay rendering speaks of dominion. In the final rule a nonliteral reading is necessary exactly when the literal reading is unavailable. The earlier provisional rule made no such distinction.",
+    "proof": "theorem territory (literal : Bool) : FromHisHandMeansHisHand.meansActualHand literal true = false ↔ literal = false := by\n  rw [(FromHisHandMeansHisHand.consequence literal).2]",
+    "type": "(literal : Bool) : FromHisHandMeansHisHand.meansActualHand literal true = false ↔ literal = false",
+    "direct": [],
+    "links": [
+      "Talmud.FromHisHandMeansHisHand.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookAgreements.lean#L12",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookAgreements.guarantee",
+    "people": [
+      "kishon",
+      "sisera"
+    ],
+    "refs": [
+      "Jdg.5.20",
+      "Jdg.5.21"
+    ],
+    "title": "What completes the Kishon’s guarantee in the interpretation of the song?",
+    "note": "The song describes the torrent sweeping people away. The commentary adds their arrival in the sea. The imported rule requires both steps.",
+    "proof": "theorem guarantee (swept sea : Bool) : SiseraAndTheKishon.guaranteePaid swept sea = true ↔ swept = true ∧ sea = true := by\n  obtain ⟨yes, no⟩ := (SiseraAndTheKishon.consequence sea).2\n  cases swept\n  · rw [no]; simp\n  · rw [yes]; simp",
+    "type": "(swept sea : Bool) : SiseraAndTheKishon.guaranteePaid swept sea = true ↔ swept = true ∧ sea = true",
+    "direct": [],
+    "links": [
+      "Talmud.SiseraAndTheKishon.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookAgreements.lean#L17",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookAgreements.descent",
+    "people": [
+      "kishon",
+      "sisera"
+    ],
+    "refs": [
+      "Jdg.5.20",
+      "Jdg.5.21"
+    ],
+    "title": "What links the stars to the movement toward the Kishon?",
+    "note": "In this reading the heat of the iron explains the descent to cool off. Given the descent of the stars, the interpretation depends precisely on the heating premise.",
+    "proof": "theorem descent (hot : Bool) : SiseraAndTheKishon.wentToKishon true hot = true ↔ hot = true := by\n  rw [(SiseraAndTheKishon.textualCase hot).2]",
+    "type": "(hot : Bool) : SiseraAndTheKishon.wentToKishon true hot = true ↔ hot = true",
+    "direct": [],
+    "links": [
+      "Talmud.SiseraAndTheKishon.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookAgreements.lean#L25",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookAgreements.ground",
+    "people": [
+      "kidron"
+    ],
+    "refs": [
+      "2Ki.23.6"
+    ],
+    "title": "Does the treatment of the object carried to the Kidron extend to attached ground?",
+    "note": "The Talmud distinguishes the object from natural ground. Fix the worship premise. Under the imported rule the prohibition holds exactly for the detached case.",
+    "proof": "theorem ground (attached : Bool) : TheDustOfRavsGrave.benefitForbidden attached true = true ↔ attached = false := by\n  obtain ⟨a,b⟩ := TheDustOfRavsGrave.consequence.2\n  cases attached\n  · rw [a]; simp\n  · rw [b]; simp",
+    "type": "(attached : Bool) : TheDustOfRavsGrave.benefitForbidden attached true = true ↔ attached = false",
+    "direct": [],
+    "links": [
+      "Talmud.TheDustOfRavsGrave.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookAgreements.lean#L30",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookAgreements.placement",
+    "people": [
+      "kidron"
+    ],
+    "refs": [
+      "2Ki.23.12"
+    ],
+    "title": "Which locations in the three-king interpretation lie beyond the upper chamber?",
+    "note": "The verse mentions the chamber and the courts. The commentary orders three placements. Within that list the two later placements are precisely the ones with index greater than one.",
+    "proof": "theorem placement (p : Nat) (h : p ∈ [AhazManassehAmonAndTheIdol.placement Catalog.ahaz,\n      AhazManassehAmonAndTheIdol.placement Catalog.«menasseh-(king-of-judah)»,\n      AhazManassehAmonAndTheIdol.placement Catalog.amon]) : 1 < p ↔ p = 2 ∨ p = 3 := by\n  obtain ⟨a,m⟩ := AhazManassehAmonAndTheIdol.textualCase.2\n  obtain ⟨b,_⟩ := AhazManassehAmonAndTheIdol.consequence.2\n  rw [a,m,b] at h\n  simp at h\n  omega",
+    "type": "(p : Nat) (h : p ∈ [AhazManassehAmonAndTheIdol.placement Catalog.ahaz,\n      AhazManassehAmonAndTheIdol.placement Catalog.«menasseh-(king-of-judah)»,\n      AhazManassehAmonAndTheIdol.placement Catalog.amon]) : 1 < p ↔ p = 2 ∨ p = 3",
+    "direct": [],
+    "links": [
+      "Talmud.AhazManassehAmonAndTheIdol.consequence",
+      "Talmud.AhazManassehAmonAndTheIdol.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookAgreements.lean#L38",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookAgreements.handoff",
+    "people": [
+      "kidron"
+    ],
+    "refs": [
+      "2Ch.29.16"
+    ],
+    "title": "Why do the priests hand over the material on its way to the Kidron?",
+    "note": "Given an impurity to carry, the imported division of work assigns it to a priest precisely where the Levites cannot enter. The verse describes the handover at the entrance.",
+    "proof": "theorem handoff (entry : Bool) : PriestsAndLevitesCarryImpurity.priestCarries entry true = true ↔ entry = false := by\n  obtain ⟨a,b⟩ := (PriestsAndLevitesCarryImpurity.consequence true).2\n  cases entry\n  · rw [a]; simp\n  · rw [b]; simp",
+    "type": "(entry : Bool) : PriestsAndLevitesCarryImpurity.priestCarries entry true = true ↔ entry = false",
+    "direct": [],
+    "links": [
+      "Talmud.PriestsAndLevitesCarryImpurity.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookAgreements.lean#L49",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookCrossings.company",
+    "people": [
+      "david",
+      "besor"
+    ],
+    "refs": [
+      "1Sa.30.9",
+      "1Sa.30.10",
+      "1Sa.30.21"
+    ],
+    "title": "How many of the original six hundred remained at Besor?",
+    "note": "The pursuit party and the exhausted men account for the original company. The count on David’s return checks the subtraction independently.",
+    "proof": "theorem company (remaining : Nat) : 400 + remaining = 600 ↔ remaining = 200 := by\n  omega",
+    "type": "(remaining : Nat) : 400 + remaining = 600 ↔ remaining = 200",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookCrossings.shares",
+    "people": [
+      "besor",
+      "david"
+    ],
+    "refs": [
+      "1Sa.30.21",
+      "1Sa.30.22",
+      "1Sa.30.23",
+      "1Sa.30.24",
+      "1Sa.30.25"
+    ],
+    "title": "Does equal treatment give the two groups equal totals?",
+    "note": "David gives the same portion to each person. With four hundred in pursuit and two hundred at the baggage, the larger group receives twice as much in aggregate. The proposed exclusion would instead leave two hundred people without a share.",
+    "proof": "theorem shares (share : Nat) (positive : 0 < share) :\n    400 * share = 2 * (200 * share) ∧ 200 * share > 0 ∧\n    400 * share + 200 * share = 600 * share := by\n  omega",
+    "type": "(share : Nat) (positive : 0 < share) :\n    400 * share = 2 * (200 * share) ∧ 200 * share > 0 ∧\n    400 * share + 200 * share = 600 * share",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L11",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookCrossings.crossing",
+    "people": [
+      "kidron",
+      "david",
+      "jesus"
+    ],
+    "refs": [
+      "2Sa.15.23",
+      "Jhn.18.1"
+    ],
+    "title": "What can be inferred from the common crossing by David and Jesus?",
+    "note": "Both passages take a party across the Kidron. One continues toward the wilderness and the other enters a garden. The shared crossing is a prefix of the two itineraries.",
+    "proof": "theorem crossing {Site : Type} (brook wilderness garden : Site) (h : wilderness ≠ garden) :\n    [brook,wilderness].take 1 = [brook,garden].take 1 ∧ [brook,wilderness] ≠ [brook,garden] := by\n  simp [h]",
+    "type": "{Site : Type} (brook wilderness garden : Site) (h : wilderness ≠ garden) :\n    [brook,wilderness].take 1 = [brook,garden].take 1 ∧ [brook,wilderness] ≠ [brook,garden]",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L18",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookCrossings.condition",
+    "people": [
+      "kidron",
+      "solomon",
+      "shimei"
+    ],
+    "refs": [
+      "1Ki.2.36",
+      "1Ki.2.37",
+      "1Ki.2.39",
+      "1Ki.2.40",
+      "1Ki.2.41",
+      "1Ki.2.42",
+      "1Ki.2.43"
+    ],
+    "title": "Is proof of a particular crossing needed to establish that Shimei left Jerusalem?",
+    "note": "The general order requires remaining in Jerusalem. The warning mentions the Kidron. The later account reports travel to Geth. Under the general order, departure is sufficient irrespective of the route.",
+    "proof": "theorem condition (left crossed : Prop) (trip : left) : ¬ (¬ left ∧ ¬ crossed) := by\n  exact fun stayed => stayed.1 trip",
+    "type": "(left crossed : Prop) (trip : left) : ¬ (¬ left ∧ ¬ crossed)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L24",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookCrossings.authority",
+    "people": [
+      "kidron",
+      "asa",
+      "maacah-h4601k"
+    ],
+    "refs": [
+      "1Ki.15.13",
+      "2Ch.15.16"
+    ],
+    "title": "What elements of Asa’s decision appear in both accounts?",
+    "note": "In both Kings and Chronicles Maacha loses her position and the object is destroyed at the Kidron. Extract the common pair of actions even when Chronicles also describes breaking it up.",
+    "proof": "theorem authority (removed broken burned : Prop) (chronicles : removed ∧ broken ∧ burned) : removed ∧ burned := by\n  exact ⟨chronicles.1, chronicles.2.2⟩",
+    "type": "(removed broken burned : Prop) (chronicles : removed ∧ broken ∧ burned) : removed ∧ burned",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L29",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookCrossings.routes",
+    "people": [
+      "kidron"
+    ],
+    "refs": [
+      "2Ki.23.4",
+      "2Ki.23.6",
+      "2Ki.23.12",
+      "2Ch.30.14"
+    ],
+    "title": "Must everything taken to the Kidron have remained there?",
+    "note": "The report of the vessels follows their ashes onward to Bethel. That onward movement suffices to refute the claim that the Kidron was the final destination of everything brought there.",
+    "proof": "theorem routes {Item : Type} (reached continued : Item → Prop) (ashes : Item)\n    (k : reached ashes) (b : continued ashes) : ¬ (∀ x, reached x → ¬ continued x) := by\n  exact fun rule => rule ashes k b",
+    "type": "{Item : Type} (reached continued : Item → Prop) (ashes : Item)\n    (k : reached ashes) (b : continued ashes) : ¬ (∀ x, reached x → ¬ continued x)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L34",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookCrossings.valley",
+    "people": [
+      "kidron"
+    ],
+    "refs": [
+      "Jer.31.40",
+      "Jol.3.2",
+      "Jol.3.12"
+    ],
+    "title": "Does reading Joel’s valley alongside Jeremiah require identifying the two locations?",
+    "note": "Joel repeats the valley of Josaphat as the gathering place and seat of judgment. The STEP connection to the Kidron is a separate geographical premise. Transferring Joel’s descriptions to the Kidron requires supplying that premise.",
+    "proof": "theorem valley {Site : Type} (gather judge : Site → Prop) (valley kidron : Site)\n    (identified : valley = kidron) (g : gather valley) (j : judge valley) : gather kidron ∧ judge kidron := by\n  exact identified ▸ And.intro g j",
+    "type": "{Site : Type} (gather judge : Site → Prop) (valley kidron : Site)\n    (identified : valley = kidron) (g : gather valley) (j : judge valley) : gather kidron ∧ judge kidron",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L40",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookCrossings.town",
+    "people": [
+      "cedron-town",
+      "john-simon",
+      "judas-simon"
+    ],
+    "refs": [
+      "1Ma.16.5",
+      "1Ma.16.6",
+      "1Ma.16.9"
+    ],
+    "title": "Who crosses first on the way to Cedron?",
+    "note": "The men see John cross before following him. The later pursuit reaches a built settlement called Cedron. The sequence gives no name to the intervening river.",
+    "proof": "theorem town (john followers arrival : Nat) (first : john < followers) (later : followers < arrival) : john < arrival := by\n  omega",
+    "type": "(john followers arrival : Nat) (first : john < followers) (later : followers < arrival) : john < arrival",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L46",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BrookCrossings.assembly",
+    "people": [
+      "kishon",
+      "sisera"
+    ],
+    "refs": [
+      "Jdg.4.7",
+      "Jdg.4.13",
+      "Jdg.4.15",
+      "Psa.82.10"
+    ],
+    "title": "Does Sisera’s arrival with the chariots establish the outcome?",
+    "note": "Separate the gathering predicted at the Kishon from the subsequent defeat recalled by the psalm. The arrival report alone supplies only the first part of the prediction.",
+    "proof": "theorem assembly (arrived defeated : Prop) (a : arrived) : (arrived ∧ defeated) ↔ defeated := by\n  exact ⟨And.right, fun h => ⟨a,h⟩⟩",
+    "type": "(arrived defeated : Prop) (a : arrived) : (arrived ∧ defeated) ↔ defeated",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L51",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BrookCrossings.different",
+    "people": [
+      "kishon",
+      "sisera",
+      "elijah"
+    ],
+    "refs": [
+      "Jdg.4.13",
+      "1Ki.18.40"
+    ],
+    "title": "Does the common spelling Cison identify a single episode?",
+    "note": "The gathering of Sisera’s force and the passage about Elijah use the same place. In a register keyed by both location and participant the records remain distinct.",
+    "proof": "theorem different {Site Actor : Type} (kishon : Site) (sisera elijah : Actor) (h : sisera ≠ elijah) : (kishon,sisera) ≠ (kishon,elijah) := by\n  simp [h]",
+    "type": "{Site Actor : Type} (kishon : Site) (sisera elijah : Actor) (h : sisera ≠ elijah) : (kishon,sisera) ≠ (kishon,elijah)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BrookCrossings.lean#L56",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
     "theorem": "Bible.Comparisons.jacob",
     "people": [
       "israel"
