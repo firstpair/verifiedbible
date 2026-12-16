@@ -54,3 +54,5 @@ import Bible.EasternAgreements
 import Bible.Euphrates
 import Bible.FourRivers
 import Bible.BeyondTheRiver
+import Bible.Nile
+import Bible.NileAgreements
