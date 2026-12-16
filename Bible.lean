@@ -59,3 +59,7 @@ import Bible.NileAgreements
 import Bible.BrookAgreements
 import Bible.BrookCrossings
 import Bible.BorderStreams
+import Bible.EstherAgreements
+import Bible.EstherDream
+import Bible.EstherLetters
+import Bible.EstherCourt
