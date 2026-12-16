@@ -230,3 +230,5 @@ import Bible.WitnessAgreements
 import Bible.NeighborsAndElders
 import Bible.PledgeAgreements
 import Bible.LostAndFound
+import Bible.FirstFruitsAgreements
+import Bible.HarvestAndRain
