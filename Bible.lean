@@ -36,3 +36,6 @@ import Bible.JordanHistory
 import Bible.JordanLaw
 import Bible.JordanPoetry
 import Bible.PaulJourneys
+import Bible.Galilee
+import Bible.GalileeMeals
+import Bible.LakesideAgreement
