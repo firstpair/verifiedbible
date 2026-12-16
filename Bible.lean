@@ -171,3 +171,6 @@ import Bible.KoheletAgreements
 import Bible.Kohelet
 import Bible.PreacherAgreements
 import Bible.Preacher
+import Bible.GateAndGiftAgreements
+import Bible.Ruth
+import Bible.Malachi
