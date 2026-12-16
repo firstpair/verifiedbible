@@ -189,3 +189,4 @@ import Bible.NightVisions
 import Bible.Zechariah
 import Bible.Chronicles
 import Bible.ChroniclesAgreements
+import Bible.TempleAgreements
