@@ -130,3 +130,5 @@ import Bible.WaterReadings
 import Bible.Fields
 import Bible.WellsOfWisdom
 import Bible.PropheticWaters
+import Bible.GateAgreements
+import Bible.Gates

@@ -3420,6 +3420,7 @@ def «janoah» : Entry := ⟨.place, "janoah"⟩
 def «janoah-h3239a» : Entry := ⟨.place, "janoah-h3239a"⟩
 def «janoe» : Entry := ⟨.spelling, "janoe"⟩
 def «japheth» : Talmud.Person := ⟨"bible/japheth"⟩
+def «japheth-coast» : Entry := ⟨.place, "japheth-coast"⟩
 def «japheth-douay» : Entry := ⟨.spelling, "japheth-douay"⟩
 def «japhia» : Talmud.Person := ⟨"bible/japhia"⟩
 def «japhia-h3309g» : Talmud.Person := ⟨"bible/japhia-h3309g"⟩
