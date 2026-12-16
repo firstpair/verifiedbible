@@ -220,3 +220,5 @@ import Bible.DoveAgreements
 import Bible.RainPsalmAgreements
 import Bible.HallelAgreements
 import Bible.FinalPsalmAgreements
+import Bible.HorebAgreements
+import Bible.BeforeJordan
