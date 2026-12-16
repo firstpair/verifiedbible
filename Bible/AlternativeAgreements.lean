@@ -148,11 +148,11 @@ theorem property (movable value : Bool) :
 
 /-! Exo.22.9 |  | Why is a denial alone insufficient on the partial admission reading?
 The disputed phrase is read here as requiring both an admission and a denial. Fixing the denial leaves the admission decisive. This models one side of the dispute. -/
-theorem denial (deny admit : Bool) :
-    PartialDenialForTheftClaim.oathLiable deny admit = true ↔ deny = true ∧ admit = true := by
+theorem denial (deny acknowledge : Bool) :
+    PartialDenialForTheftClaim.oathLiable deny acknowledge = true ↔ deny = true ∧ acknowledge = true := by
   cases deny
   · simp [PartialDenialForTheftClaim.oathLiable]
-  · rw [(PartialDenialForTheftClaim.textualCase admit).2]
+  · rw [(PartialDenialForTheftClaim.textualCase acknowledge).2]
     simp
 
 /-! Exo.22.7 Exo.22.9 |  | Can the same claim reach one threshold and miss the other?
