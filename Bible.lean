@@ -136,3 +136,6 @@ import Bible.Bethlehem
 import Bible.RoyalAgreements
 import Bible.SamuelWaters
 import Bible.KingsWaters
+import Bible.AlternativeAgreements
+import Bible.LeviticusChoices
+import Bible.VowAgreements

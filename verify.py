@@ -2,6 +2,7 @@
 import argparse
 from graphlib import TopologicalSorter
 import catalog
+import itertools
 import json
 import os
 from pathlib import Path
@@ -29,7 +30,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
+        if source.stem in {'AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -58,12 +59,51 @@ run_cmd do
       throwError "Missing proof dependency {decl} on {dependency}"
 """ + '\n'.join(lines) + '\n'
 
+def truth_tables(entries):
+    """Evaluate the two propositions of a proved equivalence at every Boolean input."""
+    calls=[]
+    for entry in entries:
+        signature=entry['type']
+        params=re.match(r'^\(([\w ]+) : Bool\)\s*:\s*',signature)
+        if not params or signature.count('↔')!=1 or any(c in signature for c in '∀∃'):
+            continue
+        names=params.group(1).split()
+        if not 1 <= len(names) <= 4:
+            continue
+        entry['inputs']=names
+        for values in itertools.product(('false','true'),repeat=len(names)):
+            calls.append('evaluateBoth ('+entry['theorem']+' '+' '.join(values)+')')
+    if not calls:
+        return ''
+    # Type inference reconstructs both sides from the theorem application.
+    # The Decidable instances compute their values independently of the proof.
+    return """
+private def evaluateBoth {a b : Prop} [Decidable a] [Decidable b] (_ : a ↔ b) : String :=
+  (if decide a then "1" else "0") ++ (if decide b then "1" else "0")
+#eval IO.println ("truthRows:" ++ String.intercalate "," [
+""" + ',\n'.join(calls) + '])\n'
+
+def attach_tables(entries,output):
+    rows=re.findall('^truthRows:([01,]+)$',output,re.M)
+    if not any('inputs' in e for e in entries):
+        assert not rows
+        return
+    assert len(rows)==1
+    pairs=iter(rows[0].split(','))
+    for entry in entries:
+        if 'inputs' in entry:
+            values=[next(pairs) for _ in range(2**len(entry['inputs']))]
+            assert all(v in ('00','11') for v in values),entry['theorem']
+            entry['truthRows'] = values
+    assert next(pairs,None) is None
+
 def check(source):
     entries=register(source)
     audit=''.join('#print axioms '+entry['theorem']+'\n' for entry in entries)
     dependencies=dependency_check(entries)
     code=('import Lean\n' if dependencies else '') + source.read_text()
-    result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies,stdout=subprocess.PIPE)
+    result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies+truth_tables(entries),stdout=subprocess.PIPE)
+    attach_tables(entries,result.stdout)
     if 'warning:' in result.stdout: print(result.stdout,file=sys.stderr)
     for entry in entries:
         match=re.search("'"+re.escape(entry['theorem'])+r"' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])",result.stdout)
