@@ -114,3 +114,5 @@ import Bible.NumAgreements
 import Bible.Wilderness
 import Bible.Leviticus
 import Bible.LevAgreements
+import Bible.JoshuaBorders
+import Bible.JoshuaAgreements

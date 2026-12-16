@@ -29,7 +29,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements'}:
+        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -108,6 +108,22 @@ def verify():
         assert [v for _,v,_ in rows] == [3,*range(5,38),*range(41,49)]
         assert all(keys[key]=='place' and term for key,_,term in rows)
         assert route == ',\n'.join(f'  ("{key}", {v})' for key,v,_ in rows), lang
+    border = json.loads(Path('border.json').read_text())
+    assert set(border) == set(stations)
+    source = Path('Bible/JoshuaBorders.lean').read_text()
+    for lang, rows in border.items():
+        assert len(rows)==16
+        for part,name,ch in [(rows[:8],'judah',15),(rows[8:],'benjamin',18)]:
+            assert all(keys[k]==('person' if k=='bohan' else 'place') and c==ch and term for k,c,v,term in part)
+            # Russian and Hebrew place the ascent and stone in 18:17.
+            def douay(key,verse):
+                if lang in ('ru','he') and ch==18 and key in ('adummim','bohan'):
+                    assert verse==17
+                    return 18
+                return verse
+            fields = ',\n'.join(f'  ("{k}", {douay(k,v)})' for k,c,v,term in part)
+            start = f'def {name} : List (String × Nat) := [\n'
+            assert source.split(start,1)[1].split(']',1)[0] == fields,lang
     # The city register preserves both the directory identity and the
     # printed form at each of the 12 portions and 12 gate inscriptions.
     tribes = json.loads(Path('tribes.json').read_text())
