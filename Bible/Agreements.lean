@@ -1,3 +1,4 @@
+import VerifiedTalmud.RabbiYoseisReasoningAndTwoThousandCubits
 import VerifiedTalmud.HeatReleasedPatient
 import VerifiedTalmud.ImpureAndDistantStillEatMatza
 import VerifiedTalmud.WomanEquatedForTheRansom
@@ -310,5 +311,15 @@ theorem messenger_examples (n : Nat) :
       (AhimaazOvertookTheKushite.consequence 1).2.1,
       (OverMeansPrecedence.consequence 2).2 rfl]
   simp
+
+/-! Exo.16.29 | moses | Which two distances does the discussion assign to the two clauses?
+The cubit counts belong to the Talmudic interpretation of staying and going out. Exodus supplies the phrases. Fixing the smaller measure and the ratio is equivalent to the two reported measures. -/
+theorem sabbath_limits (stay travel : Nat) :
+    (stay = 4 ∧ travel = 500 * stay) ↔
+    (stay = RabbiYoseisReasoningAndTwoThousandCubits.limit 0 ∧
+     travel = RabbiYoseisReasoningAndTwoThousandCubits.limit 1) := by
+  obtain ⟨small, large, _⟩ := RabbiYoseisReasoningAndTwoThousandCubits.consequence.2
+  rw [small, large]
+  omega
 
 end Bible.Agreements
