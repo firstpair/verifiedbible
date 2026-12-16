@@ -112,3 +112,5 @@ import Bible.JobHousehold
 import Bible.Itinerary
 import Bible.NumAgreements
 import Bible.Wilderness
+import Bible.Leviticus
+import Bible.LevAgreements

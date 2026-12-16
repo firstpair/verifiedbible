@@ -874,7 +874,6 @@ def «avvim» : Entry := ⟨.people, "avvim"⟩
 def «avvim-h5761h» : Entry := ⟨.place, "avvim-h5761h"⟩
 def «axa» : Entry := ⟨.spelling, "axa"⟩
 def «axaph» : Entry := ⟨.spelling, "axaph"⟩
-def «axed» : Entry := ⟨.spelling, "axed"⟩
 def «azael» : Entry := ⟨.spelling, "azael"⟩
 def «azahel» : Entry := ⟨.spelling, "azahel"⟩
 def «azal» : Entry := ⟨.place, "azal"⟩
