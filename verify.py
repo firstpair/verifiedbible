@@ -28,7 +28,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements'}:
+        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -88,6 +88,11 @@ def verify():
     obj=ROOT/'.lake/audit/Bible/Catalog.olean'
     obj.parent.mkdir(exist_ok=True)
     run(['lean','-j2','-o',str(obj),str(src)])
+    # The reader consumes the same verse groups and terms used by Markets.lean.
+    market = json.loads(Path('market.json').read_text())
+    entries = ',\n'.join('  (' + ', '.join(json.dumps(x) for x in row) + ')' for row in market)
+    source = Path('Bible/Markets.lean').read_text()
+    assert source.split('def entries : List (String × String × List String) := [\n',1)[1].split('\n]',1)[0] == entries
     modules.remove(src)
     entries=[row for module in modules for row in check(module)]
     assert all(set(r['people'])<=keys.keys() for r in entries)

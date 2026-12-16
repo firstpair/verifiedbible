@@ -42,3 +42,7 @@ import Bible.LakesideAgreement
 import Bible.Springs
 import Bible.WaterWitnesses
 import Bible.SpringAgreements
+import Bible.MarineAgreements
+import Bible.Markets
+import Bible.TradeRoutes
+import Bible.Fishing
