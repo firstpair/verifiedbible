@@ -124,3 +124,4 @@ import Bible.PatriarchWaters
 import Bible.ExodusWaters
 import Bible.DeuAgreements
 import Bible.DeuWaters
+import Bible.TorahAgreements
