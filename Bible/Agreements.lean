@@ -1,3 +1,6 @@
+import VerifiedTalmud.JacobAndTheAngelWhoWept
+import VerifiedTalmud.DavidKeilahReply
+import VerifiedTalmud.KeilahOrder
 import VerifiedTalmud.NoahsBirdsAndBeasts
 import VerifiedTalmud.CommandsAtMarah
 import VerifiedTalmud.JordanLodging
@@ -198,5 +201,39 @@ The Talmudic report requires the scriptural citation and Rabbi Yoḥanan’s agr
 theorem spring_sources (sageAgrees : Bool) :
     sageAgrees = true ↔ RiverFromTheHolyOfHolies.supported true sageAgrees = true := by
   rw [(RiverFromTheHolyOfHolies.textualCase sageAgrees).2]
+
+/-! Gen.32.26 Gen.32.28 | israel | Who prevails in the struggle at the ford?
+In the angel reading, Jacob is the speaker asking for a blessing and the other party asks to be released. Party two denotes the angel. The inference about men uses this first premise. -/
+theorem jacob_at_ford (party : Nat) :
+    party = 2 ↔ JacobAndTheAngelWhoWept.overcame Bible.Catalog.israel = some party := by
+  unfold Bible.Catalog.israel
+  rw [JacobAndTheAngelWhoWept.textualCase.2]
+  simp [eq_comm]
+
+/-! 1Sa.23.2 1Sa.23.3 1Sa.23.4 | david keilah | Does the objection fall between David’s two inquiries?
+Number the two replies in their reported order. Compare the reply positions in the imported Hebrew segment with the positions surrounding the objection there. -/
+theorem keilah_replies (a b : Nat) :
+    a = 36 ∧ b = 66 ↔ DavidKeilahReply.hits = [a,b] ∧ a < 46 ∧ 58 < b := by
+  have order := DavidKeilahReply.consequence.2
+  rw [DavidKeilahReply.textualCase.2] at order ⊢
+  simp at order ⊢
+  omega
+
+/-! 1Sa.23.11 1Sa.23.12 | david saul keilah | Why can the first answer concern Saul if surrender was mentioned first?
+Compare the written order with the order of dependence in the Jerusalem Talmud. To identify the same question the two positions must be opposite. -/
+theorem keilah_order (writtenFirst orderedFirst : Bool) :
+    writtenFirst ≠ orderedFirst ↔
+    KeilahOrder.response writtenFirst (KeilahOrder.written Bible.Catalog.david Bible.Catalog.saul) =
+    KeilahOrder.response orderedFirst (KeilahOrder.ordered Bible.Catalog.david Bible.Catalog.saul) :=
+  (KeilahOrder.observationalEquivalence writtenFirst orderedFirst).symm
+
+/-! Num.12.14 Num.12.15 | miriam | When would the two rules for limiting a stronger inference agree?
+Generalize the case of Miriam to a proposed result, a prior obligation and a limit taken from the comparison case. Distinguish no increase from an increase surviving the limit. -/
+theorem transfer_limit (k : KalVachomer.Inference) :
+    (k.raw ≤ k.baseline ∨ k.baseline < k.source) ↔
+    KalVachomer.sages k = KalVachomer.tarfon k := by
+  have h := KalVachomer.disagree_iff k
+  unfold KalVachomer.Defeated at h
+  omega
 
 end Bible.Agreements

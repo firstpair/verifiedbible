@@ -18,7 +18,7 @@ The default Lake target covers the arguments. The quotation module is a separate
 
 ## Arguments
 
-The seven argument modules in Bible cover 137 arguments from all 73 books, including 20 shared models in Agreements. Voyages, Waters and SeaJourneys cover crossings, wells, ships, rivers and other maritime passages. The source notes state each question, its Douay–Rheims passages and assumptions. For example, the comparison of Jordan heights takes its numbers from the commentary. Joshua 3:16 itself describes a heap. Each shared model imports the corresponding Talmud proofs and proves a biconditional under its stated assumptions.
+The eight argument modules in Bible cover 167 arguments from all 73 books, including 24 shared models in Agreements. Voyages, Waters and SeaJourneys cover crossings, wells, ships, rivers and other maritime passages. Comparisons covers the 29 verses containing “how much more” or “how much less” in the reader’s Douay–Rheims text. Parallel passages can share a model. The source notes state each question, its Douay–Rheims passages and assumptions. For example, the comparison of Jordan heights takes its numbers from the commentary. Joshua 3:16 itself describes a heap. Each shared model imports the corresponding Talmud proofs and proves a biconditional under its stated assumptions.
 
 The website reads `statements.json`. Editorial name associations are separate from constants that occur in the theorem type. Many further arguments and connections remain to be formalized.
 
