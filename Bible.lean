@@ -125,3 +125,7 @@ import Bible.ExodusWaters
 import Bible.DeuAgreements
 import Bible.DeuWaters
 import Bible.TorahAgreements
+import Bible.KingdomAgreements
+import Bible.WaterReadings
+import Bible.Fields
+import Bible.WellsOfWisdom
