@@ -13,3 +13,6 @@ import Bible.Conclusions
 import Bible.Unless
 import Bible.Households
 import Bible.Parallels
+import Bible.Readings
+import Bible.ReadingAgreements
+import Bible.GospelReadings
