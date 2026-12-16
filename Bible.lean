@@ -169,3 +169,5 @@ import Bible.InquiryAgreements
 import Bible.Inquiry
 import Bible.KoheletAgreements
 import Bible.Kohelet
+import Bible.PreacherAgreements
+import Bible.Preacher
