@@ -1,0 +1,461 @@
+[
+  {
+    "theorem": "Bible.Agreements.calendars",
+    "people": [
+      "noah"
+    ],
+    "refs": [
+      "Gen.7.11"
+    ],
+    "title": "Which day of the Flood is common to both calendars?",
+    "note": "The second month is relative to a chosen year start. Restrict origins to the two reported readings, with Nisan numbered one.",
+    "proof": "theorem calendars (o m d : Nat) :\n    floodDate o m d ↔ Flood.dated Catalog.«rabbi-yehoshua-b-hananyah» Catalog.noah o m d ∨\n                       Flood.dated Person.eliezer Catalog.noah o m d := by\n  rw [Flood.spring_reading, Flood.autumn_reading]\n  unfold floodDate\n  omega",
+    "type": "(o m d : Nat) :\n    floodDate o m d ↔ Flood.dated Catalog.«rabbi-yehoshua-b-hananyah» Catalog.noah o m d ∨\n                       Flood.dated Person.eliezer Catalog.noah o m d",
+    "direct": [
+      "noah"
+    ],
+    "links": [
+      "Talmud.Flood.autumn_reading",
+      "Talmud.Flood.spring_reading"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L18",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Agreements.age_at_flood",
+    "people": [
+      "noah",
+      "shem",
+      "arpachshad"
+    ],
+    "refs": [
+      "Gen.7.6",
+      "Gen.11.10"
+    ],
+    "title": "How old was Shem at the Flood?",
+    "note": "Noah is six hundred at the Flood. Shem is a hundred two years later. Birth positions count whole years in Noah’s life, without assuming the order of the sons.",
+    "proof": "theorem age_at_flood (birth age elapsed : Nat) :\n    generation birth age elapsed ↔\n    Flood.ages Catalog.noah Catalog.shem Catalog.arpachshad birth elapsed age ∧\n    birth = 502 ∧ 600 - birth = 98 := by\n  constructor\n  · intro h\n    have shared : Flood.ages Catalog.noah Catalog.shem Catalog.arpachshad birth elapsed age :=\n      ⟨rfl, rfl, rfl, h.2.1, h.1, h.2.2⟩\n    exact ⟨shared, Flood.birth_position _ _ _ shared⟩\n  · rintro ⟨⟨_, _, _, e, a, balance⟩, _⟩\n    exact ⟨a, e, balance⟩",
+    "type": "(birth age elapsed : Nat) :\n    generation birth age elapsed ↔\n    Flood.ages Catalog.noah Catalog.shem Catalog.arpachshad birth elapsed age ∧\n    birth = 502 ∧ 600 - birth = 98",
+    "direct": [
+      "noah",
+      "shem",
+      "arpachshad"
+    ],
+    "links": [
+      "Talmud.Flood.birth_position"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L30",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Agreements.spare_animals",
+    "people": [
+      "noah"
+    ],
+    "refs": [
+      "Gen.7.2"
+    ],
+    "title": "How many candidates can be set aside while keeping seven?",
+    "note": "Model one group of seven, leaving open how the pairs are counted. Start with enough eligible animals.",
+    "proof": "theorem spare_animals (n excluded extra : Nat) (enough : excluded + 7 ≤ n) :\n    excluded + extra + 7 ≤ n ↔\n    ArkAnimalEligibility.test Catalog.«rabbi-shmuel-b-nahmani» n (excluded + extra) := by\n  have ok : ArkAnimalEligibility.test Catalog.«rabbi-shmuel-b-nahmani» n excluded :=\n    ⟨rfl, by omega, by omega⟩\n  rw [ArkAnimalEligibility.criterion n excluded extra ok]\n  omega",
+    "type": "(n excluded extra : Nat) (enough : excluded + 7 ≤ n) :\n    excluded + extra + 7 ≤ n ↔\n    ArkAnimalEligibility.test Catalog.«rabbi-shmuel-b-nahmani» n (excluded + extra)",
+    "direct": [],
+    "links": [
+      "Talmud.ArkAnimalEligibility.criterion"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L44",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Agreements.offerings",
+    "people": [
+      "noah"
+    ],
+    "refs": [
+      "Gen.7.2",
+      "Gen.8.20",
+      "Gen.9.3"
+    ],
+    "title": "Does the common permission for food distinguish two groups?",
+    "note": "In the Talmudic reading the clean animals are distinguished by eligibility for offerings. Hold the later permission for food fixed.",
+    "proof": "theorem offerings (a b : Bool) :\n    a ≠ b ↔ NoahAdditionalAnimals.singledOut true a ≠ NoahAdditionalAnimals.singledOut true b :=\n  (NoahAdditionalAnimals.difference a b).2.symm",
+    "type": "(a b : Bool) :\n    a ≠ b ↔ NoahAdditionalAnimals.singledOut true a ≠ NoahAdditionalAnimals.singledOut true b",
+    "direct": [],
+    "links": [
+      "Talmud.NoahAdditionalAnimals.difference"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L54",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Agreements.isolation",
+    "people": [
+      "miriam"
+    ],
+    "refs": [
+      "Num.12.14",
+      "Num.12.15"
+    ],
+    "title": "When can Miriam rejoin the camp?",
+    "note": "Compare the stated interval with both dayo calculations. Fourteen days belongs to the uncapped comparison in Bava Kamma.",
+    "proof": "theorem isolation (days : Nat) :\n    days = 7 ↔ days = KalVachomer.sages KalVachomer.miriam ∧\n               days = KalVachomer.tarfon KalVachomer.miriam := by\n  obtain ⟨hs,ht⟩ := KalVachomer.miriam_seven_days\n  rw [hs,ht]\n  exact ⟨fun h => ⟨h,h⟩, And.left⟩",
+    "type": "(days : Nat) :\n    days = 7 ↔ days = KalVachomer.sages KalVachomer.miriam ∧\n               days = KalVachomer.tarfon KalVachomer.miriam",
+    "direct": [],
+    "links": [
+      "Talmud.KalVachomer.miriam_seven_days"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L60",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Agreements.three_carryings",
+    "people": [
+      "jordan",
+      "joshua",
+      "jericho"
+    ],
+    "refs": [
+      "Jos.3.11",
+      "Jos.3.13",
+      "Jos.6.12",
+      "1Ki.8.3"
+    ],
+    "title": "How many occasions of priestly carrying are counted?",
+    "note": "Count one occurrence at the Jordan, one at Jericho and one at the return of the ark. The restriction to these three episodes follows Sotah.",
+    "proof": "theorem three_carryings (n : Nat) :\n    n = 3 ↔ n = ArkAtTheJordanAndThreeCarryings.priestsCarried 1 1 1 := by\n  rw [(ArkAtTheJordanAndThreeCarryings.consequence 1 1 1).2 rfl rfl rfl]",
+    "type": "(n : Nat) :\n    n = 3 ↔ n = ArkAtTheJordanAndThreeCarryings.priestsCarried 1 1 1",
+    "direct": [],
+    "links": [
+      "Talmud.ArkAtTheJordanAndThreeCarryings.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L69",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Agreements.no_other_wind",
+    "people": [
+      "jonah"
+    ],
+    "refs": [
+      "Jon.4.8"
+    ],
+    "title": "Can even one other wind still be blowing?",
+    "note": "The indices range over the other winds. Their silence is an interpretation in Gittin, additional to the description of the east wind.",
+    "proof": "theorem no_other_wind (w : Nat → Bool) :\n    (¬ ∃ i, w i = true) ↔ WindInTheAccountOfJonah.silenced w :=\n  ⟨(WindInTheAccountOfJonah.consequence w).2, (WindInTheAccountOfJonah.textualCase w).2⟩",
+    "type": "(w : Nat → Bool) :\n    (¬ ∃ i, w i = true) ↔ WindInTheAccountOfJonah.silenced w",
+    "direct": [],
+    "links": [
+      "Talmud.WindInTheAccountOfJonah.consequence",
+      "Talmud.WindInTheAccountOfJonah.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L75",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Agreements.third_call",
+    "people": [
+      "jonah",
+      "nineveh"
+    ],
+    "refs": [
+      "Jon.3.1",
+      "2Ki.14.25"
+    ],
+    "title": "Does a second call about Nineveh exclude another subject?",
+    "note": "Use Ravina’s subject restriction in Yevamot. A third call is allowed on a different subject.",
+    "proof": "theorem third_call (aboutNineveh : Bool) :\n    aboutNineveh = false ↔ JonahAndTheThirdProphecy.spokeAbout 3 aboutNineveh = true := by\n  cases aboutNineveh\n  · exact ⟨fun _ => JonahAndTheThirdProphecy.consequence.2, fun _ => rfl⟩\n  · rw [JonahAndTheThirdProphecy.textualCase.2.2]\n    decide",
+    "type": "(aboutNineveh : Bool) :\n    aboutNineveh = false ↔ JonahAndTheThirdProphecy.spokeAbout 3 aboutNineveh = true",
+    "direct": [],
+    "links": [
+      "Talmud.JonahAndTheThirdProphecy.consequence",
+      "Talmud.JonahAndTheThirdProphecy.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Agreements.lean#L81",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Voyages.ark_decks",
+    "people": [
+      "noah"
+    ],
+    "refs": [
+      "Gen.6.15",
+      "Gen.6.16"
+    ],
+    "title": "What follows from the dimensions of the ark?",
+    "note": "Use rectangular decks extending the full length and breadth. This gives a geometric model of floor area, independent of any conversion from cubits.",
+    "proof": "theorem ark_decks (length width height decks : Nat)\n    (l : length = 300) (w : width = 50) (h : height = 30) (d : decks = 3) :\n    length = 6 * width ∧ length = 10 * height ∧ decks * length * width = 45000 := by\n  subst_vars\n  decide",
+    "type": "(length width height decks : Nat)\n    (l : length = 300) (w : width = 50) (h : height = 30) (d : decks = 3) :\n    length = 6 * width ∧ length = 10 * height ∧ decks * length * width = 45000",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L5",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Voyages.dove",
+    "people": [
+      "noah"
+    ],
+    "refs": [
+      "Gen.8.8",
+      "Gen.8.9",
+      "Gen.8.10",
+      "Gen.8.11",
+      "Gen.8.12"
+    ],
+    "title": "What could the first return of the dove establish?",
+    "note": "Assume a dove with a resting place stays out. A return then rules out a resting place. The later nonreturn alone does not establish that every field is dry.",
+    "proof": "theorem dove (rest returns : Prop) (stay : rest → ¬returns) (back : returns) : ¬rest :=\n  fun place => stay place back",
+    "type": "(rest returns : Prop) (stay : rest → ¬returns) (back : returns) : ¬rest",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L13",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Voyages.flights",
+    "people": [
+      "noah"
+    ],
+    "refs": [
+      "Gen.8.10",
+      "Gen.8.12"
+    ],
+    "title": "How long separate the first and last flights?",
+    "note": "Each waiting interval is seven days. No calendar date for the first release is needed.",
+    "proof": "theorem flights (first second third : Nat) (h : second = first + 7)\n    (k : third = second + 7) : third - first = 14 := by omega",
+    "type": "(first second third : Nat) (h : second = first + 7)\n    (k : third = second + 7) : third - first = 14",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L18",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Voyages.nurse",
+    "people": [
+      "moses"
+    ],
+    "refs": [
+      "Exo.2.3",
+      "Exo.2.4",
+      "Exo.2.7",
+      "Exo.2.8"
+    ],
+    "title": "Why can the watcher arrange for a nurse?",
+    "note": "Model the sister’s offer as contingent on permission and her ability to find a nurse. The passage does not give her name here.",
+    "proof": "theorem nurse (consent canFind summoned : Prop) (permission : consent)\n    (ability : canFind) (offer : consent ∧ canFind → summoned) : summoned :=\n  offer ⟨permission,ability⟩",
+    "type": "(consent canFind summoned : Prop) (permission : consent)\n    (ability : canFind) (offer : consent ∧ canFind → summoned) : summoned",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L23",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Voyages.stones",
+    "people": [
+      "joshua",
+      "jordan"
+    ],
+    "refs": [
+      "Jos.4.2",
+      "Jos.4.3",
+      "Jos.4.8"
+    ],
+    "title": "How many stones reach the lodging place?",
+    "note": "Each of twelve representatives takes one stone. The second set placed in the riverbed is outside this count.",
+    "proof": "theorem stones (reps each : Nat) (r : reps = 12) (s : each = 1) : reps * each = 12 := by\n  rw [r,s]",
+    "type": "(reps each : Nat) (r : reps = 12) (s : each = 1) : reps * each = 12",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L29",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Voyages.sailors",
+    "people": [
+      "jonah"
+    ],
+    "refs": [
+      "Jon.1.11",
+      "Jon.1.12",
+      "Jon.1.13",
+      "Jon.1.15"
+    ],
+    "title": "Would a successful attempt to row back have changed the sailors’ options?",
+    "note": "The sailors want calm or safe landfall. Assume Jonah’s prediction and the reported failure of rowing. Under these premises his proposed course suffices, without claiming it was the only course.",
+    "proof": "theorem sailors (overboard calm land : Prop) (prediction : overboard → calm)\n    (failed : ¬land) : (calm ∨ land ↔ calm) ∧ (overboard → calm ∨ land) :=\n  ⟨⟨fun h => h.resolve_right failed, Or.inl⟩, fun h => Or.inl (prediction h)⟩",
+    "type": "(overboard calm land : Prop) (prediction : overboard → calm)\n    (failed : ¬land) : (calm ∨ land ↔ calm) ∧ (overboard → calm ∨ land)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L34",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.Voyages.sign",
+    "people": [
+      "jonah",
+      "jesus"
+    ],
+    "refs": [
+      "Jon.2.1",
+      "Mat.12.40"
+    ],
+    "title": "What is compared in the sign of Jonah?",
+    "note": "The comparison carries over the counts of days and nights without interpreting those counts as a number of hours.",
+    "proof": "theorem sign (days nights otherDays otherNights : Nat) (d : days = 3) (n : nights = 3)\n    (analogy : otherDays = days ∧ otherNights = nights) :\n    otherDays = 3 ∧ otherNights = 3 := by omega",
+    "type": "(days nights otherDays otherNights : Nat) (d : days = 3) (n : nights = 3)\n    (analogy : otherDays = days ∧ otherNights = nights) :\n    otherDays = 3 ∧ otherNights = 3",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L40",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Voyages.partners",
+    "people": [
+      "peter"
+    ],
+    "refs": [
+      "Luk.5.6",
+      "Luk.5.7"
+    ],
+    "title": "When is the second boat needed?",
+    "note": "A single boat cannot carry the catch. Under the additional assumption of sufficient combined capacity, the excess fits the partner’s boat.",
+    "proof": "theorem partners (fish first second : Nat) (overflow : first < fish) :\n    fish ≤ first + second ↔ 0 < fish - first ∧ fish - first ≤ second := by omega",
+    "type": "(fish first second : Nat) (overflow : first < fish) :\n    fish ≤ first + second ↔ 0 < fish - first ∧ fish - first ≤ second",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L46",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Voyages.net",
+    "people": [
+      "peter",
+      "jesus"
+    ],
+    "refs": [
+      "Jhn.21.11"
+    ],
+    "title": "Does the catch force the net to tear?",
+    "note": "Model a tearing threshold as the first load that breaks the net. The intact net supplies a lower bound, not an exact capacity.",
+    "proof": "theorem net (threshold : Nat) (intact : ¬threshold ≤ 153) : 154 ≤ threshold := by omega",
+    "type": "(threshold : Nat) (intact : ¬threshold ≤ 153) : 154 ≤ threshold",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L51",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Voyages.sounding",
+    "people": [
+      "paul"
+    ],
+    "refs": [
+      "Act.27.28"
+    ],
+    "title": "What did the second sounding tell the crew?",
+    "note": "The two reported depths are in fathoms. No distance between observations is assumed.",
+    "proof": "theorem sounding (early late : Nat) (a : early = 20) (b : late = 15) :\n    late < early ∧ early - late = 5 := by omega",
+    "type": "(early late : Nat) (a : early = 20) (b : late = 15) :\n    late < early ∧ early - late = 5",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L55",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Voyages.crew",
+    "people": [
+      "paul"
+    ],
+    "refs": [
+      "Act.27.22",
+      "Act.27.31"
+    ],
+    "title": "Are the promise and the warning compatible?",
+    "note": "Read the warning as a necessary condition. Combining it with the promised survival entails that the sailors remain.",
+    "proof": "theorem crew (saved stay : Prop) (warning : ¬stay → ¬saved) (promise : saved) :\n    stay := by\n  by_cases h : stay\n  · exact h\n  · exact False.elim (warning h promise)",
+    "type": "(saved stay : Prop) (warning : ¬stay → ¬saved) (promise : saved) :\n    stay",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L60",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Voyages.survivors",
+    "people": [
+      "paul"
+    ],
+    "refs": [
+      "Act.27.37",
+      "Act.27.43",
+      "Act.27.44"
+    ],
+    "title": "How many reach land on pieces of the ship?",
+    "note": "Divide the 276 passengers and crew into disjoint groups by how they reach land. The text does not count the swimmers separately.",
+    "proof": "theorem survivors (swimmers boards : Nat) (total : swimmers + boards = 276) :\n    boards = 276 - swimmers ∧ swimmers ≤ 276 := by omega",
+    "type": "(swimmers boards : Nat) (total : swimmers + boards = 276) :\n    boards = 276 - swimmers ∧ swimmers ≤ 276",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L68",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.Voyages.ashore",
+    "people": [
+      "paul"
+    ],
+    "refs": [
+      "Act.27.43",
+      "Act.27.44"
+    ],
+    "title": "Do both ways of reaching shore cover everyone?",
+    "note": "Model each individual separately. Swimming and using debris may overlap in this version.",
+    "proof": "theorem ashore {α : Type} (swims boards safe : α → Prop)\n    (routes : ∀ x, swims x ∨ boards x) (a : ∀ x, swims x → safe x)\n    (b : ∀ x, boards x → safe x) : ∀ x, safe x :=\n  fun x => (routes x).elim (a x) (b x)",
+    "type": "{α : Type} (swims boards safe : α → Prop)\n    (routes : ∀ x, swims x ∨ boards x) (a : ∀ x, swims x → safe x)\n    (b : ∀ x, boards x → safe x) : ∀ x, safe x",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/Voyages.lean#L73",
+    "axioms": []
+  }
+]
