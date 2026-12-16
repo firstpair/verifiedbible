@@ -214,3 +214,5 @@ import Bible.HebrewsHope
 import Bible.RevelationWarnings
 import Bible.EarlyPsalmAgreements
 import Bible.DawnAgreements
+import Bible.SongPsalmAgreements
+import Bible.PsalmWashings
