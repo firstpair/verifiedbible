@@ -212,3 +212,4 @@ import Bible.FirstTimothy
 import Bible.HebrewsRest
 import Bible.HebrewsHope
 import Bible.RevelationWarnings
+import Bible.EarlyPsalmAgreements
