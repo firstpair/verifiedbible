@@ -180,3 +180,7 @@ import Bible.ShoreAgreements
 import Bible.Obadiah
 import Bible.Nahum
 import Bible.Haggai
+import Bible.CoastAgreements
+import Bible.Habakkuk
+import Bible.Zephaniah
+import Bible.Joel

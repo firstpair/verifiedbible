@@ -90,7 +90,7 @@ theorem returnHome (P : Type) (egypt assyria home : P → Prop)
   ⟨fun h p out => ⟨fun e => out (h p (.inl e)),fun a => out (h p (.inr a))⟩,
    fun _ p route => route.elim (bird p) (dove p)⟩
 
-/-! Hos.13.15 Jol.1.19 Jol.1.20 Jol.3.18 | hosea joel | Can a dry channel belong to a later landscape full of water?
+/-! Hos.13.15 Jol.1.19 Jol.1.20 Jol.3.18 | hosea joel-h3100t | Can a dry channel belong to a later landscape full of water?
 Joel describes dry streams and later a landscape where all the channels run. Hosea also describes the failure of a spring. For any one channel included in both states, flow has changed. -/
 theorem channels (Channel : Type) (before after : Channel → Nat) (c : Channel)
     (dry : before c = 0) (full : ∀ x, after x > 0) : before ≠ after := by
@@ -99,7 +99,7 @@ theorem channels (Channel : Type) (before after : Channel → Nat) (c : Channel)
   rw [← same,dry] at h
   omega
 
-/-! Jol.3.4 | joel tyre sidon | What does the warning to the coast entail?
+/-! Jol.3.4 | joel-h3100t tyre sidon | What does the warning to the coast entail?
 A return of recompense is conditional on retaliation. If the promised return is absent, the premise cannot hold. The conditional by itself leaves retaliation undecided. -/
 theorem coast (retaliate repay : Prop) (warning : retaliate → repay) :
     (¬ repay → ¬ retaliate) ∧ ¬ (∀ x y : Prop, (x → y) → x) :=
@@ -181,13 +181,13 @@ theorem purpose (cross save : Prop) (through : cross) (aim : save) :
     ∃ anger : Bool → Prop, (cross ∧ save ∧ anger true) ∧ (cross ∧ save ∧ ¬ anger false) :=
   ⟨fun b => b = true,⟨through,aim,rfl⟩,⟨through,aim,by decide⟩⟩
 
-/-! Zep.2.5 Zep.2.6 Zep.2.7 | zephaniah judah | Can an empty coast later shelter the remnant?
+/-! Zep.2.5 Zep.2.6 Zep.2.7 | zephaniah-h6846h judah | Can an empty coast later shelter the remnant?
 The warning removes inhabitants and the promise gives the shore to returning families. If a family rests there later, the two descriptions cannot belong to the same moment. -/
 theorem shore (occupied : Nat → Prop) (empty evening : Nat)
     (vacant : ¬ occupied empty) (rest : occupied evening) : empty ≠ evening :=
   address occupied empty evening vacant rest
 
-/-! Zep.2.11 Zep.3.9 Zep.3.10 | zephaniah | Does a shared act of worship require a single place?
+/-! Zep.2.11 Zep.3.9 Zep.3.10 | zephaniah-h6846h | Does a shared act of worship require a single place?
 The islands worship from their places and an offering comes from beyond the rivers. The model allows worshipers with distinct origins to share the same recipient. -/
 theorem islands (Place : Type) (a b : Place) (apart : a ≠ b) :
     ∃ origin : Bool → Place, ∃ recipient : Bool → Nat,
