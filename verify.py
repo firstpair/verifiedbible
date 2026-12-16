@@ -30,7 +30,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'GateAndGiftAgreements','PreacherAgreements','KoheletAgreements','InquiryAgreements','MeasureAgreements','CampAgreements','BirthrightAgreements','PeaceAgreements','RestitutionAgreements','NeighbourAgreements','AtonementAgreements','JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
+        if source.stem in {'MicahAgreements','GateAndGiftAgreements','PreacherAgreements','KoheletAgreements','InquiryAgreements','MeasureAgreements','CampAgreements','BirthrightAgreements','PeaceAgreements','RestitutionAgreements','NeighbourAgreements','AtonementAgreements','JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -312,8 +312,10 @@ def verify():
     assert all(set(r['people'])<=keys.keys() for r in entries)
     # In this directory jacob is the father of Joseph in Matthew.
     for row in entries:
-        if any(ref.startswith('Gen.') for ref in row['refs']):
-            assert 'jacob' not in row['people'],row['theorem']
+        if any(ref.startswith('Mic.') for ref in row['refs']):
+            assert not {'micah','jacob'}.intersection(row['people']),row['theorem']
+        if 'jacob' in row['people']:
+            assert any(ref.startswith('Mat.1.') for ref in row['refs']),row['theorem']
     print(len(keys),'catalog keys checked,',len(shared),'shared with Talmud')
     assert len(set(e['theorem'] for e in entries))==len(entries)
     return entries

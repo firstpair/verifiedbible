@@ -127,7 +127,7 @@ theorem refuges (top deep found : Prop) :
     ((top → found) ∧ (deep → found)) ↔ (top ∨ deep → found) :=
   ⟨fun h p => p.elim h.1 h.2,fun h => ⟨fun t => h (.inl t),fun d => h (.inr d)⟩⟩
 
-/-! Mic.1.4 | micah | Does the water on a slope have the same role as the valley?
+/-! Mic.1.4 | micah-h4318k | Does the water on a slope have the same role as the valley?
 Keep the two objects and their comparisons in reading order. Pairing by position puts the valley with running water and the mountain with melting wax. Reversing the comparisons changes both pairs. -/
 theorem slope :
     let objects := ["mountains","valleys"]
@@ -135,7 +135,7 @@ theorem slope :
     objects.zip images = [("mountains","wax"),("valleys","waters")] ∧
     ∀ x ∈ objects.zip images, x ∉ objects.zip images.reverse := by decide
 
-/-! Mic.7.18 Mic.7.19 | micah israel | What would a single retained fault mean for the promise about the sea?
+/-! Mic.7.18 Mic.7.19 | micah-h4318k israel | What would a single retained fault mean for the promise about the sea?
 Read the promise to cast all sins into the depths with its full scope. One sin left outside contradicts that reading, regardless of how many others are covered. -/
 theorem pardon (Fault : Type) (ours submerged : Fault → Prop)
     (all : ∀ x, ours x → submerged x) : ¬ ∃ x, ours x ∧ ¬ submerged x := by

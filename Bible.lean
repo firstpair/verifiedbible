@@ -174,3 +174,5 @@ import Bible.Preacher
 import Bible.GateAndGiftAgreements
 import Bible.Ruth
 import Bible.Malachi
+import Bible.MicahAgreements
+import Bible.Micah

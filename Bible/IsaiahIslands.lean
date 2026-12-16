@@ -102,7 +102,7 @@ theorem newPath {Role : Type} (path water : Role) (apart : path ≠ water) :
     (path,water) ≠ (water,path) :=
   fun same => apart (congrArg Prod.fst same)
 
-/-! Isa.44.3 Isa.44.4 | jacob israel | How does the promise move from thirsty soil to descendants?
+/-! Isa.44.3 Isa.44.4 | israel | How does the promise move from thirsty soil to descendants?
 Water is promised to the ground and blessing to the descendants, who are compared to willows. Pairing the two promises establishes both recipients while leaving their gifts distinct. -/
 theorem willows {Gift Target : Type} (given : Gift → Target → Prop) (water blessing : Gift)
     (ground family : Target) (a : given water ground) (b : given blessing family)
@@ -110,7 +110,7 @@ theorem willows {Gift Target : Type} (given : Gift → Target → Prop) (water b
     ∃ x y, given x ground ∧ given y family ∧ x ≠ y :=
   ⟨water,blessing,a,b,different⟩
 
-/-! Isa.48.1 | jacob israel judah | Does bearing the name of Israel guarantee truthful speech?
+/-! Isa.48.1 | israel judah | Does bearing the name of Israel guarantee truthful speech?
 The hearers bear the name and swear by the Lord while the line denies truth and justice. They refute a proposed sufficient condition based on the name alone. -/
 theorem name {Group : Type} (named swears truthful : Group → Prop) (house : Group)
     (a : named house) (b : swears house) (c : ¬ truthful house) :
