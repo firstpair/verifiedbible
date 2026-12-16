@@ -142,14 +142,14 @@ theorem pardon (Fault : Type) (ours submerged : Fault → Prop)
   rintro ⟨x,h,out⟩
   exact out (all x h)
 
-/-! Nam.1.4 | nahum carmel-mount lebanon | Does the drying of the sea alone establish the fate of every river?
+/-! Nam.1.4 | nahum-h5151 carmel-mount lebanon | Does the drying of the sea alone establish the fate of every river?
 The line adds a universal claim about rivers. Even a single flowing river defeats that stronger conjunction, whatever happens to the sea. -/
 theorem rivers (River : Type) (dry : River → Prop) (sea : Prop) :
     (sea ∧ ∀ r, dry r) → ¬ ∃ r, ¬ dry r := by
   rintro ⟨_,all⟩ ⟨r,h⟩
   exact h (all r)
 
-/-! Nam.2.6 Nam.2.8 | nahum nineveh | Can the repeated call to stand be counted as a return?
+/-! Nam.2.6 Nam.2.8 | nahum-h5151 nineveh | Can the repeated call to stand be counted as a return?
 After the river gates open, the people flee the city compared to a pool. The two calls are compatible with no one returning, so counting calls as responses gives a wrong total. -/
 theorem calls (people : List Nat) (back : Nat → Bool)
     (noneBack : ∀ p ∈ people, back p = false) :
@@ -162,7 +162,7 @@ theorem calls (people : List Nat) (back : Nat → Bool)
   rw [empty]
   decide
 
-/-! Nam.3.14 Nam.3.15 | nahum nineveh | Can the instructions to draw water guarantee survival?
+/-! Nam.3.14 Nam.3.15 | nahum-h5151 nineveh | Can the instructions to draw water guarantee survival?
 Grant the strongest case for the preparations by assuming the stores are filled and the walls repaired. The ensuing prediction of destruction rules out a guarantee even in that case. -/
 theorem provision (water repairs safe : Prop) (danger : ¬ safe) :
     (water ∧ repairs → safe) ↔ ¬ (water ∧ repairs) :=

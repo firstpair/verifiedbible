@@ -176,3 +176,7 @@ import Bible.Ruth
 import Bible.Malachi
 import Bible.MicahAgreements
 import Bible.Micah
+import Bible.ShoreAgreements
+import Bible.Obadiah
+import Bible.Nahum
+import Bible.Haggai
