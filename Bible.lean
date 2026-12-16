@@ -78,3 +78,7 @@ import Bible.JamesSpeech
 import Bible.JamesAgreements
 import Bible.Patmos
 import Bible.Apocalypse
+import Bible.JacobsWell
+import Bible.JerusalemPools
+import Bible.BreadAndBasin
+import Bible.JohnAgreements
