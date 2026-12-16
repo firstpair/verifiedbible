@@ -95,7 +95,7 @@ theorem interruption {Time State : Type} (world : Time → State) (before after 
   rintro ⟨_, same⟩
   exact flood ((same before).trans (same after).symm)
 
-/-! 1Jn.5.6 1Jn.5.7 1Jn.5.8 | john jesus | What would a water-only account leave out?
+/-! 1Jn.5.6 1Jn.5.7 1Jn.5.8 | jesus | What would a water-only account leave out?
 The passage pairs water with blood and adds the Spirit as witness. The three earthly witnesses may agree while remaining three entries. -/
 theorem testimony {Claim : Type} (spirit water blood : Claim)
     (a : spirit = water) (b : water = blood) :
@@ -105,7 +105,7 @@ theorem testimony {Claim : Type} (spirit water blood : Claim)
   subst blood
   simp
 
-/-! 1Jn.5.8 1Jn.5.9 1Jn.5.10 | john jesus | How does the appeal move from human to divine testimony?
+/-! 1Jn.5.8 1Jn.5.9 1Jn.5.10 | jesus | How does the appeal move from human to divine testimony?
 The comparison needs an acceptance rule. Assume testimony carrying at least as much weight as testimony already accepted is accepted as well. -/
 theorem greater (human divine : Nat) (accept : Nat → Prop)
     (comparison : human < divine) (received : accept human)

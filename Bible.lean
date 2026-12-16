@@ -203,3 +203,5 @@ import Bible.HoseaReadings
 import Bible.ShortLetters
 import Bible.Thessalonica
 import Bible.PrisonLetters
+import Bible.FirstPeter
+import Bible.FirstJohn
