@@ -184,3 +184,6 @@ import Bible.CoastAgreements
 import Bible.Habakkuk
 import Bible.Zephaniah
 import Bible.Joel
+import Bible.ZechariahAgreements
+import Bible.NightVisions
+import Bible.Zechariah
