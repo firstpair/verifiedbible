@@ -67,3 +67,6 @@ import Bible.Bel
 import Bible.Susanna
 import Bible.SongOfThree
 import Bible.FurnaceAgreements
+import Bible.DanielAgreements
+import Bible.DanielCourt
+import Bible.DanielVisions
