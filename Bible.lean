@@ -167,3 +167,5 @@ import Bible.MeasureAgreements
 import Bible.Measures
 import Bible.InquiryAgreements
 import Bible.Inquiry
+import Bible.KoheletAgreements
+import Bible.Kohelet
