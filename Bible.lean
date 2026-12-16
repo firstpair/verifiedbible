@@ -216,3 +216,4 @@ import Bible.EarlyPsalmAgreements
 import Bible.DawnAgreements
 import Bible.SongPsalmAgreements
 import Bible.PsalmWashings
+import Bible.DoveAgreements
