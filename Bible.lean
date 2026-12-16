@@ -29,3 +29,9 @@ import Bible.Covenant
 import Bible.CrossingAgreements
 import Bible.FloodAndSign
 import Bible.RedSea
+import Bible.JordanAgreements
+import Bible.JordanCrossing
+import Bible.JordanGospels
+import Bible.JordanHistory
+import Bible.JordanLaw
+import Bible.JordanPoetry
