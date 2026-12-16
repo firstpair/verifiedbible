@@ -159,3 +159,5 @@ import Bible.RestitutionAgreements
 import Bible.Restitution
 import Bible.PeaceAgreements
 import Bible.PeaceOfferings
+import Bible.BirthrightAgreements
+import Bible.Birthright

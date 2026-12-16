@@ -30,7 +30,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'PeaceAgreements','RestitutionAgreements','NeighbourAgreements','AtonementAgreements','JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
+        if source.stem in {'BirthrightAgreements','PeaceAgreements','RestitutionAgreements','NeighbourAgreements','AtonementAgreements','JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -119,8 +119,26 @@ def check(source):
   let extra := Talmud.ChangeAcquiresAndTheFathersRobbery.addsFifth
   toString (extra true value) ++ "/" ++ toString (extra false value)))
 """
+    if source.stem == "Birthright":
+        code += """
+#eval IO.println ("shares:" ++ String.intercalate "," ((List.range 7).map fun i =>
+  let sons := i + 2
+  let row := fun (extra : Bool) =>
+    let unit := 2520 / (sons + if extra then 1 else 0)
+    let pair := Bible.Birthright.portions (sons-1) unit extra
+    toString pair.1 ++ "/" ++ toString unit ++ "/" ++ toString pair.2
+  row false ++ "," ++ row true))
+"""
     result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies+truth_tables(entries),stdout=subprocess.PIPE)
     attach_tables(entries,result.stdout)
+    if source.stem == "Birthright":
+        [values] = re.findall(r'^shares:([0-9/,]+)$',result.stdout,re.M)
+        shares = [[int(n) for n in row.split('/')] for row in values.split(',')]
+        assert len(shares) == 14
+        for i,(first,unit,rest) in enumerate(shares):
+            assert first + rest == 2520 and first == (1+i%2)*unit and rest == (1+i//2)*unit
+        [division] = [e for e in entries if e["theorem"] == "Bible.Birthright.division"]
+        division["shares"] = shares
     if source.stem == "RestitutionAgreements":
         [values] = re.findall(r'^fifths:([0-9/,]+)$',result.stdout,re.M)
         amounts = [[int(n) for n in pair.split('/')] for pair in values.split(',')]
