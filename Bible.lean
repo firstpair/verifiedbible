@@ -46,3 +46,7 @@ import Bible.MarineAgreements
 import Bible.Markets
 import Bible.TradeRoutes
 import Bible.Fishing
+import Bible.StormAgreements
+import Bible.StormProphets
+import Bible.StormReadings
+import Bible.StormWisdom
