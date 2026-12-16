@@ -224,3 +224,5 @@ import Bible.HorebAgreements
 import Bible.BeforeJordan
 import Bible.RainAndTitheAgreements
 import Bible.RainAndHarvest
+import Bible.ReleaseAgreements
+import Bible.OpenHand
