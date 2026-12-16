@@ -162,6 +162,10 @@ def verify():
     modules.remove(src)
     entries=[row for module in modules for row in check(module)]
     assert all(set(r['people'])<=keys.keys() for r in entries)
+    # In this directory jacob is the father of Joseph in Matthew.
+    for row in entries:
+        if any(ref.startswith('Gen.') for ref in row['refs']):
+            assert 'jacob' not in row['people'],row['theorem']
     print(len(keys),'catalog keys checked,',len(shared),'shared with Talmud')
     assert len(set(e['theorem'] for e in entries))==len(entries)
     return entries

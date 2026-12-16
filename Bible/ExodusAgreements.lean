@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.BarleyBreadAndJacobsStrength
 import VerifiedTalmud.TevelMatzaAndProhibitionUponProhibition
 import VerifiedTalmud.JewishIdolFromItsMaking
@@ -45,11 +46,14 @@ theorem drink (item : Nat) (choices : item = 1 ∨ item = 2) :
   · rw [bread,water]
     decide
 
-/-! Gen.49.3 Gen.49.4 | jacob reuben | Can Jacob’s description of the firstborn be generalized?
+/-! Gen.49.3 Gen.49.4 | israel reuben | Can Jacob’s description of the firstborn be generalized?
 The discussion reads “the first of my strength” as evidence about Jacob’s own history. The additional premise that someone is like Jacob matters. Even when the second condition holds, the imported test singles out precisely those who satisfy the likeness condition. -/
 theorem strength (likeJacob : Bool) :
-    BarleyBreadAndJacobsStrength.firstFruits likeJacob true = true ↔ likeJacob = true := by
-  obtain ⟨yes,no⟩ := (BarleyBreadAndJacobsStrength.consequence true).2
+    BarleyBreadAndJacobsStrength.firstFruits likeJacob true = true ↔
+    BarleyBreadAndJacobsStrength.inPassage Bible.Catalog.israel = true ∧ likeJacob = true := by
+  obtain ⟨names,yes,no⟩ := BarleyBreadAndJacobsStrength.consequence true
+  have named : BarleyBreadAndJacobsStrength.inPassage Bible.Catalog.israel = true := names.2.2.1
+  simp only [named, true_and]
   cases likeJacob
   · rw [no]
   · rw [yes]

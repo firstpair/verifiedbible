@@ -26,7 +26,7 @@ theorem fountain {Place : Type} [DecidableEq Place] (spring cades : Place)
   subst spring
   simp [List.eraseDups, List.eraseDupsBy, List.eraseDupsBy.loop]
 
-/-! Gen.30.38 Gen.30.41 Gen.30.42 Gen.30.43 | jacob laban | Can the troughs isolate the effect of the rods?
+/-! Gen.30.38 Gen.30.41 Gen.30.42 Gen.30.43 | israel laban | Can the troughs isolate the effect of the rods?
 Jacob chooses when the rods are present and the two groups go to different owners. In a model where the early group alone sees rods, an explanation using timing and one using exposure agree on every observed case. They diverge on an early group without rods. -/
 theorem troughs :
     let timing := fun early (_ : Bool) => early
@@ -46,7 +46,7 @@ Joseph stores grain locally before the comparison to sea sand. If two stores exc
 theorem stores (a b limit sold : Nat) (large : limit < a + b) (available : sold ≤ a) :
     sold + (a - sold + b) = a + b ∧ limit < sold + (a - sold + b) := by omega
 
-/-! Gen.46.1 Gen.46.2 Gen.46.5 | jacob beersheba | Who leaves the well of the oath?
+/-! Gen.46.1 Gen.46.2 Gen.46.5 | israel beersheba | Who leaves the well of the oath?
 The traveler arrives as Israel, hears the name Jacob in the vision, and departs as Jacob. Given the identification and the order of the events, we can trace a single traveler through all three stages. -/
 theorem well {Person : Type} (israel jacob : Person) (arrive called leave : Person → Nat)
     (one : israel = jacob) (before : arrive israel < called jacob)
@@ -54,7 +54,7 @@ theorem well {Person : Type} (israel jacob : Person) (arrive called leave : Pers
   subst israel
   exact Nat.lt_trans before after
 
-/-! Gen.49.3 Gen.49.4 | jacob reuben | Does the firstborn’s rank settle Jacob’s judgment?
+/-! Gen.49.3 Gen.49.4 | israel reuben | Does the firstborn’s rank settle Jacob’s judgment?
 Jacob names Ruben firstborn before using the image of spilled water and withholding advancement. Under the stated disqualification, the eldest son is a counterexample to an unconditional rule of advancement. -/
 theorem firstborn {Child : Type} (eldest advance disqualified : Child → Prop)
     (son : Child) (rank : eldest son) (act : disqualified son)
