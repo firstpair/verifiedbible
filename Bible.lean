@@ -119,3 +119,6 @@ import Bible.JoshuaAgreements
 import Bible.SirachAgreements
 import Bible.SirachWaters
 import Bible.WisdomVoyage
+import Bible.ExodusAgreements
+import Bible.PatriarchWaters
+import Bible.ExodusWaters
