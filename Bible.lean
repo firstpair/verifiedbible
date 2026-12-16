@@ -208,3 +208,4 @@ import Bible.FirstJohn
 import Bible.Galatians
 import Bible.Ephesians
 import Bible.Watering
+import Bible.FirstTimothy
