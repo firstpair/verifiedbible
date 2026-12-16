@@ -1,3 +1,10 @@
+import VerifiedTalmud.RavenObjection
+import VerifiedTalmud.ArkFeedingShifts
+import VerifiedTalmud.ArkAdmissionAndClassification
+import VerifiedTalmud.ArkFamilyContinuity
+import VerifiedTalmud.HunaAndNoahsTimeSignals
+import VerifiedTalmud.JordanHeightBounds
+import VerifiedTalmud.FishVowSizes
 import VerifiedTalmud.Flood
 import VerifiedTalmud.KalVachomer
 import VerifiedTalmud.ArkAtTheJordanAndThreeCarryings
@@ -84,5 +91,64 @@ theorem third_call (aboutNineveh : Bool) :
   · exact ⟨fun _ => JonahAndTheThirdProphecy.consequence.2, fun _ => rfl⟩
   · rw [JonahAndTheThirdProphecy.textualCase.2.2]
     decide
+
+/-! Gen.7.2 Gen.7.3 Gen.8.6 Gen.8.7 | noah | When does the raven’s objection distinguish two from seven?
+Compare losing the same number from each group. The raven in Sanhedrin uses the need for two survivors. Two survivors alone do not guarantee reproduction. -/
+theorem raven (loss : Nat) :
+    2 - loss < 2 ∧ 2 ≤ 7 - loss ↔
+    RavenObjection.short Catalog.noah 2 loss ∧ ¬RavenObjection.short Catalog.noah 7 loss := by
+  rw [RavenObjection.range]
+  omega
+
+/-! Gen.6.21 Gen.7.13 | noah shem | Can one feeding shift cover all the animals?
+Genesis requires food for the whole ark. In Shem’s account in Sanhedrin, suppose both day feeders and night feeders need care at their own times. -/
+theorem two_shifts (day night fedByDay fedByNight : Prop) (d : day) (n : night) :
+    fedByDay ∧ fedByNight ↔ ArkFeedingShifts.matched Catalog.shem day night fedByDay fedByNight :=
+  (ArkFeedingShifts.continuousWorkload _ _ _ _ d n).symm
+
+/-! Gen.7.2 Gen.7.8 Gen.7.9 | noah | Can the ark test distinguish the two classifications?
+Assume Rav Ḥisda’s admission test applies to both cases. This is a rule of classification in the commentary. Genesis also records unclean beasts aboard the ark. -/
+theorem classification (a b first second : Bool)
+    (p : ArkAdmissionAndClassification.consistent a first = true)
+    (q : ArkAdmissionAndClassification.consistent b second = true) :
+    a ≠ b ↔ first ≠ second :=
+  not_congr ((ArkAdmissionAndClassification.consequence a b first second).2 p q).symm
+
+/-! Gen.7.9 Gen.8.19 | noah | Can a family leave the ark without its original members?
+Count one represented family with no surviving entrants. Rabbi Yoḥanan’s distinction in Sanhedrin permits continuity through descendants. -/
+theorem family (entered born : Nat) :
+    1 ≤ entered ∧ 1 ≤ born ↔
+    ArkFamilyContinuity.test Catalog.«rabbi-yochanan-b-napacha» entered 0 born := by
+  rw [ArkFamilyContinuity.boundary]
+  omega
+
+/-! Gen.6.21 Gen.8.22 | noah | How many feeding groups are due at one signal?
+Read day and night through Rav Huna’s account of light inside the ark. Under that convention a bright signal indicates night. -/
+theorem signal (x : HunaAndNoahsTimeSignals.Light) :
+    HunaAndNoahsTimeSignals.scheduled true x ↔ ¬HunaAndNoahsTimeSignals.scheduled false x :=
+  (HunaAndNoahsTimeSignals.consequence x).2
+
+/-! Jos.3.16 | joshua jordan | How far apart are two readings of the Jordan’s height?
+Joshua describes a heap without a number. Sotah reports twelve mil and more than three hundred mil. Use whole mil and compare the readings without combining them into one height. -/
+theorem height_gap (y : Nat) :
+    289 ≤ y - 12 ↔ JordanHeightBounds.test Catalog.«rabbi-elazar-b-shimon» y := by
+  constructor
+  · intro h
+    exact Or.inr ⟨rfl, by omega⟩
+  · intro h
+    exact (JordanHeightBounds.criterion 12 y (Or.inl ⟨rfl,rfl⟩) h).2
+
+/-! Jon.2.1 Jon.2.2 | jonah | Which fish sizes does a vow cover if both words are used?
+The Hebrew narrative uses dag and dagah. Apply Rabbi Shimon ben Elazar’s rule for a vow to both sizes. The size rule concerns vows and leaves open whether Jonah encountered one fish or two. -/
+theorem both_fish_words (dag dagah : Bool) :
+    dag = true ∧ dagah = true ↔ ∀ large, FishVowSizes.forbidden dag dagah large = true := by
+  constructor
+  · rintro ⟨rfl,rfl⟩ large
+    exact (FishVowSizes.textualCase large).2
+  · intro h
+    have big := (FishVowSizes.consequence dag dagah true).2.mp (h true)
+    have small := (FishVowSizes.consequence dag dagah false).2.mp (h false)
+    simp at big small
+    exact ⟨big, small⟩
 
 end Bible.Agreements

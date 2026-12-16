@@ -4,13 +4,12 @@ import json
 import os
 from pathlib import Path
 import re
-import shutil
+from imports import compile_sources
 import subprocess
 import sys
 import tomllib
 
 ROOT=Path(__file__).resolve().parent
-os.chdir(ROOT)
 os.environ["PATH"] += os.pathsep + str(Path.home()/".elan/bin")
 ALLOWED={'propext','Classical.choice','Quot.sound'}
 def run(args,**kw):
@@ -58,23 +57,9 @@ def verify():
     if pin!=head: sys.exit(f'Expected VerifiedTalmud {pin}, found {head}')
     modules=sorted(Path("Bible").glob('*.lean'))
     assert sorted(Path('Bible.lean').read_text().splitlines())==['import Bible.'+m.stem for m in modules]
-    # Recompile the import closure from source in isolation, so older local
-    # objects cannot satisfy a new source revision.
-    build=ROOT/'.lake'/'audit'
-    build.mkdir(parents=True,exist_ok=True)
-    os.environ['LEAN_PATH']=str(build)
-    compiled=set()
-    def compile_imports(path):
-        for name in re.findall(r'^import (VerifiedTalmud\.\w+)$',path.read_text(),re.M):
-            if name in compiled: continue
-            rel=Path(name.replace('.','/')+'.lean')
-            dest=build/rel
-            dest.parent.mkdir(parents=True,exist_ok=True)
-            shutil.copyfile(dependency/rel,dest)
-            compile_imports(dest)
-            run(['lean','-o',str(rel.with_suffix('.olean')),str(rel)],cwd=build)
-            compiled.add(name)
-    for module in modules: compile_imports(module)
+    targets = {name for module in modules for name in
+        re.findall(r'^import (VerifiedTalmud\.\w+)$',module.read_text(),re.M)}
+    compile_sources(dependency,ROOT/'.lake/audit',sorted(targets))
     entries=[row for module in modules for row in check(module)]
     assert len(set(e['theorem'] for e in entries))==len(entries)
     return entries
@@ -84,6 +69,7 @@ if __name__=='__main__':
     p.add_argument('--talmud',type=Path,default=Path('.lake/packages/VerifiedTalmud'))
     p.add_argument('--output',type=Path,default=Path('statements.json'))
     args=p.parse_args()
+    os.chdir(ROOT)
     dependency=args.talmud.resolve()
     try: rows=verify()
     except subprocess.CalledProcessError as e:
