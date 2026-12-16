@@ -141,3 +141,4 @@ import Bible.LeviticusChoices
 import Bible.VowAgreements
 import Bible.Advent
 import Bible.AdventAgreements
+import Bible.ExodusJudgments
