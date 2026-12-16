@@ -217,3 +217,4 @@ import Bible.DawnAgreements
 import Bible.SongPsalmAgreements
 import Bible.PsalmWashings
 import Bible.DoveAgreements
+import Bible.RainPsalmAgreements
