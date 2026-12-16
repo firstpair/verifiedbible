@@ -1,3 +1,12 @@
+import VerifiedTalmud.HeatReleasedPatient
+import VerifiedTalmud.ImpureAndDistantStillEatMatza
+import VerifiedTalmud.WomanEquatedForTheRansom
+import VerifiedTalmud.AbayeOxPanel
+import VerifiedTalmud.OxAimedAtOneKillsAnother
+import VerifiedTalmud.OxKillsWithoutIntent
+import VerifiedTalmud.AhimaazOvertookTheKushite
+import VerifiedTalmud.OverMeansPrecedence
+import VerifiedTalmud.OverMeansAheadThreeVerses
 import VerifiedTalmud.JacobAndTheAngelWhoWept
 import VerifiedTalmud.DavidKeilahReply
 import VerifiedTalmud.KeilahOrder
@@ -235,5 +244,71 @@ theorem transfer_limit (k : KalVachomer.Inference) :
   have h := KalVachomer.disagree_iff k
   unfold KalVachomer.Defeated at h
   omega
+
+/-! Exo.12.48 | moses | Which household member delays participation in the Passover reading?
+Use Rava’s restriction to those currently eligible. The family condition fails if there exists an eligible household member who does not meet it. -/
+theorem household {Member : Type} (fit ready : Member → Bool) :
+    (∀ m, fit m = true → ready m = true) ↔
+    ¬∃ m, HeatReleasedPatient.delays (fit m) (ready m) = true := by
+  constructor
+  · rintro all ⟨m,h⟩
+    obtain ⟨yes,no⟩ := (HeatReleasedPatient.consequence _ _).2.mp h
+    exact Bool.false_ne_true (no.symm.trans (all m yes))
+  · intro no m yes
+    cases eq : ready m with
+    | true => rfl
+    | false => exact (no ⟨m,(HeatReleasedPatient.consequence _ _).2.mpr ⟨yes,eq⟩⟩).elim
+
+/-! Exo.12.48 Exo.12.18 | moses | Does exclusion from one part of the observance extend to the unleavened bread?
+Distinguish the two foods following Pesachim. Keep the exclusion flag for the Passover offering separate from the bread rule. -/
+theorem two_foods (other exclusion : Bool) :
+    exclusion = true ↔ exclusion = true ∧ ImpureAndDistantStillEatMatza.eatsMatza other exclusion = true :=
+  ⟨fun h => ⟨h,(ImpureAndDistantStillEatMatza.textualCase other exclusion).2⟩, And.left⟩
+
+/-! Exo.21.29 Exo.21.30 |  | Does the wording about a man or a woman distinguish ransom coverage?
+Consider only the victim category. The imported model takes the inclusive reading as a fixed condition. All other premises of that reading remain fixed. -/
+theorem ransom_coverage (coverage : Bool) :
+    coverage = true ↔ ∀ woman, WomanEquatedForTheRansom.ownerPaysRansom woman coverage = true := by
+  constructor
+  · rintro rfl woman
+    exact (WomanEquatedForTheRansom.textualCase woman).2
+  · intro h
+    exact h true
+
+/-! Exo.21.29 |  | What number would a parallel court rule require?
+The verse mentions owner and animal together. Under the imported procedural analogy, take twenty-three for the human panel. The analogy is an additional premise. -/
+theorem parallel_courts (owner animal : Nat) (h : owner = 23) :
+    animal = 23 ↔ AbayeOxPanel.parallelPanel owner animal :=
+  ((AbayeOxPanel.textualCase owner animal).2 h).symm
+
+/-! Exo.21.29 Exo.21.30 |  | Do two different intent tests always agree?
+Compare the owner condition with Rabba’s ransom condition, holding the intended outcome fixed. The imported discussions model distinct legal questions. -/
+theorem intent_test (intent : Bool) :
+    OxAimedAtOneKillsAnother.ownerLiable intent true = true ↔
+    OxKillsWithoutIntent.ransomDue intent true = true := by
+  rw [(OxKillsWithoutIntent.consequence intent).2]
+  cases intent
+  · rw [(OxAimedAtOneKillsAnother.consequence true).2.2]
+  · rw [(OxAimedAtOneKillsAnother.consequence true).2.1]
+
+/-! 2Sa.18.23 | ahimaaz | Does running alone imply that the messenger came first?
+Use the actual run. Under the reading of “passed” as precedence, coming first supplies exactly the missing fact. -/
+theorem messenger (passed : Bool) :
+    AhimaazOvertookTheKushite.overtook true passed = true ↔
+    OverMeansPrecedence.precedence true passed = true := by
+  rw [(OverMeansPrecedence.textualCase true passed).2.1]
+  cases passed
+  · rw [(AhimaazOvertookTheKushite.textualCase true).2.2]
+  · rw [(AhimaazOvertookTheKushite.textualCase true).2.1]
+
+/-! 2Sa.18.23 Gen.33.3 Mic.2.13 | ahimaaz israel | How many examples support the reading of precedence?
+Count the three passages in the parallel discussions once each. The two named sources and one alternative give the same total as the three individual contributions. -/
+theorem messenger_examples (n : Nat) :
+    n = OverMeansAheadThreeVerses.proofs 1 1 1 ↔
+    n = AhimaazOvertookTheKushite.proofs 1 1 1 ∧ n = OverMeansPrecedence.sources 2 1 := by
+  rw [(OverMeansAheadThreeVerses.textualCase 1 1 1).2 rfl rfl rfl,
+      (AhimaazOvertookTheKushite.consequence 1).2.1,
+      (OverMeansPrecedence.consequence 2).2 rfl]
+  simp
 
 end Bible.Agreements

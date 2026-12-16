@@ -7,3 +7,4 @@ import Bible.Letters
 import Bible.Waters
 import Bible.SeaJourneys
 import Bible.Comparisons
+import Bible.Conditions
