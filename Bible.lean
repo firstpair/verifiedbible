@@ -98,3 +98,6 @@ import Bible.EzekielWaters
 import Bible.Corinth
 import Bible.LetterWaters
 import Bible.RainAndWashing
+import Bible.BaptismQuestion
+import Bible.CoastReadings
+import Bible.CupAndPitcher
