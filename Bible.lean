@@ -122,3 +122,5 @@ import Bible.WisdomVoyage
 import Bible.ExodusAgreements
 import Bible.PatriarchWaters
 import Bible.ExodusWaters
+import Bible.DeuAgreements
+import Bible.DeuWaters
