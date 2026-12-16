@@ -163,3 +163,5 @@ import Bible.BirthrightAgreements
 import Bible.Birthright
 import Bible.CampAgreements
 import Bible.Camp
+import Bible.MeasureAgreements
+import Bible.Measures
