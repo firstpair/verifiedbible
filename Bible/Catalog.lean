@@ -132,6 +132,7 @@ def «abraham-douay» : Entry := ⟨.spelling, "abraham-douay"⟩
 def «abronah» : Entry := ⟨.place, "abronah"⟩
 def «absalom» : Talmud.Person := Talmud.Catalog.«absalom»
 def «absalom-douay» : Entry := ⟨.spelling, "absalom-douay"⟩
+def «abundance-well» : Entry := ⟨.place, "abundance-well"⟩
 def «acan» : Entry := ⟨.spelling, "acan"⟩
 def «accad» : Entry := ⟨.place, "accad"⟩
 def «accain» : Entry := ⟨.spelling, "accain"⟩

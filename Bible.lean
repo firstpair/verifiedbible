@@ -70,3 +70,6 @@ import Bible.FurnaceAgreements
 import Bible.DanielAgreements
 import Bible.DanielCourt
 import Bible.DanielVisions
+import Bible.WellAgreements
+import Bible.GenesisWells
+import Bible.WaterRoad
