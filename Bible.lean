@@ -73,3 +73,6 @@ import Bible.DanielVisions
 import Bible.WellAgreements
 import Bible.GenesisWells
 import Bible.WaterRoad
+import Bible.James
+import Bible.JamesSpeech
+import Bible.JamesAgreements
