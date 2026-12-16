@@ -105,3 +105,7 @@ import Bible.BasinAgreements
 import Bible.TempleSea
 import Bible.JeremiahWaters
 import Bible.JeremiahCoasts
+import Bible.JobAgreements
+import Bible.JobSpeeches
+import Bible.JobCreatures
+import Bible.JobHousehold
