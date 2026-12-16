@@ -1,3 +1,12 @@
+import VerifiedTalmud.AnsweringHereticsLikeRavIdit
+import VerifiedTalmud.KarmelAFullKernel
+import VerifiedTalmud.SeedOrderAndChild
+import VerifiedTalmud.JudahsGuaranteeForBenjamin
+import VerifiedTalmud.JobAfterMosesMustBeAnIsraelite
+import VerifiedTalmud.MosesPresenceRequests
+import VerifiedTalmud.ArkOfTheCommunityOrOfMoses
+import VerifiedTalmud.BloodCalledBull
+import VerifiedTalmud.SevenDaysAndOne
 import VerifiedTalmud.RabbiYoseisReasoningAndTwoThousandCubits
 import VerifiedTalmud.HeatReleasedPatient
 import VerifiedTalmud.ImpureAndDistantStillEatMatza
@@ -321,5 +330,92 @@ theorem sabbath_limits (stay travel : Nat) :
   obtain ⟨small, large, _⟩ := RabbiYoseisReasoningAndTwoThousandCubits.consequence.2
   rw [small, large]
   omega
+
+/-! Gen.43.9 Gen.44.32 | juda benjamin jacob | Which parts of Judah’s pledge establish the unconditional guarantee?
+The discussion pairs taking responsibility with promising return. The model distinguishes making the commitment from later fulfilling it. -/
+theorem pledge (takes promises : Bool) :
+    (takes = true ∧ promises = true) ↔
+      JudahsGuaranteeForBenjamin.unconditionalGuarantee takes promises = true :=
+  (JudahsGuaranteeForBenjamin.consequence takes promises).2.symm
+
+/-! Gen.43.9 | juda benjamin jacob | When do the two tests of guarantee agree?
+The general rule uses reliance. Judah’s wording uses a promise of return. Identify the two indicators explicitly for this comparison and leave the undertaking variable. -/
+theorem reliance (takes relies promises : Bool) (reading : relies = promises) :
+    JudahsGuaranteeForBenjamin.guarantorBound takes relies = true ↔
+      JudahsGuaranteeForBenjamin.unconditionalGuarantee takes promises = true := by
+  rw [(JudahsGuaranteeForBenjamin.textualCase takes relies).2,
+      (JudahsGuaranteeForBenjamin.consequence takes promises).2, reading]
+
+/-! Exo.33.16 | moses | How many request markers occur in the excerpt that quotes the verse twice?
+The count includes the introductory announcement. Only two requests are detailed in the excerpt. The count concerns the report in Berakhot. -/
+theorem requests (n : Nat) :
+    n = 1 + 2 ↔ n = MosesPresenceRequests.hits.length := by
+  have count := congrArg List.length MosesPresenceRequests.textualCase.2
+  simp only [List.length_map, List.length_cons, List.length_nil] at count
+  rw [count]
+
+/-! Exo.33.16 | moses | How does the later discussion apply the distinction requested by Moses?
+Compare the two representative periods of the Job discussion for a prophet. The exclusion of gentile prophecy after Moses belongs to that interpretation. -/
+theorem periods (period : Nat) (cases : period = 0 ∨ period = 1) :
+    period = 0 ↔ JobAfterMosesMustBeAnIsraelite.gentilePossible
+      (JobAfterMosesMustBeAnIsraelite.afterMoses period) true = true := by
+  obtain ⟨later, earlier⟩ := JobAfterMosesMustBeAnIsraelite.consequence.2
+  rcases cases with h | h
+  · simp only [h, earlier]
+  · simp [h, later]
+
+/-! Lev.16.3 Lev.16.6 | aaron | When does the textual argument assign the bull to Aaron personally?
+The possessive expression must both be present and count as additional under the cited interpretation. -/
+theorem personalOffering (written additional : Bool) :
+    (written = true ∧ additional = true) ↔
+    ArkOfTheCommunityOrOfMoses.ownBull written additional = true :=
+  (ArkOfTheCommunityOrOfMoses.consequence written additional).2.symm
+
+/-! Lev.16.3 Lev.16.14 | aaron | When do two readings of the word bull agree about the blood?
+The cited dispute is represented by two truth values. Agreement in the resulting classifications recovers agreement of the underlying readings. -/
+theorem offeringReading (first second : Bool) :
+    first = second ↔ BloodCalledBull.bullIncludes first = BloodCalledBull.bullIncludes second := by
+  constructor
+  · intro same
+    rw [same]
+  · intro same
+    exact Classical.byContradiction (fun diff => (BloodCalledBull.textualCase first second).2.mpr diff same)
+
+/-! Lev.16.3 Lev.8.33 Lev.9.1 | aaron moses | How does the count of preparation days compare with that of instructors?
+The discussion adds one service day to seven days of separation and counts two instructors per preparation day. These quantities come from the discussion’s analogy. -/
+theorem preparation (days service total teachers : Nat) (seven : days = 7) (one : service = 1) :
+    (total = 8 ∧ teachers = 14) ↔ (total = days + service ∧ teachers = 2 * days) := by
+  rw [(SevenDaysAndOne.textualCase days service).2 seven one,
+      (SevenDaysAndOne.consequence days).2 seven]
+
+/-! Exo.33.15 Exo.33.16 | moses | Can the proposed guide substitute for the presence requested by Moses?
+Rav Idit’s reading rejects the angel as a substitute. In the two-case model acceptance requires the guiding role and the absence of substitution. -/
+theorem guide (angel guides : Bool) :
+    (angel = false ∧ guides = true) ↔
+    AnsweringHereticsLikeRavIdit.accepted angel guides = true := by
+  obtain ⟨reject, allow⟩ := (AnsweringHereticsLikeRavIdit.consequence guides).2
+  cases angel
+  · rw [allow]
+    simp
+  · rw [reject]
+    simp
+
+/-! Num.22.32 Num.22.33 | balaam | How many parts of the wordplay precede the turn?
+The commentary reads three actions into a word. Counting fear and sight before turning is distinct from counting the three incidents in the narrative. -/
+theorem turning (prior : Nat) :
+    prior = 2 ↔ prior + 1 = KarmelAFullKernel.yaratParts := by
+  obtain ⟨total, recover⟩ := (KarmelAFullKernel.textualCase prior).2
+  exact ⟨fun two => by rw [total, two], recover⟩
+
+/-! Gen.30.16 Gen.30.17 | leah jacob | What follows within the ancient commentary’s two-case interpretation of Leah’s story?
+This compares the two labels in the historical model of the reported birth. The correspondence is an assumption of the commentary and has no evidential force as biology. -/
+theorem reportedBirth (caseLabel : Bool) :
+    caseLabel = true ↔ SeedOrderAndChild.male caseLabel = true := by
+  constructor
+  · intro h
+    rw [h]
+  · intro h
+    exact Classical.byContradiction (fun no =>
+      (SeedOrderAndChild.consequence caseLabel true).2.mpr no h)
 
 end Bible.Agreements
