@@ -331,14 +331,14 @@ theorem sabbath_limits (stay travel : Nat) :
   rw [small, large]
   omega
 
-/-! Gen.43.9 Gen.44.32 | juda benjamin jacob | Which parts of Judah’s pledge establish the unconditional guarantee?
+/-! Gen.43.9 Gen.44.32 | judah benjamin israel | Which parts of Judah’s pledge establish the unconditional guarantee?
 The discussion pairs taking responsibility with promising return. The model distinguishes making the commitment from later fulfilling it. -/
 theorem pledge (takes promises : Bool) :
     (takes = true ∧ promises = true) ↔
       JudahsGuaranteeForBenjamin.unconditionalGuarantee takes promises = true :=
   (JudahsGuaranteeForBenjamin.consequence takes promises).2.symm
 
-/-! Gen.43.9 | juda benjamin jacob | When do the two tests of guarantee agree?
+/-! Gen.43.9 | judah benjamin israel | When do the two tests of guarantee agree?
 The general rule uses reliance. Judah’s wording uses a promise of return. Identify the two indicators explicitly for this comparison and leave the undertaking variable. -/
 theorem reliance (takes relies promises : Bool) (reading : relies = promises) :
     JudahsGuaranteeForBenjamin.guarantorBound takes relies = true ↔
@@ -407,7 +407,7 @@ theorem turning (prior : Nat) :
   obtain ⟨total, recover⟩ := (KarmelAFullKernel.textualCase prior).2
   exact ⟨fun two => by rw [total, two], recover⟩
 
-/-! Gen.30.16 Gen.30.17 | leah jacob | What follows within the ancient commentary’s two-case interpretation of Leah’s story?
+/-! Gen.30.16 Gen.30.17 | leah israel | What follows within the ancient commentary’s two-case interpretation of Leah’s story?
 This compares the two labels in the historical model of the reported birth. The correspondence is an assumption of the commentary and has no evidential force as biology. -/
 theorem reportedBirth (caseLabel : Bool) :
     caseLabel = true ↔ SeedOrderAndChild.male caseLabel = true := by

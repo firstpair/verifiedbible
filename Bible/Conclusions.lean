@@ -26,7 +26,7 @@ theorem decree {α : Type} (ordered done : α → Prop) (comply : ∀ x, ordered
   rintro ⟨x, h, missed⟩
   exact missed (comply x h)
 
-/-! Jdt.10.12 Jdt.10.13 | judith holofernes | What conclusion does Judith present to the guards?
+/-! Jdt.10.12 Jdt.10.13 | judith-douay holofernes | What conclusion does Judith present to the guards?
 Follow her stated reasoning from the reported danger to departure and the proposed audience. A reported plan carries no guarantee of its truth or success. -/
 theorem speech (danger flee audience : Prop) (report : danger)
     (motive : danger → flee) (plan : flee → audience) : flee ∧ audience :=

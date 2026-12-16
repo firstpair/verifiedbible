@@ -6,7 +6,7 @@ theorem mandrakes (earlier transfer visit : Prop) (complaint : earlier)
     (bargain : transfer → visit) (given : transfer) : earlier ∧ visit :=
   ⟨complaint, bargain given⟩
 
-/-! Gen.31.42 Psa.93.17 Psa.118.92 | jacob | Does the possibility of ruin without help amount to certain ruin?
+/-! Gen.31.42 Psa.93.17 Psa.118.92 | israel | Does the possibility of ruin without help amount to certain ruin?
 Jacob says perhaps and the psalms speak of near or possible loss. Two possible outcomes without help suffice to refute the leap to necessity. -/
 theorem possibleLoss {World : Type} (help loss : World → Prop)
     (risk : ∃ w, ¬ help w ∧ loss w) (alternative : ∃ w, ¬ help w ∧ ¬ loss w) :
@@ -14,13 +14,13 @@ theorem possibleLoss {World : Type} (help loss : World → Prop)
   obtain ⟨x, absent, safe⟩ := alternative
   exact ⟨risk, fun certain => safe (certain x absent)⟩
 
-/-! Gen.43.3 Gen.43.4 Gen.43.5 | juda joseph benjamin jacob | Why does Judah decline the journey without Benjamin?
+/-! Gen.43.3 Gen.43.4 Gen.43.5 | judah joseph benjamin israel | Why does Judah decline the journey without Benjamin?
 Joseph’s condition denies an audience. The decision to stay also needs Judah’s judgment that a journey without an audience is pointless. -/
 theorem journey (sent audience go : Prop) (condition : ¬ sent → ¬ audience)
     (purpose : go → audience) (refusal : ¬ sent) : ¬ go :=
   fun trip => condition refusal (purpose trip)
 
-/-! Gen.43.9 Gen.44.32 | juda benjamin jacob | Which failure activates Judah’s personal liability?
+/-! Gen.43.9 Gen.44.32 | judah benjamin israel | Which failure activates Judah’s personal liability?
 Judah repeats his own undertaking. Keeping the two parts of the return together shows why completing only the journey would not discharge it. -/
 theorem liability (back restored liable : Prop)
     (pledge : ¬ (back ∧ restored) → liable) (incomplete : ¬ back ∨ ¬ restored) : liable :=
@@ -84,7 +84,7 @@ theorem house (past future : Prop) (already : past) (promise : future) :
     (past ∧ future) ∧ ¬ (past → ¬ future) :=
   ⟨⟨already, promise⟩, fun denial => denial already promise⟩
 
-/-! Tob.7.10 | tobias sara | Which actions does Tobias postpone pending the promise?
+/-! Tob.7.10 | tobias-younger sara-raguel raguel-tob | Which actions does Tobias postpone pending the promise?
 Both eating and drinking are deferred until the petition is granted and the promise made. Either action therefore presupposes the promise. -/
 theorem meal (eats drinks grant promise : Prop)
     (vow : ¬ (grant ∧ promise) → ¬ eats ∧ ¬ drinks)
@@ -161,7 +161,7 @@ theorem forecast (response escalation inability : Prop)
   Classical.byContradiction (fun h =>
     counter.elim (fun a => a (report h).1) (fun b => b (report h).2))
 
-/-! 1Ma.7.35 2Ma.14.33 | judas-douay | Do the parallel oaths have identical conditions?
+/-! 1Ma.7.35 2Ma.14.33 | machabeus | Do the parallel oaths have identical conditions?
 One account mentions a peaceful return as well as the unmet demand. A missing return separates the triggers even if the demand is unmet in both accounts. -/
 theorem oaths (demand returnInPeace : Prop) (unmet : ¬ demand) (absent : ¬ returnInPeace) :
     ¬ (¬ demand ∧ returnInPeace) ∧ ¬ demand :=

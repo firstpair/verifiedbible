@@ -79,13 +79,13 @@ Preserve the distinct reports without inferring which individuals account for th
 theorem singers (ezra nehemiah : Nat) (a : ezra = 200) (b : nehemiah = 245) :
     nehemiah - ezra = 45 ∧ ezra < nehemiah := by omega
 
-/-! Tob.6.2 Tob.6.3 Tob.6.4 | tobias raphael | Can the initial fear and the successful landing both be true?
+/-! Tob.6.2 Tob.6.3 Tob.6.4 | tobias-younger raphael | Can the initial fear and the successful landing both be true?
 Distinguish the approach of the fish from its capture. Fear would rule out success only with an extra premise that fear prevents action. -/
 theorem tobias (fear action landed : Prop) (afraid : fear) (acted : action)
     (report : action → landed) : fear ∧ landed ∧ ¬(fear → ¬action) :=
   ⟨afraid,report acted,fun blocks => blocks afraid acted⟩
 
-/-! Jdt.8.10 Jdt.8.13 | judith-douay bethulia | Does the council’s five-day deadline exclude help later?
+/-! Jdt.8.10 Jdt.8.13 | judith-douay ozias-bethulia bethulia | Does the council’s five-day deadline exclude help later?
 A later day can lie outside the council’s interval. This formalizes the gap Judith identifies between a deadline and the possibility of relief. -/
 theorem deadline (today : Nat) :
     ∃ relief : Nat, today < relief ∧ ¬(relief ≤ today + 5) :=

@@ -18,7 +18,9 @@ The default Lake target covers the arguments. The quotation module is a separate
 
 ## Arguments
 
-The twelve argument modules in Bible cover 302 arguments from all 73 books, including 42 shared models in Agreements. Voyages, Waters and SeaJourneys cover crossings, wells, ships, rivers and other maritime passages. Comparisons covers the 29 verses containing “how much more” or “how much less” in the reader’s Douay–Rheims text. Conditions and the related modules cover the 57 verses where “if” occurs before “then”. Unless covers all 58 verses that contain “unless”. It distinguishes necessary conditions, oath formulas, rhetorical questions and counterfactuals. Some of these are sequences or questions. The notes distinguish them from conditional rules. Parallel passages can share a model. The source notes state each question, its Douay–Rheims passages and assumptions. For example, the comparison of Jordan heights takes its numbers from the commentary. Joshua 3:16 itself describes a heap. Each shared model imports the corresponding Talmud proofs and proves a biconditional under its stated assumptions.
+The thirteen argument modules in Bible cover 308 arguments from all 73 books, including 42 shared models in Agreements. Voyages, Waters and SeaJourneys cover crossings, wells, ships, rivers and other maritime passages. Comparisons covers the 29 verses containing “how much more” or “how much less” in the reader’s Douay–Rheims text. Conditions and the related modules cover the 57 verses where “if” occurs before “then”. Unless covers all 58 verses that contain “unless”. It distinguishes necessary conditions, oath formulas, rhetorical questions and counterfactuals. Some of these are sequences or questions. The notes distinguish them from conditional rules. Parallel passages can share a model. The source notes state each question, its Douay–Rheims passages and assumptions. For example, the comparison of Jordan heights takes its numbers from the commentary. Joshua 3:16 itself describes a heap. Each shared model imports the corresponding Talmud proofs and proves a biconditional under its stated assumptions.
+
+Households uses catalog identities to distinguish the two men named Tobias, their family ties, and three figures called Jesus in Ecclesiasticus. The patriarch Jacob uses the STEP key `israel`, shared with `Talmud.Catalog.jacob`. The key `jacob` belongs to the father of Joseph in Matthew 1. The widow of Bethulia uses `judith-douay`, while `judith` refers to Esau’s wife.
 
 The website reads `statements.json`. Editorial name associations are separate from constants that occur in the theorem type. Many further arguments and connections remain to be formalized.
 
@@ -32,7 +34,7 @@ Each biconditional accepts an arbitrary word list on the Bible side exactly when
 
 ## Name keys
 
-`directory.json` gives the stable keys and groups for all 7,067 directory entries. The keys are adapted from [STEPBible.org](https://www.stepbible.org/) TIPNR by Tyndale House Cambridge ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and supplemented with Douay spellings. A spelling may refer to several people or places.
+`directory.json` gives the stable keys and groups for all 7,106 directory entries. The keys are adapted from [STEPBible.org](https://www.stepbible.org/) TIPNR by Tyndale House Cambridge ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and supplemented with Douay spellings. A spelling may refer to several people or places.
 
 `identities.json` records 120 editorial links to Talmud.name. For these figures, Bible.Catalog uses the exact imported person constant. Unlinked people have a separate slug prefix. Places, groups, spellings and other entries have their own type. In particular, the prophet Micah has key `micah-h4318k`, distinct from `micah` in Judges.
 
