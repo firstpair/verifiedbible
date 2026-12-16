@@ -232,3 +232,5 @@ import Bible.PledgeAgreements
 import Bible.LostAndFound
 import Bible.FirstFruitsAgreements
 import Bible.HarvestAndRain
+import Bible.SongOfMosesAgreements
+import Bible.LastAssembly
