@@ -86,3 +86,6 @@ import Bible.RomanLetters
 import Bible.CoastalLetters
 import Bible.Nephthar
 import Bible.ActsWater
+import Bible.PsalmAgreements
+import Bible.PsalmPrayer
+import Bible.PsalmSeas
