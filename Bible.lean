@@ -157,3 +157,5 @@ import Bible.NeighbourAgreements
 import Bible.NeighbourDuties
 import Bible.RestitutionAgreements
 import Bible.Restitution
+import Bible.PeaceAgreements
+import Bible.PeaceOfferings
