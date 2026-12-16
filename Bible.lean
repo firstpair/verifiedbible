@@ -228,3 +228,5 @@ import Bible.ReleaseAgreements
 import Bible.OpenHand
 import Bible.WitnessAgreements
 import Bible.NeighborsAndElders
+import Bible.PledgeAgreements
+import Bible.LostAndFound
