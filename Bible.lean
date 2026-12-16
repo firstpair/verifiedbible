@@ -196,3 +196,5 @@ import Bible.AmosAgreements
 import Bible.Amos
 import Bible.LamentAgreements
 import Bible.Lamentations
+import Bible.SongAgreements
+import Bible.SongReadings
