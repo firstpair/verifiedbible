@@ -194,3 +194,5 @@ import Bible.ReturnAgreements
 import Bible.Resettlement
 import Bible.AmosAgreements
 import Bible.Amos
+import Bible.LamentAgreements
+import Bible.Lamentations
