@@ -76,3 +76,5 @@ import Bible.WaterRoad
 import Bible.James
 import Bible.JamesSpeech
 import Bible.JamesAgreements
+import Bible.Patmos
+import Bible.Apocalypse
