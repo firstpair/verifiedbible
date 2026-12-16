@@ -198,3 +198,5 @@ import Bible.LamentAgreements
 import Bible.Lamentations
 import Bible.SongAgreements
 import Bible.SongReadings
+import Bible.HoseaAgreements
+import Bible.HoseaReadings
