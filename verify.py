@@ -30,7 +30,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
+        if source.stem in {'JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -102,8 +102,19 @@ def check(source):
     audit=''.join('#print axioms '+entry['theorem']+'\n' for entry in entries)
     dependencies=dependency_check(entries)
     code=('import Lean\n' if dependencies else '') + source.read_text()
+    if source.stem == "JubileeCycle":
+        code += """
+#eval IO.println ("harvests:" ++ String.intercalate "," ((List.range 50).map
+  (fun n => toString (Bible.JubileeCycle.remaining n))))
+"""
     result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies+truth_tables(entries),stdout=subprocess.PIPE)
     attach_tables(entries,result.stdout)
+    if source.stem == "JubileeCycle":
+        [values] = re.findall(r'^harvests:([0-9,]+)$',result.stdout,re.M)
+        remaining = [int(n) for n in values.split(',')]
+        assert remaining == [sum(y % 7 != 0 for y in range(n+1,50)) for n in range(50)]
+        [step] = [e for e in entries if e["theorem"] == "Bible.JubileeCycle.step"]
+        step["remainingHarvests"] = remaining
     if 'warning:' in result.stdout: print(result.stdout,file=sys.stderr)
     for entry in entries:
         match=re.search("'"+re.escape(entry['theorem'])+r"' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])",result.stdout)

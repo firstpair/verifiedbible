@@ -149,3 +149,5 @@ import Bible.Offerings
 import Bible.OfferingDays
 import Bible.ErrorAgreements
 import Bible.Unwitting
+import Bible.JubileeAgreements
+import Bible.JubileeCycle
