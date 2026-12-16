@@ -4226,6 +4226,7 @@ def «lydians» : Entry := ⟨.spelling, "lydians"⟩
 def «lysanias» : Talmud.Person := ⟨"bible/lysanias"⟩
 def «lysias» : Talmud.Person := ⟨"bible/lysias"⟩
 def «lysias-douay» : Entry := ⟨.spelling, "lysias-douay"⟩
+def «lysias-regent» : Talmud.Person := ⟨"bible/lysias-regent"⟩
 def «lysimachus» : Entry := ⟨.spelling, "lysimachus"⟩
 def «lyslas» : Entry := ⟨.spelling, "lyslas"⟩
 def «lystra» : Entry := ⟨.place, "lystra"⟩
