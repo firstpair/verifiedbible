@@ -747,7 +747,6 @@ def «asenaphar» : Entry := ⟨.spelling, "asenaphar"⟩
 def «asenath» : Talmud.Person := ⟨"bible/asenath"⟩
 def «aseneth» : Entry := ⟨.spelling, "aseneth"⟩
 def «asergadda» : Entry := ⟨.spelling, "asergadda"⟩
-def «ash» : Entry := ⟨.spelling, "ash"⟩
 def «ashan» : Entry := ⟨.place, "ashan"⟩
 def «asharelah» : Talmud.Person := ⟨"bible/asharelah"⟩
 def «ashbel» : Talmud.Person := ⟨"bible/ashbel"⟩

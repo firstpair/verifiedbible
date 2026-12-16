@@ -32,7 +32,7 @@ Each biconditional accepts an arbitrary word list on the Bible side exactly when
 
 ## Name keys
 
-`directory.json` gives the stable keys and groups for all 7,068 directory entries. The keys are adapted from [STEPBible.org](https://www.stepbible.org/) TIPNR by Tyndale House Cambridge ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and supplemented with Douay spellings. A spelling may refer to several people or places.
+`directory.json` gives the stable keys and groups for all 7,067 directory entries. The keys are adapted from [STEPBible.org](https://www.stepbible.org/) TIPNR by Tyndale House Cambridge ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and supplemented with Douay spellings. A spelling may refer to several people or places.
 
 `identities.json` records 120 editorial links to Talmud.name. For these figures, Bible.Catalog uses the exact imported person constant. Unlinked people have a separate slug prefix. Places, groups, spellings and other entries have their own type. In particular, the prophet Micah has key `micah-h4318k`, distinct from `micah` in Judges.
 
