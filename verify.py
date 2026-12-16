@@ -29,7 +29,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements'}:
+        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -124,6 +124,14 @@ def verify():
             fields = ',\n'.join(f'  ("{k}", {douay(k,v)})' for k,c,v,term in part)
             start = f'def {name} : List (String × Nat) := [\n'
             assert source.split(start,1)[1].split(']',1)[0] == fields,lang
+    sirach = json.loads(Path('sirach.json').read_text())
+    assert set(sirach)=={'en','it','la','ru'}
+    source=Path('Bible/SirachWaters.lean').read_text()
+    for lang, rows in sirach.items():
+        assert all(keys[key]=='place' and term for key,_,term in rows)
+        fields=',\n'.join(f'  ("{key}", {v}, "{term}")' for key,v,term in rows)
+        start=f'def {lang} : List (String × Nat × String) := [\n'
+        assert source.split(start,1)[1].split('\n]',1)[0]==fields,lang
     # The city register preserves both the directory identity and the
     # printed form at each of the 12 portions and 12 gate inscriptions.
     tribes = json.loads(Path('tribes.json').read_text())

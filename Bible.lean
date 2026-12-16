@@ -116,3 +116,6 @@ import Bible.Leviticus
 import Bible.LevAgreements
 import Bible.JoshuaBorders
 import Bible.JoshuaAgreements
+import Bible.SirachAgreements
+import Bible.SirachWaters
+import Bible.WisdomVoyage
