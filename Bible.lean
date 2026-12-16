@@ -222,3 +222,5 @@ import Bible.HallelAgreements
 import Bible.FinalPsalmAgreements
 import Bible.HorebAgreements
 import Bible.BeforeJordan
+import Bible.RainAndTitheAgreements
+import Bible.RainAndHarvest
