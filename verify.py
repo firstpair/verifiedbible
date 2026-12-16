@@ -29,7 +29,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements'}:
+        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -102,15 +102,20 @@ def verify():
     source = Path('Bible/Markets.lean').read_text()
     assert source.split('def entries : List (String × String × List String) := [\n',1)[1].split('\n]',1)[0] == entries
     # The four orders presented to readers must be the lists checked in Lean.
-    recipients = json.loads(Path('recipients.json').read_text())
-    assert set(recipients) == {'en','it','la','ru'}
-    source = Path('Bible/RomanLetters.lean').read_text()
-    for lang, rows in recipients.items():
-        assert all(key in keys or (lang == 'ru' and i == 0 and not key)
-                   for i,(key,word) in enumerate(rows))
-        fields = ',\n'.join('  (' + ', '.join(json.dumps(x,ensure_ascii=False) for x in row) + ')' for row in rows)
-        start = f'def {lang} : List (String × String) := [\n'
-        assert source.split(start,1)[1].split('\n]',1)[0] == fields,lang
+    for file, module, languages in [
+        ('recipients','RomanLetters',{'en','it','la','ru'}),
+        ('isaiah','IsaiahIslands',{'en','it','la','ru','he'}),
+    ]:
+        recipients = json.loads(Path(file+'.json').read_text())
+        assert set(recipients) == languages
+        source = Path('Bible',module+'.lean').read_text()
+        for lang, rows in recipients.items():
+            unnamed = (lang == 'ru') if file == 'recipients' else lang in {'en','it','la'}
+            for i,(key,word) in enumerate(rows):
+                assert word and (key == '' if unnamed and i == 0 else key in keys)
+            fields = ',\n'.join('  (' + ', '.join(json.dumps(x,ensure_ascii=False) for x in row) + ')' for row in rows)
+            start = f'def {lang} : List (String × String) := [\n'
+            assert source.split(start,1)[1].split('\n]',1)[0] == fields,lang
     modules.remove(src)
     entries=[row for module in modules for row in check(module)]
     assert all(set(r['people'])<=keys.keys() for r in entries)

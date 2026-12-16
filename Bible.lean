@@ -89,3 +89,6 @@ import Bible.ActsWater
 import Bible.PsalmAgreements
 import Bible.PsalmPrayer
 import Bible.PsalmSeas
+import Bible.IsaiahAgreements
+import Bible.IsaiahPools
+import Bible.IsaiahIslands
