@@ -142,3 +142,5 @@ import Bible.VowAgreements
 import Bible.Advent
 import Bible.AdventAgreements
 import Bible.ExodusJudgments
+import Bible.HolinessAgreements
+import Bible.Neighbour
