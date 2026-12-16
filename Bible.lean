@@ -144,3 +144,6 @@ import Bible.AdventAgreements
 import Bible.ExodusJudgments
 import Bible.HolinessAgreements
 import Bible.Neighbour
+import Bible.SacredFood
+import Bible.Offerings
+import Bible.OfferingDays
