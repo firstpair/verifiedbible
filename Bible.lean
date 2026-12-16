@@ -161,3 +161,5 @@ import Bible.PeaceAgreements
 import Bible.PeaceOfferings
 import Bible.BirthrightAgreements
 import Bible.Birthright
+import Bible.CampAgreements
+import Bible.Camp
