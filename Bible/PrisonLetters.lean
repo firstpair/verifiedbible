@@ -106,4 +106,10 @@ The instruction concerns what to do should Mark come. It can be issued without a
 theorem mark (arrives receive : Prop) (h : arrives) :
     (arrives → receive) ↔ receive := by exact ⟨fun f => f h,fun r _ => r⟩
 
+/-! Php.1.20 Php.1.21 Php.1.22 Php.1.23 Php.1.24 | paul | Can uncertainty about life or death coexist with a settled hope?
+Paul can weigh two outcomes differently while expecting Christ to be magnified in either. On the stated division into life and death, the common conclusion follows without a prediction about which outcome occurs. -/
+theorem hope (life death magnified : Prop) (alternatives : life ∨ death)
+    (living : life → magnified) (dying : death → magnified) : magnified := by
+  exact alternatives.elim living dying
+
 end Bible.PrisonLetters
