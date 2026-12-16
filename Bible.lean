@@ -129,3 +129,4 @@ import Bible.KingdomAgreements
 import Bible.WaterReadings
 import Bible.Fields
 import Bible.WellsOfWisdom
+import Bible.PropheticWaters

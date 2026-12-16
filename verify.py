@@ -124,6 +124,14 @@ def verify():
             fields = ',\n'.join(f'  ("{k}", {douay(k,v)})' for k,c,v,term in part)
             start = f'def {name} : List (String × Nat) := [\n'
             assert source.split(start,1)[1].split(']',1)[0] == fields,lang
+    parallels=json.loads(Path('amos.json').read_text())
+    assert set(parallels)=={'en','it','la','ru','he'}
+    prophet=Path('Bible/PropheticWaters.lean').read_text()
+    for lang,(a,b,n) in parallels.items():
+        for label,words in [('First',a),('Last',b)]:
+            assert f'def {lang}{label} : List String := '+json.dumps(words,ensure_ascii=False,separators=(',',':')) in prophet.splitlines()
+        assert f'matched {lang}First {lang}Last {n}' in prophet
+        assert 0<n<min(len(a),len(b)) and a[-n:]==b[-n:] and a[-n-1]!=b[-n-1]
     sirach = json.loads(Path('sirach.json').read_text())
     assert set(sirach)=={'en','it','la','ru'}
     source=Path('Bible/SirachWaters.lean').read_text()
