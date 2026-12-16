@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.RavenObjection
 import VerifiedTalmud.ArkFeedingShifts
 import VerifiedTalmud.ArkAdmissionAndClassification
@@ -23,8 +24,9 @@ def floodDate (origin month day : Nat) : Prop :=
 /-! Gen.7.11 | noah | Which day of the Flood is common to both calendars?
 The second month is relative to a chosen year start. Restrict origins to the two reported readings, with Nisan numbered one. -/
 theorem calendars (o m d : Nat) :
-    floodDate o m d ↔ Flood.dated Catalog.«rabbi-yehoshua-b-hananyah» Catalog.noah o m d ∨
-                       Flood.dated Person.eliezer Catalog.noah o m d := by
+    floodDate o m d ↔ Flood.dated Talmud.Catalog.«rabbi-yehoshua-b-hananyah» Bible.Catalog.noah o m d ∨
+                       Flood.dated Person.eliezer Bible.Catalog.noah o m d := by
+  unfold Bible.Catalog.noah
   rw [Flood.spring_reading, Flood.autumn_reading]
   unfold floodDate
   omega
@@ -36,11 +38,11 @@ def generation (birth age elapsed : Nat) :=
 Noah is six hundred at the Flood. Shem is a hundred two years later. Birth positions count whole years in Noah’s life, without assuming the order of the sons. -/
 theorem age_at_flood (birth age elapsed : Nat) :
     generation birth age elapsed ↔
-    Flood.ages Catalog.noah Catalog.shem Catalog.arpachshad birth elapsed age ∧
+    Flood.ages Bible.Catalog.noah Bible.Catalog.shem Bible.Catalog.arpachshad birth elapsed age ∧
     birth = 502 ∧ 600 - birth = 98 := by
   constructor
   · intro h
-    have shared : Flood.ages Catalog.noah Catalog.shem Catalog.arpachshad birth elapsed age :=
+    have shared : Flood.ages Bible.Catalog.noah Bible.Catalog.shem Bible.Catalog.arpachshad birth elapsed age :=
       ⟨rfl, rfl, rfl, h.2.1, h.1, h.2.2⟩
     exact ⟨shared, Flood.birth_position _ _ _ shared⟩
   · rintro ⟨⟨_, _, _, e, a, balance⟩, _⟩
@@ -50,8 +52,8 @@ theorem age_at_flood (birth age elapsed : Nat) :
 Model one group of seven, leaving open how the pairs are counted. Start with enough eligible animals. -/
 theorem spare_animals (n excluded extra : Nat) (enough : excluded + 7 ≤ n) :
     excluded + extra + 7 ≤ n ↔
-    ArkAnimalEligibility.test Catalog.«rabbi-shmuel-b-nahmani» n (excluded + extra) := by
-  have ok : ArkAnimalEligibility.test Catalog.«rabbi-shmuel-b-nahmani» n excluded :=
+    ArkAnimalEligibility.test Talmud.Catalog.«rabbi-shmuel-b-nahmani» n (excluded + extra) := by
+  have ok : ArkAnimalEligibility.test Talmud.Catalog.«rabbi-shmuel-b-nahmani» n excluded :=
     ⟨rfl, by omega, by omega⟩
   rw [ArkAnimalEligibility.criterion n excluded extra ok]
   omega
@@ -96,14 +98,15 @@ theorem third_call (aboutNineveh : Bool) :
 Compare losing the same number from each group. The raven in Sanhedrin uses the need for two survivors. Two survivors alone do not guarantee reproduction. -/
 theorem raven (loss : Nat) :
     2 - loss < 2 ∧ 2 ≤ 7 - loss ↔
-    RavenObjection.short Catalog.noah 2 loss ∧ ¬RavenObjection.short Catalog.noah 7 loss := by
+    RavenObjection.short Bible.Catalog.noah 2 loss ∧ ¬RavenObjection.short Bible.Catalog.noah 7 loss := by
+  unfold Bible.Catalog.noah
   rw [RavenObjection.range]
   omega
 
 /-! Gen.6.21 Gen.7.13 | noah shem | Can one feeding shift cover all the animals?
 Genesis requires food for the whole ark. In Shem’s account in Sanhedrin, suppose both day feeders and night feeders need care at their own times. -/
 theorem two_shifts (day night fedByDay fedByNight : Prop) (d : day) (n : night) :
-    fedByDay ∧ fedByNight ↔ ArkFeedingShifts.matched Catalog.shem day night fedByDay fedByNight :=
+    fedByDay ∧ fedByNight ↔ ArkFeedingShifts.matched Bible.Catalog.shem day night fedByDay fedByNight :=
   (ArkFeedingShifts.continuousWorkload _ _ _ _ d n).symm
 
 /-! Gen.7.2 Gen.7.8 Gen.7.9 | noah | Can the ark test distinguish the two classifications?
@@ -118,7 +121,7 @@ theorem classification (a b first second : Bool)
 Count one represented family with no surviving entrants. Rabbi Yoḥanan’s distinction in Sanhedrin permits continuity through descendants. -/
 theorem family (entered born : Nat) :
     1 ≤ entered ∧ 1 ≤ born ↔
-    ArkFamilyContinuity.test Catalog.«rabbi-yochanan-b-napacha» entered 0 born := by
+    ArkFamilyContinuity.test Talmud.Catalog.«rabbi-yochanan-b-napacha» entered 0 born := by
   rw [ArkFamilyContinuity.boundary]
   omega
 
@@ -131,7 +134,7 @@ theorem signal (x : HunaAndNoahsTimeSignals.Light) :
 /-! Jos.3.16 | joshua jordan | How far apart are two readings of the Jordan’s height?
 Joshua describes a heap without a number. Sotah reports twelve mil and more than three hundred mil. Use whole mil and compare the readings without combining them into one height. -/
 theorem height_gap (y : Nat) :
-    289 ≤ y - 12 ↔ JordanHeightBounds.test Catalog.«rabbi-elazar-b-shimon» y := by
+    289 ≤ y - 12 ↔ JordanHeightBounds.test Talmud.Catalog.«rabbi-elazar-b-shimon» y := by
   constructor
   · intro h
     exact Or.inr ⟨rfl, by omega⟩

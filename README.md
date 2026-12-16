@@ -29,3 +29,11 @@ The website reads `statements.json`. Editorial name associations are separate fr
 The generator parses explicit book, chapter and verse references in Talmud word lists. It splits the Hebrew verse at spaces and maqaf, retains Hebrew letters, and takes the longest exact run of at least three words immediately after the reference. It leaves paraphrases, shorter matches and implicit citations unclassified. To regenerate, pass `--generate path/to/he.json` to the quotation script. The JSON maps three-letter book codes to chapter arrays of verse strings. The committed sources suffice to check the existing proofs.
 
 Each biconditional accepts an arbitrary word list on the Bible side exactly when the Talmud excerpt matches it and the linked results hold. The forward direction supplies the actual imported proofs. The reverse direction projects the matching text. This establishes agreement on the quoted words. It does **not** derive the commentary from scripture or establish equivalence of interpretations. The shared arguments have their own proofs for that purpose.
+
+## Name keys
+
+`directory.json` gives the stable keys and groups for all 7,068 directory entries. The keys are adapted from [STEPBible.org](https://www.stepbible.org/) TIPNR by Tyndale House Cambridge ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and supplemented with Douay spellings. A spelling may refer to several people or places.
+
+`identities.json` records 120 editorial links to Talmud.name. For these figures, Bible.Catalog uses the exact imported person constant. Unlinked people have a separate slug prefix. Places, groups, spellings and other entries have their own type. In particular, the prophet Micah has key `micah-h4318k`, distinct from `micah` in Judges.
+
+Run `python3 catalog.py` to rebuild the Lean constants from the public directory or pass the path to the reader's names.json to update the directory first. The verifier rebuilds the catalog from source, checks all statement name keys and checks that the identity map is one-to-one.

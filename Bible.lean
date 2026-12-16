@@ -1,3 +1,4 @@
+import Bible.Catalog
 import Bible.Agreements
 import Bible.Voyages
 import Bible.LawAndHistory

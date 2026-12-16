@@ -1,5 +1,6 @@
 """Validate each registered declaration and its dependencies before exporting."""
 import argparse
+import catalog
 import json
 import os
 from pathlib import Path
@@ -60,7 +61,16 @@ def verify():
     targets = {name for module in modules for name in
         re.findall(r'^import (VerifiedTalmud\.\w+)$',module.read_text(),re.M)}
     compile_sources(dependency,ROOT/'.lake/audit',sorted(targets))
+    keys,shared=catalog.directory()
+    src=Path('Bible/Catalog.lean')
+    assert src.read_text()==catalog.render(keys,shared)
+    obj=ROOT/'.lake/audit/Bible/Catalog.olean'
+    obj.parent.mkdir(exist_ok=True)
+    run(['lean','-j2','-o',str(obj),str(src)])
+    modules.remove(src)
     entries=[row for module in modules for row in check(module)]
+    assert all(set(r['people'])<=keys.keys() for r in entries)
+    print(len(keys),'catalog keys checked,',len(shared),'shared with Talmud')
     assert len(set(e['theorem'] for e in entries))==len(entries)
     return entries
 
