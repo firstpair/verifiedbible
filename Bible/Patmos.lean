@@ -50,13 +50,13 @@ theorem winds (marked earth sea trees : Prop)
   exact ⟨fun h => waiting (order (.inl h)), fun h => waiting (order (.inr (.inl h))),
     fun h => waiting (order (.inr (.inr h)))⟩
 
-def tribes := [Catalog.«judah», Catalog.«reuben», Catalog.«gad»,
-  Catalog.«asher», Catalog.«naphtali», Catalog.«manasseh»,
-  Catalog.«simeon», Catalog.«levi», Catalog.«issachar»,
-  Catalog.«zebulun», Catalog.«joseph», Catalog.«benjamin»]
+def tribes := [Catalog.«tribe-judah», Catalog.«tribe-reuben», Catalog.«tribe-gad»,
+  Catalog.«tribe-asher», Catalog.«tribe-naphtali», Catalog.«tribe-manasseh»,
+  Catalog.«tribe-simeon», Catalog.«tribe-levi», Catalog.«tribe-issachar»,
+  Catalog.«tribe-zebulun», Catalog.«tribe-joseph», Catalog.«tribe-benjamin»]
 
-/-! Rev.7.3 Rev.7.4 Rev.7.5 Rev.7.6 Rev.7.7 Rev.7.8 | judah reuben gad asher naphtali manasseh simeon levi issachar zebulun joseph benjamin | Do the four groups of three give the announced total?
-The tribal labels use the directory keys of their namesakes. Each occurs once. Given equal shares the announced total determines twelve thousand per group. -/
+/-! Rev.7.3 Rev.7.4 Rev.7.5 Rev.7.6 Rev.7.7 Rev.7.8 | tribe-judah tribe-reuben tribe-gad tribe-asher tribe-naphtali tribe-manasseh tribe-simeon tribe-levi tribe-issachar tribe-zebulun tribe-joseph tribe-benjamin | Do the four groups of three give the announced total?
+The labels use the tribal directory keys. Each occurs once. Given equal shares the announced total determines twelve thousand per group. -/
 theorem sealed (each : Nat) : tribes.Nodup ∧ (tribes.length * each = 144000 ↔ each = 12000) := by
   constructor
   · decide

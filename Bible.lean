@@ -92,3 +92,6 @@ import Bible.PsalmSeas
 import Bible.IsaiahAgreements
 import Bible.IsaiahPools
 import Bible.IsaiahIslands
+import Bible.EzekielAgreements
+import Bible.EzekielCity
+import Bible.EzekielWaters

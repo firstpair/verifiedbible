@@ -29,7 +29,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements'}:
+        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -101,7 +101,19 @@ def verify():
     entries = ',\n'.join('  (' + ', '.join(json.dumps(x) for x in row) + ')' for row in market)
     source = Path('Bible/Markets.lean').read_text()
     assert source.split('def entries : List (String × String × List String) := [\n',1)[1].split('\n]',1)[0] == entries
-    # The four orders presented to readers must be the lists checked in Lean.
+    # The city register preserves both the directory identity and the
+    # printed form at each of the 12 portions and 12 gate inscriptions.
+    tribes = json.loads(Path('tribes.json').read_text())
+    source = Path('Bible/EzekielCity.lean').read_text()
+    assert set(tribes) == {'en','it','la','ru','he'}
+    positions = [*range(1,8), *range(23,28), *[31+i//3 for i in range(12)]]
+    for lang, rows in tribes.items():
+        assert [v for _,v,_ in rows] == positions
+        assert all(keys[key]=='people' and word for key,_,word in rows)
+        fields = ',\n'.join('  (' + ', '.join(json.dumps(x,ensure_ascii=False) for x in row) + ')' for row in rows)
+        start = f'def {lang} : List (String × Nat × String) := [\n'
+        assert source.split(start,1)[1].split('\n]',1)[0] == fields, lang
+    # The lists presented to readers must be the lists checked in Lean.
     for file, module, languages in [
         ('recipients','RomanLetters',{'en','it','la','ru'}),
         ('isaiah','IsaiahIslands',{'en','it','la','ru','he'}),

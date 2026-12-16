@@ -137,4 +137,5 @@ theorem suppliers {Port : Type} (origin : Bool → Port) (lebanon egypt : Port)
 Place the four observations a thousand cubits apart. Assume one threshold for the first impassable point, with passable water at the third measurement. -/
 theorem depth (threshold : Nat) (ford : 3 * 1000 < threshold)
     (swim : threshold ≤ 4 * 1000) : 1 ≤ threshold - 3000 ∧ threshold - 3000 ≤ 1000 := by omega
+
 end Bible.Waters
