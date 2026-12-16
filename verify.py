@@ -28,7 +28,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem=='Agreements':
+        if source.stem in {'Agreements','Parallels'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -38,10 +38,31 @@ def register(source):
     assert len(entries)==len(re.findall(r'^theorem ',text,re.M))>0,source
     return entries
 
+def dependency_check(entries):
+    # Check the proof term itself. Mentioning a theorem in a comment or
+    # importing its module does not constitute a verified connection.
+    lines = []
+    for entry in entries:
+        for link in entry['links']:
+            lines.append(f"  requireUse ``{entry['theorem']} ``{link}")
+    if not lines:
+        return ''
+    return """
+open Lean in
+run_cmd do
+  let env ← getEnv
+  let requireUse (decl dependency : Name) : Elab.Command.CommandElabM Unit := do
+    let some (.thmInfo proof) := env.find? decl | throwError "Unknown theorem {decl}"
+    unless proof.value.getUsedConstants.contains dependency do
+      throwError "Missing proof dependency {decl} on {dependency}"
+""" + '\n'.join(lines) + '\n'
+
 def check(source):
     entries=register(source)
     audit=''.join('#print axioms '+entry['theorem']+'\n' for entry in entries)
-    result=run(['lean','--stdin'],input=source.read_text()+'\n'+audit,stdout=subprocess.PIPE)
+    dependencies=dependency_check(entries)
+    code=('import Lean\n' if dependencies else '') + source.read_text()
+    result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies,stdout=subprocess.PIPE)
     if 'warning:' in result.stdout: print(result.stdout,file=sys.stderr)
     for entry in entries:
         match=re.search("'"+re.escape(entry['theorem'])+r"' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])",result.stdout)

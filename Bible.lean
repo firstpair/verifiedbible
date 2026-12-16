@@ -12,3 +12,4 @@ import Bible.Romans
 import Bible.Conclusions
 import Bible.Unless
 import Bible.Households
+import Bible.Parallels
