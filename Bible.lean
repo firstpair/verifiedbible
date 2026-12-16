@@ -82,3 +82,6 @@ import Bible.JacobsWell
 import Bible.JerusalemPools
 import Bible.BreadAndBasin
 import Bible.JohnAgreements
+import Bible.RomanLetters
+import Bible.CoastalLetters
+import Bible.Nephthar

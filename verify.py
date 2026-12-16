@@ -93,6 +93,16 @@ def verify():
     entries = ',\n'.join('  (' + ', '.join(json.dumps(x) for x in row) + ')' for row in market)
     source = Path('Bible/Markets.lean').read_text()
     assert source.split('def entries : List (String × String × List String) := [\n',1)[1].split('\n]',1)[0] == entries
+    # The four orders presented to readers must be the lists checked in Lean.
+    recipients = json.loads(Path('recipients.json').read_text())
+    assert set(recipients) == {'en','it','la','ru'}
+    source = Path('Bible/RomanLetters.lean').read_text()
+    for lang, rows in recipients.items():
+        assert all(key in keys or (lang == 'ru' and i == 0 and not key)
+                   for i,(key,word) in enumerate(rows))
+        fields = ',\n'.join('  (' + ', '.join(json.dumps(x,ensure_ascii=False) for x in row) + ')' for row in rows)
+        start = f'def {lang} : List (String × String) := [\n'
+        assert source.split(start,1)[1].split('\n]',1)[0] == fields,lang
     modules.remove(src)
     entries=[row for module in modules for row in check(module)]
     assert all(set(r['people'])<=keys.keys() for r in entries)
