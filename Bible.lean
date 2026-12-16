@@ -226,3 +226,5 @@ import Bible.RainAndTitheAgreements
 import Bible.RainAndHarvest
 import Bible.ReleaseAgreements
 import Bible.OpenHand
+import Bible.WitnessAgreements
+import Bible.NeighborsAndElders
