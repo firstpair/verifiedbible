@@ -200,3 +200,6 @@ import Bible.SongAgreements
 import Bible.SongReadings
 import Bible.HoseaAgreements
 import Bible.HoseaReadings
+import Bible.ShortLetters
+import Bible.Thessalonica
+import Bible.PrisonLetters
