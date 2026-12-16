@@ -1,3 +1,8 @@
+import VerifiedTalmud.NoahsBirdsAndBeasts
+import VerifiedTalmud.CommandsAtMarah
+import VerifiedTalmud.JordanLodging
+import VerifiedTalmud.NaamanOfferDistinction
+import VerifiedTalmud.RiverFromTheHolyOfHolies
 import Bible.Catalog
 import VerifiedTalmud.RavenObjection
 import VerifiedTalmud.ArkFeedingShifts
@@ -153,5 +158,45 @@ theorem both_fish_words (dag dagah : Bool) :
     have small := (FishVowSizes.consequence dag dagah false).2.mp (h false)
     simp at big small
     exact ⟨big, small⟩
+
+/-! Gen.8.20 | noah | Does the reading of “animal” require domestication?
+Limit the domain to clean animals classified as domestic or wild. The earlier rule in Zevachim includes both categories. -/
+theorem animal_classes (domestic wild : Bool) :
+    (domestic = true ∨ wild = true) ↔ NoahsBirdsAndBeasts.fitBeforeTabernacle domestic wild = true := by
+  constructor
+  · rintro (rfl | rfl)
+    · exact (NoahsBirdsAndBeasts.textualCase wild).2
+    · exact (NoahsBirdsAndBeasts.consequence domestic).2.2
+  · cases domestic <;> cases wild <;> decide
+
+/-! Exo.15.25 Deu.5.12 Deu.5.16 | moses | How many obligations does the Marah reading add?
+Exodus mentions ordinances. Sanhedrin takes the total as ten and seven as preexisting. Compare the difference with the length of the named list. -/
+theorem at_marah (k : Nat) :
+    k + 7 = 10 ↔ k = CommandsAtMarah.addedAtMarah.length := by
+  rw [CommandsAtMarah.consequence.2]
+  omega
+
+/-! Jos.4.3 Jos.4.8 | joshua jordan | On which night are stones deposited?
+Count only new deposits. Restrict the model to the reported twelve stones at the first lodging, with no later deposit of those same stones. -/
+theorem lodging (day stones : Nat)
+    (h : JordanLodging.deposit Bible.Catalog.joshua day stones) :
+    day = 1 ↔ 0 < stones :=
+  (JordanLodging.singleNight day stones h).1.symm
+
+/-! 2Ki.5.15 2Ki.5.16 2Ki.5.23 | naaman elisha gehazi | Whose receipt reduced Naaman’s store?
+Measure only silver in a common unit. Under the Jerusalem account Elisha refuses and the attendant accepts a positive share. -/
+theorem payment (a r e g : Nat)
+    (h : NaamanOfferDistinction.test Bible.Catalog.naaman Bible.Catalog.elisha
+          Talmud.Catalog.gechazi a r e g) (amount : Nat) :
+    r + amount = a ↔ g = amount := by
+  obtain ⟨_,eq,_⟩ := NaamanOfferDistinction.criterion a r e g h
+  have lt := (NaamanOfferDistinction.criterion a r e g h).1
+  omega
+
+/-! Ezk.47.1 Ezk.47.12 | ezekiel | What remains to corroborate the river teaching after the verse has been cited?
+The Talmudic report requires the scriptural citation and Rabbi Yoḥanan’s agreement. Hold the first condition fixed. This is a test of the report’s two sources. -/
+theorem spring_sources (sageAgrees : Bool) :
+    sageAgrees = true ↔ RiverFromTheHolyOfHolies.supported true sageAgrees = true := by
+  rw [(RiverFromTheHolyOfHolies.textualCase sageAgrees).2]
 
 end Bible.Agreements
