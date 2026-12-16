@@ -219,3 +219,4 @@ import Bible.PsalmWashings
 import Bible.DoveAgreements
 import Bible.RainPsalmAgreements
 import Bible.HallelAgreements
+import Bible.FinalPsalmAgreements
