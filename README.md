@@ -95,7 +95,7 @@ The five registers in `stations.json` share the 42 directory keys and verse numb
 
 ### Boolean truth tables
 
-During the register check, `verify.py` passes each eligible proved biconditional to a Lean evaluator. The evaluator obtains the left and right propositions from the theorem application itself and computes each truth value independently using its decidable instance. The current selection covers a single group of one to four Boolean parameters, a single equivalence and no explicit quantifiers. It yields 2,682 rows for 874 theorems.
+During the register check, `verify.py` passes each eligible proved biconditional to a Lean evaluator. The evaluator obtains the left and right propositions from the theorem application itself and computes each truth value independently using its decidable instance. The current selection covers a single group of one to four Boolean parameters, a single equivalence and no explicit quantifiers. It yields 2,730 rows for 888 theorems.
 
 The `inputs` field gives the parameter order. Rows run from all false to all true with the rightmost input changing fastest. The two characters in each `truthRows` entry encode the left and right truth values in order. The audit rejects mismatched results or missing rows. Both `00` and `11` satisfy the equivalence. The separately checked theorem and its imported dependencies remain available in the same record.
 
