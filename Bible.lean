@@ -24,3 +24,8 @@ import Bible.ShipAgreements
 import Bible.ArkAndShore
 import Bible.ArkAgreements
 import Bible.AtSea
+import Bible.Jonah
+import Bible.Covenant
+import Bible.CrossingAgreements
+import Bible.FloodAndSign
+import Bible.RedSea
