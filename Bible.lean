@@ -192,3 +192,5 @@ import Bible.ChroniclesAgreements
 import Bible.TempleAgreements
 import Bible.ReturnAgreements
 import Bible.Resettlement
+import Bible.AmosAgreements
+import Bible.Amos
