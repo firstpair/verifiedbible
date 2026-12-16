@@ -36691,6 +36691,962 @@
     "axioms": []
   },
   {
+    "theorem": "Bible.NeighbourAgreements.signs",
+    "people": [],
+    "refs": [
+      "Deu.22.1",
+      "Deu.22.2",
+      "Deu.22.3"
+    ],
+    "title": "What does it mean for the owner to seek the lost property?",
+    "note": "The discussion reads the waiting period as an opportunity to examine a claim. On the assumption that identifying marks have authority under Torah law, the test for return by marks depends on supplying them. This first case has one claimant.",
+    "proof": "theorem signs (supplied : Bool) :\n    DistinguishingMarksAndWitnesses.returnedBySigns true supplied = true ↔ supplied = true := by\n  obtain ⟨yes,no⟩ := (DistinguishingMarksAndWitnesses.textualCase true).2\n  cases supplied\n  · rw [no]\n  · rw [yes]",
+    "type": "(supplied : Bool) :\n    DistinguishingMarksAndWitnesses.returnedBySigns true supplied = true ↔ supplied = true",
+    "direct": [],
+    "links": [
+      "Talmud.DistinguishingMarksAndWitnesses.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L35",
+    "inputs": [
+      "supplied"
+    ],
+    "truthRows": [
+      "00",
+      "11"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.evidence",
+    "people": [],
+    "refs": [
+      "Deu.22.2"
+    ],
+    "title": "What happens when two claimants both describe the same marks?",
+    "note": "The discussion compares marks alone, a single witness for the first claimant, and two witnesses for either side. The broader counting model also allows a tie at two or more. Zero means the item remains held. The proof identifies every case in which the model can choose a claimant.",
+    "proof": "theorem evidence (a b : Nat) :\n    DistinguishingMarksAndWitnesses.awardTo a b ≠ 0 ↔\n    ((2 ≤ a ∧ b < 2) ∨ (2 ≤ b ∧ a < 2)) := by\n  obtain ⟨none,right,left,_⟩ := DistinguishingMarksAndWitnesses.consequence.2\n  have reference : DistinguishingMarksAndWitnesses.awardTo a b =\n      if 2 ≤ a ∧ b < 2 then DistinguishingMarksAndWitnesses.awardTo 2 0\n      else if 2 ≤ b ∧ a < 2 then DistinguishingMarksAndWitnesses.awardTo 0 2\n      else DistinguishingMarksAndWitnesses.awardTo 0 0 := by\n    unfold DistinguishingMarksAndWitnesses.awardTo\n    simp [ge_iff_le]\n  rw [reference,none,right,left]\n  split <;> simp_all <;> omega",
+    "type": "(a b : Nat) :\n    DistinguishingMarksAndWitnesses.awardTo a b ≠ 0 ↔\n    ((2 ≤ a ∧ b < 2) ∨ (2 ≤ b ∧ a < 2))",
+    "direct": [],
+    "links": [
+      "Talmud.DistinguishingMarksAndWitnesses.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L44",
+    "witnessAwards": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.coin",
+    "people": [],
+    "refs": [
+      "Deu.22.1",
+      "Deu.22.3",
+      "Lev.19.13"
+    ],
+    "title": "What distinguishes Rava’s three violations from the one that remains?",
+    "note": "In the lost coin example, taking the coin with intent to steal before the owner gives up hope brings together theft, failure to return and disregard. In the other cases represented here the count is one.",
+    "proof": "theorem coin (early intent : Bool) :\n    RavaOnTakingALostSela.violations early intent = 3 ↔ (early = true ∧ intent = true) := by\n  cases early\n  · rw [(RavaOnTakingALostSela.consequence intent).2.1]\n    simp\n  · cases intent\n    · rw [(RavaOnTakingALostSela.consequence true).2.2]\n      decide\n    · rw [RavaOnTakingALostSela.textualCase.2]\n      decide",
+    "type": "(early intent : Bool) :\n    RavaOnTakingALostSela.violations early intent = 3 ↔ (early = true ∧ intent = true)",
+    "direct": [],
+    "links": [
+      "Talmud.RavaOnTakingALostSela.consequence",
+      "Talmud.RavaOnTakingALostSela.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L59",
+    "inputs": [
+      "early",
+      "intent"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.load",
+    "people": [],
+    "refs": [
+      "Deu.22.4",
+      "Exo.23.5"
+    ],
+    "title": "Does the owner have to be present before a passerby helps?",
+    "note": "One discussion considers the animal’s capacity. Another reads the doubled verb to include an absent owner. With that reading fixed, imposing both tests leaves only the question about the load.",
+    "proof": "theorem load (bearable present : Bool) :\n    (BearableLoadAndPay.mustHelp bearable = true ∧ LoadingWhenTheOwnerIsAbsent.mustHelp present true = true) ↔\n    bearable = true := by\n  rw [(BearableLoadAndPay.textualCase bearable).2]\n  obtain ⟨absent,_,here⟩ := (LoadingWhenTheOwnerIsAbsent.textualCase true).2\n  cases present\n  · rw [absent]\n    simp\n  · rw [here]\n    simp",
+    "type": "(bearable present : Bool) :\n    (BearableLoadAndPay.mustHelp bearable = true ∧ LoadingWhenTheOwnerIsAbsent.mustHelp present true = true) ↔\n    bearable = true",
+    "direct": [],
+    "links": [
+      "Talmud.BearableLoadAndPay.textualCase",
+      "Talmud.LoadingWhenTheOwnerIsAbsent.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L72",
+    "inputs": [
+      "bearable",
+      "present"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "11",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.clothing",
+    "people": [],
+    "refs": [
+      "Deu.22.5"
+    ],
+    "title": "Which additional circumstance does this reading require?",
+    "note": "The baraita distinguishes putting on the clothing from doing so to mingle with another group. This is a historical reading of the verse’s closing expression. In that reading both conditions matter.",
+    "proof": "theorem clothing (garment mingling : Bool) :\n    RemovingHairLikeAWomansGarment.abomination garment mingling = true ↔\n    (garment = true ∧ mingling = true) := by\n  obtain ⟨yes,no⟩ := (RemovingHairLikeAWomansGarment.consequence mingling).2\n  cases garment\n  · rw [no]\n    simp\n  · rw [yes]\n    simp",
+    "type": "(garment mingling : Bool) :\n    RemovingHairLikeAWomansGarment.abomination garment mingling = true ↔\n    (garment = true ∧ mingling = true)",
+    "direct": [],
+    "links": [
+      "Talmud.RemovingHairLikeAWomansGarment.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L85",
+    "inputs": [
+      "garment",
+      "mingling"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.nest",
+    "people": [],
+    "refs": [
+      "Deu.22.6",
+      "Deu.22.7"
+    ],
+    "title": "How do the two nest discussions limit the sending rule?",
+    "note": "One discussion excludes a nest already prepared. The second identifies exceptions involving a consecrated bird or one under judgment for a death. For a chance encounter, the intersection of their conditions leaves a nest and bird outside all three exceptions.",
+    "proof": "theorem nest (prepared sacred judgment : Bool) :\n    (PreparedNestAndConsecratedNest.mitzvaApplies true prepared = true ∧ KillerBirdExemptFromSending.mustSend sacred judgment = true) ↔\n    (prepared = false ∧ sacred = false ∧ judgment = false) := by\n  rw [(KillerBirdExemptFromSending.textualCase sacred judgment).2]\n  cases prepared\n  · simp [PreparedNestAndConsecratedNest.mitzvaApplies]\n  · rw [(PreparedNestAndConsecratedNest.textualCase true).2]\n    simp",
+    "type": "(prepared sacred judgment : Bool) :\n    (PreparedNestAndConsecratedNest.mitzvaApplies true prepared = true ∧ KillerBirdExemptFromSending.mustSend sacred judgment = true) ↔\n    (prepared = false ∧ sacred = false ∧ judgment = false)",
+    "direct": [],
+    "links": [
+      "Talmud.KillerBirdExemptFromSending.textualCase",
+      "Talmud.PreparedNestAndConsecratedNest.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L97",
+    "inputs": [
+      "prepared",
+      "sacred",
+      "judgment"
+    ],
+    "truthRows": [
+      "11",
+      "00",
+      "00",
+      "00",
+      "00",
+      "00",
+      "00",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.reward",
+    "people": [],
+    "refs": [
+      "Deu.22.7",
+      "Deu.5.16"
+    ],
+    "title": "Where does Rabbi Yaakov locate the promise of long life?",
+    "note": "Sending away the mother and honouring parents both carry a promise. Rabbi Yaakov reads its fulfilment in the resurrection. His account treats the two commands alike and leaves the result independent of present circumstances.",
+    "proof": "theorem reward (command present future : Bool) :\n    (RewardNotInThisWorld.rewardHere command = false ∧ RewardNotInThisWorld.fulfilled present future = true) ↔\n    future = true := by\n  rw [(RewardNotInThisWorld.textualCase command).2, (RewardNotInThisWorld.consequence present future).2]\n  simp",
+    "type": "(command present future : Bool) :\n    (RewardNotInThisWorld.rewardHere command = false ∧ RewardNotInThisWorld.fulfilled present future = true) ↔\n    future = true",
+    "direct": [],
+    "links": [
+      "Talmud.RewardNotInThisWorld.consequence",
+      "Talmud.RewardNotInThisWorld.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L108",
+    "inputs": [
+      "command",
+      "present",
+      "future"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "00",
+      "11",
+      "00",
+      "11",
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.danger",
+    "people": [],
+    "refs": [
+      "Deu.22.8"
+    ],
+    "title": "How does the roof command extend to a continuing danger?",
+    "note": "The discussion uses the roof passage to address a dangerous animal kept on the premises. In its historical model the communal sanction depends on a danger being kept and remaining unremoved.",
+    "proof": "theorem danger (kept removed : Bool) :\n    SeizedFinesAndTheViciousDog.excommunicate kept removed = true ↔ (kept = true ∧ removed = false) := by\n  obtain ⟨yes,no⟩ := (SeizedFinesAndTheViciousDog.consequence removed).2\n  cases kept\n  · rw [no]\n    simp\n  · rw [yes]\n    simp",
+    "type": "(kept removed : Bool) :\n    SeizedFinesAndTheViciousDog.excommunicate kept removed = true ↔ (kept = true ∧ removed = false)",
+    "direct": [],
+    "links": [
+      "Talmud.SeizedFinesAndTheViciousDog.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L116",
+    "inputs": [
+      "kept",
+      "removed"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "11",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.vineyard",
+    "people": [],
+    "refs": [
+      "Deu.22.9"
+    ],
+    "title": "What does one part in two hundred mean in the vineyard example?",
+    "note": "The discussion considers a plant carried through a vineyard. Assume its starting measure is an exact multiple of two hundred. The threshold used in this reading can then be compared with the increase without rounding.",
+    "proof": "theorem vineyard (start unit increase : Nat) (scale : start = 200 * unit) :\n    PerforatedPotIncrease.forbidden (decide (start / 200 ≤ increase)) = true ↔ unit ≤ increase := by\n  rw [(PerforatedPotIncrease.textualCase _).2, (PerforatedPotIncrease.consequence start unit).2 scale, decide_eq_true_eq]",
+    "type": "(start unit increase : Nat) (scale : start = 200 * unit) :\n    PerforatedPotIncrease.forbidden (decide (start / 200 ≤ increase)) = true ↔ unit ≤ increase",
+    "direct": [],
+    "links": [
+      "Talmud.PerforatedPotIncrease.consequence",
+      "Talmud.PerforatedPotIncrease.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L127",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.wool",
+    "people": [],
+    "refs": [
+      "Deu.22.11"
+    ],
+    "title": "Which difference in the wool changes the ruling?",
+    "note": "The discussion uses the unusual wool of a hybrid animal to test the scope of the woven-garment rule. In the two-category account different rulings occur exactly when one sample has ordinary wool and the other has altered wool.",
+    "proof": "theorem wool (a b : Bool) :\n    UnchangedWoolAndFlax.lashes a ≠ UnchangedWoolAndFlax.lashes b ↔ a ≠ b := by\n  exact not_congr (UnchangedWoolAndFlax.consequence a b).2.2",
+    "type": "(a b : Bool) :\n    UnchangedWoolAndFlax.lashes a ≠ UnchangedWoolAndFlax.lashes b ↔ a ≠ b",
+    "direct": [],
+    "links": [
+      "Talmud.UnchangedWoolAndFlax.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L133",
+    "inputs": [
+      "a",
+      "b"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "11",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.fringe",
+    "people": [],
+    "refs": [
+      "Deu.22.11",
+      "Deu.22.12"
+    ],
+    "title": "Does reversing the materials preserve the fringe ruling?",
+    "note": "The example of wool threads on a linen garment is accepted on either view. For linen threads on wool the result depends on extending the exception to the reverse arrangement.",
+    "proof": "theorem fringe (reverse : Bool) :\n    WoolThreadsOnLinenGarment.exempts true true reverse = WoolThreadsOnLinenGarment.exempts false false reverse ↔\n    reverse = true := by\n  rw [(WoolThreadsOnLinenGarment.textualCase reverse).2]\n  obtain ⟨yes,no⟩ := WoolThreadsOnLinenGarment.consequence.2\n  cases reverse\n  · rw [no]\n    decide\n  · rw [yes]",
+    "type": "(reverse : Bool) :\n    WoolThreadsOnLinenGarment.exempts true true reverse = WoolThreadsOnLinenGarment.exempts false false reverse ↔\n    reverse = true",
+    "direct": [],
+    "links": [
+      "Talmud.WoolThreadsOnLinenGarment.consequence",
+      "Talmud.WoolThreadsOnLinenGarment.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L139",
+    "inputs": [
+      "reverse"
+    ],
+    "truthRows": [
+      "00",
+      "11"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.visible",
+    "people": [],
+    "refs": [
+      "Deu.22.12",
+      "Num.15.38",
+      "Num.15.39"
+    ],
+    "title": "Whose sight matters for a garment’s fringes?",
+    "note": "Rabbi Shimon compares the general garment command with the direction to see the fringe. The discussion distinguishes a night garment from one worn by a blind person but visible to others.",
+    "proof": "theorem visible (night others : Bool) :\n    NightGarmentAndBlindMansGarment.tzitzitApplies night others = true ↔\n    (night = false ∧ others = true) := by\n  cases night\n  · obtain ⟨yes,no⟩ := (NightGarmentAndBlindMansGarment.consequence false).2\n    cases others\n    · rw [no]\n      decide\n    · rw [yes]\n      decide\n  · rw [(NightGarmentAndBlindMansGarment.textualCase others).2.1]\n    simp",
+    "type": "(night others : Bool) :\n    NightGarmentAndBlindMansGarment.tzitzitApplies night others = true ↔\n    (night = false ∧ others = true)",
+    "direct": [],
+    "links": [
+      "Talmud.NightGarmentAndBlindMansGarment.consequence",
+      "Talmud.NightGarmentAndBlindMansGarment.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L151",
+    "inputs": [
+      "night",
+      "others"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "00",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.deed",
+    "people": [
+      "jeremiah"
+    ],
+    "refs": [
+      "Deu.22.16",
+      "Jer.32.11",
+      "Jer.32.44"
+    ],
+    "title": "What is shared between Jeremiah’s deed and the discussion of betrothal?",
+    "note": "The discussion compares acquisition by written deed in the field passages with the father’s declaration in Deuteronomy. Rava distinguishes accepting a rule from deriving it from this verse. The model checks which of the two settings is in view while keeping his objection to the derivation.",
+    "proof": "theorem deed (field betrothal : Bool) :\n    (BetrothalDeedRulesAreHalakhot.acquiresByDeed field betrothal = true ∧\n      BetrothalDeedRulesAreHalakhot.fromVerse Catalog.«rava» true = false) ↔\n    (field = true ∨ betrothal = true) := by\n  rw [(BetrothalDeedRulesAreHalakhot.textualCase field betrothal).2, (BetrothalDeedRulesAreHalakhot.consequence true).2]\n  simp",
+    "type": "(field betrothal : Bool) :\n    (BetrothalDeedRulesAreHalakhot.acquiresByDeed field betrothal = true ∧\n      BetrothalDeedRulesAreHalakhot.fromVerse Catalog.«rava» true = false) ↔\n    (field = true ∨ betrothal = true)",
+    "direct": [],
+    "links": [
+      "Talmud.BetrothalDeedRulesAreHalakhot.consequence",
+      "Talmud.BetrothalDeedRulesAreHalakhot.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L166",
+    "inputs": [
+      "field",
+      "betrothal"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "11",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.trust",
+    "people": [],
+    "refs": [
+      "Deu.22.19",
+      "Pro.3.29"
+    ],
+    "title": "How does the discussion use the neighbour’s trust in Proverbs?",
+    "note": "Alongside the prohibition on dismissal, the discussion cites Proverbs about plotting against someone living in trust. Fix an intention to divorce in its example. The specific criticism concerns continuing to share the home under that intention.",
+    "proof": "theorem trust (together : Bool) :\n    PlottingDivorceWhileShelters.condemned true together = true ↔ together = true := by\n  obtain ⟨yes,no⟩ := (PlottingDivorceWhileShelters.consequence true).2\n  cases together\n  · rw [no]\n  · rw [yes]",
+    "type": "(together : Bool) :\n    PlottingDivorceWhileShelters.condemned true together = true ↔ together = true",
+    "direct": [],
+    "links": [
+      "Talmud.PlottingDivorceWhileShelters.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L175",
+    "inputs": [
+      "together"
+    ],
+    "truthRows": [
+      "00",
+      "11"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.exclusions",
+    "people": [],
+    "refs": [
+      "Deu.22.19",
+      "Lev.21.7",
+      "Lev.21.14"
+    ],
+    "title": "How does Rava count the exceptions in the priestly comparison?",
+    "note": "The objection counts a widow in its high-priest example and two named categories in its ordinary-priest example, divorce and release from levirate marriage. This is a count of examples cited in the objection.",
+    "proof": "theorem exclusions (high ordinary total : Nat) (one : high = 1) (two : ordinary = 2) :\n    total = high + ordinary ↔ total = 3 := by\n  rw [(PriestlyExclusionsCount.textualCase high ordinary).2 one two]",
+    "type": "(high ordinary total : Nat) (one : high = 1) (two : ordinary = 2) :\n    total = high + ordinary ↔ total = 3",
+    "direct": [],
+    "links": [
+      "Talmud.PriestlyExclusionsCount.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L184",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.reputation",
+    "people": [],
+    "refs": [
+      "Deu.22.19",
+      "Deu.22.20"
+    ],
+    "title": "Which explanation of the payment does Rava defend?",
+    "note": "The objection points to the threatened consequence of the accusation. Rava points to the damage to reputation expressly named in the text. The two proposed grounds give different answers precisely when the two facts differ.",
+    "proof": "theorem reputation (defamed danger : Bool) :\n    ThePaymentIsForTheBadName.reason true defamed danger ≠ ThePaymentIsForTheBadName.reason false defamed danger ↔\n    defamed ≠ danger := by\n  rw [(ThePaymentIsForTheBadName.consequence defamed danger).2, (ThePaymentIsForTheBadName.textualCase defamed danger).2]",
+    "type": "(defamed danger : Bool) :\n    ThePaymentIsForTheBadName.reason true defamed danger ≠ ThePaymentIsForTheBadName.reason false defamed danger ↔\n    defamed ≠ danger",
+    "direct": [],
+    "links": [
+      "Talmud.ThePaymentIsForTheBadName.consequence",
+      "Talmud.ThePaymentIsForTheBadName.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L190",
+    "inputs": [
+      "defamed",
+      "danger"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "11",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.category",
+    "people": [],
+    "refs": [
+      "Deu.22.19",
+      "Deu.22.20"
+    ],
+    "title": "How does the discussion limit the specific defamation payment?",
+    "note": "Resh Lakish cites the full spelling of the Hebrew term for a young woman. In this historical category test a minor falls outside the particular payment rule. It says nothing about the truth of an accusation.",
+    "proof": "theorem category (minor : Bool) :\n    DefamingAMinorGirl.defamerPays true minor = false ↔ minor = true := by\n  rw [(DefamingAMinorGirl.consequence minor).2]\n  simp",
+    "type": "(minor : Bool) :\n    DefamingAMinorGirl.defamerPays true minor = false ↔ minor = true",
+    "direct": [],
+    "links": [
+      "Talmud.DefamingAMinorGirl.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L197",
+    "inputs": [
+      "minor"
+    ],
+    "truthRows": [
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.analogy",
+    "people": [
+      "achan"
+    ],
+    "refs": [
+      "Deu.22.21",
+      "Jos.7.15"
+    ],
+    "title": "How does the discussion connect Achan with the Deuteronomy passage?",
+    "note": "The shared expression for a disgraceful deed supplies a verbal analogy. The model records both ends of that analogy. Matching language alone does not establish a historical event.",
+    "proof": "theorem analogy (achanCase betrothal : Bool) :\n    AchanAndTheBetrothedMaiden.nevala achanCase betrothal = true ↔\n    (achanCase = true ∧ betrothal = true) := by\n  obtain ⟨yes,no,other⟩ := (AchanAndTheBetrothedMaiden.textualCase betrothal).2\n  cases achanCase\n  · rw [other]\n    simp\n  · cases betrothal\n    · rw [no]\n      decide\n    · rw [yes]\n      decide",
+    "type": "(achanCase betrothal : Bool) :\n    AchanAndTheBetrothedMaiden.nevala achanCase betrothal = true ↔\n    (achanCase = true ∧ betrothal = true)",
+    "direct": [],
+    "links": [
+      "Talmud.AchanAndTheBetrothedMaiden.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L204",
+    "inputs": [
+      "achanCase",
+      "betrothal"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.household",
+    "people": [],
+    "refs": [
+      "Deu.22.21"
+    ],
+    "title": "What does the discussion mean by the father’s house?",
+    "note": "One reading treats transfer to the husband’s representatives as a change of household status. In that reading the exclusion applies from the transfer itself.",
+    "proof": "theorem household (transferred : Bool) :\n    HandedToHusbandsAgents.fatherHouse transferred = true ↔ transferred = false := by\n  exact (HandedToHusbandsAgents.textualCase transferred).2",
+    "type": "(transferred : Bool) :\n    HandedToHusbandsAgents.fatherHouse transferred = true ↔ transferred = false",
+    "direct": [],
+    "links": [
+      "Talmud.HandedToHusbandsAgents.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L219",
+    "inputs": [
+      "transferred"
+    ],
+    "truthRows": [
+      "11",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.both",
+    "people": [],
+    "refs": [
+      "Deu.22.22",
+      "Deu.22.25"
+    ],
+    "title": "How do two discussions interpret the words “both of them”?",
+    "note": "The first reading requires both parties to be of age. This agrees with the separate discussion of the age condition when the combined flag means that both meet it. Rabbi Yonatan’s alternative reading does not impose the same condition on the man. This compares historical interpretations only.",
+    "proof": "theorem both (he she : Bool) :\n    BothOfThemAndTheUnborn.punished he she = true ↔\n    BothOfThemOrTheManAlone.manExecuted false (he && she) = true := by\n  rw [(BothOfThemAndTheUnborn.consequence he she).2, (BothOfThemOrTheManAlone.textualCase (he && she)).2]\n  simp",
+    "type": "(he she : Bool) :\n    BothOfThemAndTheUnborn.punished he she = true ↔\n    BothOfThemOrTheManAlone.manExecuted false (he && she) = true",
+    "direct": [],
+    "links": [
+      "Talmud.BothOfThemAndTheUnborn.consequence",
+      "Talmud.BothOfThemOrTheManAlone.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L225",
+    "inputs": [
+      "he",
+      "she"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.coercion",
+    "people": [],
+    "refs": [
+      "Deu.22.25",
+      "Deu.22.26",
+      "Deu.22.27"
+    ],
+    "title": "Which two categories recur in the three discussions of coercion?",
+    "note": "The verse compares the assault to murder and explicitly clears the victim. The three discussions draw a further analogy concerning refusal to commit either offence under coercion. Their simplified tests pick out the same pair of categories. The flags concern the coerced actor, never the victim’s culpability.",
+    "proof": "theorem coercion (murder assault : Bool) :\n    (MurdererAndBetrothedMaiden.dieRatherThanTransgress murder assault = true ∧\n      WhoSaysYourBloodIsRedder.dieRatherThan murder assault = true) ↔\n    SoulAndMightBothNeeded.yieldsLife murder assault ≠ false := by\n  rw [ne_eq, (SoulAndMightBothNeeded.consequence murder assault).2]\n  obtain ⟨first,second⟩ := (MurdererAndBetrothedMaiden.consequence assault murder).2\n  obtain ⟨a,b,c⟩ := (WhoSaysYourBloodIsRedder.textualCase murder assault).2\n  cases murder\n  · cases assault\n    · rw [c]\n      decide\n    · rw [second,a]\n      decide\n  · rw [first,b]\n    simp",
+    "type": "(murder assault : Bool) :\n    (MurdererAndBetrothedMaiden.dieRatherThanTransgress murder assault = true ∧\n      WhoSaysYourBloodIsRedder.dieRatherThan murder assault = true) ↔\n    SoulAndMightBothNeeded.yieldsLife murder assault ≠ false",
+    "direct": [],
+    "links": [
+      "Talmud.MurdererAndBetrothedMaiden.consequence",
+      "Talmud.SoulAndMightBothNeeded.consequence",
+      "Talmud.WhoSaysYourBloodIsRedder.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L233",
+    "inputs": [
+      "murder",
+      "assault"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "11",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.field",
+    "people": [
+      "esau"
+    ],
+    "refs": [
+      "Deu.22.27",
+      "Gen.25.29",
+      "Gen.25.32",
+      "Gen.25.34",
+      "Jer.4.31",
+      "Exo.15.2"
+    ],
+    "title": "How does the interpretation of Esau’s return from the field reach five?",
+    "note": "This homily links “field” to Deuteronomy and weariness to Jeremiah. It draws two readings from Esau’s words in verse 32 and a final one from his treatment of the birthright. Counting those readings gives five. The argument counts interpretive claims without establishing that Esau committed them.",
+    "proof": "theorem field (n : Nat) :\n    n = (1 + 1) + (1 + 1) + 1 ↔ n = 5 := by\n  have sum := (EsauFieldAndIshmaelRepentance.textualCase 1 1 1 1 1).2 rfl rfl rfl rfl rfl\n  exact Iff.of_eq (congrArg (fun k => n = k) sum)",
+    "type": "(n : Nat) :\n    n = (1 + 1) + (1 + 1) + 1 ↔ n = 5",
+    "direct": [],
+    "links": [
+      "Talmud.EsauFieldAndIshmaelRepentance.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L251",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.covering",
+    "people": [],
+    "refs": [
+      "Deu.22.30"
+    ],
+    "title": "Which additional cases are considered in Rav’s reading of the covering?",
+    "note": "The traditional discussion asks whether the prohibition extends beyond the explicit reference to a wife. In Rav Giddel’s report of Rav the extension covers either of two cases involving the father. The two descriptions remain distinct. The Italian and Hebrew editions place this verse at 23:1.",
+    "proof": "theorem covering (forced persuaded : Bool) :\n    FatherSeenRelation.forbidden forced persuaded = false ↔\n    (forced = false ∧ persuaded = false) := by\n  exact (FatherSeenRelation.textualCase forced persuaded).2",
+    "type": "(forced persuaded : Bool) :\n    FatherSeenRelation.forbidden forced persuaded = false ↔\n    (forced = false ∧ persuaded = false)",
+    "direct": [],
+    "links": [
+      "Talmud.FatherSeenRelation.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L258",
+    "inputs": [
+      "forced",
+      "persuaded"
+    ],
+    "truthRows": [
+      "11",
+      "00",
+      "00",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourAgreements.lineage",
+    "people": [],
+    "refs": [
+      "Deu.22.30",
+      "Deu.23.2"
+    ],
+    "title": "When do the historical lineage classifications diverge?",
+    "note": "The discussion connects the closing prohibition with the later assembly rule. In this comparison Rabbi Yeshevav’s classification alone includes a union forbidden solely by a positive command. The formalization records a difference of readings.",
+    "proof": "theorem lineage (positive : Bool) :\n    WhichProhibitionsMakeMamzer.included positive true ≠ WhichProhibitionsMakeMamzer.included positive false ↔\n    positive = true := by\n  cases positive\n  · rw [(WhichProhibitionsMakeMamzer.textualCase true).2, (WhichProhibitionsMakeMamzer.textualCase false).2]\n    decide\n  · rw [(WhichProhibitionsMakeMamzer.consequence true).2, (WhichProhibitionsMakeMamzer.consequence false).2]\n    decide",
+    "type": "(positive : Bool) :\n    WhichProhibitionsMakeMamzer.included positive true ≠ WhichProhibitionsMakeMamzer.included positive false ↔\n    positive = true",
+    "direct": [],
+    "links": [
+      "Talmud.WhichProhibitionsMakeMamzer.consequence",
+      "Talmud.WhichProhibitionsMakeMamzer.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourAgreements.lean#L265",
+    "inputs": [
+      "positive"
+    ],
+    "truthRows": [
+      "00",
+      "11"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.custody",
+    "people": [],
+    "refs": [
+      "Deu.22.1",
+      "Deu.22.2",
+      "Deu.22.3"
+    ],
+    "title": "When does the finder keep the item temporarily?",
+    "note": "The text gives two reasons to bring the property home. Its owner may be far away or unknown. In the two-branch model immediate return is possible exactly when the owner is both known and nearby.",
+    "proof": "theorem custody (known nearby : Bool) :\n    (known = false ∨ nearby = false) ↔ ¬ (known = true ∧ nearby = true) := by\n  cases known <;> cases nearby <;> decide",
+    "type": "(known nearby : Bool) :\n    (known = false ∨ nearby = false) ↔ ¬ (known = true ∧ nearby = true)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L5",
+    "inputs": [
+      "known",
+      "nearby"
+    ],
+    "truthRows": [
+      "11",
+      "11",
+      "11",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.general",
+    "people": [],
+    "refs": [
+      "Deu.22.1",
+      "Deu.22.2",
+      "Deu.22.3"
+    ],
+    "title": "Does the list of animals and clothing exhaust the duty?",
+    "note": "The final phrase extends the instruction to every lost possession of a neighbour. If even one lost item falls outside the named examples, a rule confined to the list misses a case.",
+    "proof": "theorem general (Item : Type) (lost named : Item → Prop) :\n    ¬ (∀ x, lost x → named x) ↔ ∃ x, lost x ∧ ¬named x := by\n  simp",
+    "type": "(Item : Type) (lost named : Item → Prop) :\n    ¬ (∀ x, lost x → named x) ↔ ∃ x, lost x ∧ ¬named x",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L11",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.enemy",
+    "people": [],
+    "refs": [
+      "Deu.22.1",
+      "Deu.22.4",
+      "Exo.23.4",
+      "Exo.23.5"
+    ],
+    "title": "Can personal hostility cancel both duties?",
+    "note": "Exodus names an enemy’s straying animal and an animal belonging to someone who hates the passerby. Suppose both the duty to return and the duty to assist hold in those cases. A rule exempting every enemy would contradict either example.",
+    "proof": "theorem enemy (enemy stray fallen restore help : Prop) (e : enemy)\n    (returns : enemy → stray → restore) (assists : enemy → fallen → help)\n    (encounter : stray ∨ fallen) : ¬ (¬restore ∧ ¬help) := by\n  intro exemptions\n  exact encounter.elim (fun h => exemptions.1 (returns e h))\n    (fun h => exemptions.2 (assists e h))",
+    "type": "(enemy stray fallen restore help : Prop) (e : enemy)\n    (returns : enemy → stray → restore) (assists : enemy → fallen → help)\n    (encounter : stray ∨ fallen) : ¬ (¬restore ∧ ¬help)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L17",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.garment",
+    "people": [],
+    "refs": [
+      "Deu.22.5",
+      "Deu.22.11",
+      "Deu.22.12"
+    ],
+    "title": "Does a garment’s composition answer every question about it?",
+    "note": "The chapter separately addresses the use of apparel, the materials woven together and the fringes. Treat the three tests as distinct. If two garments agree on material but differ in their combined assessment, at least one of the other tests must differ.",
+    "proof": "theorem garment (useA useB cloth fringeA fringeB : Prop)\n    (diff : ¬ ((useA ∧ cloth ∧ fringeA) ↔ (useB ∧ cloth ∧ fringeB))) :\n    ¬ (useA ↔ useB) ∨ ¬ (fringeA ↔ fringeB) := by\n  grind",
+    "type": "(useA useB cloth fringeA fringeB : Prop)\n    (diff : ¬ ((useA ∧ cloth ∧ fringeA) ↔ (useB ∧ cloth ∧ fringeB))) :\n    ¬ (useA ↔ useB) ∨ ¬ (fringeA ↔ fringeB)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L26",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.nestContents",
+    "people": [],
+    "refs": [
+      "Deu.22.6",
+      "Deu.22.7"
+    ],
+    "title": "What changes when a nest contains eggs instead of young birds?",
+    "note": "For a chance encounter with the mother sitting on the nest, either eggs or young birds are mentioned. Holding the mother’s presence fixed, replacing one by the other leaves the instruction unchanged.",
+    "proof": "theorem nestContents (sitting eggs young : Bool) :\n    (sitting = true ∧ (eggs = true ∨ young = true)) ↔\n    ((sitting = true ∧ young = true) ∨ (sitting = true ∧ eggs = true)) := by\n  cases sitting <;> cases eggs <;> cases young <;> decide",
+    "type": "(sitting eggs young : Bool) :\n    (sitting = true ∧ (eggs = true ∨ young = true)) ↔\n    ((sitting = true ∧ young = true) ∨ (sitting = true ∧ eggs = true))",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L33",
+    "inputs": [
+      "sitting",
+      "eggs",
+      "young"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "00",
+      "00",
+      "00",
+      "11",
+      "11",
+      "11"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.roof",
+    "people": [],
+    "refs": [
+      "Deu.22.8"
+    ],
+    "title": "Does the roof duty wait for an injury?",
+    "note": "The building of the house supplies the occasion for the command. The possibility of a fall explains the rule. Under that reading an obligation triggered only by a past injury misses an uninjured household building a new house.",
+    "proof": "theorem roof (building injury duty : Prop) (newHouse : building)\n    (rule : building → duty) (noAccident : ¬injury) : ¬ (duty → injury) := by\n  exact fun waits => noAccident (waits (rule newHouse))",
+    "type": "(building injury duty : Prop) (newHouse : building)\n    (rule : building → duty) (noAccident : ¬injury) : ¬ (duty → injury)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L40",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.plough",
+    "people": [],
+    "refs": [
+      "Deu.22.9",
+      "Deu.22.10",
+      "Deu.22.11"
+    ],
+    "title": "What common form joins the three mixture clauses?",
+    "note": "The vineyard, plough and garment name three distinct combinations. In the plough case the ox and donkey form the specified pair together. Excluding the pair does not logically exclude either animal alone.",
+    "proof": "theorem plough (ox donkey : Bool) :\n    ¬ (ox = true ∧ donkey = true) ↔ (ox = false ∨ donkey = false) := by\n  cases ox <;> cases donkey <;> decide",
+    "type": "(ox donkey : Bool) :\n    ¬ (ox = true ∧ donkey = true) ↔ (ox = false ∨ donkey = false)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L46",
+    "inputs": [
+      "ox",
+      "donkey"
+    ],
+    "truthRows": [
+      "11",
+      "11",
+      "11",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.accusation",
+    "people": [],
+    "refs": [
+      "Deu.22.13",
+      "Deu.22.14",
+      "Deu.22.15",
+      "Deu.22.16",
+      "Deu.22.17",
+      "Deu.22.18",
+      "Deu.22.19",
+      "Deu.22.20",
+      "Deu.22.21"
+    ],
+    "title": "Why distinguish an accusation from the outcome of the hearing?",
+    "note": "The accusation is present before the parents address the elders. The text then separates a discredited allegation from the case in which it is established. If an accusation can be discredited, its existence alone cannot establish it.",
+    "proof": "theorem accusation (Case : Type) (accused discredited established : Case → Prop)\n    (hearing : ∃ c, accused c ∧ discredited c) (exclusive : ∀ c, discredited c → ¬established c) :\n    ¬ ∀ c, accused c → established c := by\n  obtain ⟨c,a,d⟩ := hearing\n  exact fun automatic => exclusive c d (automatic c a)",
+    "type": "(Case : Type) (accused discredited established : Case → Prop)\n    (hearing : ∃ c, accused c ∧ discredited c) (exclusive : ∀ c, discredited c → ¬established c) :\n    ¬ ∀ c, accused c → established c",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L52",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.amounts",
+    "people": [],
+    "refs": [
+      "Deu.22.19",
+      "Deu.22.28",
+      "Deu.22.29"
+    ],
+    "title": "How do the two amounts in the chapter compare?",
+    "note": "The historical text names one hundred shekels in the defamation passage and fifty in the later case. Both passages also restrict dismissal. The arithmetic compares the named sums alone and makes no judgment about the relative harm.",
+    "proof": "theorem amounts (first second : Nat) (a : first = 100) (b : second = 50) :\n    first = 2 * second ∧ first - second = second := by\n  omega",
+    "type": "(first second : Nat) (a : first = 100) (b : second = 50) :\n    first = 2 * second ∧ first - second = second",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L60",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.victim",
+    "people": [],
+    "refs": [
+      "Deu.22.22",
+      "Deu.22.23",
+      "Deu.22.24",
+      "Deu.22.25",
+      "Deu.22.26",
+      "Deu.22.27"
+    ],
+    "title": "Why can the joint judgment of an earlier case not be transferred to the victim in the field?",
+    "note": "The field passage explicitly absolves the victim and compares the assault to an attack on another person. A proposed inference assigning guilt to both contradicts that explicit exclusion. The proof draws no inference about consent from place or silence.",
+    "proof": "theorem victim (manGuilty victimGuilty : Prop) (cleared : ¬ victimGuilty) :\n    ¬ (manGuilty ∧ victimGuilty) := by\n  exact fun joint => cleared joint.2",
+    "type": "(manGuilty victimGuilty : Prop) (cleared : ¬ victimGuilty) :\n    ¬ (manGuilty ∧ victimGuilty)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L66",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.unheard",
+    "people": [],
+    "refs": [
+      "Deu.22.25",
+      "Deu.22.26",
+      "Deu.22.27"
+    ],
+    "title": "Can the absence of help show that nobody cried out?",
+    "note": "Verse 27 supplies a counterexample. The victim cried out and nobody was there to help. The inference from lack of rescue to lack of a cry therefore fails even within this passage.",
+    "proof": "theorem unheard (cried helped : Prop) (cry : cried) (alone : ¬helped) :\n    ¬ (¬helped → ¬cried) := by\n  exact fun infer => infer alone cry",
+    "type": "(cried helped : Prop) (cry : cried) (alone : ¬helped) :\n    ¬ (¬helped → ¬cried)",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L72",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.NeighbourDuties.numbering",
+    "people": [],
+    "refs": [
+      "Deu.22.30",
+      "Deu.23.1",
+      "Deu.23.2"
+    ],
+    "title": "Which verses follow the chapter break in the five editions?",
+    "note": "The final English verse moves to the start of chapter 23 in Italian and Hebrew. The next two verses therefore move forward by one position within that chapter. Shifting both addresses preserves their distance and their order.",
+    "proof": "theorem numbering (a b : Nat) (before : a < b) :\n    a + 1 < b + 1 ∧ (b + 1) - (a + 1) = b - a := by\n  omega",
+    "type": "(a b : Nat) (before : a < b) :\n    a + 1 < b + 1 ∧ (b + 1) - (a + 1) = b - a",
+    "direct": [],
+    "links": [],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/NeighbourDuties.lean#L78",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
     "theorem": "Bible.Nephthar.pit",
     "people": [
       "nephthar",

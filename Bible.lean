@@ -153,3 +153,5 @@ import Bible.JubileeAgreements
 import Bible.JubileeCycle
 import Bible.AtonementAgreements
 import Bible.AtonementDay
+import Bible.NeighbourAgreements
+import Bible.NeighbourDuties
