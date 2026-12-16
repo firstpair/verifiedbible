@@ -1,5 +1,6 @@
 """Validate each registered declaration and its dependencies before exporting."""
 import argparse
+from graphlib import TopologicalSorter
 import catalog
 import json
 import os
@@ -85,9 +86,16 @@ def verify():
     keys,shared=catalog.directory()
     src=Path('Bible/Catalog.lean')
     assert src.read_text()==catalog.render(keys,shared)
-    obj=ROOT/'.lake/audit/Bible/Catalog.olean'
-    obj.parent.mkdir(exist_ok=True)
-    run(['lean','-j2','-o',str(obj),str(src)])
+    # Rebuild every locally imported module before checking its dependents.
+    imports = {m.stem: set(re.findall(r'^import Bible\.(\w+)$',m.read_text(),re.M))
+               for m in modules}
+    needed = {'Catalog'}.union(*imports.values())
+    assert needed <= imports.keys(), needed - imports.keys()
+    out = ROOT/'.lake/audit/Bible'
+    out.mkdir(exist_ok=True)
+    for name in TopologicalSorter(imports).static_order():
+        if name in needed:
+            run(['lean','-j2','-o',str(out/(name+'.olean')),f'Bible/{name}.lean'])
     # The reader consumes the same verse groups and terms used by Markets.lean.
     market = json.loads(Path('market.json').read_text())
     entries = ',\n'.join('  (' + ', '.join(json.dumps(x) for x in row) + ')' for row in market)
