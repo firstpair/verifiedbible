@@ -29,7 +29,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
+        if source.stem in {'RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -124,6 +124,12 @@ def verify():
             fields = ',\n'.join(f'  ("{k}", {douay(k,v)})' for k,c,v,term in part)
             start = f'def {name} : List (String × Nat) := [\n'
             assert source.split(start,1)[1].split(']',1)[0] == fields,lang
+    pairs=json.loads(Path('bethlehem.json').read_text())
+    assert list(pairs)==['en','it','la','ru','he']
+    assert all(len(pair)==2 for pair in pairs.values())
+    positions=',\n'.join('  ['+','.join(str(n) for n,_ in row)+']' for pair in pairs.values() for row in pair)
+    source=Path('Bible/Bethlehem.lean').read_text()
+    assert source.split('def readings : List (List Nat) := [\n')[1].split(']\n\n',1)[0]==positions
     periods=json.loads(Path('periods.json').read_text())
     assert [r[0] for r in periods]==['en','it','la','ru']
     expected=',\n'.join('  ('+','.join(json.dumps(x) for x in r[:4])+')' for r in periods)

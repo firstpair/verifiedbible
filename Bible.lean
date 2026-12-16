@@ -132,3 +132,7 @@ import Bible.WellsOfWisdom
 import Bible.PropheticWaters
 import Bible.GateAgreements
 import Bible.Gates
+import Bible.Bethlehem
+import Bible.RoyalAgreements
+import Bible.SamuelWaters
+import Bible.KingsWaters
