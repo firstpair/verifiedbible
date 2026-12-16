@@ -16,3 +16,4 @@ import Bible.Parallels
 import Bible.Readings
 import Bible.ReadingAgreements
 import Bible.GospelReadings
+import Bible.Modin
