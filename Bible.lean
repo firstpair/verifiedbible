@@ -139,3 +139,5 @@ import Bible.KingsWaters
 import Bible.AlternativeAgreements
 import Bible.LeviticusChoices
 import Bible.VowAgreements
+import Bible.Advent
+import Bible.AdventAgreements
