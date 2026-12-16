@@ -101,3 +101,7 @@ import Bible.RainAndWashing
 import Bible.BaptismQuestion
 import Bible.CoastReadings
 import Bible.CupAndPitcher
+import Bible.BasinAgreements
+import Bible.TempleSea
+import Bible.JeremiahWaters
+import Bible.JeremiahCoasts
