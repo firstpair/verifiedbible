@@ -209,3 +209,5 @@ import Bible.Galatians
 import Bible.Ephesians
 import Bible.Watering
 import Bible.FirstTimothy
+import Bible.HebrewsRest
+import Bible.HebrewsHope
