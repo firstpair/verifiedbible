@@ -63,3 +63,7 @@ import Bible.EstherAgreements
 import Bible.EstherDream
 import Bible.EstherLetters
 import Bible.EstherCourt
+import Bible.Bel
+import Bible.Susanna
+import Bible.SongOfThree
+import Bible.FurnaceAgreements
