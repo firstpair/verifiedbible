@@ -95,3 +95,6 @@ import Bible.IsaiahIslands
 import Bible.EzekielAgreements
 import Bible.EzekielCity
 import Bible.EzekielWaters
+import Bible.Corinth
+import Bible.LetterWaters
+import Bible.RainAndWashing
