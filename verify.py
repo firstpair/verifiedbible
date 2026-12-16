@@ -29,7 +29,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements'}:
+        if source.stem in {'Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -101,6 +101,13 @@ def verify():
     entries = ',\n'.join('  (' + ', '.join(json.dumps(x) for x in row) + ')' for row in market)
     source = Path('Bible/Markets.lean').read_text()
     assert source.split('def entries : List (String × String × List String) := [\n',1)[1].split('\n]',1)[0] == entries
+    stations = json.loads(Path('stations.json').read_text())
+    assert set(stations) == {'en','it','la','ru','he'}
+    route = Path('Bible/Itinerary.lean').read_text().split('def route : List (String × Nat) := [\n')[1].split(']')[0]
+    for lang, rows in stations.items():
+        assert [v for _,v,_ in rows] == [3,*range(5,38),*range(41,49)]
+        assert all(keys[key]=='place' and term for key,_,term in rows)
+        assert route == ',\n'.join(f'  ("{key}", {v})' for key,v,_ in rows), lang
     # The city register preserves both the directory identity and the
     # printed form at each of the 12 portions and 12 gate inscriptions.
     tribes = json.loads(Path('tribes.json').read_text())

@@ -109,3 +109,5 @@ import Bible.JobAgreements
 import Bible.JobSpeeches
 import Bible.JobCreatures
 import Bible.JobHousehold
+import Bible.Itinerary
+import Bible.NumAgreements
