@@ -206,3 +206,5 @@ import Bible.PrisonLetters
 import Bible.FirstPeter
 import Bible.FirstJohn
 import Bible.Galatians
+import Bible.Ephesians
+import Bible.Watering

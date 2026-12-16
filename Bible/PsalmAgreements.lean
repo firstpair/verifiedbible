@@ -1,3 +1,4 @@
+import VerifiedTalmud.UpperChambersAndTheDeep
 import VerifiedTalmud.CasualTalkOfScholars
 import VerifiedTalmud.FruitInSeasonLeaf
 import VerifiedTalmud.GodGivesAndDoesNotTake
@@ -144,5 +145,13 @@ theorem south (after : Bool) : NorthWindSouthWind.southRain after = false ↔ af
 A comparison counts one hand in creation and two in the sanctuary. The plural in this psalm challenges that count only if it is read as hands. The reply reads it as fingers. -/
 theorem hands (plural fingers : Bool) : HandsOfTheRighteous.objection plural fingers = true ↔ plural = true ∧ fingers = false :=
   (HandsOfTheRighteous.consequence plural fingers).2
+
+/-! Psa.103.13 |  | Does the discussion give the same source of rain to both teachers?
+Taanit 9b reads the upper chambers with Rabbi Yehoshua and the deep with Rabbi Eliezer. Check the assignments in both directions using the imported codes, 2 for the waters above and 1 for the deep. The passage records a disagreement. -/
+theorem rainSources (above deep : Nat) :
+    (above = UpperChambersAndTheDeep.rainSource Catalog.«rabbi-yehoshua-b-hananyah» ∧
+     deep = UpperChambersAndTheDeep.rainSource Catalog.«rabbi-eliezer-b-hyrcanus») ↔
+    above = 2 ∧ deep = 1 := by
+  rw [UpperChambersAndTheDeep.textualCase.2, UpperChambersAndTheDeep.consequence.2.1]
 
 end Bible.PsalmAgreements
