@@ -240,3 +240,5 @@ import Bible.InaugurationAgreements
 import Bible.Consecration
 import Bible.InspectionAgreements
 import Bible.Inspections
+import Bible.AltarAndKinship
+import Bible.FieldAndHousehold
