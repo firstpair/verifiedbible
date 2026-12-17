@@ -104,9 +104,9 @@ theorem parallelRites (person house released : Nat) (p : person = 7)
 
 /-! Lev.14.7 Lev.14.8 Lev.14.9 Lev.14.10 |  | Does admission to the camp mean immediate return to the tent?
 After washing the person may enter the camp, yet the seven-day restriction on the tent still holds. A single day of permission and restriction together defeats a general inference from one permission to the other. -/
-theorem returnHome (camp tent : Nat → Prop) (admit : camp 1)
+theorem returnHome (camp tent : Nat → Prop) (campEntry : camp 1)
     (wait : ∀ n, 1 ≤ n → n ≤ 7 → ¬ tent n) : ¬ (∀ n, camp n → tent n) :=
-  fun rule => wait 1 (by decide) (by decide) (rule 1 admit)
+  fun rule => wait 1 (by decide) (by decide) (rule 1 campEntry)
 
 /-! Lev.14.10 Lev.14.11 Lev.14.12 Lev.14.19 Lev.14.20 Lev.14.21 Lev.14.22 Lev.14.23 Lev.14.24 Lev.14.30 Lev.14.31 Lev.14.32 |  | Does every quantity fall when means are limited?
 Count flour in tenths and the separate oil in the measure named in the text. The concession reduces the flour from three units to one. Scaling the oil in the same proportion would contradict the two equal measures specified. -/
