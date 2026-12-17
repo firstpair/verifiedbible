@@ -238,3 +238,5 @@ import Bible.OfferingAgreements
 import Bible.OfferingChoices
 import Bible.InaugurationAgreements
 import Bible.Consecration
+import Bible.InspectionAgreements
+import Bible.Inspections
