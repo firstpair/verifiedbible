@@ -234,3 +234,5 @@ import Bible.FirstFruitsAgreements
 import Bible.HarvestAndRain
 import Bible.SongOfMosesAgreements
 import Bible.LastAssembly
+import Bible.OfferingAgreements
+import Bible.OfferingChoices
