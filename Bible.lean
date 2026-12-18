@@ -256,3 +256,13 @@ import Bible.NumbersCensus
 import Bible.NumbersMarch
 import Bible.NumbersRebellion
 import Bible.NumbersInheritance
+import Bible.ExodusEgyptAgreements
+import Bible.ExodusLawAgreements
+import Bible.ExodusCovenantAgreements
+import Bible.ExodusSanctuaryAgreements
+import Bible.ExodusBondage
+import Bible.ExodusPlagues
+import Bible.ExodusSinai
+import Bible.ExodusTabernacle
+import Bible.ExodusCalf
+import Bible.ExodusBuilding
