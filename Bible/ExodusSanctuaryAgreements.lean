@@ -277,7 +277,7 @@ theorem kindling :
     BurningForTheLawOrToSeparate.sinOfferings 1 2 true = BurningForTheLawOrToSeparate.sinOfferings 1 2 false + 1 ↔ True :=
   ⟨fun _ => trivial, fun _ => by rw [BurningForTheLawOrToSeparate.consequence.2, BurningForTheLawOrToSeparate.textualCase.2]⟩
 
-/-! Exo.35.5 Psa.119.106 |  | What supports the annulment of vows?
+/-! Exo.35.5 Psa.118.106 |  | What supports the annulment of vows?
 “Let every one that is willing and hath a ready heart.” Either Rabbi Yitzḥak’s verse or Ḥananya’s gives it support. -/
 theorem vows (willing sworn : Bool) :
     TwoVersesForAnnullingVows.hasSupport willing sworn = true ↔ willing = true ∨ sworn = true :=
