@@ -353,3 +353,5 @@ import Bible.AmosVisions
 import Bible.LamentVoices
 import Bible.HoseaSigns
 import Bible.HebrewsWitnesses
+import Bible.BaruchExile
+import Bible.StormWitnesses
