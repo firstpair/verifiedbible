@@ -352,3 +352,4 @@ import Bible.HarbourRoutes
 import Bible.AmosVisions
 import Bible.LamentVoices
 import Bible.HoseaSigns
+import Bible.HebrewsWitnesses
