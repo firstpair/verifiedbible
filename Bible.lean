@@ -266,3 +266,14 @@ import Bible.ExodusSinai
 import Bible.ExodusTabernacle
 import Bible.ExodusCalf
 import Bible.ExodusBuilding
+import Bible.GenesisBeginningsAgreements
+import Bible.GenesisPatriarchsAgreements
+import Bible.GenesisJosephAgreements
+import Bible.GenesisCreation
+import Bible.GenesisFlood
+import Bible.GenesisAbram
+import Bible.GenesisPromise
+import Bible.GenesisJacob
+import Bible.GenesisReturn
+import Bible.GenesisJoseph
+import Bible.GenesisEgypt
