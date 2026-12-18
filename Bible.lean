@@ -351,3 +351,4 @@ import Bible.ShipAccounts
 import Bible.HarbourRoutes
 import Bible.AmosVisions
 import Bible.LamentVoices
+import Bible.HoseaSigns
