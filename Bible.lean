@@ -242,3 +242,17 @@ import Bible.InspectionAgreements
 import Bible.Inspections
 import Bible.AltarAndKinship
 import Bible.FieldAndHousehold
+import Bible.PriestlyAgreements
+import Bible.SeparationAndPriesthood
+import Bible.FestivalAgreements
+import Bible.RedemptionAgreements
+import Bible.FeastsAndVows
+import Bible.RitesAndDistinctions
+import Bible.NazariteAgreements
+import Bible.WildernessAgreements
+import Bible.BalaamAgreements
+import Bible.RefugeAgreements
+import Bible.NumbersCensus
+import Bible.NumbersMarch
+import Bible.NumbersRebellion
+import Bible.NumbersInheritance
