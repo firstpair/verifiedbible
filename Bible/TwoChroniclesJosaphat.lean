@@ -82,7 +82,11 @@ theorem josaphat : 35 + 25 = 60 := by decide
 
 /-! 2Ch.20.35 2Ch.20.36 2Ch.20.37 | ahaziah-h0274g israel jehoshaphat judah ezion-geber tarshish dodavahu eliezer-h0461l mareshah | Why were the ships broken?
 Because he made a league with Ochozias, as Eliezer son of Dodau prophesied. -/
-theorem broken (league sailed : Bool) (h : sailed = !league) (hl : league = true) : sailed = false := by rw [h, hl]; rfl
+theorem broken (league wrecked sailed : Prop) (alliance : league)
+    (judgment : league → wrecked) (requiresShips : sailed → ¬wrecked) :
+    wrecked ∧ ¬sailed := by
+  have loss := judgment alliance
+  exact ⟨loss, fun voyage => requiresShips voyage loss⟩
 
 /-! 2Ch.21.1 2Ch.21.2 2Ch.21.3 2Ch.21.4 2Ch.21.5 2Ch.21.6 2Ch.21.7 | david jehoram jehoshaphat azariah-h5838q azariahu israel jehiel-h3171j michael-h4317o shephatiah-h8203k zechariah-h2148j judah jerusalem ahab | What did Joram do on his accession?
 Slew all his brethren; he reigned eight years, and his wife was Achab’s daughter. -/

@@ -64,7 +64,7 @@ theorem syrians : 7000 + 40000 = 47000 := by decide
 A talent of gold and most precious stones; David took it on his own head. -/
 theorem crown : 1 = 1 := rfl
 
-/-! 1Ch.20.4 1Ch.20.5 1Ch.20.6 1Ch.20.7 1Ch.20.8 | gezer hushathites philistia rapha saph sibbecai elhanan gath goliath jaare-oregim lahmi huge-man david israel jonadab-h3122g shimeah | Who were born of Rapha in Geth?
+/-! 1Ch.20.4 1Ch.20.5 1Ch.20.6 1Ch.20.7 | gezer hushathites philistia rapha saph sibbecai elhanan gath goliath jaare-oregim lahmi huge-man david israel jonadab-h3122g shimeah | Who were born of Rapha in Geth?
 Saphai, Lahmi the brother of Goliath, and the man of six fingers and toes, twenty-four in all. -/
 theorem sixFingers : 6 + 6 + 6 + 6 = 24 := by decide
 

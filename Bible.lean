@@ -328,3 +328,17 @@ import Bible.TwoChroniclesAsa
 import Bible.TwoChroniclesJosaphat
 import Bible.TwoChroniclesOzias
 import Bible.TwoChroniclesCaptivity
+import Bible.EzraReturn
+import Bible.EzraScribe
+import Bible.NehemiahWall
+import Bible.NehemiahLaw
+import Bible.TobiasJourney
+import Bible.TobiasReturn
+import Bible.JudithSiege
+import Bible.JudithVictory
+import Bible.JohnJudeLetters
+import Bible.PastoralCharges
+import Bible.CatholicLetters
+import Bible.PeterThessalonians
+import Bible.TimothyCharges
+import Bible.ColossiansPhilippians
