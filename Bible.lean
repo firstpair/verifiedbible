@@ -291,3 +291,16 @@ import Bible.JudgesDeliverers
 import Bible.JudgesAbimelech
 import Bible.JudgesSamson
 import Bible.JudgesNoKing
+import Bible.OneSamuelAgreements
+import Bible.OneSamuelShiloh
+import Bible.OneSamuelKingdom
+import Bible.OneSamuelSaul
+import Bible.OneSamuelDavid
+import Bible.OneSamuelFugitive
+import Bible.OneSamuelGilboa
+import Bible.TwoSamuelAgreements
+import Bible.TwoSamuelHebron
+import Bible.TwoSamuelCovenant
+import Bible.TwoSamuelHouse
+import Bible.TwoSamuelAbsalom
+import Bible.TwoSamuelMighty
