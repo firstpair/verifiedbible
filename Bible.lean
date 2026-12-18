@@ -346,3 +346,5 @@ import Bible.EphesiansReadings
 import Bible.GalatiansReadings
 import Bible.SongRefrains
 import Bible.VoyageToRome
+import Bible.ShipNames
+import Bible.ShipAccounts
