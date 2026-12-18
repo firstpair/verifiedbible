@@ -304,3 +304,16 @@ import Bible.TwoSamuelCovenant
 import Bible.TwoSamuelHouse
 import Bible.TwoSamuelAbsalom
 import Bible.TwoSamuelMighty
+import Bible.OneKingsAgreements
+import Bible.OneKingsThrone
+import Bible.OneKingsTemple
+import Bible.OneKingsDivided
+import Bible.OneKingsDynasties
+import Bible.OneKingsElijah
+import Bible.OneKingsAhab
+import Bible.TwoKingsAgreements
+import Bible.TwoKingsElisha
+import Bible.TwoKingsJehu
+import Bible.TwoKingsSamaria
+import Bible.TwoKingsHezekiah
+import Bible.TwoKingsExile
