@@ -342,3 +342,6 @@ import Bible.CatholicLetters
 import Bible.PeterThessalonians
 import Bible.TimothyCharges
 import Bible.ColossiansPhilippians
+import Bible.EphesiansReadings
+import Bible.GalatiansReadings
+import Bible.SongRefrains
