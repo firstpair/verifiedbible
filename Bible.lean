@@ -317,3 +317,14 @@ import Bible.TwoKingsJehu
 import Bible.TwoKingsSamaria
 import Bible.TwoKingsHezekiah
 import Bible.TwoKingsExile
+import Bible.OneChroniclesNations
+import Bible.OneChroniclesTribes
+import Bible.OneChroniclesReturn
+import Bible.OneChroniclesArk
+import Bible.OneChroniclesHouse
+import Bible.OneChroniclesCourses
+import Bible.TwoChroniclesSolomon
+import Bible.TwoChroniclesAsa
+import Bible.TwoChroniclesJosaphat
+import Bible.TwoChroniclesOzias
+import Bible.TwoChroniclesCaptivity
