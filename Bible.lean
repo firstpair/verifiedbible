@@ -277,3 +277,17 @@ import Bible.GenesisJacob
 import Bible.GenesisReturn
 import Bible.GenesisJoseph
 import Bible.GenesisEgypt
+import Bible.DeuteronomyReview
+import Bible.DeuteronomyCommand
+import Bible.DeuteronomyStatutes
+import Bible.DeuteronomyBlessing
+import Bible.JoshuaJericho
+import Bible.JoshuaKings
+import Bible.JoshuaLots
+import Bible.JoshuaCovenant
+import Bible.JudgesAgreements
+import Bible.JudgesCycles
+import Bible.JudgesDeliverers
+import Bible.JudgesAbimelech
+import Bible.JudgesSamson
+import Bible.JudgesNoKing
