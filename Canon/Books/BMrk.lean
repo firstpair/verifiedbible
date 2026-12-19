@@ -22,17 +22,17 @@ def chapter1 : Chapter := #[
   ⟨"And he was in the desert forty days and forty nights, and was tempted by Satan; and he was with beasts, and the angels ministered to him.", [.«satan»], []⟩, -- Mrk.1.13
   ⟨"And after that John was delivered up, Jesus came into Galilee, preaching the gospel of the kingdom of God,", [.«galilee», .«galilee-douay», .«god», .«jesus», .«jesus-douay», .«john», .«john-douay», .«lord»], []⟩, -- Mrk.1.14
   ⟨"And saying: The time is accomplished, and the kingdom of God is at hand: repent, and believe the gospel.", [.«god», .«lord»], []⟩, -- Mrk.1.15
-  ⟨"And passing by the sea of Galilee, he saw Simon and Andrew his brother, casting nets into the sea (for they were fishermen).", [.«andrew», .«chinnereth», .«galilee-douay», .«peter», .«simon-douay»], [.«Seas & shores», .«Fish & fishing», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.1.16
+  ⟨"And passing by the sea of Galilee, he saw Simon and Andrew his brother, casting nets into the sea (for they were fishermen).", [.«andrew», .«chinnereth», .«galilee-douay», .«jesus», .«peter», .«simon-douay»], [.«Seas & shores», .«Fish & fishing», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.1.16
   ⟨"And Jesus said to them: Come after me, and I will make you to become fishers of men.", [.«jesus», .«jesus-douay»], [.«Fish & fishing», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.1.17
   ⟨"And immediately leaving their nets, they followed him.", [], [.«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Mrk.1.18
-  ⟨"And going on from thence a little farther, he saw James the son of Zebedee, and John his brother, who also were mending their nets in the ship:", [.«james», .«john-douay», .«john-g2491h», .«zebedee»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Mrk.1.19
-  ⟨"And forthwith he called them. And leaving their father Zebedee in the ship with his hired men, they followed him.", [.«zebedee»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Mrk.1.20
+  ⟨"And going on from thence a little farther, he saw James the son of Zebedee, and John his brother, who also were mending their nets in the ship:", [.«james», .«jesus», .«john-douay», .«john-g2491h», .«zebedee»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Mrk.1.19
+  ⟨"And forthwith he called them. And leaving their father Zebedee in the ship with his hired men, they followed him.", [.«jesus», .«zebedee», .«zebedee-crew»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Mrk.1.20
   ⟨"And they entered into Capharnaum, and forthwith upon the sabbath days going into the synagogue, he taught them.", [.«capernaum», .«capharnaum», .«sabbath»], []⟩, -- Mrk.1.21
   ⟨"And they were astonished at his doctrine. For he was teaching them as one having power, and not as the scribes.", [], []⟩, -- Mrk.1.22
-  ⟨"And there was in their synagogue a man with an unclean spirit; and he cried out,", [], []⟩, -- Mrk.1.23
-  ⟨"Saying: What have we to do with thee, Jesus of Nazareth? art thou come to destroy us? I know who thou art, the Holy One of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«nazareth»], []⟩, -- Mrk.1.24
-  ⟨"And Jesus threatened him, saying: Speak no more, and go out of the man.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.1.25
-  ⟨"And the unclean spirit tearing him, and crying out with a loud voice, went out of him.", [], []⟩, -- Mrk.1.26
+  ⟨"And there was in their synagogue a man with an unclean spirit; and he cried out,", [.«man-in-synagogue»], []⟩, -- Mrk.1.23
+  ⟨"Saying: What have we to do with thee, Jesus of Nazareth? art thou come to destroy us? I know who thou art, the Holy One of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-in-synagogue», .«nazareth»], []⟩, -- Mrk.1.24
+  ⟨"And Jesus threatened him, saying: Speak no more, and go out of the man.", [.«jesus», .«jesus-douay», .«man-in-synagogue»], []⟩, -- Mrk.1.25
+  ⟨"And the unclean spirit tearing him, and crying out with a loud voice, went out of him.", [.«man-in-synagogue»], []⟩, -- Mrk.1.26
   ⟨"And they were all amazed, insomuch that they questioned among themselves, saying: What thing is this? what is this new doctrine? for with power he commandeth even the unclean spirits, and they obey him.", [], []⟩, -- Mrk.1.27
   ⟨"And the fame of him was spread forthwith into all the country of Galilee.", [.«galilee», .«galilee-douay»], []⟩, -- Mrk.1.28
   ⟨"And immediately going out of the synagogue they came into the house of Simon and Andrew, with James and John.", [.«andrew», .«james», .«john-douay», .«john-g2491h», .«peter», .«simon-douay»], []⟩, -- Mrk.1.29
@@ -46,33 +46,33 @@ def chapter1 : Chapter := #[
   ⟨"And when they had found him, they said to him: All seek for thee.", [], []⟩, -- Mrk.1.37
   ⟨"And he saith to them: Let us go into the neighbouring towns and cities, that I may preach there also; for to this purpose am I come.", [], []⟩, -- Mrk.1.38
   ⟨"And he was preaching in their synagogues, and in all Galilee, and casting out devils.", [.«galilee», .«galilee-douay»], []⟩, -- Mrk.1.39
-  ⟨"And there came a leper to him, beseeching him, and kneeling down said to him: If thou wilt, thou canst make me clean.", [], []⟩, -- Mrk.1.40
-  ⟨"And Jesus having compassion on him, stretched forth his hand; and touching him, saith to him: I will. Be thou made clean.", [.«jesus-douay»], []⟩, -- Mrk.1.41
-  ⟨"And when he had spoken, immediately the leprosy departed from him, and he was made clean.", [], []⟩, -- Mrk.1.42
-  ⟨"And he strictly charged him, and forthwith sent him away.", [], []⟩, -- Mrk.1.43
-  ⟨"And he saith to him: See thou tell no one; but go, shew thyself to the high priest, and offer for thy cleansing the things that Moses commanded, for a testimony to them.", [.«moses», .«moses-douay»], []⟩, -- Mrk.1.44
-  ⟨"But he being gone out, began to publish and to blaze abroad the word: so that he could not openly go into the city, but was without in desert places: and they flocked to him from all sides.", [], []⟩ -- Mrk.1.45
+  ⟨"And there came a leper to him, beseeching him, and kneeling down said to him: If thou wilt, thou canst make me clean.", [.«leper-cleansed»], []⟩, -- Mrk.1.40
+  ⟨"And Jesus having compassion on him, stretched forth his hand; and touching him, saith to him: I will. Be thou made clean.", [.«jesus», .«jesus-douay», .«leper-cleansed»], []⟩, -- Mrk.1.41
+  ⟨"And when he had spoken, immediately the leprosy departed from him, and he was made clean.", [.«leper-cleansed»], []⟩, -- Mrk.1.42
+  ⟨"And he strictly charged him, and forthwith sent him away.", [.«leper-cleansed»], []⟩, -- Mrk.1.43
+  ⟨"And he saith to him: See thou tell no one; but go, shew thyself to the high priest, and offer for thy cleansing the things that Moses commanded, for a testimony to them.", [.«leper-cleansed», .«moses», .«moses-douay»], []⟩, -- Mrk.1.44
+  ⟨"But he being gone out, began to publish and to blaze abroad the word: so that he could not openly go into the city, but was without in desert places: and they flocked to him from all sides.", [.«leper-cleansed»], []⟩ -- Mrk.1.45
 ]
 
 def chapter2 : Chapter := #[
   ⟨"And again he entered into Capharnaum after some days.", [.«capernaum», .«capharnaum»], []⟩, -- Mrk.2.1
   ⟨"And it was heard that he was in the house, and many came together, so that there was no room; no, not even at the door; and he spoke to them the word.", [], []⟩, -- Mrk.2.2
-  ⟨"And they came to him, bringing one sick of the palsy, who was carried by four.", [], []⟩, -- Mrk.2.3
-  ⟨"And when they could not offer him unto him for the multitude, they uncovered the roof where he was; and opening it, they let down the bed wherein the man sick of the palsy lay.", [], []⟩, -- Mrk.2.4
-  ⟨"And when Jesus had seen their faith, he saith to the sick of the palsy: Son, thy sins are forgiven thee.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.2.5
+  ⟨"And they came to him, bringing one sick of the palsy, who was carried by four.", [.«bearers-of-bed», .«paralytic-on-bed»], []⟩, -- Mrk.2.3
+  ⟨"And when they could not offer him unto him for the multitude, they uncovered the roof where he was; and opening it, they let down the bed wherein the man sick of the palsy lay.", [.«bearers-of-bed», .«paralytic-on-bed»], []⟩, -- Mrk.2.4
+  ⟨"And when Jesus had seen their faith, he saith to the sick of the palsy: Son, thy sins are forgiven thee.", [.«bearers-of-bed», .«jesus», .«jesus-douay», .«paralytic-on-bed»], []⟩, -- Mrk.2.5
   ⟨"And there were some of the scribes sitting there, and thinking in their hearts:", [], []⟩, -- Mrk.2.6
   ⟨"Why doth this man speak thus? he blasphemeth. Who can forgive sins, but God only?", [.«god», .«lord»], []⟩, -- Mrk.2.7
   ⟨"Which Jesus presently knowing in his spirit, that they so thought within themselves, saith to them: Why think you these things in your hearts?", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.2.8
-  ⟨"Which is easier, to say to the sick of the palsy: Thy sins are forgiven thee; or to say: Arise, take up thy bed, and walk?", [], []⟩, -- Mrk.2.9
-  ⟨"But that you may know that the Son of man hath power on earth to forgive sins, (he saith to the sick of the palsy,)", [], []⟩, -- Mrk.2.10
-  ⟨"I say to thee: Arise, take up thy bed, and go into thy house.", [], []⟩, -- Mrk.2.11
-  ⟨"And immediately he arose; and taking up his bed, went his way in the sight of all; so that all wondered and glorified God, saying: We never saw the like.", [.«god», .«lord»], []⟩, -- Mrk.2.12
+  ⟨"Which is easier, to say to the sick of the palsy: Thy sins are forgiven thee; or to say: Arise, take up thy bed, and walk?", [.«paralytic-on-bed»], []⟩, -- Mrk.2.9
+  ⟨"But that you may know that the Son of man hath power on earth to forgive sins, (he saith to the sick of the palsy,)", [.«paralytic-on-bed»], []⟩, -- Mrk.2.10
+  ⟨"I say to thee: Arise, take up thy bed, and go into thy house.", [.«paralytic-on-bed»], []⟩, -- Mrk.2.11
+  ⟨"And immediately he arose; and taking up his bed, went his way in the sight of all; so that all wondered and glorified God, saying: We never saw the like.", [.«god», .«lord», .«paralytic-on-bed»], []⟩, -- Mrk.2.12
   ⟨"And he went forth again to the sea side; and all the multitude came to him, and he taught them.", [], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mrk.2.13
   ⟨"And when he was passing by, he saw Levi the son of Alpheus sitting at the receipt of custom; and he saith to him: Follow me. And rising up, he followed him.", [.«alphaeus», .«levi-douay», .«matthew»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.2.14
   ⟨"And it came to pass, that as he sat at meat in his house, many publicans and sinners sat down together with Jesus and his disciples. For they were many, who also followed him.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.2.15
-  ⟨"And the scribes and the Pharisees, seeing that he ate with publicans and sinners, said to his disiples: Why doth your master eat and drink with publicans and sinners?", [.«pharisee», .«pharisees»], []⟩, -- Mrk.2.16
+  ⟨"And the scribes and the Pharisees, seeing that he ate with publicans and sinners, said to his disciples: Why doth your master eat and drink with publicans and sinners?", [.«pharisee», .«pharisees»], []⟩, -- Mrk.2.16
   ⟨"Jesus hearing this, saith to them: They that are well have no need of a physician, but they that are sick. For I came not to call the just, but sinners.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.2.17
-  ⟨"And the disiples of John and the Pharisees used to fast; and they come and say to him: Why do the disciples of John and of the Pharisees fast; but thy disciples do not fast?", [.«john», .«john-douay», .«pharisee», .«pharisees»], []⟩, -- Mrk.2.18
+  ⟨"And the disciples of John and the Pharisees used to fast; and they come and say to him: Why do the disciples of John and of the Pharisees fast; but thy disciples do not fast?", [.«john», .«john-douay», .«pharisee», .«pharisees»], []⟩, -- Mrk.2.18
   ⟨"And Jesus saith to them: Can the children of the marriage fast, as long as the bridegroom is with them? As long as they have the bridegroom with them, they cannot fast.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.2.19
   ⟨"But the days will come when the bridegroom shall be taken away from them; and then they shall fast in those days.", [], []⟩, -- Mrk.2.20
   ⟨"No man seweth a piece of raw cloth to an old garment: otherwise the new piecing taketh away from the old, and there is made a greater rent.", [.«no»], []⟩, -- Mrk.2.21
@@ -94,7 +94,7 @@ def chapter3 : Chapter := #[
   ⟨"And the Pharisees going out, immediately made a consultation with the Herodians against him, how they might destroy him.", [.«herodian», .«herodians», .«pharisee», .«pharisees»], []⟩, -- Mrk.3.6
   ⟨"But Jesus retired with his disciples to the sea; and a great multitude followed him from Galilee and Judea,", [.«galilee», .«galilee-douay», .«jesus», .«jesus-douay», .«judea», .«judea-douay»], [.«Seas & shores», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.3.7
   ⟨"And from Jerusalem, and from Idumea, and from beyond the Jordan. And they about Tyre and Sidon, a great multitude, hearing the things which he did, came to him.", [.«idumea», .«idumea-douay», .«jerusalem», .«jerusalem-douay», .«jordan», .«jordan-douay», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Rivers & crossings», .«Jordan River», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.3.8
-  ⟨"And he spoke to his disciples that a small ship should wait on him because of the multitude, lest they should throng him.", [], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.3.9
+  ⟨"And he spoke to his disciples that a small ship should wait on him because of the multitude, lest they should throng him.", [.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.3.9
   ⟨"For he healed many, so that they pressed upon him for to touch him, as many as had evils.", [], [.«Sea of Galilee», .«Story passages»]⟩, -- Mrk.3.10
   ⟨"And the unclean spirits, when they saw him, fell down before him: and they cried, saying:", [], []⟩, -- Mrk.3.11
   ⟨"Thou art the Son of God. And he strictly charged them that they should not make him known.", [.«god», .«lord»], []⟩, -- Mrk.3.12
@@ -124,8 +124,8 @@ def chapter3 : Chapter := #[
 ]
 
 def chapter4 : Chapter := #[
-  ⟨"And again he began to teach by the sea side; and a great multitude was gathered together unto him, so that he went up into a ship, and sat in the sea; and all the multitude was upon the land by the sea side.", [], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.4.1
-  ⟨"And he taught them many things in parables, and said unto them in his doctrine:", [], [.«Sea of Galilee», .«Story passages»]⟩, -- Mrk.4.2
+  ⟨"And again he began to teach by the sea side; and a great multitude was gathered together unto him, so that he went up into a ship, and sat in the sea; and all the multitude was upon the land by the sea side.", [.«jesus»], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.4.1
+  ⟨"And he taught them many things in parables, and said unto them in his doctrine:", [.«jesus»], [.«Sea of Galilee», .«Story passages»]⟩, -- Mrk.4.2
   ⟨"Hear ye: Behold, the sower went out to sow.", [], []⟩, -- Mrk.4.3
   ⟨"And whilst he sowed, some fell by the way side, and the birds of the air came and ate it up.", [], []⟩, -- Mrk.4.4
   ⟨"And other some fell upon stony ground, where it had not much earth; and it shot up immediately, because it had no depth of earth.", [], []⟩, -- Mrk.4.5
@@ -158,39 +158,39 @@ def chapter4 : Chapter := #[
   ⟨"And when it is sown, it groweth up, and becometh greater than all herbs, and shooteth out great branches, so that the birds of the air may dwell under the shadow thereof.", [], []⟩, -- Mrk.4.32
   ⟨"And with many such parables, he spoke to them the word, according as they were able to hear.", [], []⟩, -- Mrk.4.33
   ⟨"And without parable he did not speak unto them; but apart, he explained all things to his disciples.", [], []⟩, -- Mrk.4.34
-  ⟨"And he saith to them that day, when evening was come: Let us pass over to the other side.", [], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.35
-  ⟨"And sending away the multitude, they take him even as he was in the ship: and there were other ships with him.", [], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.36
+  ⟨"And he saith to them that day, when evening was come: Let us pass over to the other side.", [.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.35
+  ⟨"And sending away the multitude, they take him even as he was in the ship: and there were other ships with him.", [.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.36
   ⟨"And there arose a great storm of wind, and the waves beat into the ship, so that the ship was filled.", [], [.«Ships & boats», .«Seas & shores», .«Floods & storms», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.4.37
-  ⟨"And he was in the hinder part of the ship, sleeping upon a pillow; and they awake him, and say to him: Master, doth it not concern thee that we perish?", [], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.38
-  ⟨"And rising up, he rebuked the wind, and said to the sea: Peace, be still. And the wind ceased: and there was made a great calm.", [], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.39
-  ⟨"And he said to them: Why are you fearful? have you not faith yet? And they feared exceedingly: and they said one to another: Who is this (thinkest thou) that both wind and sea obey him?", [], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩ -- Mrk.4.40
+  ⟨"And he was in the hinder part of the ship, sleeping upon a pillow; and they awake him, and say to him: Master, doth it not concern thee that we perish?", [.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.38
+  ⟨"And rising up, he rebuked the wind, and said to the sea: Peace, be still. And the wind ceased: and there was made a great calm.", [.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.4.39
+  ⟨"And he said to them: Why are you fearful? have you not faith yet? And they feared exceedingly: and they said one to another: Who is this (thinkest thou) that both wind and sea obey him?", [.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩ -- Mrk.4.40
 ]
 
 def chapter5 : Chapter := #[
   ⟨"And they came over the strait of the sea into the country of the Gerasens.", [.«gerasa», .«gerasens»], [.«Seas & shores», .«Sea of Galilee»]⟩, -- Mrk.5.1
-  ⟨"And as he went out of the ship, immediately there met him out of the monuments a man with an unclean spirit,", [], [.«Ships & boats», .«Sea of Galilee»]⟩, -- Mrk.5.2
-  ⟨"Who had his dwelling in the tombs, and no man now could bind him, not even with chains.", [], []⟩, -- Mrk.5.3
-  ⟨"For having been often bound with fetters and chains, he had burst the chains, and broken the fetters in pieces, and no one could tame him.", [], []⟩, -- Mrk.5.4
-  ⟨"And he was always day and night in the monuments and in the mountains, crying and cutting himself with stones.", [], []⟩, -- Mrk.5.5
-  ⟨"And seeing Jesus afar off, he ran and adored him.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.5.6
-  ⟨"And crying with a loud voice, he said: What have I to do with thee, Jesus the Son of the most high God? I adjure thee by God that thou torment me not.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Mrk.5.7
-  ⟨"For he said unto him: Go out of the man, thou unclean spirit.", [], []⟩, -- Mrk.5.8
-  ⟨"And he asked him: What is thy name? And he saith to him: My name is Legion, for we are many.", [.«legion»], []⟩, -- Mrk.5.9
-  ⟨"And he besought him much, that he would not drive him away out of the country.", [], []⟩, -- Mrk.5.10
+  ⟨"And as he went out of the ship, immediately there met him out of the monuments a man with an unclean spirit,", [.«jesus», .«man-gerasa»], [.«Ships & boats», .«Sea of Galilee»]⟩, -- Mrk.5.2
+  ⟨"Who had his dwelling in the tombs, and no man now could bind him, not even with chains.", [.«man-gerasa»], []⟩, -- Mrk.5.3
+  ⟨"For having been often bound with fetters and chains, he had burst the chains, and broken the fetters in pieces, and no one could tame him.", [.«man-gerasa»], []⟩, -- Mrk.5.4
+  ⟨"And he was always day and night in the monuments and in the mountains, crying and cutting himself with stones.", [.«man-gerasa»], []⟩, -- Mrk.5.5
+  ⟨"And seeing Jesus afar off, he ran and adored him.", [.«jesus», .«jesus-douay», .«man-gerasa»], []⟩, -- Mrk.5.6
+  ⟨"And crying with a loud voice, he said: What have I to do with thee, Jesus the Son of the most high God? I adjure thee by God that thou torment me not.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-gerasa»], []⟩, -- Mrk.5.7
+  ⟨"For he said unto him: Go out of the man, thou unclean spirit.", [.«jesus», .«man-gerasa»], []⟩, -- Mrk.5.8
+  ⟨"And he asked him: What is thy name? And he saith to him: My name is Legion, for we are many.", [.«jesus», .«legion», .«man-gerasa»], []⟩, -- Mrk.5.9
+  ⟨"And he besought him much, that he would not drive him away out of the country.", [.«jesus»], []⟩, -- Mrk.5.10
   ⟨"And there was there near the mountain a great herd of swine, feeding.", [], [.«Sea of Galilee»]⟩, -- Mrk.5.11
   ⟨"And the spirits besought him, saying: Send us into the swine, that we may enter into them.", [], [.«Sea of Galilee»]⟩, -- Mrk.5.12
-  ⟨"And Jesus immediately gave them leave. And the unclean spirits going out, entered into the swine: and the herd with great violence was carried headlong into the sea, being about two thousand, and were stifled in the sea.", [.«jesus-douay»], [.«Seas & shores», .«Sea of Galilee»]⟩, -- Mrk.5.13
-  ⟨"And they that fed them fled, and told it in the city and in the fields. And they went out to see what was done:", [], [.«Sea of Galilee»]⟩, -- Mrk.5.14
-  ⟨"And they came to Jesus, and they see him that was troubled with the devil, sitting, clothed, and well in his wits, and they were afraid.", [.«jesus», .«jesus-douay»], [.«Sea of Galilee»]⟩, -- Mrk.5.15
-  ⟨"And they that had seen it, told them, in what manner he had been dealt with who had the devil; and concerning the swine.", [], [.«Sea of Galilee»]⟩, -- Mrk.5.16
-  ⟨"And they began to pray him that he would depart from their coasts.", [], [.«Seas & shores», .«Sea of Galilee»]⟩, -- Mrk.5.17
-  ⟨"And when he went up into the ship, he that had been troubled with the devil, began to beseech him that he might be with him.", [], [.«Ships & boats», .«Sea of Galilee»]⟩, -- Mrk.5.18
-  ⟨"And he admitted him not, but saith to him: Go into thy house to thy friends, and tell them how great things the Lord hath done for thee, and hath had mercy on thee.", [.«lord», .«lord-douay»], [.«Sea of Galilee»]⟩, -- Mrk.5.19
-  ⟨"And he went his way, and began to publish in Decapolis how great things Jesus had done for him: and all men wondered.", [.«decapolis», .«jesus», .«jesus-douay»], [.«Sea of Galilee»]⟩, -- Mrk.5.20
+  ⟨"And Jesus immediately gave them leave. And the unclean spirits going out, entered into the swine: and the herd with great violence was carried headlong into the sea, being about two thousand, and were stifled in the sea.", [.«jesus», .«jesus-douay»], [.«Seas & shores», .«Sea of Galilee»]⟩, -- Mrk.5.13
+  ⟨"And they that fed them fled, and told it in the city and in the fields. And they went out to see what was done:", [.«herdsmen-gerasa»], [.«Sea of Galilee»]⟩, -- Mrk.5.14
+  ⟨"And they came to Jesus, and they see him that was troubled with the devil, sitting, clothed, and well in his wits, and they were afraid.", [.«jesus», .«jesus-douay», .«man-gerasa»], [.«Sea of Galilee»]⟩, -- Mrk.5.15
+  ⟨"And they that had seen it, told them, in what manner he had been dealt with who had the devil; and concerning the swine.", [.«man-gerasa»], [.«Sea of Galilee»]⟩, -- Mrk.5.16
+  ⟨"And they began to pray him that he would depart from their coasts.", [.«jesus»], [.«Seas & shores», .«Sea of Galilee»]⟩, -- Mrk.5.17
+  ⟨"And when he went up into the ship, he that had been troubled with the devil, began to beseech him that he might be with him.", [.«jesus», .«man-gerasa»], [.«Ships & boats», .«Sea of Galilee»]⟩, -- Mrk.5.18
+  ⟨"And he admitted him not, but saith to him: Go into thy house to thy friends, and tell them how great things the Lord hath done for thee, and hath had mercy on thee.", [.«jesus», .«lord», .«lord-douay», .«man-gerasa»], [.«Sea of Galilee»]⟩, -- Mrk.5.19
+  ⟨"And he went his way, and began to publish in Decapolis how great things Jesus had done for him: and all men wondered.", [.«decapolis», .«jesus», .«jesus-douay», .«man-gerasa»], [.«Sea of Galilee»]⟩, -- Mrk.5.20
   ⟨"And when Jesus had passed again in the ship over the strait, a great multitude assembled together unto him, and he was nigh unto the sea.", [.«jesus», .«jesus-douay»], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee»]⟩, -- Mrk.5.21
   ⟨"And there cometh one of the rulers of the synagogue named Jairus: and seeing him, falleth down at his feet.", [.«jairus»], []⟩, -- Mrk.5.22
-  ⟨"And he besought him much, saying: My daughter is at the point of death, come, lay thy hand upon her, that she may be safe, and may live.", [], []⟩, -- Mrk.5.23
-  ⟨"And he went with him, and a great multitude followed him, and they thronged him.", [], []⟩, -- Mrk.5.24
+  ⟨"And he besought him much, saying: My daughter is at the point of death, come, lay thy hand upon her, that she may be safe, and may live.", [.«daughter-jairus», .«jairus»], []⟩, -- Mrk.5.23
+  ⟨"And he went with him, and a great multitude followed him, and they thronged him.", [.«jairus»], []⟩, -- Mrk.5.24
   ⟨"And a woman who was under an issue of blood twelve years,", [.«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.5.25
   ⟨"And had suffered many things from many physicians; and had spent all that she had, and was nothing the better, but rather worse,", [.«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.5.26
   ⟨"When she had heard of Jesus, came in the crowd behind him, and touched his garment.", [.«jesus», .«jesus-douay», .«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.5.27
@@ -201,15 +201,15 @@ def chapter5 : Chapter := #[
   ⟨"And he looked about to see her who had done this.", [.«woman-twelve-years»], []⟩, -- Mrk.5.32
   ⟨"But the woman fearing and trembling, knowing what was done in her, came and fell down before him, and told him all the truth.", [.«woman-twelve-years»], []⟩, -- Mrk.5.33
   ⟨"And he said to her: Daughter, thy faith hath made thee whole: go in peace, and be thou whole of thy disease.", [.«woman-twelve-years»], []⟩, -- Mrk.5.34
-  ⟨"While he was yet speaking, some come from the ruler of the synagogue’s house, saying: Thy daughter is dead: why dost thou trouble the master any further?", [], []⟩, -- Mrk.5.35
-  ⟨"But Jesus having heard the word that was spoken, saith to the ruler of the synagogue: Fear not, only believe.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.5.36
+  ⟨"While he was yet speaking, some come from the ruler of the synagogue’s house, saying: Thy daughter is dead: why dost thou trouble the master any further?", [.«daughter-jairus», .«jairus»], []⟩, -- Mrk.5.35
+  ⟨"But Jesus having heard the word that was spoken, saith to the ruler of the synagogue: Fear not, only believe.", [.«jairus», .«jesus», .«jesus-douay»], []⟩, -- Mrk.5.36
   ⟨"And he admitted not any man to follow him, but Peter, and James, and John the brother of James.", [.«james», .«john-douay», .«john-g2491h», .«peter»], []⟩, -- Mrk.5.37
-  ⟨"And they come to the house of the ruler of the synagogue; and he seeth a tumult, and people weeping and wailing much.", [], []⟩, -- Mrk.5.38
-  ⟨"And going in, he saith to them: Why make you this ado, and weep? the damsel is not dead, but sleepeth.", [], []⟩, -- Mrk.5.39
-  ⟨"And they laughed him to scorn. But he having put them all out, taketh the father and the mother of the damsel, and them that were with him, and entereth in where the damsel was lying.", [], []⟩, -- Mrk.5.40
-  ⟨"And taking the damsel by the hand, he saith to her: Talitha cumi, which is, being interpreted: Damsel (I say to thee) arise.", [.«talitha»], []⟩, -- Mrk.5.41
-  ⟨"And immediately the damsel rose up, and walked: and she was twelve years old: and they were astonished with a great astonishment.", [], []⟩, -- Mrk.5.42
-  ⟨"And he charged them strictly that no man should know it: and commanded that something should be given her to eat.", [], []⟩ -- Mrk.5.43
+  ⟨"And they come to the house of the ruler of the synagogue; and he seeth a tumult, and people weeping and wailing much.", [.«jairus»], []⟩, -- Mrk.5.38
+  ⟨"And going in, he saith to them: Why make you this ado, and weep? the damsel is not dead, but sleepeth.", [.«daughter-jairus»], []⟩, -- Mrk.5.39
+  ⟨"And they laughed him to scorn. But he having put them all out, taketh the father and the mother of the damsel, and them that were with him, and entereth in where the damsel was lying.", [.«daughter-jairus», .«jairus»], []⟩, -- Mrk.5.40
+  ⟨"And taking the damsel by the hand, he saith to her: Talitha cumi, which is, being interpreted: Damsel (I say to thee) arise.", [.«daughter-jairus», .«talitha»], []⟩, -- Mrk.5.41
+  ⟨"And immediately the damsel rose up, and walked: and she was twelve years old: and they were astonished with a great astonishment.", [.«daughter-jairus»], []⟩, -- Mrk.5.42
+  ⟨"And he charged them strictly that no man should know it: and commanded that something should be given her to eat.", [.«daughter-jairus»], []⟩ -- Mrk.5.43
 ]
 
 def chapter6 : Chapter := #[
@@ -223,7 +223,7 @@ def chapter6 : Chapter := #[
   ⟨"And he commanded them that they should take nothing for the way, but a staff only: no scrip, no bread, nor money in their purse,", [], []⟩, -- Mrk.6.8
   ⟨"But to be shod with sandals, and that they should not put on two coats.", [], []⟩, -- Mrk.6.9
   ⟨"And he said to them: Wheresoever you shall enter into an house, there abide till you depart from that place.", [], []⟩, -- Mrk.6.10
-  ⟨"And whosoever shall not receive you, nor hear you; going forth from thence, shake off the dust from your feet for a testimony to them.", [.«gomorrah», .«sodom»], []⟩, -- Mrk.6.11
+  ⟨"And whosoever shall not receive you, nor hear you; going forth from thence, shake off the dust from your feet for a testimony to them.", [], []⟩, -- Mrk.6.11
   ⟨"And going forth they preached that men should do penance:", [], []⟩, -- Mrk.6.12
   ⟨"And they cast out many devils, and anointed with oil many that were sick, and healed them.", [], []⟩, -- Mrk.6.13
   ⟨"And king Herod heard, (for his name was made manifest,) and he said: John the Baptist is risen again from the dead, and therefore mighty works shew forth themselves in him.", [.«baptist», .«herod», .«john», .«john-douay»], []⟩, -- Mrk.6.14
@@ -234,17 +234,17 @@ def chapter6 : Chapter := #[
   ⟨"Now Herodias laid snares for him: and was desirous to put him to death, and could not.", [.«herodias»], []⟩, -- Mrk.6.19
   ⟨"For Herod feared John, knowing him to be a just and holy man: and kept him, and when he heard him, did many things: and he heard him willingly.", [.«herod», .«john», .«john-douay»], []⟩, -- Mrk.6.20
   ⟨"And when a convenient day was come, Herod made a supper for his birthday, for the princes, and tribunes, and chief men of Galilee.", [.«galilee», .«galilee-douay», .«herod»], []⟩, -- Mrk.6.21
-  ⟨"And when the daughter of the same Herodias had come in, and had danced, and pleased Herod, and them that were at table with him, the king said to the damsel: Ask of me what thou wilt, and I will give it thee.", [.«herod», .«herodias»], []⟩, -- Mrk.6.22
-  ⟨"And he swore to her: Whatsoever thou shalt ask I will give thee, though it be the half of my kingdom.", [], []⟩, -- Mrk.6.23
-  ⟨"Who when she was gone out, said to her mother, What shall I ask? But she said: The head of John the Baptist.", [.«baptist», .«john», .«john-douay»], []⟩, -- Mrk.6.24
-  ⟨"And when she was come in immediately with haste to the king, she asked, saying: I will that forthwith thou give me in a dish, the head of John the Baptist.", [.«baptist», .«john», .«john-douay»], []⟩, -- Mrk.6.25
+  ⟨"And when the daughter of the same Herodias had come in, and had danced, and pleased Herod, and them that were at table with him, the king said to the damsel: Ask of me what thou wilt, and I will give it thee.", [.«herod», .«herodias», .«salome-g2266h»], []⟩, -- Mrk.6.22
+  ⟨"And he swore to her: Whatsoever thou shalt ask I will give thee, though it be the half of my kingdom.", [.«salome-g2266h»], []⟩, -- Mrk.6.23
+  ⟨"Who when she was gone out, said to her mother, What shall I ask? But she said: The head of John the Baptist.", [.«baptist», .«herodias», .«john», .«john-douay», .«salome-g2266h»], []⟩, -- Mrk.6.24
+  ⟨"And when she was come in immediately with haste to the king, she asked, saying: I will that forthwith thou give me in a dish, the head of John the Baptist.", [.«baptist», .«john», .«john-douay», .«salome-g2266h»], []⟩, -- Mrk.6.25
   ⟨"And the king was struck sad. Yet because of his oath, and because of them that were with him at table, he would not displease her:", [], []⟩, -- Mrk.6.26
   ⟨"But sending an executioner, he commanded that his head should be brought in a dish.", [], []⟩, -- Mrk.6.27
-  ⟨"And he beheaded him in the prison, and brought his head in a dish: and gave it to the damsel, and the damsel gave it to her mother.", [], []⟩, -- Mrk.6.28
+  ⟨"And he beheaded him in the prison, and brought his head in a dish: and gave it to the damsel, and the damsel gave it to her mother.", [.«herodias», .«salome-g2266h»], []⟩, -- Mrk.6.28
   ⟨"Which his disciples hearing came, and took his body, and laid it in a tomb.", [], []⟩, -- Mrk.6.29
   ⟨"And the apostles coming together unto Jesus, related to him all things that they had done and taught.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.6.30
   ⟨"And he said to them: Come apart into a desert place, and rest a little. For there were many coming and going: and they had not so much as time to eat.", [], []⟩, -- Mrk.6.31
-  ⟨"And going up into a ship, they went into a desert place apart.", [], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.32
+  ⟨"And going up into a ship, they went into a desert place apart.", [.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.32
   ⟨"And they saw them going away, and many knew: and they ran flocking thither on foot from all the cities, and were there before them.", [], [.«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.33
   ⟨"And Jesus going out saw a great multitude: and he had compassion on them, because they were as sheep not having a shepherd, and he began to teach them many things.", [.«jesus», .«jesus-douay»], [.«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.34
   ⟨"And when the day was now far spent, his disciples came to him, saying: This is a desert place, and the hour is now past:", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.6.35
@@ -253,36 +253,36 @@ def chapter6 : Chapter := #[
   ⟨"And he saith to them: How many loaves have you? go and see. And when they knew, they say: Five, and two fishes.", [], [.«Fish & fishing», .«Sea of Galilee»]⟩, -- Mrk.6.38
   ⟨"And he commanded them that they should make them all sit down by companies upon the green grass.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.6.39
   ⟨"And they sat down in ranks, by hundreds and by fifties.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.6.40
-  ⟨"And when he had taken the five loaves, and the two fishes: looking up to heaven, he blessed, and broke the loaves, and gave to his disciples to set before them: and the two fishes he divided among them all.", [], [.«Fish & fishing», .«Sea of Galilee»]⟩, -- Mrk.6.41
+  ⟨"And when he had taken the five loaves, and the two fishes: looking up to heaven, he blessed, and broke the loaves, and gave to his disciples to set before them: and the two fishes he divided among them all.", [.«jesus»], [.«Fish & fishing», .«Sea of Galilee»]⟩, -- Mrk.6.41
   ⟨"And they all did eat, and had their fill.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.6.42
   ⟨"And they took up the leavings, twelve full baskets of fragments, and of the fishes.", [], [.«Fish & fishing», .«Sea of Galilee»]⟩, -- Mrk.6.43
   ⟨"And they that did eat, were five thousand men.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.6.44
-  ⟨"And immediately he obliged his disciples to go up into the ship, that they might go before him over the water to Bethsaida, whilst he dismissed the people.", [.«bethsaida»], [.«Ships & boats», .«Wells & water», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.45
-  ⟨"And when he had dismissed them, he went up to the mountain to pray.", [], [.«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Mrk.6.46
-  ⟨"And when it was late, the ship was in the midst of the sea, and himself alone on the land.", [], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.47
-  ⟨"And seeing them labouring in rowing, (for the wind was against them,) and about the fourth watch of the night, he cometh to them walking upon the sea, and he would have passed by them.", [], [.«Voyages & harbours», .«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.48
-  ⟨"But they seeing him walking upon the sea, thought it was an apparition, and they cried out.", [], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.49
-  ⟨"For they all saw him, and were troubled. And immediately he spoke with them, and said to them: Have a good heart, it is I, fear ye not.", [], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.50
-  ⟨"And he went up to them into the ship, and the wind ceased: and they were far more astonished within themselves:", [], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.51
+  ⟨"And immediately he obliged his disciples to go up into the ship, that they might go before him over the water to Bethsaida, whilst he dismissed the people.", [.«bethsaida», .«jesus»], [.«Ships & boats», .«Wells & water», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.45
+  ⟨"And when he had dismissed them, he went up to the mountain to pray.", [.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Mrk.6.46
+  ⟨"And when it was late, the ship was in the midst of the sea, and himself alone on the land.", [.«jesus»], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.47
+  ⟨"And seeing them labouring in rowing, (for the wind was against them,) and about the fourth watch of the night, he cometh to them walking upon the sea, and he would have passed by them.", [.«jesus»], [.«Voyages & harbours», .«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.48
+  ⟨"But they seeing him walking upon the sea, thought it was an apparition, and they cried out.", [.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.49
+  ⟨"For they all saw him, and were troubled. And immediately he spoke with them, and said to them: Have a good heart, it is I, fear ye not.", [.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.50
+  ⟨"And he went up to them into the ship, and the wind ceased: and they were far more astonished within themselves:", [.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mrk.6.51
   ⟨"For they understood not concerning the loaves; for their heart was blinded.", [], [.«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Mrk.6.52
-  ⟨"And when they had passed over, they came into the land of Genezareth, and set to the shore.", [.«chinnereth», .«genezareth»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Mrk.6.53
-  ⟨"And when they were gone out of the ship, immediately they knew him:", [], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.54
+  ⟨"And when they had passed over, they came into the land of Genezareth, and set to the shore.", [.«chinnereth», .«genezareth», .«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Mrk.6.53
+  ⟨"And when they were gone out of the ship, immediately they knew him:", [.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.54
   ⟨"And running through that whole country, they began to carry about in beds those that were sick, where they heard he was.", [], [.«Sea of Galilee», .«Story passages»]⟩, -- Mrk.6.55
   ⟨"And whithersoever he entered, into towns or into villages or cities, they laid the sick in the streets, and besought him that they might touch but the hem of his garment: and as many as touched him were made whole.", [], [.«Sea of Galilee», .«Story passages»]⟩ -- Mrk.6.56
 ]
 
 def chapter7 : Chapter := #[
   ⟨"And there assembled together unto him the Pharisees and some of the scribes, coming from Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«pharisee», .«pharisees»], []⟩, -- Mrk.7.1
-  ⟨"And when they had seen some of his disciples eat bread with common, that is, with unwashed hands, they found fault.", [], []⟩, -- Mrk.7.2
-  ⟨"For the Pharisees, and all the Jews eat not without often washing their hands, holding the tradition of the ancients:", [.«jews», .«judah», .«pharisee», .«pharisees»], []⟩, -- Mrk.7.3
-  ⟨"And when they come from the market, unless they be washed, they eat not: and many other things there are that have been delivered to them to observe, the washings of cups and of pots, and of brazen vessels, and of beds.", [], []⟩, -- Mrk.7.4
+  ⟨"And when they had seen some of his disciples eat bread with common, that is, with unwashed hands, they found fault.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.2
+  ⟨"For the Pharisees, and all the Jews eat not without often washing their hands, holding the tradition of the ancients:", [.«jews», .«judah», .«pharisee», .«pharisees»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.3
+  ⟨"And when they come from the market, unless they be washed, they eat not: and many other things there are that have been delivered to them to observe, the washings of cups and of pots, and of brazen vessels, and of beds.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.4
   ⟨"And the Pharisees and scribes asked him: Why do not thy disciples walk according to the tradition of the ancients, but they eat bread with common hands?", [.«pharisee», .«pharisees»], []⟩, -- Mrk.7.5
   ⟨"But he answering, said to them: Well did Isaias prophesy of you hypocrites, as it is written: This people honoureth me with their lips, but their heart is far from me.", [.«isaiah», .«isaias»], []⟩, -- Mrk.7.6
-  ⟨"And in vain to they worship me, teaching doctrines and precepts of men.", [], []⟩, -- Mrk.7.7
-  ⟨"For leaving the commandment of God, you hold the tradition of men, the washing of pots and of cups: and many other things you do like to these.", [.«god», .«lord»], []⟩, -- Mrk.7.8
+  ⟨"And in vain do they worship me, teaching doctrines and precepts of men.", [], []⟩, -- Mrk.7.7
+  ⟨"For leaving the commandment of God, you hold the tradition of men, the washing of pots and of cups: and many other things you do like to these.", [.«god», .«lord»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.8
   ⟨"And he said to them: Well do you make void the commandment of God, that you may keep your own tradition.", [.«god», .«lord»], []⟩, -- Mrk.7.9
   ⟨"For Moses said: Honour thy father and thy mother; and He that shall curse father or mother, dying let him die.", [.«moses», .«moses-douay»], []⟩, -- Mrk.7.10
-  ⟨"But you say: If a man shall say to his father or mother, Corban, (which is a gift,) whatsoever is from me, shall profit thee.", [.«corban»], []⟩, -- Mrk.7.11
+  ⟨"But you say: If a man shall say to his father or mother, Corban, (which is a gift,) whatsoever is from me, shall profit thee.", [.«corban-gift»], []⟩, -- Mrk.7.11
   ⟨"And further you suffer him not to do any thing for his father or mother,", [], []⟩, -- Mrk.7.12
   ⟨"Making void the word of God by your own tradition, which you have given forth. And many other such like things you do.", [.«god», .«lord»], []⟩, -- Mrk.7.13
   ⟨"And calling again the multitude unto him, he said to them: Hear ye me all, and understand.", [], []⟩, -- Mrk.7.14
@@ -295,49 +295,49 @@ def chapter7 : Chapter := #[
   ⟨"For from within out of the heart of men proceed evil thoughts, adulteries, fornications, murders,", [], []⟩, -- Mrk.7.21
   ⟨"Thefts, covetousness, wickedness, deceit, lasciviousness, an evil eye, blasphemy, pride, foolishness.", [], []⟩, -- Mrk.7.22
   ⟨"All these evil things come from within, and defile a man.", [], []⟩, -- Mrk.7.23
-  ⟨"And rising from thence he went into the coasts of Tyre and Sidon: and entering into a house, he would that no man should know it, and he could not be hid.", [.«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mrk.7.24
+  ⟨"And rising from thence he went into the coasts of Tyre and Sidon: and entering into a house, he would that no man should know it, and he could not be hid.", [.«jesus», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mrk.7.24
   ⟨"For a woman as soon as she heard of him, whose daughter had an unclean spirit, came in and fell down at his feet.", [.«syrophoenician-mother», .«tyre-daughter»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.25
-  ⟨"For the woman was a Gentile, a Syrophenician born. And she besought him that he would cast forth the devil out of her daughter.", [.«javan», .«syria», .«syrophoenician-mother», .«tyre-daughter»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.26
+  ⟨"For the woman was a Gentile, a Syrophenician born. And she besought him that he would cast forth the devil out of her daughter.", [.«gentile», .«syria», .«syrophoenician-mother», .«tyre-daughter»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.26
   ⟨"Who said to her: Suffer first the children to be filled: for it is not good to take the bread of the children, and cast it to the dogs.", [.«jesus», .«syrophoenician-mother»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.27
   ⟨"But she answered and said to him: Yea, Lord; for the whelps also eat under the table of the crumbs of the children.", [.«lord», .«lord-douay», .«syrophoenician-mother»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.28
   ⟨"And he said to her: For this saying go thy way, the devil is gone out of thy daughter.", [.«syrophoenician-mother», .«tyre-daughter»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.29
   ⟨"And when she was come into her house, she found the girl lying upon the bed, and that the devil was gone out.", [.«syrophoenician-mother», .«tyre-daughter»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.7.30
-  ⟨"And again going out of the coasts of Tyre, he came by Sidon to the sea of Galilee, through the midst of the coasts of Decapolis.", [.«chinnereth», .«decapolis», .«galilee-douay», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mrk.7.31
-  ⟨"And they bring to him one deaf and dumb; and they besought him that he would lay his hand upon him.", [], [.«Sea of Galilee»]⟩, -- Mrk.7.32
-  ⟨"And taking him from the multitude apart, he put his fingers into his ears, and spitting, he touched his tongue:", [], [.«Sea of Galilee»]⟩, -- Mrk.7.33
-  ⟨"And looking up to heaven, he groaned, and said to him: Ephpheta, which is, Be thou opened.", [], [.«Sea of Galilee»]⟩, -- Mrk.7.34
-  ⟨"And immediately his ears were opened, and the string of his tongue was loosed, and he spoke right.", [], [.«Sea of Galilee»]⟩, -- Mrk.7.35
+  ⟨"And again going out of the coasts of Tyre, he came by Sidon to the sea of Galilee, through the midst of the coasts of Decapolis.", [.«chinnereth», .«decapolis», .«galilee-douay», .«jesus», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mrk.7.31
+  ⟨"And they bring to him one deaf and dumb; and they besought him that he would lay his hand upon him.", [.«man-decapolis»], [.«Sea of Galilee»]⟩, -- Mrk.7.32
+  ⟨"And taking him from the multitude apart, he put his fingers into his ears, and spitting, he touched his tongue:", [.«man-decapolis»], [.«Sea of Galilee»]⟩, -- Mrk.7.33
+  ⟨"And looking up to heaven, he groaned, and said to him: Ephpheta, which is, Be thou opened.", [.«man-decapolis»], [.«Sea of Galilee»]⟩, -- Mrk.7.34
+  ⟨"And immediately his ears were opened, and the string of his tongue was loosed, and he spoke right.", [.«man-decapolis»], [.«Sea of Galilee»]⟩, -- Mrk.7.35
   ⟨"And he charged them that they should tell no man. But the more he charged them, so much the more a great deal did they publish it.", [], [.«Sea of Galilee»]⟩, -- Mrk.7.36
   ⟨"And so much the more did they wonder, saying: He hath done all things well; he hath made both the deaf to hear, and the dumb to speak.", [], [.«Sea of Galilee»]⟩ -- Mrk.7.37
 ]
 
 def chapter8 : Chapter := #[
   ⟨"In those days again, when there was a great multitude, and had nothing to eat; calling his disciples together, he saith to them:", [.«jesus»], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.1
-  ⟨"I have compassion on the multitude, for behold they have now been with me three days, and have nothing to eat.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.2
+  ⟨"I have compassion on the multitude, for behold they have now been with me three days, and have nothing to eat.", [.«jesus»], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.2
   ⟨"And if I shall send them away fasting to their home, they will faint in the way; for some of them came from afar off.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.3
   ⟨"And his disciples answered him: From whence can any one fill them here with bread in the wilderness?", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.4
   ⟨"And he asked them: How many loaves have ye? Who said: Seven.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.5
-  ⟨"And taking the seven loaves, giving thanks, he broke, and gave to his disciples for to set before them; and they set them before the people.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.6
-  ⟨"And they had a few little fishes; and he blessed them, and commanded them to be set before them.", [], [.«Fish & fishing», .«Sea of Galilee»]⟩, -- Mrk.8.7
+  ⟨"And taking the seven loaves, giving thanks, he broke, and gave to his disciples for to set before them; and they set them before the people.", [.«jesus»], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.6
+  ⟨"And they had a few little fishes; and he blessed them, and commanded them to be set before them.", [.«jesus»], [.«Fish & fishing», .«Sea of Galilee»]⟩, -- Mrk.8.7
   ⟨"And they did eat and were filled; and they took up that which was left of the fragments, seven baskets.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.8
   ⟨"And they that had eaten were about four thousand; and he sent them away.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mrk.8.9
-  ⟨"And immediately going up into a ship with his disciples, he came into the parts of Dalmanutha.", [.«magadan»], [.«Ships & boats», .«Sea of Galilee»]⟩, -- Mrk.8.10
+  ⟨"And immediately going up into a ship with his disciples, he came into the parts of Dalmanutha.", [.«jesus», .«magadan»], [.«Ships & boats», .«Sea of Galilee»]⟩, -- Mrk.8.10
   ⟨"And the Pharisees came forth, and began to question with him, asking him a sign from heaven, tempting him.", [.«pharisee», .«pharisees»], [.«Sea of Galilee»]⟩, -- Mrk.8.11
   ⟨"And sighing deeply in spirit, he saith: Why doth this generation seek a sign? Amen, I say to you, a sign shall not be given to this generation.", [], [.«Sea of Galilee»]⟩, -- Mrk.8.12
-  ⟨"And leaving them, he went up again into the ship, and passed to the other side of the water.", [], [.«Ships & boats», .«Wells & water», .«Sea of Galilee»]⟩, -- Mrk.8.13
+  ⟨"And leaving them, he went up again into the ship, and passed to the other side of the water.", [.«jesus»], [.«Ships & boats», .«Wells & water», .«Sea of Galilee»]⟩, -- Mrk.8.13
   ⟨"And they forgot to take bread; and they had but one loaf with them in the ship.", [], [.«Ships & boats», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mrk.8.14
-  ⟨"And he charged them, saying: Take heed and beware of the leaven of the Pharisees, and of the leaven of Herod.", [.«herod», .«pharisee», .«pharisees»], [.«Sea of Galilee»]⟩, -- Mrk.8.15
+  ⟨"And he charged them, saying: Take heed and beware of the leaven of the Pharisees, and of the leaven of Herod.", [.«herod», .«jesus», .«pharisee», .«pharisees»], [.«Sea of Galilee»]⟩, -- Mrk.8.15
   ⟨"And they reasoned among themselves, saying: Because we have no bread.", [], [.«Sea of Galilee»]⟩, -- Mrk.8.16
   ⟨"Which Jesus knowing, saith to them: Why do you reason, because you have no bread? do you not yet know nor understand? have you still your heart blinded?", [.«jesus», .«jesus-douay»], [.«Sea of Galilee»]⟩, -- Mrk.8.17
   ⟨"Having eyes, see you not? and having ears, hear you not? neither do you remember.", [], [.«Sea of Galilee»]⟩, -- Mrk.8.18
-  ⟨"When I broke the five loaves among five thousand, how many baskets full of fragments took you up? They say to him, Twelve.", [], [.«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mrk.8.19
-  ⟨"When also the seven loaves among four thousand, how many baskets of fragments took you up? And they say to him, Seven.", [], [.«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mrk.8.20
-  ⟨"And he said to them: How do you not yet understand?", [], [.«Sea of Galilee»]⟩, -- Mrk.8.21
-  ⟨"And they came to Bethsaida; and they bring to him a blind man, and they besought him that he would touch him.", [.«bethsaida»], []⟩, -- Mrk.8.22
-  ⟨"And taking the blind man by the hand, he led him out of the town; and spitting upon his eyes, laying his hands on him, he asked him if he saw any thing.", [], []⟩, -- Mrk.8.23
-  ⟨"And looking up, he said: I see men as it were trees, walking.", [], []⟩, -- Mrk.8.24
-  ⟨"After that again he laid his hands upon his eyes, and he began to see, and was restored, so that he saw all things clearly.", [], []⟩, -- Mrk.8.25
-  ⟨"And he sent him into his house, saying: Go into thy house, and if thou enter into the town, tell nobody.", [], []⟩, -- Mrk.8.26
+  ⟨"When I broke the five loaves among five thousand, how many baskets full of fragments took you up? They say to him, Twelve.", [.«jesus»], [.«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mrk.8.19
+  ⟨"When also the seven loaves among four thousand, how many baskets of fragments took you up? And they say to him, Seven.", [.«jesus»], [.«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mrk.8.20
+  ⟨"And he said to them: How do you not yet understand?", [.«jesus»], [.«Sea of Galilee»]⟩, -- Mrk.8.21
+  ⟨"And they came to Bethsaida; and they bring to him a blind man, and they besought him that he would touch him.", [.«bethsaida», .«man-bethsaida»], []⟩, -- Mrk.8.22
+  ⟨"And taking the blind man by the hand, he led him out of the town; and spitting upon his eyes, laying his hands on him, he asked him if he saw any thing.", [.«man-bethsaida»], []⟩, -- Mrk.8.23
+  ⟨"And looking up, he said: I see men as it were trees, walking.", [.«man-bethsaida»], []⟩, -- Mrk.8.24
+  ⟨"After that again he laid his hands upon his eyes, and he began to see, and was restored, so that he saw all things clearly.", [.«man-bethsaida»], []⟩, -- Mrk.8.25
+  ⟨"And he sent him into his house, saying: Go into thy house, and if thou enter into the town, tell nobody.", [.«man-bethsaida»], []⟩, -- Mrk.8.26
   ⟨"And Jesus went out, and his disciples, into the towns of Caesarea Philippi. And in the way, he asked his disciples, saying to them: Whom do men say that I am?", [.«caesarea-philippi», .«jesus», .«jesus-douay»], []⟩, -- Mrk.8.27
   ⟨"Who answered him, saying: John the Baptist; but some Elias, and others as one of the prophets.", [.«baptist», .«elias», .«elijah», .«john», .«john-douay»], []⟩, -- Mrk.8.28
   ⟨"Then he saith to them: But whom do you say that I am? Peter answering said to him: Thou art the Christ.", [.«jesus», .«peter»], []⟩, -- Mrk.8.29
@@ -355,7 +355,7 @@ def chapter8 : Chapter := #[
 
 def chapter9 : Chapter := #[
   ⟨"And after six days Jesus taketh with him Peter and James and John, and leadeth them up into an high mountain apart by themselves, and was transfigured before them.", [.«james», .«jesus», .«jesus-douay», .«john-douay», .«john-g2491h», .«peter»], []⟩, -- Mrk.9.1
-  ⟨"And his garments became shining and exceeding white as snow, so as no fuller upon earth can make white.", [], []⟩, -- Mrk.9.2
+  ⟨"And his garments became shining and exceeding white as snow, so as no fuller upon earth can make white.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.9.2
   ⟨"And there appeared to them Elias with Moses; and they were talking with Jesus.", [.«elias», .«elijah», .«jesus», .«jesus-douay», .«moses», .«moses-douay»], []⟩, -- Mrk.9.3
   ⟨"And Peter answering, said to Jesus: Rabbi, it is good for us to be here: and let us make three tabernacles, one for thee, and one for Moses, and one for Elias.", [.«elias», .«elijah», .«jesus», .«jesus-douay», .«moses», .«moses-douay», .«peter», .«rabbi»], []⟩, -- Mrk.9.4
   ⟨"For he knew not what he said: for they were struck with fear.", [], []⟩, -- Mrk.9.5
@@ -363,11 +363,11 @@ def chapter9 : Chapter := #[
   ⟨"And immediately looking about, they saw no man any more, but Jesus only with them.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.9.7
   ⟨"And as they came down from the mountain, he charged them not to tell any man what things they had seen, till the Son of man shall be risen again from the dead.", [], []⟩, -- Mrk.9.8
   ⟨"And they kept the word to themselves; questioning together what that should mean, when he shall be risen from the dead.", [], []⟩, -- Mrk.9.9
-  ⟨"And they asked him, saying: Why then do the Pharisees and scribes say that Elias must come first?", [.«elias», .«elijah», .«pharisees»], []⟩, -- Mrk.9.10
+  ⟨"And they asked him, saying: Why then do the Pharisees and scribes say that Elias must come first?", [.«elias», .«elijah», .«pharisee», .«pharisees»], []⟩, -- Mrk.9.10
   ⟨"Who answering, said to them: Elias, when he shall come first, shall restore all things; and as it is written of the Son of man, that he must suffer many things and be despised.", [.«elias», .«elijah»], []⟩, -- Mrk.9.11
   ⟨"But I say to you, that Elias also is come, (and they have done to him whatsoever they would,) as it is written of him.", [.«elias», .«elijah»], []⟩, -- Mrk.9.12
   ⟨"And coming to his disciples, he saw a great multitude about them, and the scribes disputing with them.", [], []⟩, -- Mrk.9.13
-  ⟨"And presently all the people seeing Jesus, were astonished and struck with fear; and running to him, they saluted him.", [.«jesus-douay»], []⟩, -- Mrk.9.14
+  ⟨"And presently all the people seeing Jesus, were astonished and struck with fear; and running to him, they saluted him.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.9.14
   ⟨"And he asked them: What do you question about among you?", [], []⟩, -- Mrk.9.15
   ⟨"And one of the multitude, answering, said: Master, I have brought my son to thee, having a dumb spirit.", [.«boy-after-descent», .«father-after-descent»], []⟩, -- Mrk.9.16
   ⟨"Who, wheresoever he taketh him, dasheth him, and he foameth, and gnasheth with the teeth, and pineth away; and I spoke to thy disciples to cast him out, and they could not.", [.«boy-after-descent», .«father-after-descent»], []⟩, -- Mrk.9.17
@@ -383,7 +383,7 @@ def chapter9 : Chapter := #[
   ⟨"And when he was come into the house, his disciples secretly asked him: Why could not we cast him out?", [], []⟩, -- Mrk.9.27
   ⟨"And he said to them: This kind can go out by nothing, but by prayer and fasting.", [], []⟩, -- Mrk.9.28
   ⟨"And departing from thence, they passed through Galilee, and he would not that any man should know it.", [.«galilee», .«galilee-douay»], []⟩, -- Mrk.9.29
-  ⟨"And he taught his disciple, and said to them: The Son of man shall be betrayed into the hands of men, and they shall kill him; and after that he is killed, he shall rise again the third day.", [], []⟩, -- Mrk.9.30
+  ⟨"And he taught his disciples, and said to them: The Son of man shall be betrayed into the hands of men, and they shall kill him; and after that he is killed, he shall rise again the third day.", [], []⟩, -- Mrk.9.30
   ⟨"But they understood not the word, and they were afraid to ask him.", [], []⟩, -- Mrk.9.31
   ⟨"And they came to Capharnaum. And when they were in the house, he asked them: What did you treat of in the way?", [.«capernaum», .«capharnaum»], []⟩, -- Mrk.9.32
   ⟨"But they held their peace, for in the way they had disputed among themselves, which of them should be the greatest.", [], []⟩, -- Mrk.9.33
@@ -396,11 +396,11 @@ def chapter9 : Chapter := #[
   ⟨"For whosoever shall give you to drink a cup of water in my name, because you belong to Christ: amen I say to you, he shall not lose his reward.", [.«jesus»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mrk.9.40
   ⟨"And whosoever shall scandalize one of these little ones that believe in me; it were better for him that a millstone were hanged around his neck, and he were cast into the sea.", [], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mrk.9.41
   ⟨"And if thy hand scandalize thee, cut it off: it is better for thee to enter into life, maimed, than having two hands to go into hell, into unquenchable fire:", [.«sheol»], []⟩, -- Mrk.9.42
-  ⟨"Where there worm dieth not, and the fire is not extinguished.", [], []⟩, -- Mrk.9.43
+  ⟨"Where their worm dieth not, and the fire is not extinguished.", [], []⟩, -- Mrk.9.43
   ⟨"And if thy foot scandalize thee, cut it off. It is better for thee to enter lame into life everlasting, than having two feet, to be cast into the hell of unquenchable fire:", [.«sheol»], []⟩, -- Mrk.9.44
   ⟨"Where their worm dieth not, and the fire is not extinguished.", [], []⟩, -- Mrk.9.45
   ⟨"And if thy eye scandalize thee, pluck it out. It is better for thee with one eye to enter into the kingdom of God, than having two eyes to be cast into the hell of fire:", [.«god», .«lord», .«sheol»], []⟩, -- Mrk.9.46
-  ⟨"Where the worm dieth not, and the fire is not extinguished.", [], []⟩, -- Mrk.9.47
+  ⟨"Where their worm dieth not, and the fire is not extinguished.", [], []⟩, -- Mrk.9.47
   ⟨"For every one shall be salted with fire: and every victim shall be salted with salt.", [], []⟩, -- Mrk.9.48
   ⟨"Salt is good. But if the salt became unsavoury; wherewith will you season it? Have salt in you, and have peace among you.", [], []⟩ -- Mrk.9.49
 ]
@@ -452,16 +452,16 @@ def chapter10 : Chapter := #[
   ⟨"And whosoever will be first among you, shall be the servant of all.", [], []⟩, -- Mrk.10.44
   ⟨"For the Son of man also is not come to be ministered unto, but to minister, and to give his life a redemption for many.", [], []⟩, -- Mrk.10.45
   ⟨"And they came to Jericho: and as he went out of Jericho, with his disciples, and a very great multitude, Bartimeus the blind man, the son of Timeus, sat by the way side begging.", [.«bartimaeus», .«jericho», .«jericho-douay», .«timaeus»], []⟩, -- Mrk.10.46
-  ⟨"Who when he had heard, that it was Jesus of Nazareth, began to cry out, and to say: Jesus son of David, have mercy on me.", [.«david», .«david-douay», .«jesus», .«jesus-douay», .«nazareth»], []⟩, -- Mrk.10.47
-  ⟨"And many rebuked him, that he might hold his peace; but he cried a great deal the more: Son of David, have mercy on me.", [.«david», .«david-douay»], []⟩, -- Mrk.10.48
-  ⟨"And Jesus, standing still, commanded him to be called. And they call the blind man, saying to him: Be of better comfort: arise, he calleth thee.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.10.49
-  ⟨"Who casting off his garment leaped up, and came to him.", [.«jesus»], []⟩, -- Mrk.10.50
-  ⟨"And Jesus answering, said to him: What wilt thou that I should do to thee? And the blind man said to him: Rabboni, that I may see.", [.«jesus», .«jesus-douay», .«rabbi»], []⟩, -- Mrk.10.51
-  ⟨"And Jesus saith to him: Go thy way, thy faith hath made thee whole. And immediately he saw, and followed him in the way.", [.«jesus», .«jesus-douay»], []⟩ -- Mrk.10.52
+  ⟨"Who when he had heard, that it was Jesus of Nazareth, began to cry out, and to say: Jesus son of David, have mercy on me.", [.«bartimaeus», .«david», .«david-douay», .«jesus», .«jesus-douay», .«nazareth»], []⟩, -- Mrk.10.47
+  ⟨"And many rebuked him, that he might hold his peace; but he cried a great deal the more: Son of David, have mercy on me.", [.«bartimaeus», .«david», .«david-douay»], []⟩, -- Mrk.10.48
+  ⟨"And Jesus, standing still, commanded him to be called. And they call the blind man, saying to him: Be of better comfort: arise, he calleth thee.", [.«bartimaeus», .«jesus», .«jesus-douay»], []⟩, -- Mrk.10.49
+  ⟨"Who casting off his garment leaped up, and came to him.", [.«bartimaeus», .«jesus»], []⟩, -- Mrk.10.50
+  ⟨"And Jesus answering, said to him: What wilt thou that I should do to thee? And the blind man said to him: Rabboni, that I may see.", [.«bartimaeus», .«jesus», .«jesus-douay», .«rabbi»], []⟩, -- Mrk.10.51
+  ⟨"And Jesus saith to him: Go thy way, thy faith hath made thee whole. And immediately he saw, and followed him in the way.", [.«bartimaeus», .«jesus», .«jesus-douay»], []⟩ -- Mrk.10.52
 ]
 
 def chapter11 : Chapter := #[
-  ⟨"And when they were drawing near to Jerusalem and to Bethania at the mount of Olives, he sendeth two of his disciples,", [.«bethania», .«bethany», .«bethphage», .«jerusalem», .«jerusalem-douay», .«olives-mount»], []⟩, -- Mrk.11.1
+  ⟨"And when they were drawing near to Jerusalem and to Bethania at the mount of Olives, he sendeth two of his disciples,", [.«bethania», .«bethany», .«jerusalem», .«jerusalem-douay», .«olives-mount»], []⟩, -- Mrk.11.1
   ⟨"And saith to them: Go into the village that is over against you, and immediately at your coming in thither, you shall find a colt tied, upon which no man yet hath sat: loose him, and bring him.", [], []⟩, -- Mrk.11.2
   ⟨"And if any man shall say to you, What are you doing? say ye that the Lord hath need of him: and immediately he will let him come hither.", [.«lord», .«lord-douay»], []⟩, -- Mrk.11.3
   ⟨"And going their way, they found the colt tied before the gate without, in the meeting of two ways: and they loose him.", [], []⟩, -- Mrk.11.4
@@ -524,23 +524,23 @@ def chapter12 : Chapter := #[
   ⟨"For when they shall rise again from the dead, they shall neither marry, nor be married, but are as the angels in heaven.", [], []⟩, -- Mrk.12.25
   ⟨"And as concerning the dead that they rise again, have you not read in the book of Moses, how in the bush God spoke to him, saying: I am the God of Abraham, and the God of Isaac, and the God of Jacob?", [.«abraham», .«abraham-douay», .«god», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«lord», .«moses», .«moses-douay»], []⟩, -- Mrk.12.26
   ⟨"He is not the God of the dead, but of the living. You therefore do greatly err.", [.«god», .«lord»], []⟩, -- Mrk.12.27
-  ⟨"And there came one of the scribes that had heard them reasoning together, and seeing that he had answered them well, asked him which was the first commandment of all.", [], []⟩, -- Mrk.12.28
+  ⟨"And there came one of the scribes that had heard them reasoning together, and seeing that he had answered them well, asked him which was the first commandment of all.", [.«scribe-commandments»], []⟩, -- Mrk.12.28
   ⟨"And Jesus answered him: The first commandment of all is, Hear, O Israel: the Lord thy God is one God.", [.«god», .«israel», .«israel-douay», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Mrk.12.29
   ⟨"And thou shalt love the Lord thy God, with thy whole heart, and with thy whole soul, and with thy whole mind, and with thy whole strength. This is the first commandment.", [.«god», .«lord», .«lord-douay»], []⟩, -- Mrk.12.30
   ⟨"And the second is like to it: Thou shalt love thy neighbour as thyself. There is no other commandment greater than these.", [], []⟩, -- Mrk.12.31
-  ⟨"And the scribe said to him: Well, Master, thou hast said in truth, that there is one God, and there is no other besides him.", [.«god», .«lord»], []⟩, -- Mrk.12.32
-  ⟨"And that he should be loved with the whole heart, and with the whole understanding, and with the whole soul, and with the whole strength; and to love one’s neighbour as one’s self, is a greater thing than all holocausts and sacrifices.", [], []⟩, -- Mrk.12.33
-  ⟨"And Jesus seeing that he had answered wisely, said to him: Thou art not far from the kingdom of God. And no man after that durst ask him any question.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Mrk.12.34
+  ⟨"And the scribe said to him: Well, Master, thou hast said in truth, that there is one God, and there is no other besides him.", [.«god», .«lord», .«scribe-commandments»], []⟩, -- Mrk.12.32
+  ⟨"And that he should be loved with the whole heart, and with the whole understanding, and with the whole soul, and with the whole strength; and to love one’s neighbour as one’s self, is a greater thing than all holocausts and sacrifices.", [.«scribe-commandments»], []⟩, -- Mrk.12.33
+  ⟨"And Jesus seeing that he had answered wisely, said to him: Thou art not far from the kingdom of God. And no man after that durst ask him any question.", [.«god», .«jesus», .«jesus-douay», .«lord», .«scribe-commandments»], []⟩, -- Mrk.12.34
   ⟨"And Jesus answering, said, teaching in the temple: How do the scribes say, that Christ is the son of David?", [.«david», .«david-douay», .«jesus», .«jesus-douay»], []⟩, -- Mrk.12.35
   ⟨"For David himself saith by the Holy Ghost: The Lord said to my Lord, Sit on my right hand, until I make thy enemies thy footstool.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Mrk.12.36
   ⟨"David therefore himself calleth him Lord, and whence is he then his son? And a great multitude heard him gladly.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Mrk.12.37
   ⟨"And he said to them in his doctrine: Beware of the scribes, who love to walk in long robes, and to be saluted in the marketplace,", [], []⟩, -- Mrk.12.38
   ⟨"And to sit in the first chairs, in the synagogues, and to have the highest places at suppers:", [], []⟩, -- Mrk.12.39
   ⟨"Who devour the houses of widows under the pretence of long prayer: these shall receive greater judgment.", [], []⟩, -- Mrk.12.40
-  ⟨"And Jesus sitting over against the treasury, beheld how the people cast money into the treasury, and many that were rich cast in much.", [.«jesus-douay»], []⟩, -- Mrk.12.41
-  ⟨"And there came a certain poor widow, and she cast in two mites, which make a farthing.", [], []⟩, -- Mrk.12.42
-  ⟨"And calling his disciples together, he saith to them: Amen I say to you, this poor widow hath cast in more than all they who have cast into the treasury.", [], []⟩, -- Mrk.12.43
-  ⟨"For all they did cast in of their abundance; but she of her want cast in all she had, even her whole living.", [], []⟩ -- Mrk.12.44
+  ⟨"And Jesus sitting over against the treasury, beheld how the people cast money into the treasury, and many that were rich cast in much.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.12.41
+  ⟨"And there came a certain poor widow, and she cast in two mites, which make a farthing.", [.«widow-treasury»], []⟩, -- Mrk.12.42
+  ⟨"And calling his disciples together, he saith to them: Amen I say to you, this poor widow hath cast in more than all they who have cast into the treasury.", [.«widow-treasury»], []⟩, -- Mrk.12.43
+  ⟨"For all they did cast in of their abundance; but she of her want cast in all she had, even her whole living.", [.«widow-treasury»], []⟩ -- Mrk.12.44
 ]
 
 def chapter13 : Chapter := #[
@@ -557,7 +557,7 @@ def chapter13 : Chapter := #[
   ⟨"And when they shall lead you and deliver you up, be not thoughtful beforehand what you shall speak; but whatsoever shall be given you in that hour, that speak ye. For it is not you that speak, but the Holy Ghost.", [], []⟩, -- Mrk.13.11
   ⟨"And the brother shall betray his brother unto death, and the father his son; and children shall rise up against the parents, and shall work their death.", [], []⟩, -- Mrk.13.12
   ⟨"And you shall be hated by all men for my name’s sake. But he that shall endure unto the end, he shall be saved.", [], []⟩, -- Mrk.13.13
-  ⟨"And when you shall see the abomination of desolation, standing where it ought not: he that readeth let him understand: then let them that are in Judea, flee unto the mountains:", [.«daniel», .«judea», .«judea-douay»], []⟩, -- Mrk.13.14
+  ⟨"And when you shall see the abomination of desolation, standing where it ought not: he that readeth let him understand: then let them that are in Judea, flee unto the mountains:", [.«judea», .«judea-douay»], []⟩, -- Mrk.13.14
   ⟨"And let him that is on the housetop, not go down into the house, nor enter therein to take any thing out of the house:", [], []⟩, -- Mrk.13.15
   ⟨"And let him that shall be in the field, not turn back to take up his garment.", [], []⟩, -- Mrk.13.16
   ⟨"And woe to them that are with child, and that give suck in those days.", [], []⟩, -- Mrk.13.17
@@ -613,7 +613,7 @@ def chapter14 : Chapter := #[
   ⟨"And Jesus saith to them: You will all be scandalized in my regard this night; for it is written, I will strike the shepherd, and the sheep shall be dispersed.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.14.27
   ⟨"But after I shall be risen again, I will go before you into Galilee.", [.«galilee», .«galilee-douay»], []⟩, -- Mrk.14.28
   ⟨"But Peter saith to him: Although all shall be scandalized in thee, yet not I.", [.«peter»], []⟩, -- Mrk.14.29
-  ⟨"And Jesus saith to him: Amen I say to thee, today, even in this night, before the cock crow twice, thou shall deny me thrice.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.14.30
+  ⟨"And Jesus saith to him: Amen I say to thee, today, even in this night, before the cock crow twice, thou shalt deny me thrice.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.14.30
   ⟨"But he spoke the more vehemently: Although I should die together with thee, I will not deny thee. And in like manner also said they all.", [], []⟩, -- Mrk.14.31
   ⟨"And they came to a farm called Gethsemani. And he saith to his disciples: Sit you here, while I pray.", [.«gethsemane», .«gethsemani»], []⟩, -- Mrk.14.32
   ⟨"And he taketh Peter and James and John with him; and he began to fear and to be heavy.", [.«james», .«john-douay», .«john-g2491h», .«peter»], []⟩, -- Mrk.14.33
@@ -622,7 +622,7 @@ def chapter14 : Chapter := #[
   ⟨"And he saith: Abba, Father, all things are possible to thee: remove this chalice from me; but not what I will, but what thou wilt.", [.«lord»], []⟩, -- Mrk.14.36
   ⟨"And he cometh, and findeth them sleeping. And he saith to Peter: Simon, sleepest thou? couldst thou not watch one hour?", [.«peter», .«simon-douay»], []⟩, -- Mrk.14.37
   ⟨"Watch ye, and pray that you enter not into temptation. The spirit indeed is willing, but the flesh is weak.", [], []⟩, -- Mrk.14.38
-  ⟨"A going away again, he prayed, saying the same words.", [], []⟩, -- Mrk.14.39
+  ⟨"And going away again, he prayed, saying the same words.", [], []⟩, -- Mrk.14.39
   ⟨"And when he returned, he found them again asleep, (for their eyes were heavy,) and they knew not what to answer him.", [], []⟩, -- Mrk.14.40
   ⟨"And he cometh the third time, and saith to them: Sleep ye now, and take your rest. It is enough: the hour is come: behold the Son of man shall be betrayed into the hands of sinners.", [], []⟩, -- Mrk.14.41
   ⟨"Rise up, let us go. Behold, he that will betray me is at hand.", [], []⟩, -- Mrk.14.42
@@ -630,12 +630,12 @@ def chapter14 : Chapter := #[
   ⟨"And he that betrayed him, had given them a sign, saying: Whomsoever I shall kiss, that is he; lay hold on him, and lead him away carefully.", [], []⟩, -- Mrk.14.44
   ⟨"And when he was come, immediately going up to him, he saith: Hail, Rabbi; and he kissed him.", [.«rabbi»], []⟩, -- Mrk.14.45
   ⟨"But they laid hands on him, and held him.", [], []⟩, -- Mrk.14.46
-  ⟨"An one of them that stood by, drawing a sword, struck a servant of the chief priest, and cut off his ear.", [], []⟩, -- Mrk.14.47
+  ⟨"And one of them that stood by, drawing a sword, struck a servant of the chief priest, and cut off his ear.", [.«servant-at-arrest»], []⟩, -- Mrk.14.47
   ⟨"And Jesus answering, said to them: Are you come out as to a robber, with swords and staves to apprehend me?", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.14.48
   ⟨"I was daily with you in the temple teaching, and you did not lay hands on me. But that the scriptures may be fulfilled.", [], []⟩, -- Mrk.14.49
   ⟨"Then his disciples leaving him, all fled away.", [], []⟩, -- Mrk.14.50
-  ⟨"And a certain young man followed him, having a linen cloth cast about his naked body; and they laid hold on him.", [], []⟩, -- Mrk.14.51
-  ⟨"But he, casting off the linen cloth, fled from them naked.", [], []⟩, -- Mrk.14.52
+  ⟨"And a certain young man followed him, having a linen cloth cast about his naked body; and they laid hold on him.", [.«young-man-linen»], []⟩, -- Mrk.14.51
+  ⟨"But he, casting off the linen cloth, fled from them naked.", [.«young-man-linen»], []⟩, -- Mrk.14.52
   ⟨"And they brought Jesus to the high priest; and all the priests and the scribes and the ancients assembled together.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.14.53
   ⟨"And Peter followed him from afar off, even into the court of the high priest; and he sat with the servants at the fire, and warmed himself.", [.«peter»], []⟩, -- Mrk.14.54
   ⟨"And the chief priests and all the council sought for evidence against Jesus, that they might put him to death, and found none.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.14.55
@@ -697,25 +697,25 @@ def chapter15 : Chapter := #[
   ⟨"And one running and filling a sponge with vinegar, and putting it upon a reed, gave him to drink, saying: Stay, let us see if Elias come to take him down.", [.«elias», .«elijah»], []⟩, -- Mrk.15.36
   ⟨"And Jesus having cried out with a loud voice, gave up the ghost.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.15.37
   ⟨"And the veil of the temple was rent in two, from the top to the bottom.", [], []⟩, -- Mrk.15.38
-  ⟨"And the centurion who stood over against him, seeing that crying out in this manner he had given up the ghost, said: Indeed this man was the son of God.", [.«god», .«lord»], []⟩, -- Mrk.15.39
+  ⟨"And the centurion who stood over against him, seeing that crying out in this manner he had given up the ghost, said: Indeed this man was the son of God.", [.«centurion-cross», .«god», .«lord»], []⟩, -- Mrk.15.39
   ⟨"And there were also women looking on afar off: among whom was Mary Magdalen, and Mary the mother of James the less and of Joseph, and Salome:", [.«james-g2385h», .«joseph-douay», .«joses», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«salome»], []⟩, -- Mrk.15.40
   ⟨"Who also when he was in Galilee followed him, and ministered to him, and many other women that came up with him to Jerusalem.", [.«galilee», .«galilee-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Mrk.15.41
   ⟨"And when evening was now come, (because it was the Parasceve, that is, the day before the sabbath,)", [.«preparation-festival», .«sabbath»], []⟩, -- Mrk.15.42
   ⟨"Joseph of Arimathea, a noble counsellor, who was also himself looking for the kingdom of God, came and went in boldly to Pilate, and begged the body of Jesus.", [.«arimathea», .«god», .«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501i», .«lord», .«pilate»], []⟩, -- Mrk.15.43
-  ⟨"But Pilate wondered that he should be already dead. And sending for the centurion, he asked him if he were already dead.", [.«pilate»], []⟩, -- Mrk.15.44
-  ⟨"And when he had understood it by the centurion, he gave the body to Joseph.", [.«joseph-douay», .«joseph-g2501i»], []⟩, -- Mrk.15.45
-  ⟨"And Joseph buying fine linen, and taking him down, wrapped him up in the fine linen, and laid him in a sepulchre which was hewed out of a rock. And he rolled a stone to the door of the sepulchre.", [.«joseph-douay»], []⟩, -- Mrk.15.46
-  ⟨"And Mary Magdalen, and Mary the mother of Joseph, beheld where he was laid.", [.«joseph-douay», .«joses», .«magdalen», .«mary», .«mary-magdalene»], []⟩ -- Mrk.15.47
+  ⟨"But Pilate wondered that he should be already dead. And sending for the centurion, he asked him if he were already dead.", [.«centurion-cross», .«pilate»], []⟩, -- Mrk.15.44
+  ⟨"And when he had understood it by the centurion, he gave the body to Joseph.", [.«centurion-cross», .«joseph-douay», .«joseph-g2501i»], []⟩, -- Mrk.15.45
+  ⟨"And Joseph buying fine linen, and taking him down, wrapped him up in the fine linen, and laid him in a sepulchre which was hewed out of a rock. And he rolled a stone to the door of the sepulchre.", [.«joseph-douay», .«joseph-g2501i»], []⟩, -- Mrk.15.46
+  ⟨"And Mary Magdalen, and Mary the mother of Joseph, beheld where he was laid.", [.«joseph-douay», .«joses», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩ -- Mrk.15.47
 ]
 
 def chapter16 : Chapter := #[
-  ⟨"And when the sabbath was past, Mary Magdalen, and Mary the mother of James, and Salome, bought sweet spices, that coming, they might anoint Jesus.", [.«james-g2385h», .«jesus-douay», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«sabbath», .«salome»], []⟩, -- Mrk.16.1
+  ⟨"And when the sabbath was past, Mary Magdalen, and Mary the mother of James, and Salome, bought sweet spices, that coming, they might anoint Jesus.", [.«james-g2385h», .«jesus», .«jesus-douay», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«sabbath», .«salome»], []⟩, -- Mrk.16.1
   ⟨"And very early in the morning, the first day of the week, they come to the sepulchre, the sun being now risen.", [.«sabbath»], []⟩, -- Mrk.16.2
   ⟨"And they said one to another: Who shall roll us back the stone from the door of the sepulchre?", [], []⟩, -- Mrk.16.3
   ⟨"And looking, they saw the stone rolled back. For it was very great.", [], []⟩, -- Mrk.16.4
-  ⟨"And entering into the sepulchre, they saw a young man sitting on the right side, clothed with a white robe: and they were astonished.", [], []⟩, -- Mrk.16.5
-  ⟨"Who saith to them: Be not affrighted; you seek Jesus of Nazareth, who was crucified: he is risen, he is not here, behold the place where they laid him.", [.«jesus», .«jesus-douay», .«nazareth», .«peter»], []⟩, -- Mrk.16.6
-  ⟨"But go, tell his disciples and Peter that he goeth before you into Galilee; there you shall see him, as he told you.", [.«galilee», .«galilee-douay», .«peter»], []⟩, -- Mrk.16.7
+  ⟨"And entering into the sepulchre, they saw a young man sitting on the right side, clothed with a white robe: and they were astonished.", [.«young-man-tomb»], []⟩, -- Mrk.16.5
+  ⟨"Who saith to them: Be not affrighted; you seek Jesus of Nazareth, who was crucified: he is risen, he is not here, behold the place where they laid him.", [.«jesus», .«jesus-douay», .«nazareth», .«young-man-tomb»], []⟩, -- Mrk.16.6
+  ⟨"But go, tell his disciples and Peter that he goeth before you into Galilee; there you shall see him, as he told you.", [.«galilee», .«galilee-douay», .«peter», .«young-man-tomb»], []⟩, -- Mrk.16.7
   ⟨"But they going out, fled from the sepulchre. For a trembling and fear had seized them: and they said nothing to any man; for they were afraid.", [], []⟩, -- Mrk.16.8
   ⟨"But he rising early the first day of the week, appeared first to Mary Magdalen, out of whom he had cast seven devils.", [.«magdalen», .«mary-magdalene», .«sabbath»], []⟩, -- Mrk.16.9
   ⟨"She went and told them that had been with him, who were mourning and weeping.", [], []⟩, -- Mrk.16.10
@@ -727,7 +727,7 @@ def chapter16 : Chapter := #[
   ⟨"He that believeth and is baptized, shall be saved: but he that believeth not shall be condemned.", [], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mrk.16.16
   ⟨"And these signs shall follow them that believe: In my name they shall cast out devils: they shall speak with new tongues.", [], []⟩, -- Mrk.16.17
   ⟨"They shall take up serpents; and if they shall drink any deadly thing, it shall not hurt them: they shall lay their hands upon the sick, and they shall recover.", [], []⟩, -- Mrk.16.18
-  ⟨"And the Lord Jesus, after he had spoken to them, was taken up into heaven, and sitteth on the right hand of God.", [.«god», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Mrk.16.19
+  ⟨"And the Lord Jesus, after he had spoken to them, was taken up into heaven, and sitteth on the right hand of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Mrk.16.19
   ⟨"But they going forth preached every where: the Lord working withal, and confirming the word with signs that followed.", [.«lord», .«lord-douay»], []⟩ -- Mrk.16.20
 ]
 

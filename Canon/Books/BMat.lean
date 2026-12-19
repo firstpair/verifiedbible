@@ -230,9 +230,9 @@ def chapter7 : Chapter := #[
 
 def chapter8 : Chapter := #[
   ⟨"And when he was come down from the mountain, great multitudes followed him:", [], []⟩, -- Mat.8.1
-  ⟨"And behold a leper came and adored him, saying: Lord, if thou wilt, thou canst make me clean.", [.«lord», .«lord-douay»], []⟩, -- Mat.8.2
-  ⟨"And Jesus stretching forth his hand, touched him, saying: I will, be thou made clean. And forthwith his leprosy was cleansed.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.8.3
-  ⟨"And Jesus saith to him: See thou tell no man: but go, shew thyself to the priest, and offer the gift which Moses commanded for a testimony unto them.", [.«jesus», .«jesus-douay», .«moses», .«moses-douay»], []⟩, -- Mat.8.4
+  ⟨"And behold a leper came and adored him, saying: Lord, if thou wilt, thou canst make me clean.", [.«leper-cleansed», .«lord», .«lord-douay»], []⟩, -- Mat.8.2
+  ⟨"And Jesus stretching forth his hand, touched him, saying: I will, be thou made clean. And forthwith his leprosy was cleansed.", [.«jesus», .«jesus-douay», .«leper-cleansed»], []⟩, -- Mat.8.3
+  ⟨"And Jesus saith to him: See thou tell no man: but go, shew thyself to the priest, and offer the gift which Moses commanded for a testimony unto them.", [.«jesus», .«jesus-douay», .«leper-cleansed», .«moses», .«moses-douay»], []⟩, -- Mat.8.4
   ⟨"And when he had entered into Capharnaum, there came to him a centurion, beseeching him,", [.«capernaum», .«capharnaum», .«centurion-capernaum»], []⟩, -- Mat.8.5
   ⟨"And saying, Lord, my servant lieth at home sick of the palsy, and is grievously tormented.", [.«centurion-capernaum», .«lord», .«lord-douay», .«servant-capernaum»], []⟩, -- Mat.8.6
   ⟨"And Jesus saith to him: I will come and heal him.", [.«centurion-capernaum», .«jesus», .«jesus-douay»], []⟩, -- Mat.8.7
@@ -261,18 +261,18 @@ def chapter8 : Chapter := #[
   ⟨"And there was, not far from them, an herd of many swine feeding.", [], [.«Sea of Galilee»]⟩, -- Mat.8.30
   ⟨"And the devils besought him, saying: If thou cast us out hence, send us into the herd of swine.", [], [.«Sea of Galilee»]⟩, -- Mat.8.31
   ⟨"And he said to them: Go. But they going out went into the swine, and behold the whole herd ran violently down a steep place into the sea: and they perished in the waters.", [], [.«Seas & shores», .«Wells & water», .«Sea of Galilee»]⟩, -- Mat.8.32
-  ⟨"And they that kept them fled: and coming into the city, told every thing, and concerning them that had been possessed by the devils.", [.«two-gerasa»], [.«Sea of Galilee»]⟩, -- Mat.8.33
+  ⟨"And they that kept them fled: and coming into the city, told every thing, and concerning them that had been possessed by the devils.", [.«herdsmen-gerasa», .«two-gerasa»], [.«Sea of Galilee»]⟩, -- Mat.8.33
   ⟨"And behold the whole city went out to meet Jesus, and when they saw him, they besought him that he would depart from their coasts.", [.«jesus», .«jesus-douay»], [.«Seas & shores», .«Sea of Galilee»]⟩ -- Mat.8.34
 ]
 
 def chapter9 : Chapter := #[
   ⟨"And entering into a boat, he passed over the water and came into his own city.", [], [.«Ships & boats», .«Wells & water», .«Sea of Galilee»]⟩, -- Mat.9.1
-  ⟨"And behold they brought to him one sick of the palsy lying in a bed. And Jesus, seeing their faith, said to the man sick of the palsy: Be of good heart, son, thy sins are forgiven thee.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.2
+  ⟨"And behold they brought to him one sick of the palsy lying in a bed. And Jesus, seeing their faith, said to the man sick of the palsy: Be of good heart, son, thy sins are forgiven thee.", [.«bearers-of-bed», .«jesus», .«jesus-douay», .«paralytic-on-bed»], []⟩, -- Mat.9.2
   ⟨"And behold some of the scribes said within themselves: He blasphemeth.", [], []⟩, -- Mat.9.3
   ⟨"And Jesus seeing their thoughts, said: Why do you think evil in your hearts?", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.4
   ⟨"Whether is easier, to say, Thy sins are forgiven thee: or to say, Arise, and walk?", [], []⟩, -- Mat.9.5
-  ⟨"But that you may know that the Son of man hath power on earth to forgive sins, (then said he to the man sick of palsy,) Arise, take up thy bed, and go into thy house.", [], []⟩, -- Mat.9.6
-  ⟨"And he arose, and went into his house.", [], []⟩, -- Mat.9.7
+  ⟨"But that you may know that the Son of man hath power on earth to forgive sins, (then said he to the man sick of palsy,) Arise, take up thy bed, and go into thy house.", [.«paralytic-on-bed»], []⟩, -- Mat.9.6
+  ⟨"And he arose, and went into his house.", [.«paralytic-on-bed»], []⟩, -- Mat.9.7
   ⟨"And the multitude seeing it, feared, and glorified God that gave such power to men.", [.«god», .«lord»], []⟩, -- Mat.9.8
   ⟨"And when Jesus passed on from hence, he saw a man sitting in the custom house, named Matthew; and he saith to him: Follow me. And he rose up and followed him.", [.«jesus», .«jesus-douay», .«matthew»], []⟩, -- Mat.9.9
   ⟨"And it came to pass as he was sitting at meat in the house, behold many publicans and sinners came, and sat down with Jesus and his disciples.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.10
@@ -1041,7 +1041,7 @@ def chapter26 : Chapter := #[
   ⟨"And he that betrayed him, gave them a sign, saying: Whomsoever I shall kiss, that is he, hold him fast.", [], []⟩, -- Mat.26.48
   ⟨"And forthwith coming to Jesus, he said: Hail, Rabbi. And he kissed him.", [.«jesus», .«jesus-douay», .«rabbi»], []⟩, -- Mat.26.49
   ⟨"And Jesus said to him: Friend, whereto art thou come? Then they came up, and laid hands on Jesus, and held him.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.26.50
-  ⟨"And behold one of them that were with Jesus, stretching forth his hand, drew out his sword: and striking the servant of the high priest, cut off his ear.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.26.51
+  ⟨"And behold one of them that were with Jesus, stretching forth his hand, drew out his sword: and striking the servant of the high priest, cut off his ear.", [.«jesus», .«jesus-douay», .«servant-at-arrest»], []⟩, -- Mat.26.51
   ⟨"Then Jesus saith to him: Put up again thy sword into its place: for all that take the sword shall perish with the sword.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.26.52
   ⟨"Thinkest thou that I cannot ask my Father, and he will give me presently more than twelve legions of angels?", [], []⟩, -- Mat.26.53
   ⟨"How then shall the scriptures be fulfilled, that so it must be done?", [], []⟩, -- Mat.26.54

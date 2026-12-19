@@ -218,9 +218,9 @@ def chapter4 : Chapter := #[
   ⟨"But he passing through the midst of them, went his way.", [], []⟩, -- Luk.4.30
   ⟨"And he went down into Capharnaum, a city of Galilee, and there he taught them on the sabbath days.", [.«capernaum», .«capharnaum», .«galilee», .«galilee-douay», .«sabbath»], []⟩, -- Luk.4.31
   ⟨"And they were astonished at his doctrine: for his speech was with power.", [], []⟩, -- Luk.4.32
-  ⟨"And in the synagogue there was a man who had an unclean devil, and he cried out with a loud voice,", [], []⟩, -- Luk.4.33
-  ⟨"Saying: Let us alone, what have we to do with thee, Jesus of Nazareth? art thou come to destroy us? I know thee who thou art, the holy one of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«nazareth»], []⟩, -- Luk.4.34
-  ⟨"And Jesus rebuked him, saying: Hold thy peace, and go out of him. And when the devil had thrown him into the midst, he went out of him, and hurt him not at all.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.4.35
+  ⟨"And in the synagogue there was a man who had an unclean devil, and he cried out with a loud voice,", [.«man-in-synagogue»], []⟩, -- Luk.4.33
+  ⟨"Saying: Let us alone, what have we to do with thee, Jesus of Nazareth? art thou come to destroy us? I know thee who thou art, the holy one of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-in-synagogue», .«nazareth»], []⟩, -- Luk.4.34
+  ⟨"And Jesus rebuked him, saying: Hold thy peace, and go out of him. And when the devil had thrown him into the midst, he went out of him, and hurt him not at all.", [.«jesus», .«jesus-douay», .«man-in-synagogue»], []⟩, -- Luk.4.35
   ⟨"And there came fear upon all, and they talked among themselves, saying: What word is this, for with authority and power he commandeth the unclean spirits, and they go out?", [], []⟩, -- Luk.4.36
   ⟨"And the fame of him was published into every place of the country.", [], []⟩, -- Luk.4.37
   ⟨"And Jesus rising up out of the synagogue, went into Simon’s house. And Simon’s wife’s mother was taken with a great fever, and they besought him for her.", [.«jesus-douay», .«motherinlaw-of-peter», .«peter», .«simon-douay»], []⟩, -- Luk.4.38
@@ -244,20 +244,20 @@ def chapter5 : Chapter := #[
   ⟨"For he was wholly astonished, and all that were with him, at the draught of the fishes which they had taken.", [], [.«Fish & fishing», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.9
   ⟨"And so were also James and John the sons of Zebedee, who were Simon’s partners. And Jesus saith to Simon: Fear not: from henceforth thou shalt catch men.", [.«james», .«jesus», .«jesus-douay», .«john-douay», .«john-g2491h», .«peter», .«simon-douay», .«zebedee»], [.«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.10
   ⟨"And having brought their ships to land, leaving all things, they followed him.", [], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Luk.5.11
-  ⟨"And it came to pass, when he was in a certain city, behold a man full of leprosy, who seeing Jesus, and falling on his face, besought him, saying: Lord, if thou wilt, thou canst make me clean.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Luk.5.12
-  ⟨"And stretching forth his hand, he touched him, saying: I will. Be thou cleansed. And immediately the leprosy departed from him.", [], []⟩, -- Luk.5.13
-  ⟨"And he charged him that he should tell no man, but, Go, shew thyself to the priest, and offer for thy cleansing according as Moses commanded, for a testimony to them.", [.«moses», .«moses-douay»], []⟩, -- Luk.5.14
+  ⟨"And it came to pass, when he was in a certain city, behold a man full of leprosy, who seeing Jesus, and falling on his face, besought him, saying: Lord, if thou wilt, thou canst make me clean.", [.«jesus», .«jesus-douay», .«leper-cleansed», .«lord», .«lord-douay»], []⟩, -- Luk.5.12
+  ⟨"And stretching forth his hand, he touched him, saying: I will. Be thou cleansed. And immediately the leprosy departed from him.", [.«leper-cleansed»], []⟩, -- Luk.5.13
+  ⟨"And he charged him that he should tell no man, but, Go, shew thyself to the priest, and offer for thy cleansing according as Moses commanded, for a testimony to them.", [.«leper-cleansed», .«moses», .«moses-douay»], []⟩, -- Luk.5.14
   ⟨"But the fame of him went abroad the more, and great multitudes came together to hear, and to be healed by him of their infirmities.", [], []⟩, -- Luk.5.15
   ⟨"And he retired into the desert, and prayed.", [], []⟩, -- Luk.5.16
   ⟨"And it came to pass on a certain day, as he sat teaching, that there were also Pharisees and doctors of the law sitting by, that were come out of every town of Galilee, and Judea and Jerusalem: and the power of the Lord was to heal them.", [.«galilee», .«galilee-douay», .«jerusalem», .«jerusalem-douay», .«judea», .«judea-douay», .«lord», .«lord-douay», .«pharisee», .«pharisees»], []⟩, -- Luk.5.17
-  ⟨"And behold, men brought in a bed a man, who had the palsy: and they sought means to bring him in, and to lay him before him.", [], []⟩, -- Luk.5.18
-  ⟨"And when they could not find by what way they might bring him in, because of the multitude, they went up upon the roof, and let him down through the tiles with his bed into the midst before Jesus.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.5.19
-  ⟨"Whose faith when he saw, he said: Man, thy sins are forgiven thee.", [], []⟩, -- Luk.5.20
+  ⟨"And behold, men brought in a bed a man, who had the palsy: and they sought means to bring him in, and to lay him before him.", [.«bearers-of-bed», .«paralytic-on-bed»], []⟩, -- Luk.5.18
+  ⟨"And when they could not find by what way they might bring him in, because of the multitude, they went up upon the roof, and let him down through the tiles with his bed into the midst before Jesus.", [.«bearers-of-bed», .«jesus», .«jesus-douay», .«paralytic-on-bed»], []⟩, -- Luk.5.19
+  ⟨"Whose faith when he saw, he said: Man, thy sins are forgiven thee.", [.«bearers-of-bed», .«paralytic-on-bed»], []⟩, -- Luk.5.20
   ⟨"And the scribes and Pharisees began to think, saying: Who is this who speaketh blasphemies? Who can forgive sins, but God alone?", [.«god», .«lord», .«pharisee», .«pharisees»], []⟩, -- Luk.5.21
   ⟨"And when Jesus knew their thoughts, answering, he said to them: What is it you think in your hearts?", [.«jesus», .«jesus-douay»], []⟩, -- Luk.5.22
-  ⟨"Which is easier to say, Thy sins are forgiven thee; or to say, Arise and walk?", [], []⟩, -- Luk.5.23
-  ⟨"But that you may know that the Son of man hath power on earth to forgive sins, (he saith to the sick of the palsy,) I say to thee, Arise, take up thy bed, and go into thy house.", [], []⟩, -- Luk.5.24
-  ⟨"And immediately rising up before them, he took up the bed on which he lay; and he went away to his own house, glorifying God.", [.«god», .«lord»], []⟩, -- Luk.5.25
+  ⟨"Which is easier to say, Thy sins are forgiven thee; or to say, Arise and walk?", [.«paralytic-on-bed»], []⟩, -- Luk.5.23
+  ⟨"But that you may know that the Son of man hath power on earth to forgive sins, (he saith to the sick of the palsy,) I say to thee, Arise, take up thy bed, and go into thy house.", [.«paralytic-on-bed»], []⟩, -- Luk.5.24
+  ⟨"And immediately rising up before them, he took up the bed on which he lay; and he went away to his own house, glorifying God.", [.«god», .«lord», .«paralytic-on-bed»], []⟩, -- Luk.5.25
   ⟨"And all were astonished; and they glorified God. And they were filled with fear, saying: We have seen wonderful things today.", [.«god», .«lord»], []⟩, -- Luk.5.26
   ⟨"And after these things he went forth, and saw a publican named Levi, sitting at the receipt of custom, and he said to him: Follow me.", [.«levi-douay», .«matthew»], []⟩, -- Luk.5.27
   ⟨"And leaving all things, he rose up and followed him.", [], []⟩, -- Luk.5.28
@@ -406,36 +406,36 @@ def chapter8 : Chapter := #[
   ⟨"And they came and awaked him, saying: Master, we perish. But he arising, rebuked the wind and the rage of the water; and it ceased, and there was a calm.", [], [.«Wells & water», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.24
   ⟨"And he said to them: Where is your faith? Who being afraid, wondered, saying one to another: Who is this, (think you), that he commandeth both the winds and the sea, and they obey him?", [], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.25
   ⟨"And they sailed to the country of the Gerasens, which is over against Galilee.", [.«galilee», .«galilee-douay», .«gerasa», .«gerasens»], [.«Voyages & harbours», .«Sea of Galilee», .«Ships & boats»]⟩, -- Luk.8.26
-  ⟨"And when he was come forth to the land, there met him a certain man who had a devil now a very long time, and he wore no clothes, neither did he abide in a house, but in the sepulchres.", [], []⟩, -- Luk.8.27
-  ⟨"And when he saw Jesus, he fell down before him; and crying out with a loud voice, he said: What have I to do with thee, Jesus, Son of the most high God? I beseech thee, do not torment me.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Luk.8.28
-  ⟨"For he commanded the unclean spirit to go out of the man. For many times it seized him, and he was bound with chains, and kept in fetters; and breaking the bonds, he was driven by the devil into the deserts.", [], []⟩, -- Luk.8.29
-  ⟨"And Jesus asked him, saying: What is thy name? But he said: Legion; because many devils were entered into him.", [.«jesus», .«jesus-douay», .«legion»], []⟩, -- Luk.8.30
+  ⟨"And when he was come forth to the land, there met him a certain man who had a devil now a very long time, and he wore no clothes, neither did he abide in a house, but in the sepulchres.", [.«man-gerasa»], []⟩, -- Luk.8.27
+  ⟨"And when he saw Jesus, he fell down before him; and crying out with a loud voice, he said: What have I to do with thee, Jesus, Son of the most high God? I beseech thee, do not torment me.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-gerasa»], []⟩, -- Luk.8.28
+  ⟨"For he commanded the unclean spirit to go out of the man. For many times it seized him, and he was bound with chains, and kept in fetters; and breaking the bonds, he was driven by the devil into the deserts.", [.«man-gerasa»], []⟩, -- Luk.8.29
+  ⟨"And Jesus asked him, saying: What is thy name? But he said: Legion; because many devils were entered into him.", [.«jesus», .«jesus-douay», .«legion», .«man-gerasa»], []⟩, -- Luk.8.30
   ⟨"And they besought him that he would not command them to go into the abyss.", [], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Luk.8.31
   ⟨"And there was there a herd of many swine feeding on the mountain; and they besought him that he would suffer them to enter into them. And he suffered them.", [], [.«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Luk.8.32
-  ⟨"The devils therefore went out of the man, and entered into the swine; and the herd ran violently down a steep place into the lake, and were stifled.", [], [.«Rivers & crossings», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Luk.8.33
-  ⟨"Which when they that fed them saw done, they fled away, and told it in the city and in the villages.", [], [.«Sea of Galilee»]⟩, -- Luk.8.34
-  ⟨"And they went out to see what was done; and they came to Jesus, and found the man, out of whom the devils were departed, sitting at his feet, clothed, and in his right mind; and they were afraid.", [.«jesus», .«jesus-douay»], [.«Sea of Galilee»]⟩, -- Luk.8.35
-  ⟨"And they also that had seen, told them how he had been healed from the legion.", [], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.36
+  ⟨"The devils therefore went out of the man, and entered into the swine; and the herd ran violently down a steep place into the lake, and were stifled.", [.«man-gerasa»], [.«Rivers & crossings», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Luk.8.33
+  ⟨"Which when they that fed them saw done, they fled away, and told it in the city and in the villages.", [.«herdsmen-gerasa»], [.«Sea of Galilee»]⟩, -- Luk.8.34
+  ⟨"And they went out to see what was done; and they came to Jesus, and found the man, out of whom the devils were departed, sitting at his feet, clothed, and in his right mind; and they were afraid.", [.«jesus», .«jesus-douay», .«man-gerasa»], [.«Sea of Galilee»]⟩, -- Luk.8.35
+  ⟨"And they also that had seen, told them how he had been healed from the legion.", [.«legion», .«man-gerasa»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.36
   ⟨"And all the multitude of the country of the Gerasens besought him to depart from them; for they were taken with great fear. And he, going up into the ship, returned back again.", [.«gerasa», .«gerasens»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.37
-  ⟨"Now the man, out of whom the devils were departed, besought him that he might be with him. But Jesus sent him away, saying:", [.«jesus», .«jesus-douay»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.38
-  ⟨"Return to thy house, and tell how great things God hath done to thee. And he went through the whole city, publishing how great things Jesus had done to him.", [.«god», .«jesus», .«jesus-douay», .«lord»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.39
+  ⟨"Now the man, out of whom the devils were departed, besought him that he might be with him. But Jesus sent him away, saying:", [.«jesus», .«jesus-douay», .«man-gerasa»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.38
+  ⟨"Return to thy house, and tell how great things God hath done to thee. And he went through the whole city, publishing how great things Jesus had done to him.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-gerasa»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.39
   ⟨"And it came to pass, that when Jesus was returned, the multitude received him: for they were all waiting for him.", [.«jesus», .«jesus-douay»], [.«Sea of Galilee»]⟩, -- Luk.8.40
   ⟨"And behold there came a man whose name was Jairus, and he was a ruler of the synagogue: and he fell down at the feet of Jesus, beseeching him that he would come into his house:", [.«jairus», .«jesus», .«jesus-douay»], []⟩, -- Luk.8.41
-  ⟨"For he had an only daughter, almost twelve years old, and she was dying. And it happened as he went, that he was thronged by the multitudes.", [], []⟩, -- Luk.8.42
+  ⟨"For he had an only daughter, almost twelve years old, and she was dying. And it happened as he went, that he was thronged by the multitudes.", [.«daughter-jairus», .«jairus»], []⟩, -- Luk.8.42
   ⟨"And there was a certain woman having an issue of blood twelve years, who had bestowed all her substance on physicians, and could not be healed by any.", [.«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.8.43
   ⟨"She came behind him, and touched the hem of his garment; and immediately the issue of her blood stopped.", [.«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.8.44
   ⟨"And Jesus said: Who is it that touched me? And all denying, Peter and they that were with him said: Master, the multitudes throng and press thee, and dost thou say, Who touched me?", [.«jesus», .«jesus-douay», .«peter», .«woman-twelve-years»], []⟩, -- Luk.8.45
   ⟨"And Jesus said: Somebody hath touched me; for I know that virtue is gone out from me.", [.«jesus», .«jesus-douay», .«woman-twelve-years»], []⟩, -- Luk.8.46
   ⟨"And the woman seeing that she was not hid, came trembling, and fell down before his feet, and declared before all the people for what cause she had touched him, and how she was immediately healed.", [.«woman-twelve-years»], []⟩, -- Luk.8.47
   ⟨"But he said to her: Daughter, thy faith hath made thee whole; go thy way in peace.", [.«woman-twelve-years»], []⟩, -- Luk.8.48
-  ⟨"As he was yet speaking, there cometh one to the ruler of the synagogue, saying to him: Thy daughter is dead, trouble him not.", [], []⟩, -- Luk.8.49
-  ⟨"And Jesus hearing this word, answered the father of the maid: Fear not; believe only, and she shall be safe.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.8.50
-  ⟨"And when he was come to the house, he suffered not any man to go in with him, but Peter and James and John, and the father and mother of the maiden.", [.«james», .«john-douay», .«john-g2491h», .«peter»], []⟩, -- Luk.8.51
-  ⟨"And all wept and mourned for her. But he said: Weep not; the maid is not dead, but sleepeth.", [], []⟩, -- Luk.8.52
-  ⟨"And they laughed him to scorn, knowing that she was dead.", [], []⟩, -- Luk.8.53
-  ⟨"But he taking her by the hand, cried out, saying: Maid, arise.", [], []⟩, -- Luk.8.54
-  ⟨"And her spirit returned, and she arose immediately. And he bid them give her to eat.", [], []⟩, -- Luk.8.55
-  ⟨"And her parents were astonished, whom he charged to tell no man what was done.", [], []⟩ -- Luk.8.56
+  ⟨"As he was yet speaking, there cometh one to the ruler of the synagogue, saying to him: Thy daughter is dead, trouble him not.", [.«daughter-jairus», .«jairus»], []⟩, -- Luk.8.49
+  ⟨"And Jesus hearing this word, answered the father of the maid: Fear not; believe only, and she shall be safe.", [.«daughter-jairus», .«jairus», .«jesus», .«jesus-douay»], []⟩, -- Luk.8.50
+  ⟨"And when he was come to the house, he suffered not any man to go in with him, but Peter and James and John, and the father and mother of the maiden.", [.«daughter-jairus», .«jairus», .«james», .«john-douay», .«john-g2491h», .«peter»], []⟩, -- Luk.8.51
+  ⟨"And all wept and mourned for her. But he said: Weep not; the maid is not dead, but sleepeth.", [.«daughter-jairus»], []⟩, -- Luk.8.52
+  ⟨"And they laughed him to scorn, knowing that she was dead.", [.«daughter-jairus»], []⟩, -- Luk.8.53
+  ⟨"But he taking her by the hand, cried out, saying: Maid, arise.", [.«daughter-jairus»], []⟩, -- Luk.8.54
+  ⟨"And her spirit returned, and she arose immediately. And he bid them give her to eat.", [.«daughter-jairus»], []⟩, -- Luk.8.55
+  ⟨"And her parents were astonished, whom he charged to tell no man what was done.", [.«jairus»], []⟩ -- Luk.8.56
 ]
 
 def chapter9 : Chapter := #[
@@ -1001,9 +1001,9 @@ def chapter20 : Chapter := #[
 
 def chapter21 : Chapter := #[
   ⟨"And looking on, he saw the rich men cast their gifts into the treasury.", [], []⟩, -- Luk.21.1
-  ⟨"And he saw also a certain poor widow casting in two brass mites.", [], []⟩, -- Luk.21.2
-  ⟨"And he said: Verily I say to you, that this poor widow hath cast in more than they all:", [], []⟩, -- Luk.21.3
-  ⟨"For all these have of their abundance cast into the offerings of God: but she of her want, hath cast in all the living that she had.", [.«god», .«lord»], []⟩, -- Luk.21.4
+  ⟨"And he saw also a certain poor widow casting in two brass mites.", [.«widow-treasury»], []⟩, -- Luk.21.2
+  ⟨"And he said: Verily I say to you, that this poor widow hath cast in more than they all:", [.«widow-treasury»], []⟩, -- Luk.21.3
+  ⟨"For all these have of their abundance cast into the offerings of God: but she of her want, hath cast in all the living that she had.", [.«god», .«lord», .«widow-treasury»], []⟩, -- Luk.21.4
   ⟨"And some saying of the temple, that it was adorned with goodly stones and gifts, he said:", [], []⟩, -- Luk.21.5
   ⟨"These things which you see, the days will come in which there shall not be left a stone upon a stone that shall not be thrown down.", [], []⟩, -- Luk.21.6
   ⟨"And they asked him, saying: Master, when shall these things be? and what shall be the sign when they shall begin to come to pass?", [], []⟩, -- Luk.21.7
@@ -1090,8 +1090,8 @@ def chapter22 : Chapter := #[
   ⟨"As he was yet speaking, behold a multitude; and he that was called Judas, one of the twelve, went before them, and drew near to Jesus, for to kiss him.", [.«jesus», .«jesus-douay», .«judas», .«judas-douay»], []⟩, -- Luk.22.47
   ⟨"And Jesus said to him: Judas, dost thou betray the Son of man with a kiss?", [.«jesus», .«jesus-douay», .«judas», .«judas-douay»], []⟩, -- Luk.22.48
   ⟨"And they that were about him, seeing what would follow, said to him: Lord, shall we strike with the sword?", [.«lord», .«lord-douay»], []⟩, -- Luk.22.49
-  ⟨"And one of them struck the servant of the high priest, and cut off his right ear.", [], []⟩, -- Luk.22.50
-  ⟨"But Jesus answering, said: Suffer ye thus far. And when he had touched his ear, he healed him.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.22.51
+  ⟨"And one of them struck the servant of the high priest, and cut off his right ear.", [.«servant-at-arrest»], []⟩, -- Luk.22.50
+  ⟨"But Jesus answering, said: Suffer ye thus far. And when he had touched his ear, he healed him.", [.«jesus», .«jesus-douay», .«servant-at-arrest»], []⟩, -- Luk.22.51
   ⟨"And Jesus said to the chief priests, and magistrates of the temple, and the ancients, that were come unto him: Are ye come out, as it were against a thief, with swords and clubs?", [.«jesus», .«jesus-douay»], []⟩, -- Luk.22.52
   ⟨"When I was daily with you in the temple, you did not stretch forth your hands against me: but this is your hour, and the power of darkness.", [], []⟩, -- Luk.22.53
   ⟨"And apprehending him, they led him to the high priest’s house. But Peter followed afar off.", [.«peter»], []⟩, -- Luk.22.54

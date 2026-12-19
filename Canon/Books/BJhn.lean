@@ -825,7 +825,7 @@ def chapter18 : Chapter := #[
   ⟨"Jesus answered him: If I have spoken evil, give testimony of the evil; but if well, why strikest thou me?", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.18.23
   ⟨"And Annas sent him bound to Caiphas the high priest.", [.«annas», .«caiaphas», .«caiphas»], []⟩, -- Jhn.18.24
   ⟨"And Simon Peter was standing, and warming himself. They said therefore to him: Art not thou also one of his disciples? He denied it, and said: I am not.", [.«peter», .«simon-douay»], []⟩, -- Jhn.18.25
-  ⟨"One of the servants of the high priest (a kinsman to him whose ear Peter cut off) saith to him: Did I not see thee in the garden with him?", [.«peter»], []⟩, -- Jhn.18.26
+  ⟨"One of the servants of the high priest (a kinsman to him whose ear Peter cut off) saith to him: Did I not see thee in the garden with him?", [.«malchus», .«peter»], []⟩, -- Jhn.18.26
   ⟨"Again therefore Peter denied; and immediately the cock crew.", [.«peter»], []⟩, -- Jhn.18.27
   ⟨"Then they led Jesus from Caiphas to the governor’s hall. And it was morning; and they went not into the hall, that they might not be defiled, but that they might eat the pasch.", [.«caiaphas», .«caiphas», .«jesus», .«jesus-douay», .«passover»], []⟩, -- Jhn.18.28
   ⟨"Pilate therefore went out to them, and said: What accusation bring you against this man?", [.«pilate»], []⟩, -- Jhn.18.29
