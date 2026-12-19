@@ -26,7 +26,7 @@ def chapter1 : Chapter := #[
 
 def chapter2 : Chapter := #[
   ⟨"Thus saith the Lord: For three crimes of Moab, and for four I will not convert him: because he hath burnt the bones of the king of Edom even to ashes.", [.«edom», .«lord», .«lord-douay», .«moab», .«moab-douay»], []⟩, -- Amo.2.1
-  ⟨"And I will send a fire into Moab, and it shall devour the houses of Carioth: and Moab shall die with a noise, with the sound of the trumpet:", [.«carioth», .«kiriathaim», .«moab», .«moab-douay»], []⟩, -- Amo.2.2
+  ⟨"And I will send a fire into Moab, and it shall devour the houses of Carioth: and Moab shall die with a noise, with the sound of the trumpet:", [.«carioth», .«kerioth-moab», .«moab», .«moab-douay»], []⟩, -- Amo.2.2
   ⟨"And I will cut off the judge from the midst thereof, and will slay all his princes with him, saith the Lord.", [.«lord», .«lord-douay»], []⟩, -- Amo.2.3
   ⟨"Thus saith the Lord: For three crimes of Juda, and for four I will not convert him: because he hath cast away the law of the Lord, and hath not kept his commandments: for their idols have caused them to err, after which their fathers have walked.", [.«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Amo.2.4
   ⟨"And I will send a fire into Juda, and it shall devour the houses of Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah»], []⟩, -- Amo.2.5

@@ -418,3 +418,15 @@ import Bible.IsaiahWitnesses
 import Bible.IsaiahReturn
 import Bible.IsaiahInvitation
 import Bible.IsaiahGlory
+import Bible.JeremiahCall
+import Bible.JeremiahGate
+import Bible.JeremiahDrought
+import Bible.JeremiahPotter
+import Bible.JeremiahKings
+import Bible.JeremiahYoke
+import Bible.JeremiahDeed
+import Bible.JeremiahScroll
+import Bible.JeremiahCisternRescue
+import Bible.JeremiahEgypt
+import Bible.JeremiahNations
+import Bible.JeremiahBabylon
