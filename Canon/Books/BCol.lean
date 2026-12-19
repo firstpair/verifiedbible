@@ -110,7 +110,7 @@ def chapter4 : Chapter := #[
   ⟨"Salute the brethren who are at Laodicea, and Nymphas, and the church that is in his house.", [.«laodicea», .«nympha», .«nymphas»], []⟩, -- Col.4.15
   ⟨"And when this epistle shall have been read with you, cause that it be read also in the church of the Laodiceans: and that you read that which is of the Laodiceans.", [.«laodicea», .«laodiceans»], []⟩, -- Col.4.16
   ⟨"And say to Archippus: Take heed to the ministry which thou hast received in the Lord, that thou fulfill it.", [.«archippus», .«lord», .«lord-douay»], []⟩, -- Col.4.17
-  ⟨"The salutation of Paul with my own hand. Be mindful of my bands. Grace be with you. Amen.", [.«colossae», .«onesimus», .«paul», .«rome», .«tychicus»], []⟩ -- Col.4.18
+  ⟨"The salutation of Paul with my own hand. Be mindful of my bands. Grace be with you. Amen.", [.«paul»], []⟩ -- Col.4.18
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3, chapter4]

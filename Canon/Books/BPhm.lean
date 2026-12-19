@@ -31,7 +31,7 @@ def chapter1 : Chapter := #[
   ⟨"But withal prepare me also a lodging. For I hope that through your prayers I shall be given unto you.", [], []⟩, -- Phm.1.22
   ⟨"There salute thee Epaphras, my fellow prisoner in Christ Jesus;", [.«epaphras», .«jesus», .«jesus-douay»], []⟩, -- Phm.1.23
   ⟨"Mark, Aristarchus, Demas, and Luke my fellow labourers.", [.«aristarchus», .«demas», .«luke», .«mark»], []⟩, -- Phm.1.24
-  ⟨"The grace of our Lord Jesus Christ be with your spirit. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«onesimus», .«philemon», .«rome»], []⟩ -- Phm.1.25
+  ⟨"The grace of our Lord Jesus Christ be with your spirit. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- Phm.1.25
 ]
 
 def volume : Volume := #[chapter1]

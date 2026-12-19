@@ -18,6 +18,15 @@ structure Verse where
   waters : List Topic
   deriving Repr
 
+/-- A bracketed closing note in the Greek edition. The Douay address
+    locates the corresponding final verse, whose text excludes this note. -/
+structure GreekSubscription where
+  greek : Ref
+  douay : Ref
+  text : String
+  forms : List (Key × String)
+  deriving Repr
+
 abbrev Chapter := Array Verse
 abbrev Volume := Array Chapter
 abbrev Corpus := Book → Volume

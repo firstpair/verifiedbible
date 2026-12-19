@@ -118,8 +118,8 @@ def chapter4 : Chapter := #[
   ⟨"And may my God supply all your want, according to his riches in glory in Christ Jesus.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Php.4.19
   ⟨"Now to God and our Father be glory world without end. Amen.", [.«god», .«lord»], []⟩, -- Php.4.20
   ⟨"Salute ye every saint in Christ Jesus.", [.«jesus», .«jesus-douay»], []⟩, -- Php.4.21
-  ⟨"The brethren who are with me, salute you. All the saints salute you; especially they that are of Caesar’s household.", [.«caesar», .«nero»], []⟩, -- Php.4.22
-  ⟨"The grace of our Lord Jesus Christ be with your spirit. Amen.", [.«epaphroditus», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«philippi», .«rome»], []⟩ -- Php.4.23
+  ⟨"The brethren who are with me, salute you. All the saints salute you; especially they that are of Caesar’s household.", [.«caesar»], []⟩, -- Php.4.22
+  ⟨"The grace of our Lord Jesus Christ be with your spirit. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- Php.4.23
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3, chapter4]

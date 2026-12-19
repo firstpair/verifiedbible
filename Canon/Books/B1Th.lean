@@ -106,7 +106,7 @@ def chapter5 : Chapter := #[
   ⟨"Brethren, pray for us.", [], []⟩, -- 1Th.5.25
   ⟨"Salute all the brethren with a holy kiss.", [], []⟩, -- 1Th.5.26
   ⟨"I charge you by the Lord, that this epistle be read to all the holy brethren.", [.«lord», .«lord-douay»], []⟩, -- 1Th.5.27
-  ⟨"The grace of our Lord Jesus Christ be with you. Amen.", [.«athens», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«thessalonica»], []⟩ -- 1Th.5.28
+  ⟨"The grace of our Lord Jesus Christ be with you. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- 1Th.5.28
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3, chapter4, chapter5]

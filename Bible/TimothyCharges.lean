@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.TimothyCharges
 
 -- Where Paul’s companions had gone (2 Timothy 4:9–12).
@@ -83,9 +85,14 @@ theorem nothing (brought carried : Nat) (h1 : brought = 0) (h2 : carried = broug
 Justice, godliness, faith, charity, patience, mildness: fight the good fight of faith. -/
 theorem pursue : ["justice", "godliness", "faith", "charity", "patience", "mildness"].length = 6 := by decide
 
-/-! 1Ti.6.17 1Ti.6.18 1Ti.6.19 1Ti.6.20 1Ti.6.21 | timothy laodicea pacatiana phrygia | What should the rich be charged?
-Not to be highminded, but rich in good works, laying up a foundation. -/
-theorem rich (highminded : Bool) (h : highminded = false) : highminded ≠ true := by rw [h]; decide
+/-! 1Ti.6.17 1Ti.6.18 1Ti.6.19 1Ti.6.20 1Ti.6.21 | timothy | What must Timothy charge beyond restraint of pride?
+The instruction includes positive duties of good works and generosity alongside the warning against pride and misplaced trust. Giving one warning can leave those duties unaddressed. Timothy also receives the instruction to guard what was entrusted. -/
+theorem rich (charges guards : Talmud.Person → Prop)
+    (warns callsToGive : Prop)
+    (duty : charges Catalog.timothy → warns ∧ callsToGive)
+    (trust : guards Catalog.timothy) :
+    guards Catalog.timothy ∧ (warns ∧ ¬ callsToGive → ¬ charges Catalog.timothy) := by
+  grind
 
 /-! 2Ti.1.1 2Ti.1.2 2Ti.1.3 2Ti.1.4 2Ti.1.5 | jesus paul timothy eunice father-of-eunice lois | Where did Timothy’s faith first dwell?
 In his grandmother Lois and his mother Eunice. -/
@@ -143,8 +150,15 @@ theorem onlyLuke : scattered.length = 4 ∧ ("Demas", "Thessalonica") ∈ scatte
 No man, but the Lord stood by him and delivered him from the lion’s mouth. -/
 theorem stoodBy (men : Nat) (h : men = 0) : men = 0 := h
 
-/-! 2Ti.4.19 2Ti.4.20 2Ti.4.21 2Ti.4.22 | aquila onesiphorus priscilla corinth erastus miletus trophimus claudia eubulus linus pudens ephesus nero paul rome timothy | Where were Erastus and Trophimus?
-Erastus at Corinth, Trophimus sick at Miletus. -/
-theorem left : ["Corinth", "Miletus"].length = 2 := by decide
+/-! 2Ti.4.19 2Ti.4.20 2Ti.4.21 2Ti.4.22 | erastus corinth trophimus miletus aquila onesiphorus priscilla claudia eubulus linus pudens jesus | Which two men are assigned to distinct cities before the request about winter?
+The letter places Erastus at Corinth and leaves Trophimus sick at Miletus. A single location function and the two city keys distinguish their reported locations. The request to come before winter and the greetings follow these reports. -/
+theorem left (place : Talmud.Person → Catalog.Entry)
+    (sick : Talmud.Person → Prop)
+    (first : place Catalog.erastus = Catalog.corinth)
+    (second : place Catalog.trophimus = Catalog.miletus ∧ sick Catalog.trophimus) :
+    place Catalog.erastus ≠ place Catalog.trophimus ∧ sick Catalog.trophimus := by
+  refine ⟨?_,second.2⟩
+  rw [first,second.1]
+  decide
 
 end Bible.TimothyCharges

@@ -58,7 +58,7 @@ def chapter3 : Chapter := #[
   ⟨"Yet do not esteem him as an enemy, but admonish him as a brother.", [], []⟩, -- 2Th.3.15
   ⟨"Now the Lord of peace himself give you everlasting peace in every place. The Lord be with you all.", [.«lord», .«lord-douay»], []⟩, -- 2Th.3.16
   ⟨"The salutation of Paul with my own hand; which is the sign in every epistle. So I write.", [.«paul»], []⟩, -- 2Th.3.17
-  ⟨"The grace of our Lord Jesus Christ be with you all. Amen.", [.«athens», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«thessalonica»], []⟩ -- 2Th.3.18
+  ⟨"The grace of our Lord Jesus Christ be with you all. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- 2Th.3.18
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3]

@@ -134,7 +134,7 @@ def chapter6 : Chapter := #[
   ⟨"To do good, to be rich in good works, to give easily, to communicate to others,", [], []⟩, -- 1Ti.6.18
   ⟨"To lay up in store for themselves a good foundation against the time to come, that they may lay hold on the true life.", [], []⟩, -- 1Ti.6.19
   ⟨"O Timothy, keep that which is committed to thy trust, avoiding the profane novelties of words, and oppositions of knowledge falsely so called.", [.«timothy»], []⟩, -- 1Ti.6.20
-  ⟨"Which some promising, have erred concerning the faith. Grace be with thee. Amen.", [.«laodicea», .«pacatiana», .«phrygia», .«timothy»], []⟩ -- 1Ti.6.21
+  ⟨"Which some promising, have erred concerning the faith. Grace be with thee. Amen.", [], []⟩ -- 1Ti.6.21
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3, chapter4, chapter5, chapter6]

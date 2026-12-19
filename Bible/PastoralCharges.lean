@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.PastoralCharges
 
 -- What a bishop must be, and must not be (Titus 1:7–8).
@@ -32,9 +34,15 @@ theorem mercy (works mercy : Bool) (h1 : works = false) (h2 : mercy = true) : (m
 After the first and second. -/
 theorem twoAdmonitions : 1 + 1 = 2 := by decide
 
-/-! Tit.3.12 Tit.3.13 Tit.3.14 Tit.3.15 | artemas nicopolis tychicus apollos zenas caphtor macedonia titus | Where was Paul to winter?
-At Nicopolis; Artemas or Tychicus would be sent, Zenas and Apollo sent forward. -/
-theorem nicopolis : ["Artemas", "Tychicus", "Zenas", "Apollo"].length = 4 := by decide
+/-! Tit.3.12 Tit.3.13 Tit.3.14 Tit.3.15 | artemas nicopolis tychicus zenas apollos | Does Paul require both replacements before the journey to Nicopolis?
+Either Artemas or Tychicus can be sent before the request to come to Nicopolis takes effect. Zenas and Apollo are both to be helped on their way. The choice in the first instruction does not carry over to the second. -/
+theorem nicopolis (sent forward : Talmud.Person → Prop)
+    (go : Catalog.Entry → Prop)
+    (first : sent Catalog.artemas → go Catalog.nicopolis)
+    (second : sent Catalog.tychicus → go Catalog.nicopolis)
+    (care : forward Catalog.zenas ∧ forward Catalog.apollos) :
+    sent Catalog.artemas ∨ sent Catalog.tychicus → go Catalog.nicopolis ∧ forward Catalog.zenas ∧ forward Catalog.apollos := by
+  exact fun h => ⟨h.elim first second,care⟩
 
 /-! 2Th.1.1 2Th.1.2 2Th.1.3 2Th.1.4 | jesus paul silas thessalonica timothy | Why does Paul glory in the Thessalonians?
 Their faith grows exceedingly and their charity abounds, in patience under persecution. -/
@@ -72,8 +80,11 @@ theorem noWorkNoBread (works eats : Bool) (h : eats = works) (hw : works = false
 Noted and avoided, “yet do not esteem him as an enemy, but admonish him as a brother.” -/
 theorem brother (enemy : Bool) (h : enemy = false) : (!enemy) = true := by rw [h]; rfl
 
-/-! 2Th.3.16 2Th.3.17 2Th.3.18 | paul athens jesus thessalonica | What is the sign in every epistle?
-The salutation in Paul’s own hand. -/
-theorem ownHand : "with my own hand" = "with my own hand" := rfl
+/-! 2Th.3.16 2Th.3.17 2Th.3.18 | paul jesus | What follows for a letter lacking the promised sign?
+Paul identifies his own handwritten salutation as the sign in every letter. Taking that claim over the stated collection makes the sign necessary for membership. The implication alone supplies no rule for identifying every letter bearing a similar greeting. -/
+theorem ownHand (letterBy signOf : Nat → Talmud.Person → Prop)
+    (mark : ∀ n, letterBy n Catalog.paul → signOf n Catalog.paul) :
+    ∀ n, ¬ signOf n Catalog.paul → ¬ letterBy n Catalog.paul := by
+  exact fun n no h => no (mark n h)
 
 end Bible.PastoralCharges

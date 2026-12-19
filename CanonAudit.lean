@@ -12,3 +12,7 @@ def main : IO Unit := do
     out.putStrLn (String.intercalate "\t" [r.code, line.text, keys, topics])
   for group in episodes do
     out.putStrLn ("@\t" ++ String.intercalate "," (group.map Ref.code))
+  for note in greekSubscriptions do
+    let forms := note.forms.map fun (key, word) => key.id ++ "=" ++ word
+    out.putStrLn (String.intercalate "\t" ["el", note.greek.code, note.douay.code,
+      note.text, String.intercalate "," forms])

@@ -20,9 +20,9 @@ def chapter1 : Chapter := #[
   ⟨"For I long to see you, that I may impart unto you some spiritual grace, to strengthen you:", [], []⟩, -- Rom.1.11
   ⟨"That is to say, that I may be comforted together in you, by that which is common to us both, your faith and mine.", [], []⟩, -- Rom.1.12
   ⟨"And I would not have you ignorant, brethren, that I have often purposed to come unto you, (and have been hindered hitherto,) that I might have some fruit among you also, even as among other Gentiles.", [.«gentile»], []⟩, -- Rom.1.13
-  ⟨"To the Greeks and to the barbarians, to the wise and to the unwise, I am a debtor;", [.«greeks», .«javan»], []⟩, -- Rom.1.14
+  ⟨"To the Greeks and to the barbarians, to the wise and to the unwise, I am a debtor;", [.«greeks», .«greeks-nt»], []⟩, -- Rom.1.14
   ⟨"So (as much as is in me) I am ready to preach the gospel to you also that are at Rome.", [.«rome», .«rome-douay»], []⟩, -- Rom.1.15
-  ⟨"For I am not ashamed of the gospel. For it is the power of God unto salvation to every one that believeth, to the Jew first, and to the Greek.", [.«god», .«javan», .«jew», .«judah», .«lord»], []⟩, -- Rom.1.16
+  ⟨"For I am not ashamed of the gospel. For it is the power of God unto salvation to every one that believeth, to the Jew first, and to the Greek.", [.«god», .«greeks-nt», .«jew», .«judah», .«lord»], []⟩, -- Rom.1.16
   ⟨"For the justice of God is revealed therein, from faith unto faith, as it is written: The just man liveth by faith.", [.«god», .«lord»], []⟩, -- Rom.1.17
   ⟨"For the wrath of God is revealed from heaven against all ungodliness and injustice of those men that detain the truth of God in injustice:", [.«god», .«lord»], []⟩, -- Rom.1.18
   ⟨"Because that which is known of God is manifest in them. For God hath manifested it unto them.", [.«god», .«lord»], []⟩, -- Rom.1.19
@@ -45,17 +45,17 @@ def chapter2 : Chapter := #[
   ⟨"Wherefore thou art inexcusable, O man, whosoever thou art that judgest. For wherein thou judgest another, thou condemnest thyself. For thou dost the same things which thou judgest.", [], []⟩, -- Rom.2.1
   ⟨"For we know that the judgment of God is, according to truth, against them that do such things.", [.«god», .«lord»], []⟩, -- Rom.2.2
   ⟨"And thinkest thou this, O man, that judgest them who do such things, and dost the same, that thou shalt escape the judgment of God?", [.«god», .«lord»], []⟩, -- Rom.2.3
-  ⟨"Or despisest thou the riches of his goodness, and patience, and longsuffering? Knowest thou not, that the benignity of God leadeth thee to penance?", [.«gentile», .«god», .«lord»], []⟩, -- Rom.2.4
+  ⟨"Or despisest thou the riches of his goodness, and patience, and longsuffering? Knowest thou not, that the benignity of God leadeth thee to penance?", [.«god», .«lord»], []⟩, -- Rom.2.4
   ⟨"But according to thy hardness and impenitent heart, thou treasurest up to thyself wrath, against the day of wrath, and revelation of the just judgment of God.", [.«god», .«lord»], []⟩, -- Rom.2.5
   ⟨"Who will render to every man according to his works.", [], []⟩, -- Rom.2.6
   ⟨"To them indeed, who according to patience in good work, seek glory and honour and incorruption, eternal life:", [], []⟩, -- Rom.2.7
   ⟨"But to them that are contentious, and who obey not the truth, but give credit to iniquity, wrath and indignation.", [], []⟩, -- Rom.2.8
-  ⟨"Tribulation and anguish upon every soul of man that worketh evil, of the Jew first, and also of the Greek.", [.«javan», .«jew», .«judah»], []⟩, -- Rom.2.9
-  ⟨"But glory, and honour, and peace to every one that worketh good, to the Jew first, and also to the Greek.", [.«javan», .«jew», .«judah»], []⟩, -- Rom.2.10
+  ⟨"Tribulation and anguish upon every soul of man that worketh evil, of the Jew first, and also of the Greek.", [.«greeks-nt», .«jew», .«judah»], []⟩, -- Rom.2.9
+  ⟨"But glory, and honour, and peace to every one that worketh good, to the Jew first, and also to the Greek.", [.«greeks-nt», .«jew», .«judah»], []⟩, -- Rom.2.10
   ⟨"For there is no respect of persons with God.", [.«god», .«lord»], []⟩, -- Rom.2.11
   ⟨"For whosoever have sinned without the law, shall perish without the law; and whosoever have sinned in the law, shall be judged by the law.", [], []⟩, -- Rom.2.12
   ⟨"For not the hearers of the law are just before God, but the doers of the law shall be justified.", [.«god», .«lord»], []⟩, -- Rom.2.13
-  ⟨"For when the Gentiles, who have not the law, do by nature those things that are of the law; these having not the law are a law to themselves:", [], []⟩, -- Rom.2.14
+  ⟨"For when the Gentiles, who have not the law, do by nature those things that are of the law; these having not the law are a law to themselves:", [.«gentile»], []⟩, -- Rom.2.14
   ⟨"Who shew the work of the law written in their hearts, their conscience bearing witness to them, and their thoughts between themselves accusing, or also defending one another,", [], []⟩, -- Rom.2.15
   ⟨"In the day when God shall judge the secrets of men by Jesus Christ, according to my gospel.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Rom.2.16
   ⟨"But if thou art called a Jew and restest in the law, and makest thy boast of God,", [.«god», .«jew», .«judah», .«lord»], []⟩, -- Rom.2.17
@@ -82,7 +82,7 @@ def chapter3 : Chapter := #[
   ⟨"(I speak according to man.) God forbid: otherwise how shall God judge this world?", [.«god», .«lord»], []⟩, -- Rom.3.6
   ⟨"For if the truth of God hath more abounded through my lie, unto his glory, why am I also yet judged as a sinner?", [.«god», .«lord»], []⟩, -- Rom.3.7
   ⟨"And not rather (as we are slandered, and as some affirm that we say) let us do evil, that there may come good? whose damnation is just.", [], []⟩, -- Rom.3.8
-  ⟨"What then? Do we excel them? No, not so. For we have charged both Jews, and Greeks, that they are all under sin.", [.«greeks», .«javan», .«jews», .«judah», .«no»], []⟩, -- Rom.3.9
+  ⟨"What then? Do we excel them? No, not so. For we have charged both Jews, and Greeks, that they are all under sin.", [.«greeks», .«greeks-nt», .«jews», .«judah», .«no»], []⟩, -- Rom.3.9
   ⟨"As it is written: There is not any man just.", [], []⟩, -- Rom.3.10
   ⟨"There is none that understandeth, there is none that seeketh after God.", [.«god», .«lord»], []⟩, -- Rom.3.11
   ⟨"All have turned out of the way; they are become unprofitable together: there is none that doth good, there is not so much as one.", [], []⟩, -- Rom.3.12
@@ -143,8 +143,8 @@ def chapter5 : Chapter := #[
   ⟨"And hope confoundeth not: because the charity of God is poured forth in our hearts, by the Holy Ghost, who is given to us.", [.«god», .«lord»], []⟩, -- Rom.5.5
   ⟨"For why did Christ, when as yet we were weak, according to the time, die for the ungodly?", [.«jesus»], []⟩, -- Rom.5.6
   ⟨"For scarce for a just man will one die; yet perhaps for a good man some one would dare to die.", [], []⟩, -- Rom.5.7
-  ⟨"But God commendeth his charity towards us; because when as yet we were sinners, according to the time,", [.«god», .«jesus», .«lord»], []⟩, -- Rom.5.8
-  ⟨"Christ died for us; much more therefore, being now justified by his blood, shall we be saved from wrath through him.", [], []⟩, -- Rom.5.9
+  ⟨"But God commendeth his charity towards us; because when as yet we were sinners, according to the time,", [.«god», .«lord»], []⟩, -- Rom.5.8
+  ⟨"Christ died for us; much more therefore, being now justified by his blood, shall we be saved from wrath through him.", [.«jesus»], []⟩, -- Rom.5.9
   ⟨"For if, when we were enemies, we were reconciled to God by the death of his Son; much more, being reconciled, shall we be saved by his life.", [.«god», .«lord»], []⟩, -- Rom.5.10
   ⟨"And not only so; but also we glory in God, through our Lord Jesus Christ, by whom we have now received reconciliation.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Rom.5.11
   ⟨"Wherefore as by one man sin entered into this world, and by sin death; and so death passed upon all men, in whom all have sinned.", [], []⟩, -- Rom.5.12
@@ -263,7 +263,7 @@ def chapter9 : Chapter := #[
   ⟨"Whose are the fathers, and of whom is Christ, according to the flesh, who is over all things, God blessed for ever. Amen.", [.«god», .«jesus», .«lord»], []⟩, -- Rom.9.5
   ⟨"Not as though the word of God hath miscarried. For all are not Israelites that are of Israel:", [.«god», .«israel», .«israel-douay», .«israelites», .«lord»], []⟩, -- Rom.9.6
   ⟨"Neither are all they that are the seed of Abraham, children; but in Isaac shall thy seed be called:", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay»], []⟩, -- Rom.9.7
-  ⟨"That is to say, not they that are the children of the flesh, are the children of God; buy they, that are the children of the promise, are accounted for the seed.", [.«god», .«lord»], []⟩, -- Rom.9.8
+  ⟨"That is to say, not they that are the children of the flesh, are the children of God; but they, that are the children of the promise, are accounted for the seed.", [.«god», .«lord»], []⟩, -- Rom.9.8
   ⟨"For this is the word of promise: According to this time will I come; and Sara shall have a son.", [.«sara», .«sarah»], []⟩, -- Rom.9.9
   ⟨"And not only she. But when Rebecca also had conceived at once, of Isaac our father.", [.«isaac», .«isaac-douay», .«rebekah»], []⟩, -- Rom.9.10
   ⟨"For when the children were not yet born, nor had done any good or evil (that the purpose of God, according to election, might stand,)", [.«god», .«lord»], []⟩, -- Rom.9.11
@@ -279,13 +279,13 @@ def chapter9 : Chapter := #[
   ⟨"Or hath not the potter power over the clay, of the same lump, to make one vessel unto honour, and another unto dishonour?", [], []⟩, -- Rom.9.21
   ⟨"What if God, willing to shew his wrath, and to make his power known, endured with much patience vessels of wrath, fitted for destruction,", [.«god», .«lord»], []⟩, -- Rom.9.22
   ⟨"That he might shew the riches of his glory on the vessels of mercy, which he hath prepared unto glory?", [], []⟩, -- Rom.9.23
-  ⟨"Even us, whom also he hath called, nor only of the Jews, but also of the Gentiles.", [.«gentile», .«jews», .«judah»], []⟩, -- Rom.9.24
+  ⟨"Even us, whom also he hath called, not only of the Jews, but also of the Gentiles.", [.«gentile», .«jews», .«judah»], []⟩, -- Rom.9.24
   ⟨"As in Osee he saith: I will call that which was not my people, my people; and her that was not beloved, beloved; and her that had not obtained mercy, one that hath obtained mercy.", [.«hosea»], []⟩, -- Rom.9.25
   ⟨"And it shall be, in the place where it was said unto them, You are not my people; there they shall be called the sons of the living God.", [.«god», .«lord»], []⟩, -- Rom.9.26
   ⟨"And Isaias crieth out concerning Israel: If the number of the children of Israel be as the sand of the sea, a remnant shall be saved.", [.«isaiah», .«isaias», .«israel», .«israel-douay»], [.«Seas & shores», .«Water in the letters»]⟩, -- Rom.9.27
   ⟨"For he shall finish his word, and cut it short in justice; because a short word shall the Lord make upon the earth.", [.«lord», .«lord-douay»], []⟩, -- Rom.9.28
   ⟨"And as Isaias foretold: Unless the Lord of Sabaoth had left us a seed, we had been made as Sodom, and we had been like unto Gomorrha.", [.«gomorrah», .«isaiah», .«isaias», .«lord», .«lord-douay», .«sabaoth», .«sodom»], []⟩, -- Rom.9.29
-  ⟨"What then shall we say? That the Gentiles, who followed not after justice, have attained to justice, even the justice that is of faith.", [], []⟩, -- Rom.9.30
+  ⟨"What then shall we say? That the Gentiles, who followed not after justice, have attained to justice, even the justice that is of faith.", [.«gentile»], []⟩, -- Rom.9.30
   ⟨"But Israel, by following after the law of justice, is not come unto the law of justice.", [.«israel», .«israel-douay»], []⟩, -- Rom.9.31
   ⟨"Why so? Because they sought it not by faith, but as it were of works. For they stumbled at the stumblingstone.", [], []⟩, -- Rom.9.32
   ⟨"As it is written: Behold I lay in Sion a stumblingstone and a rock of scandal; and whosoever believeth in him shall not be confounded.", [.«jerusalem», .«sion»], []⟩ -- Rom.9.33
@@ -303,7 +303,7 @@ def chapter10 : Chapter := #[
   ⟨"For if thou confess with thy mouth the Lord Jesus, and believe in thy heart that God hath raised him up from the dead, thou shalt be saved.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Rom.10.9
   ⟨"For, with the heart, we believe unto justice; but, with the mouth, confession is made unto salvation.", [], []⟩, -- Rom.10.10
   ⟨"For the scripture saith: Whosoever believeth in him, shall not be confounded.", [], []⟩, -- Rom.10.11
-  ⟨"For there is no distinction of the Jew and the Greek: for the same is Lord over all, rich unto all that call upon him.", [.«javan», .«jew», .«judah», .«lord», .«lord-douay»], []⟩, -- Rom.10.12
+  ⟨"For there is no distinction of the Jew and the Greek: for the same is Lord over all, rich unto all that call upon him.", [.«greeks-nt», .«jew», .«judah», .«lord», .«lord-douay»], []⟩, -- Rom.10.12
   ⟨"For whosoever shall call upon the name of the Lord, shall be saved.", [.«lord», .«lord-douay»], []⟩, -- Rom.10.13
   ⟨"How then shall they call on him, in whom they have not believed? Or how shall they believe him, of whom they have not heard? And how shall they hear, without a preacher?", [], []⟩, -- Rom.10.14
   ⟨"And how shall they preach unless they be sent, as it is written: How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things!", [], []⟩, -- Rom.10.15
@@ -316,7 +316,7 @@ def chapter10 : Chapter := #[
 ]
 
 def chapter11 : Chapter := #[
-  ⟨"I say then: Hath God cast away his people? God forbid. For I also am an Israelite of the seed of Abraham, of the tribe of Benjamin.", [.«abraham», .«abraham-douay», .«benjamin», .«benjamin-douay», .«god», .«israel», .«lord», .«tribe-benjamin»], []⟩, -- Rom.11.1
+  ⟨"I say then: Hath God cast away his people? God forbid. For I also am an Israelite of the seed of Abraham, of the tribe of Benjamin.", [.«abraham», .«abraham-douay», .«benjamin», .«benjamin-douay», .«god», .«israel», .«lord», .«paul», .«tribe-benjamin»], []⟩, -- Rom.11.1
   ⟨"God hath not cast away his people, which he foreknew. Know you not what the scripture saith of Elias; how he calleth on God against Israel?", [.«elias», .«elijah», .«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Rom.11.2
   ⟨"Lord, they have slain thy prophets, they have dug down thy altars; and I am left alone, and they seek my life.", [.«lord», .«lord-douay»], []⟩, -- Rom.11.3
   ⟨"But what saith the divine answer to him? I have left me seven thousand men, that have not bowed their knees to Baal.", [.«baal»], []⟩, -- Rom.11.4
@@ -405,7 +405,7 @@ def chapter14 : Chapter := #[
   ⟨"For none of us liveth to himself; and no man dieth to himself.", [], []⟩, -- Rom.14.7
   ⟨"For whether we live, we live unto the Lord; or whether we die, we die unto the Lord. Therefore, whether we live, or whether we die, we are the Lord’s.", [.«lord», .«lord-douay»], []⟩, -- Rom.14.8
   ⟨"For to this end Christ died and rose again; that he might be Lord both of the dead and of the living.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- Rom.14.9
-  ⟨"But thou, why judgest thou thy brother? or thou, why dost thou despise thy brother? For we shall all stand before the judgment seat of Christ.", [], []⟩, -- Rom.14.10
+  ⟨"But thou, why judgest thou thy brother? or thou, why dost thou despise thy brother? For we shall all stand before the judgment seat of Christ.", [.«jesus»], []⟩, -- Rom.14.10
   ⟨"For it is written: As I live, saith the Lord, every knee shall bow to me, and every tongue shall confess to God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Rom.14.11
   ⟨"Therefore every one of us shall render account to God for himself.", [.«god», .«lord»], []⟩, -- Rom.14.12
   ⟨"Let us not therefore judge one another any more. But judge this rather, that you put not a stumblingblock or a scandal in your brother’s way.", [], []⟩, -- Rom.14.13
@@ -459,20 +459,20 @@ def chapter15 : Chapter := #[
 
 def chapter16 : Chapter := #[
   ⟨"And I commend to you Phebe, our sister, who is in the ministry of the church, that is in Cenchrae:", [.«cenchrae», .«cenchreae», .«phoebe»], []⟩, -- Rom.16.1
-  ⟨"That you receive her in the Lord as becometh saints; and that you assist her in whatsoever business she shall have need of you. For she also hath assisted many, and myself also.", [.«lord», .«lord-douay»], []⟩, -- Rom.16.2
+  ⟨"That you receive her in the Lord as becometh saints; and that you assist her in whatsoever business she shall have need of you. For she also hath assisted many, and myself also.", [.«lord», .«lord-douay», .«phoebe»], []⟩, -- Rom.16.2
   ⟨"Salute Prisca and Aquila, my helpers in Christ Jesus,", [.«aquila», .«jesus», .«jesus-douay», .«priscilla»], []⟩, -- Rom.16.3
-  ⟨"(Who have for my life laid down their own necks: to whom not I only give thanks, but also all the churches of the Gentiles,)", [.«gentile»], []⟩, -- Rom.16.4
-  ⟨"And the church which is in their house. Salute Epenetus, my beloved: who is the firstfruits of Asia in Christ.", [.«achaia», .«asia», .«asia-douay», .«epaenetus», .«jesus»], []⟩, -- Rom.16.5
+  ⟨"(Who have for my life laid down their own necks: to whom not I only give thanks, but also all the churches of the Gentiles,)", [.«aquila», .«gentile», .«priscilla»], []⟩, -- Rom.16.4
+  ⟨"And the church which is in their house. Salute Epenetus, my beloved: who is the firstfruits of Asia in Christ.", [.«achaia», .«aquila», .«asia», .«asia-douay», .«epaenetus», .«jesus», .«priscilla»], []⟩, -- Rom.16.5
   ⟨"Salute Mary, who hath laboured much among you.", [.«mary-g3137m»], []⟩, -- Rom.16.6
   ⟨"Salute Andronicus and Junias, my kinsmen and fellow prisoners: who are of note among the apostles, who also were in Christ before me.", [.«andronicus», .«andronicus-douay», .«jesus», .«junia», .«junias»], []⟩, -- Rom.16.7
   ⟨"Salute Ampliatus, most beloved to me in the Lord.", [.«ampliatus», .«lord», .«lord-douay»], []⟩, -- Rom.16.8
   ⟨"Salute Urbanus, our helper in Christ Jesus, and Stachys, my beloved.", [.«jesus», .«jesus-douay», .«stachys», .«urbanus»], []⟩, -- Rom.16.9
-  ⟨"Salute Apelles, approved in Christ.", [.«apelles», .«aristobulus», .«jesus»], []⟩, -- Rom.16.10
-  ⟨"Salute them that are of Aristobulus’ household. Salute Herodian, my kinsman. Salute them that are of Narcissus’ household, who are in the Lord.", [.«herodion», .«lord», .«lord-douay», .«narcissus»], []⟩, -- Rom.16.11
+  ⟨"Salute Apelles, approved in Christ.", [.«apelles», .«jesus»], []⟩, -- Rom.16.10
+  ⟨"Salute them that are of Aristobulus’ household. Salute Herodian, my kinsman. Salute them that are of Narcissus’ household, who are in the Lord.", [.«aristobulus», .«herodion», .«house-aristobulus», .«house-narcissus», .«lord», .«lord-douay», .«narcissus»], []⟩, -- Rom.16.11
   ⟨"Salute Tryphaena and Tryphosa, who labour in the Lord. Salute Persis, the dearly beloved, who hath much laboured in the Lord.", [.«lord», .«lord-douay», .«persis», .«tryphaena», .«tryphosa»], []⟩, -- Rom.16.12
-  ⟨"Salute Rufus, elect in the Lord, and his mother and mine.", [.«lord», .«lord-douay», .«rufus-g4504h»], []⟩, -- Rom.16.13
+  ⟨"Salute Rufus, elect in the Lord, and his mother and mine.", [.«lord», .«lord-douay», .«mother-rufus-rome», .«rufus-g4504h»], []⟩, -- Rom.16.13
   ⟨"Salute Asyncritus, Phlegon, Hermas, Patrobas, Hermes, and the brethren that are with them.", [.«asyncritus», .«hermas», .«hermes», .«patrobas», .«phlegon»], []⟩, -- Rom.16.14
-  ⟨"Salute Philologus and Julia, Nereus and his sister, and Olympias; and all the saints that are with them.", [.«julia», .«nereus», .«olympas», .«olympias», .«philologus»], []⟩, -- Rom.16.15
+  ⟨"Salute Philologus and Julia, Nereus and his sister, and Olympias; and all the saints that are with them.", [.«julia», .«nereus», .«olympas», .«olympias», .«philologus», .«sister-nereus»], []⟩, -- Rom.16.15
   ⟨"Salute one another with an holy kiss. All the churches of Christ salute you.", [.«jesus»], []⟩, -- Rom.16.16
   ⟨"Now I beseech you, brethren, to mark them who make dissensions and offences contrary to the doctrine which you have learned, and avoid them.", [], []⟩, -- Rom.16.17
   ⟨"For they that are such, serve not Christ our Lord, but their own belly; and by pleasing speeches and good words, seduce the hearts of the innocent.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- Rom.16.18
@@ -481,7 +481,7 @@ def chapter16 : Chapter := #[
   ⟨"Timothy, my fellow labourer, saluteth you, and Lucius, and Jason, and Sosipater, my kinsmen.", [.«jason», .«jason-douay», .«lucius», .«lucius-douay», .«sopater», .«sosipater», .«timothy»], []⟩, -- Rom.16.21
   ⟨"I Tertius, who wrote this epistle, salute you in the Lord.", [.«lord», .«lord-douay», .«tertius»], []⟩, -- Rom.16.22
   ⟨"Caius, my host, and the whole church, saluteth you. Erastus, the treasurer of the city, saluteth you, and Quartus, a brother.", [.«caius», .«erastus», .«gaius», .«quartus»], []⟩, -- Rom.16.23
-  ⟨"The grace of our Lord Jesus Christ be with you all. Amen.", [.«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Rom.16.24
+  ⟨"The grace of our Lord Jesus Christ be with you all. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Rom.16.24
   ⟨"Now to him that is able to establish you, according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery, which was kept secret from eternity,", [.«jesus», .«jesus-douay»], []⟩, -- Rom.16.25
   ⟨"(Which now is made manifest by the scriptures of the prophets, according to the precept of the eternal God, for the obedience of faith,) known among all nations;", [.«god», .«lord»], []⟩, -- Rom.16.26
   ⟨"To God the only wise, through Jesus Christ, to whom be honour and glory for ever and ever. Amen.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩ -- Rom.16.27

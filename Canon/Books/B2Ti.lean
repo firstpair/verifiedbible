@@ -98,7 +98,7 @@ def chapter4 : Chapter := #[
   ⟨"Salute Prisca and Aquila, and the household of Onesiphorus.", [.«aquila», .«onesiphorus», .«priscilla»], []⟩, -- 2Ti.4.19
   ⟨"Erastus remained at Corinth. And Trophimus I left sick at Miletus.", [.«corinth», .«erastus», .«miletus», .«trophimus»], []⟩, -- 2Ti.4.20
   ⟨"Make haste to come before winter Eubulus and Pudens, and Linus and Claudia, and all the brethren, salute thee.", [.«claudia», .«eubulus», .«linus», .«pudens»], []⟩, -- 2Ti.4.21
-  ⟨"The Lord Jesus Christ be with thy spirit. Grace be with you. Amen.", [.«ephesus», .«jesus-douay», .«lord», .«lord-douay», .«nero», .«paul», .«rome», .«timothy»], []⟩ -- 2Ti.4.22
+  ⟨"The Lord Jesus Christ be with thy spirit. Grace be with you. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- 2Ti.4.22
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3, chapter4]

@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.JohnJudeLetters
 
 -- Jude’s three examples of judgment (Jude 5–7) and three ways of error (Jude 11).
@@ -64,9 +66,14 @@ theorem brother (season ever : Nat) (h : season < ever) : season ≠ ever := by 
 “Put that to my account … I will repay it”: Paul, with his own hand. -/
 theorem account (debt paid : Nat) (h : paid = debt) : paid = debt := h
 
-/-! Phm.1.22 Phm.1.23 Phm.1.24 Phm.1.25 | epaphras jesus aristarchus demas luke mark onesimus philemon rome | Who sends greetings?
-Epaphras, Mark, Aristarchus, Demas and Luke. -/
-theorem greetings : ["Epaphras", "Mark", "Aristarchus", "Demas", "Luke"].length = 5 := by decide
+/-! Phm.1.22 Phm.1.23 Phm.1.24 Phm.1.25 | epaphras jesus mark aristarchus demas luke | Which of the five senders is identified as a fellow prisoner?
+After the request for lodging, Epaphras greets as a fellow prisoner in Jesus. Mark, Aristarchus, Demas and Luke follow as fellow workers. Erasing the first name from the five leaves exactly the four in the second description. -/
+theorem greetings (fellowPrisonerIn : Talmud.Person → Talmud.Person → Prop)
+    (first : fellowPrisonerIn Catalog.epaphras Catalog.jesus) :
+    let workers := [Catalog.mark,Catalog.aristarchus,Catalog.demas,Catalog.luke]
+  let senders := Catalog.epaphras :: workers
+  senders.Nodup ∧ senders.length = 5 ∧ senders.erase Catalog.epaphras = workers ∧ fellowPrisonerIn Catalog.epaphras Catalog.jesus := by
+  exact ⟨by decide,rfl,by decide,first⟩
 
 /-! Jud.1.1 Jud.1.2 Jud.1.3 Jud.1.4 | james-g2385i jesus jude | Why did Jude write?
 To beseech them to contend for the faith once delivered to the saints, because ungodly men had crept in. -/

@@ -67,10 +67,28 @@ def rows_from_site(site):
     assert directory == {p['id']: catalog.GROUPS[p['group']] for p in names}
     assert len(directory) == len(names)
     keyed = defaultdict(list)
+    endings = defaultdict(list)
     for item in names:
-        assert item['refs'] and len(set(item['refs'])) == len(item['refs']), item['id']
+        assert item['refs'] or item.get('subscriptions'), item['id']
+        assert len(set(item['refs'])) == len(item['refs']), item['id']
         for ref in item['refs']:
             keyed[ref].append(item['id'])
+        for ref, form in item.get('subscriptions', {}).items():
+            endings[ref].append((item['id'], form))
+    subscriptions = []
+    greek = load('read/el')
+    for book in BOOKS:
+        if book not in greek:
+            continue
+        chapters = greek[book]
+        note = re.search(r'\[προς [^\]]+\]$', chapters[-1][-1])
+        if note:
+            address = f'{book}.{len(chapters)}.{len(chapters[-1])}'
+            douay = f'{book}.{len(text[book])}.{len(text[book][-1])}'
+            words = note[0][1:-1].split()
+            matches = sorted(endings.pop(address), key=lambda pair: words.index(pair[1]))
+            subscriptions.append((address, douay, note[0], matches))
+    assert not endings, list(endings)
     water = waters['index'].copy()
     assert set(waters['tags']) == {t for tags in water.values() for t in tags}
     assert all(tags and len(set(tags)) == len(tags) for tags in water.values())
@@ -90,7 +108,7 @@ def rows_from_site(site):
             entries.append(chapter)
         data[b] = entries
     assert not keyed and not water, (list(keyed)[:5], list(water)[:5])
-    return waters['tags'], readings, data
+    return waters['tags'], readings, data, subscriptions
 
 
 def as_ref(ref):
@@ -99,11 +117,17 @@ def as_ref(ref):
     return f'⟨.«{book}», {int(chapter)}, {int(verse)}⟩'
 
 
-def render(topics, readings, data):
+def render(topics, readings, data, subscriptions):
     files = definitions(catalog.directory()[0], topics)
     files['Canon/Episodes.lean'] = module(['Canon.Index'],
         'def episodes : List (List Ref) := [\n' +
         ',\n'.join('  [' + ', '.join(map(as_ref, rr)) + ']' for rr in readings) + '\n]\n')
+    notes = []
+    for greek, douay, text, forms in subscriptions:
+        pairs = ', '.join(f'(.«{key}», {quote(word)})' for key, word in forms)
+        notes.append(f'  ⟨{as_ref(greek)}, {as_ref(douay)}, {quote(text)},\n    [{pairs}]⟩')
+    files['Canon/Subscriptions.lean'] = module(['Canon.Index', 'Canon.Keys'],
+        'def greekSubscriptions : List GreekSubscription := [\n' + ',\n'.join(notes) + '\n]\n')
     positions = {}
     for b, chapters in data.items():
         body = [f'namespace B{b}']
@@ -136,11 +160,14 @@ def records(data):
                 yield '\t'.join([f'{b}.{c}.{v}', line, ','.join(keys), ','.join(topics)]) + '\n'
 
 
-def manifest(topics, readings, data):
+def manifest(topics, readings, data, subscriptions):
     rows = [row for chapters in data.values() for lines in chapters for row in lines]
     counts = dict(books=len(data), chapters=sum(map(len, data.values())), verses=len(rows),
-                  names=len({k for _, ks, _ in rows for k in ks}),
+                  names=len({k for _, ks, _ in rows for k in ks} |
+                            {k for _, _, _, forms in subscriptions for k, _ in forms}),
                   nameLinks=sum(len(ks) for _, ks, _ in rows),
+                  greekSubscriptions=len(subscriptions),
+                  subscriptionLinks=sum(len(forms) for _, _, _, forms in subscriptions),
                   waterVerses=sum(bool(tags) for _, _, tags in rows),
                   topicLinks=sum(len(tags) for _, _, tags in rows),
                   episodes=len(readings), episodeVerses=len({r for rr in readings for r in rr}))
@@ -148,6 +175,7 @@ def manifest(topics, readings, data):
     return dict(counts=counts, topics=topics,
                 chapterLengths={b: list(map(len, chapters)) for b, chapters in data.items()},
                 rowsSHA256=hashlib.sha256(''.join(records(data)).encode()).hexdigest(),
+                subscriptionsSHA256=hashlib.sha256(json.dumps(subscriptions).encode()).hexdigest(),
                 episodesSHA256=hashlib.sha256(json.dumps(readings).encode()).hexdigest())
 
 
@@ -192,17 +220,35 @@ def decode(output, info):
                     story.add(ref)
                 chapter.append((text, keys, tags))
             data[b].append(chapter)
-    assert seen == registered, sorted(registered - seen)[:10]
     readings = []
-    for line in fields:
+    for _ in range(info['counts']['episodes']):
+        line = next(fields)
         mark, group = line.split('\t')
         refs = group.split(',')
         assert mark == '@' and all(r in story for r in refs), group
         assert len(refs) == len(set(refs)), group
         readings.append(refs)
+    subscriptions = []
+    for line in fields:
+        mark, greek, douay, note, pairs = line.split('\t')
+        b = greek.split('.')[0]
+        assert mark == 'el' and b in BOOKS, greek
+        assert douay == f'{b}.{len(data[b])}.{len(data[b][-1])}', douay
+        assert greek == ('2Co.13.14' if b == '2Co' else douay), greek
+        assert re.fullmatch(r'\[προς [^\]]+\]', note) and note not in data[b][-1][-1][0]
+        forms = [tuple(pair.split('=')) for pair in pairs.split(',')]
+        words = note[1:-1].split()
+        assert forms and len({k for k, _ in forms}) == len(forms), greek
+        assert all(k in registered and words.count(w) == 1 for k, w in forms), greek
+        places = [words.index(w) for _, w in forms]
+        assert sorted(set(places)) == places, greek
+        seen.update(k for k, _ in forms)
+        subscriptions.append((greek, douay, note, forms))
+    assert [r.split('.')[0] for r, *_ in subscriptions] == BOOKS[BOOKS.index('Rom'):BOOKS.index('Jas')]
+    assert seen == registered, sorted(registered - seen)[:10]
     assert {r for rr in readings for r in rr} == story
     assert {t for book in data.values() for ch in book for _, _, ts in ch for t in ts} == set(topics)
-    result = (topics, readings, data)
+    result = (topics, readings, data, subscriptions)
     assert manifest(*result) == info, 'Lean output disagrees with the canon manifest'
     return result
 
@@ -229,7 +275,7 @@ def check(dependency):
         for i, _ in enumerate(pool.map(compile_lean, ['Canon/Books/B' + b for b in BOOKS]), 1):
             if i % 10 == 0 or i == len(BOOKS):
                 print(f'Compiled book {i}/{len(BOOKS)}', flush=True)
-    for name in ['Canon/Episodes', 'Canon/Library', 'Canon']:
+    for name in ['Canon/Episodes', 'Canon/Subscriptions', 'Canon/Library', 'Canon']:
         compile_lean(name)
     checks = []
     for file in ['Canon/Index.lean', 'Canon.lean']:

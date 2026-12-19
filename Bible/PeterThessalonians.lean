@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.PeterThessalonians
 
 -- The provinces of the dispersion (1 Peter 1:1).
@@ -156,8 +158,12 @@ theorem three : ["unquiet", "feeble minded", "weak"].length = 3 := by decide
 Seven, from “always rejoice” to “refrain from all appearance of evil.” -/
 theorem seven : commands.length = 7 ∧ commands.head? = some "always rejoice" := by decide
 
-/-! 1Th.5.23 1Th.5.24 1Th.5.25 1Th.5.26 1Th.5.27 1Th.5.28 | jesus athens thessalonica | What shall be preserved blameless?
-The whole spirit, soul and body. -/
-theorem whole : ["spirit", "soul", "body"].length = 3 := by decide
+/-! 1Th.5.23 1Th.5.24 1Th.5.25 1Th.5.26 1Th.5.27 1Th.5.28 | jesus | Does preserving only two parts satisfy the prayer for the whole person?
+Paul asks for preservation of spirit, soul and body at the coming of Jesus. All three belong to the description of the whole. A case with spirit and soul preserved but body missing fails that conjunction. -/
+theorem whole (comingOf : Talmud.Person → Prop)
+    (spirit soul body : Prop)
+    (occasion : comingOf Catalog.jesus) :
+    comingOf Catalog.jesus ∧ (spirit ∧ soul → ((spirit ∧ soul ∧ body) ↔ body)) := by
+  grind
 
 end Bible.PeterThessalonians

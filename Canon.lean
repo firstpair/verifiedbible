@@ -1,5 +1,6 @@
 import Canon.Library
 import Canon.Episodes
+import Canon.Subscriptions
 
 /-!
 The complete Douay–Rheims reader and its editorial name and water indexes.
@@ -9,6 +10,28 @@ Use `lookup library ⟨.Jon, 1, 3⟩` for a verse and
 namespace Bible.Canon
 
 def textAt (r : Ref) := (lookup library r).map Verse.text
+
+def subscriptionsByName (key : Key) : List GreekSubscription :=
+  greekSubscriptions.filter fun note => (note.forms.map Prod.fst).contains key
+
+theorem mem_subscriptions (key : Key) (note : GreekSubscription) :
+    note ∈ subscriptionsByName key ↔
+    note ∈ greekSubscriptions ∧ ∃ word, (key, word) ∈ note.forms := by
+  simp [subscriptionsByName, List.mem_map]
+
+theorem phebe_subscription :
+    (subscriptionsByName .phoebe).map GreekSubscription.greek = [⟨.Rom,16,27⟩] ∧
+    (⟨.Rom,16,27⟩ : Ref) ∉ byName library .phoebe := by
+  constructor
+  · decide
+  · rw [mem_byName]
+    rintro ⟨line, eq, contains⟩
+    have keys : (lookup library ⟨.Rom,16,27⟩).map Verse.names =
+        some [.god, .jesus, .«jesus-douay», .lord] := rfl
+    rw [eq] at keys
+    rw [Option.some.inj keys] at contains
+    revert contains
+    decide
 
 theorem first_verse :
     textAt ⟨.Gen, 1, 1⟩ = some "In the beginning God created heaven, and earth." := by

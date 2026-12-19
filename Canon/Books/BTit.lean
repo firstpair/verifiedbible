@@ -58,7 +58,7 @@ def chapter3 : Chapter := #[
   ⟨"When I shall send to thee Artemas or Tychicus, make haste to come unto me to Nicopolis. For there I have determined to winter.", [.«artemas», .«nicopolis», .«tychicus»], []⟩, -- Tit.3.12
   ⟨"Send forward Zenas, the lawyer, and Apollo, with care, that nothing be wanting to them.", [.«apollo», .«apollos», .«zenas»], []⟩, -- Tit.3.13
   ⟨"And let our men also learn to excel in good works for necessary uses: that they be not unfruitful.", [], []⟩, -- Tit.3.14
-  ⟨"All that are with me salute thee: salute them that love us in the faith. The grace of God be with you all. Amen.", [.«caphtor», .«god», .«lord», .«macedonia», .«titus»], []⟩ -- Tit.3.15
+  ⟨"All that are with me salute thee: salute them that love us in the faith. The grace of God be with you all. Amen.", [.«god», .«lord»], []⟩ -- Tit.3.15
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3]

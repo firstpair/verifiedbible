@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.ColossiansPhilippians
 
 -- Paul’s credentials in the flesh (Philippians 3:5–6).
@@ -70,9 +72,16 @@ theorem salt : "seasoned with salt" = "seasoned with salt" := rfl
 Aristarchus, Mark and Jesus called Justus. -/
 theorem helpers : ["Aristarchus", "Mark", "Justus"].length = 3 := by decide
 
-/-! Col.4.12 Col.4.13 Col.4.14 Col.4.15 Col.4.16 Col.4.17 Col.4.18 | epaphras jesus hierapolis laodicea demas luke nympha archippus colossae onesimus paul rome tychicus | Where else was the letter to be read?
-In the church of the Laodiceans, and they to read the letter from Laodicea. -/
-theorem exchange : ["Colossa", "Laodicea"].length = 2 := by decide
+/-! Col.4.12 Col.4.13 Col.4.14 Col.4.15 Col.4.16 Col.4.17 Col.4.18 | laodicea paul epaphras jesus hierapolis demas luke nympha archippus | What makes the reading instructions reciprocal?
+Paul asks that this letter go on to Laodicea after its reading, and that the readers obtain the letter from Laodicea. With the first reading complete, both instructions apply. The destinations and the letters change places. His own salutation follows the two requests. -/
+theorem exchange (firstRead : Prop)
+    (sendTo receiveFrom : Catalog.Entry → Prop)
+    (signs : Talmud.Person → Prop)
+    (order : firstRead → sendTo Catalog.laodicea)
+    (other : receiveFrom Catalog.laodicea)
+    (signature : signs Catalog.paul) :
+    firstRead → signs Catalog.paul ∧ ∃ place, sendTo place ∧ receiveFrom place := by
+  exact fun h => ⟨signature,_,order h,other⟩
 
 /-! Php.1.1 Php.1.2 Php.1.3 Php.1.4 Php.1.5 Php.1.6 Php.1.7 Php.1.8 | jesus paul philippi timothy | Of what is Paul confident?
 That he who began a good work will perfect it unto the day of Christ Jesus. -/
@@ -146,8 +155,15 @@ theorem content (low abound : Bool) (h1 : low = true) (h2 : abound = true) : (lo
 Once and again, alone of all the churches. -/
 theorem onceAgain : 1 + 1 = 2 := by decide
 
-/-! Php.4.21 Php.4.22 Php.4.23 | jesus nero epaphroditus philippi rome | Who especially salute them?
-The saints of Caesar’s household. -/
-theorem caesar : "Caesar's household" = "Caesar's household" := rfl
+/-! Php.4.21 Php.4.22 Php.4.23 | jesus caesar | How does the greeting distinguish a household within the larger company?
+Paul addresses every saint in Jesus. Among the saints sending greetings he singles out those of Caesar’s household. Distinguishing the title from a personal name lets a member of the household belong to the larger company without identifying a particular emperor. -/
+theorem caesar (saintIn : Nat → Talmud.Person → Prop)
+    (ofHouse : Nat → Catalog.Entry → Prop)
+    (greets : Nat → Prop)
+    (group : ∃ n, saintIn n Catalog.jesus ∧ ofHouse n Catalog.caesar)
+    (all : ∀ n, saintIn n Catalog.jesus → greets n) :
+    ∃ n, ofHouse n Catalog.caesar ∧ greets n := by
+  obtain ⟨n,h,f⟩ := group
+  exact ⟨n,f,all n h⟩
 
 end Bible.ColossiansPhilippians
