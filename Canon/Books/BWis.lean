@@ -219,12 +219,12 @@ def chapter9 : Chapter := #[
   ⟨"Give me wisdom, that sitteth by thy throne, and cast me not off from among thy children:", [], []⟩, -- Wis.9.4
   ⟨"For I am thy servant, and the son of thy handmaid, a weak man, and of short time, and falling short of the understanding of judgment and laws.", [], []⟩, -- Wis.9.5
   ⟨"For if one be perfect among the children of men, yet if thy wisdom be not with him, he shall be nothing regarded.", [], []⟩, -- Wis.9.6
-  ⟨"Thou hast chosen me to be king of thy people, and a judge of thy sons and daughters.", [], []⟩, -- Wis.9.7
-  ⟨"And hast commanded me to build a temple on thy holy mount, and an altar in the city of thy dwelling place, a resemblance of thy holy tabernacle, which thou hast prepared from the beginning:", [], []⟩, -- Wis.9.8
+  ⟨"Thou hast chosen me to be king of thy people, and a judge of thy sons and daughters.", [.«solomon»], []⟩, -- Wis.9.7
+  ⟨"And hast commanded me to build a temple on thy holy mount, and an altar in the city of thy dwelling place, a resemblance of thy holy tabernacle, which thou hast prepared from the beginning:", [.«solomon»], []⟩, -- Wis.9.8
   ⟨"And thy wisdom with thee, which knoweth thy works, which then also was present when thou madest the world, and knew what was agreeable to thy eyes, and what was right in thy commandments.", [], []⟩, -- Wis.9.9
   ⟨"Send her out of thy holy heaven, and from the throne of thy majesty, that she may be with me, and may labour with me, that I may know what is acceptable with thee:", [], []⟩, -- Wis.9.10
   ⟨"For she knoweth and understandeth all things, and shall lead me soberly in my works, and shall preserve me by her power.", [], []⟩, -- Wis.9.11
-  ⟨"So shall my works be acceptable, and I shall govern thy people justly, and shall be worthy of the throne of my father.", [], []⟩, -- Wis.9.12
+  ⟨"So shall my works be acceptable, and I shall govern thy people justly, and shall be worthy of the throne of my father.", [.«david», .«solomon»], []⟩, -- Wis.9.12
   ⟨"For who among men is he that can know the counsel of God? or who can think what the will of God is?", [.«god», .«lord»], []⟩, -- Wis.9.13
   ⟨"For the thoughts of mortal men are fearful, and our counsels uncertain.", [], []⟩, -- Wis.9.14
   ⟨"For the corruptible body is a load upon the soul, and the earthly habitation presseth down the mind that museth upon many things.", [], []⟩, -- Wis.9.15
@@ -235,22 +235,22 @@ def chapter9 : Chapter := #[
 ]
 
 def chapter10 : Chapter := #[
-  ⟨"She preserved him, that was first formed by God the father of the world, when he was created alone,", [.«god», .«lord»], []⟩, -- Wis.10.1
-  ⟨"And she brought him out of his sin, and gave him power to govern all things.", [], []⟩, -- Wis.10.2
-  ⟨"But when the unjust went away from her in his anger, he perished by the fury wherewith he murdered his brother.", [], []⟩, -- Wis.10.3
+  ⟨"She preserved him, that was first formed by God the father of the world, when he was created alone,", [.«adam», .«god», .«lord»], []⟩, -- Wis.10.1
+  ⟨"And she brought him out of his sin, and gave him power to govern all things.", [.«adam»], []⟩, -- Wis.10.2
+  ⟨"But when the unjust went away from her in his anger, he perished by the fury wherewith he murdered his brother.", [.«abel», .«cain»], []⟩, -- Wis.10.3
   ⟨"For whose cause, when water destroyed the earth, wisdom healed it again, directing the course of the just by contemptible wood.", [.«noah»], [.«Wells & water», .«Voyages in Wisdom», .«Noah’s Ark»]⟩, -- Wis.10.4
-  ⟨"Moreover when the nations had conspired together to consent to wickedness, she knew the just, and preserved him without blame to God, and kept him strong against the compassion for his son.", [.«god», .«lord»], []⟩, -- Wis.10.5
-  ⟨"She delivered the just man who fled from the wicked that were perishing, when the fire came down upon Pentapolis:", [.«pentapolis»], []⟩, -- Wis.10.6
-  ⟨"Whose land for a testimony of their wickedness is desolate, and smoketh to this day, and the trees bear fruits that ripen not, and a standing pillar of salt is a monument of an incredulous soul.", [], []⟩, -- Wis.10.7
+  ⟨"Moreover when the nations had conspired together to consent to wickedness, she knew the just, and preserved him without blame to God, and kept him strong against the compassion for his son.", [.«abraham», .«god», .«isaac», .«lord»], []⟩, -- Wis.10.5
+  ⟨"She delivered the just man who fled from the wicked that were perishing, when the fire came down upon Pentapolis:", [.«lot», .«pentapolis»], []⟩, -- Wis.10.6
+  ⟨"Whose land for a testimony of their wickedness is desolate, and smoketh to this day, and the trees bear fruits that ripen not, and a standing pillar of salt is a monument of an incredulous soul.", [.«a-wife-of-lot»], []⟩, -- Wis.10.7
   ⟨"For regarding not wisdom, they did not only slip in this, that they were ignorant of good things, but they left also unto men a memorial of their folly, so that in the things in which they sinned, they could not so much as lie hid.", [], []⟩, -- Wis.10.8
   ⟨"But wisdom hath delivered from sorrow them that attend upon her.", [], []⟩, -- Wis.10.9
-  ⟨"She conducted the just, when he fled from his brother’s wrath, through the right ways, and shewed him the kingdom of God, and gave him the knowledge of the holy things, made him honourable in his labours, and accomplished his labours.", [.«god», .«lord»], []⟩, -- Wis.10.10
-  ⟨"In the deceit of them that overreached him, she stood by him, and made him honourable.", [], []⟩, -- Wis.10.11
-  ⟨"She kept him safe from his enemies, and she defended him from seducers, and gave him a strong conflict, that he might overcome, and know that wisdom is mightier than all.", [], []⟩, -- Wis.10.12
-  ⟨"She forsook not the just when he was sold, but delivered him from sinners: she went down with him into the pit.", [], []⟩, -- Wis.10.13
-  ⟨"And in bands she left him not, till she brought him the sceptre of the kingdom, and power against those that oppressed him: and shewed them to be liars that had accused him, and gave him everlasting glory.", [], []⟩, -- Wis.10.14
+  ⟨"She conducted the just, when he fled from his brother’s wrath, through the right ways, and shewed him the kingdom of God, and gave him the knowledge of the holy things, made him honourable in his labours, and accomplished his labours.", [.«esau», .«god», .«israel», .«lord»], []⟩, -- Wis.10.10
+  ⟨"In the deceit of them that overreached him, she stood by him, and made him honourable.", [.«israel», .«laban»], []⟩, -- Wis.10.11
+  ⟨"She kept him safe from his enemies, and she defended him from seducers, and gave him a strong conflict, that he might overcome, and know that wisdom is mightier than all.", [.«israel»], []⟩, -- Wis.10.12
+  ⟨"She forsook not the just when he was sold, but delivered him from sinners: she went down with him into the pit.", [.«joseph»], []⟩, -- Wis.10.13
+  ⟨"And in bands she left him not, till she brought him the sceptre of the kingdom, and power against those that oppressed him: and shewed them to be liars that had accused him, and gave him everlasting glory.", [.«joseph»], []⟩, -- Wis.10.14
   ⟨"She delivered the just people, and blameless seed from the nations that oppressed them.", [], []⟩, -- Wis.10.15
-  ⟨"She entered into the soul of the servant of God, and stood against dreadful kings in wonders and signs.", [.«god», .«lord»], []⟩, -- Wis.10.16
+  ⟨"She entered into the soul of the servant of God, and stood against dreadful kings in wonders and signs.", [.«god», .«lord», .«moses»], []⟩, -- Wis.10.16
   ⟨"And she rendered to the just the wages of their labours, and conducted them in a wonderful way: and she was to them for a covert by day, and for the light of stars by night:", [], []⟩, -- Wis.10.17
   ⟨"And she brought them through the Red Sea, and carried them over through a great water.", [.«red-sea»], [.«Seas & shores», .«Wells & water», .«Red Sea», .«Voyages in Wisdom»]⟩, -- Wis.10.18
   ⟨"But their enemies she drowned in the sea, and from the depth of hell she brought them out. Therefore the just took the spoils of the wicked.", [], [.«Seas & shores», .«Floods & storms», .«Voyages in Wisdom», .«Red Sea»]⟩, -- Wis.10.19
@@ -259,11 +259,11 @@ def chapter10 : Chapter := #[
 ]
 
 def chapter11 : Chapter := #[
-  ⟨"She prospered their works in the hands of the holy prophet.", [], []⟩, -- Wis.11.1
+  ⟨"She prospered their works in the hands of the holy prophet.", [.«moses»], []⟩, -- Wis.11.1
   ⟨"They went through wildernesses that were not inhabited, and in desert places they pitched their tents.", [], []⟩, -- Wis.11.2
   ⟨"They stood against their enemies, and revenged themselves of their adversaries.", [], []⟩, -- Wis.11.3
   ⟨"They were thirsty, and they called upon thee, and water was given them out of the high rock, and a refreshment of their thirst out of the hard stone.", [], [.«Wells & water», .«Voyages in Wisdom»]⟩, -- Wis.11.4
-  ⟨"For by what things their enemies were punished, when their drink failed them, while the children of Israel abounded therewith and rejoiced:", [.«israel-douay»], [.«Voyages in Wisdom»]⟩, -- Wis.11.5
+  ⟨"For by what things their enemies were punished, when their drink failed them, while the children of Israel abounded therewith and rejoiced:", [.«israel», .«israel-douay»], [.«Voyages in Wisdom»]⟩, -- Wis.11.5
   ⟨"By the same things they in their need were benefited.", [], [.«Voyages in Wisdom»]⟩, -- Wis.11.6
   ⟨"For instead of a fountain of an ever running river, thou gavest human blood to the unjust.", [], [.«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»]⟩, -- Wis.11.7
   ⟨"And whilst they were diminished for a manifest reproof of their murdering the infants, thou gavest to thine abundant water unlooked for:", [], [.«Wells & water», .«Voyages in Wisdom»]⟩, -- Wis.11.8
@@ -402,7 +402,7 @@ def chapter16 : Chapter := #[
   ⟨"To the end that they indeed desiring food, by means of those things that were shewn and sent among them, might loathe even that which was necessary to satisfy their desire. But these, after suffering want for a short time, tasted a new meat.", [], []⟩, -- Wis.16.3
   ⟨"For it was requisite that inevitable destruction should come upon them that exercised tyranny: but to these it should only be shewn how their enemies were destroyed.", [], []⟩, -- Wis.16.4
   ⟨"For when the fierce rage of beasts came upon these, they were destroyed with the bitings of crooked serpents.", [], []⟩, -- Wis.16.5
-  ⟨"But thy wrath endured not for ever, but they were troubled for a short time for their correction, having a sign of salvation to put them in remembrance of the commandment of thy law.", [], []⟩, -- Wis.16.6
+  ⟨"But thy wrath endured not for ever, but they were troubled for a short time for their correction, having a sign of salvation to put them in remembrance of the commandment of thy law.", [.«moses»], []⟩, -- Wis.16.6
   ⟨"For he that turned to it, was not healed by that which he saw, but by thee the Saviour of all.", [], []⟩, -- Wis.16.7
   ⟨"And in this thou didst shew to our enemies, that thou art he who deliverest from all evil.", [], []⟩, -- Wis.16.8
   ⟨"For the bitings of locusts, and of flies killed them, and there was found no remedy for their life: because they were worthy to be destroyed by such things.", [], []⟩, -- Wis.16.9
@@ -472,11 +472,11 @@ def chapter18 : Chapter := #[
   ⟨"And one thrown here, another there, half dead, shewed the cause of his death.", [], []⟩, -- Wis.18.18
   ⟨"For the visions that troubled them foreshewed these things, lest they should perish and not know why they suffered these evils.", [], []⟩, -- Wis.18.19
   ⟨"But the just also were afterwards touched by an assault of death, and there was a disturbance of the multitude in the wilderness: but thy wrath did not long continue.", [], []⟩, -- Wis.18.20
-  ⟨"For a blameless man made haste to pray for the people, bringing forth the shield of his ministry, prayer, and by incense making supplication, withstood the wrath, and put an end to the calamity, shewing that he was thy servant.", [], []⟩, -- Wis.18.21
-  ⟨"And he overcame the disturbance, not by strength of body nor with force of arms, but with a word he subdued him that punished them, alleging the oaths and covenant made with the fathers.", [], []⟩, -- Wis.18.22
-  ⟨"For when they were now fallen down dead by heaps one upon another, he stood between and stayed the assault, and cut off the way to the living.", [], []⟩, -- Wis.18.23
-  ⟨"For in the priestly robe which he wore, was the whole world: and in the four rows of the stones the glory of the fathers was graven, and thy majesty was written upon the diadem of his head.", [], []⟩, -- Wis.18.24
-  ⟨"And to these the destroyer gave place, and was afraid of them: for the proof only of wrath was enough.", [], []⟩ -- Wis.18.25
+  ⟨"For a blameless man made haste to pray for the people, bringing forth the shield of his ministry, prayer, and by incense making supplication, withstood the wrath, and put an end to the calamity, shewing that he was thy servant.", [.«aaron»], []⟩, -- Wis.18.21
+  ⟨"And he overcame the disturbance, not by strength of body nor with force of arms, but with a word he subdued him that punished them, alleging the oaths and covenant made with the fathers.", [.«aaron»], []⟩, -- Wis.18.22
+  ⟨"For when they were now fallen down dead by heaps one upon another, he stood between and stayed the assault, and cut off the way to the living.", [.«aaron»], []⟩, -- Wis.18.23
+  ⟨"For in the priestly robe which he wore, was the whole world: and in the four rows of the stones the glory of the fathers was graven, and thy majesty was written upon the diadem of his head.", [.«aaron»], []⟩, -- Wis.18.24
+  ⟨"And to these the destroyer gave place, and was afraid of them: for the proof only of wrath was enough.", [.«aaron»], []⟩ -- Wis.18.25
 ]
 
 def chapter19 : Chapter := #[
@@ -495,9 +495,9 @@ def chapter19 : Chapter := #[
   ⟨"For they exercised a more detestable inhospitality than any: others indeed received not strangers unknown to them, but these brought their guests into bondage that had deserved well of them.", [], []⟩, -- Wis.19.13
   ⟨"And not only so, but in another respect also they were worse: for the others against their will received the strangers.", [], []⟩, -- Wis.19.14
   ⟨"But these grievously afflicted them whom they had received with joy, and who lived under the same laws.", [], []⟩, -- Wis.19.15
-  ⟨"But they were struck with blindness: as those others were at the doors of the just man, when they were covered with sudden darkness, and every one sought the passage of his own door.", [], []⟩, -- Wis.19.16
+  ⟨"But they were struck with blindness: as those others were at the doors of the just man, when they were covered with sudden darkness, and every one sought the passage of his own door.", [.«lot»], []⟩, -- Wis.19.16
   ⟨"For while the elements are changed in themselves, as in an instrument the sound of the quality is changed, yet all keep their sound: which may clearly be perceived by the very sight.", [], [.«Voyages in Wisdom»]⟩, -- Wis.19.17
-  ⟨"For the things of the land were turned into things of the water: and the things before swam in the water passed upon the land.", [], [.«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»]⟩, -- Wis.19.18
+  ⟨"For the things of the land were turned into things of the water: and the things that before swam in the water passed upon the land.", [], [.«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»]⟩, -- Wis.19.18
   ⟨"The fire had power in water above its own virtue, and the water forgot its quenching nature.", [], [.«Wells & water», .«Voyages in Wisdom»]⟩, -- Wis.19.19
   ⟨"On the other side, the flames wasted not the flesh of corruptible animals walking therein, neither did they melt that good food, which was apt to melt as ice. For in all things thou didst magnify thy people, O Lord, and didst honour them, and didst not despise them, but didst assist them at all times, and in every place.", [.«lord», .«lord-douay»], [.«Voyages in Wisdom»]⟩ -- Wis.19.20
 ]

@@ -374,3 +374,12 @@ import Bible.ProverbsSpeechAndRule
 import Bible.ProverbsNeighbours
 import Bible.ProverbsRulersAndFriends
 import Bible.ProverbsClosingSayings
+import Bible.WisdomAndJustice
+import Bible.WisdomAndMemory
+import Bible.WisdomAndCraft
+import Bible.WisdomAtTheSea
+import Bible.JobTrials
+import Bible.JobPetition
+import Bible.JobReplies
+import Bible.JobDefence
+import Bible.JobWhirlwind

@@ -38,10 +38,10 @@ def chapter2 : Chapter := #[
   ⟨"And Satan answered, and said: Skin for skin, and all that a man hath he will give for his life:", [.«satan»], []⟩, -- Job.2.4
   ⟨"But put forth thy hand, and touch his bone and his flesh, and then thou shalt see that he will bless thee to thy face.", [], []⟩, -- Job.2.5
   ⟨"And the Lord said to Satan: Behold, he is in thy hand, but yet save his life.", [.«lord», .«lord-douay», .«satan»], []⟩, -- Job.2.6
-  ⟨"So Satan went forth from the presence Of the Lord, and struck Job with a very grievous ulcer, from the sole of the foot even to the top of his head:", [.«job», .«job-douay», .«lord», .«lord-douay», .«satan»], []⟩, -- Job.2.7
+  ⟨"So Satan went forth from the presence of the Lord, and struck Job with a very grievous ulcer, from the sole of the foot even to the top of his head:", [.«job», .«job-douay», .«lord», .«lord-douay», .«satan»], []⟩, -- Job.2.7
   ⟨"And he took a potsherd and scraped the corrupt matter, sitting on a dunghill.", [], []⟩, -- Job.2.8
   ⟨"And his wife said to him: Dost thou still continue in thy simplicity? bless God and die.", [.«god», .«lord»], []⟩, -- Job.2.9
-  ⟨"And he said to her: Thou hast; spoken like one of the foolish women: if we have received good things at the hand of God, why should we not receive evil? In all these things Job did not sin with his lips.", [.«god», .«job», .«job-douay», .«lord»], []⟩, -- Job.2.10
+  ⟨"And he said to her: Thou hast spoken like one of the foolish women: if we have received good things at the hand of God, why should we not receive evil? In all these things Job did not sin with his lips.", [.«god», .«job», .«job-douay», .«lord»], []⟩, -- Job.2.10
   ⟨"Now when Job’s three friends heard all the evil that had befallen him, they came every one from his own place, Eliphaz the Themanite, and Baldad the Suhite, and Sophar the Naamathite. For they had made an appointment to come together and visit him, and comfort him.", [.«baldad», .«bildad», .«eliphaz-h0464h», .«job», .«job-douay», .«naamathites», .«shuhites», .«sophar», .«suhite», .«teman», .«themanite», .«zophar»], []⟩, -- Job.2.11
   ⟨"And when they had lifted up their eyes afar off, they knew him not, and crying out they wept, and rending their garments they sprinkled dust upon their heads towards heaven.", [], []⟩, -- Job.2.12
   ⟨"And they sat with him on the ground seven days and seven nights, and no man spoke to him a word: for they saw that his grief was very great.", [], []⟩ -- Job.2.13
@@ -55,7 +55,7 @@ def chapter3 : Chapter := #[
   ⟨"Let darkness, and the shadow of death cover it, let a mist overspread it, and let it be wrapped up in bitterness.", [], []⟩, -- Job.3.5
   ⟨"Let a darksome whirlwind seize upon that night, let it not be counted in the days of the year, nor numbered in the months.", [], [.«Floods & storms», .«Water in Job»]⟩, -- Job.3.6
   ⟨"Let that night be solitary, and not worthy of praise.", [], []⟩, -- Job.3.7
-  ⟨"Let them curse it who curse the day. who are ready to raise up a leviathan:", [.«leviathan»], [.«Fish & fishing», .«Water in Job»]⟩, -- Job.3.8
+  ⟨"Let them curse it who curse the day, who are ready to raise up a leviathan:", [.«leviathan»], [.«Fish & fishing», .«Water in Job»]⟩, -- Job.3.8
   ⟨"Let the stars be darkened with the mist thereof: let it expect light and not see it, nor the rising of the dawning of the day:", [], []⟩, -- Job.3.9
   ⟨"Because it shut not up the doors of the womb that bore me, nor took away evils from my eyes.", [], []⟩, -- Job.3.10
   ⟨"Why did I not die in the womb, why did I not perish when I came out of the belly?", [], []⟩, -- Job.3.11
@@ -167,14 +167,14 @@ def chapter7 : Chapter := #[
   ⟨"The life of man upon earth is a warfare, and his days are like the days of a hireling.", [], []⟩, -- Job.7.1
   ⟨"As a servant longeth for the shade, as the hireling looketh for the end of his work;", [], []⟩, -- Job.7.2
   ⟨"So I also have had empty months, and have numbered to myself wearisome nights.", [], []⟩, -- Job.7.3
-  ⟨"If I lie down to sleep, I shall say: When shall arise? and again I shall look for the evening, and shall be filled with sorrows even till darkness.", [], []⟩, -- Job.7.4
+  ⟨"If I lie down to sleep, I shall say: When shall I rise? and again I shall look for the evening, and shall be filled with sorrows even till darkness.", [], []⟩, -- Job.7.4
   ⟨"My flesh is clothed with rottenness and the filth of dust, my skin is withered and drawn together.", [], []⟩, -- Job.7.5
   ⟨"My days have passed more swiftly than the web is cut by the weaver, and are consumed without any hope.", [], []⟩, -- Job.7.6
   ⟨"Remember that my life is but wind, and my eyes shall not return to see good things.", [], []⟩, -- Job.7.7
   ⟨"Nor shall the sight of man behold me: thy eyes are upon me, and I shall be no more.", [], []⟩, -- Job.7.8
   ⟨"As a cloud is consumed, and passeth away: so he that shall go down to hell shall not come up.", [.«sheol»], [.«Water in Job»]⟩, -- Job.7.9
   ⟨"Nor shall he return any more into his house, neither shall his place know him any more.", [], []⟩, -- Job.7.10
-  ⟨"Wherefore I will not spare my month, I will speak in the affliction of my spirit: I will talk with the bitterness of my soul.", [], []⟩, -- Job.7.11
+  ⟨"Wherefore I will not spare my mouth, I will speak in the affliction of my spirit: I will talk with the bitterness of my soul.", [], []⟩, -- Job.7.11
   ⟨"Am I a sea, or a whale, that thou hast enclosed me in a prison?", [], [.«Seas & shores», .«Fish & fishing», .«Water in Job»]⟩, -- Job.7.12
   ⟨"If I say: My bed shall comfort me, and I shall be relieved speaking with myself on my couch:", [], []⟩, -- Job.7.13
   ⟨"Thou wilt frighten me with dreams and terrify me with visions.", [], []⟩, -- Job.7.14
@@ -312,7 +312,7 @@ def chapter12 : Chapter := #[
   ⟨"Doth not the ear discern words, and the palate of him that eateth, the taste?", [], []⟩, -- Job.12.11
   ⟨"In the ancient is wisdom, and in length of days prudence.", [], []⟩, -- Job.12.12
   ⟨"With him is wisdom and strength, he hath counsel and understanding.", [], []⟩, -- Job.12.13
-  ⟨"If he pull down, there is no man that can build up: if he shut up a. man, there is none that can open.", [], []⟩, -- Job.12.14
+  ⟨"If he pull down, there is no man that can build up: if he shut up a man, there is none that can open.", [], []⟩, -- Job.12.14
   ⟨"If he withhold the waters, all things shall be dried up: and if he send them out, they shall overturn the earth.", [], [.«Wells & water», .«Water in Job»]⟩, -- Job.12.15
   ⟨"With him is strength and wisdom: he knoweth both the deceiver, and him that is deceived.", [], []⟩, -- Job.12.16
   ⟨"He bringeth counsellors to a foolish end, and judges to insensibility.", [], []⟩, -- Job.12.17
@@ -370,7 +370,7 @@ def chapter14 : Chapter := #[
   ⟨"But man when he shall be dead, and stripped and consumed, I pray you where is he?", [], [.«Water in Job»]⟩, -- Job.14.10
   ⟨"As if the waters should depart out of the sea, and an emptied river should be dried up:", [], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Water in Job»]⟩, -- Job.14.11
   ⟨"So man when he is fallen asleep shall not rise again; till the heavens be broken, he shall not awake, nor rise up out of his sleep.", [], [.«Water in Job»]⟩, -- Job.14.12
-  ⟨"Who will grant me this, that thou mayst protect me in hell, and hide me till thy wrath pass, and appoint me a. time when thou wilt remember me?", [.«sheol»], []⟩, -- Job.14.13
+  ⟨"Who will grant me this, that thou mayst protect me in hell, and hide me till thy wrath pass, and appoint me a time when thou wilt remember me?", [.«sheol»], []⟩, -- Job.14.13
   ⟨"Shall man that is dead, thinkest thou, live again? all the days in which I am now in warfare, I expect until my change come.", [], []⟩, -- Job.14.14
   ⟨"Thou shalt call me, and I will answer thee: to the work of thy hands thou shalt reach out thy right hand.", [], []⟩, -- Job.14.15
   ⟨"Thou indeed hast numbered my steps, but spare my sins.", [], []⟩, -- Job.14.16
@@ -460,7 +460,7 @@ def chapter17 : Chapter := #[
   ⟨"My days have passed away, my thoughts are dissipated, tormenting my heart.", [], []⟩, -- Job.17.11
   ⟨"They have turned night into day, and after darkness I hope for light again.", [], []⟩, -- Job.17.12
   ⟨"If I wait hell is my house, and I have made my bed in darkness.", [.«sheol»], []⟩, -- Job.17.13
-  ⟨"If I have said to rottenness: Thou art my father; to worms, my mother and my sister.", [], []⟩, -- Job.17.14
+  ⟨"I have said to rottenness: Thou art my father; to worms, my mother and my sister.", [], []⟩, -- Job.17.14
   ⟨"Where is now then my expectation, and who considereth my patience?", [], []⟩, -- Job.17.15
   ⟨"All that I have shall go down into the deepest pit: thinkest thou that there at least I shall have rest?", [.«sheol»], []⟩ -- Job.17.16
 ]
@@ -486,7 +486,7 @@ def chapter18 : Chapter := #[
   ⟨"He shall drive him out of light into darkness, and shall remove him out of the world.", [], []⟩, -- Job.18.18
   ⟨"His seed shall not subsist, nor his offspring among his people, nor any remnants in his country.", [], []⟩, -- Job.18.19
   ⟨"They that come after him shall be astonished at his day, and horror shall fall upon them that went before.", [], []⟩, -- Job.18.20
-  ⟨"These men are the tabernacles of the wicked, and this the place of him that knoweth not God.", [.«god», .«lord»], []⟩ -- Job.18.21
+  ⟨"These then are the tabernacles of the wicked, and this the place of him that knoweth not God.", [.«god», .«lord»], []⟩ -- Job.18.21
 ]
 
 def chapter19 : Chapter := #[
@@ -507,7 +507,7 @@ def chapter19 : Chapter := #[
   ⟨"They that dwelt in my house, and my maidservants have counted me a stranger, and I have been like an alien in their eyes.", [], []⟩, -- Job.19.15
   ⟨"I called my servant, and he gave me no answer, I entreated him with my own mouth.", [], []⟩, -- Job.19.16
   ⟨"My wife hath abhorred my breath, and I entreated the children of my womb.", [], []⟩, -- Job.19.17
-  ⟨"Even fools despise me; and when I gone from them, they spoke against me.", [], []⟩, -- Job.19.18
+  ⟨"Even fools despised me, and when I was gone from them, they spoke against me.", [], []⟩, -- Job.19.18
   ⟨"They that were sometime my counsellors, have abhorred me: and he whom I love most is turned against me.", [], []⟩, -- Job.19.19
   ⟨"The flesh being consumed. My bone hath cleaved to my skin, and nothing but lips are left about my teeth.", [], []⟩, -- Job.19.20
   ⟨"Have pity on me, have pity on me, at least you my friends, because the hand of the Lord hath touched me.", [.«lord», .«lord-douay»], []⟩, -- Job.19.21
@@ -528,10 +528,10 @@ def chapter20 : Chapter := #[
   ⟨"This I know from the beginning, since man was placed upon the earth,", [], []⟩, -- Job.20.4
   ⟨"That the praise of the wicked is short, and the joy of the hypocrite but for a moment.", [], []⟩, -- Job.20.5
   ⟨"If his pride mount up even to heaven, and his head touch the clouds:", [], []⟩, -- Job.20.6
-  ⟨"In the end he shall be destroyed like a dunghill, and they that has seen him shall say: Where is he?", [], []⟩, -- Job.20.7
+  ⟨"In the end he shall be destroyed like a dunghill, and they that had seen him shall say: Where is he?", [], []⟩, -- Job.20.7
   ⟨"As a dream that fleeth away he shall not be found, he shall pass as a vision of the night:", [], []⟩, -- Job.20.8
   ⟨"The eyes that had seen him, shall see him no more, neither shall his place any more behold him.", [], []⟩, -- Job.20.9
-  ⟨"His children shall be oppressed with want, and his hands shall render him his sorrow.", [], []⟩, -- Job.20.10
+  ⟨"His children shall be oppressed with want, and his hands shall render to him his sorrow.", [], []⟩, -- Job.20.10
   ⟨"His bones shall be filled with the vices of his youth, and they shall sleep with him in the dust.", [], []⟩, -- Job.20.11
   ⟨"For when evil shall be sweet in his mouth, he will hide it under his tongue.", [], []⟩, -- Job.20.12
   ⟨"He will spare it, and not leave it, and will hide it in his throat.", [], []⟩, -- Job.20.13
@@ -586,7 +586,7 @@ def chapter21 : Chapter := #[
   ⟨"Because the wicked man is reserved to the day of destruction, and he shall be brought to the day of wrath.", [], []⟩, -- Job.21.30
   ⟨"Who shall reprove his way to his face? and who shall repay him what he hath done?", [], []⟩, -- Job.21.31
   ⟨"He shall be brought to the graves, and shall watch in the heap of the dead.", [], []⟩, -- Job.21.32
-  ⟨"He hath been acceptable to the gravel of Cocytus, and he shall draw every man after him, and there are innumerable before him.", [.«cocytus»], []⟩, -- Job.21.33
+  ⟨"He hath been acceptable to the gravel of Cocytus, and he shall draw every man after him, and there are innumerable before him.", [.«cocytus»], [.«Water in Job»]⟩, -- Job.21.33
   ⟨"How then do ye comfort me in vain, whereas your answer is shewn to be repugnant to truth?", [], []⟩ -- Job.21.34
 ]
 
@@ -618,7 +618,7 @@ def chapter22 : Chapter := #[
   ⟨"And the Almighty shall be against thy enemies, and silver shall be heaped together for thee.", [.«almighty», .«lord»], []⟩, -- Job.22.25
   ⟨"Then shalt thou abound in delights in the Almighty, and shalt lift up thy face to God.", [.«almighty», .«god», .«lord»], []⟩, -- Job.22.26
   ⟨"Thou shalt pray to him, and he will hear thee, and thou shalt pay vows.", [], []⟩, -- Job.22.27
-  ⟨"Thou shalt decree a thing, and it I shall come to thee, and light shall shine in thy ways.", [], []⟩, -- Job.22.28
+  ⟨"Thou shalt decree a thing, and it shall come to thee, and light shall shine in thy ways.", [], []⟩, -- Job.22.28
   ⟨"For he that hath been humbled, shall be in glory: and he that shall bow down his eyes, he shall be saved.", [], []⟩, -- Job.22.29
   ⟨"The innocent shall be saved, and he shall be saved by the cleanness of his hands.", [], []⟩ -- Job.22.30
 ]
@@ -636,7 +636,7 @@ def chapter23 : Chapter := #[
   ⟨"But he knoweth my way, and has tried me as gold that passeth through the fire:", [], []⟩, -- Job.23.10
   ⟨"My foot hath followed his steps, I have kept his way, and have not declined from it.", [], []⟩, -- Job.23.11
   ⟨"I have not departed from the commandments of his lips, and the words of his mouth I have hid in my bosom.", [], []⟩, -- Job.23.12
-  ⟨"For he is alone, and no man can turn away his thought: and whatsoever is soul hath desired, that hath he done.", [], []⟩, -- Job.23.13
+  ⟨"For he is alone, and no man can turn away his thought: and whatsoever his soul hath desired, that hath he done.", [], []⟩, -- Job.23.13
   ⟨"And when he shall have fulfilled his will in me, many other like things are also at hand with him.", [], []⟩, -- Job.23.14
   ⟨"And therefore I am troubled at his presence, and when I consider him I am made pensive with fear.", [], []⟩, -- Job.23.15
   ⟨"God hath softened my heart, and the Almighty hath troubled me.", [.«almighty», .«god», .«lord»], []⟩, -- Job.23.16
@@ -739,12 +739,12 @@ def chapter28 : Chapter := #[
   ⟨"Man knoweth not the price thereof, neither is it found in the land of them that live in delights.", [], [.«Water in Job»]⟩, -- Job.28.13
   ⟨"The depth saith: It is not in me: and the sea saith: It is not with me.", [], [.«Seas & shores», .«Water in Job»]⟩, -- Job.28.14
   ⟨"The finest gold shall not purchase it, neither shall silver be weighed in exchange for it.", [], []⟩, -- Job.28.15
-  ⟨"It shall not be compared with the dyed colours of India, or with the most precious stone sardonyx, or the sapphire.", [.«ophir»], []⟩, -- Job.28.16
+  ⟨"It shall not be compared with the dyed colours of India, or with the most precious stone sardonyx, or the sapphire.", [.«india», .«ophir»], []⟩, -- Job.28.16
   ⟨"Gold or crystal cannot equal it, neither shall any vessels of gold be changed for it.", [], []⟩, -- Job.28.17
   ⟨"High and eminent things shall not be mentioned in comparison of it: but wisdom is drawn out of secret places.", [], []⟩, -- Job.28.18
   ⟨"The topaz of Ethiopia shall not be equal to it, neither shall it be compared to the cleanest dyeing.", [.«cush», .«ethiopia»], []⟩, -- Job.28.19
   ⟨"Whence then cometh wisdom? and where is the place of understanding?", [], []⟩, -- Job.28.20
-  ⟨"It is hid from the eyes of all living. and the fowls of the air know it not.", [], []⟩, -- Job.28.21
+  ⟨"It is hid from the eyes of all living, and the fowls of the air know it not.", [], []⟩, -- Job.28.21
   ⟨"Destruction and death have said: With our ears we have heard the fame thereof.", [.«abaddon»], []⟩, -- Job.28.22
   ⟨"God understandeth the way of it, and he knoweth the place thereof.", [.«god», .«lord»], [.«Water in Job»]⟩, -- Job.28.23
   ⟨"For he beholdeth the ends of the world: and looketh on all things that are under heaven.", [], [.«Water in Job»]⟩, -- Job.28.24
@@ -892,7 +892,7 @@ def chapter33 : Chapter := #[
   ⟨"If thou canst, answer me, and stand up against my face.", [], []⟩, -- Job.33.5
   ⟨"Behold God hath made me as well as thee, and of the same clay I also was formed.", [.«god», .«lord»], []⟩, -- Job.33.6
   ⟨"But yet let not my wonder terrify thee, and let not my eloquence be burdensome to thee.", [], []⟩, -- Job.33.7
-  ⟨"Now thou has said in my hearing, and I have heard the voice of thy words:", [], []⟩, -- Job.33.8
+  ⟨"Now thou hast said in my hearing, and I have heard the voice of thy words:", [], []⟩, -- Job.33.8
   ⟨"I am clean, and without sin: I am unspotted, and there is no iniquity in me.", [], []⟩, -- Job.33.9
   ⟨"Because he hath found complaints against me, therefore he hath counted me for his enemy.", [], []⟩, -- Job.33.10
   ⟨"He hath put my feet in the stocks, he hath observed all my paths.", [], []⟩, -- Job.33.11
@@ -1002,7 +1002,7 @@ def chapter36 : Chapter := #[
   ⟨"Prolong not the night that people may come up for them.", [], []⟩, -- Job.36.20
   ⟨"Beware thou turn not aside to iniquity: for this thou hast begun to follow after misery.", [], []⟩, -- Job.36.21
   ⟨"Behold, God is high in his strength, and none is like him among the lawgivers.", [.«god», .«lord»], []⟩, -- Job.36.22
-  ⟨"Who can search out his ways? or who can say to him: Thou has wrought iniquity?", [], []⟩, -- Job.36.23
+  ⟨"Who can search out his ways? or who can say to him: Thou hast wrought iniquity?", [], []⟩, -- Job.36.23
   ⟨"Remember that thou knowest not his work, concerning which men have sung.", [], []⟩, -- Job.36.24
   ⟨"All men see him, every one beholdeth afar off.", [], []⟩, -- Job.36.25
   ⟨"Behold, God is great, exceeding our knowledge: the number of his years is inestimable.", [.«god», .«lord»], []⟩, -- Job.36.26
