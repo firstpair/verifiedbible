@@ -279,7 +279,7 @@ def chapter7 : Chapter := #[
   ⟨"And in the top of the base there was a round compass of half a cubit, so wrought that the laver might be set thereon, having its gravings, and divers sculptures of itself.", [], []⟩, -- 1Ki.7.35
   ⟨"He engraved also in those plates, which were of brass. and in the corners, cherubims, and lions, and palm trees, in likeness of a man standing, so that they seemed not to be engraven, but added round about.", [], []⟩, -- 1Ki.7.36
   ⟨"After this manner he made ten bases, of one casting and measure, and the like graving.", [], []⟩, -- 1Ki.7.37
-  ⟨"He made also ten lavers of brass: one laver contained four bases, and was of four cubits: and upon every base, in all ten, he put as many lavers.", [.«temple-lavers»], [.«Solomon’s Sea»]⟩, -- 1Ki.7.38
+  ⟨"He made also ten lavers of brass: one laver contained four bates, and was of four cubits: and upon every base, in all ten, he put as many lavers.", [.«temple-lavers»], [.«Solomon’s Sea»]⟩, -- 1Ki.7.38
   ⟨"And he set the ten bases, five on the right side of the temple, and five on the left: and the sea he put on the right side of the temple over against the east southward.", [.«molten-sea»], [.«Solomon’s Sea»]⟩, -- 1Ki.7.39
   ⟨"And Hiram made caldrons, and shovels, and basins, and finished all the work of king Solomon in the temple of the Lord.", [.«hiram-h2438h», .«lord», .«lord-douay», .«solomon», .«solomon-douay»], [.«Solomon’s Sea»]⟩, -- 1Ki.7.40
   ⟨"The two pillars and the two cords of the chapiters, upon the chapiters of the pillars: and the two networks, to cover the two cords, that were upon the top of the pillars.", [], []⟩, -- 1Ki.7.41
