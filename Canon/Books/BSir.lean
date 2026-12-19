@@ -21,8 +21,8 @@ def chapter1 : Chapter := #[
   ⟨"The fear of the Lord shall delight the heart, and shall give joy, and gladness, and length of days.", [.«lord», .«lord-douay»], []⟩, -- Sir.1.12
   ⟨"With him that feareth the Lord, it shall go well in the latter end, and in the day of his death he shall be blessed.", [.«lord», .«lord-douay»], []⟩, -- Sir.1.13
   ⟨"The love of God is honourable wisdom.", [.«god», .«lord»], []⟩, -- Sir.1.14
-  ⟨"Ana they to whom she shall shew herself love her by the sight, and by the knowledge of her great works.", [.«ana»], []⟩, -- Sir.1.15
-  ⟨"The fear of the Lord Is the beginning of wisdom, and was created with the faithful in the womb, it walketh with chosen women, and is known with the just and faithful.", [.«lord», .«lord-douay»], []⟩, -- Sir.1.16
+  ⟨"And they to whom she shall shew herself love her by the sight, and by the knowledge of her great works.", [], []⟩, -- Sir.1.15
+  ⟨"The fear of the Lord is the beginning of wisdom, and was created with the faithful in the womb, it walketh with chosen women, and is known with the just and faithful.", [.«lord», .«lord-douay»], []⟩, -- Sir.1.16
   ⟨"The fear of the Lord is the religiousness of knowledge.", [.«lord», .«lord-douay»], []⟩, -- Sir.1.17
   ⟨"Religiousness shall keep and justify the heart, it shall give joy and gladness.", [], []⟩, -- Sir.1.18
   ⟨"It shall go well with him that feareth the Lord, and in the days of his end he shall be blessed.", [.«lord», .«lord-douay»], []⟩, -- Sir.1.19
@@ -114,7 +114,7 @@ def chapter3 : Chapter := #[
 
 def chapter4 : Chapter := #[
   ⟨"Son, defraud not the poor of alms, and turn not away thy eyes from the poor.", [], []⟩, -- Sir.4.1
-  ⟨"Despise not the hungry soul: and provoke not the Boor in his want.", [.«boor»], []⟩, -- Sir.4.2
+  ⟨"Despise not the hungry soul: and provoke not the poor in his want.", [], []⟩, -- Sir.4.2
   ⟨"Afflict not the heart of the needy, and defer not to give to him that is in distress.", [], []⟩, -- Sir.4.3
   ⟨"Reject not the petition of the afflicted: and turn not away thy face from the needy.", [], []⟩, -- Sir.4.4
   ⟨"Turn not away thy eyes from the poor for fear of anger: and leave not to them that ask of thee to curse thee behind thy back.", [], []⟩, -- Sir.4.5
@@ -155,7 +155,7 @@ def chapter5 : Chapter := #[
   ⟨"Set not thy heart upon unjust possessions, and say not: I have enough to live on: for it shall be of no service in the time of vengeance and darkness.", [], []⟩, -- Sir.5.1
   ⟨"Follow not in thy strength the desires of thy heart:", [], []⟩, -- Sir.5.2
   ⟨"And say not: How mighty am I? and who shall bring me under for my deeds? for God will surely take revenge.", [.«god», .«lord»], []⟩, -- Sir.5.3
-  ⟨"Say not: I have sinned, and whet harm hath befallen me? for the most High is a patient rewarder.", [], []⟩, -- Sir.5.4
+  ⟨"Say not: I have sinned, and what harm hath befallen me? for the most High is a patient rewarder.", [], []⟩, -- Sir.5.4
   ⟨"Be not without fear about sin forgiven, and add not sin upon sin:", [], []⟩, -- Sir.5.5
   ⟨"And say not: The mercy of the Lord is great, he will have mercy on the multitude of my sins.", [.«lord», .«lord-douay»], []⟩, -- Sir.5.6
   ⟨"For mercy and wrath quickly come from him, and his wrath looketh upon sinners.", [], []⟩, -- Sir.5.7
@@ -204,7 +204,7 @@ def chapter6 : Chapter := #[
   ⟨"For in the latter end thou shalt find rest in her, and she shall be turned to thy joy.", [], []⟩, -- Sir.6.29
   ⟨"Then shall her fetters be a strong defence for thee, and a firm foundation, and her chain a robe of glory:", [], []⟩, -- Sir.6.30
   ⟨"For in her is the beauty of life, and her bands are a healthful binding.", [], []⟩, -- Sir.6.31
-  ⟨"Thou shalt put her on as a robe of glory, and thee shalt set her upon thee as a crown of joy.", [], []⟩, -- Sir.6.32
+  ⟨"Thou shalt put her on as a robe of glory, and thou shalt set her upon thee as a crown of joy.", [], []⟩, -- Sir.6.32
   ⟨"My son, if thou wilt attend to me, thou shalt learn: and if thou wilt apply thy mind, thou shalt be wise.", [], []⟩, -- Sir.6.33
   ⟨"If thou wilt incline thy ear, thou shalt receive instruction: and if thou love to hear, thou shalt be wise.", [], []⟩, -- Sir.6.34
   ⟨"Stand in the multitude of ancients that are wise, and join thyself from thy heart to their wisdom, that thou mayst hear every discourse of God, and the sayings of praise may not escape thee.", [.«god», .«lord»], []⟩, -- Sir.6.35
@@ -233,13 +233,13 @@ def chapter7 : Chapter := #[
   ⟨"Remember wrath, for it will not tarry long.", [], []⟩, -- Sir.7.18
   ⟨"Humble thy spirit very much: for the vengeance on the flesh of the ungodly is fire and worms.", [], []⟩, -- Sir.7.19
   ⟨"Do not transgress against thy friend deferring money, nor despise thy dear brother for the sake of gold.", [], []⟩, -- Sir.7.20
-  ⟨"Depart not from a wise and good wife, whom thou best gotten in the fear of the Lord: for the grace of her modesty is above gold.", [.«lord», .«lord-douay»], []⟩, -- Sir.7.21
+  ⟨"Depart not from a wise and good wife, whom thou hast gotten in the fear of the Lord: for the grace of her modesty is above gold.", [.«lord», .«lord-douay»], []⟩, -- Sir.7.21
   ⟨"Hurt not the servant that worketh faithfully, nor the hired man that giveth thee his life.", [], []⟩, -- Sir.7.22
   ⟨"Let a wise servant be dear to thee as thy own soul, defraud him not of liberty, nor leave him needy.", [], []⟩, -- Sir.7.23
   ⟨"Hast thou cattle? have an eye to them: and if they be for thy profit, keep them with thee.", [], []⟩, -- Sir.7.24
   ⟨"Hast thou children? instruct them, and bow down their neck from their childhood.", [], []⟩, -- Sir.7.25
   ⟨"Hast thou daughters? have a care of their body, and shew not thy countenance gay towards them.", [], []⟩, -- Sir.7.26
-  ⟨"Marry thy daughter well, and then shalt do a great work, and give her to a wise man.", [], []⟩, -- Sir.7.27
+  ⟨"Marry thy daughter well, and thou shalt do a great work, and give her to a wise man.", [], []⟩, -- Sir.7.27
   ⟨"If thou hast a wife according to thy soul, cast her not off: and to her that is hateful, trust not thyself. With thy whole heart,", [], []⟩, -- Sir.7.28
   ⟨"Honour thy father, and forget not the groanings of thy mother:", [], []⟩, -- Sir.7.29
   ⟨"Remember that thou hadst not been born but through them: and make a return to them as they have done for thee.", [], []⟩, -- Sir.7.30
@@ -287,7 +287,7 @@ def chapter9 : Chapter := #[
   ⟨"Use not much the company of her that is a dancer, and hearken not to her, lest thou perish by the force of her charms.", [], []⟩, -- Sir.9.4
   ⟨"Gaze not upon a maiden, lest her beauty be a stumblingblock to thee.", [], []⟩, -- Sir.9.5
   ⟨"Give not thy soul to harlots in any point: lest thou destroy thyself and thy inheritance.", [], []⟩, -- Sir.9.6
-  ⟨"Look not round about thee in the of the city, nor wander up and down in the streets thereof.", [], []⟩, -- Sir.9.7
+  ⟨"Look not round about thee in the ways of the city, nor wander up and down in the streets thereof.", [], []⟩, -- Sir.9.7
   ⟨"Turn away thy face from a woman dressed up, and gaze not about upon another’s beauty.", [], []⟩, -- Sir.9.8
   ⟨"For many have perished by the beauty of a woman, and hereby lust is enkindled as a fire.", [], []⟩, -- Sir.9.9
   ⟨"Every woman that is a harlot, shall be trodden upon as dung in the way.", [], []⟩, -- Sir.9.10
@@ -304,7 +304,7 @@ def chapter9 : Chapter := #[
   ⟨"According to thy power beware of thy neighbor, and treat with the wise and prudent.", [], []⟩, -- Sir.9.21
   ⟨"Let just men be thy guests, and let thy glory be in the fear of God.", [.«god», .«lord»], []⟩, -- Sir.9.22
   ⟨"And let the thought of God be in thy mind, and all thy discourse on the commandments of the Highest.", [.«god», .«highest», .«lord»], []⟩, -- Sir.9.23
-  ⟨"Works shall be praised for the hand of the artificers, and the prince of the people for the wisdom of his speech, but word of the ancients for the sense.", [], []⟩, -- Sir.9.24
+  ⟨"Works shall be praised for the hand of the artificers, and the prince of the people for the wisdom of his speech, but the word of the ancients for the sense.", [], []⟩, -- Sir.9.24
   ⟨"A man full of tongue is terrible in his city, and he that is rash in his word shall be hateful.", [], []⟩ -- Sir.9.25
 ]
 
@@ -320,10 +320,10 @@ def chapter10 : Chapter := #[
   ⟨"But nothing is more wicked than the covetous man. Why is earth and ashes proud?", [], []⟩, -- Sir.10.9
   ⟨"There is not a more wicked thing than to love money: for such a one setteth even his own soul to sale: because while he liveth he hath cast away his bowels.", [], []⟩, -- Sir.10.10
   ⟨"All power is of short life. A long sickness is troublesome to the physician.", [], []⟩, -- Sir.10.11
-  ⟨"The physician cutteth off it short sickness: so also a king is today, and tomorrow he shall die.", [], []⟩, -- Sir.10.12
+  ⟨"The physician cutteth off a short sickness: so also a king is today, and tomorrow he shall die.", [], []⟩, -- Sir.10.12
   ⟨"For when a man shall die, he shall inherit serpents, and beasts, and worms.", [], []⟩, -- Sir.10.13
   ⟨"The beginning of the pride of man, is to fall off from God:", [.«god», .«lord»], []⟩, -- Sir.10.14
-  ⟨"Because his heart is departed from him that made him: for pride is the beginning of all sin: be that holdeth it, shall be filled with maledictions, and it shall ruin him in the end.", [], []⟩, -- Sir.10.15
+  ⟨"Because his heart is departed from him that made him: for pride is the beginning of all sin: he that holdeth it, shall be filled with maledictions, and it shall ruin him in the end.", [], []⟩, -- Sir.10.15
   ⟨"Therefore hath the Lord disgraced the assemblies of the wicked, and hath utterly destroyed them.", [.«lord», .«lord-douay»], []⟩, -- Sir.10.16
   ⟨"God hath overturned the thrones of proud princes, and hath set up the meek in their stead.", [.«god», .«lord»], []⟩, -- Sir.10.17
   ⟨"God hath made the roots of proud nations to wither, and hath planted the humble of these nations.", [.«god», .«lord»], []⟩, -- Sir.10.18
@@ -416,7 +416,7 @@ def chapter13 : Chapter := #[
   ⟨"If he have need of thee he will deceive thee, and smiling upon thee will put thee in hope; he will speak thee fair, and will say: What wantest thou?", [], []⟩, -- Sir.13.7
   ⟨"And he will shame thee by his meats, till he have drawn thee dry twice or thrice, and at last he will laugh at thee: and afterward when he seeth thee, he will forsake thee, and shake his head at thee.", [], []⟩, -- Sir.13.8
   ⟨"Humble thyself to God, and wait for his hands.", [.«god», .«lord»], []⟩, -- Sir.13.9
-  ⟨"Beware that thou be not deceived Into folly, and be humbled.", [], []⟩, -- Sir.13.10
+  ⟨"Beware that thou be not deceived into folly, and be humbled.", [], []⟩, -- Sir.13.10
   ⟨"Be not lowly in thy wisdom, lest being humbled thou be deceived into folly.", [], []⟩, -- Sir.13.11
   ⟨"If thou be invited by one that is mightier, withdraw thyself: for so he will invite thee the more.", [], []⟩, -- Sir.13.12
   ⟨"Be not troublesome to him, lest thou be put back: and keep not far from him, lest thou be forgotten.", [], []⟩, -- Sir.13.13
@@ -503,22 +503,22 @@ def chapter16 : Chapter := #[
   ⟨"And it is better to die without children, than to leave ungodly children.", [], []⟩, -- Sir.16.4
   ⟨"By one that is wise a country shall be inhabited, the tribe of the ungodly shall become desolate.", [], []⟩, -- Sir.16.5
   ⟨"Many such things hath my eyes seen, and greater things than these my ear hath heard.", [], []⟩, -- Sir.16.6
-  ⟨"In the congregation of sinners a fire shall be kindled, and in an unbelieving nation wrath shall dame out.", [], []⟩, -- Sir.16.7
+  ⟨"In the congregation of sinners a fire shall be kindled, and in an unbelieving nation wrath shall flame out.", [], []⟩, -- Sir.16.7
   ⟨"The ancient giants did not obtain pardon for their sins, who were destroyed trusting to their own strength:", [], []⟩, -- Sir.16.8
-  ⟨"And he spared not the place where Lot sojourned, but abhorred them for the pride of their word.", [.«lot», .«lot-douay»], []⟩, -- Sir.16.9
+  ⟨"And he spared not the place where Lot sojourned, but abhorred them for the pride of their word.", [.«lot», .«lot-douay», .«sodom»], []⟩, -- Sir.16.9
   ⟨"He had not pity on them, destroying the whole nation that extolled themselves in their sins.", [], []⟩, -- Sir.16.10
   ⟨"So did he with the six hundred thousand footmen, who were gathered together in the hardness of their heart: and if one had been stiffnecked, it is a wonder if he had escaped unpunished:", [], []⟩, -- Sir.16.11
   ⟨"For mercy and wrath are with him. He is mighty to forgive, and to pour out indignation:", [], []⟩, -- Sir.16.12
   ⟨"According as his mercy is, so his correction judgeth a man according to his works.", [], []⟩, -- Sir.16.13
   ⟨"The sinner shall not escape in his rapines, and the patience of him that sheweth mercy shall not be put off.", [], []⟩, -- Sir.16.14
   ⟨"All mercy shall make a place for every man according to the merit of his works, and according to the wisdom of his sojournment.", [], []⟩, -- Sir.16.15
-  ⟨"Say not: I shall be hidden from God. and who shall remember me from on high?", [.«god», .«lord»], []⟩, -- Sir.16.16
+  ⟨"Say not: I shall be hidden from God, and who shall remember me from on high?", [.«god», .«lord»], []⟩, -- Sir.16.16
   ⟨"In such a multitude I shall not be known: for what is my soul in such an immense creation?", [], []⟩, -- Sir.16.17
-  ⟨"Behold the heaven, and the heavens of heavens, the deep, and all the earth, and the things that are in them, shall be moved in his sight,", [], []⟩, -- Sir.16.18
+  ⟨"Behold the heaven, and the heavens of heavens, the deep, and all the earth, and the things that are in them, shall be moved in his sight,", [], [.«Waters of Sirach»]⟩, -- Sir.16.18
   ⟨"The mountains also, and the hills, and the foundations of the earth: when God shall look upon them, they shall be shaken with trembling.", [.«god», .«lord»], []⟩, -- Sir.16.19
   ⟨"And in all these things the heart is senseless: and every heart is understood by him:", [], []⟩, -- Sir.16.20
-  ⟨"And his ways who shall understand, and the storm, which no eye of man see?", [], [.«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.16.21
-  ⟨"For many of his works are hidden: hut the works of his justice who shall declare? or who shall endure? for the testament is far from some, and the examination of all is in the end.", [], []⟩, -- Sir.16.22
+  ⟨"And his ways who shall understand, and the storm, which no eye of man shall see?", [], [.«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.16.21
+  ⟨"For many of his works are hidden: but the works of his justice who shall declare? or who shall endure? for the testament is far from some, and the examination of all is in the end.", [], []⟩, -- Sir.16.22
   ⟨"He that wanteth understanding thinketh vain things: and the foolish, and erring man, thinketh foolish things.", [], []⟩, -- Sir.16.23
   ⟨"Hearken to me, my son, and learn the discipline of understanding, and attend to my words in thy heart.", [], []⟩, -- Sir.16.24
   ⟨"And I will shew forth good doctrine in equity, and will seek to declare wisdom: and attend to my words in thy heart, whilst with equity of spirit I tell thee the virtues that God hath put upon his works from the beginning, and I shew forth in truth his knowledge.", [.«god», .«lord»], []⟩, -- Sir.16.25
@@ -541,11 +541,11 @@ def chapter17 : Chapter := #[
   ⟨"That they might praise the name which he hath sanctified: and glory in his wondrous acts, that they might declare the glorious things of his works.", [], []⟩, -- Sir.17.8
   ⟨"Moreover he gave them instructions, and the law of life for an inheritance.", [], []⟩, -- Sir.17.9
   ⟨"He made an everlasting covenant with them, and he shewed them his justice and judgments.", [], []⟩, -- Sir.17.10
-  ⟨"And their eye saw the majesty of his glory. and their ears heard his glorious voice, and he said to them: Beware of all iniquity.", [], []⟩, -- Sir.17.11
+  ⟨"And their eye saw the majesty of his glory, and their ears heard his glorious voice, and he said to them: Beware of all iniquity.", [], []⟩, -- Sir.17.11
   ⟨"And he gave to every one of them commandment concerning his neighbour.", [], []⟩, -- Sir.17.12
   ⟨"Their ways are always before him, they are not hidden from his eyes.", [], []⟩, -- Sir.17.13
   ⟨"Over every nation he set a ruler.", [], []⟩, -- Sir.17.14
-  ⟨"And Israel was made the manifest portion of God.", [.«god», .«israel-douay», .«lord»], []⟩, -- Sir.17.15
+  ⟨"And Israel was made the manifest portion of God.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Sir.17.15
   ⟨"And all their works are as the sun in the sight of God: and his eyes are continually upon their ways.", [.«god», .«lord»], []⟩, -- Sir.17.16
   ⟨"Their covenants were not hid by their iniquity, and all their iniquities are in the sight of God.", [.«god», .«lord»], []⟩, -- Sir.17.17
   ⟨"The alms of a man is as a signet with him, and shall preserve the grace of a man as the apple of the eye:", [], []⟩, -- Sir.17.18
@@ -575,9 +575,9 @@ def chapter18 : Chapter := #[
   ⟨"The number of the days of men at the most are a hundred years: as a drop of water of the sea are they esteemed: and as a pebble of the sand, so are a few years compared to eternity.", [], [.«Seas & shores», .«Wells & water», .«Waters of Sirach»]⟩, -- Sir.18.8
   ⟨"Therefore God is patient in them, and poureth forth his mercy upon them.", [.«god», .«lord»], []⟩, -- Sir.18.9
   ⟨"He hath seen the presumption of their heart that it is wicked, and hath known their end that it is evil.", [], []⟩, -- Sir.18.10
-  ⟨"Therefore bath he filled up his mercy in their favour, and hath shewn them the way of justice.", [], []⟩, -- Sir.18.11
+  ⟨"Therefore hath he filled up his mercy in their favour, and hath shewn them the way of justice.", [], []⟩, -- Sir.18.11
   ⟨"The compassion of man is toward his neighbour: but the mercy of God is upon all flesh.", [.«god», .«lord»], []⟩, -- Sir.18.12
-  ⟨"He hath mercy, and teacheth, and correcteth, as a shepherd doth his hock.", [], []⟩, -- Sir.18.13
+  ⟨"He hath mercy, and teacheth, and correcteth, as a shepherd doth his flock.", [], []⟩, -- Sir.18.13
   ⟨"He hath mercy on him that receiveth the discipline of mercy, and that maketh haste in his judgments.", [], []⟩, -- Sir.18.14
   ⟨"My son, in thy good deeds, make no complaint, and when thou givest any thing, add not grief by an evil word.", [], []⟩, -- Sir.18.15
   ⟨"Shall not the dew assuage the heat? so also the good word is better than the gift.", [], [.«Waters of Sirach»]⟩, -- Sir.18.16
@@ -589,7 +589,7 @@ def chapter18 : Chapter := #[
   ⟨"Let nothing hinder thee from praying always, and be not afraid to be justified even to death: for the reward of God continueth for ever.", [.«god», .«lord»], []⟩, -- Sir.18.22
   ⟨"Before prayer prepare thy soul: and be not as a man that tempteth God.", [.«god», .«lord»], []⟩, -- Sir.18.23
   ⟨"Remember the wrath that shall be at the last day, and the time of repaying when he shall turn away his face.", [], []⟩, -- Sir.18.24
-  ⟨"Remember poverty is the time of abundance, and the necessities of poverty in the day of riches.", [], []⟩, -- Sir.18.25
+  ⟨"Remember poverty in the time of abundance, and the necessities of poverty in the day of riches.", [], []⟩, -- Sir.18.25
   ⟨"From the morning until the evening the time shall be changed, and all these are swift in the eyes of God.", [.«god», .«lord»], []⟩, -- Sir.18.26
   ⟨"A wise man will fear in every thing, and in the days of sins will beware of sloth.", [], []⟩, -- Sir.18.27
   ⟨"Every man of understanding knoweth wisdom, and will give praise to him that findeth her.", [], []⟩, -- Sir.18.28
@@ -611,7 +611,7 @@ def chapter19 : Chapter := #[
   ⟨"Tell not thy mind to friend or foe: and if there be a sin with thee, disclose it not.", [], []⟩, -- Sir.19.8
   ⟨"For he will hearken to thee, and will watch thee, and as it were defending thy sin he will hate thee, and so will he be with thee always.", [], []⟩, -- Sir.19.9
   ⟨"Hast thou heard a word against thy neighbour? let it die within thee, trusting that it will not burst thee.", [], []⟩, -- Sir.19.10
-  ⟨"At the hearing of a word the fool is in travail, as a woman groaning. in the bringing forth a child.", [], []⟩, -- Sir.19.11
+  ⟨"At the hearing of a word the fool is in travail, as a woman groaning in the bringing forth a child.", [], []⟩, -- Sir.19.11
   ⟨"As an arrow that sticketh in a man’s thigh: so is a word in the heart of a fool.", [], []⟩, -- Sir.19.12
   ⟨"Reprove a friend, lest he may not have understood, and say: I did it not: or if he did it, that he may do it no more.", [], []⟩, -- Sir.19.13
   ⟨"Reprove thy neighbour, for it may be he hath not said it: and if he hath said it, that he may not say it again.", [], []⟩, -- Sir.19.14
@@ -752,10 +752,10 @@ def chapter23 : Chapter := #[
   ⟨"A man that sweareth much, shall be filled with iniquity, and a scourge shall not depart from his house.", [], []⟩, -- Sir.23.12
   ⟨"And if he make it void, his sin shall be upon him: and if he dissemble it, he offendeth double:", [], []⟩, -- Sir.23.13
   ⟨"And if he swear in vain, he shall not be justified: for his house shall be filled with his punishment.", [], []⟩, -- Sir.23.14
-  ⟨"There is also another speech opposite to death, let it not be found in the inheritance of Jacob.", [.«jacob-douay»], []⟩, -- Sir.23.15
+  ⟨"There is also another speech opposite to death, let it not be found in the inheritance of Jacob.", [.«israel», .«jacob-douay»], []⟩, -- Sir.23.15
   ⟨"For from the merciful all these things shall be taken away, and they shall not wallow in sins.", [], []⟩, -- Sir.23.16
   ⟨"Let not thy mouth be accustomed to indiscreet speech: for therein is the word of sin.", [], []⟩, -- Sir.23.17
-  ⟨"Remember thy father and thy mother, for thou sittest is the midst of great men:", [], []⟩, -- Sir.23.18
+  ⟨"Remember thy father and thy mother, for thou sittest in the midst of great men:", [], []⟩, -- Sir.23.18
   ⟨"Lest God forget thee in their sight, and thou, by thy daily custom, be infatuated and suffer reproach: and wish that thou hadst not been born, and curse the day of thy nativity.", [.«god», .«lord»], []⟩, -- Sir.23.19
   ⟨"The man that is accustomed to opprobrious words, will never be corrected all the days of his life.", [], []⟩, -- Sir.23.20
   ⟨"Two sorts of men multiply sins, and the third bringeth wrath and destruction.", [], []⟩, -- Sir.23.21
@@ -765,7 +765,7 @@ def chapter23 : Chapter := #[
   ⟨"Every man that passeth beyond his own bed, despising his own soul, and saying: Who seeth me?", [], []⟩, -- Sir.23.25
   ⟨"Darkness compasseth me about, and the walls cover me, and no man seeth me: whom do I fear? the most High will not remember my sins.", [], []⟩, -- Sir.23.26
   ⟨"And he understandeth not that his eye seeth all things, for such a man’s fear driveth from him the fear of God, and the eyes of men fearing him:", [.«god», .«lord»], []⟩, -- Sir.23.27
-  ⟨"And he knoweth not that the eyes of the Lord are far brighter than the sun, beholding round about all the ways of men, and the bottom of the deep, and looking into the hearts of men, into the most hidden parts.", [.«lord», .«lord-douay»], []⟩, -- Sir.23.28
+  ⟨"And he knoweth not that the eyes of the Lord are far brighter than the sun, beholding round about all the ways of men, and the bottom of the deep, and looking into the hearts of men, into the most hidden parts.", [.«lord», .«lord-douay»], [.«Waters of Sirach»]⟩, -- Sir.23.28
   ⟨"For all things were known to the Lord God, before they were created: so also after they were perfected he beholdeth all things.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.23.29
   ⟨"This man shall be punished in the streets of the city, and he shall be chased as a colt: and where he suspected not, he shall be taken.", [], []⟩, -- Sir.23.30
   ⟨"And he shall be in disgrace with all men, because he understood not the fear of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Sir.23.31
@@ -774,7 +774,7 @@ def chapter23 : Chapter := #[
   ⟨"This woman shall be brought into the assembly, and inquisition shall be made of her children.", [], []⟩, -- Sir.23.34
   ⟨"Her children shall not take root, and her branches shall bring forth no fruit.", [], []⟩, -- Sir.23.35
   ⟨"She shall leave her memory to be cursed, and her infamy shall not be blotted out.", [], []⟩, -- Sir.23.36
-  ⟨"And they that remain shall know. that there is nothing better than the fear of God: and that there is nothing sweeter than to have regard to the commandments of the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.23.37
+  ⟨"And they that remain shall know, that there is nothing better than the fear of God: and that there is nothing sweeter than to have regard to the commandments of the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.23.37
   ⟨"It is great glory to follow the Lord for length of days shall be received from him.", [.«lord», .«lord-douay»], []⟩ -- Sir.23.38
 ]
 
@@ -791,12 +791,12 @@ def chapter24 : Chapter := #[
   ⟨"And in every nation I have had the chief rule:", [], []⟩, -- Sir.24.10
   ⟨"And by my power I have trodden under my feet the hearts of all the high and low: and in all these I sought rest, and I shall abide in the inheritance of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Sir.24.11
   ⟨"Then the creator of all things commanded, and said to me: and he that made me, rested in my tabernacle,", [], []⟩, -- Sir.24.12
-  ⟨"And he said to me: Let thy dwelling be in Jacob, and thy inheritance in Israel, and take root in my elect.", [.«israel-douay», .«jacob-douay»], []⟩, -- Sir.24.13
+  ⟨"And he said to me: Let thy dwelling be in Jacob, and thy inheritance in Israel, and take root in my elect.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Sir.24.13
   ⟨"From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.", [], []⟩, -- Sir.24.14
   ⟨"And so was I established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Sir.24.15
   ⟨"And I took root in an honourable people, and in the portion of my God his inheritance, and my abode is in the full assembly of saints.", [.«god», .«lord»], []⟩, -- Sir.24.16
   ⟨"I was exalted like a cedar in Libanus, and as a cypress tree on mount Sion.", [.«lebanon», .«libanus», .«sion»], []⟩, -- Sir.24.17
-  ⟨"I was exalted like a palm tree in Cades, and as a rose plant in Jericho:", [.«cades», .«jericho», .«jericho-douay»], []⟩, -- Sir.24.18
+  ⟨"I was exalted like a palm tree in Cades, and as a rose plant in Jericho:", [.«cades», .«jericho», .«jericho-douay», .«kadesh»], []⟩, -- Sir.24.18
   ⟨"As a fair olive tree in the plains, and as a plane tree by the water in the streets, was I exalted.", [], [.«Wells & water», .«Waters of Sirach»]⟩, -- Sir.24.19
   ⟨"I gave a sweet smell like cinnamon, and aromatical balm: I yielded a sweet odour like the best myrrh:", [], []⟩, -- Sir.24.20
   ⟨"And I perfumed my dwelling as storax, and galbanum, and onyx, and aloes, and as the frankincense not cut, and my odour is as the purest balm.", [], []⟩, -- Sir.24.21
@@ -811,7 +811,7 @@ def chapter24 : Chapter := #[
   ⟨"He that hearkeneth to me, shall not be confounded: and they that work by me, shall not sin.", [], []⟩, -- Sir.24.30
   ⟨"They that explain me shall have life everlasting.", [], []⟩, -- Sir.24.31
   ⟨"All these things are the book of life, and the covenant of the most High, and the knowledge of truth.", [], []⟩, -- Sir.24.32
-  ⟨"Moses commanded a law in the precepts of justices, and an inheritance to the house of Jacob, and the promises to Israel.", [.«israel-douay», .«jacob-douay», .«moses», .«moses-douay»], []⟩, -- Sir.24.33
+  ⟨"Moses commanded a law in the precepts of justices, and an inheritance to the house of Jacob, and the promises to Israel.", [.«israel», .«israel-douay», .«jacob-douay», .«moses», .«moses-douay»], []⟩, -- Sir.24.33
   ⟨"He appointed to David his servant to raise up of him a most mighty king, and sitting on the throne of glory for ever.", [.«david», .«david-douay»], []⟩, -- Sir.24.34
   ⟨"Who filleth up wisdom as the Phison, and as the Tigris in the days of the new fruits.", [.«phison», .«pishon», .«tigris», .«tigris-douay»], [.«Rivers & crossings», .«Waters of Sirach», .«Rivers of Eden», .«Tigris»]⟩, -- Sir.24.35
   ⟨"Who maketh understanding to abound as the Euphrates, who multiplieth it as the Jordan in the time of harvest.", [.«euphrates», .«euphrates-douay», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River», .«Waters of Sirach», .«Rivers of Eden», .«Euphrates»]⟩, -- Sir.24.36
@@ -830,7 +830,7 @@ def chapter24 : Chapter := #[
 
 def chapter25 : Chapter := #[
   ⟨"With three things my spirit is pleased, which are approved before God and men:", [.«god», .«lord»], []⟩, -- Sir.25.1
-  ⟨"The concord of brethren, and the love of neighbours, and mall and wife that agree well together.", [], []⟩, -- Sir.25.2
+  ⟨"The concord of brethren, and the love of neighbours, and man and wife that agree well together.", [], []⟩, -- Sir.25.2
   ⟨"Three sorts my soul hateth, and I am greatly grieved at their life:", [], []⟩, -- Sir.25.3
   ⟨"A poor man that is proud: a rich man that is a liar: an old man that is a fool, and doting.", [], []⟩, -- Sir.25.4
   ⟨"The things that thou hast not gathered in thy youth, how shalt thou find them in thy old age?", [], []⟩, -- Sir.25.5
@@ -839,7 +839,7 @@ def chapter25 : Chapter := #[
   ⟨"Much experience is the crown of old men, and the fear of God is their glory.", [.«god», .«lord»], []⟩, -- Sir.25.8
   ⟨"Nine things that are not to be imagined by the heart have I magnified, and the tenth I will utter to men with my tongue.", [], []⟩, -- Sir.25.9
   ⟨"A man that hath joy of his children: and he that liveth and seeth the fall of his enemies.", [], []⟩, -- Sir.25.10
-  ⟨"Blessed is he. that dwelleth with a wise woman, and that hath not slipped with his tongue, and that hath not served such as are unworthy of him.", [], []⟩, -- Sir.25.11
+  ⟨"Blessed is he that dwelleth with a wise woman, and that hath not slipped with his tongue, and that hath not served such as are unworthy of him.", [], []⟩, -- Sir.25.11
   ⟨"Blessed is he that findeth a true friend, and that declareth justice to an ear that heareth.", [], []⟩, -- Sir.25.12
   ⟨"How great is he that findeth wisdom and knowledge! but there is none above him that feareth the Lord.", [.«lord», .«lord-douay»], []⟩, -- Sir.25.13
   ⟨"The fear of God hath set itself above all things:", [.«god», .«lord»], []⟩, -- Sir.25.14
@@ -847,9 +847,9 @@ def chapter25 : Chapter := #[
   ⟨"The fear of God is the beginning of his love: and the beginning of faith is to be fast joined unto it.", [.«god», .«lord»], []⟩, -- Sir.25.16
   ⟨"The sadness of the heart is every plague: and the wickedness of a woman is all evil.", [], []⟩, -- Sir.25.17
   ⟨"And a man will choose any plague, but the plague of the heart:", [], []⟩, -- Sir.25.18
-  ⟨"And ally wickedness, but the wickedness of a woman:", [], []⟩, -- Sir.25.19
+  ⟨"And any wickedness, but the wickedness of a woman:", [], []⟩, -- Sir.25.19
   ⟨"And any affliction, but the affliction from them that hate him:", [], []⟩, -- Sir.25.20
-  ⟨"And ally revenge, but the revenge of enemies.", [], []⟩, -- Sir.25.21
+  ⟨"And any revenge, but the revenge of enemies.", [], []⟩, -- Sir.25.21
   ⟨"There is no head worse than the head of a serpent:", [], []⟩, -- Sir.25.22
   ⟨"And there is no anger above the anger of a woman. It will be more agreeable to abide with a lion and a dragon, than to dwell with a wicked woman.", [], []⟩, -- Sir.25.23
   ⟨"The wickedness of a woman changeth her face: and she darkeneth her countenance as a bear: and sheweth it like sackcloth. In the midst of her neighbours,", [], []⟩, -- Sir.25.24
@@ -861,7 +861,7 @@ def chapter25 : Chapter := #[
   ⟨"A woman, if she have superiority, is contrary to her husband.", [], []⟩, -- Sir.25.30
   ⟨"A wicked woman abateth the courage, and maketh a heavy countenance, and a wounded heart.", [], []⟩, -- Sir.25.31
   ⟨"Feeble hands, and disjointed knees, a woman that doth not make her husband happy.", [], []⟩, -- Sir.25.32
-  ⟨"From the woman came the beginning of sin, and by her we all die.", [], []⟩, -- Sir.25.33
+  ⟨"From the woman came the beginning of sin, and by her we all die.", [.«eve»], []⟩, -- Sir.25.33
   ⟨"Give no issue to thy water, no, not a little: nor to a wicked woman liberty to gad abroad.", [], [.«Wells & water», .«Waters of Sirach»]⟩, -- Sir.25.34
   ⟨"If she walk not at thy hand, she will confound thee in the sight of thy enemies.", [], []⟩, -- Sir.25.35
   ⟨"Cut her off from thy flesh, lest she always abuse thee.", [], []⟩ -- Sir.25.36
@@ -891,9 +891,9 @@ def chapter26 : Chapter := #[
   ⟨"As the sun when it riseth to the world in the high places of God, so is the beauty of a good wife for the ornament of her house.", [.«god», .«lord»], []⟩, -- Sir.26.21
   ⟨"As the lamp shining upon the holy candlestick, so is the beauty of the face in a ripe age.", [], []⟩, -- Sir.26.22
   ⟨"As golden pillars upon bases of silver, so are the firm feet upon the soles of a steady woman.", [], []⟩, -- Sir.26.23
-  ⟨"As everlasting foundations upon a solid rock, so the commandments of God In the heart of a holy woman.", [.«god», .«lord»], []⟩, -- Sir.26.24
+  ⟨"As everlasting foundations upon a solid rock, so the commandments of God in the heart of a holy woman.", [.«god», .«lord»], []⟩, -- Sir.26.24
   ⟨"At two things my heart is grieved, and the third bringeth anger upon me:", [], []⟩, -- Sir.26.25
-  ⟨"A man of was fainting through poverty: and a man of sense despised:", [], []⟩, -- Sir.26.26
+  ⟨"A man of war fainting through poverty: and a man of sense despised:", [], []⟩, -- Sir.26.26
   ⟨"And he that passeth over from justice to sin, God hath prepared such an one for the sword.", [.«god», .«lord»], []⟩, -- Sir.26.27
   ⟨"Two sorts of callings have appeared to me hard and dangerous: a merchant is hardly free from negligence: and a huckster shall not be justified from the sins of the lips.", [], []⟩ -- Sir.26.28
 ]
@@ -905,7 +905,7 @@ def chapter27 : Chapter := #[
   ⟨"Unless thou hold thyself diligently in the fear of the Lord, thy house shall quickly be overthrown.", [.«lord», .«lord-douay»], []⟩, -- Sir.27.4
   ⟨"As when one sifteth with a sieve, the dust will remain: so will the perplexity of a man in his thoughts.", [], []⟩, -- Sir.27.5
   ⟨"The furnace trieth the potter’s vessels, and the trial of affliction just men.", [], []⟩, -- Sir.27.6
-  ⟨"Be the dressing of a tree sheweth the fruit thereof, so a word out of the thought of the heart of man.", [], []⟩, -- Sir.27.7
+  ⟨"As the dressing of a tree sheweth the fruit thereof, so a word out of the thought of the heart of man.", [], []⟩, -- Sir.27.7
   ⟨"Praise not a man before he speaketh, for this is the trial of men.", [], []⟩, -- Sir.27.8
   ⟨"If thou followest justice, thou shalt obtain her: and shalt put her on as a long robe of honour, and thou shalt dwell with her: and she shall protect thee for ever, and in the day of acknowledgment thou shalt find a strong foundation.", [], []⟩, -- Sir.27.9
   ⟨"Birds resort unto their like: so truth will return to them that practise her.", [], []⟩, -- Sir.27.10
@@ -914,7 +914,7 @@ def chapter27 : Chapter := #[
   ⟨"In the midst of the unwise keep in the word till its time: but be continually among men that think.", [], []⟩, -- Sir.27.13
   ⟨"The discourse of sinners is hateful, and their laughter is at the pleasures of sin.", [], []⟩, -- Sir.27.14
   ⟨"The speech that sweareth much shall make the hair of the head stand upright: and its irreverence shall make one stop his ears.", [], []⟩, -- Sir.27.15
-  ⟨"Is the quarrels of the proud is the shedding of blood: and their cursing is a grievous hearing.", [], []⟩, -- Sir.27.16
+  ⟨"In the quarrels of the proud is the shedding of blood: and their cursing is a grievous hearing.", [], []⟩, -- Sir.27.16
   ⟨"He that discloseth the secret of a friend loseth his credit, and shall never find a friend to his mind.", [], []⟩, -- Sir.27.17
   ⟨"Love thy neighbour, and be joined to him with fidelity.", [], []⟩, -- Sir.27.18
   ⟨"But if thou discover his secrets, follow no more after him.", [], []⟩, -- Sir.27.19
@@ -936,7 +936,7 @@ def chapter27 : Chapter := #[
 
 def chapter28 : Chapter := #[
   ⟨"He that seeketh to revenge himself, shall find vengeance from the Lord, and he will surely keep his sins in remembrance.", [.«lord», .«lord-douay»], []⟩, -- Sir.28.1
-  ⟨"Forgive thy neighbour if he hath hurl thee: and then shall thy sins be forgiven to thee when thou prayest.", [], []⟩, -- Sir.28.2
+  ⟨"Forgive thy neighbour if he hath hurt thee: and then shall thy sins be forgiven to thee when thou prayest.", [], []⟩, -- Sir.28.2
   ⟨"Man to man reserveth anger, and doth he seek remedy of God?", [.«god», .«lord»], []⟩, -- Sir.28.3
   ⟨"He hath no mercy on a man like himself, and doth he entreat for his own sins?", [], []⟩, -- Sir.28.4
   ⟨"He that is but flesh, nourisheth anger, and doth he ask forgiveness of God? who shall obtain pardon for his sins?", [.«god», .«lord»], []⟩, -- Sir.28.5
@@ -970,7 +970,7 @@ def chapter28 : Chapter := #[
 def chapter29 : Chapter := #[
   ⟨"He that sheweth mercy, lendeth to his neighbour: and he that is stronger in hand, keepeth the commandments.", [], []⟩, -- Sir.29.1
   ⟨"Lend to thy neighbour in the time of his need, and pay thou thy neighbour again in due time.", [], []⟩, -- Sir.29.2
-  ⟨"Reap thy word, and deal faithfully with him: and thou shalt always find that which is necessary for thee.", [], []⟩, -- Sir.29.3
+  ⟨"Keep thy word, and deal faithfully with him: and thou shalt always find that which is necessary for thee.", [], []⟩, -- Sir.29.3
   ⟨"Many have looked upon a thing lent as a thing found, and have given trouble to them that helped them.", [], []⟩, -- Sir.29.4
   ⟨"Till they receive, they kiss the hands of the lender, and in promises they humble their voice:", [], []⟩, -- Sir.29.5
   ⟨"But when they should repay, they will ask time, and will return tedious and murmuring words, and will complain of the time:", [], []⟩, -- Sir.29.6
@@ -1019,10 +1019,10 @@ def chapter30 : Chapter := #[
   ⟨"Bow down his neck while he is young, and beat his sides while he is a child, lest he grow stubborn, and regard thee not, and so be a sorrow of heart to thee.", [], []⟩, -- Sir.30.12
   ⟨"Instruct thy son, and labour about him, lest his lewd behaviour be an offence to thee.", [], []⟩, -- Sir.30.13
   ⟨"Better is a poor man who is sound, and strong of constitution, than a rich man who is weak and afflicted with evils.", [], []⟩, -- Sir.30.14
-  ⟨"Health of the soul in holiness of justice, is better then all gold and silver: and a sound body, than immense revenues.", [], []⟩, -- Sir.30.15
+  ⟨"Health of the soul in holiness of justice, is better than all gold and silver: and a sound body, than immense revenues.", [], []⟩, -- Sir.30.15
   ⟨"There is no riches above the riches of the health of the body: and there is no pleasure above the joy of the heart.", [], []⟩, -- Sir.30.16
   ⟨"Better is death than a bitter life: and everlasting rest, than continual sickness.", [], []⟩, -- Sir.30.17
-  ⟨"Good things that are hidden in a mouth that is shut, are as masses of meat set about a grave.", [], []⟩, -- Sir.30.18
+  ⟨"Good things that are hidden in a mouth that is shut, are as messes of meat set about a grave.", [], []⟩, -- Sir.30.18
   ⟨"What good shall an offering do to an idol? for it can neither eat, nor smell:", [], []⟩, -- Sir.30.19
   ⟨"So is he that is persecuted by the Lord, bearing the reward of his iniquity:", [.«lord», .«lord-douay»], []⟩, -- Sir.30.20
   ⟨"He seeth with his eyes, and groaneth, as an eunuch embracing a virgin, and sighing.", [], []⟩, -- Sir.30.21
@@ -1031,7 +1031,7 @@ def chapter30 : Chapter := #[
   ⟨"Have pity on thy own soul, pleasing God, and contain thyself: gather up thy heart in his holiness: and drive away sadness far from thee.", [.«god», .«lord»], []⟩, -- Sir.30.24
   ⟨"For sadness hath killed many, and there is no profit in it.", [], []⟩, -- Sir.30.25
   ⟨"Envy and anger shorten a man’s days, and pensiveness will bring old age before the time.", [], []⟩, -- Sir.30.26
-  ⟨"A Cheerful and good heart is always feasting: for his banquets are prepared with diligence.", [], []⟩ -- Sir.30.27
+  ⟨"A cheerful and good heart is always feasting: for his banquets are prepared with diligence.", [], []⟩ -- Sir.30.27
 ]
 
 def chapter31 : Chapter := #[
@@ -1066,7 +1066,7 @@ def chapter31 : Chapter := #[
   ⟨"Against him that is niggardly of his bread, the city will murmur, and the testimony of his niggardliness is true.", [], []⟩, -- Sir.31.29
   ⟨"Challenge not them that love wine: for wine hath destroyed very many.", [], []⟩, -- Sir.31.30
   ⟨"Fire trieth hard iron: so wine drunk to excess shall rebuke the hearts of the proud.", [], []⟩, -- Sir.31.31
-  ⟨"Wine taken with sobriety is equal lire to men: if thou drink it moderately, thou shalt be sober.", [], []⟩, -- Sir.31.32
+  ⟨"Wine taken with sobriety is equal life to men: if thou drink it moderately, thou shalt be sober.", [], []⟩, -- Sir.31.32
   ⟨"What is his life, who is diminished with wine?", [], []⟩, -- Sir.31.33
   ⟨"What taketh away life? death.", [], []⟩, -- Sir.31.34
   ⟨"Wine was created from the beginning to make men joyful, and not to make them drunk.", [], []⟩, -- Sir.31.35
@@ -1075,7 +1075,7 @@ def chapter31 : Chapter := #[
   ⟨"Wine drunken with excess raiseth quarrels; and wrath, and many ruins.", [], []⟩, -- Sir.31.38
   ⟨"Wine drunken with excess is bitterness of the soul.", [], []⟩, -- Sir.31.39
   ⟨"The heat of drunkenness is the stumblingblock of the fool, lessening strength and causing wounds.", [], []⟩, -- Sir.31.40
-  ⟨"Rebuke not thy neighbour in a banquet of wine: and despise him not in hip mirth.", [], []⟩, -- Sir.31.41
+  ⟨"Rebuke not thy neighbour in a banquet of wine: and despise him not in his mirth.", [], []⟩, -- Sir.31.41
   ⟨"Speak not to him words of reproach: and press him not in demanding again.", [], []⟩ -- Sir.31.42
 ]
 
@@ -1084,9 +1084,9 @@ def chapter32 : Chapter := #[
   ⟨"Have care of them, and so sit down, and when thou hast acquitted thyself of all thy charge, take thy place:", [], []⟩, -- Sir.32.2
   ⟨"That thou mayst rejoice for them, and receive a crown as an ornament of grace, and get the honour of the contribution.", [], []⟩, -- Sir.32.3
   ⟨"Speak, thou that art elder: for it becometh thee,", [], []⟩, -- Sir.32.4
-  ⟨"To speak the first word with care knowledge, and hinder not music.", [], []⟩, -- Sir.32.5
-  ⟨"Where there is no hearing, pour out words, and be not lifted up out season with thy wisdom.", [], []⟩, -- Sir.32.6
-  ⟨"A concert of music in a banquet wine is as a carbuncle set in gold.", [], []⟩, -- Sir.32.7
+  ⟨"To speak the first word with careful knowledge, and hinder not music.", [], []⟩, -- Sir.32.5
+  ⟨"Where there is no hearing, pour not out words, and be not lifted up out of season with thy wisdom.", [], []⟩, -- Sir.32.6
+  ⟨"A concert of music in a banquet of wine is as a carbuncle set in gold.", [], []⟩, -- Sir.32.7
   ⟨"As a signet of an emerald in a work of gold: so is the melody of music with pleasant and moderate wine.", [], []⟩, -- Sir.32.8
   ⟨"Hear in silence, and for thy reverence good grace shall come to thee.", [], []⟩, -- Sir.32.9
   ⟨"Young man, scarcely speak in thy own cause.", [], []⟩, -- Sir.32.10
@@ -1104,7 +1104,7 @@ def chapter32 : Chapter := #[
   ⟨"A man of counsel will not neglect understanding, a strange and proud man will not dread fear:", [], []⟩, -- Sir.32.22
   ⟨"Even after he hath done with fear without counsel, he shall be controlled by the things of his own seeking.", [], []⟩, -- Sir.32.23
   ⟨"My son, do thou nothing without counsel, and thou shalt not repent when thou hast done.", [], []⟩, -- Sir.32.24
-  ⟨"Go not in the way of ruin, and thou shalt not stumble against the stones; trust not thyself to a rugged may, lest thou set a stumblingblock to thy soul.", [], []⟩, -- Sir.32.25
+  ⟨"Go not in the way of ruin, and thou shalt not stumble against the stones; trust not thyself to a rugged way, lest thou set a stumblingblock to thy soul.", [], []⟩, -- Sir.32.25
   ⟨"And beware of thy own children, and take heed of them of thy household.", [], []⟩, -- Sir.32.26
   ⟨"In every work of thine regard thy soul in faith: for this is the keeping of the commandments.", [], []⟩, -- Sir.32.27
   ⟨"He that believeth God, taketh heed to the commandments: and he that trusteth in him, shall fare never the worse.", [.«god», .«lord»], []⟩ -- Sir.32.28
@@ -1130,7 +1130,7 @@ def chapter33 : Chapter := #[
   ⟨"In the blessing of God I also have hoped: and as one that gathereth grapes, have I filled the winepress.", [.«god», .«lord»], []⟩, -- Sir.33.17
   ⟨"See that I have not laboured for myself only, but for all that seek discipline.", [], []⟩, -- Sir.33.18
   ⟨"Hear me, ye great men, and all ye people, and hearken with your ears, ye rulers of the church.", [], []⟩, -- Sir.33.19
-  ⟨"Give not to son or wife, brother or friend, power over thee while thou livest; and give not thy estate to another, lest then repent, and thou entreat for the same.", [], []⟩, -- Sir.33.20
+  ⟨"Give not to son or wife, brother or friend, power over thee while thou livest; and give not thy estate to another, lest thou repent, and thou entreat for the same.", [], []⟩, -- Sir.33.20
   ⟨"As long as thou livest, and hast breath in thee, let no man change thee.", [], []⟩, -- Sir.33.21
   ⟨"For it is better that thy children should ask of thee, than that thou look toward the hands of thy children.", [], []⟩, -- Sir.33.22
   ⟨"In all thy works keep the pre-eminence.", [], []⟩, -- Sir.33.23
@@ -1152,7 +1152,7 @@ def chapter34 : Chapter := #[
   ⟨"The vision of dreams is the resemblance of one thing to another: as when a man’s likeness is before the face of a man.", [], []⟩, -- Sir.34.3
   ⟨"What can be made clean by the unclean? and what truth can come from that which is false?", [], []⟩, -- Sir.34.4
   ⟨"Deceitful divinations and lying omens and the dreams of evildoers, are vanity:", [], []⟩, -- Sir.34.5
-  ⟨"And the heart fancieth as that of a woman in travail: except it be a vision sent forth from the most High, set no thy heart upon them.", [], []⟩, -- Sir.34.6
+  ⟨"And the heart fancieth as that of a woman in travail: except it be a vision sent forth from the most High, set not thy heart upon them.", [], []⟩, -- Sir.34.6
   ⟨"For dreams have deceived many, and they have failed that put their trust in them.", [], []⟩, -- Sir.34.7
   ⟨"The word of the law shall be fulfilled without a lie, and wisdom shall be made plain in the mouth of the faithful.", [], []⟩, -- Sir.34.8
   ⟨"What doth he know, that hath not been tried? A man that hath much experience, shall think of many things: and he that hath learned many things, shall shew forth understanding.", [], []⟩, -- Sir.34.9
@@ -1164,7 +1164,7 @@ def chapter34 : Chapter := #[
   ⟨"For their hope is on him that saveth them, and the eyes of God are upon them that love him.", [.«god», .«lord»], []⟩, -- Sir.34.15
   ⟨"He that feareth the Lord shall tremble at nothing, and shall not be afraid for he is his hope.", [.«lord», .«lord-douay»], []⟩, -- Sir.34.16
   ⟨"The soul of him that feareth the Lord is blessed.", [.«lord», .«lord-douay»], []⟩, -- Sir.34.17
-  ⟨"To whom doth he look, and who in his strength?", [], []⟩, -- Sir.34.18
+  ⟨"To whom doth he look, and who is his strength?", [], []⟩, -- Sir.34.18
   ⟨"The eyes of the Lord are upon them that fear him, he is their powerful protector, and strong stay, a defence from the heat, and a cover from the sun at noon,", [.«lord», .«lord-douay»], []⟩, -- Sir.34.19
   ⟨"A preservation from stumbling, and a help from falling; he raiseth up the soul, and enlighteneth the eyes, and giveth health, and life, and blessing.", [], []⟩, -- Sir.34.20
   ⟨"The offering of him that sacrificeth of a thing wrongfully gotten, is stained, and the mockeries of the unjust are not acceptable.", [], []⟩, -- Sir.34.21
@@ -1176,7 +1176,7 @@ def chapter34 : Chapter := #[
   ⟨"He that sheddeth blood, and he that defraudeth the labourer of his hire, are brothers.", [], []⟩, -- Sir.34.27
   ⟨"When one buildeth up, and another pulleth down: what profit have they but the labour?", [], []⟩, -- Sir.34.28
   ⟨"When one prayeth, and another curseth: whose voice will God hear?", [.«god», .«lord»], []⟩, -- Sir.34.29
-  ⟨"He that washeth himself after touching the dead, if he toucheth him again, what doth his washing avail?", [], []⟩, -- Sir.34.30
+  ⟨"He that washeth himself after touching the dead, if he toucheth him again, what doth his washing avail?", [], [.«Waters of Sirach»]⟩, -- Sir.34.30
   ⟨"So a man that fasteth for his sins, and doth the same again, what doth his humbling himself profit him? who will hear his prayer?", [], []⟩ -- Sir.34.31
 ]
 
@@ -1222,10 +1222,10 @@ def chapter36 : Chapter := #[
   ⟨"Hasten the time, and remember the end, that they may declare thy wonderful works.", [], []⟩, -- Sir.36.10
   ⟨"Let him that escapeth be consumed by the rage of the fire: and let them perish that oppress thy people.", [], []⟩, -- Sir.36.11
   ⟨"Crush the head of the princes of the enemies that say: There is no other beside us.", [], []⟩, -- Sir.36.12
-  ⟨"Gather together all the tribes of Jacob: that they may know that there is no God besides thee, and may declare thy great works: and thou shalt inherit them as from the beginning.", [.«god», .«jacob-douay», .«lord»], []⟩, -- Sir.36.13
-  ⟨"Have mercy on thy people, upon whom thy name is invoked: and upon Israel, whom thou hast raised up to be thy firstborn.", [.«israel-douay»], []⟩, -- Sir.36.14
+  ⟨"Gather together all the tribes of Jacob: that they may know that there is no God besides thee, and may declare thy great works: and thou shalt inherit them as from the beginning.", [.«god», .«israel», .«jacob-douay», .«lord»], []⟩, -- Sir.36.13
+  ⟨"Have mercy on thy people, upon whom thy name is invoked: and upon Israel, whom thou hast raised up to be thy firstborn.", [.«israel», .«israel-douay»], []⟩, -- Sir.36.14
   ⟨"Have mercy on Jerusalem, the city which thou hast sanctified, the city of thy rest.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Sir.36.15
-  ⟨"Fill Sion with thy unspeakable words, and thy people with thy glory.", [.«sion»], []⟩, -- Sir.36.16
+  ⟨"Fill Sion with thy unspeakable words, and thy people with thy glory.", [.«jerusalem», .«sion»], []⟩, -- Sir.36.16
   ⟨"Give testimony to them that are thy creatures from the beginning, and raise up the prophecies which the former prophets spoke in thy name.", [], []⟩, -- Sir.36.17
   ⟨"Reward them that patiently wait for thee, that thy prophets may be found faithful: and hear the prayers of thy servants,", [], []⟩, -- Sir.36.18
   ⟨"According to the blessing of Aaron over thy people, and direct us into the way of justice, and let all know that dwell upon the earth, that thou art God the beholder of all ages.", [.«aaron», .«aaron-douay», .«god», .«lord»], []⟩, -- Sir.36.19
@@ -1245,7 +1245,7 @@ def chapter37 : Chapter := #[
   ⟨"But a companion and a friend shall be turned to an enemy.", [], []⟩, -- Sir.37.2
   ⟨"O wicked presumption, whence camest thou to cover the earth with thy malice, and deceitfulness?", [], []⟩, -- Sir.37.3
   ⟨"There is a companion who rejoiceth with his friend in his joys, but in the time of trouble, he will be against him.", [], []⟩, -- Sir.37.4
-  ⟨"There is a companion who condoleth with his friend for his belly’s sake, and he will take up a shield against enemy.", [], []⟩, -- Sir.37.5
+  ⟨"There is a companion who condoleth with his friend for his belly’s sake, and he will take up a shield against the enemy.", [], []⟩, -- Sir.37.5
   ⟨"Forget not thy friend in thy mind, and be not unmindful of him in thy riches.", [], []⟩, -- Sir.37.6
   ⟨"Consult not with him that layeth a snare for thee, and hide thy counsel from them that envy thee.", [], []⟩, -- Sir.37.7
   ⟨"Every counsellor giveth out counsel, but there is one that is a counsellor for himself.", [], []⟩, -- Sir.37.8
@@ -1253,22 +1253,22 @@ def chapter37 : Chapter := #[
   ⟨"Lest he thrust a stake into the ground, and say to thee:", [], []⟩, -- Sir.37.10
   ⟨"Thy way is good; and then stand on the other side to see what shall befall thee.", [], []⟩, -- Sir.37.11
   ⟨"Treat not with a man without religion concerning holiness, nor with an unjust man concerning justice, nor with a woman touching her of whom she is jealous, nor with a coward concerning war, nor with a merchant about traffic, nor with a buyer of selling, nor with an envious man of giving thanks,", [], []⟩, -- Sir.37.12
-  ⟨"Nor with the ungodly of piety, nor with the dishonest of honesty, nor with the held labourer of every work,", [], []⟩, -- Sir.37.13
+  ⟨"Nor with the ungodly of piety, nor with the dishonest of honesty, nor with the field labourer of every work,", [], []⟩, -- Sir.37.13
   ⟨"Nor with him that worketh by the year of the finishing of the year, nor with an idle servant of much business: give no heed to these in any matter of counsel.", [], []⟩, -- Sir.37.14
   ⟨"But be continually with a holy man, whomsoever thou shalt know to observe the fear of God,", [.«god», .«lord»], []⟩, -- Sir.37.15
   ⟨"Whose soul is according to thy own soul: and who, when thou shalt stumble in the dark, will be sorry for thee.", [], []⟩, -- Sir.37.16
   ⟨"And establish within thyself a heart of good counsel: for there is no other thing of more worth to thee than it.", [], []⟩, -- Sir.37.17
-  ⟨"The soul of a holy man discovereth sometimes true things, more than seven watchmen that sit in a high piece to watch.", [], []⟩, -- Sir.37.18
+  ⟨"The soul of a holy man discovereth sometimes true things, more than seven watchmen that sit in a high place to watch.", [], []⟩, -- Sir.37.18
   ⟨"But above all these things pray to the most High, that he may direct thy way in truth.", [], []⟩, -- Sir.37.19
   ⟨"In all thy works let the true word go before thee, and steady counsel before every action.", [], []⟩, -- Sir.37.20
-  ⟨"A wicked word shall change the beast: out of which four manner of things arise, good and evil, life and death: and the tongue is continually the ruler of them. There is a man that is subtle and a teacher of many, and yet is unprofitable to his own soul.", [], []⟩, -- Sir.37.21
+  ⟨"A wicked word shall change the heart: out of which four manner of things arise, good and evil, life and death: and the tongue is continually the ruler of them. There is a man that is subtle and a teacher of many, and yet is unprofitable to his own soul.", [], []⟩, -- Sir.37.21
   ⟨"A skillful man hath taught many, and is sweet to his own soul.", [], []⟩, -- Sir.37.22
   ⟨"He that speaketh sophistically, is hateful: he shall be destitute of every thing.", [], []⟩, -- Sir.37.23
   ⟨"Grace is not given him from the Lord: for he is deprived of all wisdom.", [.«lord», .«lord-douay»], []⟩, -- Sir.37.24
   ⟨"There is a wise man that is wise to his own soul: and the fruit of his understanding is commendable.", [], []⟩, -- Sir.37.25
   ⟨"A wise man instructeth his own people, and the fruits of his understanding are faithful.", [], []⟩, -- Sir.37.26
   ⟨"A wise man shall be filled with blessings, and they that see shall praise him.", [], []⟩, -- Sir.37.27
-  ⟨"The life of a man is in the number of his days: but the days of Israel are innumerable.", [.«israel-douay»], []⟩, -- Sir.37.28
+  ⟨"The life of a man is in the number of his days: but the days of Israel are innumerable.", [.«israel», .«israel-douay»], []⟩, -- Sir.37.28
   ⟨"A wise man shall inherit honour among his people, and his name shall live for ever.", [], []⟩, -- Sir.37.29
   ⟨"My son, prove thy soul in thy life: and if it be wicked, give it no power:", [], []⟩, -- Sir.37.30
   ⟨"For all things are not expedient for all, and every kind pleaseth not every soul.", [], []⟩, -- Sir.37.31
@@ -1294,13 +1294,13 @@ def chapter38 : Chapter := #[
   ⟨"And they shall beseech the Lord, that he would prosper what they give for ease and remedy, for their conversation.", [.«lord», .«lord-douay»], []⟩, -- Sir.38.14
   ⟨"He that sinneth in the sight of his Maker, shall fall into the hands of the physician.", [], []⟩, -- Sir.38.15
   ⟨"My son, shed tears over the dead, and begin to lament as if thou hadst suffered some great harm, and according to judgment cover his body, and neglect not his burial.", [], []⟩, -- Sir.38.16
-  ⟨"And for fear of being ill spoken of weep bitterly for a, day, and then comfort thyself in thy sadness.", [], []⟩, -- Sir.38.17
+  ⟨"And for fear of being ill spoken of weep bitterly for a day, and then comfort thyself in thy sadness.", [], []⟩, -- Sir.38.17
   ⟨"And make mourning for him according to his merit for a day, or two, for fear of detraction.", [], []⟩, -- Sir.38.18
   ⟨"For of sadness cometh death, and it overwhelmeth the strength, and the sorrow of the heart boweth down the neck.", [], []⟩, -- Sir.38.19
   ⟨"In withdrawing aside sorrow remaineth: and the substance of the poor is according to his heart.", [], []⟩, -- Sir.38.20
   ⟨"Give not up thy heart to sadness, but drive it from thee: and remember the latter end.", [], []⟩, -- Sir.38.21
   ⟨"Forget it not: for there is no returning, and thou shalt do him no good, and shalt hurt thyself.", [], []⟩, -- Sir.38.22
-  ⟨"Remember my judgment: for also shall be so: yesterday for me, and today for thee.", [], []⟩, -- Sir.38.23
+  ⟨"Remember my judgment: for thine also shall be so: yesterday for me, and today for thee.", [], []⟩, -- Sir.38.23
   ⟨"When the dead is at rest, let his remembrance rest, and comfort him in the departing of his spirit.", [], []⟩, -- Sir.38.24
   ⟨"The wisdom of a scribe cometh by his time of leisure: and he that is less in action, shall receive wisdom.", [], []⟩, -- Sir.38.25
   ⟨"With what wisdom shall he be furnished that holdeth the plough, and that glorieth in the goad, that driveth the oxen therewith, and is occupied in their labours, and his whole talk is about the offspring of bulls?", [], []⟩, -- Sir.38.26
@@ -1320,15 +1320,15 @@ def chapter38 : Chapter := #[
 ]
 
 def chapter39 : Chapter := #[
-  ⟨"The wise men will seek out the wisdom of all the ancients, and will be occupied in the prophets.", [], []⟩, -- Sir.39.1
+  ⟨"The wise man will seek out the wisdom of all the ancients, and will be occupied in the prophets.", [], []⟩, -- Sir.39.1
   ⟨"He will keep the sayings of renowned men, and will enter withal into the subtilties of parables.", [], []⟩, -- Sir.39.2
   ⟨"He will search out the hidden meanings of proverbs, and will be conversant in the secrets of parables.", [], []⟩, -- Sir.39.3
-  ⟨"He shall serve among great men, and: appear before the governor.", [], []⟩, -- Sir.39.4
+  ⟨"He shall serve among great men, and appear before the governor.", [], []⟩, -- Sir.39.4
   ⟨"He shall pass into strange countries: for he shall try good and evil among men.", [], []⟩, -- Sir.39.5
   ⟨"He will give his heart to resort early to the Lord that made him, and he will pray in the sight of the most High.", [.«lord», .«lord-douay»], []⟩, -- Sir.39.6
   ⟨"He will open his mouth in prayer, and will make supplication for his sins.", [], []⟩, -- Sir.39.7
   ⟨"For if it shall please the great Lord, he will fill him with the spirit of understanding:", [.«lord», .«lord-douay»], []⟩, -- Sir.39.8
-  ⟨"And he will pour forth the words of his wisdom as showers, and in his prayer he will confess to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Sir.39.9
+  ⟨"And he will pour forth the words of his wisdom as showers, and in his prayer he will confess to the Lord.", [.«lord», .«lord-douay»], [.«Waters of Sirach»]⟩, -- Sir.39.9
   ⟨"And he shall direct his counsel, and his knowledge, and in his secrets shall he meditate.", [], []⟩, -- Sir.39.10
   ⟨"He shall shew forth the discipline he hath learned, and shall glory in the law of the covenant of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Sir.39.11
   ⟨"Many shall praise his wisdom, and it shall never be forgotten.", [], []⟩, -- Sir.39.12
@@ -1354,7 +1354,7 @@ def chapter39 : Chapter := #[
   ⟨"All these things shall be for good to the holy, so to the sinners and the ungodly they shall be turned into evil.", [], [.«Waters of Sirach»]⟩, -- Sir.39.32
   ⟨"There are spirits that are created for vengeance, and in their fury they lay on grievous torments.", [], []⟩, -- Sir.39.33
   ⟨"In the time of destruction they shall pour out their force: and they shall appease the wrath of him that made them.", [], []⟩, -- Sir.39.34
-  ⟨"Fire, hail, famine, and death, all these were created for vengeance.", [], []⟩, -- Sir.39.35
+  ⟨"Fire, hail, famine, and death, all these were created for vengeance.", [], [.«Waters of Sirach»]⟩, -- Sir.39.35
   ⟨"The teeth of beasts, and scorpions, and serpents, and the sword taking vengeance upon the ungodly unto destruction.", [], []⟩, -- Sir.39.36
   ⟨"In his commandments they shall feast, and they shall be ready upon earth when need is, and when their time is come they shall not transgress his word.", [], []⟩, -- Sir.39.37
   ⟨"Therefore from the beginning I was resolved, and I have meditated, and thought on these things and left them in writing.", [], []⟩, -- Sir.39.38
@@ -1371,11 +1371,11 @@ def chapter40 : Chapter := #[
   ⟨"And in the time of rest upon his bed, the sleep of the night changeth his knowledge.", [], []⟩, -- Sir.40.5
   ⟨"A little and as nothing is his rest, and afterward in sleep, as in the day of keeping watch.", [], []⟩, -- Sir.40.6
   ⟨"He is troubled in the vision of his heart, as if he had escaped in the day of battle. In the time of his safety he rose up, and wondereth that there is no fear:", [], []⟩, -- Sir.40.7
-  ⟨"Such things happen to all flesh, from man even to beast, and upon sinners are sevenfold mere.", [], []⟩, -- Sir.40.8
+  ⟨"Such things happen to all flesh, from man even to beast, and upon sinners are sevenfold more.", [], []⟩, -- Sir.40.8
   ⟨"Moreover, death, and bloodshed, strife, and sword, oppressions, famine, and affliction, and scourges:", [], []⟩, -- Sir.40.9
   ⟨"All these things are created for the wicked, and for their sakes came the flood.", [], [.«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.40.10
   ⟨"All things that are of the earth, shall return to the earth again, and all waters shall return to the sea.", [], [.«Seas & shores», .«Wells & water», .«Waters of Sirach»]⟩, -- Sir.40.11
-  ⟨"All bribery, and injustice shall blotted out, and fidelity shall stand for ever.", [], []⟩, -- Sir.40.12
+  ⟨"All bribery, and injustice shall be blotted out, and fidelity shall stand for ever.", [], []⟩, -- Sir.40.12
   ⟨"The riches of the unjust shall be dried up like a river, and shall pass away with a noise like a great thunder in rain.", [], [.«Rivers & crossings», .«Waters of Sirach»]⟩, -- Sir.40.13
   ⟨"While he openeth his hands he shall rejoice: but transgressors shall pine away in the end.", [], []⟩, -- Sir.40.14
   ⟨"The offspring of the ungodly shall not bring forth many branches, and make a noise as unclean roots upon the top of a rock.", [], []⟩, -- Sir.40.15
@@ -1416,7 +1416,7 @@ def chapter41 : Chapter := #[
   ⟨"Take care of a good name: for this shall continue with thee, more than a thousand treasures precious and great.", [], []⟩, -- Sir.41.15
   ⟨"A good life hath its number of days: but a good name shall continue for ever.", [], []⟩, -- Sir.41.16
   ⟨"My children, keep discipline in peace: for wisdom that is hid, and a treasure that is not seen, what profit is there in them both?", [], []⟩, -- Sir.41.17
-  ⟨"Better is the man that hideth his folly, then the man that hideth his wisdom.", [], []⟩, -- Sir.41.18
+  ⟨"Better is the man that hideth his folly, than the man that hideth his wisdom.", [], []⟩, -- Sir.41.18
   ⟨"Wherefore have a shame of these things I am now going to speak of.", [], []⟩, -- Sir.41.19
   ⟨"For it is not good to keep all shamefacedness: and all things do not please all men in opinion.", [], []⟩, -- Sir.41.20
   ⟨"Be ashamed of fornication before father and mother: and of a lie before a governor and a man in power:", [], []⟩, -- Sir.41.21
@@ -1424,20 +1424,20 @@ def chapter41 : Chapter := #[
   ⟨"Of injustice before a companion and friend: and in regard to the place where thou dwellest,", [], []⟩, -- Sir.41.23
   ⟨"Of theft, and of the truth of God, and the covenant: of leaning with thy elbow over meat, and of deceit in giving and taking:", [.«god», .«lord»], []⟩, -- Sir.41.24
   ⟨"Of silence before them that salute thee: of looking upon a harlot: and of turning away thy face from thy kinsman.", [], []⟩, -- Sir.41.25
-  ⟨"Turn not sway thy face from thy neighbour, and of taking away a portion and not restoring.", [], []⟩, -- Sir.41.26
+  ⟨"Turn not away thy face from thy neighbour, and of taking away a portion and not restoring.", [], []⟩, -- Sir.41.26
   ⟨"Gaze not upon another man’s wife, and be not inquisitive after his handmaid, and approach not her bed.", [], []⟩, -- Sir.41.27
   ⟨"Be ashamed of upbraiding speeches before friends: and after thou hast given, upbraid not.", [], []⟩ -- Sir.41.28
 ]
 
 def chapter42 : Chapter := #[
-  ⟨"Repeat not the word which thou hast heard, and disclose not the thing that is secret; so shalt thou be truly without confusion, and shall find favour before all men: be not ashamed of any of these things, and accept no person to sin thereby:", [], []⟩, -- Sir.42.1
+  ⟨"Repeat not the word which thou hast heard, and disclose not the thing that is secret; so shalt thou be truly without confusion, and shalt find favour before all men: be not ashamed of any of these things, and accept no person to sin thereby:", [], []⟩, -- Sir.42.1
   ⟨"Of the law of the most High, and of his covenant, and of judgment to justify the ungodly:", [], []⟩, -- Sir.42.2
   ⟨"Of the affair of companions and travellers, and of the gift of the inheritance of friends:", [], []⟩, -- Sir.42.3
   ⟨"Of exactness of balance and weights, of getting much or little:", [], []⟩, -- Sir.42.4
   ⟨"Of the corruption of buying, and of merchants, and of much correction of children, and to make the side of a wicked slave to bleed.", [], []⟩, -- Sir.42.5
   ⟨"Sure keeping is good over a wicked wife.", [], []⟩, -- Sir.42.6
   ⟨"Where there are many hands, shut up, and deliver all things in number, and weight: and put all in writing that thou givest out or receivest in.", [], []⟩, -- Sir.42.7
-  ⟨"Be not ashamed to inform the unwise and foolish, and the aged, that are judged I by young men: and thou shalt be well instructed in all things, and well approved in the sight of all men living.", [], []⟩, -- Sir.42.8
+  ⟨"Be not ashamed to inform the unwise and foolish, and the aged, that are judged by young men: and thou shalt be well instructed in all things, and well approved in the sight of all men living.", [], []⟩, -- Sir.42.8
   ⟨"The father waketh for the daughter when no man knoweth, and the care for her taketh away his sleep, when she is young, lest she pass away the flower of her age, and when she is married, lest she should be hateful:", [], []⟩, -- Sir.42.9
   ⟨"In her virginity, lest she should be corrupted, and be found with child in her father’s house: and having a husband, lest she should misbehave herself, or at the least become barren.", [], []⟩, -- Sir.42.10
   ⟨"Keep a sure watch over a shameless daughter: lest at any time she make thee become a laughingstock to thy enemies, and a byword in the city, and a reproach among the people, and she make thee ashamed before all the multitude.", [], []⟩, -- Sir.42.11
@@ -1447,10 +1447,10 @@ def chapter42 : Chapter := #[
   ⟨"I will now remember the works of the Lord, and I will declare the things I have seen. By the words of the Lord are his works.", [.«lord», .«lord-douay»], []⟩, -- Sir.42.15
   ⟨"The sun giving light hath looked upon all things, and full of the glory of the Lord is his work.", [.«lord», .«lord-douay»], []⟩, -- Sir.42.16
   ⟨"Hath not the Lord made the saints to declare all his wonderful works, which the Lord Almighty hath firmly settled to be established for his glory?", [.«almighty», .«lord», .«lord-douay»], []⟩, -- Sir.42.17
-  ⟨"He hath searched out the deep, and the heart of men: and considered their crafty devices.", [], []⟩, -- Sir.42.18
+  ⟨"He hath searched out the deep, and the heart of men: and considered their crafty devices.", [], [.«Waters of Sirach»]⟩, -- Sir.42.18
   ⟨"For the Lord knoweth all knowledge, and hath beheld the signs of the world, he declareth the things that are past, and the things that are to come, and revealeth the traces of hidden things.", [.«lord», .«lord-douay»], []⟩, -- Sir.42.19
   ⟨"No thought escapeth him, and no word can hide itself from him.", [.«no»], []⟩, -- Sir.42.20
-  ⟨"He hath beautified the glorious works of his wisdom: and he Is from eternity to eternity, and to him nothing may be added,", [], []⟩, -- Sir.42.21
+  ⟨"He hath beautified the glorious works of his wisdom: and he is from eternity to eternity, and to him nothing may be added,", [], []⟩, -- Sir.42.21
   ⟨"Nor can he be diminished, and he hath no need of any counsellor.", [], []⟩, -- Sir.42.22
   ⟨"O how desirable are all his works, and what we can know is but as a spark!", [], []⟩, -- Sir.42.23
   ⟨"All these things live, and remain for ever, and for every use all things obey him.", [], []⟩, -- Sir.42.24
@@ -1467,22 +1467,22 @@ def chapter43 : Chapter := #[
   ⟨"And the moon in all in her season, is for a declaration of times and a sign of the world.", [], []⟩, -- Sir.43.6
   ⟨"From the moon is the sign of the festival day, a light that decreaseth in her perfection.", [], []⟩, -- Sir.43.7
   ⟨"The month is called after her name, increasing wonderfully in her perfection.", [], []⟩, -- Sir.43.8
-  ⟨"Being an instrument of the armies on high, shining gloriously in the Armament of heaven.", [.«armament»], []⟩, -- Sir.43.9
+  ⟨"Being an instrument of the armies on high, shining gloriously in the firmament of heaven.", [], []⟩, -- Sir.43.9
   ⟨"The glory of the stars is the beauty of heaven; the Lord enlighteneth the world on high.", [.«lord», .«lord-douay»], []⟩, -- Sir.43.10
   ⟨"By the words of the holy one they shall stand in judgment, and shall never fail in their watches.", [], []⟩, -- Sir.43.11
-  ⟨"Look upon the rainbow, and bless him that made it: it is very beautiful in its brightness.", [], []⟩, -- Sir.43.12
-  ⟨"It encompasseth the heaven about with the circle of its glory, the hands of the most High have displayed it.", [], []⟩, -- Sir.43.13
-  ⟨"By his commandment he maketh the snow to fall apace, and sendeth forth swiftly the lightnings of his judgment.", [], []⟩, -- Sir.43.14
-  ⟨"Through this are the treasures opened, and the clouds fly out like birds.", [], []⟩, -- Sir.43.15
-  ⟨"By his greatness he hath fixed the clouds, and the hailstones are broken.", [], []⟩, -- Sir.43.16
-  ⟨"At his sight shall the mountains be shaken, and at his will the south wind shall blow.", [], []⟩, -- Sir.43.17
+  ⟨"Look upon the rainbow, and bless him that made it: it is very beautiful in its brightness.", [], [.«Waters of Sirach»]⟩, -- Sir.43.12
+  ⟨"It encompasseth the heaven about with the circle of its glory, the hands of the most High have displayed it.", [], [.«Waters of Sirach»]⟩, -- Sir.43.13
+  ⟨"By his commandment he maketh the snow to fall apace, and sendeth forth swiftly the lightnings of his judgment.", [], [.«Waters of Sirach»]⟩, -- Sir.43.14
+  ⟨"Through this are the treasures opened, and the clouds fly out like birds.", [], [.«Waters of Sirach»]⟩, -- Sir.43.15
+  ⟨"By his greatness he hath fixed the clouds, and the hailstones are broken.", [], [.«Waters of Sirach»]⟩, -- Sir.43.16
+  ⟨"At his sight shall the mountains be shaken, and at his will the south wind shall blow.", [], [.«Waters of Sirach»]⟩, -- Sir.43.17
   ⟨"The noise of his thunder shall strike the earth, so doth the northern storm, and the whirlwind:", [], [.«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.43.18
-  ⟨"And as the birds lighting upon the earth, he scattereth snow, and the falling thereof, is as the coming down of locusts.", [], []⟩, -- Sir.43.19
-  ⟨"The eye admireth at the beauty of the whiteness thereof, and the heart is astonished at the shower thereof.", [], []⟩, -- Sir.43.20
-  ⟨"He shall pour frost as salt upon the earth: and when it freezeth, it shall become like the tops of thistles.", [], []⟩, -- Sir.43.21
+  ⟨"And as the birds lighting upon the earth, he scattereth snow, and the falling thereof, is as the coming down of locusts.", [], [.«Waters of Sirach»]⟩, -- Sir.43.19
+  ⟨"The eye admireth at the beauty of the whiteness thereof, and the heart is astonished at the shower thereof.", [], [.«Waters of Sirach»]⟩, -- Sir.43.20
+  ⟨"He shall pour frost as salt upon the earth: and when it freezeth, it shall become like the tops of thistles.", [], [.«Waters of Sirach»]⟩, -- Sir.43.21
   ⟨"The cold north wind bloweth, and the water is congealed into crystal; upon every gathering together of waters it shall rest, and shall clothe the waters as a breastplate.", [], [.«Wells & water», .«Waters of Sirach»]⟩, -- Sir.43.22
-  ⟨"And it shall devour the mountains, and burn the wilderness, and consume all that is green as with fire.", [], []⟩, -- Sir.43.23
-  ⟨"A present remedy of all is the speedy coming of a cloud, and a dew that meeteth it, by the heat that cometh, shall overpower it.", [], []⟩, -- Sir.43.24
+  ⟨"And it shall devour the mountains, and burn the wilderness, and consume all that is green as with fire.", [], [.«Waters of Sirach»]⟩, -- Sir.43.23
+  ⟨"A present remedy of all is the speedy coming of a cloud, and a dew that meeteth it, by the heat that cometh, shall overpower it.", [], [.«Waters of Sirach»]⟩, -- Sir.43.24
   ⟨"At his word the wind is still, and with his thought he appeaseth the deep, and the Lord hath planted islands therein.", [.«lord», .«lord-douay»], [.«Seas & shores», .«Waters of Sirach», .«Floods & storms»]⟩, -- Sir.43.25
   ⟨"Let them that sail on the sea, tell the dangers thereof: and when we hear with our ears, we shall admire.", [], [.«Voyages & harbours», .«Seas & shores», .«Waters of Sirach», .«Floods & storms»]⟩, -- Sir.43.26
   ⟨"There are great and wonderful works: a variety of beasts, and of all living things, and the monstrous creatures of whales.", [], [.«Fish & fishing», .«Waters of Sirach», .«Floods & storms»]⟩, -- Sir.43.27
@@ -1534,14 +1534,14 @@ def chapter45 : Chapter := #[
   ⟨"He glorified him in the sight of kings, and gave him commandments in the sight of his people, and shewed him his glory.", [], []⟩, -- Sir.45.3
   ⟨"He sanctified him in his faith, and meekness, and chose him out of all flesh.", [], []⟩, -- Sir.45.4
   ⟨"For he heard him, and his voice, and brought him into a cloud.", [], []⟩, -- Sir.45.5
-  ⟨"And he gave him commandments before his face, and a law of life and instruction, that he might teach Jacob his covenant, and Israel his judgments.", [.«israel-douay», .«jacob-douay»], []⟩, -- Sir.45.6
+  ⟨"And he gave him commandments before his face, and a law of life and instruction, that he might teach Jacob his covenant, and Israel his judgments.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Sir.45.6
   ⟨"He exalted Aaron his brother, and like to himself of the tribe of Levi:", [.«aaron», .«aaron-douay», .«levi-douay», .«tribe-levi»], []⟩, -- Sir.45.7
   ⟨"He made an everlasting covenant with him, and gave him the priesthood of the nation, and made him blessed in glory,", [], []⟩, -- Sir.45.8
   ⟨"And he girded him about with a glorious girdle, and clothed him with a robe of glory, and crowned him with majestic attire.", [], []⟩, -- Sir.45.9
-  ⟨"He put upon him a garment to the feet, and breeches, and as ephod, and he compassed him with many little bells of gold all round about,", [], []⟩, -- Sir.45.10
+  ⟨"He put upon him a garment to the feet, and breeches, and an ephod, and he compassed him with many little bells of gold all round about,", [], []⟩, -- Sir.45.10
   ⟨"That as he went there might be a sound, and a noise made that might be heard in the temple, for a memorial to the children of his people.", [], []⟩, -- Sir.45.11
   ⟨"He gave him a holy robe of gold, and blue, and purple, a woven work of a wise man, endued with judgment and truth:", [], []⟩, -- Sir.45.12
-  ⟨"Of twisted scarlet the work of an artist, with precious stones cut and set in gold, and graven by the work of a lapidary for a memorial, according to the number of the tribes of Israel.", [.«israel-douay»], []⟩, -- Sir.45.13
+  ⟨"Of twisted scarlet the work of an artist, with precious stones cut and set in gold, and graven by the work of a lapidary for a memorial, according to the number of the tribes of Israel.", [.«israel», .«israel-douay»], []⟩, -- Sir.45.13
   ⟨"And a crown of gold upon his mitre wherein was engraved Holiness, an ornament of honour: a work of power, and delightful to the eyes for its beauty.", [], []⟩, -- Sir.45.14
   ⟨"Before him there were none so beautiful, even from the beginning.", [], []⟩, -- Sir.45.15
   ⟨"No stranger was ever clothed with them, but only his children alone, and his grandchildren for ever.", [.«no»], []⟩, -- Sir.45.16
@@ -1549,7 +1549,7 @@ def chapter45 : Chapter := #[
   ⟨"Moses filled his hands and anointed him with holy oil.", [.«moses», .«moses-douay»], []⟩, -- Sir.45.18
   ⟨"This was made to him for an everlasting testament, and to his seed as the days of heaven, to execute the office of the priesthood, and to have praise, and to glorify his people in his name.", [], []⟩, -- Sir.45.19
   ⟨"He chose him out of all men living, to offer sacrifice to God, incense, and a good savour, for a memorial to make reconciliation for his people:", [.«god», .«lord»], []⟩, -- Sir.45.20
-  ⟨"And he gave him power in his commandments, in the covenants of his judgments, that he should teach Jacob his testimonies, and give light to Israel in his law.", [.«israel-douay», .«jacob-douay»], []⟩, -- Sir.45.21
+  ⟨"And he gave him power in his commandments, in the covenants of his judgments, that he should teach Jacob his testimonies, and give light to Israel in his law.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Sir.45.21
   ⟨"And strangers stood up against him, and through envy the men that were with Dathan and Abiron, compassed him about in the wilderness, and the congregation of Core in their wrath.", [.«abiram», .«abiron», .«core», .«dathan», .«dathan-douay», .«korah»], []⟩, -- Sir.45.22
   ⟨"The Lord God saw and it pleased him not, and they were consumed in his wrathful indignation.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.45.23
   ⟨"He wrought wonders upon them, and consumed them with a flame of fire.", [], []⟩, -- Sir.45.24
@@ -1557,67 +1557,67 @@ def chapter45 : Chapter := #[
   ⟨"He prepared them bread in the first place unto fulness: for the sacrifices also of the Lord they shall eat, which he gave to him, and to his seed.", [.«lord», .«lord-douay»], []⟩, -- Sir.45.26
   ⟨"But he shall not inherit among the people in the land, and he hath no portion among the people: for he himself is his portion and inheritance.", [], []⟩, -- Sir.45.27
   ⟨"Phinees the son of Eleazar is the third in glory, by imitating him in the fear of the Lord:", [.«eleazar», .«eleazar-douay», .«lord», .«lord-douay», .«phinees», .«phinehas»], []⟩, -- Sir.45.28
-  ⟨"And he stood up in the shameful fall of the people: in the goodness and readiness of his soul he appeased God for Israel.", [.«god», .«israel-douay», .«lord»], []⟩, -- Sir.45.29
+  ⟨"And he stood up in the shameful fall of the people: in the goodness and readiness of his soul he appeased God for Israel.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Sir.45.29
   ⟨"Therefore he made to him a covenant of peace, to be the prince of the sanctuary, and of his people, that the dignity of priesthood should be to him and to his seed for ever.", [], []⟩, -- Sir.45.30
   ⟨"And a covenant to David the king, the son of Jesse of the tribe of Juda, an inheritance to him and to his seed, that he might give wisdom into our heart to judge his people in justice, that their good things might not be abolished, and he made their glory in their nation everlasting.", [.«david», .«david-douay», .«jesse», .«jesse-douay», .«juda», .«tribe-judah»], []⟩ -- Sir.45.31
 ]
 
 def chapter46 : Chapter := #[
   ⟨"Valiant in war was Jesus the son of Nave, who was successor of Moses among the prophets, who was great according to his name,", [.«jesus-douay», .«joshua», .«moses», .«moses-douay», .«nave», .«nun»], []⟩, -- Sir.46.1
-  ⟨"Very great for the saving the elect of God, to overthrow the enemies that rose up against them, that he might get the inheritance for Israel.", [.«god», .«israel-douay», .«lord»], []⟩, -- Sir.46.2
+  ⟨"Very great for the saving the elect of God, to overthrow the enemies that rose up against them, that he might get the inheritance for Israel.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Sir.46.2
   ⟨"How great glory did he gain when he lifted up his hands, and stretched out swords against the cities?", [], []⟩, -- Sir.46.3
   ⟨"Who before him hath so resisted? for the Lord himself brought the enemies.", [.«lord», .«lord-douay»], []⟩, -- Sir.46.4
   ⟨"Was not the sun stopped in his anger, and one day made as two?", [], []⟩, -- Sir.46.5
-  ⟨"He called upon the most high Sovereign when the enemies assaulted him on every side, and the great and holy God heard him by hailstones of exceeding great force.", [.«god», .«lord»], []⟩, -- Sir.46.6
+  ⟨"He called upon the most high Sovereign when the enemies assaulted him on every side, and the great and holy God heard him by hailstones of exceeding great force.", [.«god», .«lord»], [.«Waters of Sirach»]⟩, -- Sir.46.6
   ⟨"He made a violent assault against the nation of his enemies, and in the descent he destroyed the adversaries.", [], []⟩, -- Sir.46.7
   ⟨"That the nations might know his power, that it is not easy to fight against God. And he followed the mighty one:", [.«god», .«lord»], []⟩, -- Sir.46.8
   ⟨"And in the days of Moses he did a work of mercy, he and Caleb the son of Jephone, in standing against the enemy, and withholding the people from sins, and appeasing the wicked murmuring.", [.«caleb», .«caleb-douay», .«jephone», .«jephunneh», .«moses», .«moses-douay»], []⟩, -- Sir.46.9
   ⟨"And they two being appointed, were delivered out of the danger from among the number of six hundred thousand men on foot, to bring them into their inheritance, into the land that floweth with milk and honey.", [], []⟩, -- Sir.46.10
   ⟨"And the Lord gave strength also to Caleb, and his strength continued even to his old age, so that he went up to the high places of the land, and his seed obtained it for an inheritance:", [.«caleb», .«caleb-douay», .«lord», .«lord-douay»], []⟩, -- Sir.46.11
-  ⟨"That all the children of Israel might see, that it is good to obey the holy God.", [.«god», .«israel-douay», .«lord»], []⟩, -- Sir.46.12
+  ⟨"That all the children of Israel might see, that it is good to obey the holy God.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Sir.46.12
   ⟨"Then all the judges, every one by name, whose heart was not corrupted: who turned not away from the Lord,", [.«lord», .«lord-douay»], []⟩, -- Sir.46.13
   ⟨"That their memory might be blessed, and their bones spring up out of their place,", [], []⟩, -- Sir.46.14
   ⟨"And their name continue for ever, the glory of the holy men remaining unto their children.", [], []⟩, -- Sir.46.15
   ⟨"Samuel the prophet of the Lord, the beloved of the Lord his God, established a new government, and anointed princes over his people.", [.«god», .«lord», .«lord-douay», .«samuel», .«samuel-douay»], []⟩, -- Sir.46.16
-  ⟨"By the law of the Lord he judged the congregation, and the God of Jacob beheld, and by his fidelity he was proved a prophet.", [.«god», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Sir.46.17
+  ⟨"By the law of the Lord he judged the congregation, and the God of Jacob beheld, and by his fidelity he was proved a prophet.", [.«god», .«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Sir.46.17
   ⟨"And he was known to be faithful in his words, because he saw the God of light:", [.«god», .«lord»], []⟩, -- Sir.46.18
   ⟨"And called upon the name of the Lord Almighty, in fighting against the enemies who beset him on every side, when he offered a lamb without blemish.", [.«almighty», .«lord», .«lord-douay»], []⟩, -- Sir.46.19
   ⟨"And the Lord thundered from heaven, and with a great noise made his voice to be heard.", [.«lord», .«lord-douay»], []⟩, -- Sir.46.20
-  ⟨"And he crushed the princes of the Tyrians, and all the lords of the Philistines:", [.«philistines», .«tyrians»], []⟩, -- Sir.46.21
-  ⟨"And before the time of the end of his life in the world, he protested before the Lord, and his anointed: money, or any thing else, even to a shoe, he had not taken of any man, and no mall did accuse him.", [.«lord», .«lord-douay»], []⟩, -- Sir.46.22
+  ⟨"And he crushed the princes of the Tyrians, and all the lords of the Philistines:", [.«philistia», .«philistines», .«tyre», .«tyrians»], []⟩, -- Sir.46.21
+  ⟨"And before the time of the end of his life in the world, he protested before the Lord, and his anointed: money, or any thing else, even to a shoe, he had not taken of any man, and no man did accuse him.", [.«lord», .«lord-douay»], []⟩, -- Sir.46.22
   ⟨"And after this he slept, and he made known to the king, and shewed him the end of his life, and he lifted up his voice from the earth in prophecy to blot out the wickedness of the nation.", [], []⟩ -- Sir.46.23
 ]
 
 def chapter47 : Chapter := #[
   ⟨"Then Nathan the prophet arose in the days of David.", [.«david», .«david-douay», .«nathan», .«nathan-douay»], []⟩, -- Sir.47.1
-  ⟨"And as the fat taken away from the flesh, so was David chosen from among the children of Israel.", [.«david», .«david-douay», .«israel-douay»], []⟩, -- Sir.47.2
+  ⟨"And as the fat taken away from the flesh, so was David chosen from among the children of Israel.", [.«david», .«david-douay», .«israel», .«israel-douay»], []⟩, -- Sir.47.2
   ⟨"He played with lions as with lambs: and with bears he did in like manner as with the lambs of the flock, in his youth.", [], []⟩, -- Sir.47.3
   ⟨"Did not he kill the giant, and take away reproach from his people?", [], []⟩, -- Sir.47.4
   ⟨"In lifting up his hand, with the stone in the sling he beat down the boasting of Goliath:", [.«goliath», .«goliath-douay»], []⟩, -- Sir.47.5
   ⟨"For he called upon the Lord the Almighty, and he gave strength in his right hand, to take away the mighty warrior, and to set up the horn of his nation.", [.«almighty», .«lord», .«lord-douay»], []⟩, -- Sir.47.6
   ⟨"So in ten thousand did he glorify him, and praised him in the blessings of the Lord, in offering to him a crown of glory:", [.«lord», .«lord-douay»], []⟩, -- Sir.47.7
-  ⟨"For he destroyed the enemies on every side, and extirpated the Philistines the adversaries unto this day: he broke their horn for ever.", [.«philistines»], []⟩, -- Sir.47.8
+  ⟨"For he destroyed the enemies on every side, and extirpated the Philistines the adversaries unto this day: he broke their horn for ever.", [.«philistia», .«philistines»], []⟩, -- Sir.47.8
   ⟨"In all his works he gave thanks to the holy one, and to the most High, with words of glory.", [], []⟩, -- Sir.47.9
   ⟨"With his whole heart he praised the Lord, and loved God that made him: and he gave him power against his enemies:", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.47.10
   ⟨"And he set singers before the altar, and by their voices he made sweet melody.", [], []⟩, -- Sir.47.11
   ⟨"And to the festivals he added beauty, and set in order the solemn times even to the end of his life, that they should praise the holy name of the Lord, and magnify the holiness of God in the morning.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.47.12
-  ⟨"The Lord took away his sins, and exalted his horn for ever: and he gave him a covenant of the kingdom, and a throne of glory in Israel.", [.«israel-douay», .«lord», .«lord-douay»], []⟩, -- Sir.47.13
+  ⟨"The Lord took away his sins, and exalted his horn for ever: and he gave him a covenant of the kingdom, and a throne of glory in Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Sir.47.13
   ⟨"After him arose up a wise son, and for his sake he cast down all the power of the enemies.", [], []⟩, -- Sir.47.14
   ⟨"Solomon reigned in days of peace, and God brought all his enemies under him, that he might build a house in his name, and prepare a sanctuary for ever: O how wise wast thou in thy youth!", [.«god», .«lord», .«solomon», .«solomon-douay»], []⟩, -- Sir.47.15
   ⟨"And thou wast filled as a river with wisdom, and thy soul covered the earth.", [.«solomon»], [.«Rivers & crossings», .«Waters of Sirach»]⟩, -- Sir.47.16
   ⟨"And thou didst multiply riddles in parables: thy name went abroad to the islands far off, and thou wast beloved in thy peace.", [.«solomon»], [.«Seas & shores», .«Waters of Sirach»]⟩, -- Sir.47.17
   ⟨"The countries wondered at thee for thy canticles, and proverbs, and parables, and interpretations,", [.«solomon»], []⟩, -- Sir.47.18
-  ⟨"And at the name of the Lord God, whose surname is, God of Israel.", [.«god», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Sir.47.19
+  ⟨"And at the name of the Lord God, whose surname is, God of Israel.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Sir.47.19
   ⟨"Thou didst gather gold as copper, and didst multiply silver as lead,", [], []⟩, -- Sir.47.20
   ⟨"And thou didst bow thyself to women: and by thy body thou wast brought under subjection.", [], []⟩, -- Sir.47.21
   ⟨"Thou hast stained thy glory, and defiled thy seed so as to bring wrath upon thy children, and to have thy folly kindled,", [], []⟩, -- Sir.47.22
-  ⟨"That thou shouldst make the kingdom to be divided, and out of Ephraim a rebellious kingdom to rule.", [.«ephraim-douay»], []⟩, -- Sir.47.23
-  ⟨"But God will not leave off his mercy, and he will not destroy, nor abolish his own works, neither will he out up by the roots the offspring of his elect: and he will not utterly take away the seed of him that loveth the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.47.24
-  ⟨"Wherefore he gave a remnant to Jacob, and to David of the same stock.", [.«david», .«david-douay», .«jacob-douay»], []⟩, -- Sir.47.25
+  ⟨"That thou shouldst make the kingdom to be divided, and out of Ephraim a rebellious kingdom to rule.", [.«ephraim-douay», .«tribe-ephraim»], []⟩, -- Sir.47.23
+  ⟨"But God will not leave off his mercy, and he will not destroy, nor abolish his own works, neither will he cut up by the roots the offspring of his elect: and he will not utterly take away the seed of him that loveth the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.47.24
+  ⟨"Wherefore he gave a remnant to Jacob, and to David of the same stock.", [.«david», .«david-douay», .«israel», .«jacob-douay»], []⟩, -- Sir.47.25
   ⟨"And Solomon had an end with his fathers.", [.«solomon», .«solomon-douay»], []⟩, -- Sir.47.26
   ⟨"And he left behind him of his seed, the folly of the nation,", [], []⟩, -- Sir.47.27
   ⟨"Even Roboam that had little wisdom, who turned away the people through his counsel:", [.«rehoboam», .«roboam»], []⟩, -- Sir.47.28
-  ⟨"And Jeroboam the son of Nabat, who caused Israel to sin, and shewed Ephraim the way of sin, and their sins were multiplied exceedingly.", [.«ephraim-douay», .«israel-douay», .«jeroboam», .«jeroboam-douay», .«nabat», .«nebat»], []⟩, -- Sir.47.29
+  ⟨"And Jeroboam the son of Nabat, who caused Israel to sin, and shewed Ephraim the way of sin, and their sins were multiplied exceedingly.", [.«ephraim-douay», .«israel», .«israel-douay», .«jeroboam», .«jeroboam-douay», .«nabat», .«nebat», .«tribe-ephraim»], []⟩, -- Sir.47.29
   ⟨"They removed them far away from their land.", [], []⟩, -- Sir.47.30
   ⟨"And they sought out all iniquities, till vengeance came upon them, and put an end to all their sins.", [], []⟩ -- Sir.47.31
 ]
@@ -1629,27 +1629,27 @@ def chapter48 : Chapter := #[
   ⟨"Thus was Elias magnified in his wondrous works. And who can glory like to thee?", [.«elias», .«elijah»], []⟩, -- Sir.48.4
   ⟨"Who raisedst up a dead man from below, from the lot of death, by the word of the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.48.5
   ⟨"Who broughtest down kings to destruction, and brokest easily their power in pieces, and the glorious from their bed.", [], []⟩, -- Sir.48.6
-  ⟨"Who heardest judgment in Sina, and in Horeb the judgments of vengeance.", [.«horeb», .«sina»], []⟩, -- Sir.48.7
+  ⟨"Who heardest judgment in Sina, and in Horeb the judgments of vengeance.", [.«horeb», .«sina», .«sinai»], []⟩, -- Sir.48.7
   ⟨"Who anointedst kings to penance, and madest prophets successors after thee.", [], []⟩, -- Sir.48.8
   ⟨"Who wast taken up in a whirlwind of fire, in a chariot of fiery horses.", [.«elijah»], [.«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.48.9
-  ⟨"Who art registered in the judgments of times to appease the wrath of the Lord, to reconcile the heart of the father to the son, and to restore the tribes of Jacob.", [.«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Sir.48.10
+  ⟨"Who art registered in the judgments of times to appease the wrath of the Lord, to reconcile the heart of the father to the son, and to restore the tribes of Jacob.", [.«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Sir.48.10
   ⟨"Blessed are they that saw thee, and were honoured with thy friendship.", [], []⟩, -- Sir.48.11
   ⟨"For we live only in our life, but after death our name shall not be such.", [], []⟩, -- Sir.48.12
   ⟨"Elias was indeed covered with the whirlwind, and his spirit was filled up in Eliseus: in his days he feared not the prince, and no man was more powerful than he.", [.«elias», .«elijah», .«eliseus», .«elisha»], [.«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.48.13
   ⟨"No word could overcome him, and after death his body prophesied.", [.«no»], []⟩, -- Sir.48.14
-  ⟨"In his life he did great wonders, and is death he wrought miracles.", [], []⟩, -- Sir.48.15
+  ⟨"In his life he did great wonders, and in death he wrought miracles.", [], []⟩, -- Sir.48.15
   ⟨"For all this the people repented not, neither did they depart from their sins till they were cast out of their land, and were scattered through all the earth.", [], []⟩, -- Sir.48.16
   ⟨"And there was left but a small people, and a prince in the house of David.", [.«david», .«david-douay»], []⟩, -- Sir.48.17
   ⟨"Some of these did that which pleased God: but others committed many sins.", [.«god», .«lord»], []⟩, -- Sir.48.18
   ⟨"Ezechias fortified his city, and brought in water into the midst thereof, and he digged a rock with iron, and made a well for water.", [.«ezechias», .«hezekiah»], [.«Wells & water», .«Waters of Sirach»]⟩, -- Sir.48.19
-  ⟨"In his days Sennacherib came up, and sent Rabsaces, and lifted up his hand against them, and he stretched out his hand against Sion, and became proud through his power.", [.«rabsaces», .«sennacherib», .«sennacherib-douay», .«sion»], []⟩, -- Sir.48.20
+  ⟨"In his days Sennacherib came up, and sent Rabsaces, and lifted up his hand against them, and he stretched out his hand against Sion, and became proud through his power.", [.«jerusalem», .«rabsaces», .«rabshakeh», .«sennacherib», .«sennacherib-douay», .«sion»], []⟩, -- Sir.48.20
   ⟨"Then their hearts and hands trembled, and they were in pain as women in travail.", [], []⟩, -- Sir.48.21
   ⟨"And they called upon the Lord who is merciful, and spreading their hands, they lifted them up to heaven: and the holy Lord God quickly heard their voice.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.48.22
   ⟨"He was not mindful of their sins, neither did he deliver them up to their enemies, but he purified them by the hand of Isaias, the holy prophet.", [.«isaiah», .«isaias»], []⟩, -- Sir.48.23
-  ⟨"He overthrew the army of the Assyrians, and the angel of the Lord destroyed them.", [.«assyrians», .«lord», .«lord-douay»], []⟩, -- Sir.48.24
+  ⟨"He overthrew the army of the Assyrians, and the angel of the Lord destroyed them.", [.«assyria», .«assyrians», .«lord», .«lord-douay»], []⟩, -- Sir.48.24
   ⟨"For Ezechias did that which pleased God, and walked valiantly in the way of David his father, which Isaias, the great prophet, and faithful in the sight of God, had commanded him.", [.«david», .«david-douay», .«ezechias», .«god», .«hezekiah», .«isaiah», .«isaias», .«lord»], []⟩, -- Sir.48.25
   ⟨"In his days the sun went backward, and he lengthened the king’s life.", [], []⟩, -- Sir.48.26
-  ⟨"With a great spirit he saw the things that are to come to pass at last, and comforted the mourners in Sion.", [.«sion»], []⟩, -- Sir.48.27
+  ⟨"With a great spirit he saw the things that are to come to pass at last, and comforted the mourners in Sion.", [.«jerusalem», .«sion»], []⟩, -- Sir.48.27
   ⟨"He shewed what should come to pass for ever, and secret things before they came.", [], []⟩ -- Sir.48.28
 ]
 
@@ -1659,13 +1659,13 @@ def chapter49 : Chapter := #[
   ⟨"He was directed by God unto the repentance of the nation, and he took away the abominations of wickedness.", [.«god», .«lord»], []⟩, -- Sir.49.3
   ⟨"And he directed his heart towards the Lord, and in the days of sinners he strengthened godliness.", [.«lord», .«lord-douay»], []⟩, -- Sir.49.4
   ⟨"Except David, and Ezechias, and Josias, all committed sin.", [.«david», .«david-douay», .«ezechias», .«hezekiah», .«josiah», .«josias»], []⟩, -- Sir.49.5
-  ⟨"For the kings of Juda forsook the law of the most High, and despised the fear of God.", [.«god», .«juda», .«lord»], []⟩, -- Sir.49.6
+  ⟨"For the kings of Juda forsook the law of the most High, and despised the fear of God.", [.«god», .«juda», .«lord», .«tribe-judah»], []⟩, -- Sir.49.6
   ⟨"So they gave their kingdom to others, and their glory to a strange nation.", [], []⟩, -- Sir.49.7
   ⟨"They burnt the chosen city of holiness, and made the streets thereof desolate according to the prediction of Jeremias.", [.«jeremiah», .«jeremias»], []⟩, -- Sir.49.8
   ⟨"For they treated him evil, who was consecrated a prophet from his mother’s womb, to overthrow, and pluck up, and destroy, and to build again, and renew.", [], []⟩, -- Sir.49.9
   ⟨"It was Ezechiel that saw the glorious vision, which was shewn him upon the chariot of cherubims.", [.«ezechiel», .«ezekiel»], []⟩, -- Sir.49.10
-  ⟨"For he made mention of the enemies under the figure of rain, and of doing good to them that shewed right ways.", [], []⟩, -- Sir.49.11
-  ⟨"And may the bones of the twelve prophets spring up out of their place: for they strengthened Jacob, and redeemed themselves by strong faith.", [.«jacob-douay»], []⟩, -- Sir.49.12
+  ⟨"For he made mention of the enemies under the figure of rain, and of doing good to them that shewed right ways.", [], [.«Waters of Sirach»]⟩, -- Sir.49.11
+  ⟨"And may the bones of the twelve prophets spring up out of their place: for they strengthened Jacob, and redeemed themselves by strong faith.", [.«israel», .«jacob-douay»], []⟩, -- Sir.49.12
   ⟨"How shall we magnify Zorobabel? for he was as a signet on the right hand;", [.«zerubbabel», .«zorobabel»], []⟩, -- Sir.49.13
   ⟨"In like manner Jesus the son of Josedec? who in their days built the house, and set up a holy temple to the Lord, prepared for everlasting glory.", [.«jehozadak», .«jesus-douay», .«josedec», .«joshua-h3091j», .«lord», .«lord-douay»], []⟩, -- Sir.49.14
   ⟨"And let Nehemias be a long time remembered, who raised up for us our walls that were cast down, and set up the gates and the bars, who rebuilt our houses.", [.«nehemiah», .«nehemias»], []⟩, -- Sir.49.15
@@ -1684,26 +1684,26 @@ def chapter50 : Chapter := #[
   ⟨"He shone in his days as the morning star in the midst of a cloud, and as the moon at the full.", [], []⟩, -- Sir.50.6
   ⟨"And as the sun when it shineth, so did he shine in the temple of God.", [.«god», .«lord»], []⟩, -- Sir.50.7
   ⟨"And as the rainbow giving light in the bright clouds, and as the flower of roses in the days of the spring, and as the lilies that are on the brink of the water, and as the sweet smelling frankincense in the time of summer.", [.«simon-son-of-onias»], [.«Wells & water», .«Waters of Sirach»]⟩, -- Sir.50.8
-  ⟨"As a bright Are, and frankincense burning in the fire.", [], []⟩, -- Sir.50.9
+  ⟨"As a bright fire, and frankincense burning in the fire.", [], []⟩, -- Sir.50.9
   ⟨"As a massy vessel of gold, adorned with every precious stone.", [], []⟩, -- Sir.50.10
   ⟨"As an olive tree budding forth, and a cypress tree rearing itself on high, when he put on the robe of glory, and was clothed with the perfection of power.", [], []⟩, -- Sir.50.11
   ⟨"When he went up to the holy altar, he honoured the vesture of holiness.", [], []⟩, -- Sir.50.12
   ⟨"And when he took the portions out of the hands of the priests, he himself stood by the altar. And about him was the ring of his brethren: and as the cedar planted in mount Libanus,", [.«lebanon», .«libanus»], []⟩, -- Sir.50.13
   ⟨"And as branches of palm trees, they stood round about him, and all the sons of Aaron in their glory.", [.«aaron», .«aaron-douay»], []⟩, -- Sir.50.14
-  ⟨"And the oblation of the Lord was in their hands, before all the congregation of Israel: and finishing his service, on the altar, to honour the offering of the most high Ring,", [.«israel-douay», .«lord», .«lord-douay»], []⟩, -- Sir.50.15
+  ⟨"And the oblation of the Lord was in their hands, before all the congregation of Israel: and finishing his service, on the altar, to honour the offering of the most high King,", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Sir.50.15
   ⟨"He stretched forth his hand to make a libation, and offered of the blood of the grape.", [], []⟩, -- Sir.50.16
   ⟨"He poured out at the foot of the altar a divine odour to the most high Prince.", [], []⟩, -- Sir.50.17
   ⟨"Then the sons of Aaron shouted, they sounded with beaten trumpets, and made a great noise to be heard for a remembrance before God.", [.«aaron», .«aaron-douay», .«god», .«lord»], []⟩, -- Sir.50.18
   ⟨"Then all the people together made haste, and fell down to the earth upon their faces, to adore the Lord their God, and to pray to the Almighty God the most High.", [.«almighty», .«god», .«lord», .«lord-douay»], []⟩, -- Sir.50.19
-  ⟨"And the singers lifted up their voices. and in the great house the sound of sweet melody was increased.", [], []⟩, -- Sir.50.20
+  ⟨"And the singers lifted up their voices, and in the great house the sound of sweet melody was increased.", [], []⟩, -- Sir.50.20
   ⟨"And the people in prayer besought the Lord the most High, until the worship of the Lord was perfected, and they had finished their office.", [.«lord», .«lord-douay»], []⟩, -- Sir.50.21
-  ⟨"Then coming down, he lifted up his hands over all the congregation of the children of Israel, to give glory to God with his lips, and to glory in his name:", [.«god», .«israel-douay», .«lord»], []⟩, -- Sir.50.22
+  ⟨"Then coming down, he lifted up his hands over all the congregation of the children of Israel, to give glory to God with his lips, and to glory in his name:", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Sir.50.22
   ⟨"And he repeated his prayer, willing to shew the power of God.", [.«god», .«lord»], []⟩, -- Sir.50.23
   ⟨"And now pray ye to the God of all, who hath done great things in all the earth, who hath increased our days from our mother’s womb, and hath done with us according to his mercy.", [.«god», .«lord»], []⟩, -- Sir.50.24
-  ⟨"May he grant us joyfulness of heart, and that there be peace in our days in Israel for ever:", [.«israel-douay»], []⟩, -- Sir.50.25
-  ⟨"That Israel may believe that the mercy of God is with us, to deliver us in his days.", [.«god», .«israel-douay», .«lord»], []⟩, -- Sir.50.26
+  ⟨"May he grant us joyfulness of heart, and that there be peace in our days in Israel for ever:", [.«israel», .«israel-douay»], []⟩, -- Sir.50.25
+  ⟨"That Israel may believe that the mercy of God is with us, to deliver us in his days.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Sir.50.26
   ⟨"There are two nations which my soul abhorreth: and the third is no nation, which I hate:", [], []⟩, -- Sir.50.27
-  ⟨"They that sit on mount Seir, and the Philistines, and the foolish people that dwell in Sichem.", [.«philistines», .«seir-douay», .«sichem»], []⟩, -- Sir.50.28
+  ⟨"They that sit on mount Seir, and the Philistines, and the foolish people that dwell in Sichem.", [.«philistia», .«philistines», .«seir-douay», .«seir-mount», .«shechem», .«sichem»], []⟩, -- Sir.50.28
   ⟨"Jesus the son of Sirach, of Jerusalem, hath written in this book the doctrine of wisdom and instruction, who renewed wisdom from his heart.", [.«jerusalem», .«jerusalem-douay», .«jesus-ben-sirach», .«jesus-douay», .«sirach»], []⟩, -- Sir.50.29
   ⟨"Blessed is he that is conversant in these good things: and he that layeth them up in his heart, shall be wise always.", [], []⟩, -- Sir.50.30
   ⟨"For if he do them, he shall be strong to do all things: because the light of God guideth his steps.", [.«god», .«lord»], []⟩ -- Sir.50.31
@@ -1741,7 +1741,7 @@ def chapter51 : Chapter := #[
   ⟨"My entrails were troubled in seeking her: therefore shall I possess a good possession.", [], []⟩, -- Sir.51.29
   ⟨"The Lord hath given me a tongue for my reward: and with it I will praise him.", [.«lord», .«lord-douay»], []⟩, -- Sir.51.30
   ⟨"Draw near to me, ye unlearned, and gather yourselves together into the house of discipline.", [], []⟩, -- Sir.51.31
-  ⟨"Why are ye slow? and what do you say of these things? your souls are exceeding thirsty.", [], []⟩, -- Sir.51.32
+  ⟨"Why are ye slow? and what do you say of these things? your souls are exceeding thirsty.", [], [.«Waters of Sirach»]⟩, -- Sir.51.32
   ⟨"I have opened my mouth, and have spoken: buy her for yourselves without silver,", [], []⟩, -- Sir.51.33
   ⟨"And submit your neck to the yoke, and let your soul receive discipline: for she is near at hand to be found.", [], []⟩, -- Sir.51.34
   ⟨"Behold with your eyes how I have laboured a little, and have found much rest to myself.", [], []⟩, -- Sir.51.35

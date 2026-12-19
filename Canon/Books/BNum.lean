@@ -517,7 +517,7 @@ def chapter13 : Chapter := #[
   ⟨"Send men to view the land of Chanaan, which I will give to the children of Israel, one of every tribe, of the rulers.", [.«canaan», .«chanaan», .«israel», .«israel-douay»], []⟩, -- Num.13.3
   ⟨"Moses did what the Lord had commanded, sending from the desert of Pharan, principal men, whose names are these:", [.«israel», .«lord», .«lord-douay», .«moses», .«moses-douay», .«paran», .«pharan»], []⟩, -- Num.13.4
   ⟨"Of the tribe of Ruben, Sammua the son of Zechur.", [.«reuben», .«ruben», .«sammua», .«shammua-h8051g», .«tribe-reuben», .«zaccur-h2139g», .«zechur»], []⟩, -- Num.13.5
-  ⟨"Of the tribe of Simeon, Saphat the son of Hurl.", [.«hori-h2753g», .«saphat», .«shaphat-h8202g», .«simeon», .«simeon-douay», .«tribe-simeon»], []⟩, -- Num.13.6
+  ⟨"Of the tribe of Simeon, Saphat the son of Hurl.", [.«hori-h2753g», .«hurl», .«saphat», .«shaphat-h8202g», .«simeon», .«simeon-douay», .«tribe-simeon»], []⟩, -- Num.13.6
   ⟨"Of the tribe of Juda, Caleb the son of Jephone.", [.«caleb», .«caleb-douay», .«jephone», .«jephunneh», .«juda», .«judah», .«tribe-judah»], []⟩, -- Num.13.7
   ⟨"Of the tribe of Issachar, Igal the son of Joseph.", [.«igal-h3008g», .«issachar», .«joseph-douay», .«joseph-h3130h», .«tribe-issachar»], []⟩, -- Num.13.8
   ⟨"Of the tribe of Ephraim, Osee the son of Nun.", [.«ephraim», .«ephraim-douay», .«joshua», .«nun», .«tribe-ephraim»], []⟩, -- Num.13.9

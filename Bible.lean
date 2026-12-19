@@ -383,3 +383,11 @@ import Bible.JobPetition
 import Bible.JobReplies
 import Bible.JobDefence
 import Bible.JobWhirlwind
+import Bible.SirachCounsel
+import Bible.SirachHousehold
+import Bible.SirachChoices
+import Bible.SirachSpeech
+import Bible.SirachNeighbours
+import Bible.SirachWork
+import Bible.SirachCreation
+import Bible.SirachAncestors
