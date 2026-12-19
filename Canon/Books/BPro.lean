@@ -25,7 +25,7 @@ def chapter1 : Chapter := #[
   ⟨"For their feet run to evil, and make haste to shed blood.", [], []⟩, -- Pro.1.16
   ⟨"But a net is spread in vain before the eyes of them that have wings.", [], []⟩, -- Pro.1.17
   ⟨"And they themselves lie in wait for their own blood, and practise deceits against their own souls.", [], []⟩, -- Pro.1.18
-  ⟨"So the wage of every covetous man destroy the souls of the possessors.", [], []⟩, -- Pro.1.19
+  ⟨"So the ways of every covetous man destroy the souls of the possessors.", [], []⟩, -- Pro.1.19
   ⟨"Wisdom preacheth abroad, she uttereth her voice in the streets:", [], []⟩, -- Pro.1.20
   ⟨"At the head of multitudes she crieth out, in the entrance of the gates of the city she uttereth her words, saying:", [], []⟩, -- Pro.1.21
   ⟨"O children, how long will you love childishness, and fools covet those things which are hurtful to themselves, and the unwise hate knowledge?", [], []⟩, -- Pro.1.22
@@ -58,7 +58,7 @@ def chapter2 : Chapter := #[
   ⟨"Who leave the right way, and walk by dark ways:", [], []⟩, -- Pro.2.13
   ⟨"Who are glad when they have done evil, and rejoice in most wicked things:", [], []⟩, -- Pro.2.14
   ⟨"Whose ways are perverse, and their steps infamous.", [], []⟩, -- Pro.2.15
-  ⟨"That thou mayst be delivered from the strange women, and from the stranger, who softeneth her words:", [], []⟩, -- Pro.2.16
+  ⟨"That thou mayst be delivered from the strange woman, and from the stranger, who softeneth her words:", [], []⟩, -- Pro.2.16
   ⟨"And forsaketh the guide of her youth,", [], []⟩, -- Pro.2.17
   ⟨"And hath forgotten the covenant of her God: for her house inclineth unto death, and her paths to hell.", [.«god», .«lord»], []⟩, -- Pro.2.18
   ⟨"None that go in unto her shall return again, neither shall they take hold of the paths of life,", [], []⟩, -- Pro.2.19
@@ -71,10 +71,10 @@ def chapter3 : Chapter := #[
   ⟨"My son, forget not my law, and let thy heart keep my commandments.", [], []⟩, -- Pro.3.1
   ⟨"For they shall add to thee length of days, and years of life and peace.", [], []⟩, -- Pro.3.2
   ⟨"Let not mercy and truth leave thee, put them about thy neck, and write them in the tables of thy heart:", [], []⟩, -- Pro.3.3
-  ⟨"And thou shalt And grace and good understanding before God and men.", [.«god», .«lord»], []⟩, -- Pro.3.4
+  ⟨"And thou shalt find grace, and good understanding before God and men.", [.«god», .«lord»], []⟩, -- Pro.3.4
   ⟨"Have confidence in the Lord with all thy heart, and lean not upon thy own prudence.", [.«lord», .«lord-douay»], []⟩, -- Pro.3.5
   ⟨"In all thy ways think on him, and he will direct thy steps.", [], []⟩, -- Pro.3.6
-  ⟨"I Be not wise in thy own conceit: fear God, and depart from evil:", [.«god», .«lord»], []⟩, -- Pro.3.7
+  ⟨"Be not wise in thy own conceit: fear God, and depart from evil:", [.«god», .«lord»], []⟩, -- Pro.3.7
   ⟨"For it shall be health to thy navel, and moistening to thy bones.", [], []⟩, -- Pro.3.8
   ⟨"Honour the Lord with thy substance, and give him of the first of all thy fruits:", [.«lord», .«lord-douay»], []⟩, -- Pro.3.9
   ⟨"And thy barns shall be filled with abundance, and thy presses shall run over with wine.", [], []⟩, -- Pro.3.10
@@ -146,7 +146,7 @@ def chapter5 : Chapter := #[
   ⟨"Remove thy way far from her, and come not nigh the doors of her house.", [], []⟩, -- Pro.5.8
   ⟨"Give not thy honour to strangers, and thy years to the cruel.", [], []⟩, -- Pro.5.9
   ⟨"Lest strangers be filled with thy strength, and thy labours be in another man’s house,", [], []⟩, -- Pro.5.10
-  ⟨"And thou mourn it the last, when thou shalt have spent thy flesh and thy body, and say:", [], []⟩, -- Pro.5.11
+  ⟨"And thou mourn at the last, when thou shalt have spent thy flesh and thy body, and say:", [], []⟩, -- Pro.5.11
   ⟨"Why have I hated instruction, and my heart consented not to reproof,", [], []⟩, -- Pro.5.12
   ⟨"And have not heard the voice of them that taught me, and have not inclined my ear to masters?", [], []⟩, -- Pro.5.13
   ⟨"I have almost been in all evil, in the midst of the church and of the congregation.", [], []⟩, -- Pro.5.14
@@ -154,7 +154,7 @@ def chapter5 : Chapter := #[
   ⟨"Let thy fountains be conveyed abroad, and in the streets divide thy waters.", [], [.«Wells & water», .«Wells of wisdom»]⟩, -- Pro.5.16
   ⟨"Keep them to thyself alone, neither let strangers be partakers with thee.", [], [.«Wells of wisdom»]⟩, -- Pro.5.17
   ⟨"Let thy vein be blessed, and rejoice with the wife of thy youth:", [], [.«Wells of wisdom»]⟩, -- Pro.5.18
-  ⟨"Let her be thy dearest hind, and most agreeable fawn: let her breasts inebriate thee at all times; he thou delighted continually with her love.", [], []⟩, -- Pro.5.19
+  ⟨"Let her be thy dearest hind, and most agreeable fawn: let her breasts inebriate thee at all times; be thou delighted continually with her love.", [], []⟩, -- Pro.5.19
   ⟨"Why art thou seduced, my son, by a strange woman, and art cherished in the bosom of another?", [], []⟩, -- Pro.5.20
   ⟨"The Lord beholdeth the ways of man, and considereth all his steps.", [.«lord», .«lord-douay»], []⟩, -- Pro.5.21
   ⟨"His own iniquities catch the wicked, and he is fast bound with the ropes of his own sins.", [], []⟩, -- Pro.5.22
@@ -181,7 +181,7 @@ def chapter6 : Chapter := #[
   ⟨"Haughty eyes, a lying tongue, hands that shed innocent blood,", [], []⟩, -- Pro.6.17
   ⟨"A heart that deviseth wicked plots, feet that are swift to run into mischief,", [], []⟩, -- Pro.6.18
   ⟨"A deceitful witness that uttereth lies, and him that soweth discord among brethren.", [], []⟩, -- Pro.6.19
-  ⟨"My son, beep the commandments of thy father, and forsake not the law of thy mother.", [], []⟩, -- Pro.6.20
+  ⟨"My son, keep the commandments of thy father, and forsake not the law of thy mother.", [], []⟩, -- Pro.6.20
   ⟨"Bind them in thy heart continually, and put them about thy neck.", [], []⟩, -- Pro.6.21
   ⟨"When thou walkest, let them go with thee: when thou sleepest, let them keep thee; and when thou awakest, talk with them.", [], []⟩, -- Pro.6.22
   ⟨"Because the commandment is a lamp, and the law a light, and reproofs of instruction are the way of life:", [], []⟩, -- Pro.6.23
@@ -205,7 +205,7 @@ def chapter7 : Chapter := #[
   ⟨"Bind it upon thy fingers, write it upon the tables of thy heart.", [], []⟩, -- Pro.7.3
   ⟨"Say to wisdom: Thou art my sister: and call prudence thy friend,", [], []⟩, -- Pro.7.4
   ⟨"That she may keep thee from the woman that is not thine, and from the stranger who sweeteneth her words.", [], []⟩, -- Pro.7.5
-  ⟨"For I look out of the window of my house through the lattice,", [], []⟩, -- Pro.7.6
+  ⟨"For I looked out of the window of my house through the lattice,", [], []⟩, -- Pro.7.6
   ⟨"And I see little ones, I behold a foolish young man,", [], []⟩, -- Pro.7.7
   ⟨"Who passeth through the street by the corner, and goeth nigh the way of her house.", [], []⟩, -- Pro.7.8
   ⟨"In the dark, when it grows late, in the darkness and obscurity of the night,", [], []⟩, -- Pro.7.9
@@ -258,7 +258,7 @@ def chapter8 : Chapter := #[
   ⟨"He had not yet made the earth, nor the rivers, nor the poles of the world.", [], [.«Rivers & crossings», .«Wells of wisdom»]⟩, -- Pro.8.26
   ⟨"When he prepared the heavens, I was present: when with a certain law and compass he enclosed the depths:", [], []⟩, -- Pro.8.27
   ⟨"When he established the sky above, and poised the fountains of waters:", [], [.«Wells & water», .«Wells of wisdom»]⟩, -- Pro.8.28
-  ⟨"When he compassed the sea with its bounds, and set a law to the waters that they should not pass their limits: when be balanced the foundations of the earth;", [], [.«Seas & shores», .«Wells & water», .«Wells of wisdom»]⟩, -- Pro.8.29
+  ⟨"When he compassed the sea with its bounds, and set a law to the waters that they should not pass their limits: when he balanced the foundations of the earth;", [], [.«Seas & shores», .«Wells & water», .«Wells of wisdom»]⟩, -- Pro.8.29
   ⟨"I was with him forming all things: and was delighted every day, playing before him at all times;", [], []⟩, -- Pro.8.30
   ⟨"Playing in the world: and my delights were to be with the children of men.", [], []⟩, -- Pro.8.31
   ⟨"Now therefore, ye children, hear me: Blessed are they that keep my ways.", [], []⟩, -- Pro.8.32
@@ -294,7 +294,7 @@ def chapter10 : Chapter := #[
   ⟨"Treasures of wickedness shall profit nothing: but justice shall deliver from death.", [], []⟩, -- Pro.10.2
   ⟨"The Lord will not afflict the soul of the just with famine, and he will disappoint the deceitful practices of the wicked.", [.«lord», .«lord-douay»], []⟩, -- Pro.10.3
   ⟨"The slothful hand hath wrought poverty: but the hand of the industrious getteth riches. He that trusteth to lies feedeth the winds: and the same runneth after birds that fly away.", [], []⟩, -- Pro.10.4
-  ⟨"He that gathered in the harvest is a wise son: but he that snorteth in the summer, is the son of confusion.", [], []⟩, -- Pro.10.5
+  ⟨"He that gathereth in the harvest is a wise son: but he that snorteth in the summer, is the son of confusion.", [], []⟩, -- Pro.10.5
   ⟨"The blessing of the Lord is upon the head of the just: but iniquity covereth the mouth of the wicked.", [.«lord», .«lord-douay»], []⟩, -- Pro.10.6
   ⟨"The memory of the just is with praises: and the name of the wicked shall rot.", [], []⟩, -- Pro.10.7
   ⟨"The wise of heart receiveth precepts: a fool is beaten with lips.", [], []⟩, -- Pro.10.8
@@ -361,8 +361,8 @@ def chapter11 : Chapter := #[
 def chapter12 : Chapter := #[
   ⟨"He that loveth correction, loveth knowledge: but he that hateth reproof is foolish.", [], []⟩, -- Pro.12.1
   ⟨"He that is good, shall draw grace from the Lord: but he that trusteth in his own devices doth wickedly.", [.«lord», .«lord-douay»], []⟩, -- Pro.12.2
-  ⟨"Men shall not be strengthened by wickedness: and the root of the just shall not be moved.", [], []⟩, -- Pro.12.3
-  ⟨"A diligent woman is a crown to her husband: and she that doth things worthy of confusion, is a rottenness in his bones.", [], []⟩, -- Pro.12.4
+  ⟨"Man shall not be strengthened by wickedness: and the root of the just shall not be moved.", [], []⟩, -- Pro.12.3
+  ⟨"A diligent woman is a crown to her husband: and she that doth things worthy of confusion, is as rottenness in his bones.", [], []⟩, -- Pro.12.4
   ⟨"The thoughts of the just are judgments: and the counsels of the wicked are deceitful.", [], []⟩, -- Pro.12.5
   ⟨"The words of the wicked lie in wait for blood: the mouth of the just shall deliver them.", [], []⟩, -- Pro.12.6
   ⟨"Turn the wicked, and they shall not be: but the house of the just shall stand firm.", [], []⟩, -- Pro.12.7
@@ -371,7 +371,7 @@ def chapter12 : Chapter := #[
   ⟨"The just regardeth the lives of his beasts: but the bowels of the wicked are cruel.", [], []⟩, -- Pro.12.10
   ⟨"He that tilleth his land shall be satisfied with bread: but he that pursueth idleness is very foolish. He that is delighted in passing his time over wine, leaveth a reproach in his strong holds.", [], []⟩, -- Pro.12.11
   ⟨"The desire of the wicked is the fortification of evil men: but the root of the just shall prosper.", [], []⟩, -- Pro.12.12
-  ⟨"For the sins of the lips ruin draweth nigh to the evil mall: but the just shall escape out of distress.", [], []⟩, -- Pro.12.13
+  ⟨"For the sins of the lips ruin draweth nigh to the evil man: but the just shall escape out of distress.", [], []⟩, -- Pro.12.13
   ⟨"By the fruit of his own mouth shall a man be filled with good things, and according to the works of his hands it shall be repaid him.", [], []⟩, -- Pro.12.14
   ⟨"The way of a fool is right in his own eyes: but he that is wise hearkeneth unto counsels.", [], []⟩, -- Pro.12.15
   ⟨"A fool immediately sheweth his anger: but he that dissembleth injuries is wise.", [], []⟩, -- Pro.12.16
@@ -379,7 +379,7 @@ def chapter12 : Chapter := #[
   ⟨"There is that promiseth, and is pricked as it were with a sword of conscience: but the tongue of the wise is health.", [], []⟩, -- Pro.12.18
   ⟨"The lip of truth shall be steadfast for ever: but he that is a hasty witness, frameth a lying tongue.", [], []⟩, -- Pro.12.19
   ⟨"Deceit is in the heart of them that think evil things: but joy followeth them that take counsels of peace.", [], []⟩, -- Pro.12.20
-  ⟨"Whatsoever shall befall the just man. it shall not make him sad: but the wicked shall be filled with mischief.", [], []⟩, -- Pro.12.21
+  ⟨"Whatsoever shall befall the just man, shall not make him sad: but the wicked shall be filled with mischief.", [], []⟩, -- Pro.12.21
   ⟨"Lying lips are an abomination to the Lord: but they that deal faithfully please him.", [.«lord», .«lord-douay»], []⟩, -- Pro.12.22
   ⟨"A cautious man concealeth knowledge: and the heart of fools publisheth folly.", [], []⟩, -- Pro.12.23
   ⟨"The hand of the valiant shall bear rule: but that which is slothful, shall be under tribute.", [], []⟩, -- Pro.12.24
@@ -390,7 +390,7 @@ def chapter12 : Chapter := #[
 ]
 
 def chapter13 : Chapter := #[
-  ⟨"A wise son heareth the doctrine of his father: but he that is a scorner, beareth not when he is reproved.", [], []⟩, -- Pro.13.1
+  ⟨"A wise son heareth the doctrine of his father: but he that is a scorner, heareth not when he is reproved.", [], []⟩, -- Pro.13.1
   ⟨"Of the fruit of his own mouth shall a man be filled with good things: but the soul of transgressors is wicked.", [], []⟩, -- Pro.13.2
   ⟨"He that keepeth his mouth, keepeth his soul: but he that hath no guard on his speech shall meet with evils.", [], []⟩, -- Pro.13.3
   ⟨"The sluggard willeth and willeth not: but the soul of them that work, shall be made fat.", [], []⟩, -- Pro.13.4
@@ -405,27 +405,27 @@ def chapter13 : Chapter := #[
   ⟨"Whosoever speaketh ill of any thing, bindeth himself for the time to come: but he that feareth the commandment, shall dwell in peace. Deceitful souls go astray in sins: the just are merciful, and shew mercy.", [], []⟩, -- Pro.13.13
   ⟨"The law of the wise is a fountain of life, that he may decline from the ruin of death.", [], [.«Wells & water», .«Wells of wisdom»]⟩, -- Pro.13.14
   ⟨"Good instruction shall give grace: in the way of scorners is a deep pit.", [], []⟩, -- Pro.13.15
-  ⟨"The prudent mall doth all things with counsel: but he that is a fool, layeth open his folly.", [], []⟩, -- Pro.13.16
+  ⟨"The prudent man doth all things with counsel: but he that is a fool, layeth open his folly.", [], []⟩, -- Pro.13.16
   ⟨"The messenger of the wicked shall fall into mischief: but a faithful ambassador is health.", [], []⟩, -- Pro.13.17
   ⟨"Poverty and shame to him that refuseth instruction: but he that yieldeth to reproof, shall be glorified.", [], []⟩, -- Pro.13.18
   ⟨"The desire that is accomplished, delighteth the soul: fools hate them that flee from evil things.", [], []⟩, -- Pro.13.19
   ⟨"He that walketh with the wise, shall be wise: a friend of fools shall become like to them.", [], []⟩, -- Pro.13.20
   ⟨"Evil pursueth sinners: and to the just good shall be repaid.", [], []⟩, -- Pro.13.21
   ⟨"The good man leaveth heirs, sons, and grandsons: and the substance of the sinner is kept for the just.", [], []⟩, -- Pro.13.22
-  ⟨"Much food is in the tillage of fathers: but for others it is gathered with out judgment.", [], []⟩, -- Pro.13.23
+  ⟨"Much food is in the tillage of fathers: but for others it is gathered without judgment.", [], []⟩, -- Pro.13.23
   ⟨"He that spareth the rod hateth his son: but he that loveth him correcteth him betimes.", [], []⟩, -- Pro.13.24
   ⟨"The just eateth and filleth his soul: but the belly of the wicked is never to be filled.", [], []⟩ -- Pro.13.25
 ]
 
 def chapter14 : Chapter := #[
   ⟨"A wise woman buildeth her house: but the foolish will pull down with her hands that also which is built.", [], []⟩, -- Pro.14.1
-  ⟨"He that walketh in the right way, and feareth God, Cis despised by him that goeth by an infamous way.", [.«god», .«lord»], []⟩, -- Pro.14.2
+  ⟨"He that walketh in the right way, and feareth God, is despised by him that goeth by an infamous way.", [.«god», .«lord»], []⟩, -- Pro.14.2
   ⟨"In the mouth of a fool is the rod of pride: but the lips of the wise preserve them.", [], []⟩, -- Pro.14.3
   ⟨"Where there are no oxen, the crib is empty: but where there is much corn, there the strength of the ox is manifest.", [], []⟩, -- Pro.14.4
   ⟨"A faithful witness will not lie: but a deceitful witness uttereth a lie.", [], []⟩, -- Pro.14.5
   ⟨"A scorner seeketh wisdom, and findeth it not: the learning of the wise is easy.", [], []⟩, -- Pro.14.6
   ⟨"Go against a foolish man, and he knoweth not the lips of prudence.", [], []⟩, -- Pro.14.7
-  ⟨"The wisdom of a. discreet man is to understand his way: and the imprudence of fools erreth.", [], []⟩, -- Pro.14.8
+  ⟨"The wisdom of a discreet man is to understand his way: and the imprudence of fools erreth.", [], []⟩, -- Pro.14.8
   ⟨"A fool will laugh at sin, but among the just grace shall abide.", [], []⟩, -- Pro.14.9
   ⟨"The heart that knoweth the bitterness of his own soul, in his joy the stranger shall not intermeddle.", [], []⟩, -- Pro.14.10
   ⟨"The house of the wicked shall be destroyed: but the tabernacles of the just shall flourish.", [], []⟩, -- Pro.14.11
@@ -483,7 +483,7 @@ def chapter15 : Chapter := #[
   ⟨"The Lord will destroy the house of the proud: and will strengthen the borders of the widow.", [.«lord», .«lord-douay»], []⟩, -- Pro.15.25
   ⟨"Evil thoughts are an abomination to the Lord: and pure words most beautiful shall be confirmed by him.", [.«lord», .«lord-douay»], []⟩, -- Pro.15.26
   ⟨"He that is greedy of gain troubleth his own house: but he that hateth bribes shall live. By mercy and faith sins are purged away: and by the fear of the Lord every one declineth from evil.", [.«lord», .«lord-douay»], []⟩, -- Pro.15.27
-  ⟨"The mind of the just studieth obedience: the mouth of the wicked over floweth with evils.", [], []⟩, -- Pro.15.28
+  ⟨"The mind of the just studieth obedience: the mouth of the wicked overfloweth with evils.", [], []⟩, -- Pro.15.28
   ⟨"The Lord is far from the wicked: and he will hear the prayers of the just.", [.«lord», .«lord-douay»], []⟩, -- Pro.15.29
   ⟨"The light of the eyes rejoiceth the soul: a good name maketh the bones fat.", [], []⟩, -- Pro.15.30
   ⟨"The ear that heareth the reproofs of life, shall abide in the midst of the wise.", [], []⟩, -- Pro.15.31
@@ -521,7 +521,7 @@ def chapter16 : Chapter := #[
   ⟨"The wicked man diggeth evil, and in his lips is a burning fire.", [], []⟩, -- Pro.16.27
   ⟨"A perverse man stirreth up quarrels: and one full of words separateth princes.", [], []⟩, -- Pro.16.28
   ⟨"An unjust man allureth his friend: and leadeth him into a way that is not good.", [], []⟩, -- Pro.16.29
-  ⟨"He that with fixed eyes deviseth wicked things, biting his lips, bringeth: evil to pass.", [], []⟩, -- Pro.16.30
+  ⟨"He that with fixed eyes deviseth wicked things, biting his lips, bringeth evil to pass.", [], []⟩, -- Pro.16.30
   ⟨"Old age is a crown of dignity, when it is found in the ways of justice.", [], []⟩, -- Pro.16.31
   ⟨"The patient man is better than the valiant: and he that ruleth his spirit than he that taketh cities.", [], []⟩, -- Pro.16.32
   ⟨"Lots are cast into the lap, but they are disposed of by the Lord.", [.«lord», .«lord-douay»], []⟩ -- Pro.16.33
@@ -536,7 +536,7 @@ def chapter17 : Chapter := #[
   ⟨"Children’s children are the crown of old men: and the glory of children are their fathers.", [], []⟩, -- Pro.17.6
   ⟨"Eloquent words do not become a fool, nor lying lips a prince.", [], []⟩, -- Pro.17.7
   ⟨"The expectation of him that expecteth, is a most acceptable jewel: whithersoever he turneth himself, he understandeth wisely.", [], []⟩, -- Pro.17.8
-  ⟨"He that concealeth a transgression. seeketh friendships: he that repeateth it again, separateth friends.", [], []⟩, -- Pro.17.9
+  ⟨"He that concealeth a transgression, seeketh friendships: he that repeateth it again, separateth friends.", [], []⟩, -- Pro.17.9
   ⟨"A reproof availeth more with a wise man, than a hundred stripes with a fool.", [], []⟩, -- Pro.17.10
   ⟨"An evil man always seeketh quarrels: but a cruel angel shall be sent against him.", [], []⟩, -- Pro.17.11
   ⟨"It is better to meet a bear robbed of her whelps, than a fool trusting in his own folly.", [], []⟩, -- Pro.17.12
@@ -554,7 +554,7 @@ def chapter17 : Chapter := #[
   ⟨"Wisdom shineth in the face of the wise: the eyes of fools are in the ends of the earth.", [], []⟩, -- Pro.17.24
   ⟨"A foolish son is the anger of the father: and the sorrow of the mother that bore him.", [], []⟩, -- Pro.17.25
   ⟨"It is no good thing to do hurt to the just: nor to strike the prince, who judgeth right.", [], []⟩, -- Pro.17.26
-  ⟨"He that setteth bounds to his words. is knowing and wise: and the man of understanding is of a precious spirit.", [], []⟩, -- Pro.17.27
+  ⟨"He that setteth bounds to his words, is knowing and wise: and the man of understanding is of a precious spirit.", [], []⟩, -- Pro.17.27
   ⟨"Even a fool, if he will hold his peace shall be counted wise: and if he close his lips, a man of understanding.", [], []⟩ -- Pro.17.28
 ]
 
@@ -574,7 +574,7 @@ def chapter18 : Chapter := #[
   ⟨"He that answereth before he heareth sheweth himself to be a fool, and worthy of confusion.", [], []⟩, -- Pro.18.13
   ⟨"The spirit of a man upholdeth his infirmity: but a spirit that is easily angered, who can bear?", [], []⟩, -- Pro.18.14
   ⟨"A wise heart shall acquire knowledge: and the ear of the wise seeketh instruction.", [], []⟩, -- Pro.18.15
-  ⟨"A man’s gift enlargeth his may, and maketh him room before princes.", [], []⟩, -- Pro.18.16
+  ⟨"A man’s gift enlargeth his way, and maketh him room before princes.", [], []⟩, -- Pro.18.16
   ⟨"The just is first accuser of himself: his friend cometh, and shall search him.", [], []⟩, -- Pro.18.17
   ⟨"The lot suppresseth contentions, and determineth even between the mighty.", [], []⟩, -- Pro.18.18
   ⟨"A brother that is helped by his brother, is like a strong city: and judgments are like the bars of cities.", [], []⟩, -- Pro.18.19
@@ -588,7 +588,7 @@ def chapter18 : Chapter := #[
 def chapter19 : Chapter := #[
   ⟨"Better is the poor man, that walketh in his simplicity, than a rich man that is perverse in his lips, and unwise.", [], []⟩, -- Pro.19.1
   ⟨"Where there is no knowledge of the soul, there is no good: and he that is hasty with his feet shall stumble.", [], []⟩, -- Pro.19.2
-  ⟨"The folly of a man supplanteth his seeps: and he fretteth in his mind against God.", [.«god», .«lord»], []⟩, -- Pro.19.3
+  ⟨"The folly of a man supplanteth his steps: and he fretteth in his mind against God.", [.«god», .«lord»], []⟩, -- Pro.19.3
   ⟨"Riches make many friends: but from the poor man, even they whom he had, depart.", [], []⟩, -- Pro.19.4
   ⟨"A false witness shall not be unpunished: and he that speaketh lies shall not escape.", [], []⟩, -- Pro.19.5
   ⟨"Many honour the person of him that is mighty, and are friends of him that giveth gifts.", [], []⟩, -- Pro.19.6
@@ -610,7 +610,7 @@ def chapter19 : Chapter := #[
   ⟨"A needy man is merciful: and better is the poor than the lying man.", [], []⟩, -- Pro.19.22
   ⟨"The fear of the Lord is unto life: and he shall abide in fulness without being visited with evil.", [.«lord», .«lord-douay»], []⟩, -- Pro.19.23
   ⟨"The slothful hideth his hand under his armpit, and will not so much as bring it to his mouth.", [], []⟩, -- Pro.19.24
-  ⟨"The wicked man being; scourged, the fool shall be wiser: but if thou rebuke a wise man he will understand discipline.", [], []⟩, -- Pro.19.25
+  ⟨"The wicked man being scourged, the fool shall be wiser: but if thou rebuke a wise man he will understand discipline.", [], []⟩, -- Pro.19.25
   ⟨"He that afflicteth his father, and chaseth away his mother, is infamous and unhappy.", [], []⟩, -- Pro.19.26
   ⟨"Cease not, O my son, to hear instruction, and be not ignorant of the words of knowledge.", [], []⟩, -- Pro.19.27
   ⟨"An unjust witness scorneth judgment: and the mouth of the wicked devoureth iniquity.", [], []⟩, -- Pro.19.28
@@ -618,7 +618,7 @@ def chapter19 : Chapter := #[
 ]
 
 def chapter20 : Chapter := #[
-  ⟨"Wine is a luxurious thing, and drunkenness riotous: whosoever is delighted therewith shell not be wise.", [], []⟩, -- Pro.20.1
+  ⟨"Wine is a luxurious thing, and drunkenness riotous: whosoever is delighted therewith shall not be wise.", [], []⟩, -- Pro.20.1
   ⟨"As the roaring of a lion, so also is the dread of a king: he that provoketh him, sinneth against his own soul.", [], []⟩, -- Pro.20.2
   ⟨"It is an honour for a man to separate himself from quarrels: but all fools are meddling with reproaches.", [], []⟩, -- Pro.20.3
   ⟨"Because of the cold the sluggard would not plough: he shall beg therefore in the summer, and it shall not be given him.", [], []⟩, -- Pro.20.4
@@ -659,7 +659,7 @@ def chapter21 : Chapter := #[
   ⟨"He that gathereth treasures by a lying tongue, is vain and foolish, and shall stumble upon the snares of death.", [], []⟩, -- Pro.21.6
   ⟨"The robberies of the wicked shall be their downfall, because they would not do judgment.", [], []⟩, -- Pro.21.7
   ⟨"The perverse way of a man is strange: but as for him that is pure, his work is right.", [], []⟩, -- Pro.21.8
-  ⟨"It is better to sit in a corner of the housetop, than with a brawling women, and in a common house.", [], []⟩, -- Pro.21.9
+  ⟨"It is better to sit in a corner of the housetop, than with a brawling woman, and in a common house.", [], []⟩, -- Pro.21.9
   ⟨"The soul of the wicked desireth evil, he will not have pity on his neighbour.", [], []⟩, -- Pro.21.10
   ⟨"When a pestilent man is punished, the little one will be wiser: and if he follow the wise, he will receive knowledge.", [], []⟩, -- Pro.21.11
   ⟨"The just considereth seriously the house of the wicked, that he may withdraw the wicked from evil.", [], []⟩, -- Pro.21.12
@@ -724,7 +724,7 @@ def chapter23 : Chapter := #[
   ⟨"Lift not up thy eyes to riches which thou canst not have: because they shall make themselves wings like those of an eagle, and shall fly towards heaven.", [], []⟩, -- Pro.23.5
   ⟨"Eat not with an envious man, and desire not his meats:", [], []⟩, -- Pro.23.6
   ⟨"Because like a soothsayer, and diviner, he thinketh that which he knoweth not. Eat and drink, will he say to thee: and his mind is not with thee.", [], []⟩, -- Pro.23.7
-  ⟨"The meats which thou hadst eaten, thou shalt vomit up: and shalt loose thy beautiful words.", [], []⟩, -- Pro.23.8
+  ⟨"The meats which thou hadst eaten, thou shalt vomit up: and shalt lose thy beautiful words.", [], []⟩, -- Pro.23.8
   ⟨"Speak not in the ears of fools: because they will despise the instruction of thy speech.", [], []⟩, -- Pro.23.9
   ⟨"Touch not the bounds of little ones: and enter not into the field of the fatherless:", [], []⟩, -- Pro.23.10
   ⟨"For their near kinsman is strong: and he will judge their cause against thee.", [], []⟩, -- Pro.23.11
@@ -738,7 +738,7 @@ def chapter23 : Chapter := #[
   ⟨"Hear thou, my son, and be wise: and guide thy mind in the way.", [], []⟩, -- Pro.23.19
   ⟨"Be not in the feasts of great drinkers, nor in their revellings, who contribute flesh to eat:", [], []⟩, -- Pro.23.20
   ⟨"Because they that give themselves to drinking, and that club together shall be consumed; and drowsiness shall be clothed with rags.", [], []⟩, -- Pro.23.21
-  ⟨"Hearken to thy father, that beget thee: and despise not thy mother when she is old.", [], []⟩, -- Pro.23.22
+  ⟨"Hearken to thy father, that begot thee: and despise not thy mother when she is old.", [], []⟩, -- Pro.23.22
   ⟨"Buy truth, and do not sell wisdom, and instruction, and understanding.", [], []⟩, -- Pro.23.23
   ⟨"The father of the just rejoiceth greatly: he that hath begotten a wise son, shall have joy in him.", [], []⟩, -- Pro.23.24
   ⟨"Let thy father, and thy mother be joyful, and let her rejoice that bore thee.", [], []⟩, -- Pro.23.25
@@ -746,7 +746,7 @@ def chapter23 : Chapter := #[
   ⟨"For a harlot is a deep ditch: and a strange woman is a narrow pit.", [], []⟩, -- Pro.23.27
   ⟨"She lieth in wait in the way as a robber, and him whom she shall see unwary, she will kill.", [], []⟩, -- Pro.23.28
   ⟨"Who hath woe? whose father hath woe? who hath contentions? who falls into pits? who hath wounds without cause? who hath redness of eyes?", [], []⟩, -- Pro.23.29
-  ⟨"Surely they that pass their time in wine, and study to drink of their cups.", [], []⟩, -- Pro.23.30
+  ⟨"Surely they that pass their time in wine, and study to drink off their cups.", [], []⟩, -- Pro.23.30
   ⟨"Look not upon the wine when it is yellow, when the colour thereof shineth in the glass: it goeth in pleasantly,", [], []⟩, -- Pro.23.31
   ⟨"But in the end, it will bite like a snake, and will spread abroad poison like a basilisk.", [], []⟩, -- Pro.23.32
   ⟨"Thy eyes shall behold strange women, and thy heart shall utter perverse things.", [], []⟩, -- Pro.23.33
@@ -767,10 +767,10 @@ def chapter24 : Chapter := #[
   ⟨"If thou lose hope being weary in the day of distress, thy strength shall be diminished.", [], []⟩, -- Pro.24.10
   ⟨"Deliver them that are led to death: and those that are drawn to death forbear not to deliver.", [], []⟩, -- Pro.24.11
   ⟨"If thou say: I have not strength enough: he that seeth into the heart, he understandeth, and nothing deceiveth the keeper of thy soul, and he shall render to a man according to his works.", [], []⟩, -- Pro.24.12
-  ⟨"Fat honey, my son, because it is good, and the honeycomb most sweet to thy throat:", [], []⟩, -- Pro.24.13
+  ⟨"Eat honey, my son, because it is good, and the honeycomb most sweet to thy throat:", [], []⟩, -- Pro.24.13
   ⟨"So also is the doctrine of wisdom to thy soul: which when thou hast found, thou shalt have hope in the end, and thy hope shall not perish.", [], []⟩, -- Pro.24.14
   ⟨"Lie not in wait, nor seek after wickedness in the house of the just, nor spoil his rest.", [], []⟩, -- Pro.24.15
-  ⟨"For a just mall shall fall seven times and shall rise again: but the wicked shall fall down into evil.", [], []⟩, -- Pro.24.16
+  ⟨"For a just man shall fall seven times and shall rise again: but the wicked shall fall down into evil.", [], []⟩, -- Pro.24.16
   ⟨"When thy enemy shall fall, be not glad, and in his ruin let not thy heart rejoice:", [], []⟩, -- Pro.24.17
   ⟨"Lest the Lord see, and it displease him, and he turn away his wrath from him.", [.«lord», .«lord-douay»], []⟩, -- Pro.24.18
   ⟨"Contend not with the wicked, nor seek to be like the ungodly:", [], []⟩, -- Pro.24.19
@@ -892,7 +892,7 @@ def chapter28 : Chapter := #[
   ⟨"Better is the poor man walking in his simplicity, than the rich in crooked ways.", [], []⟩, -- Pro.28.6
   ⟨"He that keepeth the law is a wise son: but he that feedeth gluttons, shameth his father.", [], []⟩, -- Pro.28.7
   ⟨"He that heapeth together riches by usury and loan, gathereth them for him that will be bountiful to the poor.", [], []⟩, -- Pro.28.8
-  ⟨"He that turneth away his ears from hearing the law, his prayer shall be as abomination.", [], []⟩, -- Pro.28.9
+  ⟨"He that turneth away his ears from hearing the law, his prayer shall be an abomination.", [], []⟩, -- Pro.28.9
   ⟨"He that deceiveth the just in a wicked way, shall fall in his own destruction: and the upright shall possess his goods.", [], []⟩, -- Pro.28.10
   ⟨"The rich man seemeth to himself wise: but the poor man that is prudent shall search him out.", [], []⟩, -- Pro.28.11
   ⟨"In the joy of the just there is great glory: when the wicked reign, men are ruined.", [], []⟩, -- Pro.28.12
@@ -911,13 +911,13 @@ def chapter28 : Chapter := #[
   ⟨"He that boasteth, and puffeth up himself, stirreth up quarrels: but he that trusteth in the Lord, shall be healed.", [.«lord», .«lord-douay»], []⟩, -- Pro.28.25
   ⟨"He that trusteth in his own heart, is a fool: but he that walketh wisely, he shall be saved.", [], []⟩, -- Pro.28.26
   ⟨"He that giveth to the poor, shall not want: he that despiseth his entreaty, shall suffer indigence.", [], []⟩, -- Pro.28.27
-  ⟨"When the wicked rise up, men shall hide themselves: when they perish, the lust shall be multiplied.", [], []⟩ -- Pro.28.28
+  ⟨"When the wicked rise up, men shall hide themselves: when they perish, the just shall be multiplied.", [], []⟩ -- Pro.28.28
 ]
 
 def chapter29 : Chapter := #[
   ⟨"The man that with a stiff neck despiseth him that reproveth him, shall suddenly be destroyed: and health shall not follow him.", [], []⟩, -- Pro.29.1
   ⟨"When just men increase, the people shall rejoice: when the wicked shall bear rule, the people shall mourn.", [], []⟩, -- Pro.29.2
-  ⟨"A man that loveth wisdom, rejoiceth his father: but he that maintaineth bar lots, shall squander away his substance.", [], []⟩, -- Pro.29.3
+  ⟨"A man that loveth wisdom, rejoiceth his father: but he that maintaineth harlots, shall squander away his substance.", [], []⟩, -- Pro.29.3
   ⟨"A just king setteth up the land: a covetous man shall destroy it.", [], []⟩, -- Pro.29.4
   ⟨"A man that speaketh to his friend with flattering and dissembling words, spreadeth a net for his feet.", [], []⟩, -- Pro.29.5
   ⟨"A snare shall entangle the wicked man when he sinneth: and the just shall praise and rejoice.", [], []⟩, -- Pro.29.6
@@ -977,7 +977,7 @@ def chapter30 : Chapter := #[
   ⟨"A lion, the strongest of beasts, who hath no fear of any thing he meeteth:", [], []⟩, -- Pro.30.30
   ⟨"A cock girded about the loins: and a ram: and a king, whom none can resist.", [], []⟩, -- Pro.30.31
   ⟨"There is that hath appeared a fool after he was lifted up on high: for if he had understood, he would have laid his hand upon his mouth.", [], []⟩, -- Pro.30.32
-  ⟨"And he that strongly squeezeth the papa to bring out milk, straineth out butter: and he that violently bloweth his nose, bringeth out blood: and he that provoketh wrath bringeth forth strife.", [], []⟩ -- Pro.30.33
+  ⟨"And he that strongly squeezeth the paps to bring out milk, straineth out butter: and he that violently bloweth his nose, bringeth out blood: and he that provoketh wrath bringeth forth strife.", [], []⟩ -- Pro.30.33
 ]
 
 def chapter31 : Chapter := #[

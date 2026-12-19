@@ -367,3 +367,10 @@ import Bible.ShoreBoundaries
 import Bible.ProverbsInstructionAgreements
 import Bible.ProverbsSpeechAgreements
 import Bible.ProverbsJudgmentAgreements
+import Bible.ProverbsCounsel
+import Bible.ProverbsInvitations
+import Bible.ProverbsContrasts
+import Bible.ProverbsSpeechAndRule
+import Bible.ProverbsNeighbours
+import Bible.ProverbsRulersAndFriends
+import Bible.ProverbsClosingSayings
