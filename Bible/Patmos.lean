@@ -5,14 +5,14 @@ namespace Bible.Patmos
 def churches := [Catalog.«ephesus», Catalog.«smyrna», Catalog.«pergamum»,
   Catalog.«thyatira», Catalog.«sardis», Catalog.«philadelphia», Catalog.«laodicea»]
 
-/-! Rev.1.9 Rev.1.10 Rev.1.11 Rev.2.1 Rev.2.8 Rev.2.12 Rev.2.18 Rev.3.1 Rev.3.7 Rev.3.14 | john-g2491h patmos ephesus smyrna pergamum thyatira sardis philadelphia laodicea | How many destinations are there besides Patmos?
+/-! Rev.1.9 Rev.1.10 Rev.1.11 Rev.2.1 Rev.2.8 Rev.2.12 Rev.2.18 Rev.3.1 Rev.3.7 Rev.3.14 | john-patmos patmos ephesus smyrna pergamum thyatira sardis philadelphia laodicea | How many destinations are there besides Patmos?
 John names his island before hearing the list of addressees. The seven distinct city keys exclude the island, and the fifth identifies Sardis. -/
 theorem addresses : churches.length = 7 ∧ (churches.map (·.slug)).Nodup ∧
     Catalog.«patmos» ∉ churches ∧
     churches[4]? = some Catalog.«sardis» := by
   decide
 
-/-! Rev.1.10 Rev.1.15 Rev.14.2 Rev.19.6 | john-g2491h | Must two voices compared to waters be the same voice?
+/-! Rev.1.10 Rev.1.15 Rev.14.2 Rev.19.6 | john-patmos | Must two voices compared to waters be the same voice?
 The comparisons use a shared property of sound. Two distinct voices can both have that property, so the comparison alone cannot establish identity. -/
 theorem voices : ¬ ∀ (roars : Bool → Prop) (a b : Bool), roars a → roars b → a = b := by
   intro h
@@ -90,19 +90,19 @@ theorem release : (("trumpet",6) : String × Nat) ≠ ("vial",6) ∧
     (("trumpet",6) : String × Nat).2 = ("vial",6).2 := by
   decide
 
-/-! Rev.10.1 Rev.10.2 Rev.10.5 Rev.10.6 Rev.10.7 Rev.10.8 | john-g2491h | Can the angel with one foot on sea and one on land stand on a single surface?
+/-! Rev.10.1 Rev.10.2 Rev.10.5 Rev.10.6 Rev.10.7 Rev.10.8 | john-patmos | Can the angel with one foot on sea and one on land stand on a single surface?
 If sea and land designate distinct surfaces, the specified placements rule out identical footing. The voice uses the two surfaces to identify the bearer of the book. -/
 theorem stance {Surface : Type} (sea land right left : Surface) (apart : sea ≠ land)
     (r : right = sea) (l : left = land) : right ≠ left := by
   exact fun h => apart (r.symm.trans (h.trans l))
 
-/-! Rev.1.11 Rev.10.3 Rev.10.4 | john-g2491h | How does the instruction to seal the thunders qualify the instruction to write?
+/-! Rev.1.11 Rev.10.3 Rev.10.4 | john-patmos | How does the instruction to seal the thunders qualify the instruction to write?
 Apply the writing instruction to material without a sealing order. No sealed utterance can meet both conditions for inclusion. -/
 theorem thunders {Message : Type} (seen sealed : Message → Prop) (x : Message) (heard : seen x) :
     (seen x ∧ ¬ sealed x) ↔ ¬ sealed x := by
   exact ⟨And.right, fun h => ⟨heard,h⟩⟩
 
-/-! Rev.10.8 Rev.10.9 Rev.10.10 | john-g2491h | Can the book be sweet and bitter without a contradiction?
+/-! Rev.10.8 Rev.10.9 Rev.10.10 | john-patmos | Can the book be sweet and bitter without a contradiction?
 Different sensations belong to different stages of eating the book. A single-valued taste function with distinct outputs forces the two stages to differ. -/
 theorem book {Stage : Type} (taste : Stage → String) (mouth belly : Stage)
     (a : taste mouth = "sweet") (b : taste belly = "bitter") : mouth ≠ belly := by

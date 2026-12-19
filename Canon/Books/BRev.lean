@@ -7,20 +7,20 @@ namespace Bible.Canon
 namespace BRev
 
 def chapter1 : Chapter := #[
-  ⟨"The Revelation of Jesus Christ, which God gave unto him, to make known to his servants the things which must shortly come to pass: and signified, sending by his angel to his servant John,", [.«god», .«jesus», .«jesus-douay», .«john-douay», .«john-g2491h», .«lord»], []⟩, -- Rev.1.1
+  ⟨"The Revelation of Jesus Christ, which God gave unto him, to make known to his servants the things which must shortly come to pass: and signified, sending by his angel to his servant John,", [.«god», .«jesus», .«jesus-douay», .«john-douay», .«john-patmos», .«lord»], []⟩, -- Rev.1.1
   ⟨"Who hath given testimony to the word of God, and the testimony of Jesus Christ, what things soever he hath seen.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Rev.1.2
   ⟨"Blessed is he, that readeth and heareth the words of this prophecy; and keepeth those things which are written in it; for the time is at hand.", [], []⟩, -- Rev.1.3
-  ⟨"John to the seven churches which are in Asia. Grace be unto you and peace from him that is, and that was, and that is to come, and from the seven spirits which are before his throne,", [.«asia», .«asia-douay», .«john-douay», .«john-g2491h»], []⟩, -- Rev.1.4
-  ⟨"And from Jesus Christ, who is the faithful witness, the first begotten of the dead, and the prince of the kings of the earth, who hath loved us, and washed us from our sins in his own blood,", [.«jesus», .«jesus-douay»], []⟩, -- Rev.1.5
+  ⟨"John to the seven churches which are in Asia. Grace be unto you and peace from him that is, and that was, and that is to come, and from the seven spirits which are before his throne,", [.«asia», .«asia-douay», .«john-douay», .«john-patmos»], []⟩, -- Rev.1.4
+  ⟨"And from Jesus Christ, who is the faithful witness, the first begotten of the dead, and the prince of the kings of the earth, who hath loved us, and washed us from our sins in his own blood,", [.«jesus», .«jesus-douay»], [.«Waters of Revelation»]⟩, -- Rev.1.5
   ⟨"And hath made us a kingdom, and priests to God and his Father, to him be glory and empire for ever and ever. Amen.", [.«god», .«lord»], []⟩, -- Rev.1.6
-  ⟨"Behold, he cometh with the clouds, and every eye shall see him, and they also that pierced him. And all the tribes of the earth shall bewail themselves because of him. Even so. Amen.", [], []⟩, -- Rev.1.7
+  ⟨"Behold, he cometh with the clouds, and every eye shall see him, and they also that pierced him. And all the tribes of the earth shall bewail themselves because of him. Even so. Amen.", [], [.«Waters of Revelation»]⟩, -- Rev.1.7
   ⟨"I am Alpha and Omega, the beginning and the end, saith the Lord God, who is, and who was, and who is to come, the Almighty.", [.«almighty», .«alpha», .«god», .«lord», .«lord-douay», .«omega»], []⟩, -- Rev.1.8
-  ⟨"I John, your brother and your partner in tribulation, and in the kingdom, and patience in Christ Jesus, was in the island, which is called Patmos, for the word of God, and for the testimony of Jesus.", [.«god», .«jesus», .«jesus-douay», .«john-douay», .«john-g2491h», .«lord», .«patmos»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.1.9
-  ⟨"I was in the spirit on the Lord’s day, and heard behind me a great voice, as of a trumpet,", [.«lord», .«lord-douay»], [.«Waters of Revelation»]⟩, -- Rev.1.10
-  ⟨"Saying: What thou seest, write in a book, and send to the seven churches which are in Asia, to Ephesus, and to Smyrna, and to Pergamus, and to Thyatira, and to Sardis, and to Philadelphia, and to Laodicea.", [.«asia», .«asia-douay», .«ephesus», .«laodicea», .«pergamum», .«pergamus», .«philadelphia», .«sardis», .«smyrna», .«thyatira»], [.«Waters of Revelation»]⟩, -- Rev.1.11
+  ⟨"I John, your brother and your partner in tribulation, and in the kingdom, and patience in Christ Jesus, was in the island, which is called Patmos, for the word of God, and for the testimony of Jesus.", [.«god», .«jesus», .«jesus-douay», .«john-douay», .«john-patmos», .«lord», .«patmos»], [.«Seas & shores», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.1.9
+  ⟨"I was in the spirit on the Lord’s day, and heard behind me a great voice, as of a trumpet,", [.«lord», .«lord-douay»], [.«Waters of Revelation», .«Story passages»]⟩, -- Rev.1.10
+  ⟨"Saying: What thou seest, write in a book, and send to the seven churches which are in Asia, to Ephesus, and to Smyrna, and to Pergamus, and to Thyatira, and to Sardis, and to Philadelphia, and to Laodicea.", [.«asia», .«asia-douay», .«ephesus», .«laodicea», .«pergamum», .«pergamus», .«philadelphia», .«sardis», .«smyrna», .«thyatira»], [.«Waters of Revelation», .«Story passages»]⟩, -- Rev.1.11
   ⟨"And I turned to see the voice that spoke with me. And being turned, I saw seven golden candlesticks:", [], []⟩, -- Rev.1.12
   ⟨"And in the midst of the seven golden candlesticks, one like to the Son of man, clothed with a garment down to the feet, and girt about the paps with a golden girdle.", [], []⟩, -- Rev.1.13
-  ⟨"And his head and his hairs were white, as white wool, and as snow, and his eyes were as a flame of fire,", [], []⟩, -- Rev.1.14
+  ⟨"And his head and his hairs were white, as white wool, and as snow, and his eyes were as a flame of fire,", [], [.«Waters of Revelation»]⟩, -- Rev.1.14
   ⟨"And his feet like unto fine brass, as in a burning furnace. And his voice as the sound of many waters.", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.1.15
   ⟨"And he had in his right hand seven stars. And from his mouth came out a sharp two edged sword: and his face was as the sun shineth in his power.", [], []⟩, -- Rev.1.16
   ⟨"And when I had seen him, I fell at his feet as dead. And he laid his right hand upon me, saying: Fear not. I am the First and the Last,", [], []⟩, -- Rev.1.17
@@ -77,7 +77,7 @@ def chapter3 : Chapter := #[
   ⟨"He that hath an ear, let him hear what the Spirit saith to the churches.", [], []⟩, -- Rev.3.13
   ⟨"And to the angel of the church of Laodicea, write: These things saith the Amen, the faithful and true witness, who is the beginning of the creation of God:", [.«amen», .«god», .«laodicea», .«lord»], []⟩, -- Rev.3.14
   ⟨"I know thy works, that thou art neither cold, nor hot. I would thou wert cold, or hot.", [], []⟩, -- Rev.3.15
-  ⟨"But because thou art lukewarm, and neither cold, not hot, I will begin to vomit thee out of my mouth.", [], []⟩, -- Rev.3.16
+  ⟨"But because thou art lukewarm, and neither cold, nor hot, I will begin to vomit thee out of my mouth.", [], []⟩, -- Rev.3.16
   ⟨"Because thou sayest: I am rich, and made wealthy, and have need of nothing: and knowest not, that thou art wretched, and miserable, and poor, and blind, and naked.", [], []⟩, -- Rev.3.17
   ⟨"I counsel thee to buy of me gold fire tried, that thou mayest be made rich; and mayest be clothed in white garments, and that the shame of thy nakedness may not appear; and anoint thy eyes with eyesalve, that thou mayest see.", [], []⟩, -- Rev.3.18
   ⟨"Such as I love, I rebuke and chastise. Be zealous therefore, and do penance.", [], []⟩, -- Rev.3.19
@@ -89,14 +89,14 @@ def chapter3 : Chapter := #[
 def chapter4 : Chapter := #[
   ⟨"After these things I looked, and behold a door was opened in heaven, and the first voice which I heard, as it were, of a trumpet speaking with me, said: Come up hither, and I will shew thee the things which must be done hereafter.", [], []⟩, -- Rev.4.1
   ⟨"And immediately I was in the spirit: and behold there was a throne set in heaven, and upon the throne one sitting.", [], []⟩, -- Rev.4.2
-  ⟨"And he that sat, was to the sight like the jasper and the sardine stone; and there was a rainbow round about the throne, in sight like unto an emerald.", [], []⟩, -- Rev.4.3
-  ⟨"And round about the throne were four and twenty seats; and upon the seats, four and twenty ancients sitting, clothed in white garments, and on their heads were crowns of gold.", [], []⟩, -- Rev.4.4
+  ⟨"And he that sat, was to the sight like the jasper and the sardine stone; and there was a rainbow round about the throne, in sight like unto an emerald.", [], [.«Waters of Revelation»]⟩, -- Rev.4.3
+  ⟨"And round about the throne were four and twenty seats; and upon the seats, four and twenty ancients sitting, clothed in white garments, and on their heads were crowns of gold.", [.«elders-throne»], []⟩, -- Rev.4.4
   ⟨"And from the throne proceeded lightnings, and voices, and thunders; and there were seven lamps burning before the throne, which are the seven spirits of God.", [.«god», .«lord»], []⟩, -- Rev.4.5
   ⟨"And in the sight of the throne was, as it were, a sea of glass like to crystal; and in the midst of the throne, and round about the throne, were four living creatures, full of eyes before and behind.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.4.6
   ⟨"And the first living creature was like a lion: and the second living creature like a calf: and the third living creature, having the face, as it were, of a man: and the fourth living creature was like an eagle flying.", [], []⟩, -- Rev.4.7
   ⟨"And the four living creatures had each of them six wings; and round about and within they are full of eyes. And they rested not day and night, saying: Holy, holy, holy, Lord God Almighty, who was, and who is, and who is to come.", [.«almighty», .«god», .«lord», .«lord-douay»], []⟩, -- Rev.4.8
   ⟨"And when those living creatures gave glory, and honour, and benediction to him that sitteth on the throne, who liveth for ever and ever;", [], []⟩, -- Rev.4.9
-  ⟨"The four and twenty ancients fell down before him that sitteth on the throne, and adored him that liveth for ever and ever, and cast their crowns before the throne, saying:", [], []⟩, -- Rev.4.10
+  ⟨"The four and twenty ancients fell down before him that sitteth on the throne, and adored him that liveth for ever and ever, and cast their crowns before the throne, saying:", [.«elders-throne»], []⟩, -- Rev.4.10
   ⟨"Thou art worthy, O Lord our God, to receive glory, and honour, and power: because thou hast created all things; and for thy will they were, and have been created.", [.«god», .«lord», .«lord-douay»], []⟩ -- Rev.4.11
 ]
 
@@ -105,16 +105,16 @@ def chapter5 : Chapter := #[
   ⟨"And I saw a strong angel, proclaiming with a loud voice: Who is worthy to open the book, and to loose the seals thereof?", [], []⟩, -- Rev.5.2
   ⟨"And no man was able, neither in heaven, nor on earth, nor under the earth, to open the book, nor to look on it.", [], []⟩, -- Rev.5.3
   ⟨"And I wept much, because no man was found worthy to open the book, nor to see it.", [], []⟩, -- Rev.5.4
-  ⟨"And one of the ancients said to me: Weep not; behold the lion of the tribe of Juda, the root of David, hath prevailed to open the book, and to loose the seven seals thereof.", [.«david», .«david-douay», .«juda», .«judah», .«tribe-judah»], []⟩, -- Rev.5.5
-  ⟨"And I saw: and behold in the midst of the throne and of the four living creatures, and in the midst of the ancients, a Lamb standing as it were slain, having seven horns and seven eyes: which are the seven Spirits of God, sent forth into all the earth.", [.«god», .«lord», .«the-lamb»], []⟩, -- Rev.5.6
+  ⟨"And one of the ancients said to me: Weep not; behold the lion of the tribe of Juda, the root of David, hath prevailed to open the book, and to loose the seven seals thereof.", [.«david», .«david-douay», .«elders-throne», .«juda», .«judah», .«tribe-judah»], []⟩, -- Rev.5.5
+  ⟨"And I saw: and behold in the midst of the throne and of the four living creatures, and in the midst of the ancients, a Lamb standing as it were slain, having seven horns and seven eyes: which are the seven Spirits of God, sent forth into all the earth.", [.«elders-throne», .«god», .«lord», .«the-lamb»], []⟩, -- Rev.5.6
   ⟨"And he came and took the book out of the right hand of him that sat on the throne.", [], []⟩, -- Rev.5.7
-  ⟨"And when he had opened the book, the four living creatures, and the four and twenty ancients fell down before the Lamb, having every one of them harps, and golden vials full of odours, which are the prayers of saints:", [.«the-lamb»], []⟩, -- Rev.5.8
+  ⟨"And when he had opened the book, the four living creatures, and the four and twenty ancients fell down before the Lamb, having every one of them harps, and golden vials full of odours, which are the prayers of saints:", [.«elders-throne», .«the-lamb»], []⟩, -- Rev.5.8
   ⟨"And they sung a new canticle, saying: Thou art worthy, O Lord, to take the book, and to open the seals thereof; because thou wast slain, and hast redeemed us to God, in thy blood, out of every tribe, and tongue, and people, and nation.", [.«god», .«lord», .«lord-douay»], []⟩, -- Rev.5.9
   ⟨"And hast made us to our God a kingdom and priests, and we shall reign on the earth.", [.«god», .«lord»], []⟩, -- Rev.5.10
-  ⟨"And I beheld, and I heard the voice of many angels round about the throne, and the living creatures, and the ancients; and the number of them was thousands of thousands,", [], []⟩, -- Rev.5.11
+  ⟨"And I beheld, and I heard the voice of many angels round about the throne, and the living creatures, and the ancients; and the number of them was thousands of thousands,", [.«elders-throne»], []⟩, -- Rev.5.11
   ⟨"Saying with a loud voice: The Lamb that was slain is worthy to receive power, and divinity, and wisdom, and strength, and honour, and glory, and benediction.", [.«the-lamb»], []⟩, -- Rev.5.12
   ⟨"And every creature, which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them: I heard all saying: To him that sitteth on the throne, and to the Lamb, benediction, and honour, and glory, and power, for ever and ever.", [.«the-lamb»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.5.13
-  ⟨"And the four living creatures said: Amen. And the four and twenty ancients fell down on their faces, and adored him that liveth for ever and ever.", [], []⟩ -- Rev.5.14
+  ⟨"And the four living creatures said: Amen. And the four and twenty ancients fell down on their faces, and adored him that liveth for ever and ever.", [.«elders-throne»], []⟩ -- Rev.5.14
 ]
 
 def chapter6 : Chapter := #[
@@ -148,9 +148,9 @@ def chapter7 : Chapter := #[
   ⟨"Of the tribe of Zabulon, twelve thousand signed: Of the tribe of Joseph, twelve thousand signed: Of the tribe of Benjamin, twelve thousand signed.", [.«benjamin», .«benjamin-douay», .«joseph», .«joseph-douay», .«tribe-benjamin», .«tribe-joseph», .«tribe-zebulun», .«zebulun»], [.«Waters of Revelation»]⟩, -- Rev.7.8
   ⟨"After this I saw a great multitude, which no man could number, of all nations, and tribes, and peoples, and tongues, standing before the throne, and in sight of the Lamb, clothed with white robes, and palms in their hands:", [.«the-lamb»], []⟩, -- Rev.7.9
   ⟨"And they cried with a loud voice, saying: Salvation to our God, who sitteth upon the throne, and to the Lamb.", [.«god», .«lord», .«the-lamb»], []⟩, -- Rev.7.10
-  ⟨"And all the angels stood round about the throne, and the ancients, and the four living creatures; and they fell down before the throne upon their faces, and adored God,", [.«god», .«lord»], []⟩, -- Rev.7.11
+  ⟨"And all the angels stood round about the throne, and the ancients, and the four living creatures; and they fell down before the throne upon their faces, and adored God,", [.«elders-throne», .«god», .«lord»], []⟩, -- Rev.7.11
   ⟨"Saying: Amen. Benediction, and glory, and wisdom, and thanksgiving, honour, and power, and strength to our God for ever and ever. Amen.", [.«god», .«lord»], []⟩, -- Rev.7.12
-  ⟨"And one of the ancients answered, and said to me: These that are clothed in white robes, who are they? and whence came they?", [], [.«Waters of Revelation»]⟩, -- Rev.7.13
+  ⟨"And one of the ancients answered, and said to me: These that are clothed in white robes, who are they? and whence came they?", [.«elders-throne»], [.«Waters of Revelation»]⟩, -- Rev.7.13
   ⟨"And I said to him: My Lord, thou knowest. And he said to me: These are they who are come out of great tribulation, and have washed their robes, and have made them white in the blood of the Lamb.", [.«lord», .«lord-douay», .«the-lamb»], [.«Waters of Revelation»]⟩, -- Rev.7.14
   ⟨"Therefore they are before the throne of God, and they serve him day and night in his temple: and he, that sitteth on the throne, shall dwell over them.", [.«god», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.7.15
   ⟨"They shall no more hunger nor thirst, neither shall the sun fall on them, nor any heat.", [], [.«Waters of Revelation»]⟩, -- Rev.7.16
@@ -164,11 +164,11 @@ def chapter8 : Chapter := #[
   ⟨"And the smoke of the incense of the prayers of the saints ascended up before God from the hand of the angel.", [.«god», .«lord»], []⟩, -- Rev.8.4
   ⟨"And the angel took the censer, and filled it with the fire of the altar, and cast it on the earth, and there were thunders and voices and lightnings, and a great earthquake.", [], []⟩, -- Rev.8.5
   ⟨"And the seven angels, who had the seven trumpets, prepared themselves to sound the trumpet.", [], []⟩, -- Rev.8.6
-  ⟨"And the first angel sounded the trumpet, and there followed hail and fire, mingled with blood, and it was cast on the earth, and the third part of the earth was burnt up, and the third part of the trees was burnt up, and all green grass was burnt up.", [], []⟩, -- Rev.8.7
-  ⟨"And the second angel sounded the trumpet: and as it were a great mountain, burning with fire, was cast into the sea, and the third part of the sea became blood:", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.8.8
-  ⟨"And the third part of those creatures died, which had life in the sea, and the third part of the ships was destroyed.", [], [.«Ships & boats», .«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.8.9
-  ⟨"And the third angel sounded the trumpet, and a great star fell from heaven, burning as it were a torch, and it fell on the third part of the rivers, and upon the fountains of waters:", [], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation»]⟩, -- Rev.8.10
-  ⟨"And the name of the star is called Wormwood. And the third part of the waters became wormwood; and many men died of the waters, because they were made bitter.", [.«wormwood»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.8.11
+  ⟨"And the first angel sounded the trumpet, and there followed hail and fire, mingled with blood, and it was cast on the earth, and the third part of the earth was burnt up, and the third part of the trees was burnt up, and all green grass was burnt up.", [], [.«Waters of Revelation»]⟩, -- Rev.8.7
+  ⟨"And the second angel sounded the trumpet: and as it were a great mountain, burning with fire, was cast into the sea, and the third part of the sea became blood:", [], [.«Seas & shores», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.8.8
+  ⟨"And the third part of those creatures died, which had life in the sea, and the third part of the ships was destroyed.", [], [.«Ships & boats», .«Seas & shores», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.8.9
+  ⟨"And the third angel sounded the trumpet, and a great star fell from heaven, burning as it were a torch, and it fell on the third part of the rivers, and upon the fountains of waters:", [], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.8.10
+  ⟨"And the name of the star is called Wormwood. And the third part of the waters became wormwood; and many men died of the waters, because they were made bitter.", [.«wormwood»], [.«Wells & water», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.8.11
   ⟨"And the fourth angel sounded the trumpet, and the third part of the sun was smitten, and the third part of the moon, and the third part of the stars, so that the third part of them was darkened, and the day did not shine for a third part of it, and the night in like manner.", [], []⟩, -- Rev.8.12
   ⟨"And I beheld, and heard the voice of one eagle flying through the midst of heaven, saying with a loud voice: Woe, woe, woe to the inhabitants of the earth: by reason of the rest of the voices of the three angels, who are yet to sound the trumpet.", [], []⟩ -- Rev.8.13
 ]
@@ -184,11 +184,11 @@ def chapter9 : Chapter := #[
   ⟨"And they had hair as the hair of women; and their teeth were as lions:", [], []⟩, -- Rev.9.8
   ⟨"And they had breastplates as breastplates of iron, and the noise of their wings was as the noise of chariots and many horses running to battle.", [], []⟩, -- Rev.9.9
   ⟨"And they had tails like to scorpions, and there were stings in their tails; and their power was to hurt men five months. And they had over them", [], []⟩, -- Rev.9.10
-  ⟨"A king, the angel of the bottomless pit; whose name in Hebrew is Abaddon, and in Greek Apollyon; in Latin Exterminans,", [.«abaddon», .«exterminans», .«greek», .«hebrew», .«hebrew-douay»], []⟩, -- Rev.9.11
+  ⟨"A king, the angel of the bottomless pit; whose name in Hebrew is Abaddon, and in Greek Apollyon; in Latin Exterminans,", [.«abaddon», .«exterminans», .«greek», .«hebrew», .«hebrew-douay», .«latin»], []⟩, -- Rev.9.11
   ⟨"One woe is past, and behold there come yet two woes more hereafter.", [], []⟩, -- Rev.9.12
   ⟨"And the sixth angel sounded the trumpet: and I heard a voice from the four horns of the great altar, which is before the eyes of God,", [.«god», .«lord»], []⟩, -- Rev.9.13
-  ⟨"Saying to the sixth angel, who had the trumpet: Loose the four angels, who are bound in the great river Euphrates.", [.«euphrates», .«euphrates-douay»], [.«Rivers & crossings», .«Waters of Revelation», .«Euphrates»]⟩, -- Rev.9.14
-  ⟨"And the four angels were loosed, who were prepared for an hour, and a day, and a month, and a year: for to kill the third part of men.", [], [.«Waters of Revelation»]⟩, -- Rev.9.15
+  ⟨"Saying to the sixth angel, who had the trumpet: Loose the four angels, who are bound in the great river Euphrates.", [.«angels-euphrates», .«euphrates», .«euphrates-douay»], [.«Rivers & crossings», .«Waters of Revelation», .«Euphrates»]⟩, -- Rev.9.14
+  ⟨"And the four angels were loosed, who were prepared for an hour, and a day, and a month, and a year: for to kill the third part of men.", [.«angels-euphrates»], [.«Waters of Revelation»]⟩, -- Rev.9.15
   ⟨"And the number of the army of horsemen was twenty thousand times ten thousand. And I heard the number of them.", [], []⟩, -- Rev.9.16
   ⟨"And thus I saw the horses in the vision: and they that sat on them, had breastplates of fire and of hyacinth and of brimstone, and the heads of the horses were as the heads of lions: and from their mouths proceeded fire, and smoke, and brimstone.", [], []⟩, -- Rev.9.17
   ⟨"And by these three plagues was slain the third part of men, by the fire and by the smoke and by the brimstone, which issued out of their mouths.", [], []⟩, -- Rev.9.18
@@ -198,87 +198,87 @@ def chapter9 : Chapter := #[
 ]
 
 def chapter10 : Chapter := #[
-  ⟨"And I saw another mighty angel come down from heaven, clothed with a cloud, and a rainbow was on his head, and his face was as the sun, and his feet as pillars of fire.", [], [.«Waters of Revelation»]⟩, -- Rev.10.1
-  ⟨"And he had in his hand a little book open: and he set his right foot upon the sea, and his left foot upon the earth.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.10.2
-  ⟨"And he cried with a loud voice as when a lion roareth. And when he had cried, seven thunders uttered their voices.", [], [.«Waters of Revelation»]⟩, -- Rev.10.3
-  ⟨"And when the seven thunders had uttered their voices, I was about to write: and I heard a voice from heaven saying to me: Seal up the things which the seven thunders have spoken; and write them not.", [], [.«Waters of Revelation»]⟩, -- Rev.10.4
-  ⟨"And the angel, whom I saw standing upon the sea and upon the earth, lifted up his hand to heaven,", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.10.5
-  ⟨"And he swore by him that liveth for ever and ever, who created heaven, and the things which are therein; and the earth, and the things which are in it; and the sea, and the things which are therein: That time shall be no longer.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.10.6
-  ⟨"But in the days of the voice of the seventh angel, when he shall begin to sound the trumpet, the mystery of God shall be finished, as he hath declared by his servants the prophets.", [.«god», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.10.7
-  ⟨"And I heard a voice from heaven again speaking to me, and saying: Go, and take the book that is open, from the hand of the angel who standeth upon the sea, and upon the earth.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.10.8
-  ⟨"And I went to the angel, saying unto him, that he should give me the book. And he said to me: Take the book, and eat it up: and it shall make thy belly bitter, but in thy mouth it shall be sweet as honey.", [], [.«Waters of Revelation»]⟩, -- Rev.10.9
-  ⟨"And I took the book from the hand of the angel, and ate it up: and it was in my mouth, sweet as honey: and when I had eaten it, my belly was bitter.", [], [.«Waters of Revelation»]⟩, -- Rev.10.10
+  ⟨"And I saw another mighty angel come down from heaven, clothed with a cloud, and a rainbow was on his head, and his face was as the sun, and his feet as pillars of fire.", [.«angel-sea-land»], [.«Waters of Revelation», .«Story passages»]⟩, -- Rev.10.1
+  ⟨"And he had in his hand a little book open: and he set his right foot upon the sea, and his left foot upon the earth.", [.«angel-sea-land»], [.«Seas & shores», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.10.2
+  ⟨"And he cried with a loud voice as when a lion roareth. And when he had cried, seven thunders uttered their voices.", [.«angel-sea-land»], [.«Waters of Revelation», .«Story passages»]⟩, -- Rev.10.3
+  ⟨"And when the seven thunders had uttered their voices, I was about to write: and I heard a voice from heaven saying to me: Seal up the things which the seven thunders have spoken; and write them not.", [.«angel-sea-land»], [.«Waters of Revelation», .«Story passages»]⟩, -- Rev.10.4
+  ⟨"And the angel, whom I saw standing upon the sea and upon the earth, lifted up his hand to heaven,", [.«angel-sea-land»], [.«Seas & shores», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.10.5
+  ⟨"And he swore by him that liveth for ever and ever, who created heaven, and the things which are therein; and the earth, and the things which are in it; and the sea, and the things which are therein: That time shall be no longer.", [.«angel-sea-land»], [.«Seas & shores», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.10.6
+  ⟨"But in the days of the voice of the seventh angel, when he shall begin to sound the trumpet, the mystery of God shall be finished, as he hath declared by his servants the prophets.", [.«angel-sea-land», .«god», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.10.7
+  ⟨"And I heard a voice from heaven again speaking to me, and saying: Go, and take the book that is open, from the hand of the angel who standeth upon the sea, and upon the earth.", [.«angel-sea-land»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.10.8
+  ⟨"And I went to the angel, saying unto him, that he should give me the book. And he said to me: Take the book, and eat it up: and it shall make thy belly bitter, but in thy mouth it shall be sweet as honey.", [.«angel-sea-land»], [.«Waters of Revelation»]⟩, -- Rev.10.9
+  ⟨"And I took the book from the hand of the angel, and ate it up: and it was in my mouth, sweet as honey: and when I had eaten it, my belly was bitter.", [.«angel-sea-land»], [.«Waters of Revelation»]⟩, -- Rev.10.10
   ⟨"And he said to me: Thou must prophesy again to many nations, and peoples, and tongues, and kings.", [], []⟩ -- Rev.10.11
 ]
 
 def chapter11 : Chapter := #[
   ⟨"And there was given me a reed like unto a rod: and it was said to me: Arise, and measure the temple of God, and the altar and them that adore therein.", [.«god», .«lord»], []⟩, -- Rev.11.1
   ⟨"But the court, which is without the temple, cast out, and measure it not: because it is given unto the Gentiles, and the holy city they shall tread under foot two and forty months:", [.«gentile»], []⟩, -- Rev.11.2
-  ⟨"And I will give unto my two witnesses, and they shall prophesy a thousand two hundred sixty days, clothed in sackcloth.", [], [.«Waters of Revelation»]⟩, -- Rev.11.3
-  ⟨"These are the two olive trees, and the two candlesticks, that stand before the Lord of the earth.", [.«lord», .«lord-douay»], [.«Waters of Revelation»]⟩, -- Rev.11.4
-  ⟨"And if any man will hurt them, fire shall come out of their mouths, and shall devour their enemies. And if any man will hurt them, in this manner must he be slain.", [], [.«Waters of Revelation»]⟩, -- Rev.11.5
-  ⟨"These have power to shut heaven, that it rain not in the days of their prophecy: and they have power over waters to turn them into blood, and to strike the earth with all plagues as often as they will.", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.11.6
-  ⟨"And when they shall have finished their testimony, the beast, that ascendeth out of the abyss, shall make war against them, and shall overcome them, and kill them.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.11.7
-  ⟨"And their bodies shall lie in the streets of the great city, which is called spiritually, Sodom and Egypt, where their Lord also was crucified.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«sodom»], []⟩, -- Rev.11.8
-  ⟨"And they of the tribes, and peoples, and tongues, and nations, shall see their bodies for three days and a half: and they shall not suffer their bodies to be laid in sepulchres.", [], []⟩, -- Rev.11.9
-  ⟨"And they that dwell upon the earth shall rejoice over them, and make merry: and shall send gifts one to another, because these two prophets tormented them that dwelt upon the earth.", [], []⟩, -- Rev.11.10
-  ⟨"And after three days and a half, the spirit of life from God entered into them. And they stood upon their feet, and great fear fell upon them that saw them.", [.«god», .«lord»], []⟩, -- Rev.11.11
-  ⟨"And they heard a great voice from heaven, saying to them: Come up hither. And they went up to heaven in a cloud: and their enemies saw them.", [], []⟩, -- Rev.11.12
+  ⟨"And I will give unto my two witnesses, and they shall prophesy a thousand two hundred sixty days, clothed in sackcloth.", [.«two-witnesses»], [.«Waters of Revelation»]⟩, -- Rev.11.3
+  ⟨"These are the two olive trees, and the two candlesticks, that stand before the Lord of the earth.", [.«lord», .«lord-douay», .«two-witnesses»], [.«Waters of Revelation»]⟩, -- Rev.11.4
+  ⟨"And if any man will hurt them, fire shall come out of their mouths, and shall devour their enemies. And if any man will hurt them, in this manner must he be slain.", [.«two-witnesses»], [.«Waters of Revelation»]⟩, -- Rev.11.5
+  ⟨"These have power to shut heaven, that it rain not in the days of their prophecy: and they have power over waters to turn them into blood, and to strike the earth with all plagues as often as they will.", [.«two-witnesses»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.11.6
+  ⟨"And when they shall have finished their testimony, the beast, that ascendeth out of the abyss, shall make war against them, and shall overcome them, and kill them.", [.«two-witnesses»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.11.7
+  ⟨"And their bodies shall lie in the streets of the great city, which is called spiritually, Sodom and Egypt, where their Lord also was crucified.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«sodom», .«two-witnesses»], []⟩, -- Rev.11.8
+  ⟨"And they of the tribes, and peoples, and tongues, and nations, shall see their bodies for three days and a half: and they shall not suffer their bodies to be laid in sepulchres.", [.«two-witnesses»], []⟩, -- Rev.11.9
+  ⟨"And they that dwell upon the earth shall rejoice over them, and make merry: and shall send gifts one to another, because these two prophets tormented them that dwelt upon the earth.", [.«two-witnesses»], []⟩, -- Rev.11.10
+  ⟨"And after three days and a half, the spirit of life from God entered into them. And they stood upon their feet, and great fear fell upon them that saw them.", [.«god», .«lord», .«two-witnesses»], []⟩, -- Rev.11.11
+  ⟨"And they heard a great voice from heaven, saying to them: Come up hither. And they went up to heaven in a cloud: and their enemies saw them.", [.«two-witnesses»], [.«Waters of Revelation»]⟩, -- Rev.11.12
   ⟨"And at that hour there was made a great earthquake, and the tenth part of the city fell: and there were slain in the earthquake names of men seven thousand: and the rest were cast into a fear, and gave glory to the God of heaven.", [.«god», .«lord»], []⟩, -- Rev.11.13
   ⟨"The second woe is past: and behold the third woe will come quickly.", [], []⟩, -- Rev.11.14
   ⟨"And the seventh angel sounded the trumpet: and there were great voices in heaven, saying: The kingdom of this world is become our Lord’s and his Christ’s, and he shall reign for ever and ever. Amen.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- Rev.11.15
-  ⟨"And the four and twenty ancients, who sit on their seats in the sight of God, fell on their faces and adored God, saying:", [.«god», .«lord»], []⟩, -- Rev.11.16
+  ⟨"And the four and twenty ancients, who sit on their seats in the sight of God, fell on their faces and adored God, saying:", [.«elders-throne», .«god», .«lord»], []⟩, -- Rev.11.16
   ⟨"We give thee thanks, O Lord God Almighty, who art, and who wast, and who art to come: because thou hast taken to thee thy great power, and thou hast reigned.", [.«almighty», .«god», .«lord», .«lord-douay»], []⟩, -- Rev.11.17
   ⟨"And the nations were angry, and thy wrath is come, and the time of the dead, that they should be judged, and that thou shouldest render reward to thy servants the prophets and the saints, and to them that fear thy name, little and great, and shouldest destroy them who have corrupted the earth.", [], []⟩, -- Rev.11.18
-  ⟨"And the temple of God was opened in heaven: and the ark of his testament was seen in his temple, and there were lightnings, and voices, and an earthquake, and great hail.", [.«god», .«lord»], []⟩ -- Rev.11.19
+  ⟨"And the temple of God was opened in heaven: and the ark of his testament was seen in his temple, and there were lightnings, and voices, and an earthquake, and great hail.", [.«god», .«lord»], [.«Waters of Revelation»]⟩ -- Rev.11.19
 ]
 
 def chapter12 : Chapter := #[
-  ⟨"And a great sign appeared in heaven: A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars:", [], []⟩, -- Rev.12.1
-  ⟨"And being with child, she cried travailing in birth, and was in pain to be delivered.", [], []⟩, -- Rev.12.2
-  ⟨"And there was seen another sign in heaven: and behold a great red dragon, having seven heads, and ten horns: and on his head seven diadems:", [.«satan»], []⟩, -- Rev.12.3
-  ⟨"And his tail drew the third part of the stars of heaven, and cast them to the earth: and the dragon stood before the woman who was ready to be delivered; that, when she should be delivered, he might devour her son.", [.«satan»], []⟩, -- Rev.12.4
-  ⟨"And she brought forth a man child, who was to rule all nations with an iron rod: and her son was taken up to God, and to his throne.", [.«god», .«lord»], []⟩, -- Rev.12.5
-  ⟨"And the woman fled into the wilderness, where she had a place prepared by God, that there they should feed her a thousand two hundred sixty days.", [.«god», .«lord»], []⟩, -- Rev.12.6
+  ⟨"And a great sign appeared in heaven: A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars:", [.«woman-sun»], []⟩, -- Rev.12.1
+  ⟨"And being with child, she cried travailing in birth, and was in pain to be delivered.", [.«woman-sun»], []⟩, -- Rev.12.2
+  ⟨"And there was seen another sign in heaven: and behold a great red dragon, having seven heads, and ten horns: and on his heads seven diadems:", [.«satan»], []⟩, -- Rev.12.3
+  ⟨"And his tail drew the third part of the stars of heaven, and cast them to the earth: and the dragon stood before the woman who was ready to be delivered; that, when she should be delivered, he might devour her son.", [.«child-woman-sun», .«satan», .«woman-sun»], []⟩, -- Rev.12.4
+  ⟨"And she brought forth a man child, who was to rule all nations with an iron rod: and her son was taken up to God, and to his throne.", [.«child-woman-sun», .«god», .«lord», .«woman-sun»], []⟩, -- Rev.12.5
+  ⟨"And the woman fled into the wilderness, where she had a place prepared by God, that there they should feed her a thousand two hundred sixty days.", [.«god», .«lord», .«woman-sun»], []⟩, -- Rev.12.6
   ⟨"And there was a great battle in heaven, Michael and his angels fought with the dragon, and the dragon fought and his angels:", [.«michael», .«satan»], []⟩, -- Rev.12.7
   ⟨"And they prevailed not, neither was their place found any more in heaven.", [], []⟩, -- Rev.12.8
   ⟨"And that great dragon was cast out, that old serpent, who is called the devil and Satan, who seduceth the whole world; and he was cast unto the earth, and his angels were thrown down with him.", [.«satan»], []⟩, -- Rev.12.9
   ⟨"And I heard a loud voice in heaven, saying: Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: because the accuser of our brethren is cast forth, who accused them before our God day and night.", [.«god», .«jesus», .«lord»], []⟩, -- Rev.12.10
   ⟨"And they overcame him by the blood of the Lamb, and by the word of the testimony, and they loved not their lives unto death.", [.«the-lamb»], []⟩, -- Rev.12.11
   ⟨"Therefore rejoice, O heavens, and you that dwell therein. Woe to the earth, and to the sea, because the devil is come down unto you, having great wrath, knowing that he hath but a short time.", [.«satan»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.12.12
-  ⟨"And when the dragon saw that he was cast unto the earth, he persecuted the woman, who brought forth the man child:", [.«satan»], [.«Waters of Revelation»]⟩, -- Rev.12.13
-  ⟨"And there were given to the woman two wings of a great eagle, that she might fly into the desert unto her place, where she is nourished for a time and times, and half a time, from the face of the serpent.", [], [.«Waters of Revelation»]⟩, -- Rev.12.14
-  ⟨"And the serpent cast out of his mouth after the woman, water as it were a river; that he might cause her to be carried away by the river.", [], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation»]⟩, -- Rev.12.15
-  ⟨"And the earth helped the woman, and the earth opened her mouth, and swallowed up the river, which the dragon cast out of his mouth.", [.«satan»], [.«Rivers & crossings», .«Waters of Revelation»]⟩, -- Rev.12.16
-  ⟨"And the dragon was angry against the woman: and went to make war with the rest of her seed, who keep the commandments of God, and have the testimony of Jesus Christ.", [.«god», .«jesus», .«jesus-douay», .«lord», .«satan»], [.«Waters of Revelation»]⟩, -- Rev.12.17
+  ⟨"And when the dragon saw that he was cast unto the earth, he persecuted the woman, who brought forth the man child:", [.«child-woman-sun», .«satan», .«woman-sun»], [.«Waters of Revelation»]⟩, -- Rev.12.13
+  ⟨"And there were given to the woman two wings of a great eagle, that she might fly into the desert unto her place, where she is nourished for a time and times, and half a time, from the face of the serpent.", [.«satan», .«woman-sun»], [.«Waters of Revelation», .«Story passages»]⟩, -- Rev.12.14
+  ⟨"And the serpent cast out of his mouth after the woman, water as it were a river; that he might cause her to be carried away by the river.", [.«satan», .«woman-sun»], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.12.15
+  ⟨"And the earth helped the woman, and the earth opened her mouth, and swallowed up the river, which the dragon cast out of his mouth.", [.«satan», .«woman-sun»], [.«Rivers & crossings», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.12.16
+  ⟨"And the dragon was angry against the woman: and went to make war with the rest of her seed, who keep the commandments of God, and have the testimony of Jesus Christ.", [.«god», .«jesus», .«jesus-douay», .«lord», .«satan», .«woman-sun»], [.«Waters of Revelation»]⟩, -- Rev.12.17
   ⟨"And he stood upon the sand of the sea.", [], [.«Seas & shores», .«Waters of Revelation»]⟩ -- Rev.12.18
 ]
 
 def chapter13 : Chapter := #[
-  ⟨"And I saw a beast coming up out of the sea, having seven heads and ten horns, and upon his horns ten diadems, and upon his heads names of blasphemy.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.13.1
-  ⟨"And the beast, which I saw, was like to a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion. And the dragon gave him his own strength, and great power.", [.«satan»], [.«Waters of Revelation»]⟩, -- Rev.13.2
-  ⟨"And I saw one of his heads as it were slain to death: and his death’s wound was healed. And all the earth was in admiration after the beast.", [], []⟩, -- Rev.13.3
-  ⟨"And they adored the dragon, which gave power to the beast: and they adored the beast, saying: Who is like to the beast? and who shall be able to fight with him?", [.«satan»], []⟩, -- Rev.13.4
-  ⟨"And there was given to him a mouth speaking great things, and blasphemies: and power was given to him to do two and forty months.", [], []⟩, -- Rev.13.5
-  ⟨"And he opened his mouth unto blasphemies against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.", [.«god», .«lord»], []⟩, -- Rev.13.6
-  ⟨"And it was given unto him to make war with the saints, and to overcome them. And power was given him over every tribe, and people, and tongue, and nation.", [], []⟩, -- Rev.13.7
-  ⟨"And all that dwell upon the earth adored him, whose names are not written in the book of life of the Lamb, which was slain from the beginning of the world.", [.«the-lamb»], []⟩, -- Rev.13.8
+  ⟨"And I saw a beast coming up out of the sea, having seven heads and ten horns, and upon his horns ten diadems, and upon his heads names of blasphemy.", [.«sea-beast»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.13.1
+  ⟨"And the beast, which I saw, was like to a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion. And the dragon gave him his own strength, and great power.", [.«satan», .«sea-beast»], [.«Waters of Revelation»]⟩, -- Rev.13.2
+  ⟨"And I saw one of his heads as it were slain to death: and his death’s wound was healed. And all the earth was in admiration after the beast.", [.«sea-beast»], []⟩, -- Rev.13.3
+  ⟨"And they adored the dragon, which gave power to the beast: and they adored the beast, saying: Who is like to the beast? and who shall be able to fight with him?", [.«satan», .«sea-beast»], []⟩, -- Rev.13.4
+  ⟨"And there was given to him a mouth speaking great things, and blasphemies: and power was given to him to do two and forty months.", [.«sea-beast»], []⟩, -- Rev.13.5
+  ⟨"And he opened his mouth unto blasphemies against God, to blaspheme his name, and his tabernacle, and them that dwell in heaven.", [.«god», .«lord», .«sea-beast»], []⟩, -- Rev.13.6
+  ⟨"And it was given unto him to make war with the saints, and to overcome them. And power was given him over every tribe, and people, and tongue, and nation.", [.«sea-beast»], []⟩, -- Rev.13.7
+  ⟨"And all that dwell upon the earth adored him, whose names are not written in the book of life of the Lamb, which was slain from the beginning of the world.", [.«sea-beast», .«the-lamb»], []⟩, -- Rev.13.8
   ⟨"If any man have an ear, let him hear.", [], []⟩, -- Rev.13.9
   ⟨"He that shall lead into captivity, shall go into captivity: he that shall kill by the sword, must be killed by the sword. Here is the patience and the faith of the saints.", [], []⟩, -- Rev.13.10
-  ⟨"And I saw another beast coming up out of the earth, and he had two horns, like a lamb, and he spoke as a dragon.", [], []⟩, -- Rev.13.11
-  ⟨"And he executed all the power of the former beast in his sight; and he caused the earth, and them that dwell therein, to adore the first beast, whose wound to death was healed.", [], []⟩, -- Rev.13.12
-  ⟨"And he did great signs, so that he made also fire to come down from heaven unto the earth in the sight of men.", [], []⟩, -- Rev.13.13
-  ⟨"And he seduced them that dwell on the earth, for the signs, which were given him to do in the sight of the beast, saying to them that dwell on the earth, that they should make the image of the beast, which had the wound by the sword, and lived.", [], []⟩, -- Rev.13.14
-  ⟨"And it was given him to give life to the image of the beast, and that the image of the beast should speak; and should cause, that whosoever will not adore the image of the beast, should be slain.", [], []⟩, -- Rev.13.15
-  ⟨"And he shall make all, both little and great, rich and poor, freemen and bondmen, to have a character in their right hand, or on their foreheads.", [], []⟩, -- Rev.13.16
-  ⟨"And that no man might buy or sell, but he that hath the character, or the name of the beast, or the number of his name.", [], []⟩, -- Rev.13.17
-  ⟨"Here is wisdom. He that hath understanding, let him count the number of the beast. For it is the number of a man: and the number of him is six hundred sixty-six.", [], []⟩ -- Rev.13.18
+  ⟨"And I saw another beast coming up out of the earth, and he had two horns, like a lamb, and he spoke as a dragon.", [.«earth-beast»], []⟩, -- Rev.13.11
+  ⟨"And he executed all the power of the former beast in his sight; and he caused the earth, and them that dwell therein, to adore the first beast, whose wound to death was healed.", [.«earth-beast», .«sea-beast»], []⟩, -- Rev.13.12
+  ⟨"And he did great signs, so that he made also fire to come down from heaven unto the earth in the sight of men.", [.«earth-beast»], []⟩, -- Rev.13.13
+  ⟨"And he seduced them that dwell on the earth, for the signs, which were given him to do in the sight of the beast, saying to them that dwell on the earth, that they should make the image of the beast, which had the wound by the sword, and lived.", [.«earth-beast», .«sea-beast»], []⟩, -- Rev.13.14
+  ⟨"And it was given him to give life to the image of the beast, and that the image of the beast should speak; and should cause, that whosoever will not adore the image of the beast, should be slain.", [.«earth-beast», .«sea-beast»], []⟩, -- Rev.13.15
+  ⟨"And he shall make all, both little and great, rich and poor, freemen and bondmen, to have a character in their right hand, or on their foreheads.", [.«earth-beast»], []⟩, -- Rev.13.16
+  ⟨"And that no man might buy or sell, but he that hath the character, or the name of the beast, or the number of his name.", [.«earth-beast», .«sea-beast»], []⟩, -- Rev.13.17
+  ⟨"Here is wisdom. He that hath understanding, let him count the number of the beast. For it is the number of a man: and the number of him is six hundred sixty-six.", [.«sea-beast»], []⟩ -- Rev.13.18
 ]
 
 def chapter14 : Chapter := #[
-  ⟨"And I beheld, and lo a lamb stood upon mount Sion, and with him an hundred forty-four thousand, having his name, and the name of his Father, written on their foreheads.", [.«jerusalem», .«sion»], []⟩, -- Rev.14.1
+  ⟨"And I beheld, and lo a lamb stood upon mount Sion, and with him an hundred forty-four thousand, having his name, and the name of his Father, written on their foreheads.", [.«jerusalem», .«sion», .«the-lamb»], []⟩, -- Rev.14.1
   ⟨"And I heard a voice from heaven, as the noise of many waters, and as the voice of great thunder; and the voice which I heard, was as the voice of harpers, harping on their harps.", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.14.2
-  ⟨"And they sung as it were a new canticle, before the throne, and before the four living creatures, and the ancients; and no man could say the canticle, but those hundred forty-four thousand, who were purchased from the earth.", [], []⟩, -- Rev.14.3
+  ⟨"And they sung as it were a new canticle, before the throne, and before the four living creatures, and the ancients; and no man could say the canticle, but those hundred forty-four thousand, who were purchased from the earth.", [.«elders-throne»], []⟩, -- Rev.14.3
   ⟨"These are they who were not defiled with women: for they are virgins. These follow the Lamb whithersoever he goeth. These were purchased from among men, the firstfruits to God and to the Lamb:", [.«god», .«lord», .«the-lamb»], []⟩, -- Rev.14.4
   ⟨"And in their mouth there was found no lie; for they are without spot before the throne of God.", [.«god», .«lord»], []⟩, -- Rev.14.5
   ⟨"And I saw another angel flying through the midst of heaven, having the eternal gospel, to preach unto them that sit upon the earth, and over every nation, and tribe, and tongue, and people:", [], []⟩, -- Rev.14.6
@@ -289,9 +289,9 @@ def chapter14 : Chapter := #[
   ⟨"And the smoke of their torments shall ascend up for ever and ever: neither have they rest day nor night, who have adored the beast, and his image, and whoever receiveth the character of his name.", [], []⟩, -- Rev.14.11
   ⟨"Here is the patience of the saints, who keep the commandments of God, and the faith of Jesus.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Rev.14.12
   ⟨"And I heard a voice from heaven, saying to me: Write: Blessed are the dead, who die in the Lord. From henceforth now, saith the Spirit, that they may rest from their labours; for their works follow them.", [.«lord», .«lord-douay»], []⟩, -- Rev.14.13
-  ⟨"And I saw, and behold a white cloud; and upon the cloud one sitting like to the Son of man, having on his head a crown of gold, and in his hand a sharp sickle.", [], []⟩, -- Rev.14.14
-  ⟨"And another angel came out from the temple crying with a loud voice to him that sat upon the cloud: Thrust in thy sickle, and reap, because the hour is come to reap: for the harvest of the earth is ripe.", [], []⟩, -- Rev.14.15
-  ⟨"And he that sat on the cloud thrust his sickle into the earth, and the earth was reaped.", [], []⟩, -- Rev.14.16
+  ⟨"And I saw, and behold a white cloud; and upon the cloud one sitting like to the Son of man, having on his head a crown of gold, and in his hand a sharp sickle.", [], [.«Waters of Revelation»]⟩, -- Rev.14.14
+  ⟨"And another angel came out from the temple crying with a loud voice to him that sat upon the cloud: Thrust in thy sickle, and reap, because the hour is come to reap: for the harvest of the earth is ripe.", [], [.«Waters of Revelation»]⟩, -- Rev.14.15
+  ⟨"And he that sat on the cloud thrust his sickle into the earth, and the earth was reaped.", [], [.«Waters of Revelation»]⟩, -- Rev.14.16
   ⟨"And another angel came out of the temple which is in heaven, he also having a sharp sickle.", [], []⟩, -- Rev.14.17
   ⟨"And another angel came out from the altar, who had power over fire; and he cried with a loud voice to him that had the sharp sickle, saying: Thrust in thy sharp sickle, and gather the clusters of the vineyard of the earth; because the grapes thereof are ripe.", [], []⟩, -- Rev.14.18
   ⟨"And the angel thrust in his sharp sickle into the earth, and gathered the vineyard of the earth, and cast it into the great press of the wrath of God:", [.«god», .«lord»], []⟩, -- Rev.14.19
@@ -314,70 +314,70 @@ def chapter16 : Chapter := #[
   ⟨"And the first went, and poured out his vial upon the earth, and there fell a sore and grievous wound upon men, who had the character of the beast; and upon them that adored the image thereof.", [], []⟩, -- Rev.16.2
   ⟨"And the second angel poured out his vial upon the sea, and there came blood as it were of a dead man; and every living soul died in the sea.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.16.3
   ⟨"And the third poured out his vial upon the rivers and the fountains of waters; and there was made blood.", [], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation»]⟩, -- Rev.16.4
-  ⟨"And I heard the angel of the waters saying: Thou art just, O Lord, who art, and who wast, the Holy One, because thou hast judged these things:", [.«lord», .«lord-douay»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.16.5
+  ⟨"And I heard the angel of the waters saying: Thou art just, O Lord, who art, and who wast, the Holy One, because thou hast judged these things:", [.«angel-waters», .«lord», .«lord-douay»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.16.5
   ⟨"For they have shed the blood of saints and prophets, and thou hast given them blood to drink; for they are worthy.", [], [.«Waters of Revelation»]⟩, -- Rev.16.6
   ⟨"And I heard another, from the altar, saying: Yea, O Lord God Almighty, true and just are thy judgments.", [.«almighty», .«god», .«lord», .«lord-douay»], [.«Waters of Revelation»]⟩, -- Rev.16.7
   ⟨"And the fourth angel poured out his vial upon the sun, and it was given unto him to afflict men with heat and fire:", [], []⟩, -- Rev.16.8
   ⟨"And men were scorched with great heat, and they blasphemed the name of God, who hath power over these plagues, neither did they penance to give him glory.", [.«god», .«lord»], []⟩, -- Rev.16.9
   ⟨"And the fifth angel poured out his vial upon the seat of the beast; and his kingdom became dark, and they gnawed their tongues for pain:", [], []⟩, -- Rev.16.10
   ⟨"And they blasphemed the God of heaven, because of their pains and wounds, and did not penance for their works.", [.«god», .«lord»], []⟩, -- Rev.16.11
-  ⟨"And the sixth angel poured out his vial upon that great river Euphrates; and dried up the water thereof, that a way might be prepared for the kings from the rising of the sun.", [.«euphrates», .«euphrates-douay»], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation», .«Euphrates»]⟩, -- Rev.16.12
-  ⟨"And I saw from the mouth of the dragon, and from the mouth of the beast, and from the mouth of the false prophet, three unclean spirits like frogs.", [.«satan»], []⟩, -- Rev.16.13
+  ⟨"And the sixth angel poured out his vial upon that great river Euphrates; and dried up the water thereof, that a way might be prepared for the kings from the rising of the sun.", [.«euphrates», .«euphrates-douay», .«kings-east»], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation», .«Euphrates»]⟩, -- Rev.16.12
+  ⟨"And I saw from the mouth of the dragon, and from the mouth of the beast, and from the mouth of the false prophet, three unclean spirits like frogs.", [.«false-prophet-rev», .«satan»], []⟩, -- Rev.16.13
   ⟨"For they are the spirits of devils working signs, and they go forth unto the kings of the whole earth, to gather them to battle against the great day of the Almighty God.", [.«almighty», .«god», .«lord»], []⟩, -- Rev.16.14
   ⟨"Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame.", [], []⟩, -- Rev.16.15
   ⟨"And he shall gather them together into a place, which in Hebrew is called Armagedon.", [.«armagedon», .«hebrew», .«hebrew-douay», .«megiddo»], []⟩, -- Rev.16.16
   ⟨"And the seventh angel poured out his vial upon the air, and there came a great voice out of the temple from the throne, saying: It is done.", [], []⟩, -- Rev.16.17
   ⟨"And there were lightnings, and voices, and thunders, and there was a great earthquake, such an one as never had been since men were upon the earth, such an earthquake, so great.", [], []⟩, -- Rev.16.18
-  ⟨"And the great city was divided into three parts; and the cities of the Gentiles fell. And great Babylon came in remembrance before God, to give her the cup of the wine of the indignation of his wrath.", [.«babylon», .«babylon-douay», .«god», .«lord»], []⟩, -- Rev.16.19
+  ⟨"And the great city was divided into three parts; and the cities of the Gentiles fell. And great Babylon came in remembrance before God, to give her the cup of the wine of the indignation of his wrath.", [.«babylon», .«babylon-douay», .«gentile», .«god», .«lord»], []⟩, -- Rev.16.19
   ⟨"And every island fled away, and the mountains were not found.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.16.20
-  ⟨"And great hail, like a talent, came down from heaven upon men: and men blasphemed God for the plague of the hail: because it was exceeding great.", [.«god», .«lord»], []⟩ -- Rev.16.21
+  ⟨"And great hail, like a talent, came down from heaven upon men: and men blasphemed God for the plague of the hail: because it was exceeding great.", [.«god», .«lord»], [.«Waters of Revelation»]⟩ -- Rev.16.21
 ]
 
 def chapter17 : Chapter := #[
-  ⟨"And there came one of the seven angels, who had the seven vials, and spoke with me, saying: Come, I will shew thee the condemnation of the great harlot, who sitteth upon many waters,", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.17.1
-  ⟨"With whom the kings of the earth have committed fornication; and they who inhabit the earth, have been made drunk with the whine of her whoredom.", [], []⟩, -- Rev.17.2
-  ⟨"And he took me away in spirit into the desert. And I saw a woman sitting upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns.", [], []⟩, -- Rev.17.3
-  ⟨"And the woman was clothed round about with purple and scarlet, and gilt with gold, and precious stones and pearls, having a golden cup in her hand, full of the abomination and filthiness of her fornication.", [], []⟩, -- Rev.17.4
-  ⟨"And on her forehead a name was written: A mystery; Babylon the great, the mother of the fornications, and the abominations of the earth.", [.«babylon», .«babylon-douay»], []⟩, -- Rev.17.5
-  ⟨"And I saw the woman drunk with the blood of the saints, and with the blood of the martyrs of Jesus. And I wondered, when I had seen her, with great admiration.", [.«jesus», .«jesus-douay»], []⟩, -- Rev.17.6
-  ⟨"And the angel said to me: Why dost thou wonder? I will tell thee the mystery of the woman, and of the beast which carrieth her, which hath the seven heads and ten horns.", [], []⟩, -- Rev.17.7
+  ⟨"And there came one of the seven angels, who had the seven vials, and spoke with me, saying: Come, I will shew thee the condemnation of the great harlot, who sitteth upon many waters,", [.«woman-waters»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.17.1
+  ⟨"With whom the kings of the earth have committed fornication; and they who inhabit the earth, have been made drunk with the wine of her whoredom.", [.«woman-waters»], []⟩, -- Rev.17.2
+  ⟨"And he took me away in spirit into the desert. And I saw a woman sitting upon a scarlet coloured beast, full of names of blasphemy, having seven heads and ten horns.", [.«woman-waters»], []⟩, -- Rev.17.3
+  ⟨"And the woman was clothed round about with purple and scarlet, and gilt with gold, and precious stones and pearls, having a golden cup in her hand, full of the abomination and filthiness of her fornication.", [.«woman-waters»], []⟩, -- Rev.17.4
+  ⟨"And on her forehead a name was written: A mystery; Babylon the great, the mother of the fornications, and the abominations of the earth.", [.«babylon», .«babylon-douay», .«woman-waters»], []⟩, -- Rev.17.5
+  ⟨"And I saw the woman drunk with the blood of the saints, and with the blood of the martyrs of Jesus. And I wondered, when I had seen her, with great admiration.", [.«jesus», .«jesus-douay», .«woman-waters»], []⟩, -- Rev.17.6
+  ⟨"And the angel said to me: Why dost thou wonder? I will tell thee the mystery of the woman, and of the beast which carrieth her, which hath the seven heads and ten horns.", [.«woman-waters»], []⟩, -- Rev.17.7
   ⟨"The beast, which thou sawest, was, and is not, and shall come up out of the bottomless pit, and go into destruction: and the inhabitants on the earth (whose names are not written in the book of life from the foundation of the world) shall wonder, seeing the beast that was, and is not.", [], []⟩, -- Rev.17.8
-  ⟨"And here is the understanding that hath wisdom. The seven heads are seven mountains, upon which the woman sitteth, and they are seven kings:", [], []⟩, -- Rev.17.9
+  ⟨"And here is the understanding that hath wisdom. The seven heads are seven mountains, upon which the woman sitteth, and they are seven kings:", [.«woman-waters»], []⟩, -- Rev.17.9
   ⟨"Five are fallen, one is, and the other is not yet come: and when he is come, he must remain a short time.", [], []⟩, -- Rev.17.10
   ⟨"And the beast which was, and is not: the same also is the eighth, and is of the seven, and goeth into destruction.", [], []⟩, -- Rev.17.11
   ⟨"And the ten horns which thou sawest, are ten kings, who have not yet received a kingdom, but shall receive power as kings one hour after the beast.", [], []⟩, -- Rev.17.12
   ⟨"These have one design: and their strength and power they shall deliver to the beast.", [], []⟩, -- Rev.17.13
   ⟨"These shall fight with the Lamb, and the Lamb shall overcome them, because he is Lord of lords, and King of kings, and they that are with him are called, and elect, and faithful.", [.«lord», .«lord-douay», .«the-lamb»], []⟩, -- Rev.17.14
-  ⟨"And he said to me: The waters which thou sawest, where the harlot sitteth, are peoples, and nations, and tongues.", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.17.15
-  ⟨"And the ten horns which thou sawest in the beast: these shall hate the harlot, and shall make her desolate and naked, and shall eat her flesh, and shall burn her with fire.", [], []⟩, -- Rev.17.16
+  ⟨"And he said to me: The waters which thou sawest, where the harlot sitteth, are peoples, and nations, and tongues.", [.«woman-waters»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.17.15
+  ⟨"And the ten horns which thou sawest in the beast: these shall hate the harlot, and shall make her desolate and naked, and shall eat her flesh, and shall burn her with fire.", [.«woman-waters»], []⟩, -- Rev.17.16
   ⟨"For God hath given into their hearts to do that which pleaseth him: that they give their kingdom to the beast, till the words of God be fulfilled.", [.«god», .«lord»], []⟩, -- Rev.17.17
-  ⟨"And the woman which thou sawest, is the great city, which hath kingdom over the kings of the earth.", [], []⟩ -- Rev.17.18
+  ⟨"And the woman which thou sawest, is the great city, which hath kingdom over the kings of the earth.", [.«woman-waters»], []⟩ -- Rev.17.18
 ]
 
 def chapter18 : Chapter := #[
   ⟨"And after these things, I saw another angel come down from heaven, having great power: and the earth was enlightened with his glory.", [], []⟩, -- Rev.18.1
   ⟨"And he cried out with a strong voice, saying: Babylon the great is fallen, is fallen; and is become the habitation of devils, and the hold of every unclean spirit, and the hold of every unclean and hateful bird:", [.«babylon», .«babylon-douay»], []⟩, -- Rev.18.2
-  ⟨"Because all nations have drunk of the wine of the wrath of her fornication; and the kings of the earth have committed fornication with her; and the merchants of the earth have been made rich by the power of her delicacies.", [], []⟩, -- Rev.18.3
+  ⟨"Because all nations have drunk of the wine of the wrath of her fornication; and the kings of the earth have committed fornication with her; and the merchants of the earth have been made rich by the power of her delicacies.", [.«kings-babylon», .«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.3
   ⟨"And I heard another voice from heaven, saying: Go out from her, my people; that you be not partakers of her sins, and that you receive not of her plagues.", [], []⟩, -- Rev.18.4
   ⟨"For her sins have reached unto heaven, and the Lord hath remembered her iniquities.", [.«lord», .«lord-douay»], []⟩, -- Rev.18.5
   ⟨"Render to her as she also hath rendered to you; and double unto her double according to her works: in the cup wherein she hath mingled, mingle ye double unto her.", [], []⟩, -- Rev.18.6
   ⟨"As much as she hath glorified herself, and lived in delicacies, so much torment and sorrow give ye to her; because she saith in her heart: I sit a queen, and am no widow; and sorrow I shall not see.", [], []⟩, -- Rev.18.7
   ⟨"Therefore shall her plagues come in one day, death, and mourning, and famine, and she shall be burnt with the fire; because God is strong, who shall judge her.", [.«god», .«lord»], []⟩, -- Rev.18.8
-  ⟨"And the kings of the earth, who have committed fornication, and lived in delicacies with her, shall weep, and bewail themselves over her, when they shall see the smoke of her burning:", [], [.«Waters of Revelation»]⟩, -- Rev.18.9
-  ⟨"Standing afar off for fear of her torments, saying: Alas! alas! that great city Babylon, that mighty city: for in one hour is thy judgment come.", [.«babylon», .«babylon-douay»], [.«Waters of Revelation»]⟩, -- Rev.18.10
-  ⟨"And the merchants of the earth shall weep, and mourn over her: for no man shall buy their merchandise any more.", [], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.11
-  ⟨"Merchandise of gold and silver, and precious stones; and of pearls, and fine linen, and purple, and silk, and scarlet, and all thyine wood, and all manner of vessels of ivory, and all manner of vessels of precious stone, and of brass, and of iron, and of marble,", [], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.12
-  ⟨"And cinnamon, and odours, and ointment, and frankincense, and wine, and oil, and fine flour, and wheat, and beasts, and sheep, and horses, and chariots, and slaves, and souls of men.", [], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.13
-  ⟨"And the fruits of the desire of thy soul are departed from thee, and all fat and goodly things are perished from thee, and they shall find them no more at all.", [], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.14
-  ⟨"The merchants of these things, who were made rich, shall stand afar off from her, for fear of her torments, weeping and mourning.", [], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.15
-  ⟨"And saying: Alas! alas! that great city, which was clothed with fine linen, and purple, and scarlet, and was gilt with gold, and precious stones, and pearls.", [], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.16
-  ⟨"For in one hour are so great riches come to nought; and every shipmaster, and all that sail into the lake, and mariners, and as many as work in the sea, stood afar off.", [], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Rivers & crossings», .«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.17
-  ⟨"And cried, seeing the place of her burning, saying: What city is like to this great city?", [], [.«Waters of Revelation», .«Fleets & trade», .«Ships & boats»]⟩, -- Rev.18.18
-  ⟨"And they cast dust upon their heads, and cried, weeping and mourning, saying: Alas! alas! that great city, wherein all were made rich, that had ships at sea, by reason of her prices: for in one hour she is made desolate.", [], [.«Ships & boats», .«Seas & shores», .«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.19
-  ⟨"Rejoice over her, thou heaven, and ye holy apostles and prophets; for God hath judged your judgment on her.", [.«god», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.18.20
-  ⟨"And a mighty angel took up a stone, as it were a great millstone, and cast it into the sea, saying: With such violence as this shall Babylon, that great city, be thrown down, and shall be found no more at all.", [.«babylon», .«babylon-douay»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.18.21
+  ⟨"And the kings of the earth, who have committed fornication, and lived in delicacies with her, shall weep, and bewail themselves over her, when they shall see the smoke of her burning:", [.«kings-babylon»], [.«Waters of Revelation»]⟩, -- Rev.18.9
+  ⟨"Standing afar off for fear of her torments, saying: Alas! alas! that great city Babylon, that mighty city: for in one hour is thy judgment come.", [.«babylon», .«babylon-douay», .«kings-babylon»], [.«Waters of Revelation»]⟩, -- Rev.18.10
+  ⟨"And the merchants of the earth shall weep, and mourn over her: for no man shall buy their merchandise any more.", [.«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.11
+  ⟨"Merchandise of gold and silver, and precious stones; and of pearls, and fine linen, and purple, and silk, and scarlet, and all thyine wood, and all manner of vessels of ivory, and all manner of vessels of precious stone, and of brass, and of iron, and of marble,", [.«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.12
+  ⟨"And cinnamon, and odours, and ointment, and frankincense, and wine, and oil, and fine flour, and wheat, and beasts, and sheep, and horses, and chariots, and slaves, and souls of men.", [.«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.13
+  ⟨"And the fruits of the desire of thy soul are departed from thee, and all fat and goodly things are perished from thee, and they shall find them no more at all.", [.«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.14
+  ⟨"The merchants of these things, who were made rich, shall stand afar off from her, for fear of her torments, weeping and mourning.", [.«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.15
+  ⟨"And saying: Alas! alas! that great city, which was clothed with fine linen, and purple, and scarlet, and was gilt with gold, and precious stones, and pearls.", [.«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.16
+  ⟨"For in one hour are so great riches come to nought; and every shipmaster, and all that sail into the lake, and mariners, and as many as work in the sea, stood afar off.", [.«mariners-babylon», .«merchants-babylon»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Rivers & crossings», .«Waters of Revelation», .«Fleets & trade», .«Story passages»]⟩, -- Rev.18.17
+  ⟨"And cried, seeing the place of her burning, saying: What city is like to this great city?", [.«mariners-babylon»], [.«Waters of Revelation», .«Fleets & trade», .«Ships & boats», .«Story passages»]⟩, -- Rev.18.18
+  ⟨"And they cast dust upon their heads, and cried, weeping and mourning, saying: Alas! alas! that great city, wherein all were made rich, that had ships at sea, by reason of her prices: for in one hour she is made desolate.", [.«mariners-babylon», .«shipowners-babylon»], [.«Ships & boats», .«Seas & shores», .«Waters of Revelation», .«Fleets & trade», .«Story passages»]⟩, -- Rev.18.19
+  ⟨"Rejoice over her, thou heaven, and ye holy apostles and prophets; for God hath judged your judgment on her.", [.«god», .«lord»], [.«Waters of Revelation», .«Story passages»]⟩, -- Rev.18.20
+  ⟨"And a mighty angel took up a stone, as it were a great millstone, and cast it into the sea, saying: With such violence as this shall Babylon, that great city, be thrown down, and shall be found no more at all.", [.«angel-millstone», .«babylon», .«babylon-douay»], [.«Seas & shores», .«Waters of Revelation», .«Story passages»]⟩, -- Rev.18.21
   ⟨"And the voice of harpers, and of musicians, and of them that play on the pipe, and on the trumpet, shall no more be heard at all in thee; and no craftsman of any art whatsoever shall be found any more at all in thee; and the sound of the mill shall be heard no more at all in thee;", [], []⟩, -- Rev.18.22
-  ⟨"And the light of the lamp shall shine no more at all in thee; and the voice of the bridegroom and the bride shall be heard no more at all in thee: for thy merchants were the great men of the earth, for all nations have been deceived by thy enchantments.", [], []⟩, -- Rev.18.23
+  ⟨"And the light of the lamp shall shine no more at all in thee; and the voice of the bridegroom and the bride shall be heard no more at all in thee: for thy merchants were the great men of the earth, for all nations have been deceived by thy enchantments.", [.«merchants-babylon»], [.«Waters of Revelation», .«Fleets & trade»]⟩, -- Rev.18.23
   ⟨"And in her was found the blood of prophets and of saints, and of all that were slain upon the earth.", [], []⟩ -- Rev.18.24
 ]
 
@@ -385,7 +385,7 @@ def chapter19 : Chapter := #[
   ⟨"After these things I heard as it were the voice of much people in heaven, saying: Alleluia. Salvation, and glory, and power is to our God.", [.«alleluia», .«god», .«lord»], []⟩, -- Rev.19.1
   ⟨"For true and just are his judgments, who hath judged the great harlot which corrupted the earth with her fornication, and hath revenged the blood of his servants, at her hands.", [], []⟩, -- Rev.19.2
   ⟨"And again they said: Alleluia. And her smoke ascendeth for ever and ever.", [.«alleluia»], []⟩, -- Rev.19.3
-  ⟨"And the four and twenty ancients, and the four living creatures fell down and adored God that sitteth upon the throne, saying: Amen; Alleluia.", [.«alleluia», .«god», .«lord»], []⟩, -- Rev.19.4
+  ⟨"And the four and twenty ancients, and the four living creatures fell down and adored God that sitteth upon the throne, saying: Amen; Alleluia.", [.«alleluia», .«elders-throne», .«god», .«lord»], []⟩, -- Rev.19.4
   ⟨"And a voice came out from the throne, saying: Give praise to our God, all ye his servants; and you that fear him, little and great.", [.«god», .«lord»], []⟩, -- Rev.19.5
   ⟨"And I heard as it were the voice of a great multitude, and as the voice of many waters, and as the voice of great thunders, saying, Alleluia: for the Lord our God the Almighty hath reigned.", [.«alleluia», .«almighty», .«god», .«lord», .«lord-douay»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.19.6
   ⟨"Let us be glad and rejoice, and give glory to him; for the marriage of the Lamb is come, and his wife hath prepared herself.", [.«the-lamb»], []⟩, -- Rev.19.7
@@ -401,7 +401,7 @@ def chapter19 : Chapter := #[
   ⟨"And I saw an angel standing in the sun, and he cried with a loud voice, saying to all the birds that did fly through the midst of heaven: Come, gather yourselves together to the great supper of God:", [.«god», .«lord»], []⟩, -- Rev.19.17
   ⟨"That you may eat the flesh of kings, and the flesh of tribunes, and the flesh of mighty men, and the flesh of horses, and of them that sit on them, and the flesh of all freemen and bondmen, and of little and of great.", [], []⟩, -- Rev.19.18
   ⟨"And I saw the beast, and the kings of the earth, and their armies gathered together to make war with him that sat upon the horse, and with his army.", [], []⟩, -- Rev.19.19
-  ⟨"And the beast was taken, and with him the false prophet, who wrought signs before him, wherewith he seduced them who received the character of the beast, and who adored his image. These two were cast alive into the pool of fire, burning with brimstone.", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.19.20
+  ⟨"And the beast was taken, and with him the false prophet, who wrought signs before him, wherewith he seduced them who received the character of the beast, and who adored his image. These two were cast alive into the pool of fire, burning with brimstone.", [.«false-prophet-rev»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.19.20
   ⟨"And the rest were slain by the sword of him that sitteth upon the horse, which proceedeth out of his mouth; and all the birds were filled with their flesh.", [], []⟩ -- Rev.19.21
 ]
 
@@ -415,7 +415,7 @@ def chapter20 : Chapter := #[
   ⟨"And when the thousand years shall be finished, Satan shall be loosed out of his prison, and shall go forth, and seduce the nations, which are over the four quarters of the earth, Gog, and Magog, and shall gather them together to battle, the number of whom is as the sand of the sea.", [.«gog», .«magog», .«satan»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.20.7
   ⟨"And they came upon the breadth of the earth, and encompassed the camp of the saints, and the beloved city.", [], [.«Waters of Revelation»]⟩, -- Rev.20.8
   ⟨"And there came down fire from God out of heaven, and devoured them; and the devil, who seduced them, was cast into the pool of fire and brimstone, where both the beast", [.«god», .«lord», .«satan»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.20.9
-  ⟨"And the false prophet shall be tormented day and night for ever and ever.", [], [.«Waters of Revelation»]⟩, -- Rev.20.10
+  ⟨"And the false prophet shall be tormented day and night for ever and ever.", [.«false-prophet-rev»], [.«Waters of Revelation»]⟩, -- Rev.20.10
   ⟨"And I saw a great white throne, and one sitting upon it, from whose face the earth and heaven fled away, and there was no place found for them.", [], []⟩, -- Rev.20.11
   ⟨"And I saw the dead, great and small, standing in the presence of the throne, and the books were opened; and another book was opened, which is the book of life; and the dead were judged by those things which were written in the books, according to their works.", [], []⟩, -- Rev.20.12
   ⟨"And the sea gave up the dead that were in it, and death and hell gave up their dead that were in them; and they were judged every one according to their works.", [.«sheol»], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.20.13
@@ -425,15 +425,15 @@ def chapter20 : Chapter := #[
 
 def chapter21 : Chapter := #[
   ⟨"And I saw a new heaven and a new earth. For the first heaven and the first earth was gone, and the sea is now no more.", [], [.«Seas & shores», .«Waters of Revelation»]⟩, -- Rev.21.1
-  ⟨"And I John saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband.", [.«god», .«jerusalem», .«jerusalem-douay», .«john-douay», .«john-g2491h», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.21.2
+  ⟨"And I John saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband.", [.«god», .«jerusalem», .«jerusalem-douay», .«john-douay», .«john-patmos», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.21.2
   ⟨"And I heard a great voice from the throne, saying: Behold the tabernacle of God with men, and he will dwell with them. And they shall be his people; and God himself with them shall be their God.", [.«god», .«lord»], []⟩, -- Rev.21.3
-  ⟨"And God shall wipe away all tears from their eyes: and death shall be no more, nor mourning, nor crying, nor sorrow shall be any more, for the former things are passed away.", [.«god», .«lord»], []⟩, -- Rev.21.4
+  ⟨"And God shall wipe away all tears from their eyes: and death shall be no more, nor mourning, nor crying, nor sorrow shall be any more, for the former things are passed away.", [.«god», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.21.4
   ⟨"And he that sat on the throne, said: Behold, I make all things new. And he said to me: Write, for these words are most faithful and true.", [], []⟩, -- Rev.21.5
   ⟨"And he said to me: It is done. I am Alpha and Omega; the beginning and the end. To him that thirsteth, I will give of the fountain of the water of life, freely.", [.«alpha», .«omega»], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.21.6
   ⟨"He that shall overcome shall possess these things, and I will be his God; and he shall be my son.", [.«god», .«lord»], [.«Waters of Revelation»]⟩, -- Rev.21.7
   ⟨"But the fearful, and unbelieving, and the abominable, and murderers, and whoremongers, and sorcerers, and idolaters, and all liars, they shall have their portion in the pool burning with fire and brimstone, which is the second death.", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.21.8
-  ⟨"And there came one of the seven angels, who had the vials full of the seven last plagues, and spoke with me, saying: Come, and I will shew thee the bride, the wife of the Lamb.", [.«the-lamb»], []⟩, -- Rev.21.9
-  ⟨"And he took me up in spirit to a great and high mountain: and he shewed me the holy city Jerusalem coming down out of heaven from God,", [.«god», .«jerusalem», .«jerusalem-douay», .«lord»], []⟩, -- Rev.21.10
+  ⟨"And there came one of the seven angels, who had the vials full of the seven last plagues, and spoke with me, saying: Come, and I will shew thee the bride, the wife of the Lamb.", [.«bride-city», .«the-lamb»], []⟩, -- Rev.21.9
+  ⟨"And he took me up in spirit to a great and high mountain: and he shewed me the holy city Jerusalem coming down out of heaven from God,", [.«bride-city», .«god», .«jerusalem», .«jerusalem-douay», .«lord»], []⟩, -- Rev.21.10
   ⟨"Having the glory of God, and the light thereof was like to a precious stone, as to the jasper stone, even as crystal.", [.«god», .«lord»], []⟩, -- Rev.21.11
   ⟨"And it had a wall great and high, having twelve gates, and in the gates twelve angels, and names written thereon, which are the names of the twelve tribes of the children of Israel.", [.«israel», .«israel-douay»], []⟩, -- Rev.21.12
   ⟨"On the east, three gates: and on the north, three gates: and on the south, three gates: and on the west, three gates.", [], []⟩, -- Rev.21.13
@@ -461,13 +461,13 @@ def chapter22 : Chapter := #[
   ⟨"And night shall be no more: and they shall not need the light of the lamp, nor the light of the sun, because the Lord God shall enlighten them, and they shall reign for ever and ever.", [.«god», .«lord», .«lord-douay»], [.«Waters of Revelation», .«Wells & water», .«Rivers & crossings», .«Story passages»]⟩, -- Rev.22.5
   ⟨"And he said to me: These words are most faithful and true. And the Lord God of the spirits of the prophets sent his angel to shew his servants the things which must be done shortly.", [.«god», .«lord», .«lord-douay»], []⟩, -- Rev.22.6
   ⟨"And, Behold I come quickly. Blessed is he that keepeth the words of the prophecy of this book.", [], []⟩, -- Rev.22.7
-  ⟨"And I, John, who have heard and seen these things. And after I had heard and seen, I fell down to adore before the feet of the angel, who shewed me these things.", [.«john-douay», .«john-g2491h»], []⟩, -- Rev.22.8
+  ⟨"And I, John, who have heard and seen these things. And after I had heard and seen, I fell down to adore before the feet of the angel, who shewed me these things.", [.«john-douay», .«john-patmos»], []⟩, -- Rev.22.8
   ⟨"And he said to me: See thou do it not: for I am thy fellow servant, and of thy brethren the prophets, and of them that keep the words of the prophecy of this book. Adore God.", [.«god», .«lord»], []⟩, -- Rev.22.9
   ⟨"And he saith to me: Seal not the words of the prophecy of this book: for the time is at hand.", [], []⟩, -- Rev.22.10
   ⟨"He that hurteth, let him hurt still: and he that is filthy, let him be filthy still: and he that is just, let him be justified still: and he that is holy, let him be sanctified still.", [], []⟩, -- Rev.22.11
   ⟨"Behold, I come quickly; and my reward is with me, to render to every man according to his works.", [], []⟩, -- Rev.22.12
   ⟨"I am Alpha and Omega, the first and the last, the beginning and the end.", [.«alpha», .«omega»], []⟩, -- Rev.22.13
-  ⟨"Blessed are they that wash their robes in the blood of the Lamb: that they may have a right to the tree of life, and may enter in by the gates into the city.", [.«the-lamb»], []⟩, -- Rev.22.14
+  ⟨"Blessed are they that wash their robes in the blood of the Lamb: that they may have a right to the tree of life, and may enter in by the gates into the city.", [.«the-lamb»], [.«Waters of Revelation»]⟩, -- Rev.22.14
   ⟨"Without are dogs, and sorcerers, and unchaste, and murderers, and servers of idols, and every one that loveth and maketh a lie.", [], []⟩, -- Rev.22.15
   ⟨"I Jesus have sent my angel, to testify to you these things in the churches. I am the root and stock of David, the bright and morning star.", [.«david», .«david-douay», .«jesus», .«jesus-douay»], []⟩, -- Rev.22.16
   ⟨"And the spirit and the bride say: Come. And he that heareth, let him say: Come. And he that thirsteth, let him come: and he that will, let him take the water of life, freely.", [], [.«Wells & water», .«Waters of Revelation»]⟩, -- Rev.22.17

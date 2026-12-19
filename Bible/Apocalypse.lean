@@ -93,7 +93,7 @@ theorem dead {Person : Type} (sea death hades judged : Person → Prop)
   rintro ⟨p,s,n⟩
   exact n (all p (.inl s))
 
-/-! Rev.21.1 Rev.21.2 Rev.22.1 Rev.22.2 | john-g2491h jerusalem the-lamb | Does the absence of the sea exclude the river in the city?
+/-! Rev.21.1 Rev.21.2 Rev.22.1 Rev.22.2 | john-patmos jerusalem the-lamb | Does the absence of the sea exclude the river in the city?
 Take the two observations together. The vision of the river rules out treating the presence of any river as sufficient for the presence of a sea. -/
 theorem newCity (sea river : Prop) (gone : ¬ sea) (shown : river) : ¬ (river → sea) := by
   exact fun rule => gone (rule shown)

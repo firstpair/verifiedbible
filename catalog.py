@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parent
 GROUPS={'People':'person','Peoples':'people','Places':'place','Spellings':'spelling','Other':'other'}
 
 def render(entries,links):
-    lines=['import VerifiedTalmud.Catalog','',
+    lines=['import VerifiedTalmud.CatalogAdditions','',
        '/-! Directory identifiers for Bible.yachts. Shared identifications are editorial.',
        'Unshared people use a separate slug prefix. A spelling is a lexical entry. -/',
        'namespace Bible.Catalog','',

@@ -27,7 +27,7 @@ theorem household (reigns : Talmud.Person → Catalog.Entry → Prop)
 
 /-! Luk.1.8 Luk.1.9 Luk.1.10 Luk.1.11 Luk.1.12 Luk.1.19 Luk.1.20 Luk.1.21 Luk.1.22 | zechariah gabriel | Who sees the messenger and who has to infer what occurred inside?
 The lot sends Zachary in to burn incense while the people pray outside. Gabriel stands beside the altar. The people wait, then see signs from a man who cannot speak and infer a vision. Their route to the conclusion passes through the delay and the signs. His encounter precedes both their inference and any spoken account by him. -/
-theorem incense (meets : Talmud.Person → Catalog.Entry → Nat)
+theorem incense (meets : Talmud.Person → Talmud.Person → Nat)
     (exits : Talmud.Person → Nat)
     (infer speech : Nat)
     (inside : meets Catalog.zechariah Catalog.gabriel < exits Catalog.zechariah)
@@ -48,7 +48,7 @@ theorem task (told mother turns like : Talmud.Person → Talmud.Person → Prop)
 
 /-! Luk.1.18 Luk.1.19 Luk.1.20 Luk.1.21 Luk.1.22 Luk.1.23 Luk.1.24 Luk.1.57 Luk.1.63 Luk.1.64 | gabriel zechariah elizabeth john | When does the loss of speech end relative to the promise of a child?
 The question about age receives Gabriel’s sign of silence. The priest finishes his service and returns home before Elizabeth conceives. The birth and the writing of the name intervene before speech is restored. The sign therefore outlasts the days of service and extends past the birth. -/
-theorem interval (answers : Catalog.Entry → Talmud.Person → Nat)
+theorem interval (answers : Talmud.Person → Talmud.Person → Nat)
     (home writes speaks : Talmud.Person → Nat)
     (conceives birth : Talmud.Person → Nat)
     (sign : answers Catalog.gabriel Catalog.zechariah < home Catalog.zechariah)
@@ -60,7 +60,7 @@ theorem interval (answers : Catalog.Entry → Talmud.Person → Nat)
 
 /-! Luk.1.23 Luk.1.24 Luk.1.25 Luk.1.26 Luk.1.27 Luk.1.36 | elizabeth gabriel mary nazareth galilee | Whose sixth month fixes the timing of the message in Nazareth?
 Elizabeth withdraws for five months after conceiving. Gabriel is sent to Mary in Nazareth of Galilee. The reply to Mary identifies the sixth month as Elizabeth’s. Numbering months from one puts the visit immediately after the five completed months without requiring a date on a civil calendar. -/
-theorem months (toTown : Catalog.Entry → Talmud.Person → Catalog.Entry)
+theorem months (toTown : Talmud.Person → Talmud.Person → Catalog.Entry)
     (inRegion : Catalog.Entry → Catalog.Entry)
     (completed current : Talmud.Person → Nat)
     (five : completed Catalog.elizabeth = 5)

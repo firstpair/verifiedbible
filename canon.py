@@ -263,7 +263,7 @@ def check(dependency):
     assert revision.strip() == pin, 'Wrong VerifiedTalmud revision'
     assert Path('Bible/Catalog.lean').read_text() == catalog.render(*catalog.directory())
     build = ROOT / '.lake/audit'
-    compile_sources(dependency, build, ['VerifiedTalmud.Catalog'])
+    compile_sources(dependency, build, ['VerifiedTalmud.CatalogAdditions'])
     def compile_lean(name):
         src = Path(name + '.lean')
         obj = build / (name + '.olean')
