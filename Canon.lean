@@ -40,4 +40,49 @@ theorem basin_is_not_shore :
     rw [hw] at contains
     contradiction
 
+section
+set_option maxRecDepth 8192
+
+/-- The Douay alphabetic Psalm has exactly 22 stanzas of eight lines.
+    Both coordinates are zero-based and the reader address is one-based. -/
+theorem psalm_stanzas (v : Nat) :
+    (∃ line, (⟨.Psa, 118, v⟩, line) ∈ rows library) ↔
+    ∃ stanza : Fin 22, ∃ offset : Fin 8, v = 8 * stanza.val + offset.val + 1 := by
+  simp only [mem_rows]
+  cases v with
+  | zero =>
+    constructor
+    · rintro ⟨_, h⟩
+      contradiction
+    · rintro ⟨s, t, h⟩
+      omega
+  | succ n =>
+    change (∃ line, BPsa.chapter118[n]? = some line) ↔ _
+    have len : BPsa.chapter118.size = 176 := rfl
+    constructor
+    · rintro ⟨line, h⟩
+      have hlt := (Array.getElem?_eq_some_iff.mp h).choose
+      exact ⟨⟨n / 8, by omega⟩, ⟨n % 8, by omega⟩, by dsimp; omega⟩
+    · rintro ⟨s, t, h⟩
+      exact ⟨_, Array.getElem?_eq_getElem (by omega : n < BPsa.chapter118.size)⟩
+
+/-- In the Douay text the ships and the dragon share a single verse. -/
+theorem ships_and_dragon :
+    (⟨.Psa, 103, 26⟩ : Ref) ∈ atWater library .leviathan .«Ships & boats» ∧
+    (⟨.Psa, 103, 26⟩ : Ref) ∈ byWater library .«Fish & fishing» := by
+  rw [same_verse, mem_byName, mem_byWater, mem_byWater]
+  exact ⟨⟨⟨_, rfl, by decide⟩, ⟨_, rfl, by decide⟩⟩, ⟨_, rfl, by decide⟩⟩
+
+/-- The two punctuation patterns of the thanksgiving in the four rescues. -/
+theorem merchant_refrain :
+    textAt ⟨.Psa, 106, 8⟩ = textAt ⟨.Psa, 106, 21⟩ ∧
+    textAt ⟨.Psa, 106, 15⟩ = textAt ⟨.Psa, 106, 31⟩ ∧
+    textAt ⟨.Psa, 106, 31⟩ = some
+      "Let the mercies of the Lord give glory to him, and his wonderful works to the children of men." ∧
+    textAt ⟨.Psa, 106, 8⟩ = some
+      "Let the mercies of the Lord give glory to him: and his wonderful works to the children of men." := by
+  exact ⟨rfl, rfl, rfl, rfl⟩
+
+end
+
 end Bible.Canon

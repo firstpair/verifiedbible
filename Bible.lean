@@ -398,3 +398,14 @@ import Bible.MachabeesSuccession
 import Bible.NehemiasFire
 import Bible.MachabeesTestimony
 import Bible.MachabeesPeace
+import Bible.PsalmsPaths
+import Bible.PsalmsSanctuary
+import Bible.PsalmsWaiting
+import Bible.PsalmsReturn
+import Bible.PsalmsKingdom
+import Bible.PsalmsMemory
+import Bible.PsalmsThrone
+import Bible.PsalmsWorks
+import Bible.PsalmsPraise
+import Bible.PsalmsAlphabet
+import Bible.PsalmsAscent

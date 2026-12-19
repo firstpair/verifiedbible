@@ -103,7 +103,7 @@ def chapter7 : Chapter := #[
   ⟨"And in it he hath prepared the instruments of death, he hath made ready his arrows for them that burn.", [], []⟩, -- Psa.7.14
   ⟨"Behold he hath been in labour with injustice; he hath conceived sorrow, and brought forth iniquity.", [], []⟩, -- Psa.7.15
   ⟨"He hath opened a pit and dug it; and he is fallen into the hole he made.", [], []⟩, -- Psa.7.16
-  ⟨"His sorrow shall be turned on his own head: and his iniquity shall comedown upon his crown.", [], []⟩, -- Psa.7.17
+  ⟨"His sorrow shall be turned on his own head: and his iniquity shall come down upon his crown.", [], []⟩, -- Psa.7.17
   ⟨"I will give glory to the Lord according to his justice: and will sing to the name of the Lord the most high.", [.«lord», .«lord-douay»], []⟩ -- Psa.7.18
 ]
 
@@ -112,7 +112,7 @@ def chapter8 : Chapter := #[
   ⟨"O Lord our Lord, how admirable is thy name in the whole earth! For thy magnificence is elevated above the heavens.", [.«lord», .«lord-douay»], []⟩, -- Psa.8.2
   ⟨"Out of the mouth of infants and of sucklings thou hast perfected praise, because of thy enemies, that thou mayst destroy the enemy and the avenger.", [], []⟩, -- Psa.8.3
   ⟨"For I will behold thy heavens, the works of thy fingers: the moon and the stars which thou hast founded.", [], []⟩, -- Psa.8.4
-  ⟨"What is man that thou art mindful of him? or the son of man that thou visitest hi?", [], []⟩, -- Psa.8.5
+  ⟨"What is man that thou art mindful of him? or the son of man that thou visitest him?", [], []⟩, -- Psa.8.5
   ⟨"Thou hast made him a little less than the angels, thou hast crowned him with glory and honour:", [], []⟩, -- Psa.8.6
   ⟨"And hast set him over the works of thy hands.", [], []⟩, -- Psa.8.7
   ⟨"Thou hast subjected all things under his feet, all sheep and oxen: moreover the beasts also of the fields.", [], []⟩, -- Psa.8.8
@@ -133,7 +133,7 @@ def chapter9 : Chapter := #[
   ⟨"And the Lord is become a refuge for the poor: a helper in due time in tribulation.", [.«lord», .«lord-douay»], []⟩, -- Psa.9.10
   ⟨"And let them trust in thee who know thy name: for thou hast not forsaken them that seek thee, O Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.9.11
   ⟨"Sing ye to the Lord, who dwelleth in Sion: declare his ways among the Gentiles:", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Psa.9.12
-  ⟨"For requiring their blood he hath remembered the: he hath not forgotten the cry of the poor.", [], []⟩, -- Psa.9.13
+  ⟨"For requiring their blood he hath remembered them: he hath not forgotten the cry of the poor.", [], []⟩, -- Psa.9.13
   ⟨"Have mercy on me, O Lord: see my humiliation which I suffer from my enemies.", [.«lord», .«lord-douay»], []⟩, -- Psa.9.14
   ⟨"Thou that liftest me up from the gates of death, that I may declare all thy praises in the gates of the daughter of Sion.", [.«jerusalem», .«sion»], []⟩, -- Psa.9.15
   ⟨"I will rejoice in thy salvation: the Gentiles have stuck fast in the destruction which they have prepared. Their foot hath been taken in the very snare which they hid.", [], []⟩, -- Psa.9.16
@@ -145,7 +145,7 @@ def chapter9 : Chapter := #[
   ⟨"Why, O Lord, hast thou retired afar off? why dost thou slight us in our wants, in the time of trouble?", [.«lord», .«lord-douay»], []⟩, -- Psa.9.22
   ⟨"Whilst the wicked man is proud, the poor is set on fire: they are caught in the counsels which they devise.", [], []⟩, -- Psa.9.23
   ⟨"For the sinner is praised in the desires of his soul: and the unjust man is blessed.", [], []⟩, -- Psa.9.24
-  ⟨"The sinner hath provoked the Lord according to the multitude of his wrath he will not seek him:", [.«lord», .«lord-douay»], []⟩, -- Psa.9.25
+  ⟨"The sinner hath provoked the Lord, according to the multitude of his wrath, he will not seek him:", [.«lord», .«lord-douay»], []⟩, -- Psa.9.25
   ⟨"God is not before his eyes: his ways are filthy at all times. Thy judgments are removed from his sight: he shall rule over all his enemies.", [.«god», .«lord»], []⟩, -- Psa.9.26
   ⟨"For he hath said in his heart: I shall not be moved from generation to generation, and shall be without evil.", [], []⟩, -- Psa.9.27
   ⟨"His mouth is full of cursing, and of bitterness, and of deceit: under his tongue are labour and sorrow.", [], []⟩, -- Psa.9.28
@@ -179,10 +179,10 @@ def chapter11 : Chapter := #[
   ⟨"They have spoken vain things every one to his neighbour: with deceitful lips, and with a double heart have they spoken.", [], []⟩, -- Psa.11.3
   ⟨"May the Lord destroy all deceitful lips, and the tongue that speaketh proud things.", [.«lord», .«lord-douay»], []⟩, -- Psa.11.4
   ⟨"Who have said: We will magnify our tongue; our lips are our own; who is Lord over us?", [.«lord», .«lord-douay»], []⟩, -- Psa.11.5
-  ⟨"By reason of the misery of the needy, and the groans of the poor, now will I arise, saith the Lord. I win set him in safety; I will deal confidently in his regard.", [.«lord», .«lord-douay»], []⟩, -- Psa.11.6
+  ⟨"By reason of the misery of the needy, and the groans of the poor, now will I arise, saith the Lord. I will set him in safety; I will deal confidently in his regard.", [.«lord», .«lord-douay»], []⟩, -- Psa.11.6
   ⟨"The words of the Lord are pure words: as silver tried by the fire, purged from the earth refined seven times.", [.«lord», .«lord-douay»], []⟩, -- Psa.11.7
   ⟨"Thou, O Lord, wilt preserve us: and keep us from this generation for ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.11.8
-  ⟨"The wicked walk round about: according to thy highness, thou best multiplied the children of men.", [], []⟩ -- Psa.11.9
+  ⟨"The wicked walk round about: according to thy highness, thou hast multiplied the children of men.", [], []⟩ -- Psa.11.9
 ]
 
 def chapter12 : Chapter := #[
@@ -195,7 +195,7 @@ def chapter12 : Chapter := #[
 ]
 
 def chapter13 : Chapter := #[
-  ⟨"Unto the end, a psalm for David. The fool hath said in his heart: There is no God, They are corrupt, and are become abominable in their ways: there is none that doth good, no not one.", [.«david», .«david-douay», .«god», .«lord»], []⟩, -- Psa.13.1
+  ⟨"Unto the end, a psalm for David. The fool hath said in his heart: There is no God. They are corrupt, and are become abominable in their ways: there is none that doth good, no not one.", [.«david», .«david-douay», .«god», .«lord»], []⟩, -- Psa.13.1
   ⟨"The Lord hath looked down from heaven upon the children of men, to see if there be any that understand and seek God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.13.2
   ⟨"They are all gone aside, they are become unprofitable together: there is none that doth good, no not one. Their throat is an open sepulchre: with their tongues they acted deceitfully; the poison of asps is under their lips. Their mouth is full of cursing and bitterness; their feet are swift to shed blood. Destruction and unhappiness in their ways: and the way of peace they have not known: there is no fear of God before their eyes.", [.«god», .«lord»], []⟩, -- Psa.13.3
   ⟨"Shall not all they know that work iniquity, who devour my people as they eat bread?", [], []⟩, -- Psa.13.4
@@ -222,7 +222,7 @@ def chapter15 : Chapter := #[
   ⟨"I will bless the Lord, who hath given me understanding: moreover my reins also have corrected me even till night.", [.«lord», .«lord-douay»], []⟩, -- Psa.15.7
   ⟨"I set the Lord always in my sight: for he is at my right hand, that I be not moved.", [.«lord», .«lord-douay»], []⟩, -- Psa.15.8
   ⟨"Therefore my heart hath been glad, and my tongue hath rejoiced: moreover my flesh also shall rest in hope.", [], []⟩, -- Psa.15.9
-  ⟨"Because thou wilt not leave my soul in hell; nor wilt then give thy holy one to see corruption.", [.«sheol»], []⟩, -- Psa.15.10
+  ⟨"Because thou wilt not leave my soul in hell; nor wilt thou give thy holy one to see corruption.", [.«sheol»], []⟩, -- Psa.15.10
   ⟨"Thou hast made known to me the ways of life, thou shalt fill me with joy with thy countenance: at thy right hand are delights even to the end.", [], []⟩ -- Psa.15.11
 ]
 
@@ -257,8 +257,8 @@ def chapter17 : Chapter := #[
   ⟨"He bowed the heavens, and came down: and darkness was under his feet.", [], []⟩, -- Psa.17.10
   ⟨"And he ascended upon the cherubim, and he flew; he flew upon the wings of the winds.", [], []⟩, -- Psa.17.11
   ⟨"And he made darkness his covert, his pavilion round about him: dark waters in the clouds of the air.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.17.12
-  ⟨"At the brightness that was before him the clouds passed, hail and coals of fire.", [], []⟩, -- Psa.17.13
-  ⟨"And the Lord thundered from heaven, and the highest gave his voice: hail and coals of fire.", [.«lord», .«lord-douay»], []⟩, -- Psa.17.14
+  ⟨"At the brightness that was before him the clouds passed, hail and coals of fire.", [], [.«Water in the Psalms»]⟩, -- Psa.17.13
+  ⟨"And the Lord thundered from heaven, and the highest gave his voice: hail and coals of fire.", [.«lord», .«lord-douay»], [.«Water in the Psalms»]⟩, -- Psa.17.14
   ⟨"And he sent forth his arrows, and he scattered them: he multiplied lightnings, and troubled them.", [], []⟩, -- Psa.17.15
   ⟨"Then the fountains of waters appeared, and the foundations of the world were discovered: At thy rebuke, O Lord, at the blast of the spirit of thy wrath.", [.«lord», .«lord-douay»], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.17.16
   ⟨"He sent from on high, and took me: and received me out of many waters.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.17.17
@@ -267,7 +267,7 @@ def chapter17 : Chapter := #[
   ⟨"And he brought me forth into a large place: he saved me, because he was well pleased with me.", [], []⟩, -- Psa.17.20
   ⟨"And the Lord will reward me according to my justice; and will repay me according to the cleanness of my hands:", [.«lord», .«lord-douay»], []⟩, -- Psa.17.21
   ⟨"Because I have kept the ways of the Lord; and have not done wickedly against my God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.17.22
-  ⟨"For till his judgments are in my sight: and his justices I have not put away from me.", [], []⟩, -- Psa.17.23
+  ⟨"For all his judgments are in my sight: and his justices I have not put away from me.", [], []⟩, -- Psa.17.23
   ⟨"And I shall be spotless with him: and shall keep myself from my iniquity.", [], []⟩, -- Psa.17.24
   ⟨"And the Lord will reward me according to my justice; and according to the cleanness of my hands before his eyes.", [.«lord», .«lord-douay»], []⟩, -- Psa.17.25
   ⟨"With the holy, thou wilt be holy; and with the innocent man thou wilt be innocent.", [], []⟩, -- Psa.17.26
@@ -361,7 +361,7 @@ def chapter21 : Chapter := #[
   ⟨"Many calves have surrounded me: fat bulls have besieged me.", [.«bashan»], []⟩, -- Psa.21.13
   ⟨"They have opened their mouths against me, as a lion ravening and roaring.", [], []⟩, -- Psa.21.14
   ⟨"I am poured out like water; and all my bones are scattered. My heart is become like wax melting in the midst of my bowels.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.21.15
-  ⟨"My strength is dried up like a potsherd, and my tongue hath cleaved to my jaws: and thou hast brought me down into the dust of death.", [], []⟩, -- Psa.21.16
+  ⟨"My strength is dried up like a potsherd, and my tongue hath cleaved to my jaws: and thou hast brought me down into the dust of death.", [], [.«Water in the Psalms»]⟩, -- Psa.21.16
   ⟨"For many dogs have encompassed me: the council of the malignant hath besieged me. They have dug my hands and feet.", [], []⟩, -- Psa.21.17
   ⟨"They have numbered all my bones. And they have looked and stared upon me.", [], []⟩, -- Psa.21.18
   ⟨"They parted my garments amongst them; and upon my vesture they cast lots.", [], []⟩, -- Psa.21.19
@@ -370,7 +370,7 @@ def chapter21 : Chapter := #[
   ⟨"Save me from the lion’s mouth; and my lowness from the horns of the unicorns.", [], []⟩, -- Psa.21.22
   ⟨"I will declare thy name to my brethren: in the midst of the church will I praise thee.", [], []⟩, -- Psa.21.23
   ⟨"Ye that fear the Lord, praise him: all ye the seed of Jacob, glorify him.", [.«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Psa.21.24
-  ⟨"Let all the seed of Israel fear him: because he hath not slighted nor despised the supplication of the poor man. Neither hath he turned away his face from me: and when I cried to him he heard me.", [.«israel-douay»], []⟩, -- Psa.21.25
+  ⟨"Let all the seed of Israel fear him: because he hath not slighted nor despised the supplication of the poor man. Neither hath he turned away his face from me: and when I cried to him he heard me.", [.«israel», .«israel-douay»], []⟩, -- Psa.21.25
   ⟨"With thee is my praise in a great church: I will pay my vows in the sight of them that fear him.", [], []⟩, -- Psa.21.26
   ⟨"The poor shall eat and shall be filled: and they shall praise the Lord that seek him: their hearts shall live for ever and ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.21.27
   ⟨"All the ends of the earth shall remember, and shall be converted to the Lord: And all the kindreds of the Gentiles shall adore in his sight.", [.«lord», .«lord-douay»], []⟩, -- Psa.21.28
@@ -488,7 +488,7 @@ def chapter28 : Chapter := #[
 def chapter29 : Chapter := #[
   ⟨"A psalm of a canticle, at the dedication of David’s house.", [.«david», .«david-douay»], []⟩, -- Psa.29.1
   ⟨"I will extol thee, O Lord, for thou hast upheld me: and hast not made my enemies to rejoice over me.", [.«lord», .«lord-douay»], []⟩, -- Psa.29.2
-  ⟨"O Lord my God, I have cried to thee, and then hast healed me.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.29.3
+  ⟨"O Lord my God, I have cried to thee, and thou hast healed me.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.29.3
   ⟨"Thou hast brought forth, O Lord, my soul from hell: thou hast saved me from them that go down into the pit.", [.«lord», .«lord-douay», .«sheol»], []⟩, -- Psa.29.4
   ⟨"Sing to the Lord, O ye his saints: and give praise to the memory of his holiness.", [.«lord», .«lord-douay»], []⟩, -- Psa.29.5
   ⟨"For wrath is in his indignation; and life in his good will. In the evening weeping shall have place, and in the morning gladness.", [], []⟩, -- Psa.29.6
@@ -509,7 +509,7 @@ def chapter30 : Chapter := #[
   ⟨"Thou wilt bring me out of this snare, which they have hidden for me: for thou art my protector.", [], []⟩, -- Psa.30.5
   ⟨"Into thy hands I commend my spirit: thou hast redeemed me, O Lord, the God of truth.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.30.6
   ⟨"Thou hast hated them that regard vanities, to no purpose. But I have hoped in the Lord:", [.«lord», .«lord-douay»], []⟩, -- Psa.30.7
-  ⟨"I will be glad and rejoice in thy mercy. For thou best regarded my humility, thou hast saved my soul out of distresses.", [], []⟩, -- Psa.30.8
+  ⟨"I will be glad and rejoice in thy mercy. For thou hast regarded my humility, thou hast saved my soul out of distresses.", [], []⟩, -- Psa.30.8
   ⟨"And thou hast not shut me up in the hands of the enemy: thou hast set my feet in a spacious place.", [], []⟩, -- Psa.30.9
   ⟨"Have mercy on me, O Lord, for I am afflicted: my eye is troubled with wrath, my soul, and my belly:", [.«lord», .«lord-douay»], []⟩, -- Psa.30.10
   ⟨"For my life is wasted with grief: and my years in sighs. My strength is weakened through poverty and my bones are disturbed.", [], []⟩, -- Psa.30.11
@@ -544,7 +544,7 @@ def chapter31 : Chapter := #[
 ]
 
 def chapter32 : Chapter := #[
-  ⟨"A psalm for David. Rejoice in the Lord, O ye just: praise becometh the upright.", [.«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.32.1
+  ⟨"A psalm for David. Rejoice in the Lord, O ye just: praise becometh the upright.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.32.1
   ⟨"Give praise to the Lord on the harp; sing to him with the psaltery, the instrument of ten strings.", [.«lord», .«lord-douay»], []⟩, -- Psa.32.2
   ⟨"Sing to him a new canticle, sing well unto him with a loud noise.", [], []⟩, -- Psa.32.3
   ⟨"For the word of the Lord is right, and all his works are done with faithfulness.", [.«lord», .«lord-douay»], []⟩, -- Psa.32.4
@@ -611,7 +611,7 @@ def chapter34 : Chapter := #[
   ⟨"As a neighbour and as an own brother, so did I please: as one mourning and sorrowful so was I humbled.", [], []⟩, -- Psa.34.14
   ⟨"But they rejoiced against me, and came together: scourges were gathered together upon me, and I knew not.", [], []⟩, -- Psa.34.15
   ⟨"They were separated, and repented not: they tempted me, they scoffed at me with scorn: they gnashed upon me with their teeth.", [], []⟩, -- Psa.34.16
-  ⟨"Lord, when wilt thou look upon me? rescue thou soul from their malice: my only one from the lions.", [.«lord», .«lord-douay»], []⟩, -- Psa.34.17
+  ⟨"Lord, when wilt thou look upon me? rescue thou my soul from their malice: my only one from the lions.", [.«lord», .«lord-douay»], []⟩, -- Psa.34.17
   ⟨"I will give thanks to thee in a great church; I will praise thee in a strong people.", [], []⟩, -- Psa.34.18
   ⟨"Let not them that are my enemies wrongfully rejoice over me: who have hated me without cause, and wink with the eyes.", [], []⟩, -- Psa.34.19
   ⟨"For they spoke indeed peaceably to me; and speaking in the anger of the earth they devised guile.", [], []⟩, -- Psa.34.20
@@ -622,7 +622,7 @@ def chapter34 : Chapter := #[
   ⟨"Let them not say in their hearts: It is well, it is well, to our mind: neither let them say: We have swallowed him up.", [], []⟩, -- Psa.34.25
   ⟨"Let them blush: and be ashamed together, who rejoice at my evils. Let them be clothed with confusion and shame, who speak great things against me.", [], []⟩, -- Psa.34.26
   ⟨"Let them rejoice and be glad, who are well pleased with my justice, and let them say always: The Lord be magnified, who delights in the peace of his servant.", [.«lord», .«lord-douay»], []⟩, -- Psa.34.27
-  ⟨"Any my tongue shall meditate thy justice, thy praise all the day long.", [], []⟩ -- Psa.34.28
+  ⟨"And my tongue shall meditate thy justice, thy praise all the day long.", [], []⟩ -- Psa.34.28
 ]
 
 def chapter35 : Chapter := #[
@@ -648,7 +648,7 @@ def chapter36 : Chapter := #[
   ⟨"Delight in the Lord, and he will give thee the requests of thy heart.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.4
   ⟨"Commit thy way to the Lord, and trust in him, and he will do it.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.5
   ⟨"And he will bring forth thy justice as the light, and thy judgment as the noonday.", [], []⟩, -- Psa.36.6
-  ⟨"Be subject to the Lord and pray to him Envy not the man who prospereth in his way; the man who doth unjust things.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.7
+  ⟨"Be subject to the Lord and pray to him. Envy not the man who prospereth in his way; the man who doth unjust things.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.7
   ⟨"Cease from anger, and leave rage; have no emulation to do evil.", [], []⟩, -- Psa.36.8
   ⟨"For the evildoers shall be cut off: but they that wait upon the Lord shall inherit the land.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.9
   ⟨"For yet a little while, and the wicked shall not be: and thou shalt seek his place, and shalt not find it.", [], []⟩, -- Psa.36.10
@@ -659,7 +659,7 @@ def chapter36 : Chapter := #[
   ⟨"Let their sword enter into their own hearts, and let their bow be broken.", [], []⟩, -- Psa.36.15
   ⟨"Better is a little to the just, than the great riches of the wicked.", [], []⟩, -- Psa.36.16
   ⟨"For the arms of the wicked shall be broken in pieces; but the Lord strengtheneth the just.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.17
-  ⟨"The Lord knoweth the days of undefiled; and their inheritance shall be for ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.18
+  ⟨"The Lord knoweth the days of the undefiled; and their inheritance shall be for ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.18
   ⟨"They shall not be confounded in the evil time; and in the days of famine they shall be filled:", [], []⟩, -- Psa.36.19
   ⟨"Because the wicked shall perish. And the enemies of the Lord, presently after they shall be honoured and exalted, shall come to nothing and vanish like smoke.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.20
   ⟨"The sinner shall borrow, and not pay again; but the just sheweth mercy and shall give.", [], []⟩, -- Psa.36.21
@@ -674,7 +674,7 @@ def chapter36 : Chapter := #[
   ⟨"The mouth of the just shall meditate wisdom: and his tongue shall speak judgment.", [], []⟩, -- Psa.36.30
   ⟨"The law of his God is in his heart, and his steps shall not be supplanted.", [.«god», .«lord»], []⟩, -- Psa.36.31
   ⟨"The wicked watcheth the just man, and seeketh to put him to death,", [], []⟩, -- Psa.36.32
-  ⟨"But the Lord will not leave in his hands; nor condemn him when he shall be judged.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.33
+  ⟨"But the Lord will not leave him in his hands; nor condemn him when he shall be judged.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.33
   ⟨"Expect the Lord and keep his way: and he will exalt thee to inherit the land: when the sinners shall perish thou shalt see.", [.«lord», .«lord-douay»], []⟩, -- Psa.36.34
   ⟨"I have seen the wicked highly exalted, and lifted up like the cedars of Libanus.", [.«lebanon», .«libanus»], []⟩, -- Psa.36.35
   ⟨"And I passed by, and lo, he was not: and I sought him and his place was not found.", [], []⟩, -- Psa.36.36
@@ -703,8 +703,8 @@ def chapter37 : Chapter := #[
   ⟨"For in thee, O Lord, have I hoped: thou wilt hear me, O Lord my God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.37.16
   ⟨"For I said: Lest at any time my enemies rejoice over me: and whilst my feet are moved, they speak great things against me.", [], []⟩, -- Psa.37.17
   ⟨"For I am ready for scourges: and my sorrow is continually before me.", [], []⟩, -- Psa.37.18
-  ⟨"For I will declare my inequity: and I will think for my sin.", [], []⟩, -- Psa.37.19
-  ⟨"But my enemies live, and are stronger that I: and they hate me wrongfully are multiplied.", [], []⟩, -- Psa.37.20
+  ⟨"For I will declare my iniquity: and I will think for my sin.", [], []⟩, -- Psa.37.19
+  ⟨"But my enemies live, and are stronger than I: and they that hate me wrongfully are multiplied.", [], []⟩, -- Psa.37.20
   ⟨"They that render evil for good, have detracted me, because I followed goodness.", [], []⟩, -- Psa.37.21
   ⟨"Forsake me not, O Lord my God: do not thou depart from me.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.37.22
   ⟨"Attend unto my help, O Lord, the God of my salvation.", [.«god», .«lord», .«lord-douay»], []⟩ -- Psa.37.23
@@ -712,7 +712,7 @@ def chapter37 : Chapter := #[
 
 def chapter38 : Chapter := #[
   ⟨"Unto the end, for Idithun himself, a canticle of David.", [.«david», .«david-douay», .«idithun», .«jeduthun»], []⟩, -- Psa.38.1
-  ⟨"I said: I will take heed to my ways: that I sin not with my tongue. I have set guard to my mouth, when the sinner stood against me.", [], []⟩, -- Psa.38.2
+  ⟨"I said: I will take heed to my ways: that I sin not with my tongue. I have set a guard to my mouth, when the sinner stood against me.", [], []⟩, -- Psa.38.2
   ⟨"I was dumb, and was humbled, and kept silence from good things: and my sorrow was renewed.", [], []⟩, -- Psa.38.3
   ⟨"My heart grew hot within me: and in my meditation a fire shall flame out.", [], []⟩, -- Psa.38.4
   ⟨"I spoke with my tongue: O Lord, make me know my end. And what is the number of my days: that I may know what is wanting to me.", [.«lord», .«lord-douay»], []⟩, -- Psa.38.5
@@ -723,14 +723,14 @@ def chapter38 : Chapter := #[
   ⟨"I was dumb, and I opened not my mouth, because thou hast done it.", [], []⟩, -- Psa.38.10
   ⟨"Remove thy scourges from me. The strength of thy hand hath made me faint in rebukes:", [], []⟩, -- Psa.38.11
   ⟨"Thou hast corrected man for iniquity. And thou hast made his soul to waste away like a spider: surely in vain is any man disquieted.", [.«selah»], []⟩, -- Psa.38.12
-  ⟨"Hear my prayer, O Lord, and my supplication: give ear to my tears. Be not silent: for I am a stranger with thee, and a sojourner as all my fathers were.", [.«lord», .«lord-douay»], []⟩, -- Psa.38.13
+  ⟨"Hear my prayer, O Lord, and my supplication: give ear to my tears. Be not silent: for I am a stranger with thee, and a sojourner as all my fathers were.", [.«lord», .«lord-douay»], [.«Water in the Psalms»]⟩, -- Psa.38.13
   ⟨"O forgive me, that I may be refreshed, before I go hence, and be no more.", [], []⟩ -- Psa.38.14
 ]
 
 def chapter39 : Chapter := #[
   ⟨"Unto the end, a psalm for David himself.", [.«david», .«david-douay»], []⟩, -- Psa.39.1
   ⟨"With expectation I have waited for the Lord, and he was attentive to me.", [.«lord», .«lord-douay»], []⟩, -- Psa.39.2
-  ⟨"And he heard my prayers, and brought me out of the pit of misery and the mire of dregs. And he set my feet upon a rock, and directed my steps.", [], []⟩, -- Psa.39.3
+  ⟨"And he heard my prayers, and brought me out of the pit of misery and the mire of dregs. And he set my feet upon a rock, and directed my steps.", [], [.«Water in the Psalms»]⟩, -- Psa.39.3
   ⟨"And he put a new canticle into my mouth, a song to our God. Many shall see, and shall fear: and they shall hope in the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.39.4
   ⟨"Blessed is the man whose trust is in the name of the Lord; and who hath not had regard to vanities, and lying follies.", [.«lord», .«lord-douay»], []⟩, -- Psa.39.5
   ⟨"Thou hast multiplied thy wonderful works, O Lord my God: and in thy thoughts there is no one like to thee. I have declared and I have spoken they are multiplied above number.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.39.6
@@ -762,14 +762,14 @@ def chapter40 : Chapter := #[
   ⟨"But thou, O Lord, have mercy on me, and raise me up again: and I will requite them.", [.«lord», .«lord-douay»], []⟩, -- Psa.40.11
   ⟨"By this I know, that thou hast had a good will for me: because my enemy shall not rejoice over me.", [], []⟩, -- Psa.40.12
   ⟨"But thou hast upheld me by reason of my innocence: and hast established me in thy sight for ever.", [], []⟩, -- Psa.40.13
-  ⟨"Blessed by the Lord the God of Israel from eternity to eternity. So be it. So be it.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩ -- Psa.40.14
+  ⟨"Blessed be the Lord the God of Israel from eternity to eternity. So be it. So be it.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩ -- Psa.40.14
 ]
 
 def chapter41 : Chapter := #[
   ⟨"Unto the end, understanding for the sons of Core.", [.«core», .«korah», .«maskil»], []⟩, -- Psa.41.1
   ⟨"As the hart panteth after the fountains of water; so my soul panteth after thee, O God.", [.«god», .«lord»], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.41.2
-  ⟨"My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?", [.«god», .«lord»], []⟩, -- Psa.41.3
-  ⟨"My tears have been any bread day and night, whilst it is said to me daily: Where is thy God?", [.«god», .«lord»], []⟩, -- Psa.41.4
+  ⟨"My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?", [.«god», .«lord»], [.«Water in the Psalms»]⟩, -- Psa.41.3
+  ⟨"My tears have been my bread day and night, whilst it is said to me daily: Where is thy God?", [.«god», .«lord»], [.«Water in the Psalms»]⟩, -- Psa.41.4
   ⟨"These things I remembered, and poured out my soul in me: for I shall go over into the place of the wonderful tabernacle, even to the house of God: With the voice of joy and praise; the noise of one feasting.", [.«god», .«lord»], []⟩, -- Psa.41.5
   ⟨"Why art thou sad, O my soul? and why dost thou trouble me? Hope in God, for I will still give praise to him: the salvation of my countenance,", [.«god», .«lord»], []⟩, -- Psa.41.6
   ⟨"And my God. My soul is troubled within myself: therefore will I remember thee from the land of Jordan and Hermoniim, from the little hill.", [.«god», .«hermon-mount», .«hermoniim», .«jordan», .«jordan-douay», .«lord», .«mizar-mount»], [.«Rivers & crossings», .«Jordan River», .«Water in the Psalms»]⟩, -- Psa.41.7
@@ -781,7 +781,7 @@ def chapter41 : Chapter := #[
 ]
 
 def chapter42 : Chapter := #[
-  ⟨"A psalm for David. Judge me, O God, and distinguish my cause from the nation that is not holy: deliver me from the unjust and deceitful man.", [.«david-douay», .«god», .«lord»], []⟩, -- Psa.42.1
+  ⟨"A psalm for David. Judge me, O God, and distinguish my cause from the nation that is not holy: deliver me from the unjust and deceitful man.", [.«david», .«david-douay», .«god», .«lord»], []⟩, -- Psa.42.1
   ⟨"For thou art God my strength: why hast thou cast me off? and why do I go sorrowful whilst the enemy afflicteth me?", [.«god», .«lord»], []⟩, -- Psa.42.2
   ⟨"Send forth thy light and thy truth: they have conducted me, and brought me unto thy holy hill, and into thy tabernacles.", [], []⟩, -- Psa.42.3
   ⟨"And I will go in to the altar of God: to God who giveth joy to my youth.", [.«god», .«lord»], []⟩, -- Psa.42.4
@@ -807,20 +807,20 @@ def chapter43 : Chapter := #[
   ⟨"Thou hast made us a byword among the Gentiles: a shaking of the head among the people.", [], []⟩, -- Psa.43.15
   ⟨"All the day long my shame is before me: and the confusion of my face hath covered me,", [], []⟩, -- Psa.43.16
   ⟨"At the voice of him that reproacheth and detracteth me: at the face of the enemy and persecutor.", [], []⟩, -- Psa.43.17
-  ⟨"All these things have come upon us, yet we have not forgotten thee: and we have not done wickedly in they covenant.", [], []⟩, -- Psa.43.18
+  ⟨"All these things have come upon us, yet we have not forgotten thee: and we have not done wickedly in thy covenant.", [], []⟩, -- Psa.43.18
   ⟨"And our heart hath not turned back: neither hast thou turned aside our steps from thy way.", [], []⟩, -- Psa.43.19
   ⟨"For thou hast humbled us in the place of affliction: and the shadow of death hath covered us.", [], []⟩, -- Psa.43.20
   ⟨"If we have forgotten the name of our God, and if we have spread forth our hands to a strange god:", [.«god», .«lord»], []⟩, -- Psa.43.21
   ⟨"Shall not God search out these things: for he knoweth the secrets of the heart. Because for thy sake we are killed all the day long: we are counted as sheep for the slaughter.", [.«god», .«lord»], []⟩, -- Psa.43.22
   ⟨"Arise, why sleepest thou, O Lord? arise, and cast us not off to the end.", [.«lord», .«lord-douay»], []⟩, -- Psa.43.23
-  ⟨"Why turnest thou face away? and forgettest our want and our trouble?", [], []⟩, -- Psa.43.24
+  ⟨"Why turnest thou thy face away? and forgettest our want and our trouble?", [], []⟩, -- Psa.43.24
   ⟨"For our soul is humbled down to the dust: our belly cleaveth to the earth.", [], []⟩, -- Psa.43.25
   ⟨"Arise, O Lord, help us and redeem us for thy name’s sake.", [.«lord», .«lord-douay»], []⟩ -- Psa.43.26
 ]
 
 def chapter44 : Chapter := #[
   ⟨"Unto the end, for them that shall be changed, for the sons of Core, for understanding. A canticle for the Beloved.", [.«core», .«korah», .«maskil»], []⟩, -- Psa.44.1
-  ⟨"My heart hath uttered a good word I speak my works to the king; My tongue is the pen of a scrivener that writeth swiftly.", [], []⟩, -- Psa.44.2
+  ⟨"My heart hath uttered a good word: I speak my works to the king; My tongue is the pen of a scrivener that writeth swiftly.", [], []⟩, -- Psa.44.2
   ⟨"Thou art beautiful above the sons of men: grace is poured abroad in thy lips; therefore hath God blessed thee for ever.", [.«god», .«lord»], []⟩, -- Psa.44.3
   ⟨"Gird thy sword upon thy thigh, O thou most mighty.", [], []⟩, -- Psa.44.4
   ⟨"With thy comeliness and thy beauty set out, proceed prosperously, and reign. Because of truth and meekness and justice: and thy right hand shall conduct thee wonderfully.", [], []⟩, -- Psa.44.5
@@ -937,7 +937,7 @@ def chapter49 : Chapter := #[
 
 def chapter50 : Chapter := #[
   ⟨"Unto the end, a psalm of David,", [.«bathsheba», .«david», .«david-douay», .«nathan»], []⟩, -- Psa.50.1
-  ⟨"When Nathan the prophet came to him after he had sinned with Bethsabee.", [.«bethsabee», .«nathan-douay»], []⟩, -- Psa.50.2
+  ⟨"When Nathan the prophet came to him after he had sinned with Bethsabee.", [.«bathsheba», .«bethsabee», .«nathan», .«nathan-douay»], []⟩, -- Psa.50.2
   ⟨"Have mercy on me, O God, according to thy great mercy. And according to the multitude of thy tender mercies blot out my iniquity.", [.«god», .«lord»], []⟩, -- Psa.50.3
   ⟨"Wash me yet more from my iniquity, and cleanse me from my sin.", [], [.«Water in the Psalms»]⟩, -- Psa.50.4
   ⟨"For I know my iniquity, and my sin is always before me.", [], []⟩, -- Psa.50.5
@@ -961,7 +961,7 @@ def chapter50 : Chapter := #[
 
 def chapter51 : Chapter := #[
   ⟨"Unto the end, understanding for David,", [.«ahimelech», .«david», .«david-douay», .«doeg», .«edom», .«maskil», .«saul»], []⟩, -- Psa.51.1
-  ⟨"When Doeg the Edomite came and told Saul David went to the house of Achimelech. [1 Kings 22]", [.«achimelech», .«david-douay», .«saul-douay»], []⟩, -- Psa.51.2
+  ⟨"When Doeg the Edomite came and told Saul David went to the house of Achimelech. [1 Kings 22]", [.«achimelech», .«ahimelech», .«david», .«david-douay», .«doeg», .«edom», .«saul», .«saul-douay»], []⟩, -- Psa.51.2
   ⟨"Why dost thou glory in malice, thou that art mighty in iniquity?", [], []⟩, -- Psa.51.3
   ⟨"All the day long thy tongue hath devised injustice: as a sharp razor, thou hast wrought deceit.", [], []⟩, -- Psa.51.4
   ⟨"Thou hast loved malice more than goodness: and iniquity rather than to speak righteousness.", [.«selah»], []⟩, -- Psa.51.5
@@ -985,7 +985,7 @@ def chapter52 : Chapter := #[
 
 def chapter53 : Chapter := #[
   ⟨"Unto the end, In verses, understanding for David.", [.«david», .«david-douay», .«maskil», .«saul», .«ziph»], []⟩, -- Psa.53.1
-  ⟨"When the men of Ziph had come and said to Saul: Is not David hidden with us?", [.«david-douay», .«saul-douay»], []⟩, -- Psa.53.2
+  ⟨"When the men of Ziph had come and said to Saul: Is not David hidden with us?", [.«david», .«david-douay», .«saul», .«saul-douay», .«ziph»], []⟩, -- Psa.53.2
   ⟨"Save me, O God, by thy name, and judge me in thy strength.", [.«god», .«lord»], []⟩, -- Psa.53.3
   ⟨"O God, hear my prayer: give ear to the words of my mouth.", [.«god», .«lord»], []⟩, -- Psa.53.4
   ⟨"For strangers have risen up against me; and the mighty have sought after my soul: and they have not set God before their eyes.", [.«god», .«lord», .«selah»], []⟩, -- Psa.53.5
@@ -1017,7 +1017,7 @@ def chapter54 : Chapter := #[
   ⟨"He shall redeem my soul in peace from them that draw near to me: for among many they were with me.", [], []⟩, -- Psa.54.19
   ⟨"God shall hear, and the Eternal shall humble them. For there is no change with them, and they have not feared God:", [.«eternal», .«god», .«lord», .«selah»], []⟩, -- Psa.54.20
   ⟨"He hath stretched forth his hand to repay. They have defiled his covenant,", [], []⟩, -- Psa.54.21
-  ⟨"They are divided by the wrath Of his countenance, and his heart hath drawn near. His words are smoother than oil, and the same are darts.", [], []⟩, -- Psa.54.22
+  ⟨"They are divided by the wrath of his countenance, and his heart hath drawn near. His words are smoother than oil, and the same are darts.", [], []⟩, -- Psa.54.22
   ⟨"Cast thy care upon the Lord, and he shall sustain thee: he shall not suffer the just to waver for ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.54.23
   ⟨"But thou, O God, shalt bring them down into the pit of destruction. Bloody and deceitful men shall not live out half their days; but I will trust in thee, O Lord.", [.«god», .«lord», .«lord-douay», .«sheol»], []⟩ -- Psa.54.24
 ]
@@ -1031,7 +1031,7 @@ def chapter55 : Chapter := #[
   ⟨"All the day long they detested my words: all their thoughts were against me unto evil.", [], []⟩, -- Psa.55.6
   ⟨"They will dwell and hide themselves: they will watch my heel. As they have waited for my soul,", [], []⟩, -- Psa.55.7
   ⟨"For nothing shalt thou save them: in thy anger thou shalt break the people in pieces, O God,", [.«god», .«lord»], []⟩, -- Psa.55.8
-  ⟨"I have declared to thee my life: thou hast set my tears in thy sight, As also in thy promise.", [], []⟩, -- Psa.55.9
+  ⟨"I have declared to thee my life: thou hast set my tears in thy sight, As also in thy promise.", [], [.«Water in the Psalms»]⟩, -- Psa.55.9
   ⟨"Then shall my enemies be turned back. In what day soever I shall call upon thee, behold I know thou art my God.", [.«god», .«lord»], []⟩, -- Psa.55.10
   ⟨"In God will I praise the word, in the Lord will I praise his speech. In God have I hoped, I will not fear what man can do to me.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.55.11
   ⟨"In me, O God, are vows to thee, which I will pay, praises to thee:", [.«god», .«lord»], []⟩, -- Psa.55.12
@@ -1046,7 +1046,7 @@ def chapter56 : Chapter := #[
   ⟨"And he hath delivered my soul from the midst of the young lions. I slept troubled. The sons of men, whose teeth are weapons and arrows, and their tongue a sharp sword.", [], []⟩, -- Psa.56.5
   ⟨"Be thou exalted, O God, above the heavens, and thy glory above all the earth.", [.«god», .«lord»], []⟩, -- Psa.56.6
   ⟨"They prepared a snare for my feet; and they bowed down my soul. They dug a pit before my face, and they are fallen into it.", [.«selah»], []⟩, -- Psa.56.7
-  ⟨"My heart is ready, O God, my heart is ready: I will Sing, and rehearse a psalm.", [.«god», .«lord»], []⟩, -- Psa.56.8
+  ⟨"My heart is ready, O God, my heart is ready: I will sing, and rehearse a psalm.", [.«god», .«lord»], []⟩, -- Psa.56.8
   ⟨"Arise, O my glory, arise psaltery and harp: I will arise early.", [], []⟩, -- Psa.56.9
   ⟨"I will give praise to thee, O Lord, among the people: I will sing a psalm to thee among the nations.", [.«lord», .«lord-douay»], []⟩, -- Psa.56.10
   ⟨"For thy mercy is magnified even to the heavens: and thy truth unto the clouds.", [], []⟩, -- Psa.56.11
@@ -1069,7 +1069,7 @@ def chapter57 : Chapter := #[
 ]
 
 def chapter58 : Chapter := #[
-  ⟨"Unto the end, destroy not, for David for an inscription of It title, when Saul sent and watched his house to kill him.", [.«al-taschith», .«david», .«david-douay», .«miktam», .«saul», .«saul-douay»], []⟩, -- Psa.58.1
+  ⟨"Unto the end, destroy not, for David for an inscription of a title, when Saul sent and watched his house to kill him.", [.«al-taschith», .«david», .«david-douay», .«miktam», .«saul», .«saul-douay»], []⟩, -- Psa.58.1
   ⟨"Deliver me from my enemies, O my God; and defend me from them that rise up against me.", [.«god», .«lord»], []⟩, -- Psa.58.2
   ⟨"Deliver me from them that work iniquity, and save me from bloody men.", [], []⟩, -- Psa.58.3
   ⟨"For behold they have caught my soul: the mighty have rushed in upon me:", [], []⟩, -- Psa.58.4
@@ -1091,7 +1091,7 @@ def chapter58 : Chapter := #[
 
 def chapter59 : Chapter := #[
   ⟨"Unto the end, for them that shall be changed, for the inscription of a title, to David himself, for doctrine,", [.«aram-naharaim», .«aram-zobah», .«david», .«david-douay», .«edom», .«joab», .«miktam», .«salt-valley», .«shushan-eduth»], []⟩, -- Psa.59.1
-  ⟨"When he set fire to Mesopotamia of Syria and Sobal and Joab returned and slew of Edom, in the vale of the saltpits, twelve thousand men.", [.«mesopotamia-douay», .«sobal», .«syria-douay»], []⟩, -- Psa.59.2
+  ⟨"When he set fire to Mesopotamia of Syria and Sobal and Joab returned and slew of Edom, in the vale of the saltpits, twelve thousand men.", [.«aram-naharaim», .«aram-zobah», .«edom», .«joab», .«mesopotamia-douay», .«salt-valley», .«sobal», .«syria-douay»], []⟩, -- Psa.59.2
   ⟨"O God, thou hast cast us off, and hast destroyed us; thou hast been angry, and hast had mercy on us.", [.«god», .«lord»], []⟩, -- Psa.59.3
   ⟨"Thou hast moved the earth, and hast troubled it: heal thou the breaches thereof, for it has been moved.", [], []⟩, -- Psa.59.4
   ⟨"Thou hast shewn thy people hard things; thou hast made us drink wine of sorrow.", [], []⟩, -- Psa.59.5
@@ -1123,7 +1123,7 @@ def chapter61 : Chapter := #[
   ⟨"Shall not my soul be subject to God? for from him is my salvation.", [.«god», .«lord»], []⟩, -- Psa.61.2
   ⟨"For he is my God and my saviour: he is my protector, I shall be moved no more.", [.«god», .«lord»], []⟩, -- Psa.61.3
   ⟨"How long do you rush in upon a man? you all kill, as if you were thrusting down a leaning wall, and a tottering fence.", [], []⟩, -- Psa.61.4
-  ⟨"But they have thought to cast away my price; I ran in thirst: they blessed with their mouth, but cursed with their heart.", [.«selah»], []⟩, -- Psa.61.5
+  ⟨"But they have thought to cast away my price; I ran in thirst: they blessed with their mouth, but cursed with their heart.", [.«selah»], [.«Water in the Psalms»]⟩, -- Psa.61.5
   ⟨"But be thou, O my soul, subject to God: for from him is my patience.", [.«god», .«lord»], []⟩, -- Psa.61.6
   ⟨"For he is my God and my saviour: he is my helper, I shall not be moved.", [.«god», .«lord»], []⟩, -- Psa.61.7
   ⟨"In God is my salvation and my glory: he is the God of my help, and my hope is in God.", [.«god», .«lord»], []⟩, -- Psa.61.8
@@ -1135,8 +1135,8 @@ def chapter61 : Chapter := #[
 ]
 
 def chapter62 : Chapter := #[
-  ⟨"A psalm of David when he was in the desert of Edom.", [.«david», .«david-douay», .«judah»], []⟩, -- Psa.62.1
-  ⟨"O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted; for thee my flesh, O how many ways!", [.«god», .«lord»], []⟩, -- Psa.62.2
+  ⟨"A psalm of David when he was in the desert of Edom.", [.«david», .«david-douay», .«edom», .«judah»], []⟩, -- Psa.62.1
+  ⟨"O God, my God, to thee do I watch at break of day. For thee my soul hath thirsted; for thee my flesh, O how many ways!", [.«god», .«lord»], [.«Water in the Psalms»]⟩, -- Psa.62.2
   ⟨"In a desert land, and where there is no way, and no water: so in the sanctuary have I come before thee, to see thy power and thy glory.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.62.3
   ⟨"For thy mercy is better than lives: thee my lips shall praise.", [], []⟩, -- Psa.62.4
   ⟨"Thus will I bless thee all my life long: and in thy name I will lift up my hands.", [], []⟩, -- Psa.62.5
@@ -1164,7 +1164,7 @@ def chapter63 : Chapter := #[
 ]
 
 def chapter64 : Chapter := #[
-  ⟨"To the end, a psalm of David. The canticle of Jeremias and Ezechiel to the people of the captivity, when they began to go out.", [.«david», .«david-douay», .«ezechiel», .«jeremias»], []⟩, -- Psa.64.1
+  ⟨"To the end, a psalm of David. The canticle of Jeremias and Ezechiel to the people of the captivity, when they began to go out.", [.«david», .«david-douay», .«ezechiel», .«ezekiel», .«jeremiah», .«jeremias»], []⟩, -- Psa.64.1
   ⟨"A Hymn, O God, becometh thee in Sion: and a vow shall be paid to thee in Jerusalem.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord», .«sion»], []⟩, -- Psa.64.2
   ⟨"O hear my prayer: all flesh shall come to thee.", [], []⟩, -- Psa.64.3
   ⟨"The words of the wicked have prevailed over us: and thou wilt pardon our transgressions.", [], []⟩, -- Psa.64.4
@@ -1187,7 +1187,7 @@ def chapter65 : Chapter := #[
   ⟨"Let all the earth adore thee, and sing to thee: let it sing a psalm to thy name.", [.«selah»], []⟩, -- Psa.65.4
   ⟨"Come and see the works of God; who is terrible in his counsels over the sons of men.", [.«god», .«lord»], []⟩, -- Psa.65.5
   ⟨"Who turneth the sea into dry land, in the river they shall pass on foot: there shall we rejoice in him.", [], [.«Seas & shores», .«Rivers & crossings», .«Water in the Psalms»]⟩, -- Psa.65.6
-  ⟨"Who by his power ruleth for ever: his eyes behold the nations; let not them that provoke him he exalted in themselves.", [.«selah»], []⟩, -- Psa.65.7
+  ⟨"Who by his power ruleth for ever: his eyes behold the nations; let not them that provoke him be exalted in themselves.", [.«selah»], []⟩, -- Psa.65.7
   ⟨"O bless our God, ye Gentiles: and make the voice of his praise to be heard.", [.«god», .«lord»], []⟩, -- Psa.65.8
   ⟨"Who hath set my soul to live: and hath not suffered my feet to be moved:", [], []⟩, -- Psa.65.9
   ⟨"For thou, O God, hast proved us: thou hast tried us by fire, as silver is tried.", [.«god», .«lord»], []⟩, -- Psa.65.10
@@ -1204,7 +1204,7 @@ def chapter65 : Chapter := #[
 ]
 
 def chapter66 : Chapter := #[
-  ⟨"Unto the end, in, hymns, a psalm of a canticle for David.", [.«david-douay»], []⟩, -- Psa.66.1
+  ⟨"Unto the end, in hymns, a psalm of a canticle for David.", [.«david», .«david-douay»], []⟩, -- Psa.66.1
   ⟨"May God have mercy on us, and bless us: may he cause the light of his countenance to shine upon us, and may he have mercy on us.", [.«god», .«lord», .«selah»], []⟩, -- Psa.66.2
   ⟨"That we may know thy way upon earth: thy salvation in all nations.", [], []⟩, -- Psa.66.3
   ⟨"Let people confess to thee, O God: let all people give praise to thee.", [.«god», .«lord»], []⟩, -- Psa.66.4
@@ -1224,12 +1224,12 @@ def chapter67 : Chapter := #[
   ⟨"God who maketh men of one manner to dwell in a house: Who bringeth out them that were bound in strength; in like manner them that provoke, that dwell in sepulchres.", [.«god», .«lord»], []⟩, -- Psa.67.7
   ⟨"O God, when thou didst go forth in the sight of thy people, when thou didst pass through the desert:", [.«god», .«lord», .«selah»], []⟩, -- Psa.67.8
   ⟨"The earth was moved, and the heavens dropped at the presence of the God of Sina, at the presence of the God of Israel.", [.«god», .«israel», .«israel-douay», .«lord», .«sina», .«sinai»], []⟩, -- Psa.67.9
-  ⟨"Thou shalt set aside for thy inheritance a free rain, O God: and it was weakened, but thou hast made it perfect.", [.«god», .«lord»], []⟩, -- Psa.67.10
+  ⟨"Thou shalt set aside for thy inheritance a free rain, O God: and it was weakened, but thou hast made it perfect.", [.«god», .«lord»], [.«Water in the Psalms»]⟩, -- Psa.67.10
   ⟨"In it shall thy animals dwell; in thy sweetness, O God, thou hast provided for the poor.", [.«god», .«lord»], []⟩, -- Psa.67.11
   ⟨"The Lord shall give the word to them that preach good tidings with great power.", [.«lord», .«lord-douay»], []⟩, -- Psa.67.12
   ⟨"The king of powers is of the beloved, of the beloved; and the beauty of the house shall divide spoils.", [], []⟩, -- Psa.67.13
   ⟨"If you sleep among the midst of lots, you shall be as the wings of a dove covered with silver, and the hinder parts of her back with the paleness of gold.", [], []⟩, -- Psa.67.14
-  ⟨"When he that is in heaven appointeth kings over her, they shall be whited with snow in Selmon.", [.«ebal-mount», .«lord», .«selmon»], [.«Water in the Psalms»]⟩, -- Psa.67.15
+  ⟨"When he that is in heaven appointeth kings over her, they shall be whited with snow in Selmon.", [.«lord», .«selmon», .«zalmon-mount»], [.«Water in the Psalms»]⟩, -- Psa.67.15
   ⟨"The mountain of God is a fat mountain. A curdled mountain, a fat mountain.", [.«bashan», .«god», .«lord»], []⟩, -- Psa.67.16
   ⟨"Why suspect, ye curdled mountains? A mountain in which God is well pleased to dwell: for there the Lord shall dwell unto the end.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.67.17
   ⟨"The chariot of God is attended by ten thousands; thousands of them that rejoice: the Lord is among them in Sina, in the holy place.", [.«god», .«lord», .«lord-douay», .«sina», .«sinai»], []⟩, -- Psa.67.18
@@ -1275,7 +1275,7 @@ def chapter68 : Chapter := #[
   ⟨"Attend to my soul, and deliver it: save me because of my enemies.", [], []⟩, -- Psa.68.19
   ⟨"Thou knowest my reproach, and my confusion, and my shame.", [], []⟩, -- Psa.68.20
   ⟨"In thy sight are all they that afflict me; my heart hath expected reproach and misery. And I looked for one that would grieve together with me, but there was none: and for one that would comfort me, and I found none.", [], []⟩, -- Psa.68.21
-  ⟨"And they gave me gall for my food, and in my thirst they gave me vinegar to drink.", [], []⟩, -- Psa.68.22
+  ⟨"And they gave me gall for my food, and in my thirst they gave me vinegar to drink.", [], [.«Water in the Psalms»]⟩, -- Psa.68.22
   ⟨"Let their table become as a snare before them, and a recompense, and a stumblingblock.", [], []⟩, -- Psa.68.23
   ⟨"Let their eyes be darkened that they see not; and their back bend thou down always.", [], []⟩, -- Psa.68.24
   ⟨"Pour out thy indignation upon them: and let thy wrathful anger take hold of them.", [], []⟩, -- Psa.68.25
@@ -1303,13 +1303,13 @@ def chapter69 : Chapter := #[
 ]
 
 def chapter70 : Chapter := #[
-  ⟨"A psalm for David. Of the sons of Jonadab, and the former captives. In thee, O Lord, I have hoped, let me never be put to confusion:", [.«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.70.1
+  ⟨"A psalm for David. Of the sons of Jonadab, and the former captives. In thee, O Lord, I have hoped, let me never be put to confusion:", [.«david», .«david-douay», .«jonadab», .«lord», .«lord-douay»], []⟩, -- Psa.70.1
   ⟨"Deliver me in thy justice, and rescue me. Incline thy ear unto me, and save me.", [], []⟩, -- Psa.70.2
   ⟨"Be thou unto me a God, a protector, and a place of strength: that thou mayst make me safe. For thou art my firmament and my refuge.", [.«god», .«lord»], []⟩, -- Psa.70.3
   ⟨"Deliver me, O my God, out of the hand of the sinner, and out of the hand of the transgressor of the law and of the unjust.", [.«god», .«lord»], []⟩, -- Psa.70.4
   ⟨"For thou art my patience, O Lord: my hope, O Lord, from my youth;", [.«lord», .«lord-douay»], []⟩, -- Psa.70.5
   ⟨"By thee have I been confirmed from the womb: from my mother’s womb thou art my protector. Of thee shall I continually sing:", [], [.«Water in the Psalms»]⟩, -- Psa.70.6
-  ⟨"I run become unto many as a wonder, but thou art a strong helper.", [], []⟩, -- Psa.70.7
+  ⟨"I am become unto many as a wonder, but thou art a strong helper.", [], []⟩, -- Psa.70.7
   ⟨"Let my mouth be filled with praise, that I may sing thy glory; thy greatness all the day long.", [], []⟩, -- Psa.70.8
   ⟨"Cast me not off in the time of old age: when my strength shall fail, do not thou forsake me.", [], []⟩, -- Psa.70.9
   ⟨"For my enemies have spoken against me; and they that watched my soul have consulted together,", [], []⟩, -- Psa.70.10
@@ -1335,16 +1335,16 @@ def chapter71 : Chapter := #[
   ⟨"Let the mountains receive peace for the people: and the hills justice.", [], []⟩, -- Psa.71.3
   ⟨"He shall judge the poor of the people, and he shall save the children of the poor: and he shall humble the oppressor.", [], []⟩, -- Psa.71.4
   ⟨"And he shall continue with the sun, and before the moon, throughout all generations.", [], []⟩, -- Psa.71.5
-  ⟨"He shall come down like rain upon the fleece; and as showers falling gently upon the earth.", [], []⟩, -- Psa.71.6
-  ⟨"In his days shall justice spring up, and abundance of peace, till the moon be taken sway.", [], []⟩, -- Psa.71.7
+  ⟨"He shall come down like rain upon the fleece; and as showers falling gently upon the earth.", [], [.«Water in the Psalms»]⟩, -- Psa.71.6
+  ⟨"In his days shall justice spring up, and abundance of peace, till the moon be taken away.", [], []⟩, -- Psa.71.7
   ⟨"And he shall rule from sea to sea, and from the river unto the ends of the earth.", [.«euphrates»], [.«Seas & shores», .«Rivers & crossings», .«Euphrates», .«Water in the Psalms»]⟩, -- Psa.71.8
-  ⟨"Before him the Ethiopians shall fall down: and his enemies shall lick the ground.", [.«ethiopians»], []⟩, -- Psa.71.9
-  ⟨"The kings of Tharsis and the islands shall offer presents: the kings of the Arabians and of Saba shall bring gifts:", [.«arabians», .«saba», .«seba-h5434h», .«sheba», .«tarshish», .«tharsis»], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.71.10
+  ⟨"Before him the Ethiopians shall fall down: and his enemies shall lick the ground.", [.«cush», .«ethiopians»], []⟩, -- Psa.71.9
+  ⟨"The kings of Tharsis and the islands shall offer presents: the kings of the Arabians and of Saba shall bring gifts:", [.«arabia», .«arabians», .«saba», .«seba-h5434h», .«sheba», .«tarshish», .«tharsis»], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.71.10
   ⟨"And all kings of the earth shall adore him: all nations shall serve him.", [], []⟩, -- Psa.71.11
   ⟨"For he shall deliver the poor from the mighty: and the needy that had no helper.", [], []⟩, -- Psa.71.12
   ⟨"He shall spare the poor and needy: and he shall save the souls of the poor.", [], []⟩, -- Psa.71.13
   ⟨"He shall redeem their souls from usuries and iniquity: and their names shall be honourable in his sight.", [], []⟩, -- Psa.71.14
-  ⟨"And he shall live, and to him shall be given of the gold of Arabia, for him they shall always adore: they shall bless him all the day.", [.«arabia-douay», .«sheba»], []⟩, -- Psa.71.15
+  ⟨"And he shall live, and to him shall be given of the gold of Arabia, for him they shall always adore: they shall bless him all the day.", [.«arabia», .«arabia-douay», .«sheba»], []⟩, -- Psa.71.15
   ⟨"And there shall be a firmament on the earth on the tops of mountains, above Libanus shall the fruit thereof be exalted: and they of the city shall flourish like the grass of the earth.", [.«lebanon», .«libanus»], []⟩, -- Psa.71.16
   ⟨"Let his name be blessed for evermore: his name continueth before the sun. And in him shall all the tribes of the earth be blessed: all nations shall magnify him.", [], []⟩, -- Psa.71.17
   ⟨"Blessed be the Lord, the God of Israel, who alone doth wonderful things.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Psa.71.18
@@ -1380,7 +1380,7 @@ def chapter72 : Chapter := #[
   ⟨"For what have I in heaven? and besides thee what do I desire upon earth?", [], []⟩, -- Psa.72.25
   ⟨"For thee my flesh and my heart hath fainted away: thou art the God of my heart, and the God that is my portion for ever.", [.«god», .«lord»], []⟩, -- Psa.72.26
   ⟨"For behold they that go far from thee shall perish: thou hast destroyed all them that are disloyal to thee.", [], []⟩, -- Psa.72.27
-  ⟨"But it is good for me to adhere to my God, to put my hope in the Lord God: That I may declare all thy praises, in the gates of the daughter of Sion.", [.«god», .«lord», .«lord-douay», .«sion»], []⟩ -- Psa.72.28
+  ⟨"But it is good for me to adhere to my God, to put my hope in the Lord God: That I may declare all thy praises, in the gates of the daughter of Sion.", [.«god», .«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩ -- Psa.72.28
 ]
 
 def chapter73 : Chapter := #[
@@ -1397,7 +1397,7 @@ def chapter73 : Chapter := #[
   ⟨"Why dost thou turn away thy hand: and thy right hand out of the midst of thy bosom for ever?", [], []⟩, -- Psa.73.11
   ⟨"But God is our king before ages: he hath wrought salvation in the midst of the earth.", [.«god», .«lord»], []⟩, -- Psa.73.12
   ⟨"Thou by thy strength didst make the sea firm: thou didst crush the heads of the dragons in the waters.", [], [.«Seas & shores», .«Wells & water», .«Water in the Psalms»]⟩, -- Psa.73.13
-  ⟨"Thou hast broken the heads of the dragon: thou hast given him to be meat for the people of the Ethiopians.", [.«ethiopians», .«leviathan»], [.«Fish & fishing», .«Water in the Psalms»]⟩, -- Psa.73.14
+  ⟨"Thou hast broken the heads of the dragon: thou hast given him to be meat for the people of the Ethiopians.", [.«cush», .«ethiopians», .«leviathan»], [.«Fish & fishing», .«Water in the Psalms»]⟩, -- Psa.73.14
   ⟨"Thou hast broken up the fountains and the torrents: thou hast dried up the Ethan rivers.", [], [.«Rivers & crossings», .«Wells & water», .«Water in the Psalms»]⟩, -- Psa.73.15
   ⟨"Thine is the day, and thine is the night: thou hast made the morning light and the sun.", [], []⟩, -- Psa.73.16
   ⟨"Thou hast made all the borders of the earth: the summer and the spring were formed by thee.", [], []⟩, -- Psa.73.17
@@ -1424,10 +1424,10 @@ def chapter74 : Chapter := #[
 ]
 
 def chapter75 : Chapter := #[
-  ⟨"Unto the end, in praises, a psalm for Asaph: a canticle to the Assyrians.", [.«asaph», .«assyrians»], []⟩, -- Psa.75.1
-  ⟨"In Judea God is known: his name is great in Israel.", [.«god», .«israel», .«israel-douay», .«judah», .«judea-douay», .«lord»], []⟩, -- Psa.75.2
+  ⟨"Unto the end, in praises, a psalm for Asaph: a canticle to the Assyrians.", [.«asaph», .«assyria», .«assyrians»], []⟩, -- Psa.75.1
+  ⟨"In Judea God is known: his name is great in Israel.", [.«god», .«israel», .«israel-douay», .«judah», .«judea», .«judea-douay», .«lord»], []⟩, -- Psa.75.2
   ⟨"And his place is in peace: and his abode in Sion:", [.«jerusalem», .«sion»], []⟩, -- Psa.75.3
-  ⟨"There hath he broken the powers of bows, the shield, the sword, and the battie.", [.«selah»], []⟩, -- Psa.75.4
+  ⟨"There hath he broken the powers of bows, the shield, the sword, and the battle.", [.«selah»], []⟩, -- Psa.75.4
   ⟨"Thou enlightenest wonderfully from the everlasting hills.", [], []⟩, -- Psa.75.5
   ⟨"All the foolish of heart were troubled. They have slept their sleep; and all the men of riches have found nothing in their hands.", [], []⟩, -- Psa.75.6
   ⟨"At thy rebuke, O God of Jacob, they have all slumbered that mounted on horseback.", [.«god», .«israel», .«jacob-douay», .«lord»], []⟩, -- Psa.75.7
@@ -1458,7 +1458,7 @@ def chapter76 : Chapter := #[
   ⟨"With thy arm thou hast redeemed thy people the children of Jacob and of Joseph.", [.«israel», .«jacob-douay», .«joseph», .«joseph-douay», .«selah»], []⟩, -- Psa.76.16
   ⟨"The waters saw thee, O God, the waters saw thee: and they were afraid, and the depths were troubled.", [.«god», .«lord»], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.76.17
   ⟨"Great was the noise of the waters: the clouds sent out a sound. For thy arrows pass:", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.76.18
-  ⟨"The voice of thy thunder in a wheel. Thy lightnings enlightened the world: the earth shook and trembled.", [], []⟩, -- Psa.76.19
+  ⟨"The voice of thy thunder in a wheel. Thy lightnings enlightened the world: the earth shook and trembled.", [], [.«Water in the Psalms»]⟩, -- Psa.76.19
   ⟨"Thy way is in the sea, and thy paths in many waters: and thy footsteps shall not be known.", [], [.«Seas & shores», .«Wells & water», .«Water in the Psalms»]⟩, -- Psa.76.20
   ⟨"Thou hast conducted thy people like sheep, by the hand of Moses and Aaron.", [.«aaron», .«aaron-douay», .«moses», .«moses-douay»], []⟩ -- Psa.76.21
 ]
@@ -1487,7 +1487,7 @@ def chapter77 : Chapter := #[
   ⟨"Therefore the Lord heard, and was angry: and a fire was kindled against Jacob, and wrath came up against Israel.", [.«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Psa.77.21
   ⟨"Because they believed not in God: and trusted not in his salvation.", [.«god», .«lord»], []⟩, -- Psa.77.22
   ⟨"And he had commanded the clouds from above, and had opened the doors of heaven.", [], []⟩, -- Psa.77.23
-  ⟨"And had rained down manna upon them to eat, and had given them the bread of heaven.", [], []⟩, -- Psa.77.24
+  ⟨"And had rained down manna upon them to eat, and had given them the bread of heaven.", [], [.«Water in the Psalms»]⟩, -- Psa.77.24
   ⟨"Man ate the bread of angels: he sent them provisions in abundance.", [], []⟩, -- Psa.77.25
   ⟨"He removed the south wind from heaven: and by his power brought in the southwest wind.", [], []⟩, -- Psa.77.26
   ⟨"And he rained upon them flesh as dust: and feathered fowls like as the sand of the sea.", [], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.77.27
@@ -1508,13 +1508,13 @@ def chapter77 : Chapter := #[
   ⟨"They remembered not his hand, in the day that he redeemed them from the hand of him that afflicted them:", [], []⟩, -- Psa.77.42
   ⟨"How he wrought his signs in Egypt, and his wonders in the field of Tanis.", [.«egypt», .«egypt-douay», .«tanis», .«zoan»], []⟩, -- Psa.77.43
   ⟨"And he turned their rivers into blood, and their showers that they might not drink.", [], [.«Rivers & crossings», .«Water in the Psalms»]⟩, -- Psa.77.44
-  ⟨"He sent amongst them divers sores of flies, which devoured them: and frogs which destroyed them.", [], []⟩, -- Psa.77.45
+  ⟨"He sent amongst them divers sorts of flies, which devoured them: and frogs which destroyed them.", [], []⟩, -- Psa.77.45
   ⟨"And he gave up their fruits to the blast, and their labours to the locust.", [], []⟩, -- Psa.77.46
-  ⟨"And he destroyed their vineyards with hail, and their mulberry trees with hoarfrost.", [], []⟩, -- Psa.77.47
-  ⟨"And he gave up their cattle to the hail, and their stock to the fire.", [], []⟩, -- Psa.77.48
+  ⟨"And he destroyed their vineyards with hail, and their mulberry trees with hoarfrost.", [], [.«Water in the Psalms»]⟩, -- Psa.77.47
+  ⟨"And he gave up their cattle to the hail, and their stock to the fire.", [], [.«Water in the Psalms»]⟩, -- Psa.77.48
   ⟨"And he sent upon them the wrath of his indignation: indignation and wrath and trouble, which he sent by evil angels.", [], []⟩, -- Psa.77.49
   ⟨"He made a way for a path to his anger: he spared not their souls from death, and their cattle he shut up in death.", [], []⟩, -- Psa.77.50
-  ⟨"And he killed all the firstborn in the land of Egypt: the firstfruits of all their labour in the tabernacles of Cham.", [.«egypt», .«egypt-douay»], []⟩, -- Psa.77.51
+  ⟨"And he killed all the firstborn in the land of Egypt: the firstfruits of all their labour in the tabernacles of Cham.", [.«egypt», .«egypt-douay», .«ham»], []⟩, -- Psa.77.51
   ⟨"And he took away his own people as sheep: and guided them in the wilderness like a flock.", [], []⟩, -- Psa.77.52
   ⟨"And he brought them out in hope, and they feared not: and the sea overwhelmed their enemies.", [], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.77.53
   ⟨"And he brought them into the mountain of his sanctuary: the mountain which his right hand had purchased. And he cast out the Gentiles before them: and by lot divided to them their land by a line of distribution.", [], []⟩, -- Psa.77.54
@@ -1533,7 +1533,7 @@ def chapter77 : Chapter := #[
   ⟨"And he rejected the tabernacle of Joseph: and chose not the tribe of Ephraim:", [.«ephraim», .«ephraim-douay», .«joseph», .«joseph-douay», .«tribe-ephraim»], []⟩, -- Psa.77.67
   ⟨"But he chose the tribe of Juda, mount Sion which he loved.", [.«jerusalem», .«juda», .«judah», .«sion», .«tribe-judah»], []⟩, -- Psa.77.68
   ⟨"And he built his sanctuary as of unicorns, in the land which he founded for ever.", [], []⟩, -- Psa.77.69
-  ⟨"And he chose his servant David, and took him from the hocks of sheep: he brought him from following the ewes great with young,", [.«david», .«david-douay»], []⟩, -- Psa.77.70
+  ⟨"And he chose his servant David, and took him from the flocks of sheep: he brought him from following the ewes great with young,", [.«david», .«david-douay»], []⟩, -- Psa.77.70
   ⟨"To feed Jacob his servant, and Israel his inheritance.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Psa.77.71
   ⟨"And he fed them in the innocence of his heart: and conducted them by the skillfulness of his hands.", [], []⟩ -- Psa.77.72
 ]
@@ -1555,15 +1555,15 @@ def chapter78 : Chapter := #[
 ]
 
 def chapter79 : Chapter := #[
-  ⟨"Unto the end, for them that shall he changed, a testimony for Asaph, a psalm.", [.«asaph»], []⟩, -- Psa.79.1
+  ⟨"Unto the end, for them that shall be changed, a testimony for Asaph, a psalm.", [.«asaph»], []⟩, -- Psa.79.1
   ⟨"Give ear, O thou that rulest Israel: thou that leadest Joseph like a sheep. Thou that sittest upon the cherubims, shine forth", [.«israel», .«israel-douay», .«joseph», .«joseph-douay»], []⟩, -- Psa.79.2
   ⟨"Before Ephraim, Benjamin, and Manasses. Stir up thy might, and come to save us.", [.«benjamin», .«benjamin-douay», .«ephraim», .«ephraim-douay», .«manasseh», .«manasses»], []⟩, -- Psa.79.3
   ⟨"Convert us, O God: and shew us thy face, and we shall be saved.", [.«god», .«lord»], []⟩, -- Psa.79.4
   ⟨"O Lord God of hosts, how long wilt thou be angry against the prayer of thy servant?", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.79.5
-  ⟨"How long wilt thou feed us with the bread of tears: and give us for our drink tears in measure?", [], []⟩, -- Psa.79.6
+  ⟨"How long wilt thou feed us with the bread of tears: and give us for our drink tears in measure?", [], [.«Water in the Psalms»]⟩, -- Psa.79.6
   ⟨"Thou hast made us to be a contradiction to our neighbours: and our enemies have scoffed at us.", [], []⟩, -- Psa.79.7
   ⟨"O God of hosts, convert us: and shew thy face, and we shall be saved.", [.«god», .«lord»], []⟩, -- Psa.79.8
-  ⟨"Thou hast brought a vineyard out of Egypt: thou hast cast cut the Gentiles and planted it.", [.«egypt», .«egypt-douay»], []⟩, -- Psa.79.9
+  ⟨"Thou hast brought a vineyard out of Egypt: thou hast cast out the Gentiles and planted it.", [.«egypt», .«egypt-douay»], []⟩, -- Psa.79.9
   ⟨"Thou wast the guide of its journey in its sight: thou plantedst the roots thereof, and it filled the land.", [], []⟩, -- Psa.79.10
   ⟨"The shadow of it covered the hills: and the branches thereof the cedars of God.", [.«god», .«lord»], []⟩, -- Psa.79.11
   ⟨"It stretched forth its branches unto the sea, and its boughs unto the river.", [.«euphrates»], [.«Seas & shores», .«Rivers & crossings», .«Euphrates», .«Water in the Psalms»]⟩, -- Psa.79.12
@@ -1615,7 +1615,7 @@ def chapter82 : Chapter := #[
   ⟨"They have taken a malicious counsel against thy people, and have consulted against thy saints.", [], []⟩, -- Psa.82.4
   ⟨"They have said: Come and let us destroy them, so that they be not a nation: and let the name of Israel be remembered no more.", [.«israel», .«israel-douay»], []⟩, -- Psa.82.5
   ⟨"For they have contrived with one consent: they have made a covenant together against thee,", [], []⟩, -- Psa.82.6
-  ⟨"The tabernacles of the Edomites, and the Ismahelites: Moab, and the Agarens,", [.«agarens», .«edom», .«edomites», .«hagri», .«ishmael», .«ismahelites», .«moab», .«moab-douay»], []⟩, -- Psa.82.7
+  ⟨"The tabernacles of the Edomites, and the Ismahelites: Moab, and the Agarens,", [.«agarens», .«edom», .«edomites», .«hagrites», .«ishmael», .«ismahelites», .«moab», .«moab-douay»], []⟩, -- Psa.82.7
   ⟨"Gebal, and Ammon and Amalec: the Philistines, with the inhabitants of Tyre.", [.«amalec», .«amalek», .«ammon», .«ammon-douay», .«gebal», .«philistia», .«philistines», .«tyre», .«tyre-douay»], []⟩, -- Psa.82.8
   ⟨"Yea, and the Assyrian also is joined with them: they are come to the aid of the sons of Lot.", [.«assyria», .«lot», .«lot-douay», .«selah»], []⟩, -- Psa.82.9
   ⟨"Do to them as thou didst to Madian and to Sisara: as to Jabin at the brook of Cisson.", [.«cisson», .«jabin», .«kishon», .«madian», .«midian», .«sisara», .«sisera»], [.«Rivers & crossings», .«Kishon», .«Water in the Psalms»]⟩, -- Psa.82.10
@@ -1637,7 +1637,7 @@ def chapter83 : Chapter := #[
   ⟨"For the sparrow hath found herself a house, and the turtle a nest for herself where she may lay her young ones: Thy altars, O Lord of hosts, my king and my God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.83.4
   ⟨"Blessed are they that dwell in thy house, O Lord: they shall praise thee for ever and ever.", [.«lord», .«lord-douay», .«selah»], []⟩, -- Psa.83.5
   ⟨"Blessed is the man whose help is from thee: in his heart he hath disposed to ascend by steps,", [], []⟩, -- Psa.83.6
-  ⟨"In the vale of tears, in the place which be hath set.", [.«topheth»], []⟩, -- Psa.83.7
+  ⟨"In the vale of tears, in the place which he hath set.", [.«baca-valley»], [.«Water in the Psalms»]⟩, -- Psa.83.7
   ⟨"For the lawgiver shall give a blessing, they shall go from virtue to virtue: the God of gods shall be seen in Sion.", [.«god», .«jerusalem», .«lord», .«sion»], []⟩, -- Psa.83.8
   ⟨"O Lord God of hosts, hear my prayer: give ear, O God of Jacob.", [.«god», .«israel», .«jacob-douay», .«lord», .«lord-douay», .«selah»], []⟩, -- Psa.83.9
   ⟨"Behold, O God our protector: and look on the face of thy Christ.", [.«god», .«lord»], []⟩, -- Psa.83.10
@@ -1650,7 +1650,7 @@ def chapter84 : Chapter := #[
   ⟨"Unto the end, for the sons of Core, a psalm.", [.«core», .«korah»], []⟩, -- Psa.84.1
   ⟨"Lord, thou hast blessed thy land: thou hast turned away the captivity of Jacob.", [.«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Psa.84.2
   ⟨"Thou hast forgiven the iniquity of thy people: thou hast covered all their sins.", [.«selah»], []⟩, -- Psa.84.3
-  ⟨"Thou hast mitigated all thy anger: thou best turned away from the wrath of thy indignation.", [], []⟩, -- Psa.84.4
+  ⟨"Thou hast mitigated all thy anger: thou hast turned away from the wrath of thy indignation.", [], []⟩, -- Psa.84.4
   ⟨"Convert us, O God our saviour: and turn off thy anger from us.", [.«god», .«lord»], []⟩, -- Psa.84.5
   ⟨"Wilt thou be angry with us for ever: or wilt thou extend thy wrath from generation to generation?", [], []⟩, -- Psa.84.6
   ⟨"Thou wilt turn, O God, and bring us to life: and thy people shall rejoice in thee.", [.«god», .«lord»], []⟩, -- Psa.84.7
@@ -1687,14 +1687,14 @@ def chapter86 : Chapter := #[
   ⟨"For the sons of Core, a psalm of a canticle. The foundations thereof are in the holy mountains:", [.«core», .«korah»], []⟩, -- Psa.86.1
   ⟨"The Lord loveth the gates of Sion above all the tabernacles of Jacob.", [.«israel», .«jacob-douay», .«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Psa.86.2
   ⟨"Glorious things are said of thee, O city of God.", [.«god», .«lord», .«selah»], []⟩, -- Psa.86.3
-  ⟨"I will be mindful of Rahab and of Babylon knowing me. Behold the foreigners, and Tyre, and the people of the Ethiopians, these were there.", [.«babylon», .«babylon-douay», .«cush», .«egypt», .«ethiopians», .«philistia», .«tyre», .«tyre-douay»], []⟩, -- Psa.86.4
+  ⟨"I will be mindful of Rahab and of Babylon knowing me. Behold the foreigners, and Tyre, and the people of the Ethiopians, these were there.", [.«babylon», .«babylon-douay», .«cush», .«egypt», .«ethiopians», .«philistia», .«rahab-h7294», .«tyre», .«tyre-douay»], []⟩, -- Psa.86.4
   ⟨"Shall not Sion say: This man and that man is born in her? and the Highest himself hath founded her.", [.«highest», .«jerusalem», .«lord», .«sion»], []⟩, -- Psa.86.5
   ⟨"The Lord shall tell in his writings of peoples and of princes, of them that have been in her.", [.«lord», .«lord-douay», .«selah»], []⟩, -- Psa.86.6
   ⟨"The dwelling in thee is as it were of all rejoicing.", [], []⟩ -- Psa.86.7
 ]
 
 def chapter87 : Chapter := #[
-  ⟨"A canticle of a psalm for the sons of Core: unto the end, for Maheleth, to answer understanding of Eman the Ezrahite.", [.«core», .«eman», .«heman-h1968g», .«korah», .«mahalath-h4257», .«maheleth», .«maskil», .«zerah»], []⟩, -- Psa.87.1
+  ⟨"A canticle of a psalm for the sons of Core: unto the end, for Maheleth, to answer understanding of Eman the Ezrahite.", [.«core», .«eman», .«ezrahites», .«heman-h1968g», .«korah», .«mahalath-h4257», .«maheleth», .«maskil»], []⟩, -- Psa.87.1
   ⟨"O Lord, the God of my salvation: I have cried in the day, and in the night before thee.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.87.2
   ⟨"Let my prayer come in before thee: incline thy ear to my petition.", [], []⟩, -- Psa.87.3
   ⟨"For my soul is filled with evils: and my life hath drawn nigh to hell.", [.«sheol»], []⟩, -- Psa.87.4
@@ -1716,7 +1716,7 @@ def chapter87 : Chapter := #[
 ]
 
 def chapter88 : Chapter := #[
-  ⟨"Of understanding, for Ethan the Ezrahite.", [.«ethan-h0387g», .«maskil», .«zerah»], []⟩, -- Psa.88.1
+  ⟨"Of understanding, for Ethan the Ezrahite.", [.«ethan-h0387g», .«ezrahites», .«maskil»], []⟩, -- Psa.88.1
   ⟨"The mercies of the Lord I will sing for ever. I will shew forth thy truth with my mouth to generation and generation.", [.«lord», .«lord-douay»], []⟩, -- Psa.88.2
   ⟨"For thou hast said: Mercy shall be built up for ever in the heavens: thy truth shall be prepared in them.", [], []⟩, -- Psa.88.3
   ⟨"I have made a covenant with my elect: I have sworn to David my servant:", [.«david», .«david-douay»], []⟩, -- Psa.88.4
@@ -1763,7 +1763,7 @@ def chapter88 : Chapter := #[
   ⟨"Thou hast made his purification to cease: and thou hast cast his throne down to the ground.", [], []⟩, -- Psa.88.45
   ⟨"Thou hast shortened the days of his time: thou hast covered him with confusion.", [.«selah»], []⟩, -- Psa.88.46
   ⟨"How long, O Lord, turnest thou away unto the end? shall thy anger burn like fire?", [.«lord», .«lord-douay»], []⟩, -- Psa.88.47
-  ⟨"Remember what my substance is for hast thou made all the children of men in vain?", [], []⟩, -- Psa.88.48
+  ⟨"Remember what my substance is: for hast thou made all the children of men in vain?", [], []⟩, -- Psa.88.48
   ⟨"Who is the man that shall live, and not see death: that shall deliver his soul from the hand of hell?", [.«selah», .«sheol»], []⟩, -- Psa.88.49
   ⟨"Lord, where are thy ancient mercies, according to what thou didst swear to David in thy truth?", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.88.50
   ⟨"Be mindful, O Lord, of the reproach of thy servants (which I have held in my bosom) of many nations:", [.«lord», .«lord-douay»], []⟩, -- Psa.88.51
@@ -1792,7 +1792,7 @@ def chapter89 : Chapter := #[
 ]
 
 def chapter90 : Chapter := #[
-  ⟨"The praise of a canticle for David. He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob.", [.«david-douay», .«god», .«jacob-douay», .«lord»], []⟩, -- Psa.90.1
+  ⟨"The praise of a canticle for David. He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob.", [.«david», .«david-douay», .«god», .«israel», .«jacob-douay», .«lord»], []⟩, -- Psa.90.1
   ⟨"He shall say to the Lord: Thou art my protector, and my refuge: my God, in him will I trust.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.90.2
   ⟨"For he hath delivered me from the snare of the hunters: and from the sharp word.", [], []⟩, -- Psa.90.3
   ⟨"He will overshadow thee with his shoulders: and under his wings thou shalt trust.", [], []⟩, -- Psa.90.4
@@ -1878,7 +1878,7 @@ def chapter94 : Chapter := #[
 ]
 
 def chapter95 : Chapter := #[
-  ⟨"A canticle for David himself, when the house was built after the captivity. Sing ye to the Lord a new canticle: sing to the Lord, all the earth.", [.«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.95.1
+  ⟨"A canticle for David himself, when the house was built after the captivity. Sing ye to the Lord a new canticle: sing to the Lord, all the earth.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.95.1
   ⟨"Sing ye to the Lord and bless his name: shew forth his salvation from day to day.", [.«lord», .«lord-douay»], []⟩, -- Psa.95.2
   ⟨"Declare his glory among the Gentiles: his wonders among all people.", [], []⟩, -- Psa.95.3
   ⟨"For the Lord is great, and exceedingly to be praised: he is to be feared above all gods.", [.«lord», .«lord-douay»], []⟩, -- Psa.95.4
@@ -1894,7 +1894,7 @@ def chapter95 : Chapter := #[
 ]
 
 def chapter96 : Chapter := #[
-  ⟨"For the same David, when his land was restored again to him. The Lord hath reigned, let the earth rejoice: let many islands be glad.", [.«david-douay», .«lord», .«lord-douay»], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.96.1
+  ⟨"For the same David, when his land was restored again to him. The Lord hath reigned, let the earth rejoice: let many islands be glad.", [.«david», .«david-douay», .«lord», .«lord-douay»], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.96.1
   ⟨"Clouds and darkness are round about him: justice and judgment are the establishment of his throne.", [], []⟩, -- Psa.96.2
   ⟨"A fire shall go before him, and shall burn his enemies round about.", [], []⟩, -- Psa.96.3
   ⟨"His lightnings have shone forth to the world: the earth saw and trembled.", [], []⟩, -- Psa.96.4
@@ -1909,19 +1909,19 @@ def chapter96 : Chapter := #[
 ]
 
 def chapter97 : Chapter := #[
-  ⟨"A psalm for David himself. Sing ye to the Lord anew canticle: because he hath done wonderful things. His right hand hath wrought for him salvation, and his arm is holy.", [.«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.97.1
+  ⟨"A psalm for David himself. Sing ye to the Lord a new canticle: because he hath done wonderful things. His right hand hath wrought for him salvation, and his arm is holy.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.97.1
   ⟨"The Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.", [.«lord», .«lord-douay»], []⟩, -- Psa.97.2
-  ⟨"He hath remembered his mercy his truth toward the house of Israel. All the ends of the earth have seen the salvation of our God.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Psa.97.3
+  ⟨"He hath remembered his mercy and his truth toward the house of Israel. All the ends of the earth have seen the salvation of our God.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Psa.97.3
   ⟨"Sing joyfully to God, all the earth; make melody, rejoice and sing.", [.«god», .«lord»], []⟩, -- Psa.97.4
   ⟨"Sing praise to the Lord on the harp, on the harp, and with the voice of a psalm:", [.«lord», .«lord-douay»], []⟩, -- Psa.97.5
-  ⟨"With long trumpets, and sound of comet. Make a joyful noise before the Lord our king:", [.«lord», .«lord-douay»], []⟩, -- Psa.97.6
+  ⟨"With long trumpets, and sound of cornet. Make a joyful noise before the Lord our king:", [.«lord», .«lord-douay»], []⟩, -- Psa.97.6
   ⟨"Let the sea be moved and the fulness thereof: the world and they that dwell therein.", [], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.97.7
   ⟨"The rivers shall clap their hands, the mountains shall rejoice together", [], [.«Rivers & crossings», .«Water in the Psalms»]⟩, -- Psa.97.8
   ⟨"At the presence of the Lord: because he cometh to judge the earth. He shall judge the world with justice, and the people with equity.", [.«lord», .«lord-douay»], []⟩ -- Psa.97.9
 ]
 
 def chapter98 : Chapter := #[
-  ⟨"A psalm for David himself. The Lord hath reigned, let the people be angry: he that sitteth on the cherubims: let the earth be moved.", [.«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.98.1
+  ⟨"A psalm for David himself. The Lord hath reigned, let the people be angry: he that sitteth on the cherubims: let the earth be moved.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.98.1
   ⟨"The Lord is great in Sion, and high above all people.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Psa.98.2
   ⟨"Let them give praise to thy great name: for it is terrible and holy:", [], []⟩, -- Psa.98.3
   ⟨"And the king’s honour loveth judgment. Thou hast prepared directions: thou hast done judgment and justice in Jacob.", [.«israel», .«jacob-douay»], []⟩, -- Psa.98.4
@@ -1961,7 +1961,7 @@ def chapter101 : Chapter := #[
   ⟨"I am become like to a pelican of the wilderness: I am like a night raven in the house.", [], []⟩, -- Psa.101.7
   ⟨"I have watched, and am become as a sparrow all alone on the housetop.", [], []⟩, -- Psa.101.8
   ⟨"All the day long my enemies reproached me: and they that praised me did swear against me.", [], []⟩, -- Psa.101.9
-  ⟨"For I did eat ashes like bread, and mingled my drink with weeping.", [], []⟩, -- Psa.101.10
+  ⟨"For I did eat ashes like bread, and mingled my drink with weeping.", [], [.«Water in the Psalms»]⟩, -- Psa.101.10
   ⟨"Because of thy anger and indignation: for having lifted me up thou hast thrown me down.", [], []⟩, -- Psa.101.11
   ⟨"My days have declined like a shadow, and I am withered like grass.", [], []⟩, -- Psa.101.12
   ⟨"But thou, O Lord, endurest for ever: and thy memorial to all generations.", [.«lord», .«lord-douay»], []⟩, -- Psa.101.13
@@ -2009,17 +2009,17 @@ def chapter102 : Chapter := #[
 ]
 
 def chapter103 : Chapter := #[
-  ⟨"For David himself. Bless the Lord, O my soul: O Lord my God, thou art exceedingly great. Thou hast put on praise and beauty:", [.«david-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Psa.103.1
+  ⟨"For David himself. Bless the Lord, O my soul: O Lord my God, thou art exceedingly great. Thou hast put on praise and beauty:", [.«david», .«david-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Psa.103.1
   ⟨"And art clothed with light as with a garment. Who stretchest out the heaven like a pavilion:", [], []⟩, -- Psa.103.2
   ⟨"Who coverest the higher rooms thereof with water. Who makest the clouds thy chariot: who walkest upon the wings of the winds.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.103.3
   ⟨"Who makest thy angels spirits: and thy ministers a burning fire.", [], []⟩, -- Psa.103.4
   ⟨"Who hast founded the earth upon its own bases: it shall not be moved for ever and ever.", [], []⟩, -- Psa.103.5
   ⟨"The deep like a garment is its clothing: above the mountains shall the waters stand.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.103.6
-  ⟨"At thy rebuke they shall flee: at the voice of thy thunder they shall fear.", [], []⟩, -- Psa.103.7
+  ⟨"At thy rebuke they shall flee: at the voice of thy thunder they shall fear.", [], [.«Water in the Psalms»]⟩, -- Psa.103.7
   ⟨"The mountains ascend, and the plains descend into the place which thou hast founded for them.", [], []⟩, -- Psa.103.8
   ⟨"Thou hast set a bound which they shall not pass over; neither shall they return to cover the earth.", [], []⟩, -- Psa.103.9
   ⟨"Thou sendest forth springs in the vales: between the midst of the hills the waters shall pass.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.103.10
-  ⟨"All the beasts of the field shall drink: the wild asses shall expect in their thirst.", [], []⟩, -- Psa.103.11
+  ⟨"All the beasts of the field shall drink: the wild asses shall expect in their thirst.", [], [.«Water in the Psalms»]⟩, -- Psa.103.11
   ⟨"Over them the birds of the air shall dwell: from the midst of the rocks they shall give forth their voices.", [], []⟩, -- Psa.103.12
   ⟨"Thou waterest the hills from thy upper rooms: the earth shall be filled with the fruit of thy works:", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.103.13
   ⟨"Bringing forth grass for cattle, and herb for the service of men. That thou mayst bring bread out of the earth:", [], []⟩, -- Psa.103.14
@@ -2069,16 +2069,16 @@ def chapter104 : Chapter := #[
   ⟨"The king sent, and he released him: the ruler of the people, and he set him at liberty.", [], []⟩, -- Psa.104.20
   ⟨"He made him master of his house, and ruler of all his possession.", [], []⟩, -- Psa.104.21
   ⟨"That he might instruct his princes as himself, and teach his ancients wisdom.", [], []⟩, -- Psa.104.22
-  ⟨"And Israel went into Egypt: and Jacob was a sojourner in the land of Cham.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Psa.104.23
+  ⟨"And Israel went into Egypt: and Jacob was a sojourner in the land of Cham.", [.«egypt», .«egypt-douay», .«ham», .«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Psa.104.23
   ⟨"And he increased his people exceedingly: and strengthened them over their enemies,", [], []⟩, -- Psa.104.24
   ⟨"He turned their heart to hate his people: and to deal deceitfully with his servants.", [], []⟩, -- Psa.104.25
   ⟨"He sent Moses his servant: Aaron the man whom he had chosen.", [.«aaron», .«aaron-douay», .«moses», .«moses-douay»], []⟩, -- Psa.104.26
-  ⟨"He gave them power to shew his signs, and his wonders in the land of Cham.", [.«egypt»], []⟩, -- Psa.104.27
+  ⟨"He gave them power to shew his signs, and his wonders in the land of Cham.", [.«egypt», .«ham»], []⟩, -- Psa.104.27
   ⟨"He sent darkness, and made it obscure: and grieved not his words.", [], []⟩, -- Psa.104.28
   ⟨"He turned their waters into blood, and destroyed their fish.", [], [.«Fish & fishing», .«Wells & water», .«Water in the Psalms»]⟩, -- Psa.104.29
   ⟨"Their land brought forth frogs, in the inner chambers of their kings.", [], []⟩, -- Psa.104.30
   ⟨"He spoke, and there came divers sorts of flies and sciniphs in all their coasts.", [], []⟩, -- Psa.104.31
-  ⟨"He gave them hail for rain, a burning fire in the land.", [], []⟩, -- Psa.104.32
+  ⟨"He gave them hail for rain, a burning fire in the land.", [], [.«Water in the Psalms»]⟩, -- Psa.104.32
   ⟨"And he destroyed their vineyards and their fig trees: and he broke in pieces the trees of their coasts.", [], []⟩, -- Psa.104.33
   ⟨"He spoke, and the locust came, and the bruchus, of which there was no number.", [], []⟩, -- Psa.104.34
   ⟨"And they devoured all the grass in their land, and consumed all the fruit of their ground.", [], []⟩, -- Psa.104.35
@@ -2116,7 +2116,7 @@ def chapter105 : Chapter := #[
   ⟨"They made also a calf in Horeb: and they adored the graven thing.", [.«horeb», .«sinai»], []⟩, -- Psa.105.19
   ⟨"And they changed their glory into the likeness of a calf that eateth grass.", [], []⟩, -- Psa.105.20
   ⟨"They forgot God, who saved them, who had done great things in Egypt,", [.«egypt», .«egypt-douay», .«god», .«lord»], []⟩, -- Psa.105.21
-  ⟨"Wondrous works in the land of Cham: terrible things in the Red Sea.", [.«egypt», .«red-sea»], [.«Seas & shores», .«Red Sea», .«Water in the Psalms»]⟩, -- Psa.105.22
+  ⟨"Wondrous works in the land of Cham: terrible things in the Red Sea.", [.«egypt», .«ham», .«red-sea»], [.«Seas & shores», .«Red Sea», .«Water in the Psalms»]⟩, -- Psa.105.22
   ⟨"And he said that he would destroy them: had not Moses his chosen stood before him in the breach: To turn away his wrath, lest he should destroy them.", [.«moses», .«moses-douay»], []⟩, -- Psa.105.23
   ⟨"And they set at nought the desirable land. They believed not his word,", [], []⟩, -- Psa.105.24
   ⟨"And they murmured in their tents: they hearkened not to the voice of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.105.25
@@ -2150,14 +2150,14 @@ def chapter106 : Chapter := #[
   ⟨"Let them say so that have been redeemed by the Lord, whom he hath redeemed from the hand of the enemy: and gathered out of the countries.", [.«lord», .«lord-douay»], []⟩, -- Psa.106.2
   ⟨"From the rising and the setting of the sun, from the north and from the sea.", [], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.106.3
   ⟨"They wandered in a wilderness, in a place without water: they found not the way of a city for their habitation.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.106.4
-  ⟨"They were hungry and thirsty: their soul fainted in them.", [], []⟩, -- Psa.106.5
+  ⟨"They were hungry and thirsty: their soul fainted in them.", [], [.«Water in the Psalms»]⟩, -- Psa.106.5
   ⟨"And they cried to the Lord in their tribulation: and he delivered them out of their distresses.", [.«lord», .«lord-douay»], []⟩, -- Psa.106.6
   ⟨"And he led them into the right way: that they might go to a city of habitation.", [], []⟩, -- Psa.106.7
   ⟨"Let the mercies of the Lord give glory to him: and his wonderful works to the children of men.", [.«lord», .«lord-douay»], []⟩, -- Psa.106.8
-  ⟨"For he hath satisfied the empty soul, and hath filled the hungry soul with good things.", [], []⟩, -- Psa.106.9
+  ⟨"For he hath satisfied the empty soul, and hath filled the hungry soul with good things.", [], [.«Water in the Psalms»]⟩, -- Psa.106.9
   ⟨"Such as sat in darkness and in the shadow of death: bound in want and in iron.", [], []⟩, -- Psa.106.10
   ⟨"Because they had exasperated the words of God: and provoked the counsel of the most High:", [.«god», .«lord»], []⟩, -- Psa.106.11
-  ⟨"And their heart was humbled with labours: they were weakened, and their was none to help them.", [], []⟩, -- Psa.106.12
+  ⟨"And their heart was humbled with labours: they were weakened, and there was none to help them.", [], []⟩, -- Psa.106.12
   ⟨"Then they cried to the Lord in their affliction: and he delivered them out of their distresses.", [.«lord», .«lord-douay»], []⟩, -- Psa.106.13
   ⟨"And he brought them out of darkness, and the shadow of death; and broke their bonds in sunder.", [], []⟩, -- Psa.106.14
   ⟨"Let the mercies of the Lord give glory to him, and his wonderful works to the children of men.", [.«lord», .«lord-douay»], []⟩, -- Psa.106.15
@@ -2211,7 +2211,7 @@ def chapter107 : Chapter := #[
 def chapter108 : Chapter := #[
   ⟨"Unto the end, a psalm for David.", [.«david», .«david-douay»], []⟩, -- Psa.108.1
   ⟨"O God, be not thou silent in thy praise: for the mouth of the wicked and the mouth of the deceitful man is opened against me.", [.«god», .«lord»], []⟩, -- Psa.108.2
-  ⟨"They have spoken against with deceitful tongues; and they have compassed me about with words of hatred; and have fought against me without cause.", [], []⟩, -- Psa.108.3
+  ⟨"They have spoken against me with deceitful tongues; and they have compassed me about with words of hatred; and have fought against me without cause.", [], []⟩, -- Psa.108.3
   ⟨"Instead of making me a return of love, they detracted me: but I gave myself to prayer.", [], []⟩, -- Psa.108.4
   ⟨"And they repaid me evil for good: and hatred for my love.", [], []⟩, -- Psa.108.5
   ⟨"Set thou the sinner over him: and may the devil stand at his right hand.", [.«satan»], []⟩, -- Psa.108.6
@@ -2219,25 +2219,25 @@ def chapter108 : Chapter := #[
   ⟨"May his days be few: and his bishopric let another take.", [], []⟩, -- Psa.108.8
   ⟨"May his children be fatherless, and his wife a widow.", [], []⟩, -- Psa.108.9
   ⟨"Let his children be carried about vagabonds, and beg; and let them be cast out of their dwellings.", [], []⟩, -- Psa.108.10
-  ⟨"May the userer search all his substance: and let strangers plunder his labours.", [], []⟩, -- Psa.108.11
+  ⟨"May the usurer search all his substance: and let strangers plunder his labours.", [], []⟩, -- Psa.108.11
   ⟨"May there be none to help him: nor none to pity his fatherless offspring.", [], []⟩, -- Psa.108.12
   ⟨"May his posterity be cut off; in one generation may his name be blotted out.", [], []⟩, -- Psa.108.13
   ⟨"May the iniquity of his fathers be remembered in the sight of the Lord: and let not the sin of his mother be blotted out.", [.«lord», .«lord-douay»], []⟩, -- Psa.108.14
-  ⟨"May they be before the lord continually, and let the memory of them perish from the earth:", [], []⟩, -- Psa.108.15
+  ⟨"May they be before the Lord continually, and let the memory of them perish from the earth:", [.«lord», .«lord-douay»], []⟩, -- Psa.108.15
   ⟨"Because he remembered not to show mercy,", [], []⟩, -- Psa.108.16
   ⟨"But persecuted the poor man and the beggar; and the broken in heart, to put him to death.", [], []⟩, -- Psa.108.17
   ⟨"And he loved cursing, and it shall come unto him: and he would not have blessing, and it shall be far from him. And he put on cursing, like a garment: and it went in like water into his entrails, and like oil in his bones.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.108.18
   ⟨"May it be unto him like a garment which covereth him; and like a girdle with which he is girded continually.", [], []⟩, -- Psa.108.19
   ⟨"This is the work of them who detract me before the Lord; and who speak evils against my soul.", [.«lord», .«lord-douay»], []⟩, -- Psa.108.20
-  ⟨"But thou, O Lord, do with for thy names sake: because thy mercy is sweet. Do thou deliver me.", [.«lord», .«lord-douay»], []⟩, -- Psa.108.21
+  ⟨"But thou, O Lord, do with me for thy name’s sake: because thy mercy is sweet. Do thou deliver me.", [.«lord», .«lord-douay»], []⟩, -- Psa.108.21
   ⟨"For I am poor and needy, and my heart is troubled within me.", [], []⟩, -- Psa.108.22
   ⟨"I am taken away like the shadow when it declineth: and I am shaken off as locusts.", [], []⟩, -- Psa.108.23
   ⟨"My knees are weakened through fasting: and my flesh is changed for oil.", [], []⟩, -- Psa.108.24
   ⟨"And I am become a reproach to them: they saw me and they shaked their heads,", [], []⟩, -- Psa.108.25
   ⟨"Help me, O Lord my God; save me according to thy mercy.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.108.26
   ⟨"And let them know that this is thy hand: and that thou, O Lord, hast done it.", [.«lord», .«lord-douay»], []⟩, -- Psa.108.27
-  ⟨"They will curse and thou will bless: let them that rise up against me be confounded: but thy servant shall rejoice.", [], []⟩, -- Psa.108.28
-  ⟨"Let them that detract me be clothed with shame: and let them be covered with the their confusion as with a double cloak.", [], []⟩, -- Psa.108.29
+  ⟨"They will curse and thou wilt bless: let them that rise up against me be confounded: but thy servant shall rejoice.", [], []⟩, -- Psa.108.28
+  ⟨"Let them that detract me be clothed with shame: and let them be covered with their confusion as with a double cloak.", [], []⟩, -- Psa.108.29
   ⟨"I will give great thanks to the Lord with my mouth: and in the midst of many I will praise him.", [.«lord», .«lord-douay»], []⟩, -- Psa.108.30
   ⟨"Because he hath stood at the right hand of the poor, to save my soul from persecutors.", [], []⟩ -- Psa.108.31
 ]
@@ -2272,7 +2272,7 @@ def chapter111 : Chapter := #[
   ⟨"To the righteous a light is risen up in darkness: he is merciful, and compassionate and just.", [], []⟩, -- Psa.111.4
   ⟨"Acceptable is the man that showeth mercy and lendeth: he shall order his words with judgment:", [], []⟩, -- Psa.111.5
   ⟨"Because he shall not be moved for ever.", [], []⟩, -- Psa.111.6
-  ⟨"The just shall be in everlasting remembrance: he shall not hear the evil hearing. His heart is ready to hope in the Lord:", [.«lord», .«lord-douay»], []⟩, -- Psa.111.7
+  ⟨"The just shall be in everlasting remembrance: he shall not fear the evil hearing. His heart is ready to hope in the Lord:", [.«lord», .«lord-douay»], []⟩, -- Psa.111.7
   ⟨"His heart is strengthened, he shall not be moved until he look over his enemies.", [], []⟩, -- Psa.111.8
   ⟨"He hath distributed, he hath given to the poor: his justice remaineth for ever and ever: his horn shall be exalted in glory.", [], []⟩, -- Psa.111.9
   ⟨"The wicked shall see, and shall be angry, he shall gnash with his teeth and pine away: the desire of the wicked shall perish.", [], []⟩ -- Psa.111.10
@@ -2292,7 +2292,7 @@ def chapter112 : Chapter := #[
 
 def chapter113 : Chapter := #[
   ⟨"When Israel went out of Egypt, the house of Jacob from a barbarous people:", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Psa.113.1
-  ⟨"Judea made his sanctuary, Israel his dominion.", [.«israel», .«israel-douay», .«judah», .«judea-douay»], []⟩, -- Psa.113.2
+  ⟨"Judea was made his sanctuary, Israel his dominion.", [.«israel», .«israel-douay», .«judah», .«judea», .«judea-douay»], []⟩, -- Psa.113.2
   ⟨"The sea saw and fled: Jordan was turned back.", [.«jordan», .«jordan-douay»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Water in the Psalms»]⟩, -- Psa.113.3
   ⟨"The mountains skipped like rams, and the hills like the lambs of the flock.", [], []⟩, -- Psa.113.4
   ⟨"What ailed thee, O thou sea, that thou didst flee: and thou, O Jordan, that thou wast turned back?", [.«jordan», .«jordan-douay»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Water in the Psalms»]⟩, -- Psa.113.5
@@ -2327,7 +2327,7 @@ def chapter114 : Chapter := #[
   ⟨"The Lord is merciful and just, and our God sheweth mercy.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.114.5
   ⟨"The Lord is the keeper of little ones: I was little and he delivered me.", [.«lord», .«lord-douay»], []⟩, -- Psa.114.6
   ⟨"Turn, O my soul, into thy rest: for the Lord hath been bountiful to thee.", [.«lord», .«lord-douay»], []⟩, -- Psa.114.7
-  ⟨"For he hath delivered my soul from death: my eyes from tears, my feet from falling.", [], []⟩, -- Psa.114.8
+  ⟨"For he hath delivered my soul from death: my eyes from tears, my feet from falling.", [], [.«Water in the Psalms»]⟩, -- Psa.114.8
   ⟨"I will please the Lord in the land of the living.", [.«lord», .«lord-douay»], []⟩ -- Psa.114.9
 ]
 
@@ -2350,7 +2350,7 @@ def chapter116 : Chapter := #[
 ]
 
 def chapter117 : Chapter := #[
-  ⟨"Give praise to Lord, for he is good: for his mercy endureth for ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.1
+  ⟨"Give praise to the Lord, for he is good: for his mercy endureth for ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.1
   ⟨"Let Israel now say that he is good: that his mercy endureth for ever.", [.«israel», .«israel-douay»], []⟩, -- Psa.117.2
   ⟨"Let the house of Aaron now say, that his mercy endureth for ever.", [.«aaron», .«aaron-douay»], []⟩, -- Psa.117.3
   ⟨"Let them that fear the Lord now say, that his mercy endureth for ever.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.4
@@ -2375,8 +2375,8 @@ def chapter117 : Chapter := #[
   ⟨"This is the Lord’s doing: and it is wonderful in our eyes.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.23
   ⟨"This is the day which the Lord hath made: let us be glad and rejoice therein.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.24
   ⟨"O Lord, save me: O Lord, give good success.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.25
-  ⟨"Blessed be he that cometh in the name Lord. We have blessed you out of the house of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.26
-  ⟨"The Lord is God, and he hath shone upon us. Appoint a solemn day, with shady boughs, even to the horn of the alter.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.117.27
+  ⟨"Blessed be he that cometh in the name of the Lord. We have blessed you out of the house of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.117.26
+  ⟨"The Lord is God, and he hath shone upon us. Appoint a solemn day, with shady boughs, even to the horn of the altar.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.117.27
   ⟨"Thou art my God, and I will praise thee: thou art my God, and I will exalt thee. I will praise thee, because thou hast heard me, and art become my salvation.", [.«god», .«lord»], []⟩, -- Psa.117.28
   ⟨"O praise ye the Lord, for he is good: for his mercy endureth for ever.", [.«lord», .«lord-douay»], []⟩ -- Psa.117.29
 ]
@@ -2403,7 +2403,7 @@ def chapter118 : Chapter := #[
   ⟨"I am a sojourner on the earth: hide not thy commandments from me.", [], []⟩, -- Psa.118.19
   ⟨"My soul hath coveted to long for thy justifications, at all times.", [], []⟩, -- Psa.118.20
   ⟨"Thou hast rebuked the proud: they are cursed who decline from thy commandments.", [], []⟩, -- Psa.118.21
-  ⟨"Remove from reproach and contempt: because I have sought after thy testimonies.", [], []⟩, -- Psa.118.22
+  ⟨"Remove from me reproach and contempt: because I have sought after thy testimonies.", [], []⟩, -- Psa.118.22
   ⟨"For princes sat, and spoke against me: but thy servant was employed in thy justifications.", [], []⟩, -- Psa.118.23
   ⟨"For thy testimonies are my meditation: and thy justifications my counsel.", [], []⟩, -- Psa.118.24
   ⟨"DALETH. My soul hath cleaved to the pavement: quicken thou me according to thy word.", [], []⟩, -- Psa.118.25
@@ -2464,7 +2464,7 @@ def chapter118 : Chapter := #[
   ⟨"Let my heart be undefiled in thy justifications, that I may not be confounded.", [], []⟩, -- Psa.118.80
   ⟨"CAPH. My soul hath fainted after thy salvation: and in thy word I have very much hoped.", [], []⟩, -- Psa.118.81
   ⟨"My eyes have failed for thy word, saying: When wilt thou comfort me?", [], []⟩, -- Psa.118.82
-  ⟨"For I am become like a bottle in the frost: I have not forgotten thy justifications.", [], []⟩, -- Psa.118.83
+  ⟨"For I am become like a bottle in the frost: I have not forgotten thy justifications.", [], [.«Water in the Psalms»]⟩, -- Psa.118.83
   ⟨"How many are the days of thy servant: when wilt thou execute judgment on them that persecute me?", [], []⟩, -- Psa.118.84
   ⟨"The wicked have told me fables: but not as thy law.", [], []⟩, -- Psa.118.85
   ⟨"All thy statutes are truth: they have persecuted me unjustly, do thou help me.", [], []⟩, -- Psa.118.86
@@ -2565,7 +2565,7 @@ def chapter119 : Chapter := #[
   ⟨"O Lord, deliver my soul from wicked lips, and a deceitful tongue.", [.«lord», .«lord-douay»], []⟩, -- Psa.119.2
   ⟨"What shall be given to thee, or what shall be added to thee, to a deceitful tongue.", [], []⟩, -- Psa.119.3
   ⟨"The sharp arrows of the mighty, with coals that lay waste.", [], []⟩, -- Psa.119.4
-  ⟨"Woe is me, that my sojourning is prolonged! I have dwelt with the inhabitants of cedar:", [.«kedar», .«meshech»], []⟩, -- Psa.119.5
+  ⟨"Woe is me, that my sojourning is prolonged! I have dwelt with the inhabitants of Cedar:", [.«kedar», .«meshech»], []⟩, -- Psa.119.5
   ⟨"My soul hath been long a sojourner.", [], []⟩, -- Psa.119.6
   ⟨"With them that hate peace I was peaceable: when I spoke to them they fought against me without cause.", [], []⟩ -- Psa.119.7
 ]
@@ -2607,7 +2607,7 @@ def chapter123 : Chapter := #[
   ⟨"Perhaps the waters had swallowed us up.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.123.4
   ⟨"Our soul hath passed through a torrent: perhaps our soul had passed through a water insupportable.", [], [.«Rivers & crossings», .«Wells & water», .«Water in the Psalms»]⟩, -- Psa.123.5
   ⟨"Blessed be the Lord, who hath not given us to be a prey to their teeth.", [.«lord», .«lord-douay»], []⟩, -- Psa.123.6
-  ⟨"Our soul hath been delivered as a sparrow out of the snare of the followers. The snare is broken, and we are delivered.", [], []⟩, -- Psa.123.7
+  ⟨"Our soul hath been delivered as a sparrow out of the snare of the fowlers. The snare is broken, and we are delivered.", [], []⟩, -- Psa.123.7
   ⟨"Our help is in the name of the Lord, who made heaven and earth.", [.«lord», .«lord-douay»], []⟩ -- Psa.123.8
 ]
 
@@ -2620,11 +2620,11 @@ def chapter124 : Chapter := #[
 ]
 
 def chapter125 : Chapter := #[
-  ⟨"When the lord brought back the captivity of Sion, we became like men comforted.", [.«jerusalem», .«sion»], []⟩, -- Psa.125.1
+  ⟨"When the Lord brought back the captivity of Sion, we became like men comforted.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Psa.125.1
   ⟨"Then was our mouth filled with gladness; and our tongue with joy. Then shall they say among the Gentiles: The Lord hath done great things for them.", [.«lord», .«lord-douay»], []⟩, -- Psa.125.2
   ⟨"The Lord hath done great things for us: we are become joyful.", [.«lord», .«lord-douay»], []⟩, -- Psa.125.3
   ⟨"Turn again our captivity, O Lord, as a stream in the south.", [.«lord», .«lord-douay», .«negeb»], [.«Rivers & crossings», .«Water in the Psalms»]⟩, -- Psa.125.4
-  ⟨"They that sow in tears shall reap in joy.", [], []⟩, -- Psa.125.5
+  ⟨"They that sow in tears shall reap in joy.", [], [.«Water in the Psalms»]⟩, -- Psa.125.5
   ⟨"Going they went and wept, casting their seeds.", [], []⟩, -- Psa.125.6
   ⟨"But coming they shall come with joyfulness, carrying their sheaves.", [], []⟩ -- Psa.125.7
 ]
@@ -2640,7 +2640,7 @@ def chapter126 : Chapter := #[
 def chapter127 : Chapter := #[
   ⟨"Blessed are all they that fear the Lord: that walk in his ways.", [.«lord», .«lord-douay»], []⟩, -- Psa.127.1
   ⟨"For thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee.", [], []⟩, -- Psa.127.2
-  ⟨"Thy wife as a fruitful vine, on the sides of thy house.", [], []⟩, -- Psa.127.3
+  ⟨"Thy wife as a fruitful vine, on the sides of thy house. Thy children as olive plants, round about thy table.", [], []⟩, -- Psa.127.3
   ⟨"Behold, thus shall the man be blessed that feareth the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.127.4
   ⟨"May the Lord bless thee out of Sion: and mayest thou see the good things of Jerusalem all the days of thy life.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩, -- Psa.127.5
   ⟨"And mayest thou see thy children’s children, peace upon Israel.", [.«israel», .«israel-douay»], []⟩ -- Psa.127.6
@@ -2663,7 +2663,7 @@ def chapter129 : Chapter := #[
   ⟨"If thou, O Lord, wilt mark iniquities: Lord, who shall stand it.", [.«lord», .«lord-douay»], []⟩, -- Psa.129.3
   ⟨"For with thee there is merciful forgiveness: and by reason of thy law, I have waited for thee, O Lord. My soul hath relied on his word:", [.«lord», .«lord-douay»], []⟩, -- Psa.129.4
   ⟨"My soul hath hoped in the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.129.5
-  ⟨"From the morning watch even until night, let Israel hope in the Lord.", [.«israel-douay», .«lord», .«lord-douay»], []⟩, -- Psa.129.6
+  ⟨"From the morning watch even until night, let Israel hope in the Lord.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Psa.129.6
   ⟨"Because with the Lord there is mercy: and with him plentiful redemption.", [.«israel», .«lord», .«lord-douay»], []⟩, -- Psa.129.7
   ⟨"And he shall redeem Israel from all his iniquities.", [.«israel», .«israel-douay»], []⟩ -- Psa.129.8
 ]
@@ -2698,7 +2698,7 @@ def chapter131 : Chapter := #[
 def chapter132 : Chapter := #[
   ⟨"Behold how good and how pleasant it is for brethren to dwell in unity.", [.«david»], []⟩, -- Psa.132.1
   ⟨"Like the precious ointment on the head, that ran down upon the beard, the beard of Aaron, Which ran down to the skirt of his garment:", [.«aaron», .«aaron-douay»], []⟩, -- Psa.132.2
-  ⟨"As the dew of Hermon, which descendeth upon mount Sion. For there the Lord hath commandeth blessing, and life for evermore.", [.«hermon-mount», .«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩ -- Psa.132.3
+  ⟨"As the dew of Hermon, which descendeth upon mount Sion. For there the Lord hath commanded blessing, and life for evermore.", [.«hermon-mount», .«jerusalem», .«lord», .«lord-douay», .«sion»], [.«Water in the Psalms»]⟩ -- Psa.132.3
 ]
 
 def chapter133 : Chapter := #[
@@ -2714,7 +2714,7 @@ def chapter134 : Chapter := #[
   ⟨"For the Lord hath chosen Jacob unto himself: Israel for his own possession.", [.«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Psa.134.4
   ⟨"For I have known that the Lord is great, and our God is above all gods.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.134.5
   ⟨"Whatsoever the Lord hath pleased he hath done, in heaven, in earth, in the sea, and in all the deeps.", [.«lord», .«lord-douay»], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.134.6
-  ⟨"He bringeth up clouds from the end of the earth: he hath made lightnings for the rain. He bringeth forth winds out of his stores:", [], []⟩, -- Psa.134.7
+  ⟨"He bringeth up clouds from the end of the earth: he hath made lightnings for the rain. He bringeth forth winds out of his stores:", [], [.«Water in the Psalms»]⟩, -- Psa.134.7
   ⟨"He slew the firstborn of Egypt from man even unto beast.", [.«egypt», .«egypt-douay»], []⟩, -- Psa.134.8
   ⟨"He sent forth signs and wonders in the midst of thee, O Egypt: upon Pharao, and upon all his servants.", [.«egypt», .«egypt-douay», .«pharao», .«pharaoh»], []⟩, -- Psa.134.9
   ⟨"He smote many nations, and slew mighty kings:", [], []⟩, -- Psa.134.10
@@ -2774,9 +2774,9 @@ def chapter136 : Chapter := #[
 ]
 
 def chapter137 : Chapter := #[
-  ⟨"I will praise thee, O lord, with my whole heart: for thou hast heard the words of my mouth. I will sing praise to thee in the sight of his angels:", [.«david»], []⟩, -- Psa.137.1
+  ⟨"I will praise thee, O Lord, with my whole heart: for thou hast heard the words of my mouth. I will sing praise to thee in the sight of his angels:", [.«david», .«lord», .«lord-douay»], []⟩, -- Psa.137.1
   ⟨"I will worship towards thy holy temple, and I will give glory to thy name. For thy mercy, and for thy truth: for thou hast magnified thy holy name above all.", [], []⟩, -- Psa.137.2
-  ⟨"In what day soever I shall call upon thee, hear me: thou shall multiply strength in my soul.", [], []⟩, -- Psa.137.3
+  ⟨"In what day soever I shall call upon thee, hear me: thou shalt multiply strength in my soul.", [], []⟩, -- Psa.137.3
   ⟨"May all the kings of the earth give glory to thee: for they have heard all the words of thy mouth.", [], []⟩, -- Psa.137.4
   ⟨"And let them sing in the ways of the Lord: for great is the glory of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.137.5
   ⟨"For the Lord is high, and looketh on the low: and the high he knoweth afar off.", [.«lord», .«lord-douay»], []⟩, -- Psa.137.6
@@ -2786,7 +2786,7 @@ def chapter137 : Chapter := #[
 
 def chapter138 : Chapter := #[
   ⟨"Lord, thou hast proved me, and known me:", [.«david», .«lord», .«lord-douay»], []⟩, -- Psa.138.1
-  ⟨"Thou hast know my sitting down, and my rising up.", [], []⟩, -- Psa.138.2
+  ⟨"Thou hast known my sitting down, and my rising up.", [], []⟩, -- Psa.138.2
   ⟨"Thou hast understood my thoughts afar off: my path and my line thou hast searched out.", [], []⟩, -- Psa.138.3
   ⟨"And thou hast foreseen all my ways: for there is no speech in my tongue.", [], []⟩, -- Psa.138.4
   ⟨"Behold, O Lord, thou hast known all things, the last and those of old: thou hast formed me, and hast laid thy hand upon me.", [.«lord», .«lord-douay»], []⟩, -- Psa.138.5
@@ -2815,7 +2815,7 @@ def chapter139 : Chapter := #[
   ⟨"Unto the end, a psalm for David.", [.«david», .«david-douay»], []⟩, -- Psa.139.1
   ⟨"Deliver me, O Lord, from the evil man: rescue me from the unjust man.", [.«lord», .«lord-douay»], []⟩, -- Psa.139.2
   ⟨"Who have devised iniquities in their hearts: all the day long they designed battles.", [], []⟩, -- Psa.139.3
-  ⟨"They have sharpened their tongues like a serpent: the venom of saps is under their lips.", [.«selah»], []⟩, -- Psa.139.4
+  ⟨"They have sharpened their tongues like a serpent: the venom of asps is under their lips.", [.«selah»], []⟩, -- Psa.139.4
   ⟨"Keep me, O Lord, from the hand of the wicked: and from unjust men deliver me. Who have proposed to supplant my steps.", [.«lord», .«lord-douay»], []⟩, -- Psa.139.5
   ⟨"The proud have hidden a net for me. And they have stretched out cords for a snare: they have laid for me a stumblingblock by the wayside.", [.«selah»], []⟩, -- Psa.139.6
   ⟨"I said to the Lord: Thou art my God: hear, O Lord, the voice of my supplication.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.139.7
@@ -2829,14 +2829,14 @@ def chapter139 : Chapter := #[
 ]
 
 def chapter140 : Chapter := #[
-  ⟨"I have cried to the, O Lord, hear me: hearken to my voice, when I cry to thee.", [.«david», .«lord», .«lord-douay»], []⟩, -- Psa.140.1
+  ⟨"I have cried to thee, O Lord, hear me: hearken to my voice, when I cry to thee.", [.«david», .«lord», .«lord-douay»], []⟩, -- Psa.140.1
   ⟨"Let my prayer be directed as incense in thy sight; the lifting up of my hands, as evening sacrifice.", [], []⟩, -- Psa.140.2
   ⟨"Set a watch, O Lord, before my mouth: and a door round about my lips.", [.«lord», .«lord-douay»], []⟩, -- Psa.140.3
   ⟨"Incline not my heart to evil words; to make excuses in sins. With men that work iniquity: and I will not communicate with the choicest of them.", [], []⟩, -- Psa.140.4
   ⟨"The just shall correct me in mercy, and shall reprove me: but let not the oil of the sinner fatten my head. For my prayer also shall still be against the things with which they are well pleased:", [], []⟩, -- Psa.140.5
   ⟨"Their judges falling upon the rock have been swallowed up. They shall hear my words, for they have prevailed:", [], []⟩, -- Psa.140.6
   ⟨"As when the thickness of the earth is broken up upon the ground: Our bones are scattered by the side of hell.", [.«sheol»], []⟩, -- Psa.140.7
-  ⟨"But o to thee, O Lord, Lord, are my eyes: in thee have I put my trust, take not away my soul.", [.«lord», .«lord-douay»], []⟩, -- Psa.140.8
+  ⟨"But to thee, O Lord, Lord, are my eyes: in thee have I put my trust, take not away my soul.", [.«lord», .«lord-douay»], []⟩, -- Psa.140.8
   ⟨"Keep me from the snare, which they have laid for me, and from the stumblingblocks of them that work iniquity.", [], []⟩, -- Psa.140.9
   ⟨"The wicked shall fall in his net: I am alone until I pass.", [], []⟩ -- Psa.140.10
 ]
@@ -2845,7 +2845,7 @@ def chapter141 : Chapter := #[
   ⟨"Of understanding for David. A prayer when he was in the cave. [1 Kings 24]", [.«david», .«david-douay», .«maskil»], []⟩, -- Psa.141.1
   ⟨"I cried to the Lord with my voice: with my voice I made supplication to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.141.2
   ⟨"In his sight I pour out my prayer, and before him I declare my trouble:", [], []⟩, -- Psa.141.3
-  ⟨"When my spirit failed me, then thou newest my paths.", [], []⟩, -- Psa.141.4
+  ⟨"When my spirit failed me, then thou knewest my paths. In this way wherein I walked, they have hidden a snare for me.", [], []⟩, -- Psa.141.4
   ⟨"I looked on my right hand, and beheld, and there was no one that would know me. Flight hath failed me: and there is no one that hath regard to my soul.", [], []⟩, -- Psa.141.5
   ⟨"I cried to thee, O Lord: I said: Thou art my hope, my portion in the land of the living.", [.«lord», .«lord-douay»], []⟩, -- Psa.141.6
   ⟨"Attend to my supplication: for I am brought very low. Deliver me from my persecutors; for they are stronger than I.", [], []⟩, -- Psa.141.7
@@ -2910,7 +2910,7 @@ def chapter144 : Chapter := #[
 ]
 
 def chapter145 : Chapter := #[
-  ⟨"Alleluia, of Aggeus and Zacharias.", [.«aggeus», .«alleluia», .«lord», .«zacharias»], []⟩, -- Psa.145.1
+  ⟨"Alleluia, of Aggeus and Zacharias.", [.«aggeus», .«alleluia», .«haggai», .«lord», .«zacharias», .«zechariah-h2148v»], []⟩, -- Psa.145.1
   ⟨"Praise the Lord, O my soul, in my life I will praise the Lord: I will sing to my God as long as I shall be. Put not your trust in princes:", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.145.2
   ⟨"In the children of men, in whom there is no salvation.", [], []⟩, -- Psa.145.3
   ⟨"His spirit shall go forth, and he shall return into his earth: in that day all their thoughts shall perish.", [], []⟩, -- Psa.145.4

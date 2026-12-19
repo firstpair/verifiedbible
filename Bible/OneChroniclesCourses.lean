@@ -93,7 +93,7 @@ theorem eliu : "Eliu" = "Eliu" := rfl
 The Lord said he would multiply Israel like the stars; Joab began and finished not. -/
 theorem stars (finished : Bool) (h : finished = false) : (!finished) = true := by rw [h]; rfl
 
-/-! 1Ch.27.25 1Ch.27.26 1Ch.27.27 1Ch.27.28 1Ch.27.29 1Ch.27.30 1Ch.27.31 | adiel-h5717i azmaveth-h5820j jonathan-h3083k uzziah-h5818i chelub ezri ramathites shimei-h8096o shiphmites zabdi-h2067i baal-hanan-h1177h gederah joash-h3135h shephelah adlai shaphat-h8202k sharon shitrai ishmael jehdeiah-h3165h meronothite obil david hagri jaziz | Who ruled the king’s substance?
+/-! 1Ch.27.25 1Ch.27.26 1Ch.27.27 1Ch.27.28 1Ch.27.29 1Ch.27.30 1Ch.27.31 | adiel-h5717i azmaveth-h5820j jonathan-h3083k uzziah-h5818i chelub ezri ramathites shimei-h8096o shiphmites zabdi-h2067i baal-hanan-h1177h gederah joash-h3135h shephelah adlai shaphat-h8202k sharon shitrai ishmael jehdeiah-h3165h meronothite obil david hagrites jaziz | Who ruled the king’s substance?
 Twelve overseers: treasures, tillage, vineyards, wine, olives, oil, herds, oxen, camels, asses and sheep. -/
 theorem substance : ["treasures", "stores", "tillage", "vineyards", "wine cellars", "oliveyards", "oil", "herds of Saron", "oxen in the valleys", "camels", "asses", "sheep"].length = 12 := by decide
 

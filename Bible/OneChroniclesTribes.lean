@@ -81,7 +81,7 @@ He defiled his father’s bed; the birthright went to Joseph, the princes came o
 theorem birthright (defiled firstborn : Bool) (h : firstborn = !defiled) (hd : defiled = true) : firstborn = false := by
   rw [h, hd]; rfl
 
-/-! 1Ch.5.3 1Ch.5.4 1Ch.5.5 1Ch.5.6 1Ch.5.7 1Ch.5.8 1Ch.5.9 1Ch.5.10 | carmi hanoch hezron-h2696g israel pallu reuben gog-h1463g joel-h3100i shemaiah-h8098d shimei-h8096l baal-h1168g micah-h4318i reaiah-h7211g assyria beerah tiglath-pileser tribe-reuben jeiel-h3273g zechariah-h2148d aroer-h6177g azaz baal-meon bela-h1106h joel-h3100j nebo shema-h8087h euphrates gilead hagri saul | Who was carried away of Ruben?
+/-! 1Ch.5.3 1Ch.5.4 1Ch.5.5 1Ch.5.6 1Ch.5.7 1Ch.5.8 1Ch.5.9 1Ch.5.10 | carmi hanoch hezron-h2696g israel pallu reuben gog-h1463g joel-h3100i shemaiah-h8098d shimei-h8096l baal-h1168g micah-h4318i reaiah-h7211g assyria beerah tiglath-pileser tribe-reuben jeiel-h3273g zechariah-h2148d aroer-h6177g azaz baal-meon bela-h1106h joel-h3100j nebo shema-h8087h euphrates gilead hagrites saul | Who was carried away of Ruben?
 Beera, whom Thelgathphalnasar carried captive; in Saul’s days they fought the Agarites. -/
 theorem ruben : ["Enoch", "Phallu", "Esron", "Charmi"].length = 4 := by decide
 
@@ -89,7 +89,7 @@ theorem ruben : ["Enoch", "Phallu", "Esron", "Charmi"].length = 4 := by decide
 In the days of Joathan king of Juda and of Jeroboam king of Israel. -/
 theorem gadNumbered : ["Joathan", "Jeroboam"].length = 2 := by decide
 
-/-! 1Ch.5.18 1Ch.5.19 1Ch.5.20 1Ch.5.21 1Ch.5.22 | manasseh reuben tribe-manasseh hagri jetur-h3195h kedemah naphish | How many fighting men, and what spoil?
+/-! 1Ch.5.18 1Ch.5.19 1Ch.5.20 1Ch.5.21 1Ch.5.22 | manasseh reuben tribe-manasseh hagrites jetur-h3195h kedemah naphish | How many fighting men, and what spoil?
 Forty-four thousand seven hundred and sixty; fifty thousand camels, two hundred and fifty thousand sheep, two thousand asses, a hundred thousand souls. -/
 theorem spoil : 50000 + 250000 + 2000 = 302000 := by decide
 
