@@ -38,10 +38,10 @@ def chapter2 : Chapter := #[
   ⟨"For if I make you sorrowful, who is he then that can make me glad, but the same who is made sorrowful by me?", [], []⟩, -- 2Co.2.2
   ⟨"And I wrote this same to you; that I may not, when I come, have sorrow upon sorrow, from them of whom I ought to rejoice: having confidence in you all, that my joy is the joy of you all.", [], []⟩, -- 2Co.2.3
   ⟨"For out of much affliction and anguish of heart, I wrote to you with many tears: not that you should be made sorrowful: but that you might know the charity I have more abundantly towards you.", [], []⟩, -- 2Co.2.4
-  ⟨"And if any one have caused grief, he hath not grieved me; but in part, that I may not burden you all.", [], []⟩, -- 2Co.2.5
-  ⟨"To him who is such a one, this rebuke is sufficient, which is given by many:", [], []⟩, -- 2Co.2.6
-  ⟨"So that on the contrary, you should rather forgive him and comfort him, lest perhaps such a one be swallowed up with overmuch sorrow.", [], []⟩, -- 2Co.2.7
-  ⟨"Wherefore, I beseech you, that you would confirm your charity towards him.", [], []⟩, -- 2Co.2.8
+  ⟨"And if any one have caused grief, he hath not grieved me; but in part, that I may not burden you all.", [.«rebuked-corinth»], []⟩, -- 2Co.2.5
+  ⟨"To him who is such a one, this rebuke is sufficient, which is given by many:", [.«rebuked-corinth»], []⟩, -- 2Co.2.6
+  ⟨"So that on the contrary, you should rather forgive him and comfort him, lest perhaps such a one be swallowed up with overmuch sorrow.", [.«rebuked-corinth»], []⟩, -- 2Co.2.7
+  ⟨"Wherefore, I beseech you, that you would confirm your charity towards him.", [.«rebuked-corinth»], []⟩, -- 2Co.2.8
   ⟨"For to this end also did I write, that I may know the experiment of you, whether you be obedient in all things.", [], []⟩, -- 2Co.2.9
   ⟨"And to whom you have pardoned any thing, I also. For, what I have pardoned, if I have pardoned any thing, for your sakes have I done it in the person of Christ.", [.«jesus»], []⟩, -- 2Co.2.10
   ⟨"That we be not overreached by Satan. For we are not ignorant of his devices.", [.«satan»], []⟩, -- 2Co.2.11
@@ -110,7 +110,7 @@ def chapter5 : Chapter := #[
   ⟨"We commend not ourselves again to you, but give you occasion to glory in our behalf; that you may have somewhat to answer them who glory in face, and not in heart.", [], []⟩, -- 2Co.5.12
   ⟨"For whether we be transported in mind, it is to God; or whether we be sober, it is for you.", [.«god», .«lord»], []⟩, -- 2Co.5.13
   ⟨"For the charity of Christ presseth us: judging this, that if one died for all, then all were dead.", [.«jesus»], []⟩, -- 2Co.5.14
-  ⟨"And Christ died for all; that they also who live, may not now live to themselves, but unto him who died for them, and rose again.", [], []⟩, -- 2Co.5.15
+  ⟨"And Christ died for all; that they also who live, may not now live to themselves, but unto him who died for them, and rose again.", [.«jesus»], []⟩, -- 2Co.5.15
   ⟨"Wherefore henceforth, we know no man according to the flesh. And if we have known Christ according to the flesh; but now we know him so no longer.", [.«jesus»], []⟩, -- 2Co.5.16
   ⟨"If then any be in Christ a new creature, the old things are passed away, behold all things are made new.", [.«jesus»], []⟩, -- 2Co.5.17
   ⟨"But all things are of God, who hath reconciled us to himself by Christ; and hath given to us the ministry of reconciliation.", [.«god», .«jesus», .«lord»], []⟩, -- 2Co.5.18
@@ -130,7 +130,7 @@ def chapter6 : Chapter := #[
   ⟨"By honour and dishonour, by evil report and good report; as deceivers, and yet true; as unknown, and yet known;", [], []⟩, -- 2Co.6.8
   ⟨"As dying, and behold we live; as chastised, and not killed;", [], []⟩, -- 2Co.6.9
   ⟨"As sorrowful, yet always rejoicing; as needy, yet enriching many; as having nothing, and possessing all things.", [], []⟩, -- 2Co.6.10
-  ⟨"Our mouth is open to you, O ye Corinthians, our heart is enlarged.", [.«corinth», .«corinthians»], []⟩, -- 2Co.6.11
+  ⟨"Our mouth is open to you, O ye Corinthians, our heart is enlarged.", [.«corinth», .«corinthians», .«corinthians-nt»], []⟩, -- 2Co.6.11
   ⟨"You are not straitened in us, but in your own bowels you are straitened.", [], []⟩, -- 2Co.6.12
   ⟨"But having the same recompense, (I speak as to my children,) be you also enlarged.", [], []⟩, -- 2Co.6.13
   ⟨"Bear not the yoke with unbelievers. For what participation hath justice with injustice? Or what fellowship hath light with darkness?", [], []⟩, -- 2Co.6.14
@@ -141,7 +141,7 @@ def chapter6 : Chapter := #[
 ]
 
 def chapter7 : Chapter := #[
-  ⟨"Having therefore these promises, dearly beloved, let us cleanse ourselves from all defilement of the flesh and of the spirit, perfecting sactification in the fear of God.", [.«god», .«lord»], []⟩, -- 2Co.7.1
+  ⟨"Having therefore these promises, dearly beloved, let us cleanse ourselves from all defilement of the flesh and of the spirit, perfecting sanctification in the fear of God.", [.«god», .«lord»], []⟩, -- 2Co.7.1
   ⟨"Receive us. We have injured no man, we have corrupted no man, we have overreached no man.", [], []⟩, -- 2Co.7.2
   ⟨"I speak not this to your condemnation. For we have said before, that you are in our hearts, to die together, and to live together.", [], []⟩, -- 2Co.7.3
   ⟨"Great is my confidence for you, great is my glorying for you. I am filled with comfort: I exceedingly abound with joy in all our tribulation.", [], []⟩, -- 2Co.7.4
@@ -152,7 +152,7 @@ def chapter7 : Chapter := #[
   ⟨"Now I am glad: not because you were made sorrowful; but because you were made sorrowful unto penance. For you were made sorrowful according to God, that you might suffer damage by us in nothing.", [.«god», .«lord»], []⟩, -- 2Co.7.9
   ⟨"For the sorrow that is according to God worketh penance, steadfast unto salvation; but the sorrow of the world worketh death.", [.«god», .«lord»], []⟩, -- 2Co.7.10
   ⟨"For behold this selfsame thing, that you were made sorrowful according to God, how great carefulness it worketh in you; yea defence, yea indignation, yea fear, yea desire, yea zeal, yea revenge: in all things you have shewed yourselves to be undefiled in the matter.", [.«god», .«lord»], []⟩, -- 2Co.7.11
-  ⟨"Wherefore although I wrote to you, it was not for his sake that I did the wrong, nor for him that suffered it; but to manifest our carefulness that we have for you", [], []⟩, -- 2Co.7.12
+  ⟨"Wherefore although I wrote to you, it was not for his sake that did the wrong, nor for him that suffered it; but to manifest our carefulness that we have for you", [], []⟩, -- 2Co.7.12
   ⟨"Before God: therefore we were comforted. But in our consolation, we did the more abundantly rejoice for the joy of Titus, because his spirit was refreshed by you all.", [.«god», .«lord», .«titus», .«titus-douay»], []⟩, -- 2Co.7.13
   ⟨"And if I have boasted any thing to him of you, I have not been put to shame; but as we have spoken all things to you in truth, so also our boasting that was made to Titus is found a truth.", [.«titus», .«titus-douay»], []⟩, -- 2Co.7.14
   ⟨"And his bowels are more abundantly towards you; remembering the obedience of you all, how with fear and trembling you have received him.", [], []⟩, -- 2Co.7.15
@@ -160,11 +160,11 @@ def chapter7 : Chapter := #[
 ]
 
 def chapter8 : Chapter := #[
-  ⟨"Now we make known unto you, brethren, the grace of God, that hath been given in the churches of Macedonia.", [.«god», .«lord», .«macedonia»], []⟩, -- 2Co.8.1
-  ⟨"That in much experience of tribulation, they have had abundance of joy; and their very deep poverty hath abounded unto the riches of their simplicity.", [], []⟩, -- 2Co.8.2
-  ⟨"For according to their power (I bear them witness), and beyond their power, they were willing.", [], []⟩, -- 2Co.8.3
-  ⟨"With much entreaty begging of us the grace and communication of the ministry that is done toward the saints.", [], []⟩, -- 2Co.8.4
-  ⟨"And not as we hoped, but they gave their own selves first to the Lord, then to us by the will of God:", [.«god», .«lord», .«lord-douay»], []⟩, -- 2Co.8.5
+  ⟨"Now we make known unto you, brethren, the grace of God, that hath been given in the churches of Macedonia.", [.«churches-macedonia», .«god», .«lord», .«macedonia»], []⟩, -- 2Co.8.1
+  ⟨"That in much experience of tribulation, they have had abundance of joy; and their very deep poverty hath abounded unto the riches of their simplicity.", [.«churches-macedonia»], []⟩, -- 2Co.8.2
+  ⟨"For according to their power (I bear them witness), and beyond their power, they were willing.", [.«churches-macedonia»], []⟩, -- 2Co.8.3
+  ⟨"With much entreaty begging of us the grace and communication of the ministry that is done toward the saints.", [.«churches-macedonia»], []⟩, -- 2Co.8.4
+  ⟨"And not as we hoped, but they gave their own selves first to the Lord, then to us by the will of God:", [.«churches-macedonia», .«god», .«lord», .«lord-douay»], []⟩, -- 2Co.8.5
   ⟨"Insomuch, that we desired Titus, that as he had begun, so also he would finish among you this same grace.", [.«titus», .«titus-douay»], []⟩, -- 2Co.8.6
   ⟨"That as in all things you abound in faith, and word, and knowledge, and all carefulness; moreover also in your charity towards us, so in this grace also you may abound.", [], []⟩, -- 2Co.8.7
   ⟨"I speak not as commanding; but by the carefulness of others, approving also the good disposition of your charity.", [], []⟩, -- 2Co.8.8
@@ -177,20 +177,20 @@ def chapter8 : Chapter := #[
   ⟨"As it is written: He that had much, had nothing over; and he that had little, had no want.", [], []⟩, -- 2Co.8.15
   ⟨"And thanks be to God, who hath given the same carefulness for you in the heart of Titus.", [.«god», .«lord», .«titus», .«titus-douay»], []⟩, -- 2Co.8.16
   ⟨"For indeed he accepted the exhortation; but being more careful, of his own will he went unto you.", [], []⟩, -- 2Co.8.17
-  ⟨"We have sent also with him the brother, whose praise is in the gospel through all the churches.", [], []⟩, -- 2Co.8.18
-  ⟨"And not that only, but he was also ordained by the churches companion of our travels, for this grace, which is administered by us, to the glory of the Lord, and our determined will:", [.«lord», .«lord-douay»], []⟩, -- 2Co.8.19
+  ⟨"We have sent also with him the brother, whose praise is in the gospel through all the churches.", [.«brother-praised»], []⟩, -- 2Co.8.18
+  ⟨"And not that only, but he was also ordained by the churches companion of our travels, for this grace, which is administered by us, to the glory of the Lord, and our determined will:", [.«brother-praised», .«lord», .«lord-douay»], []⟩, -- 2Co.8.19
   ⟨"Avoiding this, lest any man should blame us in this abundance which is administered by us.", [], []⟩, -- 2Co.8.20
   ⟨"For we forecast what may be good not only before God, but also before men.", [.«god», .«lord»], []⟩, -- 2Co.8.21
-  ⟨"And we have sent with them our brother also, whom we have often proved diligent in many things; but now much more diligent, with much confidence in you,", [], []⟩, -- 2Co.8.22
-  ⟨"Either for Titus, who is my companion and fellow labourer towards you, or our brethren, the apostles of the churches, the glory of Christ.", [.«jesus», .«titus», .«titus-douay»], []⟩, -- 2Co.8.23
+  ⟨"And we have sent with them our brother also, whom we have often proved diligent in many things; but now much more diligent, with much confidence in you,", [.«brother-diligent», .«brother-praised»], []⟩, -- 2Co.8.22
+  ⟨"Either for Titus, who is my companion and fellow labourer towards you, or our brethren, the apostles of the churches, the glory of Christ.", [.«brother-diligent», .«brother-praised», .«jesus», .«titus», .«titus-douay»], []⟩, -- 2Co.8.23
   ⟨"Wherefore shew ye to them, in the sight of the churches, the evidence of your charity, and of our boasting on your behalf.", [], []⟩ -- 2Co.8.24
 ]
 
 def chapter9 : Chapter := #[
   ⟨"For concerning the ministry that is done towards the saints, it is superfluous for me to write unto you.", [], []⟩, -- 2Co.9.1
-  ⟨"For I know your forward mind: for which I boast of you to the Macedonians. That Achaia also is ready from the year past, and your emulation hath provoked very many.", [.«achaia», .«macedonia», .«macedonians»], []⟩, -- 2Co.9.2
+  ⟨"For I know your forward mind: for which I boast of you to the Macedonians. That Achaia also is ready from the year past, and your emulation hath provoked very many.", [.«achaia», .«macedonia», .«macedonians», .«macedonians-corinth»], []⟩, -- 2Co.9.2
   ⟨"Now I have sent the brethren, that the thing which we boast of concerning you, be not made void in this behalf, that (as I have said) you may be ready:", [], []⟩, -- 2Co.9.3
-  ⟨"Lest, when the Macedonians shall come with me, and find you unprepared, we (not to say ye) should be ashamed in this matter.", [.«macedonia», .«macedonians»], []⟩, -- 2Co.9.4
+  ⟨"Lest, when the Macedonians shall come with me, and find you unprepared, we (not to say ye) should be ashamed in this matter.", [.«macedonia», .«macedonians», .«macedonians-corinth»], []⟩, -- 2Co.9.4
   ⟨"Therefore I thought it necessary to desire the brethren that they would go to you before, and prepare this blessing before promised, to be ready, so as a blessing, not as covetousness.", [], []⟩, -- 2Co.9.5
   ⟨"Now this I say: He who soweth sparingly, shall also reap sparingly: and he who soweth in blessings, shall also reap blessings.", [], []⟩, -- 2Co.9.6
   ⟨"Every one as he hath determined in his heart, not with sadness, or of necessity: for God loveth a cheerful giver.", [.«god», .«lord»], []⟩, -- 2Co.9.7
@@ -251,22 +251,22 @@ def chapter11 : Chapter := #[
   ⟨"They are the ministers of Christ (I speak as one less wise). I am more; in many more labours, in prisons more frequently, in stripes above measure, in deaths often.", [.«jesus»], []⟩, -- 2Co.11.23
   ⟨"Of the Jews five times did I receive forty stripes, save one.", [.«jews», .«judah»], []⟩, -- 2Co.11.24
   ⟨"Thrice was I beaten with rods, once I was stoned, thrice I suffered shipwreck, a night and a day I was in the depth of the sea.", [.«paul»], [.«Ships & boats», .«Seas & shores», .«Floods & storms», .«Water in the letters», .«Paul’s voyages», .«Story passages»]⟩, -- 2Co.11.25
-  ⟨"In journeying often, in perils of waters, in perils of robbers, in perils from my own nation, in perils from the Gentiles, in perils in the city, in perils in the wilderness, in perils in the sea, in perils from false brethren.", [.«gentile», .«paul»], [.«Seas & shores», .«Wells & water», .«Water in the letters», .«Paul’s voyages», .«Story passages»]⟩, -- 2Co.11.26
+  ⟨"In journeying often, in perils of waters, in perils of robbers, in perils from my own nation, in perils from the Gentiles, in perils in the city, in perils in the wilderness, in perils in the sea, in perils from false brethren.", [.«gentile», .«paul»], [.«Seas & shores», .«Wells & water», .«Water in the letters», .«Paul’s voyages», .«Rivers & crossings», .«Story passages»]⟩, -- 2Co.11.26
   ⟨"In labour and painfulness, in much watchings, in hunger and thirst, in fastings often, in cold and nakedness.", [.«paul»], [.«Water in the letters», .«Story passages»]⟩, -- 2Co.11.27
   ⟨"Besides those things which are without: my daily instance, the solicitude for all the churches.", [], []⟩, -- 2Co.11.28
   ⟨"Who is weak, and I am not weak? Who is scandalized, and I am not on fire?", [], []⟩, -- 2Co.11.29
   ⟨"If I must needs glory, I will glory of the things that concern my infirmity.", [], []⟩, -- 2Co.11.30
   ⟨"The God and Father of our Lord Jesus Christ, who is blessed for ever, knoweth that I lie not.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 2Co.11.31
-  ⟨"At Damascus, the governor of the nation under Aretas the king, guarded the city of the Damascenes, to apprehend me.", [.«aretas», .«aretas-douay», .«damascenes», .«damascus», .«damascus-douay»], []⟩, -- 2Co.11.32
-  ⟨"And through a window in a basket was I let down by the wall, and so escaped his hands.", [], []⟩ -- 2Co.11.33
+  ⟨"At Damascus, the governor of the nation under Aretas the king, guarded the city of the Damascenes, to apprehend me.", [.«aretas», .«aretas-douay», .«damascenes», .«damascenes-nt», .«damascus», .«damascus-douay», .«governor-damascus», .«paul»], []⟩, -- 2Co.11.32
+  ⟨"And through a window in a basket was I let down by the wall, and so escaped his hands.", [.«governor-damascus», .«paul»], []⟩ -- 2Co.11.33
 ]
 
 def chapter12 : Chapter := #[
   ⟨"If I must glory (it is not expedient indeed), but I will come to visions and revelations of the Lord.", [.«lord», .«lord-douay»], []⟩, -- 2Co.12.1
-  ⟨"I know a man in Christ above fourteen years ago (whether in the body, I know not, or out of the body, I know not; God knoweth), such a one caught up to the third heaven.", [.«god», .«jesus», .«lord»], []⟩, -- 2Co.12.2
-  ⟨"And I know such a man (whether in the body, or out of the body, I know not: God knoweth),", [.«god», .«lord»], []⟩, -- 2Co.12.3
-  ⟨"That he was caught up into paradise, and heard secret words, which it is not granted to man to utter.", [], []⟩, -- 2Co.12.4
-  ⟨"For such an one I will glory; but for myself I will glory nothing, but in my infirmities.", [], []⟩, -- 2Co.12.5
+  ⟨"I know a man in Christ above fourteen years ago (whether in the body, I know not, or out of the body, I know not; God knoweth), such a one caught up to the third heaven.", [.«god», .«jesus», .«lord», .«man-third-heaven»], []⟩, -- 2Co.12.2
+  ⟨"And I know such a man (whether in the body, or out of the body, I know not: God knoweth),", [.«god», .«lord», .«man-third-heaven»], []⟩, -- 2Co.12.3
+  ⟨"That he was caught up into paradise, and heard secret words, which it is not granted to man to utter.", [.«man-third-heaven», .«paradise-nt»], []⟩, -- 2Co.12.4
+  ⟨"For such an one I will glory; but for myself I will glory nothing, but in my infirmities.", [.«man-third-heaven»], []⟩, -- 2Co.12.5
   ⟨"For though I should have a mind to glory, I shall not be foolish; for I will say the truth. But I forbear, lest any man should think of me above that which he seeth in me, or any thing he heareth from me.", [], []⟩, -- 2Co.12.6
   ⟨"And lest the greatness of the revelations should exalt me, there was given me a sting of my flesh, an angel of Satan, to buffet me.", [.«satan»], []⟩, -- 2Co.12.7
   ⟨"For which thing thrice I besought the Lord, that it might depart from me.", [.«lord», .«lord-douay»], []⟩, -- 2Co.12.8
@@ -279,7 +279,7 @@ def chapter12 : Chapter := #[
   ⟨"But I most gladly will spend and be spent myself for your souls; although loving you more, I be loved less.", [], []⟩, -- 2Co.12.15
   ⟨"But be it so: I did not burthen you: but being crafty, I caught you by guile.", [], []⟩, -- 2Co.12.16
   ⟨"Did I overreach you by any of them whom I sent to you?", [], []⟩, -- 2Co.12.17
-  ⟨"I desired Titus, and I sent with him a brother. Did Titus overreach you? Did we not walk with the same spirit? did we not in the same steps?", [.«titus», .«titus-douay»], []⟩, -- 2Co.12.18
+  ⟨"I desired Titus, and I sent with him a brother. Did Titus overreach you? Did we not walk with the same spirit? did we not in the same steps?", [.«brother-with-titus», .«titus», .«titus-douay»], []⟩, -- 2Co.12.18
   ⟨"Of old, think you that we excuse ourselves to you? We speak before God in Christ; but all things, my dearly beloved, for your edification.", [.«god», .«jesus», .«lord»], []⟩, -- 2Co.12.19
   ⟨"For I fear lest perhaps when I come I shall not find you such as I would, and that I shall be found by you such as you would not. Lest perhaps contentions, envyings, animosities, dissensions, detractions, whisperings, swellings, seditions, be among you.", [], []⟩, -- 2Co.12.20
   ⟨"Lest again, when I come, God humble me among you: and I mourn many of them that sinned before, and have not done penance for the uncleanness, and fornication, and lasciviousness, that they have committed.", [.«god», .«lord»], []⟩ -- 2Co.12.21

@@ -1157,7 +1157,7 @@ def chapter23 : Chapter := #[
   ⟨"But the other answering, rebuked him, saying: Neither dost thou fear God, seeing thou art condemned under the same condemnation?", [.«god», .«lord», .«robber-paradise»], []⟩, -- Luk.23.40
   ⟨"And we indeed justly, for we receive the due reward of our deeds; but this man hath done no evil.", [.«robber-paradise»], []⟩, -- Luk.23.41
   ⟨"And he said to Jesus: Lord, remember me when thou shalt come into thy kingdom.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«robber-paradise»], []⟩, -- Luk.23.42
-  ⟨"And Jesus said to him: Amen I say to thee, this day thou shalt be with me in paradise.", [.«jesus», .«jesus-douay», .«robber-paradise»], []⟩, -- Luk.23.43
+  ⟨"And Jesus said to him: Amen I say to thee, this day thou shalt be with me in paradise.", [.«jesus», .«jesus-douay», .«paradise-nt», .«robber-paradise»], []⟩, -- Luk.23.43
   ⟨"And it was almost the sixth hour; and there was darkness over all the earth until the ninth hour.", [], []⟩, -- Luk.23.44
   ⟨"And the sun was darkened, and the veil of the temple was rent in the midst.", [], []⟩, -- Luk.23.45
   ⟨"And Jesus crying out with a loud voice, said: Father, into thy hands I commend my spirit. And saying this, he gave up the ghost.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.23.46

@@ -697,7 +697,7 @@ def chapter18 : Chapter := #[
   ⟨"And when Silas and Timothy were come from Macedonia, Paul was earnest in preaching, testifying to the Jews, that Jesus is the Christ.", [.«jesus», .«jesus-douay», .«jews», .«judah», .«macedonia», .«paul», .«silas», .«timothy»], []⟩, -- Act.18.5
   ⟨"But they gainsaying and blaspheming, he shook his garments, and said to them: Your blood be upon your own heads; I am clean: from henceforth I will go unto the Gentiles.", [.«gentile»], []⟩, -- Act.18.6
   ⟨"And departing thence, he entered into the house of a certain man, named Titus Justus, one that worshipped God, whose house was adjoining to the synagogue.", [.«god», .«justus», .«lord», .«titus-douay»], []⟩, -- Act.18.7
-  ⟨"And Crispus, the ruler of the synagogue, believed in the Lord, with all his house; and many of the Corinthians hearing, believed, and were baptized.", [.«corinth», .«corinthians», .«crispus», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.18.8
+  ⟨"And Crispus, the ruler of the synagogue, believed in the Lord, with all his house; and many of the Corinthians hearing, believed, and were baptized.", [.«corinth», .«corinthians», .«corinthians-nt», .«crispus», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.18.8
   ⟨"And the Lord said to Paul in the night, by a vision: Do not fear, but speak; and hold not thy peace,", [.«lord», .«lord-douay», .«paul»], []⟩, -- Act.18.9
   ⟨"Because I am with thee: and no man shall set upon thee, to hurt thee; for I have much people in this city.", [], []⟩, -- Act.18.10
   ⟨"And he stayed there a year and six months, teaching among them the word of God.", [.«god», .«lord»], []⟩, -- Act.18.11

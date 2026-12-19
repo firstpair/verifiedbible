@@ -36,7 +36,7 @@ def chapter2 : Chapter := #[
   ⟨"But I have somewhat against thee, because thou hast left thy first charity.", [], []⟩, -- Rev.2.4
   ⟨"Be mindful therefore from whence thou art fallen: and do penance, and do the first works. Or else I come to thee, and will move thy candlestick out of its place, except thou do penance.", [], []⟩, -- Rev.2.5
   ⟨"But this thou hast, that thou hatest the deeds of the Nicolaites, which I also hate.", [.«nicolaitans», .«nicolaites»], []⟩, -- Rev.2.6
-  ⟨"He, that hath an ear, let him hear what the Spirit saith to the churches: To him, that overcometh, I will give to eat of the tree of life, which is in the paradise of my God.", [.«god», .«lord»], []⟩, -- Rev.2.7
+  ⟨"He, that hath an ear, let him hear what the Spirit saith to the churches: To him, that overcometh, I will give to eat of the tree of life, which is in the paradise of my God.", [.«god», .«lord», .«paradise-nt»], []⟩, -- Rev.2.7
   ⟨"And to the angel of the church of Smyrna write: These things saith the First and the Last, who was dead, and is alive:", [.«smyrna»], []⟩, -- Rev.2.8
   ⟨"I know thy tribulation and thy poverty, but thou art rich: and thou art blasphemed by them that say they are Jews and are not, but are the synagogue of Satan.", [.«jews», .«judah», .«satan»], []⟩, -- Rev.2.9
   ⟨"Fear none of those things which thou shalt suffer. Behold, the devil will cast some of you into prison that you may be tried: and you shall have tribulation ten days. Be thou faithful until death: and I will give thee the crown of life.", [.«satan»], []⟩, -- Rev.2.10
