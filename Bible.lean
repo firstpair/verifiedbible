@@ -358,3 +358,9 @@ import Bible.StormWitnesses
 import Bible.SeaCrossings
 import Bible.FishingAccounts
 import Bible.LakeNames
+import Bible.JobTalmudAgreements
+import Bible.JeremiahTalmudAgreements
+import Bible.EzekielTalmudAgreements
+import Bible.IsaiahTalmudOne
+import Bible.IsaiahTalmudTwo
+import Bible.ShoreBoundaries

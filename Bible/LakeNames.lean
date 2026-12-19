@@ -164,4 +164,15 @@ theorem removal (took : Talmud.Person → Talmud.Person → Catalog.Entry → Ca
     (oracle : announced Catalog.israel Catalog.judah) : (∃ p, took Catalog.nebuchadnezzar p Catalog.jerusalem Catalog.babylon ∧ son p Catalog.jehoiakim) ∧ (∃ p, announced Catalog.israel p ∧ ¬vessels p Catalog.babylon 0 ∧ vessels p Catalog.babylon 1) := by
   exact ⟨⟨_,king,lineage⟩,⟨_,oracle,left,later⟩⟩
 
+/-! 1Ch.18.8 | david hadadezer solomon tibhath berothah | Are the two cities that supplied the bronze for the sea the same city?
+David brings bronze from Thebath and Chun (identified in parallel accounts with Berothai), cities of Adarezer, and Solomon makes the brazen sea from it. The supplier ruler, the taker, and the builder are distinct people, and the two source cities are distinct place keys. -/
+theorem sourceCities (took : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
+    (built : Talmud.Person → Prop)
+    (first : took Catalog.david Catalog.hadadezer Catalog.tibhath)
+    (second : took Catalog.david Catalog.hadadezer Catalog.berothah)
+    (sea : built Catalog.solomon) :
+    (∃ c1 c2, c1 ≠ c2 ∧ took Catalog.david Catalog.hadadezer c1 ∧ took Catalog.david Catalog.hadadezer c2) ∧
+    built Catalog.solomon ∧ [Catalog.david, Catalog.hadadezer, Catalog.solomon].eraseDups.length = 3 := by
+  exact ⟨⟨_, _, by decide, first, second⟩, sea, by decide⟩
+
 end Bible.LakeNames

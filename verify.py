@@ -1,5 +1,6 @@
 """Validate each registered declaration and its dependencies before exporting."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from graphlib import TopologicalSorter
 import catalog
 import itertools
@@ -30,7 +31,7 @@ def register(source):
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
-        if source.stem in {'OneKingsAgreements','TwoKingsAgreements','OneSamuelAgreements','TwoSamuelAgreements','JudgesAgreements','GenesisBeginningsAgreements','GenesisPatriarchsAgreements','GenesisJosephAgreements','ExodusEgyptAgreements','ExodusLawAgreements','ExodusCovenantAgreements','ExodusSanctuaryAgreements','NazariteAgreements','WildernessAgreements','BalaamAgreements','RefugeAgreements','FestivalAgreements','RedemptionAgreements','PriestlyAgreements','AltarAndKinship','InspectionAgreements','InaugurationAgreements','OfferingAgreements','SongOfMosesAgreements','FirstFruitsAgreements','PledgeAgreements','WitnessAgreements','ReleaseAgreements','RainAndTitheAgreements','HorebAgreements','FinalPsalmAgreements','HallelAgreements','RainPsalmAgreements','DoveAgreements','SongPsalmAgreements','DawnAgreements','EarlyPsalmAgreements','HoseaAgreements','SongAgreements','LamentAgreements','AmosAgreements','ReturnAgreements','TempleAgreements','ChroniclesAgreements','ZechariahAgreements','CoastAgreements','ShoreAgreements','MicahAgreements','GateAndGiftAgreements','PreacherAgreements','KoheletAgreements','InquiryAgreements','MeasureAgreements','CampAgreements','BirthrightAgreements','PeaceAgreements','RestitutionAgreements','NeighbourAgreements','AtonementAgreements','JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
+        if source.stem in {'IsaiahTalmudOne','IsaiahTalmudTwo','EzekielTalmudAgreements','JeremiahTalmudAgreements','JobTalmudAgreements','OneKingsAgreements','TwoKingsAgreements','OneSamuelAgreements','TwoSamuelAgreements','JudgesAgreements','GenesisBeginningsAgreements','GenesisPatriarchsAgreements','GenesisJosephAgreements','ExodusEgyptAgreements','ExodusLawAgreements','ExodusCovenantAgreements','ExodusSanctuaryAgreements','NazariteAgreements','WildernessAgreements','BalaamAgreements','RefugeAgreements','FestivalAgreements','RedemptionAgreements','PriestlyAgreements','AltarAndKinship','InspectionAgreements','InaugurationAgreements','OfferingAgreements','SongOfMosesAgreements','FirstFruitsAgreements','PledgeAgreements','WitnessAgreements','ReleaseAgreements','RainAndTitheAgreements','HorebAgreements','FinalPsalmAgreements','HallelAgreements','RainPsalmAgreements','DoveAgreements','SongPsalmAgreements','DawnAgreements','EarlyPsalmAgreements','HoseaAgreements','SongAgreements','LamentAgreements','AmosAgreements','ReturnAgreements','TempleAgreements','ChroniclesAgreements','ZechariahAgreements','CoastAgreements','ShoreAgreements','MicahAgreements','GateAndGiftAgreements','PreacherAgreements','KoheletAgreements','InquiryAgreements','MeasureAgreements','CampAgreements','BirthrightAgreements','PeaceAgreements','RestitutionAgreements','NeighbourAgreements','AtonementAgreements','JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
             assert '↔' in statement and links,(thm,links)
         direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
@@ -309,11 +310,15 @@ def verify():
             assert source.split(start,1)[1].split('\n]',1)[0] == fields,lang
     modules.remove(src)
     entries=[]
-    for i,module in enumerate(modules,1):
-        if i == 1 or i % 10 == 0 or i == len(modules):
-            print(f'Checking argument module {i}/{len(modules)}: {module.stem}',flush=True)
-        entries.extend(check(module))
-    assert all(set(r['people'])<=keys.keys() for r in entries)
+    # Consume results in source order so parallel checking preserves the register.
+    with ThreadPoolExecutor(max_workers=int(os.environ.get('BIBLE_JOBS','1'))) as pool:
+        for i,rows in enumerate(pool.map(check,modules),1):
+            if i == 1 or i % 10 == 0 or i == len(modules):
+                print(f'Checked argument module {i}/{len(modules)}: {modules[i-1].stem}',flush=True)
+            entries.extend(rows)
+    for row in entries:
+        missing = set(row['people']) - keys.keys()
+        assert not missing, (row['theorem'], sorted(missing))
     # In this directory jacob is the father of Joseph in Matthew.
     for row in entries:
         for book, wrong in [('Jol.', 'joel'), ('Zep.', 'zephaniah'), ('Nam.', 'nahum'), ('Oba.', 'obadiah'), ('Hag.', 'joshua')]:
