@@ -17,20 +17,20 @@ def chapter1 : Chapter := #[
   ⟨"Who also will confirm you unto the end without crime, in the day of the coming of our Lord Jesus Christ.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 1Co.1.8
   ⟨"God is faithful: by whom you are called unto the fellowship of his Son Jesus Christ our Lord.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 1Co.1.9
   ⟨"Now I beseech you, brethren, by the name of our Lord Jesus Christ, that you all speak the same thing, and that there be no schisms among you; but that you be perfect in the same mind, and in the same judgment.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], [.«Water in the letters»]⟩, -- 1Co.1.10
-  ⟨"For it hath been signified unto me, my brethren, of you, by them that are of the house of Chloe, that there are contentions among you.", [.«chloe»], [.«Water in the letters»]⟩, -- 1Co.1.11
+  ⟨"For it hath been signified unto me, my brethren, of you, by them that are of the house of Chloe, that there are contentions among you.", [.«chloe», .«house-chloe»], [.«Water in the letters»]⟩, -- 1Co.1.11
   ⟨"Now this I say, that every one of you saith: I indeed am of Paul; and I am of Apollo; and I am of Cephas; and I of Christ.", [.«apollo», .«apollos», .«jesus», .«paul», .«peter»], [.«Water in the letters»]⟩, -- 1Co.1.12
   ⟨"Is Christ divided? Was Paul then crucified for you? or were you baptized in the name of Paul?", [.«jesus», .«paul»], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.1.13
   ⟨"I give God thanks, that I baptized none of you but Crispus and Caius;", [.«caius», .«crispus», .«gaius», .«god», .«lord»], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.1.14
   ⟨"Lest any should say that you were baptized in my name.", [], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.1.15
-  ⟨"And I baptized also the household of Stephanus; besides, I know not whether I baptized any other.", [.«stephanas», .«stephanus»], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.1.16
+  ⟨"And I baptized also the household of Stephanus; besides, I know not whether I baptized any other.", [.«house-stephanas», .«stephanas», .«stephanus»], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.1.16
   ⟨"For Christ sent me not to baptize, but to preach the gospel: not in wisdom of speech, lest the cross of Christ should be made void.", [.«jesus»], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.1.17
   ⟨"For the word of the cross, to them indeed that perish, is foolishness; but to them that are saved, that is, to us, it is the power of God.", [.«god», .«lord»], []⟩, -- 1Co.1.18
   ⟨"For it is written: I will destroy the wisdom of the wise, and the prudence of the prudent I will reject.", [], []⟩, -- 1Co.1.19
   ⟨"Where is the wise? Where is the scribe? Where is the disputer of this world? Hath not God made foolish the wisdom of this world?", [.«god», .«lord»], []⟩, -- 1Co.1.20
   ⟨"For seeing that in the wisdom of God the world, by wisdom, knew not God, it pleased God, by the foolishness of our preaching, to save them that believe.", [.«god», .«lord»], []⟩, -- 1Co.1.21
-  ⟨"For both the Jews require signs, and the Greeks seek after wisdom:", [.«greeks», .«javan», .«jews», .«judah»], []⟩, -- 1Co.1.22
+  ⟨"For both the Jews require signs, and the Greeks seek after wisdom:", [.«greeks», .«greeks-nt», .«jews», .«judah»], []⟩, -- 1Co.1.22
   ⟨"But we preach Christ crucified, unto the Jews indeed a stumblingblock, and unto the Gentiles foolishness:", [.«gentile», .«jesus», .«jews», .«judah»], []⟩, -- 1Co.1.23
-  ⟨"But unto them that are called, both Jews and Greeks, Christ the power of God, and the wisdom of God.", [.«god», .«greeks», .«javan», .«jesus», .«jews», .«judah», .«lord»], []⟩, -- 1Co.1.24
+  ⟨"But unto them that are called, both Jews and Greeks, Christ the power of God, and the wisdom of God.", [.«god», .«greeks», .«greeks-nt», .«jesus», .«jews», .«judah», .«lord»], []⟩, -- 1Co.1.24
   ⟨"For the foolishness of God is wiser than men; and the weakness of God is stronger than men.", [.«god», .«lord»], []⟩, -- 1Co.1.25
   ⟨"For see your vocation, brethren, that there are not many wise according to the flesh, not many mighty, not many noble:", [], []⟩, -- 1Co.1.26
   ⟨"But the foolish things of the world hath God chosen, that he may confound the wise; and the weak things of the world hath God chosen, that he may confound the strong.", [.«god», .«lord»], []⟩, -- 1Co.1.27
@@ -41,7 +41,7 @@ def chapter1 : Chapter := #[
 ]
 
 def chapter2 : Chapter := #[
-  ⟨"And I, brethren, when I came to you, came not in loftiness of speech or of wisdom, declaring unto you the testimony of Christ.", [], []⟩, -- 1Co.2.1
+  ⟨"And I, brethren, when I came to you, came not in loftiness of speech or of wisdom, declaring unto you the testimony of Christ.", [.«jesus»], []⟩, -- 1Co.2.1
   ⟨"For I judged not myself to know anything among you, but Jesus Christ, and him crucified.", [.«jesus», .«jesus-douay»], []⟩, -- 1Co.2.2
   ⟨"And I was with you in weakness, and in fear, and in much trembling.", [], []⟩, -- 1Co.2.3
   ⟨"And my speech and my preaching was not in the persuasive words of human wisdom, but in shewing of the Spirit and power;", [], []⟩, -- 1Co.2.4
@@ -50,7 +50,7 @@ def chapter2 : Chapter := #[
   ⟨"But we speak the wisdom of God in a mystery, a wisdom which is hidden, which God ordained before the world, unto our glory:", [.«god», .«lord»], []⟩, -- 1Co.2.7
   ⟨"Which none of the princes of this world knew; for if they had known it, they would never have crucified the Lord of glory.", [.«lord», .«lord-douay»], []⟩, -- 1Co.2.8
   ⟨"But, as it is written: That eye hath not seen, nor ear heard, neither hath it entered into the heart of man, what things God hath prepared for them that love him.", [.«god», .«lord»], []⟩, -- 1Co.2.9
-  ⟨"But to us God hath revealed them, by this Spirit. For the Spirit searcheth all things, yea, the deep things of God.", [.«god», .«lord»], []⟩, -- 1Co.2.10
+  ⟨"But to us God hath revealed them, by his Spirit. For the Spirit searcheth all things, yea, the deep things of God.", [.«god», .«lord»], []⟩, -- 1Co.2.10
   ⟨"For what man knoweth the things of a man, but the spirit of a man that is in him? So the things also that are of God no man knoweth, but the Spirit of God.", [.«god», .«lord»], []⟩, -- 1Co.2.11
   ⟨"Now we have received not the spirit of this world, but the Spirit that is of God; that we may know the things that are given us from God.", [.«god», .«lord»], []⟩, -- 1Co.2.12
   ⟨"Which things also we speak, not in the learned words of human wisdom; but in the doctrine of the Spirit, comparing spiritual things with spiritual.", [], []⟩, -- 1Co.2.13
@@ -81,7 +81,7 @@ def chapter3 : Chapter := #[
   ⟨"For the wisdom of this world is foolishness with God. For it is written: I will catch the wise in their own craftiness.", [.«god», .«lord»], []⟩, -- 1Co.3.19
   ⟨"And again: The Lord knoweth the thoughts of the wise, that they are vain.", [.«lord», .«lord-douay»], []⟩, -- 1Co.3.20
   ⟨"Let no man therefore glory in men.", [], []⟩, -- 1Co.3.21
-  ⟨"For all things are yours, whether it be Paul, or Apollo, or Cephas, or the world, or life, or death, or things present, or things to some; for all are yours;", [.«apollo», .«apollos», .«paul», .«peter»], []⟩, -- 1Co.3.22
+  ⟨"For all things are yours, whether it be Paul, or Apollo, or Cephas, or the world, or life, or death, or things present, or things to come; for all are yours;", [.«apollo», .«apollos», .«paul», .«peter»], []⟩, -- 1Co.3.22
   ⟨"And you are Christ’s; and Christ is God’s.", [.«god», .«jesus», .«lord»], []⟩ -- 1Co.3.23
 ]
 
@@ -101,7 +101,7 @@ def chapter4 : Chapter := #[
   ⟨"We are blasphemed, and we entreat; we are made as the refuse of this world, the offscouring of all even until now.", [], []⟩, -- 1Co.4.13
   ⟨"I write not these things to confound you; but I admonish you as my dearest children.", [], []⟩, -- 1Co.4.14
   ⟨"For if you have ten thousand instructors in Christ, yet not many fathers. For in Christ Jesus, by the gospel, I have begotten you.", [.«jesus», .«jesus-douay»], []⟩, -- 1Co.4.15
-  ⟨"Wherefore I beseech you, be ye followers of me, as I also am of Christ.", [], []⟩, -- 1Co.4.16
+  ⟨"Wherefore I beseech you, be ye followers of me, as I also am of Christ.", [.«jesus»], []⟩, -- 1Co.4.16
   ⟨"For this cause have I sent to you Timothy, who is my dearest son and faithful in the Lord; who will put you in mind of my ways, which are in Christ Jesus; as I teach every where in every church.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«timothy»], []⟩, -- 1Co.4.17
   ⟨"As if I would not come to you, so some are puffed up.", [], []⟩, -- 1Co.4.18
   ⟨"But I will come to you shortly, if the Lord will: and will know, not the speech of them that are puffed up, but the power.", [.«lord», .«lord-douay»], []⟩, -- 1Co.4.19
@@ -110,11 +110,11 @@ def chapter4 : Chapter := #[
 ]
 
 def chapter5 : Chapter := #[
-  ⟨"It is absolutely heard, that there is fornication among you, and such fornication as the like is not among the heathens; that one should have his father’s wife.", [.«gentile»], []⟩, -- 1Co.5.1
-  ⟨"And you are puffed up; and have not rather mourned, that he might be taken away from among you, that hath done this deed.", [], []⟩, -- 1Co.5.2
-  ⟨"I indeed, absent in body, but present in spirit, have already judged, as though I were present, him that hath so done,", [], []⟩, -- 1Co.5.3
+  ⟨"It is absolutely heard, that there is fornication among you, and such fornication as the like is not among the heathens; that one should have his father’s wife.", [.«fathers-wife-corinth», .«gentile», .«man-at-corinth»], []⟩, -- 1Co.5.1
+  ⟨"And you are puffed up; and have not rather mourned, that he might be taken away from among you, that hath done this deed.", [.«man-at-corinth»], []⟩, -- 1Co.5.2
+  ⟨"I indeed, absent in body, but present in spirit, have already judged, as though I were present, him that hath so done,", [.«man-at-corinth»], []⟩, -- 1Co.5.3
   ⟨"In the name of our Lord Jesus Christ, you being gathered together, and my spirit, with the power of our Lord Jesus;", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 1Co.5.4
-  ⟨"To deliver such a one to Satan for the destruction of the flesh, that the spirit may be saved in the day of our Lord Jesus Christ.", [.«jesus-douay», .«lord», .«lord-douay», .«satan»], []⟩, -- 1Co.5.5
+  ⟨"To deliver such a one to Satan for the destruction of the flesh, that the spirit may be saved in the day of our Lord Jesus Christ.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«man-at-corinth», .«satan»], []⟩, -- 1Co.5.5
   ⟨"Your glorying is not good. Know you not that a little leaven corrupteth the whole lump?", [], []⟩, -- 1Co.5.6
   ⟨"Purge out the old leaven, that you may be a new paste, as you are unleavened. For Christ our pasch is sacrificed.", [.«jesus», .«passover»], []⟩, -- 1Co.5.7
   ⟨"Therefore let us feast, not with the old leaven, nor with the leaven of malice and wickedness; but with the unleavened bread of sincerity and truth.", [], []⟩, -- 1Co.5.8
@@ -122,7 +122,7 @@ def chapter5 : Chapter := #[
   ⟨"I mean not with the fornicators of this world, or with the covetous, or the extortioners, or the servers of idols; otherwise you must needs go out of this world.", [], []⟩, -- 1Co.5.10
   ⟨"But now I have written to you, not to keep company, if any man that is named a brother, be a fornicator, or covetous, or a server of idols, or a railer, or a drunkard, or an extortioner: with such a one, not so much as to eat.", [], []⟩, -- 1Co.5.11
   ⟨"For what have I to do to judge them that are without? Do not you judge them that are within?", [], []⟩, -- 1Co.5.12
-  ⟨"For them that are without, God will judge. Put away the evil one from among yourselves.", [.«god», .«lord»], []⟩ -- 1Co.5.13
+  ⟨"For them that are without, God will judge. Put away the evil one from among yourselves.", [.«god», .«lord», .«man-at-corinth»], []⟩ -- 1Co.5.13
 ]
 
 def chapter6 : Chapter := #[
@@ -194,7 +194,7 @@ def chapter7 : Chapter := #[
 def chapter8 : Chapter := #[
   ⟨"Now concerning those things that are sacrificed to idols, we know that we all have knowledge. Knowledge puffeth up; but charity edifieth.", [], []⟩, -- 1Co.8.1
   ⟨"And if any man think that he knoweth any thing, he hath not yet known as he ought to know.", [], []⟩, -- 1Co.8.2
-  ⟨"But if any any love God, the same is known by him.", [.«god», .«lord»], []⟩, -- 1Co.8.3
+  ⟨"But if any man love God, the same is known by him.", [.«god», .«lord»], []⟩, -- 1Co.8.3
   ⟨"But as for the meats that are sacrificed to idols, we know that an idol is nothing in the world, and that there is no God but one.", [.«god», .«lord»], []⟩, -- 1Co.8.4
   ⟨"For although there be that are called gods, either in heaven or on earth (for there be gods many, and lords many).", [], []⟩, -- 1Co.8.5
   ⟨"Yet to us there is but one God, the Father, of whom are all things, and we unto him; and one Lord Jesus Christ, by whom are all things, and we by him.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 1Co.8.6
@@ -257,8 +257,8 @@ def chapter10 : Chapter := #[
   ⟨"For we, being many, are one bread, one body, all that partake of one bread.", [], []⟩, -- 1Co.10.17
   ⟨"Behold Israel according to the flesh: are not they, that eat of the sacrifices, partakers of the altar?", [.«israel», .«israel-douay»], []⟩, -- 1Co.10.18
   ⟨"What then? Do I say, that what is offered in sacrifice to idols, is any thing? Or, that the idol is any thing?", [], []⟩, -- 1Co.10.19
-  ⟨"But the things which the heathens sacrifice, they sacrifice to devils, and not to God. And I would not that you should be made partakers with devils.", [.«god», .«lord»], []⟩, -- 1Co.10.20
-  ⟨"You cannot drink the chalice of the Lord, and the chalice of devils: you cannot be partakers of the table of the Lord, and of the table of devils.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- 1Co.10.21
+  ⟨"But the things which the heathens sacrifice, they sacrifice to devils, and not to God. And I would not that you should be made partakers with devils.", [.«gentile», .«god», .«lord»], []⟩, -- 1Co.10.20
+  ⟨"You cannot drink the chalice of the Lord, and the chalice of devils: you cannot be partakers of the table of the Lord, and of the table of devils.", [.«lord», .«lord-douay»], []⟩, -- 1Co.10.21
   ⟨"Do we provoke the Lord to jealousy? Are we stronger than he? All things are lawful for me, but all things are not expedient.", [.«lord», .«lord-douay»], []⟩, -- 1Co.10.22
   ⟨"All things are lawful for me, but all things do not edify.", [], []⟩, -- 1Co.10.23
   ⟨"Let no man seek his own, but that which is another’s.", [], []⟩, -- 1Co.10.24
@@ -269,7 +269,7 @@ def chapter10 : Chapter := #[
   ⟨"Conscience, I say, not thy own, but the other’s. For why is my liberty judged by another man’s conscience?", [], []⟩, -- 1Co.10.29
   ⟨"If I partake with thanksgiving, why am I evil spoken of, for that for which I give thanks?", [], []⟩, -- 1Co.10.30
   ⟨"Therefore, whether you eat or drink, or whatsoever else you do, do all to the glory of God.", [.«god», .«lord»], []⟩, -- 1Co.10.31
-  ⟨"Be without offence to the Jews, and to the Gentiles, and to the church of God:", [.«god», .«javan», .«jews», .«judah», .«lord»], []⟩, -- 1Co.10.32
+  ⟨"Be without offence to the Jews, and to the Gentiles, and to the church of God:", [.«gentile», .«god», .«jews», .«judah», .«lord»], []⟩, -- 1Co.10.32
   ⟨"As I also in all things please all men, not seeking that which is profitable to myself, but to many, that may be saved.", [], []⟩ -- 1Co.10.33
 ]
 
@@ -312,7 +312,7 @@ def chapter11 : Chapter := #[
 
 def chapter12 : Chapter := #[
   ⟨"Now concerning spiritual things, my brethren, I would not have you ignorant.", [], []⟩, -- 1Co.12.1
-  ⟨"You know that when you were heathens, you went to dumb idols, according as you were led.", [], []⟩, -- 1Co.12.2
+  ⟨"You know that when you were heathens, you went to dumb idols, according as you were led.", [.«gentile»], []⟩, -- 1Co.12.2
   ⟨"Wherefore I give you to understand, that no man, speaking by the Spirit of God, saith Anathema to Jesus. And no man can say the Lord Jesus, but by the Holy Ghost.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 1Co.12.3
   ⟨"Now there are diversities of graces, but the same Spirit;", [], []⟩, -- 1Co.12.4
   ⟨"And there are diversities of ministries, but the same Lord;", [.«lord», .«lord-douay»], []⟩, -- 1Co.12.5
@@ -323,7 +323,7 @@ def chapter12 : Chapter := #[
   ⟨"To another, the working of miracles; to another, prophecy; to another, the discerning of spirits; to another, diverse kinds of tongues; to another, interpretation of speeches.", [], []⟩, -- 1Co.12.10
   ⟨"But all these things one and the same Spirit worketh, dividing to every one according as he will.", [], []⟩, -- 1Co.12.11
   ⟨"For as the body is one, and hath many members; and all the members of the body, whereas they are many, yet are one body, so also is Christ.", [.«jesus»], [.«Water in the letters»]⟩, -- 1Co.12.12
-  ⟨"For in one Spirit were we all baptized into one body, whether Jews or Gentiles, whether bond or free; and in one Spirit we have all been made to drink.", [.«javan», .«jews», .«judah»], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.12.13
+  ⟨"For in one Spirit were we all baptized into one body, whether Jews or Gentiles, whether bond or free; and in one Spirit we have all been made to drink.", [.«gentile», .«jews», .«judah»], [.«Wells & water», .«Water in the letters»]⟩, -- 1Co.12.13
   ⟨"For the body also is not one member, but many.", [], [.«Water in the letters»]⟩, -- 1Co.12.14
   ⟨"If the foot should say, because I am not the hand, I am not of the body; is it therefore not of the body?", [], []⟩, -- 1Co.12.15
   ⟨"And if the ear should say, because I am not the eye, I am not of the body; is it therefore not of the body?", [], []⟩, -- 1Co.12.16
@@ -356,7 +356,7 @@ def chapter13 : Chapter := #[
   ⟨"For we know in part, and we prophesy in part.", [], []⟩, -- 1Co.13.9
   ⟨"But when that which is perfect is come, that which is in part shall be done away.", [], []⟩, -- 1Co.13.10
   ⟨"When I was a child, I spoke as a child, I understood as a child, I thought as a child. But, when I became a man, I put away the things of a child.", [], []⟩, -- 1Co.13.11
-  ⟨"We see now through a glass in a dark manner; but then face to face. Now I know I part; but then I shall know even as I am known.", [], []⟩, -- 1Co.13.12
+  ⟨"We see now through a glass in a dark manner; but then face to face. Now I know in part; but then I shall know even as I am known.", [], []⟩, -- 1Co.13.12
   ⟨"And now there remain faith, hope, and charity, these three: but the greatest of these is charity.", [], []⟩ -- 1Co.13.13
 ]
 
@@ -408,8 +408,8 @@ def chapter15 : Chapter := #[
   ⟨"By which also you are saved, if you hold fast after what manner I preached unto you, unless you have believed in vain.", [], []⟩, -- 1Co.15.2
   ⟨"For I delivered unto you first of all, which I also received: how that Christ died for our sins, according to the scriptures:", [.«jesus»], []⟩, -- 1Co.15.3
   ⟨"And that he was buried, and that he rose again the third day, according to the scriptures:", [], []⟩, -- 1Co.15.4
-  ⟨"And that he was seen by Cephas; and after that by the eleven.", [.«peter»], []⟩, -- 1Co.15.5
-  ⟨"Then he was seen by more than five hundred brethren at once: of whom many remain until this present, and some are fallen asleep.", [], []⟩, -- 1Co.15.6
+  ⟨"And that he was seen by Cephas; and after that by the eleven.", [.«peter», .«witnesses-after-cephas»], []⟩, -- 1Co.15.5
+  ⟨"Then he was seen by more than five hundred brethren at once: of whom many remain until this present, and some are fallen asleep.", [.«five-hundred-brethren»], []⟩, -- 1Co.15.6
   ⟨"After that, he was seen by James, then by all the apostles.", [.«james-g2385i»], []⟩, -- 1Co.15.7
   ⟨"And last of all, he was seen also by me, as by one born out of due time.", [], []⟩, -- 1Co.15.8
   ⟨"For I am the least of the apostles, who am not worthy to be called an apostle, because I persecuted the church of God.", [.«god», .«lord»], []⟩, -- 1Co.15.9
@@ -479,14 +479,14 @@ def chapter16 : Chapter := #[
   ⟨"And touching our brother Apollo, I give you to understand, that I much entreated him to come unto you with the brethren: and indeed it was not his will at all to come at this time. But he will come when he shall have leisure.", [.«apollo», .«apollos»], []⟩, -- 1Co.16.12
   ⟨"Watch ye, stand fast in the faith, do manfully, and be strengthened.", [], []⟩, -- 1Co.16.13
   ⟨"Let all your things be done in charity.", [], []⟩, -- 1Co.16.14
-  ⟨"And I beseech you, brethren, you know the house of Stephanas, and of Fortunatus, and of Achaicus, that they are the firstfruits of Achaia, and have dedicated themselves to the ministry of the saints:", [.«achaia», .«stephanas»], [.«Water in the letters»]⟩, -- 1Co.16.15
-  ⟨"That you also be subject to such, and to every one that worketh with us, and laboureth.", [], [.«Water in the letters»]⟩, -- 1Co.16.16
+  ⟨"And I beseech you, brethren, you know the house of Stephanas, and of Fortunatus, and of Achaicus, that they are the firstfruits of Achaia, and have dedicated themselves to the ministry of the saints:", [.«achaia», .«achaicus», .«fortunatus», .«house-stephanas», .«stephanas»], [.«Water in the letters»]⟩, -- 1Co.16.15
+  ⟨"That you also be subject to such, and to every one that worketh with us, and laboureth.", [.«house-stephanas»], [.«Water in the letters»]⟩, -- 1Co.16.16
   ⟨"And I rejoice in the presence of Stephanas, and Fortunatus, and Achaicus, because that which was wanting on your part, they have supplied.", [.«achaicus», .«fortunatus», .«stephanas»], [.«Water in the letters»]⟩, -- 1Co.16.17
   ⟨"For they have refreshed both my spirit and yours. Know them, therefore, that are such.", [], [.«Water in the letters»]⟩, -- 1Co.16.18
   ⟨"The churches of Asia salute you. Aquila and Priscilla salute you much in the Lord, with the church that is in their house, with whom I also lodge.", [.«aquila», .«asia», .«asia-douay», .«lord», .«lord-douay», .«priscilla»], []⟩, -- 1Co.16.19
   ⟨"All the brethren salute you. Salute one another with a holy kiss.", [], []⟩, -- 1Co.16.20
   ⟨"The salutation of me Paul, with my own hand.", [.«paul»], []⟩, -- 1Co.16.21
-  ⟨"If any man love not our Lord Jesus Christ, let him be anathema, maranatha.", [.«jesus-douay», .«lord», .«lord-douay», .«maranatha»], []⟩, -- 1Co.16.22
+  ⟨"If any man love not our Lord Jesus Christ, let him be anathema, maranatha.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«maranatha»], []⟩, -- 1Co.16.22
   ⟨"The grace of our Lord Jesus Christ be with you.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 1Co.16.23
   ⟨"My charity be with you all in Christ Jesus. Amen.", [.«jesus», .«jesus-douay»], []⟩ -- 1Co.16.24
 ]
