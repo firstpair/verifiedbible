@@ -49,14 +49,14 @@ The younger traveller lodges by the Tigris, cries out and later asks the angel a
 theorem traveller (lodges : Talmud.Person → Catalog.Entry → Prop)
     (asks : Talmud.Person → Talmud.Person → Prop)
     (night : lodges Catalog.«tobias-younger» Catalog.tigris)
-    (question : asks Catalog.«tobias-younger» Catalog.raphael) : ∃ p place, lodges p place ∧ asks p Catalog.raphael ∧ p ≠ Catalog.tobias ∧ place ≠ Catalog.«rages-media» := by
+    (question : asks Catalog.«tobias-younger» Catalog.raphael) : ∃ p place, lodges p place ∧ asks p Catalog.raphael ∧ p.slug ≠ Catalog.tobias.slug ∧ place ≠ Catalog.«rages-media» := by
   exact ⟨_,_,night,question,by decide,by decide⟩
 
 /-! Tob.11.4 Tob.11.13 Tob.12.3 | tobias tobias-younger raphael gabelus-tob | Who receives the instruction and who receives the money?
 Raphael speaks to the younger Tobias, who acts on the instruction concerning the fish. The later account credits the guide with receiving the money of Gabelus. The speaker in the first scene is the collector in the second. -/
 theorem guide (instructs collects : Talmud.Person → Talmud.Person → Prop)
     (gall : instructs Catalog.raphael Catalog.«tobias-younger»)
-    (money : collects Catalog.raphael Catalog.«gabelus-tob») : ∃ guide p, instructs guide p ∧ collects guide Catalog.«gabelus-tob» ∧ p ≠ Catalog.tobias := by
+    (money : collects Catalog.raphael Catalog.«gabelus-tob») : ∃ guide p, instructs guide p ∧ collects guide Catalog.«gabelus-tob» ∧ p.slug ≠ Catalog.tobias.slug := by
   exact ⟨_,_,gall,money,by decide⟩
 
 /-! Sng.7.4 | heshbon bath-rabbim lebanon damascus | Which locations belong to the eyes and which to the tower?

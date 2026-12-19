@@ -5,8 +5,10 @@ namespace Bible.HarbourRoutes
 /-! 2Ma.5.21 | antiochus antiochus-illustrious antioch | Does the shared name identify the returning king by itself?
 The passage describes the return to Antioch and a boast about sailing over land. The heading Antiochus covers several kings. The bearer here has a separate key, even when a search leads to the same passage. -/
 theorem king (returned : Talmud.Person → Catalog.Entry → Prop)
-    (home : returned Catalog.«antiochus-illustrious» Catalog.antioch) : ∃ p, returned p Catalog.antioch ∧ p ≠ Catalog.antiochus := by
-  exact ⟨Catalog.«antiochus-illustrious»,home,by decide⟩
+    (home : returned Catalog.«antiochus-illustrious» Catalog.antioch) :
+    Catalog.antiochus.kind = .spelling ∧ Catalog.antioch.kind = .place ∧
+    ∃ p, returned p Catalog.antioch ∧ p.slug ≠ Catalog.antiochus.slug := by
+  exact ⟨rfl, rfl, Catalog.«antiochus-illustrious», home, by decide⟩
 
 /-! Act.13.4 Act.13.5 | seleucia cyprus salamis judah | Which place is the island and which the city of preaching?
 The party sails from Seleucia to Cyprus and preaches at Salamina. The Juda key here denotes the Jewish community rather than an additional traveller. The three locations occupy different roles. -/

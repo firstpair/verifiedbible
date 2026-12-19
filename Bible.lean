@@ -391,3 +391,10 @@ import Bible.SirachNeighbours
 import Bible.SirachWork
 import Bible.SirachCreation
 import Bible.SirachAncestors
+import Bible.MachabeesOpening
+import Bible.MachabeesCampaigns
+import Bible.MachabeesEnvoys
+import Bible.MachabeesSuccession
+import Bible.NehemiasFire
+import Bible.MachabeesTestimony
+import Bible.MachabeesPeace

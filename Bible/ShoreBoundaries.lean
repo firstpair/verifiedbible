@@ -151,9 +151,9 @@ theorem cedar (bring : Catalog.Entry → Catalog.Entry → Catalog.Entry → Pro
   exact ⟨⟨_,a,b,by decide⟩,⟨_,authority⟩⟩
 
 /-! Tob.8.7 | tobias tobias-younger | Who calls on sea, springs and rivers to bless God?
-The younger Tobias prays after his marriage. The shared family heading leads to the same verse. The three waters belong to one invocation by the younger speaker. -/
+The younger Tobias prays after his marriage. The shared spelling heading leads to the same verse. The three waters belong to one invocation by the younger speaker. -/
 theorem prayer (invokes : Talmud.Person → Prop)
-    (voice : invokes Catalog.«tobias-younger») : ∃ p, invokes p ∧ p ≠ Catalog.tobias := by
+    (voice : invokes Catalog.«tobias-younger») : ∃ p, invokes p ∧ p.slug ≠ Catalog.tobias.slug := by
   exact ⟨_,voice,by decide⟩
 
 /-! Jdt.2.15 | cilicia japheth-coast | How many endpoints are supplied by the southern coastal description?
