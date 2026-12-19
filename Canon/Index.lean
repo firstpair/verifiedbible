@@ -27,6 +27,16 @@ structure GreekSubscription where
   forms : List (Key × String)
   deriving Repr
 
+/-- A name marked by STEP as an LXX addition. A source may distinguish
+    parts of a single verse. The Douay address is a parallel passage. -/
+structure SeptuagintForm where
+  key : Key
+  source : Ref
+  part : String
+  douay : Ref
+  word : String
+  deriving Repr
+
 abbrev Chapter := Array Verse
 abbrev Volume := Array Chapter
 abbrev Corpus := Book → Volume

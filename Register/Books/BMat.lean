@@ -51,6 +51,7 @@ import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.StormReadings
 import Bible.StormWitnesses
+import Bible.TobiasRoutes
 import Bible.Unless
 import Bible.Voyages
 import Bible.Wisdom
@@ -64,7 +65,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.MatthewBirth.firstNames, [reading% Bible.MatthewBirth.fourteens]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.fourteens]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.fourteens]⟩,
-  ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.fourteens]⟩,
+  ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.fourteens, reading% Bible.TobiasRoutes.naasson]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.fourteens]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.royalNames, reading% Bible.MatthewBirth.fourteens]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.royalNames, reading% Bible.MatthewBirth.fourteens]⟩,

@@ -13,6 +13,7 @@ import Bible.Springs
 import Bible.StormWisdom
 import Bible.TobiasJourney
 import Bible.TobiasReturn
+import Bible.TobiasRoutes
 import Bible.Unless
 
 namespace Bible.Register.BTob
@@ -21,23 +22,23 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
+  ⟨reading% Bible.TobiasJourney.alone, [reading% Bible.TobiasRoutes.naasson]⟩,
+  ⟨reading% Bible.TobiasJourney.alone, [reading% Bible.TobiasRoutes.naasson]⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
-  ⟨reading% Bible.TobiasJourney.alone, []⟩,
-  ⟨reading% Bible.TobiasJourney.alone, []⟩,
-  ⟨reading% Bible.Households.namesakes, [reading% Bible.Households.mothers, reading% Bible.TobiasJourney.undefiled]⟩,
+  ⟨reading% Bible.Households.namesakes, [reading% Bible.Households.mothers, reading% Bible.TobiasJourney.undefiled, reading% Bible.TobiasJourney.kinsman]⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
-  ⟨reading% Bible.TobiasJourney.lent, []⟩,
-  ⟨reading% Bible.TobiasJourney.lent, []⟩,
+  ⟨reading% Bible.TobiasJourney.lent, [reading% Bible.TobiasRoutes.rages]⟩,
+  ⟨reading% Bible.TobiasJourney.lent, [reading% Bible.TobiasRoutes.rages]⟩,
   ⟨reading% Bible.TobiasJourney.fortyFive, []⟩,
   ⟨reading% Bible.TobiasJourney.fortyFive, []⟩,
   ⟨reading% Bible.TobiasJourney.fortyFive, []⟩,
@@ -75,13 +76,13 @@ def chapter2 : Array Bundle := #[
 ]
 
 def chapter3 : Array Bundle := #[
+  ⟨reading% Bible.TobiasJourney.better, [reading% Bible.TobiasJourney.both]⟩,
   ⟨reading% Bible.TobiasJourney.better, []⟩,
   ⟨reading% Bible.TobiasJourney.better, []⟩,
   ⟨reading% Bible.TobiasJourney.better, []⟩,
   ⟨reading% Bible.TobiasJourney.better, []⟩,
   ⟨reading% Bible.TobiasJourney.better, []⟩,
-  ⟨reading% Bible.TobiasJourney.better, []⟩,
-  ⟨reading% Bible.TobiasJourney.seven, []⟩,
+  ⟨reading% Bible.TobiasJourney.seven, [reading% Bible.TobiasJourney.both, reading% Bible.TobiasRoutes.rages]⟩,
   ⟨reading% Bible.TobiasJourney.seven, []⟩,
   ⟨reading% Bible.TobiasJourney.seven, []⟩,
   ⟨reading% Bible.TobiasJourney.seven, []⟩,
@@ -98,8 +99,8 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.TobiasJourney.calm, []⟩,
   ⟨reading% Bible.StormWisdom.calm, [reading% Bible.TobiasJourney.calm]⟩,
   ⟨reading% Bible.TobiasJourney.calm, []⟩,
-  ⟨reading% Bible.TobiasJourney.both, []⟩,
-  ⟨reading% Bible.TobiasJourney.both, []⟩
+  ⟨reading% Bible.TobiasJourney.better, [reading% Bible.TobiasJourney.both]⟩,
+  ⟨reading% Bible.TobiasJourney.better, [reading% Bible.TobiasJourney.both]⟩
 ]
 
 def chapter4 : Array Bundle := #[
@@ -123,7 +124,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.TobiasJourney.golden, []⟩,
   ⟨reading% Bible.TobiasJourney.golden, []⟩,
   ⟨reading% Bible.TobiasJourney.golden, []⟩,
-  ⟨reading% Bible.TobiasJourney.goodThings, []⟩,
+  ⟨reading% Bible.TobiasJourney.goodThings, [reading% Bible.TobiasRoutes.rages]⟩,
   ⟨reading% Bible.TobiasJourney.goodThings, []⟩,
   ⟨reading% Bible.TobiasJourney.goodThings, []⟩
 ]
@@ -135,18 +136,18 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.TobiasJourney.guide, []⟩,
   ⟨reading% Bible.TobiasJourney.guide, []⟩,
   ⟨reading% Bible.TobiasJourney.guide, []⟩,
+  ⟨reading% Bible.TobiasJourney.guide, [reading% Bible.TobiasRoutes.rages, reading% Bible.TobiasRoutes.twoStops]⟩,
+  ⟨reading% Bible.TobiasJourney.guide, [reading% Bible.TobiasRoutes.rages, reading% Bible.TobiasRoutes.twoStops]⟩,
   ⟨reading% Bible.TobiasJourney.guide, []⟩,
-  ⟨reading% Bible.TobiasJourney.guide, []⟩,
-  ⟨reading% Bible.TobiasJourney.guide, []⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
+  ⟨reading% Bible.TobiasJourney.azarias, [reading% Bible.TobiasRoutes.rages]⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
-  ⟨reading% Bible.TobiasJourney.azarias, []⟩,
-  ⟨reading% Bible.TobiasJourney.azarias, []⟩,
-  ⟨reading% Bible.TobiasJourney.azarias, []⟩,
+  ⟨reading% Bible.TobiasJourney.azarias, [reading% Bible.TobiasRoutes.guise]⟩,
+  ⟨reading% Bible.TobiasJourney.azarias, [reading% Bible.TobiasRoutes.guise]⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
   ⟨reading% Bible.TobiasJourney.azarias, []⟩,
@@ -160,15 +161,15 @@ def chapter5 : Array Bundle := #[
 ]
 
 def chapter6 : Array Bundle := #[
-  ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.FourRivers.tigris, reading% Bible.Springs.tigris, reading% Bible.TobiasJourney.kept]⟩,
+  ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.FourRivers.tigris, reading% Bible.Springs.tigris, reading% Bible.TobiasJourney.kept, reading% Bible.TobiasRoutes.twoStops]⟩,
   ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.LawAndHistory.tobias, reading% Bible.TobiasJourney.kept]⟩,
   ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.LawAndHistory.tobias, reading% Bible.TobiasJourney.kept]⟩,
   ⟨reading% Bible.LawAndHistory.tobias, [reading% Bible.Springs.tigris, reading% Bible.TobiasJourney.kept]⟩,
   ⟨reading% Bible.Fishing.kept, [reading% Bible.Springs.tigris, reading% Bible.TobiasJourney.kept]⟩,
-  ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.Springs.tigris, reading% Bible.TobiasJourney.kept]⟩,
-  ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.Springs.tigris, reading% Bible.Springs.recognize, reading% Bible.TobiasJourney.kept]⟩,
+  ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.Springs.tigris, reading% Bible.TobiasJourney.kept, reading% Bible.TobiasRoutes.rages]⟩,
+  ⟨reading% Bible.FishingAccounts.traveller, [reading% Bible.Springs.tigris, reading% Bible.Springs.recognize, reading% Bible.TobiasJourney.kept, reading% Bible.TobiasRoutes.guise]⟩,
   ⟨reading% Bible.Springs.tigris, [reading% Bible.TobiasJourney.kept]⟩,
-  ⟨reading% Bible.Springs.tigris, [reading% Bible.Springs.recognize, reading% Bible.TobiasJourney.kept]⟩,
+  ⟨reading% Bible.Springs.tigris, [reading% Bible.Springs.recognize, reading% Bible.TobiasJourney.kept, reading% Bible.TobiasReturn.bound]⟩,
   ⟨reading% Bible.TobiasJourney.kinsman, []⟩,
   ⟨reading% Bible.TobiasJourney.kinsman, []⟩,
   ⟨reading% Bible.TobiasJourney.kinsman, []⟩,
@@ -178,7 +179,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.TobiasJourney.threeNights, []⟩,
   ⟨reading% Bible.TobiasJourney.threeNights, []⟩,
   ⟨reading% Bible.TobiasJourney.threeNights, []⟩,
-  ⟨reading% Bible.Fishing.kept, [reading% Bible.TobiasJourney.threeNights]⟩,
+  ⟨reading% Bible.Fishing.kept, [reading% Bible.TobiasJourney.threeNights, reading% Bible.TobiasReturn.bound]⟩,
   ⟨reading% Bible.TobiasJourney.threeNights, []⟩,
   ⟨reading% Bible.TobiasJourney.threeNights, []⟩,
   ⟨reading% Bible.TobiasJourney.threeNights, []⟩
@@ -235,14 +236,14 @@ def chapter8 : Array Bundle := #[
 ]
 
 def chapter9 : Array Bundle := #[
-  ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.counting]⟩,
+  ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.counting, reading% Bible.TobiasRoutes.guise]⟩,
   ⟨reading% Bible.Households.repayment, [reading% Bible.TobiasReturn.counting]⟩,
+  ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.counting, reading% Bible.TobiasRoutes.rages]⟩,
   ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.counting]⟩,
   ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.counting]⟩,
-  ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.counting]⟩,
-  ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.errand]⟩,
+  ⟨reading% Bible.Households.delegate, [reading% Bible.TobiasReturn.errand, reading% Bible.TobiasRoutes.rages]⟩,
   ⟨reading% Bible.Households.namesakes, [reading% Bible.TobiasReturn.errand]⟩,
-  ⟨reading% Bible.TobiasReturn.errand, []⟩,
+  ⟨reading% Bible.TobiasReturn.errand, [reading% Bible.TobiasReturn.waiting]⟩,
   ⟨reading% Bible.TobiasReturn.errand, []⟩,
   ⟨reading% Bible.TobiasReturn.errand, []⟩,
   ⟨reading% Bible.TobiasReturn.errand, []⟩,
@@ -266,12 +267,12 @@ def chapter10 : Array Bundle := #[
 ]
 
 def chapter11 : Array Bundle := #[
-  ⟨reading% Bible.TobiasReturn.midway, []⟩,
-  ⟨reading% Bible.TobiasReturn.midway, []⟩,
-  ⟨reading% Bible.TobiasReturn.midway, []⟩,
-  ⟨reading% Bible.Fishing.kept, [reading% Bible.FishingAccounts.guide, reading% Bible.TobiasReturn.midway]⟩,
-  ⟨reading% Bible.TobiasReturn.midway, []⟩,
-  ⟨reading% Bible.TobiasReturn.midway, []⟩,
+  ⟨reading% Bible.TobiasReturn.midway, [reading% Bible.TobiasRoutes.twoStops]⟩,
+  ⟨reading% Bible.TobiasReturn.midway, [reading% Bible.TobiasRoutes.twoStops]⟩,
+  ⟨reading% Bible.TobiasReturn.midway, [reading% Bible.TobiasRoutes.twoStops]⟩,
+  ⟨reading% Bible.Fishing.kept, [reading% Bible.FishingAccounts.guide, reading% Bible.TobiasReturn.midway, reading% Bible.TobiasRoutes.twoStops]⟩,
+  ⟨reading% Bible.TobiasJourney.riches, [reading% Bible.TobiasReturn.midway, reading% Bible.TobiasRoutes.twoStops]⟩,
+  ⟨reading% Bible.TobiasJourney.riches, [reading% Bible.TobiasReturn.midway, reading% Bible.TobiasRoutes.twoStops]⟩,
   ⟨reading% Bible.TobiasReturn.midway, []⟩,
   ⟨reading% Bible.Fishing.kept, [reading% Bible.TobiasReturn.midway]⟩,
   ⟨reading% Bible.TobiasReturn.healed, []⟩,
@@ -283,7 +284,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.Readings.sight, [reading% Bible.TobiasReturn.healed]⟩,
   ⟨reading% Bible.TobiasReturn.healed, []⟩,
   ⟨reading% Bible.TobiasReturn.sevenDays, []⟩,
-  ⟨reading% Bible.TobiasReturn.sevenDays, []⟩,
+  ⟨reading% Bible.TobiasJourney.riches, [reading% Bible.TobiasReturn.sevenDays, reading% Bible.TobiasRoutes.twoStops]⟩,
   ⟨reading% Bible.TobiasReturn.sevenDays, []⟩,
   ⟨reading% Bible.TobiasReturn.sevenDays, []⟩,
   ⟨reading% Bible.TobiasReturn.sevenDays, []⟩
@@ -303,8 +304,8 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.TobiasReturn.better, []⟩,
   ⟨reading% Bible.TobiasReturn.raphael, []⟩,
   ⟨reading% Bible.TobiasReturn.raphael, []⟩,
-  ⟨reading% Bible.TobiasReturn.raphael, []⟩,
-  ⟨reading% Bible.TobiasReturn.raphael, []⟩,
+  ⟨reading% Bible.TobiasJourney.better, [reading% Bible.TobiasReturn.raphael, reading% Bible.TobiasRoutes.guise]⟩,
+  ⟨reading% Bible.TobiasReturn.raphael, [reading% Bible.TobiasRoutes.guise]⟩,
   ⟨reading% Bible.TobiasReturn.threeHours, []⟩,
   ⟨reading% Bible.TobiasReturn.threeHours, []⟩,
   ⟨reading% Bible.TobiasReturn.threeHours, []⟩,
@@ -341,9 +342,9 @@ def chapter13 : Array Bundle := #[
 ]
 
 def chapter14 : Array Bundle := #[
-  ⟨reading% Bible.TobiasReturn.age, []⟩,
-  ⟨reading% Bible.TobiasReturn.age, []⟩,
-  ⟨reading% Bible.TobiasReturn.age, []⟩,
+  ⟨reading% Bible.TobiasReturn.age, [reading% Bible.TobiasReturn.younger]⟩,
+  ⟨reading% Bible.TobiasReturn.age, [reading% Bible.TobiasReturn.leave, reading% Bible.TobiasReturn.younger]⟩,
+  ⟨reading% Bible.TobiasReturn.age, [reading% Bible.TobiasReturn.younger]⟩,
   ⟨reading% Bible.TobiasReturn.age, []⟩,
   ⟨reading% Bible.TobiasReturn.leave, []⟩,
   ⟨reading% Bible.TobiasReturn.leave, []⟩,

@@ -68,8 +68,11 @@ def rows_from_site(site):
     assert len(directory) == len(names)
     keyed = defaultdict(list)
     endings = defaultdict(list)
+    septuagint = []
     for item in names:
-        assert item['refs'] or item.get('subscriptions'), item['id']
+        assert item['refs'] or item.get('subscriptions') or item.get('septuagint'), item['id']
+        for form in item.get('septuagint', []):
+            septuagint.append((item['id'], form['source'], form['douay'], form['word']))
         assert len(set(item['refs'])) == len(item['refs']), item['id']
         for ref in item['refs']:
             keyed[ref].append(item['id'])
@@ -108,7 +111,7 @@ def rows_from_site(site):
             entries.append(chapter)
         data[b] = entries
     assert not keyed and not water, (list(keyed)[:5], list(water)[:5])
-    return waters['tags'], readings, data, subscriptions
+    return waters['tags'], readings, data, subscriptions, sorted(septuagint)
 
 
 def as_ref(ref):
@@ -117,7 +120,7 @@ def as_ref(ref):
     return f'⟨.«{book}», {int(chapter)}, {int(verse)}⟩'
 
 
-def render(topics, readings, data, subscriptions):
+def render(topics, readings, data, subscriptions, septuagint):
     files = definitions(catalog.directory()[0], topics)
     files['Canon/Episodes.lean'] = module(['Canon.Index'],
         'def episodes : List (List Ref) := [\n' +
@@ -128,6 +131,12 @@ def render(topics, readings, data, subscriptions):
         notes.append(f'  ⟨{as_ref(greek)}, {as_ref(douay)}, {quote(text)},\n    [{pairs}]⟩')
     files['Canon/Subscriptions.lean'] = module(['Canon.Index', 'Canon.Keys'],
         'def greekSubscriptions : List GreekSubscription := [\n' + ',\n'.join(notes) + '\n]\n')
+    additions = []
+    for key, source, douay, word in septuagint:
+        ref, part = re.fullmatch(r'(.*\.\d+)([a-z]?)', source).groups()
+        additions.append(f'  ⟨.«{key}», {as_ref(ref)}, {quote(part)}, {as_ref(douay)}, {quote(word)}⟩')
+    files['Canon/Septuagint.lean'] = module(['Canon.Index', 'Canon.Keys'],
+        'def septuagintForms : List SeptuagintForm := [\n' + ',\n'.join(additions) + '\n]\n')
     positions = {}
     for b, chapters in data.items():
         body = [f'namespace B{b}']
@@ -160,11 +169,13 @@ def records(data):
                 yield '\t'.join([f'{b}.{c}.{v}', line, ','.join(keys), ','.join(topics)]) + '\n'
 
 
-def manifest(topics, readings, data, subscriptions):
+def manifest(topics, readings, data, subscriptions, septuagint):
     rows = [row for chapters in data.values() for lines in chapters for row in lines]
     counts = dict(books=len(data), chapters=sum(map(len, data.values())), verses=len(rows),
                   names=len({k for _, ks, _ in rows for k in ks} |
-                            {k for _, _, _, forms in subscriptions for k, _ in forms}),
+                            {k for _, _, _, forms in subscriptions for k, _ in forms} |
+                            {k for k, _, _, _ in septuagint}),
+                  septuagintLinks=len(septuagint),
                   nameLinks=sum(len(ks) for _, ks, _ in rows),
                   greekSubscriptions=len(subscriptions),
                   subscriptionLinks=sum(len(forms) for _, _, _, forms in subscriptions),
@@ -176,6 +187,7 @@ def manifest(topics, readings, data, subscriptions):
                 chapterLengths={b: list(map(len, chapters)) for b, chapters in data.items()},
                 rowsSHA256=hashlib.sha256(''.join(records(data)).encode()).hexdigest(),
                 subscriptionsSHA256=hashlib.sha256(json.dumps(subscriptions).encode()).hexdigest(),
+                septuagintSHA256=hashlib.sha256(json.dumps(septuagint).encode()).hexdigest(),
                 episodesSHA256=hashlib.sha256(json.dumps(readings).encode()).hexdigest())
 
 
@@ -229,8 +241,19 @@ def decode(output, info):
         assert len(refs) == len(set(refs)), group
         readings.append(refs)
     subscriptions = []
+    septuagint = []
     for line in fields:
+        if line.startswith('lxx\t'):
+            _, key, source, douay, word = line.split('\t')
+            assert key in registered and re.fullmatch(r'[\u0370-\u03ff\u1f00-\u1fff]+(?:, [\u0370-\u03ff\u1f00-\u1fff]+)*', word), line
+            b, c, v = douay.split('.')
+            assert b in data and 1 <= int(c) <= len(data[b]) and 1 <= int(v) <= len(data[b][int(c)-1]), douay
+            assert source == douay or (douay == '1Sa.14.41' and source in {douay+'b', douay+'c'}), source
+            seen.add(key)
+            septuagint.append((key, source, douay, word))
+            continue
         mark, greek, douay, note, pairs = line.split('\t')
+        assert not septuagint
         b = greek.split('.')[0]
         assert mark == 'el' and b in BOOKS, greek
         assert douay == f'{b}.{len(data[b])}.{len(data[b][-1])}', douay
@@ -248,7 +271,8 @@ def decode(output, info):
     assert seen == registered, sorted(registered - seen)[:10]
     assert {r for rr in readings for r in rr} == story
     assert {t for book in data.values() for ch in book for _, _, ts in ch for t in ts} == set(topics)
-    result = (topics, readings, data, subscriptions)
+    assert septuagint == sorted(set(septuagint))
+    result = (topics, readings, data, subscriptions, septuagint)
     assert manifest(*result) == info, 'Lean output disagrees with the canon manifest'
     return result
 
@@ -275,7 +299,7 @@ def check(dependency):
         for i, _ in enumerate(pool.map(compile_lean, ['Canon/Books/B' + b for b in BOOKS]), 1):
             if i % 10 == 0 or i == len(BOOKS):
                 print(f'Compiled book {i}/{len(BOOKS)}', flush=True)
-    for name in ['Canon/Episodes', 'Canon/Subscriptions', 'Canon/Library', 'Canon/Maritime', 'Canon']:
+    for name in ['Canon/Episodes', 'Canon/Subscriptions', 'Canon/Septuagint', 'Canon/Library', 'Canon/Maritime', 'Canon']:
         compile_lean(name)
     checks = []
     for file in ['Canon/Index.lean', 'Canon/Maritime.lean', 'Canon.lean']:

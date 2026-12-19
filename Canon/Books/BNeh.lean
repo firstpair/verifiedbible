@@ -73,8 +73,8 @@ def chapter3 : Chapter := #[
   ⟨"After him the Thecuites built another measure over against, from the great tower that standeth out unto the wall of the temple.", [.«ophel», .«tekoa», .«thecuites»], []⟩, -- Neh.3.27
   ⟨"And upward from the horse gate the priests built, every man over against his house.", [.«horse-gate»], []⟩, -- Neh.3.28
   ⟨"After them built Sadoc the son of Emmer over against his house. And after him built Semaia the son of Sechenias, keeper of the east gate.", [.«east-gate», .«emmer», .«immer-h0564j», .«sechenias», .«semaia», .«shecaniah-h7935l», .«shemaiah-h8098r», .«zadok-h6659k»], []⟩, -- Neh.3.29
-  ⟨"After him built Hanania the son of Selemia, and Hanun the sixth son of Seleph, another measure: after him built Mosollam the son of Barachias over against his treasury. After him Melcias the goldsmith’s son built unto the house of the Nathinites, and of the sellers of small wares, over against the judgment gate, and unto the chamber of the corner.", [.«berechiah-h1296k», .«hanania», .«hananiah-h2608g», .«hanun-h2586i», .«melcias», .«meshullam», .«mosollam», .«nathinites», .«nathinites-temple», .«selemia», .«seleph», .«shelemiah-h8018i», .«zalaph»], []⟩, -- Neh.3.30
-  ⟨"And within the chamber of the corner of the flock gate, the goldsmiths and the merchants built.", [.«malchijah-h4441o», .«muster-gate», .«sheep-gate»], []⟩ -- Neh.3.31
+  ⟨"After him built Hanania the son of Selemia, and Hanun the sixth son of Seleph, another measure: after him built Mosollam the son of Barachias over against his treasury. After him Melcias the goldsmith’s son built unto the house of the Nathinites, and of the sellers of small wares, over against the judgment gate, and unto the chamber of the corner.", [.«berechiah-h1296k», .«hanania», .«hananiah-h2608g», .«hanun-h2586i», .«malchijah-h4441o», .«melcias», .«meshullam», .«mosollam», .«muster-gate», .«nathinites», .«nathinites-temple», .«selemia», .«seleph», .«shelemiah-h8018i», .«zalaph»], []⟩, -- Neh.3.30
+  ⟨"And within the chamber of the corner of the flock gate, the goldsmiths and the merchants built.", [.«sheep-gate»], []⟩ -- Neh.3.31
 ]
 
 def chapter4 : Chapter := #[
@@ -153,7 +153,7 @@ def chapter7 : Chapter := #[
   ⟨"And I said to them: Let not the gates of Jerusalem be opened till the sun be hot. And while they were yet standing by, the gates were shut, and barred: and I set watchmen of the inhabitants of Jerusalem, every one by their courses, and every man over against his house.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Neh.7.3
   ⟨"And the city was very wide and great, and the people few in the midst thereof, and the houses were not built.", [], []⟩, -- Neh.7.4
   ⟨"But God had put in my heart, and I assembled the princes and magistrates, and common people, to number them: and I found a book of the number of them who came up at first, and therein it was found written:", [.«god», .«lord»], []⟩, -- Neh.7.5
-  ⟨"These are the children of the province, who came up from the captivity of them that had been carried away, whom Nabuchodonosor the king of Babylon had carried away, and who returned into Judea, every one into his own city.", [.«babylon», .«babylon-douay», .«jerusalem», .«judah», .«judea-douay», .«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Neh.7.6
+  ⟨"These are the children of the province, who came up from the captivity of them that had been carried away, whom Nabuchodonosor the king of Babylon had carried away, and who returned into Judea, every one into his own city.", [.«babylon», .«babylon-douay», .«judah», .«judea», .«judea-douay», .«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Neh.7.6
   ⟨"Who came with Zorobabel, Josue, Nehemias, Azarias, Raamias, Nahamani, Mardochai, Belsam, Mespharath, Begoia, Nahum, Baana. The number of the men of the people of Israel:", [.«azariah-h5838x», .«azarias», .«baanah-h1196i», .«begoia», .«belsam», .«bigvai-h0902g», .«bilshan», .«israel», .«israel-douay», .«joshua-h3091j», .«josue», .«mardochai», .«mespharath», .«mispar», .«mordecai-h4782g», .«nahamani», .«nehemiah-h5166g», .«nehemias», .«raamias», .«reelaiah», .«rehum», .«zerubbabel», .«zorobabel»], []⟩, -- Neh.7.7
   ⟨"The children of Pharos, two thousand one hundred seventy-two.", [.«parosh», .«pharos»], []⟩, -- Neh.7.8
   ⟨"The children of Sephatia, three hundred seventy-two.", [.«sephatia», .«shephatiah»], []⟩, -- Neh.7.9
@@ -171,7 +171,7 @@ def chapter7 : Chapter := #[
   ⟨"The children of Ater, children of Hezechias, ninety-eight.", [.«ater», .«hezechias», .«hezekiah-h2396i»], []⟩, -- Neh.7.21
   ⟨"The children of Hasem, three hundred twenty-eight.", [.«hasem», .«hashum»], []⟩, -- Neh.7.22
   ⟨"The children of Besai, three hundred twenty-four.", [.«bezai»], []⟩, -- Neh.7.23
-  ⟨"The children of Hareph, a hundred and twelve.", [.«asen», .«jorah»], []⟩, -- Neh.7.24
+  ⟨"The children of Hareph, a hundred and twelve.", [.«jorah»], []⟩, -- Neh.7.24
   ⟨"The children of Gabaon, ninety-five.", [.«gabaon», .«gibeon»], []⟩, -- Neh.7.25
   ⟨"The children of Bethlehem, and Netupha, a hundred eighty-eight.", [.«bethlehem», .«netophah», .«netupha»], []⟩, -- Neh.7.26
   ⟨"The men of Anathoth, a hundred twenty-eight.", [.«anathoth»], []⟩, -- Neh.7.27
@@ -189,13 +189,13 @@ def chapter7 : Chapter := #[
   ⟨"The priests: the children of Idaia in the house of Josue, nine hundred and seventy-three.", [.«idaia», .«jedaiah-h3048h», .«jeshua-h3442g», .«josue»], []⟩, -- Neh.7.39
   ⟨"The children of Emmer, one thousand fifty-two.", [.«emmer», .«immer»], []⟩, -- Neh.7.40
   ⟨"The children of Phashur, one thousand two hundred forty-seven.", [.«pashhur», .«phashur»], []⟩, -- Neh.7.41
-  ⟨"The children of Arem, one thousand and seventeen. The Levites:", [.«arem», .«harim», .«levites»], []⟩, -- Neh.7.42
-  ⟨"The children of Josue and Cedmihel, the sons", [.«cedmihel», .«hodaviah», .«jeshua», .«josue», .«kadmiel», .«levi»], []⟩, -- Neh.7.43
-  ⟨"Of Oduia, seventy-four. The singing men:", [.«asaph», .«oduia»], []⟩, -- Neh.7.44
-  ⟨"The children of Asaph, a hundred forty-eight.", [.«akkub», .«ater-h0333h», .«hatita», .«shallum-h7967m», .«shobai», .«talmon»], []⟩, -- Neh.7.45
-  ⟨"The porters: the children of Sellum, the children of Ater, the children of Telmon, the children of Accub, the children of Hatita, the children of Sobai: a hundred thirty-eight.", [.«accub», .«hasupha», .«sellum», .«sobai», .«tabbaoth», .«telmon», .«ziha»], []⟩, -- Neh.7.46
-  ⟨"The Nathinites: the children of Soha, the children of Hasupha, the children of Tebbaoth,", [.«keros», .«nathinites», .«nathinites-temple», .«padon», .«siaha», .«soha», .«tebbaoth»], []⟩, -- Neh.7.47
-  ⟨"The children of Ceros, the children of Siaa, the children of Phadon, the children of Lebana, the children of Hagaba, the children of Selmai,", [.«ceros», .«hagabah», .«lebanah», .«phadon», .«selmai», .«shalmai», .«siaa»], []⟩, -- Neh.7.48
+  ⟨"The children of Arem, one thousand and seventeen. The Levites:", [.«arem», .«harim», .«levi», .«levites»], []⟩, -- Neh.7.42
+  ⟨"The children of Josue and Cedmihel, the sons", [.«cedmihel», .«jeshua», .«josue», .«kadmiel»], []⟩, -- Neh.7.43
+  ⟨"Of Oduia, seventy-four. The singing men:", [.«hodaviah», .«oduia»], []⟩, -- Neh.7.44
+  ⟨"The children of Asaph, a hundred forty-eight.", [.«asaph»], []⟩, -- Neh.7.45
+  ⟨"The porters: the children of Sellum, the children of Ater, the children of Telmon, the children of Accub, the children of Hatita, the children of Sobai: a hundred thirty-eight.", [.«accub», .«akkub», .«ater-h0333h», .«hatita», .«sellum», .«shallum-h7967m», .«shobai», .«sobai», .«talmon», .«telmon»], []⟩, -- Neh.7.46
+  ⟨"The Nathinites: the children of Soha, the children of Hasupha, the children of Tebbaoth,", [.«hasupha», .«nathinites», .«nathinites-temple», .«soha», .«tabbaoth», .«tebbaoth», .«ziha»], []⟩, -- Neh.7.47
+  ⟨"The children of Ceros, the children of Siaa, the children of Phadon, the children of Lebana, the children of Hagaba, the children of Selmai,", [.«ceros», .«hagabah», .«keros», .«lebanah», .«padon», .«phadon», .«selmai», .«shalmai», .«siaa», .«siaha»], []⟩, -- Neh.7.48
   ⟨"The children of Hanan, the children of Geddel, the children of Gaher,", [.«gahar», .«gaher», .«geddel», .«giddel», .«hanan-h2605j»], []⟩, -- Neh.7.49
   ⟨"The children of Raaia, the children of Rasin, the children of Necoda,", [.«necoda», .«nekoda», .«raaia», .«rasin», .«reaiah», .«rezin-h7526h»], []⟩, -- Neh.7.50
   ⟨"The children of Gezem, the children of Asa, the children of Phasea,", [.«gazzam», .«gezem», .«paseah», .«phasea», .«uzza»], []⟩, -- Neh.7.51
@@ -297,7 +297,7 @@ def chapter10 : Chapter := #[
   ⟨"And the Levites, Josue the son of Azanias, Bennui of the sons of Henadad. Cedmihel,", [.«azaniah», .«azanias», .«bani», .«bennui», .«cedmihel», .«henadad», .«jeshua», .«josue», .«kadmiel», .«levi», .«levites»], []⟩, -- Neh.10.9
   ⟨"And their brethren, Sebenia, Oduia, Celita, Phalaia, Hanan,", [.«celita», .«hanan-h2605k», .«hodiah», .«kelita», .«oduia», .«pelaiah», .«phalaia», .«sebenia», .«shebaniah-h7645h»], []⟩, -- Neh.10.10
   ⟨"Micha, Rohob, Hasebia,", [.«hasebia», .«hashabiah», .«mica-h4316h», .«micha», .«rehob-h7340j», .«rohob»], []⟩, -- Neh.10.11
-  ⟨"Zachur, Serebia, Sabania,", [.«hodiah», .«sabania», .«serebia», .«shebaniah-h7645j», .«sherebiah-h8274h», .«zaccur-h2139m», .«zachur»], []⟩, -- Neh.10.12
+  ⟨"Zachur, Serebia, Sabania,", [.«sabania», .«serebia», .«shebaniah-h7645j», .«sherebiah-h8274h», .«zaccur-h2139m», .«zachur»], []⟩, -- Neh.10.12
   ⟨"Odaia, Bani, Baninu.", [.«bani-h1137p», .«baninu», .«beninu», .«hodiah-h1941h», .«odaia»], []⟩, -- Neh.10.13
   ⟨"The heads of the people, Pharos, Phahath Moab, Elam, Zethu, Bani,", [.«bani-h1137n», .«elam-h5867i», .«moab-douay», .«pahath-moab-h6355i», .«parosh-h6551j», .«phahath», .«pharos», .«zattu-h2240h», .«zethu»], []⟩, -- Neh.10.14
   ⟨"Bonni, Azgad, Bebai,", [.«azgad-h5803h», .«bebai-h0893i», .«bonni», .«bunni»], []⟩, -- Neh.10.15
@@ -361,8 +361,8 @@ def chapter11 : Chapter := #[
   ⟨"And the children of Benjamin, from Geba, at Mechmas, and at Hai, and at Bethel, and in the villages thereof,", [.«ai», .«benjamin», .«benjamin-douay», .«bethel», .«bethel-douay», .«geba», .«hai», .«mechmas», .«michmash»], []⟩, -- Neh.11.31
   ⟨"At Anathoth, Nob, Anania,", [.«anania», .«ananiah-h6055h», .«anathoth», .«nob»], []⟩, -- Neh.11.32
   ⟨"Asor, Rama, Gethaim,", [.«asor», .«gethaim», .«gittaim», .«hazor-h2674j», .«ramah»], []⟩, -- Neh.11.33
-  ⟨"Hadid, Seboim, and Neballat, Lod,", [.«hadid», .«neballat», .«seboim», .«zeboim»], []⟩, -- Neh.11.34
-  ⟨"And Ono the valley of craftsmen.", [.«ge-harashim», .«lod», .«ono»], []⟩, -- Neh.11.35
+  ⟨"Hadid, Seboim, and Neballat, Lod,", [.«hadid», .«lod», .«neballat», .«seboim», .«zeboim»], []⟩, -- Neh.11.34
+  ⟨"And Ono the valley of craftsmen.", [.«ge-harashim», .«ono»], []⟩, -- Neh.11.35
   ⟨"And of the Levites were portions of Juda and Benjamin.", [.«benjamin», .«benjamin-douay», .«juda», .«judah», .«levi», .«levites»], []⟩ -- Neh.11.36
 ]
 
@@ -372,8 +372,8 @@ def chapter12 : Chapter := #[
   ⟨"Sebenias, Rheum, Merimuth,", [.«meremoth», .«merimuth», .«rehum», .«rheum», .«sebenias», .«shebaniah»], []⟩, -- Neh.12.3
   ⟨"Addo, Genthon, Abia,", [.«abijah-h0029m», .«addo», .«genthon», .«ginnethon», .«iddo-h5714k»], []⟩, -- Neh.12.4
   ⟨"Miamin, Madia, Belga,", [.«belga», .«bilgah», .«maaziah», .«madia», .«mijamin»], []⟩, -- Neh.12.5
-  ⟨"Semeia, and Joiarib, Idaia, Sellum, Amoc, Helcias,", [.«amoc», .«helcias», .«idaia», .«jedaiah», .«joiarib», .«sellum», .«semeia», .«shemaiah-h8098t»], []⟩, -- Neh.12.6
-  ⟨"Idaia. These were the chief of the priests, and of their brethren in the days of Josue.", [.«amok», .«hilkiah-h2518l», .«idaia», .«jedaiah-h3048i», .«joshua-h3091j», .«josue», .«sallu»], []⟩, -- Neh.12.7
+  ⟨"Semeia, and Joiarib, Idaia, Sellum, Amoc, Helcias,", [.«amoc», .«amok», .«helcias», .«hilkiah-h2518l», .«idaia», .«jedaiah», .«joiarib», .«sallu», .«sellum», .«semeia», .«shemaiah-h8098t»], []⟩, -- Neh.12.6
+  ⟨"Idaia. These were the chief of the priests, and of their brethren in the days of Josue.", [.«idaia», .«jedaiah-h3048i», .«joshua-h3091j», .«josue»], []⟩, -- Neh.12.7
   ⟨"And the Levites, Jesua, Bennui, Cedmihel, Sarebia, Juda, Mathanias, they and their brethren were over the hymns:", [.«bani», .«bennui», .«cedmihel», .«hodiah», .«jeshua», .«jesua», .«juda», .«kadmiel», .«levi», .«levites», .«mathanias», .«mattaniah», .«sarebia», .«sherebiah-h8274h»], []⟩, -- Neh.12.8
   ⟨"And Becbecia, and Hanni, and their brethren every one in his office.", [.«bakbukiah», .«becbecia», .«hanni», .«unni-h6042h»], []⟩, -- Neh.12.9
   ⟨"And Josue beget Joacim, and Joacim beget Eliasib, and Eliasib beget Joiada,", [.«eliashib», .«eliasib», .«joacim», .«joiada», .«joiakim», .«joshua-h3091j», .«josue»], []⟩, -- Neh.12.10

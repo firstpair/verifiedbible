@@ -476,7 +476,7 @@ def chapter22 : Chapter := #[
   ⟨"And Elam took the quiver, the chariot of the horseman, and the shield was taken down from the wall.", [.«elam», .«kir-h7024b»], []⟩, -- Isa.22.6
   ⟨"And thy choice valleys shall be full of chariots, and the horsemen shall place themselves in the gate.", [], []⟩, -- Isa.22.7
   ⟨"And the covering of Juda shall be discovered, and thou shalt see in that day the armoury of the house of the forest.", [.«house-of-the-forest», .«juda», .«judah»], []⟩, -- Isa.22.8
-  ⟨"And you shall see the breaches of the city of David, that they are many: and you have gathered together the waters of the lower pool,", [.«david», .«david-douay», .«lower-pool», .«millo»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.22.9
+  ⟨"And you shall see the breaches of the city of David, that they are many: and you have gathered together the waters of the lower pool,", [.«david», .«david-douay», .«lower-pool»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.22.9
   ⟨"And have numbered the houses of Jerusalem, and broken down houses to fortify the wall.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Isa.22.10
   ⟨"And you made a ditch between the two walls for the water of the old pool: and you have not looked up to the maker thereof, nor regarded him even at a distance, that wrought it long ago.", [.«old-pool»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.22.11
   ⟨"And the Lord, the God of hosts, in that day shall call to weeping, and to mourning, to baldness, and to girding with sackcloth:", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.22.12

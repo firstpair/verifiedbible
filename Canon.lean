@@ -1,6 +1,7 @@
 import Canon.Library
 import Canon.Maritime
 import Canon.Subscriptions
+import Canon.Septuagint
 
 /-!
 The complete Douay–Rheims reader and its editorial name and water indexes.
@@ -58,6 +59,34 @@ theorem phebe_subscription :
     rw [Option.some.inj keys] at contains
     revert contains
     decide
+
+def septuagintByName (key : Key) : List SeptuagintForm :=
+  septuagintForms.filter fun form => decide (form.key = key)
+
+theorem mem_septuagint (key : Key) (form : SeptuagintForm) :
+    form ∈ septuagintByName key ↔ form ∈ septuagintForms ∧ form.key = key := by
+  simp [septuagintByName]
+
+theorem asen_at_hareph :
+    (septuagintByName .asen).map (fun f => (f.douay, f.word)) = [(⟨.Neh,7,24⟩, "Ἀσέν")] ∧
+    (⟨.Neh,7,24⟩ : Ref) ∈ byName library .jorah ∧
+    (⟨.Neh,7,24⟩ : Ref) ∉ byName library .asen := by
+  have keys : (lookup library ⟨.Neh,7,24⟩).map Verse.names = some [.jorah] := rfl
+  refine ⟨by decide, ?_, ?_⟩
+  · rw [mem_byName]
+    obtain ⟨line, eq, names⟩ := Option.map_eq_some_iff.mp keys
+    exact ⟨line, eq, by rw [names]; decide⟩
+  · rw [mem_byName]
+    rintro ⟨line, eq, contains⟩
+    rw [eq] at keys
+    rw [Option.some.inj keys] at contains
+    revert contains
+    decide
+
+theorem israel_source_parts :
+    ((septuagintByName .israel).filter (fun f => f.douay == ⟨.«1Sa»,14,41⟩)).map
+        SeptuagintForm.part = ["b", "c"] := by
+  decide
 
 theorem first_verse :
     textAt ⟨.Gen, 1, 1⟩ = some "In the beginning God created heaven, and earth." := by

@@ -59,6 +59,7 @@ import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.StormReadings
 import Bible.StormWitnesses
+import Bible.TobiasRoutes
 import Bible.Unless
 import Bible.VoyageToRome
 import Bible.Voyages
@@ -238,7 +239,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.LukeDescent.homonyms, [reading% Bible.LukeDescent.count, reading% Bible.LukeReadings.forms]⟩,
   ⟨reading% Bible.LukeDescent.homonyms, [reading% Bible.LukeDescent.count]⟩,
   ⟨reading% Bible.LukeDescent.homonyms, [reading% Bible.LukeDescent.common, reading% Bible.LukeDescent.count]⟩,
-  ⟨reading% Bible.LukeDescent.common, [reading% Bible.LukeDescent.count]⟩,
+  ⟨reading% Bible.LukeDescent.common, [reading% Bible.LukeDescent.count, reading% Bible.TobiasRoutes.naasson]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.LukeDescent.count]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.LukeDescent.cainan, reading% Bible.LukeDescent.count]⟩,
   ⟨reading% Bible.LukeDescent.cainan, [reading% Bible.LukeDescent.count]⟩,

@@ -219,7 +219,7 @@ def chapter8 : Chapter := #[
 ]
 
 def chapter9 : Chapter := #[
-  ⟨"Now When these things were heard of, all the kings beyond the Jordan, that dwelt in the mountains and in the plains, in the places near the sea, and on the coasts of the great sea, they also that dwell by Libanus, the Hethite and the Amorrhite, the Chanaanite, the Pherezite, and the Hevite, and the Jebusite,", [.«amorites», .«amorrhite», .«canaan», .«chanaanite», .«girgashite», .«great-sea», .«heth», .«hethite», .«hevite», .«hivites», .«jebusites», .«jordan», .«jordan-douay», .«lebanon», .«libanus», .«perizzites», .«pherezite», .«shephelah»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River»]⟩, -- Jos.9.1
+  ⟨"Now When these things were heard of, all the kings beyond the Jordan, that dwelt in the mountains and in the plains, in the places near the sea, and on the coasts of the great sea, they also that dwell by Libanus, the Hethite and the Amorrhite, the Chanaanite, the Pherezite, and the Hevite, and the Jebusite,", [.«amorites», .«amorrhite», .«canaan», .«chanaanite», .«great-sea», .«heth», .«hethite», .«hevite», .«hivites», .«jebusites», .«jordan», .«jordan-douay», .«lebanon», .«libanus», .«perizzites», .«pherezite», .«shephelah»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River»]⟩, -- Jos.9.1
   ⟨"Gathered themselves together, to fight against Josue and Israel with one mind, and one resolution.", [.«israel», .«israel-douay», .«joshua», .«josue»], []⟩, -- Jos.9.2
   ⟨"But they that dwelt in Gabaon, hearing all that Josue had done to Jericho and Hai:", [.«ai», .«gabaon», .«gibeon», .«hai», .«jericho», .«jericho-douay», .«joshua», .«josue»], []⟩, -- Jos.9.3
   ⟨"Cunningly devising took for themselves provisions, laying old sacks upon their asses, and wine bottles rent and sewed up again,", [], []⟩, -- Jos.9.4
@@ -447,7 +447,7 @@ def chapter15 : Chapter := #[
   ⟨"Jephtha and Esna and Nesib,", [.«ashnah», .«esna», .«iphtah», .«jephtha», .«nesib», .«nezib»], []⟩, -- Jos.15.43
   ⟨"And Ceila and Achzib and Maresa: nine cities, and their villages.", [.«achzib», .«ceila», .«keilah», .«maresa», .«mareshah»], []⟩, -- Jos.15.44
   ⟨"Accaron with the towns and villages thereof.", [.«accaron», .«ekron»], []⟩, -- Jos.15.45
-  ⟨"From Accaron even to the sea: all places that lie towards Azotus and the villages thereof.", [.«accaron», .«ashdod», .«azotus», .«ekron», .«jemnath»], [.«Seas & shores», .«Joshua’s borders»]⟩, -- Jos.15.46
+  ⟨"From Accaron even to the sea: all places that lie towards Azotus and the villages thereof.", [.«accaron», .«ashdod», .«azotus», .«ekron»], [.«Seas & shores», .«Joshua’s borders»]⟩, -- Jos.15.46
   ⟨"Azotus with its towns and villages. Gaza with its towns and villages, even to the torrent of Egypt, and the great sea that is the border thereof.", [.«ashdod», .«azotus», .«brook-of-egypt», .«egypt-douay», .«gaza», .«gaza-douay», .«great-sea»], [.«Seas & shores», .«Rivers & crossings», .«Brook of Egypt»]⟩, -- Jos.15.47
   ⟨"And in the mountain Samir and Jether and Socoth,", [.«jattir», .«samir», .«shamir-h8069g», .«socoh-h7755h», .«socoth»], []⟩, -- Jos.15.48
   ⟨"And Danna and Cariath-senna, this is Dabir:", [.«cariath», .«dabir», .«danna», .«dannah», .«debir»], []⟩, -- Jos.15.49

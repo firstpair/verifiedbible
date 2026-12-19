@@ -138,7 +138,7 @@ def chapter7 : Chapter := #[
   ⟨"And Esther said: It is this Aman that is our adversary and most wicked enemy. Aman hearing this was forthwith astonished, not being able to bear the countenance of the king and of the queen.", [.«aman», .«esther», .«haman»], []⟩, -- Est.7.6
   ⟨"But the king being angry rose up, and went from the place of the banquet into the garden set with trees. Aman also rose up to entreat Esther the queen for his life, for he understood that evil was prepared for him by the king.", [.«aman», .«esther», .«haman»], []⟩, -- Est.7.7
   ⟨"And when the king came back out of the garden set with trees, and entered into the place of the banquet, he found Aman was fallen upon the bed on which Esther lay, and he said: He will force the queen also in my presence, in my own house. The word was not yet gone out of the king’s mouth, and immediately they covered his face.", [.«aman», .«esther», .«haman»], []⟩, -- Est.7.8
-  ⟨"And Harbona, one of the eunuchs that stood waiting on the king, said: Behold the gibbet which he hath prepared for Mardochai, who spoke for the king, standeth in Aman’s house, being fifty cubits high. And the king said to him: Hang him upon it.", [.«agag», .«aman», .«haman», .«harbona», .«mardochai», .«mordecai»], []⟩, -- Est.7.9
+  ⟨"And Harbona, one of the eunuchs that stood waiting on the king, said: Behold the gibbet which he hath prepared for Mardochai, who spoke for the king, standeth in Aman’s house, being fifty cubits high. And the king said to him: Hang him upon it.", [.«aman», .«haman», .«harbona», .«mardochai», .«mordecai»], []⟩, -- Est.7.9
   ⟨"So Aman was hanged on the gibbet, which he had prepared for Mardochai: and the king’s wrath ceased.", [.«aman», .«haman», .«mardochai», .«mordecai»], []⟩ -- Est.7.10
 ]
 
@@ -172,7 +172,7 @@ def chapter9 : Chapter := #[
   ⟨"Pharsandatha, and Delphon, and Esphatha,", [.«aspatha», .«dalphon», .«delphon», .«esphatha», .«parshandatha», .«pharsandatha»], []⟩, -- Est.9.7
   ⟨"And Phoratha, and Adalia, and Aridatha,", [.«adalia», .«aridatha», .«phoratha», .«poratha»], []⟩, -- Est.9.8
   ⟨"And Phermesta, and Arisai, and Aridai, and Jezatha.", [.«aridai», .«arisai», .«jezatha», .«parmashta», .«phermesta», .«vaizatha»], []⟩, -- Est.9.9
-  ⟨"And when they had slain them, they would not touch the spoils of their goods.", [.«agag», .«haman», .«hammedatha», .«judah»], []⟩, -- Est.9.10
+  ⟨"And when they had slain them, they would not touch the spoils of their goods.", [.«haman», .«hammedatha», .«judah»], []⟩, -- Est.9.10
   ⟨"And presently the number of them that were killed in Susan was brought to the king.", [.«susa», .«susan»], []⟩, -- Est.9.11
   ⟨"And he said to the queen: The Jews have killed five hundred men in the city of Susan, besides the ten sons of Aman: how many dost thou think they have slain in all the provinces? What askest thou more, and what wilt thou have me to command to be done?", [.«aman», .«esther», .«haman», .«jews», .«judah», .«susa», .«susan»], []⟩, -- Est.9.12
   ⟨"And she answered: If it please the king, let it be granted to the Jews, to do tomorrow in Susan as they have done today, and that the ten sons of Aman may be hanged upon gibbets.", [.«aman», .«esther», .«haman», .«jews», .«judah», .«susa», .«susan»], []⟩, -- Est.9.13

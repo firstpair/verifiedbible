@@ -71,7 +71,7 @@ theorem approach : [Catalog.ekron,Catalog.shikkeron,Catalog.«baalah-mount»,Cat
   decide
 
 /-! Jos.15.46 Jos.15.47 | ekron ashdod jemnath gaza brook-of-egypt great-sea | Which city carries over between the two coastal descriptions?
-The first description goes from Accaron toward Azotus. The next joins Azotus and Gaza to the torrent of Egypt and the great sea. The directory’s Jemnath entry supplies no extra shared city in the two English lists. -/
+The first description goes from Accaron toward Azotus. The next joins Azotus and Gaza to the torrent of Egypt and the great sea. STEP lists Jemnath as a Septuagint addition at 15:46. It supplies no extra shared city in the two English lists. -/
 theorem adjacent : [Catalog.ekron,Catalog.ashdod].filter (fun p => [Catalog.ashdod,Catalog.gaza,Catalog.«brook-of-egypt»,Catalog.«great-sea»].contains p) = [Catalog.ashdod] ∧ Catalog.jemnath ≠ Catalog.ashdod := by
   decide
 

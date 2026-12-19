@@ -7,8 +7,8 @@ namespace Bible.Canon
 namespace BTob
 
 def chapter1 : Chapter := #[
-  ⟨"Tobias of the tribe and city of Nephtali, (which is in the upper parts of Galilee above Naasson, beyond the way that leadeth to the west, having on the right hand the city of Sephet,)", [.«galilee», .«galilee-douay», .«naasson», .«nephtali», .«sephet», .«tobias», .«tobias-elder»], []⟩, -- Tob.1.1
-  ⟨"When he was made captive in the days of Salmanasar king of the Assyrians, even in his captivity, forsook not the way of truth,", [.«assyrians», .«salmanasar», .«shalmaneser»], []⟩, -- Tob.1.2
+  ⟨"Tobias of the tribe and city of Nephtali, (which is in the upper parts of Galilee above Naasson, beyond the way that leadeth to the west, having on the right hand the city of Sephet,)", [.«galilee», .«galilee-douay», .«naasson», .«naasson-tob», .«nephtali», .«sephet», .«tobias», .«tobias-elder»], []⟩, -- Tob.1.1
+  ⟨"When he was made captive in the days of Salmanasar king of the Assyrians, even in his captivity, forsook not the way of truth,", [.«assyria», .«assyrians», .«salmanasar», .«shalmaneser»], []⟩, -- Tob.1.2
   ⟨"But every day gave all he could get to his brethren his fellow captives, that were of his kindred.", [], []⟩, -- Tob.1.3
   ⟨"And when he was younger than any of the tribe of Nephtali, yet did he no childish thing in his work.", [.«nephtali», .«tribe-naphtali»], []⟩, -- Tob.1.4
   ⟨"Moreover when all went to the golden calves which Jeroboam king of Israel had made, he alone fled the company of all,", [.«israel», .«israel-douay», .«jeroboam», .«jeroboam-douay»], []⟩, -- Tob.1.5
@@ -22,7 +22,7 @@ def chapter1 : Chapter := #[
   ⟨"And because he was mindful of the Lord with all his heart, God gave him favour in the sight of Salmanasar the king.", [.«god», .«lord», .«lord-douay», .«salmanasar», .«shalmaneser»], []⟩, -- Tob.1.13
   ⟨"And he gave him leave to go whithersoever he would, with liberty to do whatever he had a mind.", [], []⟩, -- Tob.1.14
   ⟨"He therefore went to all that were in captivity, and gave them wholesome admonitions.", [], []⟩, -- Tob.1.15
-  ⟨"And when he was come to Rages a city of the Medes, and had ten talents of silver of that with which he had been honoured by the king:", [.«medes», .«rages», .«rages-media»], []⟩, -- Tob.1.16
+  ⟨"And when he was come to Rages a city of the Medes, and had ten talents of silver of that with which he had been honoured by the king:", [.«medes», .«media», .«rages», .«rages-media»], []⟩, -- Tob.1.16
   ⟨"And when amongst a great multitude of his kindred, he saw Gabelus in want, who was one of his tribe, taking a note of his hand he gave him the aforesaid sum of money.", [.«gabelus», .«gabelus-tob»], []⟩, -- Tob.1.17
   ⟨"But after a long time, Salmanasar the king being dead, when Sennacherib his son, who reigned in his place, had a hatred for the children of Israel:", [.«israel», .«israel-douay», .«salmanasar», .«sennacherib», .«sennacherib-douay», .«shalmaneser»], []⟩, -- Tob.1.18
   ⟨"Tobias daily went among all his kindred, and comforted them, and distributed to every one as he was able, out of his goods:", [.«tobias», .«tobias-elder»], []⟩, -- Tob.1.19
@@ -67,7 +67,7 @@ def chapter3 : Chapter := #[
   ⟨"For we have not obeyed thy commandments, therefore are we delivered to spoil and to captivity, and death, and are made a fable, and a reproach to all nations, amongst which thou hast scattered us.", [], []⟩, -- Tob.3.4
   ⟨"And now, O Lord, great are thy judgments, because we have not done according to thy precepts, and have not walked sincerely before thee:", [.«lord», .«lord-douay»], []⟩, -- Tob.3.5
   ⟨"And now, O Lord, do with me according to thy will, and command my spirit to be received in peace: for it is better for me to die, than to live.", [.«lord», .«lord-douay»], []⟩, -- Tob.3.6
-  ⟨"Now it happened on the same day, that Sara daughter of Raguel, in Rages a city of the Medes, received a reproach from one of her father’s servant maids,", [.«medes», .«rages», .«rages-media», .«raguel», .«raguel-tob», .«sara», .«sara-raguel»], []⟩, -- Tob.3.7
+  ⟨"Now it happened on the same day, that Sara daughter of Raguel, in Rages a city of the Medes, received a reproach from one of her father’s servant maids,", [.«medes», .«media», .«rages», .«rages-media», .«raguel», .«raguel-tob», .«sara», .«sara-raguel»], []⟩, -- Tob.3.7
   ⟨"Because she had been given to seven husbands, and a devil named Asmodeus had killed them, at their first going in unto her.", [.«asmodeus», .«asmodeus-tob»], []⟩, -- Tob.3.8
   ⟨"So when she reproved the maid for her fault, she answered her, saying: May we never see son, or daughter of thee upon the earth, thou murderer of thy husbands.", [], []⟩, -- Tob.3.9
   ⟨"Wilt thou kill me also, as thou hast already killed seven husbands? At these words she went into an upper chamber of her house: and for three days and three nights did neither eat nor drink:", [], []⟩, -- Tob.3.10
@@ -109,7 +109,7 @@ def chapter4 : Chapter := #[
   ⟨"Lay out thy bread, and thy wine upon the burial of a just man, and do not eat and drink thereof with the wicked.", [], []⟩, -- Tob.4.18
   ⟨"Seek counsel always of a wise man.", [], []⟩, -- Tob.4.19
   ⟨"Bless God at all times: and desire of him to direct thy ways, and that all thy counsels may abide in him.", [.«god», .«lord»], []⟩, -- Tob.4.20
-  ⟨"I tell thee also, my son, that I lent ten talents of silver, while thou wast yet a child, to Gabelus, in Rages a city of the Medes, and I have a note of his hand with me:", [.«gabelus», .«gabelus-tob», .«medes», .«rages», .«rages-media»], []⟩, -- Tob.4.21
+  ⟨"I tell thee also, my son, that I lent ten talents of silver, while thou wast yet a child, to Gabelus, in Rages a city of the Medes, and I have a note of his hand with me:", [.«gabelus», .«gabelus-tob», .«medes», .«media», .«rages», .«rages-media»], []⟩, -- Tob.4.21
   ⟨"Now therefore inquire how thou mayst go to him, and receive of him the foresaid sum of money, and restore to him the note of his hand.", [], []⟩, -- Tob.4.22
   ⟨"Fear not, my son: we lead indeed a poor life, but we shall have many good things if we fear God, and depart from all sin, and do that which is good.", [.«god», .«lord»], []⟩ -- Tob.4.23
 ]
@@ -121,18 +121,18 @@ def chapter5 : Chapter := #[
   ⟨"But go now, and seek thee out some faithful man, to go with thee for his hire: that thou mayst receive it, while I yet live.", [], []⟩, -- Tob.5.4
   ⟨"Then Tobias going forth, found a beautiful young man, standing girded, and as it were ready to walk.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.5.5
   ⟨"And not knowing that he was an angel of God, he saluted him, and said: From whence art thou, good young man?", [.«god», .«lord»], []⟩, -- Tob.5.6
-  ⟨"But he answered: Of the children of Israel. And Tobias said to him: Knowest thou the way that leadeth to the country of the Medes?", [.«israel», .«israel-douay», .«medes», .«tobias», .«tobias-younger»], []⟩, -- Tob.5.7
-  ⟨"And he answered: I know it: and I have often walked through all the ways thereof, and I have abode with Gabelus our brother, who dwelleth at Rages a city of the Medes, which is situate in the mount of Ecbatana.", [.«ecbatana-douay», .«gabelus», .«gabelus-tob», .«medes», .«rages», .«rages-media»], []⟩, -- Tob.5.8
+  ⟨"But he answered: Of the children of Israel. And Tobias said to him: Knowest thou the way that leadeth to the country of the Medes?", [.«israel», .«israel-douay», .«medes», .«media», .«tobias», .«tobias-younger»], []⟩, -- Tob.5.7
+  ⟨"And he answered: I know it: and I have often walked through all the ways thereof, and I have abode with Gabelus our brother, who dwelleth at Rages a city of the Medes, which is situate in the mount of Ecbatana.", [.«ecbatana», .«ecbatana-douay», .«gabelus», .«gabelus-tob», .«medes», .«media», .«rages», .«rages-media»], []⟩, -- Tob.5.8
   ⟨"And Tobias said to him: Stay for me, I beseech thee, till I tell these same things to my father.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.5.9
   ⟨"Then Tobias going in told all these things to his father. Upon which his father being in admiration, desired that he would come in unto him.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.5.10
   ⟨"So going in he saluted him, and said: Joy be to thee always.", [], []⟩, -- Tob.5.11
   ⟨"And Tobias said: What manner of joy shall be to me, who sit in darkness, and see not the light of heaven?", [.«tobias», .«tobias-elder»], []⟩, -- Tob.5.12
   ⟨"And the young man said to him: Be of good courage, thy cure from God is at hand.", [.«god», .«lord»], []⟩, -- Tob.5.13
-  ⟨"And Tobias said to him: Canst thou conduct my son to Gabelus at Rages, a city of the Medes? and when thou shalt return, I will pay thee thy hire.", [.«gabelus», .«gabelus-tob», .«medes», .«rages», .«rages-media», .«tobias», .«tobias-elder»], []⟩, -- Tob.5.14
+  ⟨"And Tobias said to him: Canst thou conduct my son to Gabelus at Rages, a city of the Medes? and when thou shalt return, I will pay thee thy hire.", [.«gabelus», .«gabelus-tob», .«medes», .«media», .«rages», .«rages-media», .«tobias», .«tobias-elder»], []⟩, -- Tob.5.14
   ⟨"And the angel said to him: I will conduct him thither, and bring him back to thee.", [], []⟩, -- Tob.5.15
   ⟨"And Tobias said to him: I pray thee, tell me, of what family, or what tribe art thou?", [.«tobias», .«tobias-elder»], []⟩, -- Tob.5.16
   ⟨"And Raphael the angel answered: Dost thou seek the family of him thou hirest, or the hired servant himself to go with thy son?", [.«raphael»], []⟩, -- Tob.5.17
-  ⟨"But lest I should make thee uneasy, I am Azarias the son of the great Ananias.", [.«ananias-douay», .«azarias», .«raphael»], []⟩, -- Tob.5.18
+  ⟨"But lest I should make thee uneasy, I am Azarias the son of the great Ananias.", [.«ananias-douay», .«ananias-tob», .«azarias», .«raphael»], []⟩, -- Tob.5.18
   ⟨"And Tobias answered: Thou art of a great family. But I pray thee be not angry that I desired to know thy family.", [.«tobias», .«tobias-elder»], []⟩, -- Tob.5.19
   ⟨"And the angel said to him: I will lead thy son safe, and bring him to thee again safe.", [], []⟩, -- Tob.5.20
   ⟨"And Tobias answering, said: May you have a good journey, and God be with you in your way, and his angel accompany you.", [.«god», .«lord», .«tobias», .«tobias-elder»], []⟩, -- Tob.5.21
@@ -196,7 +196,7 @@ def chapter7 : Chapter := #[
 def chapter8 : Chapter := #[
   ⟨"And after they had supped, they brought in the young man to her.", [], []⟩, -- Tob.8.1
   ⟨"And Tobias remembering the angel’s word, took out of his bag part of the liver, and laid it upon burning coals.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.8.2
-  ⟨"Then the angel Raphael took the devil, and bound him in the desert of upper Egypt.", [.«egypt-douay», .«raphael»], []⟩, -- Tob.8.3
+  ⟨"Then the angel Raphael took the devil, and bound him in the desert of upper Egypt.", [.«egypt», .«egypt-douay», .«raphael»], []⟩, -- Tob.8.3
   ⟨"Then Tobias exhorted the virgin, and said to her: Sara, arise, and let us pray to God today, and tomorrow, and the next day: because for these three nights we are joined to God: and when the third night is over, we will be in our own wedlock.", [.«god», .«lord», .«sara», .«sara-raguel», .«tobias», .«tobias-younger»], []⟩, -- Tob.8.4
   ⟨"For we are the children of saints, and we must not be joined together like heathens that know not God.", [.«god», .«lord»], []⟩, -- Tob.8.5
   ⟨"So they both arose, and prayed earnestly both together that health might be given them,", [], []⟩, -- Tob.8.6
@@ -223,10 +223,10 @@ def chapter8 : Chapter := #[
 def chapter9 : Chapter := #[
   ⟨"Then Tobias called the angel to him, whom he took to be a man, and said to him: Brother Azarias, I pray thee hearken to my words:", [.«azarias», .«raphael», .«tobias», .«tobias-younger»], []⟩, -- Tob.9.1
   ⟨"If I should give myself to be thy servant I should not make a worthy return for thy care.", [], []⟩, -- Tob.9.2
-  ⟨"However, I beseech thee, to take with thee beasts and servants, and to go to Gabelus to Rages the city of the Medes: and to restore to him his note of hand, and receive of him the money, and desire him to come to my wedding.", [.«gabelus», .«gabelus-tob», .«medes», .«rages», .«rages-media»], []⟩, -- Tob.9.3
+  ⟨"However, I beseech thee, to take with thee beasts and servants, and to go to Gabelus to Rages the city of the Medes: and to restore to him his note of hand, and receive of him the money, and desire him to come to my wedding.", [.«gabelus», .«gabelus-tob», .«medes», .«media», .«rages», .«rages-media»], []⟩, -- Tob.9.3
   ⟨"For thou knowest that my father numbereth the days: and if I stay one day more, his soul will be afflicted.", [], []⟩, -- Tob.9.4
   ⟨"And indeed thou seest how Raguel hath adjured me, whose adjuring I cannot despise.", [.«raguel», .«raguel-tob»], []⟩, -- Tob.9.5
-  ⟨"Then Raphael took four of Raguel’s servants, and two camels, and went to Rages the city of the Medes: and finding Gabelus, gave him his note of hand, and received of him all the money.", [.«gabelus», .«gabelus-tob», .«medes», .«rages», .«rages-media», .«raguel», .«raguel-tob», .«raphael»], []⟩, -- Tob.9.6
+  ⟨"Then Raphael took four of Raguel’s servants, and two camels, and went to Rages the city of the Medes: and finding Gabelus, gave him his note of hand, and received of him all the money.", [.«gabelus», .«gabelus-tob», .«medes», .«media», .«rages», .«rages-media», .«raguel», .«raguel-tob», .«raphael»], []⟩, -- Tob.9.6
   ⟨"And he told him concerning Tobias the son of Tobias, all that had been done: and made him come with him to the wedding.", [.«tobias», .«tobias-elder», .«tobias-younger»], []⟩, -- Tob.9.7
   ⟨"And when he was come into Raguel’s house he found Tobias sitting at the table: and he leaped up, and they kissed each other: and Gabelus wept, and blessed God,", [.«gabelus», .«gabelus-tob», .«god», .«lord», .«raguel», .«raguel-tob», .«tobias», .«tobias-younger»], []⟩, -- Tob.9.8
   ⟨"And said: The God of Israel bless thee, because thou art the son of a very good and just man, and that feareth God, and doth almsdeeds:", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Tob.9.9
@@ -252,7 +252,7 @@ def chapter10 : Chapter := #[
 ]
 
 def chapter11 : Chapter := #[
-  ⟨"And as they were returning they came to Charan, which is in the midway to Ninive, the eleventh day.", [.«charan», .«nineveh», .«ninive»], []⟩, -- Tob.11.1
+  ⟨"And as they were returning they came to Charan, which is in the midway to Ninive, the eleventh day.", [.«charan», .«charan-tob», .«nineveh», .«ninive»], []⟩, -- Tob.11.1
   ⟨"And the angel said: Brother Tobias, thou knowest how thou didst leave thy father.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.11.2
   ⟨"If it please thee therefore, let us go before, and let the family follow softly after us, together with thy wife, and with the beasts.", [], []⟩, -- Tob.11.3
   ⟨"And as this their going pleased him, Raphael said to Tobias: Take with thee of the gall of the fish, for it will be necessary. So Tobias took some of that gall and departed.", [.«raphael», .«tobias», .«tobias-younger»], [.«Fish & fishing»]⟩, -- Tob.11.4

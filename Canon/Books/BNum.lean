@@ -821,7 +821,7 @@ def chapter21 : Chapter := #[
   ⟨"When they went from that place, the well appeared whereof the Lord said to Moses: Gather the people together, and I will give them water.", [.«beer», .«lord», .«lord-douay», .«moses», .«moses-douay»], [.«Wells & water», .«Waters of the wilderness»]⟩, -- Num.21.16
   ⟨"Then Israel sung this song: Let the well spring up. They sung thereto:", [.«beer», .«israel», .«israel-douay»], [.«Waters of the wilderness», .«Wells & water»]⟩, -- Num.21.17
   ⟨"The well, which the princes dug, and the chiefs of the people prepared by the direction of the lawgiver, and with their staves. And they marched from the wilderness to Mathana.", [.«beer», .«mathana», .«mattanah»], [.«Waters of the wilderness», .«Wells & water»]⟩, -- Num.21.18
-  ⟨"From Mathana unto Nahaliel: from Nahaliel unto Bamoth.", [.«bamoth», .«janen», .«lasha», .«mathana», .«mattanah»], []⟩, -- Num.21.19
+  ⟨"From Mathana unto Nahaliel: from Nahaliel unto Bamoth.", [.«bamoth», .«lasha», .«mathana», .«mattanah»], []⟩, -- Num.21.19
   ⟨"From Bamoth, is a valley in the country of Moab, to the top of Phasga, which looked towards the desert.", [.«bamoth», .«moab», .«moab-douay», .«phasga», .«pisgah»], []⟩, -- Num.21.20
   ⟨"And Israel sent messengers to Sehon king of the Amorrhites, saying:", [.«amorites», .«amorrhites», .«israel», .«israel-douay», .«sehon», .«sihon»], [.«Waters of the wilderness»]⟩, -- Num.21.21
   ⟨"I beseech thee that I may have leave to pass through thy land: we will not go aside into the fields or the vineyards, we will not drink waters of the wells, we will go the king’s highway, till we be past thy borders.", [.«king-s-highway»], [.«Wells & water», .«Waters of the wilderness»]⟩, -- Num.21.22

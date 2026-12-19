@@ -16,3 +16,6 @@ def main : IO Unit := do
     let forms := note.forms.map fun (key, word) => key.id ++ "=" ++ word
     out.putStrLn (String.intercalate "\t" ["el", note.greek.code, note.douay.code,
       note.text, String.intercalate "," forms])
+  for form in septuagintForms do
+    out.putStrLn (String.intercalate "\t" ["lxx", form.key.id, form.source.code ++ form.part,
+      form.douay.code, form.word])

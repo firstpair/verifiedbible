@@ -8,6 +8,7 @@ import Bible.GateAgreements
 import Bible.Gates
 import Bible.Households
 import Bible.JordanHistory
+import Bible.JudithMarch
 import Bible.JudithSiege
 import Bible.JudithVictory
 import Bible.LawAndHistory
@@ -15,6 +16,7 @@ import Bible.RedSea
 import Bible.SeaCrossings
 import Bible.ShoreBoundaries
 import Bible.Springs
+import Bible.TobiasRoutes
 import Bible.Waters
 
 namespace Bible.Register.BJdt
@@ -30,7 +32,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.twelfth, []⟩,
   ⟨reading% Bible.FourRivers.tigris, [reading% Bible.JudithSiege.twelfth]⟩,
   ⟨reading% Bible.JudithSiege.refused, []⟩,
-  ⟨reading% Bible.JudithSiege.refused, []⟩,
+  ⟨reading% Bible.JudithMarch.plain, [reading% Bible.JudithSiege.refused]⟩,
   ⟨reading% Bible.JordanHistory.origin, [reading% Bible.JudithSiege.refused]⟩,
   ⟨reading% Bible.JudithSiege.refused, []⟩,
   ⟨reading% Bible.JudithSiege.refused, []⟩,
@@ -46,21 +48,21 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.allEarth, []⟩,
   ⟨reading% Bible.JudithSiege.provisions, []⟩,
   ⟨reading% Bible.JudithSiege.provisions, []⟩,
+  ⟨reading% Bible.JudithMarch.euphrates, [reading% Bible.JudithSiege.provisions]⟩,
   ⟨reading% Bible.JudithSiege.provisions, []⟩,
   ⟨reading% Bible.JudithSiege.provisions, []⟩,
-  ⟨reading% Bible.JudithSiege.provisions, []⟩,
-  ⟨reading% Bible.JudithSiege.madian, []⟩,
-  ⟨reading% Bible.JudithSiege.madian, []⟩,
-  ⟨reading% Bible.Euphrates.passing, [reading% Bible.JudithSiege.madian]⟩,
-  ⟨reading% Bible.Gates.boundary, [reading% Bible.JudithSiege.madian, reading% Bible.ShoreBoundaries.southern]⟩,
-  ⟨reading% Bible.JudithSiege.madian, []⟩,
-  ⟨reading% Bible.JudithSiege.madian, []⟩,
+  ⟨reading% Bible.JudithMarch.euphrates, [reading% Bible.JudithSiege.madian]⟩,
+  ⟨reading% Bible.JudithMarch.euphrates, [reading% Bible.JudithSiege.madian]⟩,
+  ⟨reading% Bible.Euphrates.passing, [reading% Bible.JudithMarch.euphrates, reading% Bible.JudithSiege.madian]⟩,
+  ⟨reading% Bible.Gates.boundary, [reading% Bible.JudithMarch.euphrates, reading% Bible.JudithSiege.madian, reading% Bible.ShoreBoundaries.southern]⟩,
+  ⟨reading% Bible.JudithMarch.euphrates, [reading% Bible.JudithSiege.madian]⟩,
+  ⟨reading% Bible.JudithMarch.euphrates, [reading% Bible.JudithSiege.madian]⟩,
   ⟨reading% Bible.JudithSiege.madian, []⟩
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.JudithSiege.serve, []⟩,
-  ⟨reading% Bible.JudithSiege.serve, []⟩,
+  ⟨reading% Bible.JudithMarch.euphrates, [reading% Bible.JudithMarch.gabaa, reading% Bible.JudithSiege.serve]⟩,
+  ⟨reading% Bible.JudithMarch.gabaa, [reading% Bible.JudithSiege.serve]⟩,
   ⟨reading% Bible.JudithSiege.serve, []⟩,
   ⟨reading% Bible.JudithSiege.serve, []⟩,
   ⟨reading% Bible.JudithSiege.serve, []⟩,
@@ -72,24 +74,24 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.notMitigated, []⟩,
   ⟨reading% Bible.JudithSiege.notMitigated, []⟩,
   ⟨reading% Bible.JudithSiege.thirtyDays, []⟩,
-  ⟨reading% Bible.JudithSiege.thirtyDays, []⟩,
-  ⟨reading% Bible.JudithSiege.thirtyDays, []⟩
+  ⟨reading% Bible.JudithMarch.euphrates, [reading% Bible.JudithMarch.gabaa, reading% Bible.JudithSiege.thirtyDays]⟩,
+  ⟨reading% Bible.JudithMarch.gabaa, [reading% Bible.JudithSiege.thirtyDays]⟩
 ]
 
 def chapter4 : Array Bundle := #[
+  ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.prepared]⟩,
+  ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.prepared]⟩,
   ⟨reading% Bible.JudithSiege.prepared, []⟩,
   ⟨reading% Bible.JudithSiege.prepared, []⟩,
-  ⟨reading% Bible.JudithSiege.prepared, []⟩,
-  ⟨reading% Bible.JudithSiege.prepared, []⟩,
-  ⟨reading% Bible.JudithSiege.prepared, []⟩,
+  ⟨reading% Bible.JudithMarch.plain, [reading% Bible.JudithSiege.prepared]⟩,
   ⟨reading% Bible.JudithSiege.prepared, []⟩,
   ⟨reading% Bible.JudithSiege.humbled, []⟩,
   ⟨reading% Bible.JudithSiege.humbled, []⟩,
   ⟨reading% Bible.JudithSiege.humbled, []⟩,
-  ⟨reading% Bible.JudithSiege.moses, []⟩,
-  ⟨reading% Bible.JudithSiege.moses, []⟩,
-  ⟨reading% Bible.JudithSiege.moses, []⟩,
-  ⟨reading% Bible.JudithSiege.moses, []⟩,
+  ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.moses]⟩,
+  ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.moses]⟩,
+  ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.moses]⟩,
+  ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.moses]⟩,
   ⟨reading% Bible.JudithSiege.moses, []⟩,
   ⟨reading% Bible.JudithSiege.moses, []⟩,
   ⟨reading% Bible.JudithSiege.moses, []⟩
@@ -97,25 +99,25 @@ def chapter4 : Array Bundle := #[
 
 def chapter5 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.oneGod, []⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.oneGod]⟩,
   ⟨reading% Bible.JudithSiege.oneGod, []⟩,
   ⟨reading% Bible.JudithSiege.oneGod, []⟩,
-  ⟨reading% Bible.JudithSiege.oneGod, []⟩,
-  ⟨reading% Bible.JudithSiege.oneGod, []⟩,
-  ⟨reading% Bible.JudithSiege.oneGod, []⟩,
-  ⟨reading% Bible.JudithSiege.oneGod, []⟩,
-  ⟨reading% Bible.JudithSiege.oneGod, []⟩,
-  ⟨reading% Bible.JudithSiege.oneGod, []⟩,
-  ⟨reading% Bible.JudithSiege.forty, []⟩,
-  ⟨reading% Bible.JudithSiege.forty, []⟩,
-  ⟨reading% Bible.GateAgreements.remembrance, [reading% Bible.Gates.history, reading% Bible.JudithSiege.forty]⟩,
-  ⟨reading% Bible.GateAgreements.remembrance, [reading% Bible.Gates.history, reading% Bible.JudithSiege.forty]⟩,
-  ⟨reading% Bible.JudithSiege.forty, [reading% Bible.RedSea.desert, reading% Bible.SeaCrossings.later]⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.oneGod]⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.oneGod]⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.oneGod]⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.oneGod]⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.oneGod, reading% Bible.TobiasRoutes.twoStops]⟩,
+  ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithSiege.forty]⟩,
+  ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithSiege.forty]⟩,
+  ⟨reading% Bible.GateAgreements.remembrance, [reading% Bible.Gates.history, reading% Bible.JudithMarch.twoCamps, reading% Bible.JudithSiege.forty]⟩,
+  ⟨reading% Bible.GateAgreements.remembrance, [reading% Bible.Gates.history, reading% Bible.JudithMarch.twoCamps, reading% Bible.JudithSiege.forty]⟩,
+  ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithSiege.forty, reading% Bible.RedSea.desert, reading% Bible.SeaCrossings.later]⟩,
   ⟨reading% Bible.Gates.springs, [reading% Bible.JudithSiege.forty]⟩,
   ⟨reading% Bible.JudithSiege.forty, []⟩,
   ⟨reading% Bible.JudithSiege.onlyIfSin, []⟩,
   ⟨reading% Bible.JudithSiege.onlyIfSin, []⟩,
   ⟨reading% Bible.JudithSiege.onlyIfSin, []⟩,
-  ⟨reading% Bible.JudithSiege.onlyIfSin, []⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.onlyIfSin]⟩,
   ⟨reading% Bible.JudithSiege.onlyIfSin, []⟩,
   ⟨reading% Bible.JudithSiege.onlyIfSin, []⟩,
   ⟨reading% Bible.JudithSiege.onlyIfSin, []⟩,
@@ -137,10 +139,10 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.loosed, []⟩,
   ⟨reading% Bible.JudithSiege.loosed, []⟩,
   ⟨reading% Bible.JudithSiege.loosed, []⟩,
-  ⟨reading% Bible.JudithSiege.loosed, []⟩,
-  ⟨reading% Bible.JudithSiege.loosed, []⟩,
-  ⟨reading% Bible.JudithSiege.loosed, []⟩,
-  ⟨reading% Bible.JudithSiege.loosed, []⟩,
+  ⟨reading% Bible.JudithMarch.twoOzias, [reading% Bible.JudithSiege.loosed]⟩,
+  ⟨reading% Bible.JudithMarch.twoOzias, [reading% Bible.JudithSiege.loosed]⟩,
+  ⟨reading% Bible.JudithMarch.twoOzias, [reading% Bible.JudithSiege.loosed]⟩,
+  ⟨reading% Bible.JudithMarch.twoOzias, [reading% Bible.JudithSiege.loosed]⟩,
   ⟨reading% Bible.JudithSiege.lowly, []⟩,
   ⟨reading% Bible.JudithSiege.lowly, []⟩,
   ⟨reading% Bible.JudithSiege.lowly, []⟩,
@@ -154,14 +156,14 @@ def chapter6 : Array Bundle := #[
 def chapter7 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.army, []⟩,
   ⟨reading% Bible.JudithSiege.army, []⟩,
-  ⟨reading% Bible.JudithSiege.army, []⟩,
+  ⟨reading% Bible.JudithMarch.plain, [reading% Bible.JudithSiege.army]⟩,
   ⟨reading% Bible.JudithSiege.army, []⟩,
   ⟨reading% Bible.JudithSiege.army, []⟩,
   ⟨reading% Bible.Gates.ration, [reading% Bible.JudithSiege.twentyDays]⟩,
   ⟨reading% Bible.Gates.ration, [reading% Bible.JudithSiege.twentyDays]⟩,
-  ⟨reading% Bible.JudithSiege.twentyDays, []⟩,
-  ⟨reading% Bible.Gates.ration, [reading% Bible.JudithSiege.twentyDays]⟩,
-  ⟨reading% Bible.JudithSiege.twentyDays, []⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.twentyDays]⟩,
+  ⟨reading% Bible.Gates.ration, [reading% Bible.JudithMarch.advisers, reading% Bible.JudithSiege.twentyDays]⟩,
+  ⟨reading% Bible.JudithMarch.advisers, [reading% Bible.JudithSiege.twentyDays]⟩,
   ⟨reading% Bible.Gates.ration, [reading% Bible.Gates.durations, reading% Bible.JudithSiege.twentyDays]⟩,
   ⟨reading% Bible.JudithSiege.better, []⟩,
   ⟨reading% Bible.JudithSiege.better, []⟩,
@@ -174,13 +176,13 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.better, []⟩,
   ⟨reading% Bible.JudithSiege.better, []⟩,
   ⟨reading% Bible.JudithSiege.better, []⟩,
-  ⟨reading% Bible.Gates.durations, [reading% Bible.Gates.later, reading% Bible.JudithSiege.fiveDays]⟩,
+  ⟨reading% Bible.Gates.durations, [reading% Bible.Gates.later, reading% Bible.JudithSiege.twentyDays, reading% Bible.JudithSiege.fiveDays]⟩,
   ⟨reading% Bible.Gates.durations, [reading% Bible.Gates.later, reading% Bible.JudithSiege.fiveDays]⟩,
   ⟨reading% Bible.Gates.durations, [reading% Bible.Gates.later, reading% Bible.JudithSiege.fiveDays]⟩
 ]
 
 def chapter8 : Array Bundle := #[
-  ⟨reading% Bible.Households.ancestry, [reading% Bible.JudithSiege.widow]⟩,
+  ⟨reading% Bible.Households.ancestry, [reading% Bible.JudithMarch.twoOzias, reading% Bible.JudithSiege.widow]⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
@@ -188,7 +190,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
-  ⟨reading% Bible.Households.ancestry, [reading% Bible.JudithSiege.noDeadline]⟩,
+  ⟨reading% Bible.Households.ancestry, [reading% Bible.JudithMarch.twoOzias, reading% Bible.JudithSiege.noDeadline]⟩,
   ⟨reading% Bible.Gates.later, [reading% Bible.Households.ancestry, reading% Bible.JudithSiege.noDeadline, reading% Bible.LawAndHistory.deadline]⟩,
   ⟨reading% Bible.JudithSiege.noDeadline, []⟩,
   ⟨reading% Bible.JudithSiege.noDeadline, []⟩,
@@ -213,7 +215,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.noInquiry, []⟩,
   ⟨reading% Bible.JudithSiege.noInquiry, []⟩,
   ⟨reading% Bible.JudithSiege.noInquiry, []⟩,
-  ⟨reading% Bible.JudithSiege.noInquiry, []⟩
+  ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.noInquiry]⟩
 ]
 
 def chapter9 : Array Bundle := #[
@@ -222,11 +224,11 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.JudithVictory.simeon, []⟩,
   ⟨reading% Bible.JudithVictory.simeon, []⟩,
   ⟨reading% Bible.JudithVictory.simeon, []⟩,
-  ⟨reading% Bible.JudithVictory.simeon, []⟩,
-  ⟨reading% Bible.JudithVictory.overwhelmed, []⟩,
-  ⟨reading% Bible.GateAgreements.remembrance, [reading% Bible.Gates.history, reading% Bible.JudithVictory.overwhelmed]⟩,
-  ⟨reading% Bible.JudithVictory.overwhelmed, []⟩,
-  ⟨reading% Bible.JudithVictory.overwhelmed, []⟩,
+  ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithVictory.simeon, reading% Bible.JudithVictory.overwhelmed]⟩,
+  ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithVictory.overwhelmed]⟩,
+  ⟨reading% Bible.GateAgreements.remembrance, [reading% Bible.Gates.history, reading% Bible.JudithMarch.twoCamps, reading% Bible.JudithVictory.overwhelmed]⟩,
+  ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithVictory.overwhelmed]⟩,
+  ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithVictory.overwhelmed]⟩,
   ⟨reading% Bible.JudithVictory.notMultitude, []⟩,
   ⟨reading% Bible.JudithVictory.notMultitude, []⟩,
   ⟨reading% Bible.JudithVictory.notMultitude, []⟩,
@@ -250,13 +252,13 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.JudithVictory.carried, []⟩,
   ⟨reading% Bible.JudithVictory.carried, []⟩,
   ⟨reading% Bible.JudithVictory.fled, []⟩,
-  ⟨reading% Bible.Conclusions.speech, [reading% Bible.JudithVictory.fled]⟩,
+  ⟨reading% Bible.Conclusions.speech, [reading% Bible.JudithMarch.people, reading% Bible.JudithVictory.fled]⟩,
   ⟨reading% Bible.Conclusions.speech, [reading% Bible.JudithVictory.fled]⟩,
   ⟨reading% Bible.JudithVictory.fled, []⟩,
   ⟨reading% Bible.JudithVictory.fled, []⟩,
   ⟨reading% Bible.JudithVictory.fled, []⟩,
   ⟨reading% Bible.JudithVictory.caught, []⟩,
-  ⟨reading% Bible.JudithVictory.caught, []⟩,
+  ⟨reading% Bible.JudithMarch.people, [reading% Bible.JudithVictory.caught]⟩,
   ⟨reading% Bible.JudithVictory.caught, []⟩,
   ⟨reading% Bible.JudithVictory.caught, []⟩
 ]
@@ -295,7 +297,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.JudithVictory.threeNights, [reading% Bible.Springs.evening, reading% Bible.Waters.leave_window]⟩,
   ⟨reading% Bible.JudithVictory.threeNights, [reading% Bible.Springs.evening, reading% Bible.Waters.leave_window]⟩,
   ⟨reading% Bible.JudithVictory.threeNights, [reading% Bible.Springs.evening]⟩,
-  ⟨reading% Bible.JudithVictory.fourthDay, []⟩,
+  ⟨reading% Bible.JudithMarch.people, [reading% Bible.JudithVictory.threeNights, reading% Bible.JudithVictory.fourthDay]⟩,
   ⟨reading% Bible.JudithVictory.fourthDay, []⟩,
   ⟨reading% Bible.JudithVictory.fourthDay, []⟩,
   ⟨reading% Bible.JudithVictory.fourthDay, []⟩,
@@ -358,14 +360,14 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.JudithVictory.oneWoman, []⟩,
   ⟨reading% Bible.JudithVictory.oneWoman, []⟩,
   ⟨reading% Bible.JudithVictory.oneWoman, []⟩,
-  ⟨reading% Bible.JudithVictory.oneWoman, []⟩,
+  ⟨reading% Bible.JudithMarch.people, [reading% Bible.JudithVictory.oneWoman]⟩,
   ⟨reading% Bible.JudithVictory.oneWoman, []⟩,
   ⟨reading% Bible.JudithVictory.oneWoman, []⟩
 ]
 
 def chapter15 : Array Bundle := #[
   ⟨reading% Bible.JudithVictory.noStand, []⟩,
-  ⟨reading% Bible.JudithVictory.noStand, []⟩,
+  ⟨reading% Bible.JudithMarch.people, [reading% Bible.JudithVictory.noStand]⟩,
   ⟨reading% Bible.JudithVictory.noStand, []⟩,
   ⟨reading% Bible.JudithVictory.noStand, []⟩,
   ⟨reading% Bible.JudithVictory.noStand, []⟩,
@@ -389,12 +391,12 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.Gates.mountains, [reading% Bible.JudithVictory.byWoman]⟩,
   ⟨reading% Bible.JudithVictory.byWoman, []⟩,
   ⟨reading% Bible.JudithVictory.byWoman, []⟩,
-  ⟨reading% Bible.JudithVictory.byWoman, []⟩,
-  ⟨reading% Bible.JudithVictory.garments, []⟩,
-  ⟨reading% Bible.JudithVictory.garments, []⟩,
-  ⟨reading% Bible.JudithVictory.garments, []⟩,
-  ⟨reading% Bible.JudithVictory.garments, []⟩,
-  ⟨reading% Bible.JudithVictory.garments, []⟩,
+  ⟨reading% Bible.JudithMarch.song, [reading% Bible.JudithVictory.byWoman]⟩,
+  ⟨reading% Bible.JudithMarch.song, [reading% Bible.JudithVictory.garments]⟩,
+  ⟨reading% Bible.JudithMarch.song, [reading% Bible.JudithVictory.garments]⟩,
+  ⟨reading% Bible.JudithMarch.song, [reading% Bible.JudithVictory.garments]⟩,
+  ⟨reading% Bible.JudithMarch.song, [reading% Bible.JudithVictory.garments]⟩,
+  ⟨reading% Bible.JudithMarch.song, [reading% Bible.JudithVictory.garments]⟩,
   ⟨reading% Bible.JudithVictory.garments, []⟩,
   ⟨reading% Bible.JudithVictory.great, []⟩,
   ⟨reading% Bible.JudithVictory.great, []⟩,
@@ -412,7 +414,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.JudithVictory.age, []⟩,
   ⟨reading% Bible.JudithVictory.age, []⟩,
   ⟨reading% Bible.JudithVictory.age, []⟩,
-  ⟨reading% Bible.JudithVictory.age, []⟩
+  ⟨reading% Bible.JudithMarch.people, [reading% Bible.JudithVictory.age]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

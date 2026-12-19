@@ -14,7 +14,7 @@ def chapter1 : Chapter := #[
   ⟨"Now in the twelfth year of his reign, Nabuchodonosor king of the Assyrians, who reigned in Ninive the great city, fought against Arphaxad and overcame him,", [.«arphaxad», .«arphaxad-judith», .«assyria», .«assyrians», .«nabuchodonosor», .«nabuchodonosor-judith», .«nineveh», .«ninive»], []⟩, -- Jdt.1.5
   ⟨"In the great plain which is called Ragua, about the Euphrates, and the Tigris, and the Jadason, in the plain of Erioch the king of the Elicians.", [.«elicians», .«erioch», .«euphrates», .«euphrates-douay», .«jadason», .«ragua», .«tigris», .«tigris-douay»], [.«Rivers & crossings», .«Euphrates», .«Tigris»]⟩, -- Jdt.1.6
   ⟨"Then was the kingdom of Nabuchodonosor exalted, and his heart was elevated: and he sent to all that dwelt in Cilicia and Damascus, and Libanus,", [.«cilicia», .«cilicia-douay», .«damascus», .«damascus-douay», .«lebanon», .«libanus», .«nabuchodonosor», .«nabuchodonosor-judith»], []⟩, -- Jdt.1.7
-  ⟨"And to the nations that are in Carmelus, and Cedar, and to the inhabitants of Galilee in the great plain of Asdrelon,", [.«asdrelon», .«carmelus», .«galilee», .«galilee-douay»], []⟩, -- Jdt.1.8
+  ⟨"And to the nations that are in Carmelus, and Cedar, and to the inhabitants of Galilee in the great plain of Asdrelon,", [.«asdrelon», .«carmelus», .«cedar-judith», .«esdrelon», .«galilee», .«galilee-douay»], []⟩, -- Jdt.1.8
   ⟨"And to all that were in Samaria, and beyond the river Jordan even to Jerusalem, and all the land of Jesse till you come to the borders of Ethiopia.", [.«cush», .«ethiopia», .«jerusalem», .«jerusalem-douay», .«jesse-douay», .«jesse-land», .«jordan», .«jordan-douay», .«samaria», .«samaria-douay»], [.«Rivers & crossings», .«Jordan River»]⟩, -- Jdt.1.9
   ⟨"To all these Nabuchodonosor king of the Assyrians, sent messengers:", [.«assyria», .«assyrians», .«nabuchodonosor», .«nabuchodonosor-judith»], []⟩, -- Jdt.1.10
   ⟨"But they all with one mind refused, and sent them back empty, and rejected them without honour.", [], []⟩, -- Jdt.1.11
@@ -30,20 +30,20 @@ def chapter2 : Chapter := #[
   ⟨"Thy eye shall not spare any kingdom, and all the strong cities thou shalt bring under my yoke.", [], []⟩, -- Jdt.2.6
   ⟨"Then Holofernes called the captains and officers of the power of the Assyrians: and he mustered men for the expedition, as the king commanded him, a hundred and twenty thousand fighting men on foot, and twelve thousand archers, horsemen.", [.«assyria», .«assyrians», .«holofernes»], []⟩, -- Jdt.2.7
   ⟨"And he made all his warlike preparations to go before with a multitude of innumerable camels, with all provisions sufficient for the armies in abundance, and herds of oxen, and flocks of sheep, without number.", [], []⟩, -- Jdt.2.8
-  ⟨"He appointed corn to be prepared out of all Syria in his passage.", [.«syria-douay»], []⟩, -- Jdt.2.9
+  ⟨"He appointed corn to be prepared out of all Syria in his passage.", [.«syria», .«syria-douay»], []⟩, -- Jdt.2.9
   ⟨"But gold and silver he took out of the king’s house in great abundance.", [], []⟩, -- Jdt.2.10
   ⟨"And he went forth he and all the army, with the chariots, and horsemen, and archers, who covered the face of the earth, like locusts.", [], []⟩, -- Jdt.2.11
   ⟨"And when he had passed through the borders of the Assyrians, he came to the great mountains of Ange, which are on the left of Cilicia: and he went up to all their castles, and took all the strong places.", [.«ange», .«assyria», .«assyrians», .«cilicia», .«cilicia-douay»], []⟩, -- Jdt.2.12
-  ⟨"And he took by assault the renowned city of Melothus, and pillaged all the children of Tharsis, and the children of Ismahel, who were over against the face of the desert, and on the south of the land of Cellon.", [.«cellon», .«ismahel», .«melothus», .«tharsis»], []⟩, -- Jdt.2.13
+  ⟨"And he took by assault the renowned city of Melothus, and pillaged all the children of Tharsis, and the children of Ismahel, who were over against the face of the desert, and on the south of the land of Cellon.", [.«cellon», .«ismahel», .«ismahel-judith», .«melothus», .«tharsis», .«tharsis-judith»], []⟩, -- Jdt.2.13
   ⟨"And he passed over the Euphrates and came into Mesopotamia: and he forced all the stately cities that were there, from the torrent of Mambre, till one comes to the sea:", [.«euphrates», .«euphrates-douay», .«mambre», .«mambre-torrent», .«mesopotamia», .«mesopotamia-douay»], [.«Seas & shores», .«Rivers & crossings», .«Euphrates»]⟩, -- Jdt.2.14
   ⟨"And he took the borders thereof from Cilicia to the coasts of Japheth, which are towards the south.", [.«cilicia», .«cilicia-douay», .«japheth-coast», .«japheth-douay»], [.«Seas & shores», .«Water in Tobit and Judith»]⟩, -- Jdt.2.15
-  ⟨"And he carried away all the children of Madian, and stripped them of all their riches, and all that resisted him he slew with the edge of the sword.", [.«madian»], []⟩, -- Jdt.2.16
+  ⟨"And he carried away all the children of Madian, and stripped them of all their riches, and all that resisted him he slew with the edge of the sword.", [.«madian», .«midian»], []⟩, -- Jdt.2.16
   ⟨"And after these things he went down into the plains of Damascus in the days of the harvest, and he set all the corn on fire, and he caused all the trees and vineyards to be cut down.", [.«damascus», .«damascus-douay»], []⟩, -- Jdt.2.17
   ⟨"And the fear of them fell upon all the inhabitants of the land.", [], []⟩ -- Jdt.2.18
 ]
 
 def chapter3 : Chapter := #[
-  ⟨"Then the kings and the princes of all the cities and provinces, of Syria, Mesopotamia, and Syria Sobal, and Libya, and Cilicia sent their ambassadors, who coming to Holofernes, said:", [.«cilicia», .«cilicia-douay», .«holofernes», .«libya-douay», .«mesopotamia», .«mesopotamia-douay», .«sobal», .«syria-douay»], []⟩, -- Jdt.3.1
+  ⟨"Then the kings and the princes of all the cities and provinces, of Syria, Mesopotamia, and Syria Sobal, and Libya, and Cilicia sent their ambassadors, who coming to Holofernes, said:", [.«aram-zobah», .«cilicia», .«cilicia-douay», .«holofernes», .«libya», .«libya-douay», .«mesopotamia», .«mesopotamia-douay», .«sobal», .«syria», .«syria-douay»], []⟩, -- Jdt.3.1
   ⟨"Let thy indignation towards us cease: for it is better for us to live and serve Nabuchodonosor the great king, and be subject to thee, than to die and to perish, or suffer the miseries of slavery.", [.«nabuchodonosor», .«nabuchodonosor-judith»], []⟩, -- Jdt.3.2
   ⟨"All our cities and our possessions, all mountains and hills, and fields, and herds of oxen, and flocks of sheep, and goats, and horses, and camels, and all our goods, and families are in thy sight:", [], []⟩, -- Jdt.3.3
   ⟨"Let all we have be subject to thy law.", [], []⟩, -- Jdt.3.4
@@ -56,12 +56,12 @@ def chapter3 : Chapter := #[
   ⟨"And though they did these things, they could not for all that mitigate the fierceness of his heart:", [], []⟩, -- Jdt.3.11
   ⟨"For he both destroyed their cities and cut down their groves.", [], []⟩, -- Jdt.3.12
   ⟨"For Nabuchodonosor the king had commanded him to destroy all the gods of the earth, that he only might be called God by those nations which could be brought under him by the power of Holofernes.", [.«god», .«holofernes», .«lord», .«nabuchodonosor», .«nabuchodonosor-judith»], []⟩, -- Jdt.3.13
-  ⟨"And when he had passed through all Syria Sobal, and all Apamea, and all Mesopotamia, he came to the Idumeans into the land of Gabaa,", [.«apamea», .«gabaa», .«idumeans», .«mesopotamia», .«mesopotamia-douay», .«sobal», .«syria-douay»], []⟩, -- Jdt.3.14
+  ⟨"And when he had passed through all Syria Sobal, and all Apamea, and all Mesopotamia, he came to the Idumeans into the land of Gabaa,", [.«apamea», .«aram-zobah», .«gabaa», .«gabaa-judith», .«idumea», .«idumeans», .«mesopotamia», .«mesopotamia-douay», .«sobal», .«syria», .«syria-douay»], []⟩, -- Jdt.3.14
   ⟨"And he took possession of their cities, and stayed there for thirty days, in which days he commanded all the troops of his army to be united.", [], []⟩ -- Jdt.3.15
 ]
 
 def chapter4 : Chapter := #[
-  ⟨"Then the children of Israel, who dwelt in the land of Juda, hearing these things, were exceedingly afraid of him.", [.«israel», .«israel-douay», .«juda»], []⟩, -- Jdt.4.1
+  ⟨"Then the children of Israel, who dwelt in the land of Juda, hearing these things, were exceedingly afraid of him.", [.«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- Jdt.4.1
   ⟨"Dread and horror seized upon their minds, lest he should do the same to Jerusalem and to the temple of the Lord, that he had done to other cities and their temples.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.4.2
   ⟨"And they sent into all Samaria round about, as far as Jericho, and seized upon all the tops of the mountains:", [.«jericho», .«jericho-douay», .«samaria-douay»], []⟩, -- Jdt.4.3
   ⟨"And they compassed their towns with walls, and gathered together corn for provision for war.", [], []⟩, -- Jdt.4.4
@@ -72,7 +72,7 @@ def chapter4 : Chapter := #[
   ⟨"And they cried to the Lord the God of Israel with one accord, that their children might not be made a prey, and their wives carried off, and their cities destroyed, and their holy things profaned, and that they might not be made a reproach to the Gentiles.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.4.9
   ⟨"Then Eliachim the high priest of the Lord went about all Israel and spoke to them,", [.«eliachim», .«eliachim-judith», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.4.10
   ⟨"Saying: Know ye that the Lord will hear your prayers, if you continue with perseverance in fastings and prayers in the sight of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Jdt.4.11
-  ⟨"Remember Moses the servant of the Lord, who overcame Amalec that trusted in his own strength, and in his power, and in his army, and in his shields, and in his chariots, and in his horsemen, not by fighting with the sword, but by holy prayers:", [.«amalec», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Jdt.4.12
+  ⟨"Remember Moses the servant of the Lord, who overcame Amalec that trusted in his own strength, and in his power, and in his army, and in his shields, and in his chariots, and in his horsemen, not by fighting with the sword, but by holy prayers:", [.«amalec», .«amalek», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Jdt.4.12
   ⟨"So shall all the enemies of Israel be, if you persevere in this work which you have begun.", [.«israel», .«israel-douay»], []⟩, -- Jdt.4.13
   ⟨"So they being moved by this exhortation of his, prayed to the Lord, and continued in the sight of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Jdt.4.14
   ⟨"So that even they who offered the holocausts to the Lord, offered the sacrifices to the Lord girded with haircloths, and with ashes upon their head.", [.«lord», .«lord-douay»], []⟩, -- Jdt.4.15
@@ -81,16 +81,16 @@ def chapter4 : Chapter := #[
 
 def chapter5 : Chapter := #[
   ⟨"And it was told Holofernes the general of the army of the Assyrians, that the children of Israel prepared themselves to resist, and had shut up the ways of the mountains.", [.«assyria», .«assyrians», .«holofernes», .«israel», .«israel-douay»], []⟩, -- Jdt.5.1
-  ⟨"And he was transported with exceeding great fury and indignation, and he called all the princes of Moab and the leaders of Ammon.", [.«ammon-douay», .«moab-douay»], []⟩, -- Jdt.5.2
+  ⟨"And he was transported with exceeding great fury and indignation, and he called all the princes of Moab and the leaders of Ammon.", [.«ammon», .«ammon-douay», .«moab», .«moab-douay»], []⟩, -- Jdt.5.2
   ⟨"And he said to them: Tell me what is this people that besetteth the mountains: or what are their cities, and of what sort, and how great: also what is their power, or what is their multitude: or who is the king over their warfare:", [], []⟩, -- Jdt.5.3
   ⟨"And why they above all that dwell in the east, have despised us, and have not come out to meet us, that they might receive us with peace?", [], []⟩, -- Jdt.5.4
-  ⟨"Then Achior captain of all the children of Ammon answering, said: If thou vouch safe, my lord, to hear, I will tell the truth in thy sight concerning this people, that dwelleth in the mountains, and there shall not a false word come out of my mouth.", [.«achior», .«achior-judith», .«ammon-douay»], []⟩, -- Jdt.5.5
-  ⟨"This people is of the offspring of the Chaldeans.", [.«chaldeans»], []⟩, -- Jdt.5.6
-  ⟨"They dwelt first in Mesopotamia, because they would not follow the gods of their fathers, who were in the land of the Chaldeans.", [.«chaldeans», .«mesopotamia», .«mesopotamia-douay»], []⟩, -- Jdt.5.7
+  ⟨"Then Achior captain of all the children of Ammon answering, said: If thou vouch safe, my lord, to hear, I will tell the truth in thy sight concerning this people, that dwelleth in the mountains, and there shall not a false word come out of my mouth.", [.«achior», .«achior-judith», .«ammon», .«ammon-douay»], []⟩, -- Jdt.5.5
+  ⟨"This people is of the offspring of the Chaldeans.", [.«chaldea», .«chaldeans»], []⟩, -- Jdt.5.6
+  ⟨"They dwelt first in Mesopotamia, because they would not follow the gods of their fathers, who were in the land of the Chaldeans.", [.«chaldea», .«chaldeans», .«mesopotamia», .«mesopotamia-douay»], []⟩, -- Jdt.5.7
   ⟨"Wherefore forsaking the ceremonies of their fathers, which consisted in the worship of many gods,", [], []⟩, -- Jdt.5.8
-  ⟨"They worshipped one God of heaven, who also commanded them to depart from thence, and to dwell in Charan. And when there was a famine over all the land, they went down into Egypt, and there for four hundred years were so multiplied, that the army of them could not be numbered.", [.«charan», .«egypt», .«egypt-douay», .«god», .«lord»], []⟩, -- Jdt.5.9
+  ⟨"They worshipped one God of heaven, who also commanded them to depart from thence, and to dwell in Charan. And when there was a famine over all the land, they went down into Egypt, and there for four hundred years were so multiplied, that the army of them could not be numbered.", [.«charan», .«egypt», .«egypt-douay», .«god», .«haran», .«lord»], []⟩, -- Jdt.5.9
   ⟨"And when the king of Egypt oppressed them, and made slaves of them to labour in clay and brick, in the building of his cities, they cried to their Lord, and he struck the whole land of Egypt with divers plagues.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.5.10
-  ⟨"And when the Egyptians had cast them out from them, and the plague had ceased from them, and they had a mind to take them again, and bring them back to their service,", [.«egyptians»], []⟩, -- Jdt.5.11
+  ⟨"And when the Egyptians had cast them out from them, and the plague had ceased from them, and they had a mind to take them again, and bring them back to their service,", [.«egypt», .«egyptians»], []⟩, -- Jdt.5.11
   ⟨"The God of heaven opened the sea to them in their flight, so that the waters were made to stand firm as a wall on either side, and they walked through the bottom of the sea and passed it dry foot.", [.«god», .«lord»], [.«Seas & shores», .«Wells & water», .«Water in Tobit and Judith»]⟩, -- Jdt.5.12
   ⟨"And when an innumerable army of the Egyptians pursued after them in that place, they were so overwhelmed with the waters, that there was not one left, to tell what had happened to posterity.", [.«egypt», .«egyptians»], [.«Wells & water», .«Water in Tobit and Judith»]⟩, -- Jdt.5.13
   ⟨"And after they came out of the Red Sea, they abode in the deserts of mount Sina, in which never man could dwell, or son of man rested.", [.«red-sea», .«sina», .«sinai»], [.«Seas & shores», .«Red Sea», .«Water in Tobit and Judith»]⟩, -- Jdt.5.14
@@ -99,7 +99,7 @@ def chapter5 : Chapter := #[
   ⟨"And there was no one that triumphed over this people, but when they departed from the worship of the Lord their God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jdt.5.17
   ⟨"But as often as beside their own God, they worshipped any other, they were given to spoil, and to the sword, and to reproach.", [.«god», .«lord»], []⟩, -- Jdt.5.18
   ⟨"And as often as they were penitent for having revolted from the worship of their God, the God of heaven gave them power to resist.", [.«god», .«lord»], []⟩, -- Jdt.5.19
-  ⟨"So they overthrew the king of the Chanaanites, and of the Jebusites, and of the Pherezites, and of the Hethites, and of the Hevites, and of the Amorrhites, and all the mighty ones in Hesebon, and they possessed their lands, and their cities:", [.«amorrhites», .«chanaanites», .«hesebon», .«heshbon», .«hethites», .«hevites», .«jebusites», .«jebusites-douay», .«pherezites»], []⟩, -- Jdt.5.20
+  ⟨"So they overthrew the king of the Chanaanites, and of the Jebusites, and of the Pherezites, and of the Hethites, and of the Hevites, and of the Amorrhites, and all the mighty ones in Hesebon, and they possessed their lands, and their cities:", [.«amorites», .«amorrhites», .«canaan», .«chanaanites», .«hesebon», .«heshbon», .«heth», .«hethites», .«hevites», .«hivites», .«jebusites», .«jebusites-douay», .«perizzites», .«pherezites»], []⟩, -- Jdt.5.20
   ⟨"And as long as they sinned not in the sight of their God, it was well with them: for their God hateth iniquity.", [.«god», .«lord»], []⟩, -- Jdt.5.21
   ⟨"And even some years ago when they had revolted from the way which God had given them to walk therein, they were destroyed in battles by many nations, and very many of them were led away captive into a strange land.", [.«god», .«lord»], []⟩, -- Jdt.5.22
   ⟨"But of late returning to the Lord their God, from the different places wherein they were scattered, they are come together and are gone up into all these mountains, and possess Jerusalem again, where their holies are.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.5.23
@@ -122,7 +122,7 @@ def chapter6 : Chapter := #[
   ⟨"And the servants of Holofernes taking him, went through the plains: but when they came near the mountains, the slingers came out against them.", [.«holofernes»], []⟩, -- Jdt.6.8
   ⟨"Then turning out of the way by the side of the mountain, they tied Achior to a tree hand and foot, and so left him bound with ropes, and returned to their master.", [.«achior», .«achior-judith»], []⟩, -- Jdt.6.9
   ⟨"And the children of Israel coming down from Bethulia, came to him, and loosing him they brought him to Bethulia, and setting him in the midst of the people, asked him what was the matter, that the Assyrians had left him bound.", [.«assyria», .«assyrians», .«bethulia», .«israel», .«israel-douay»], []⟩, -- Jdt.6.10
-  ⟨"In those days the rulers there, were Ozias the son of Micha of the tribe of Simeon, and Charmi, called also Gothoniel.", [.«charmi», .«charmi-judith», .«gothoniel», .«micha», .«ozias», .«ozias-bethulia», .«simeon-douay», .«tribe-simeon»], []⟩, -- Jdt.6.11
+  ⟨"In those days the rulers there, were Ozias the son of Micha of the tribe of Simeon, and Charmi, called also Gothoniel.", [.«charmi», .«charmi-judith», .«gothoniel», .«micha», .«micha-judith», .«ozias», .«ozias-bethulia», .«simeon-douay», .«tribe-simeon»], []⟩, -- Jdt.6.11
   ⟨"And Achior related in the midst of the ancients, and in the presence of all the people, all that he had said being asked by Holofernes: and how the people of Holofernes would have killed him for this word,", [.«achior», .«achior-judith», .«holofernes»], []⟩, -- Jdt.6.12
   ⟨"And how Holofernes himself being angry had commanded him to be delivered for this cause to the Israelites: that when he should overcome the children of Israel, then he might command Achior also himself to be put to death by diverse torments, for having said: The God of heaven is their defender.", [.«achior», .«achior-judith», .«god», .«holofernes», .«israel», .«israel-douay», .«israelites», .«lord»], []⟩, -- Jdt.6.13
   ⟨"And when Achior had declared all these things, all the people fell upon their faces, adoring the Lord, and all of them together mourning and weeping poured out their prayers with one accord to the Lord,", [.«achior», .«achior-judith», .«lord», .«lord-douay»], []⟩, -- Jdt.6.14
@@ -143,7 +143,7 @@ def chapter7 : Chapter := #[
   ⟨"And taking their arms of war, they posted themselves at the places, which by a narrow pathway lead directly between the mountains, and they guarded them all day and night.", [], []⟩, -- Jdt.7.5
   ⟨"Now Holofernes, in going round about, found that the fountain which supplied them with water, ran through an aqueduct without the city on the south side: and he commanded their aqueduct to be cut off.", [.«holofernes»], [.«Wells & water», .«Water in Tobit and Judith»]⟩, -- Jdt.7.6
   ⟨"Nevertheless there were springs not far from the walls, out of which they were seen secretly to draw water, to refresh themselves a little rather than to drink their fill.", [], [.«Wells & water», .«Water in Tobit and Judith»]⟩, -- Jdt.7.7
-  ⟨"But the children of Ammon and Moab came to Holofernes, saying: The children of Israel trust not in their spears, nor in their arrows, but the mountains are their defense, and the steep hills and precipices guard them.", [.«ammon-douay», .«holofernes», .«israel», .«israel-douay», .«moab-douay»], []⟩, -- Jdt.7.8
+  ⟨"But the children of Ammon and Moab came to Holofernes, saying: The children of Israel trust not in their spears, nor in their arrows, but the mountains are their defense, and the steep hills and precipices guard them.", [.«ammon», .«ammon-douay», .«holofernes», .«israel», .«israel-douay», .«moab», .«moab-douay»], []⟩, -- Jdt.7.8
   ⟨"Wherefore that thou mayst overcome them without joining battle, set guards at the springs that they may not draw water out of them, and thou shalt destroy them without sword, or at least being wearied out they will yield up their city, which they suppose, because it is situate in the mountains, to be impregnable.", [], [.«Wells & water», .«Water in Tobit and Judith»]⟩, -- Jdt.7.9
   ⟨"And these words pleased Holofernes, and his officers, and he placed all round about a hundred men at every spring.", [.«holofernes»], []⟩, -- Jdt.7.10
   ⟨"And when they had kept this watch for full twenty days, the cisterns, and the reserve of waters failed among all the inhabitants of Bethulia, so that there was not within the city, enough to satisfy them, no not for one day, for water was daily given out to the people by measure.", [.«bethulia»], [.«Wells & water», .«Water in Tobit and Judith»]⟩, -- Jdt.7.11
@@ -197,7 +197,7 @@ def chapter8 : Chapter := #[
   ⟨"So that which I intend to do prove ye if it be of God, and pray that God may strengthen my design.", [.«god», .«lord»], []⟩, -- Jdt.8.31
   ⟨"You shall stand at the gate this night, and I will go out with my maidservant: and pray ye, that as you have said, in five days the Lord may look down upon his people Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.8.32
   ⟨"But I desire that you search not into what I am doing, and till I bring you word let nothing else be done but to pray for me to the Lord our God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jdt.8.33
-  ⟨"And Ozias the prince of Juda said to her: Go in peace, and the Lord be with thee to take revenge of our enemies. So returning they departed.", [.«juda», .«lord», .«lord-douay», .«ozias», .«ozias-bethulia»], []⟩ -- Jdt.8.34
+  ⟨"And Ozias the prince of Juda said to her: Go in peace, and the Lord be with thee to take revenge of our enemies. So returning they departed.", [.«juda», .«judah», .«lord», .«lord-douay», .«ozias», .«ozias-bethulia»], []⟩ -- Jdt.8.34
 ]
 
 def chapter9 : Chapter := #[
@@ -206,7 +206,7 @@ def chapter9 : Chapter := #[
   ⟨"And who gavest their wives to be made a prey, and their daughters into captivity: and all their spoils to be divided to thy servants, who were zealous with thy zeal: assist, I beseech thee, O Lord God, me a widow.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jdt.9.3
   ⟨"For thou hast done the things of old, and hast devised one thing after another: and what thou hast designed hath been done.", [], []⟩, -- Jdt.9.4
   ⟨"For all thy ways are prepared, and in thy providence thou hast placed thy judgments.", [], []⟩, -- Jdt.9.5
-  ⟨"Look upon the camp of the Assyrians now, as thou wast pleased to look upon the camp of the Egyptians, when they pursued armed after thy servants, trusting in their chariots, and in their horsemen, and in a multitude of warriors.", [.«assyria», .«assyrians», .«egyptians»], []⟩, -- Jdt.9.6
+  ⟨"Look upon the camp of the Assyrians now, as thou wast pleased to look upon the camp of the Egyptians, when they pursued armed after thy servants, trusting in their chariots, and in their horsemen, and in a multitude of warriors.", [.«assyria», .«assyrians», .«egypt», .«egyptians»], []⟩, -- Jdt.9.6
   ⟨"But thou lookedst over their camp, and darkness wearied them.", [], []⟩, -- Jdt.9.7
   ⟨"The deep held their feet, and the waters overwhelmed them.", [], [.«Wells & water», .«Water in Tobit and Judith»]⟩, -- Jdt.9.8
   ⟨"So may it be with these also, O Lord, who trust in their multitude, and in their chariots, and in their pikes, and in their shields, and in their arrows, and glory in their spears,", [.«lord», .«lord-douay»], []⟩, -- Jdt.9.9
@@ -234,13 +234,13 @@ def chapter10 : Chapter := #[
   ⟨"And they that were there said, all with one voice: So be it, so be it.", [], []⟩, -- Jdt.10.9
   ⟨"But Judith praying to the Lord, passed through the gates, she and her maid.", [.«judith-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.10.10
   ⟨"And it came to pass, when she went down the hill, about break of day, that the watchmen of the Assyrians met her and stopped her, saying: Whence comest thou? or whither goest thou?", [.«assyria», .«assyrians»], []⟩, -- Jdt.10.11
-  ⟨"And she answered: I am a daughter of the Hebrews, and I am fled from them, because I knew they would be made a prey to you, because they despised you, and would not of their own accord yield themselves, that they might find mercy in your sight.", [.«hebrews-douay»], []⟩, -- Jdt.10.12
+  ⟨"And she answered: I am a daughter of the Hebrews, and I am fled from them, because I knew they would be made a prey to you, because they despised you, and would not of their own accord yield themselves, that they might find mercy in your sight.", [.«hebrews», .«hebrews-douay»], []⟩, -- Jdt.10.12
   ⟨"For this reason I thought with myself, saying: I will go to the presence of the prince Holofernes, that I may tell him their secrets, and shew him by what way he may take them, without the loss of one man of his army.", [.«holofernes»], []⟩, -- Jdt.10.13
   ⟨"And when the men had heard her words, they beheld her face, and their eyes were amazed, for they wondered exceedingly at her beauty.", [], []⟩, -- Jdt.10.14
   ⟨"And they said to her: Thou hast saved thy life by taking this resolution, to come down to our lord.", [], []⟩, -- Jdt.10.15
   ⟨"And be assured of this, that when thou shalt stand before him, he will treat thee well, and thou wilt be most acceptable to his heart. And they brought her to the tent of Holofernes, telling him of her.", [.«holofernes»], []⟩, -- Jdt.10.16
   ⟨"And when she was come into his presence, forthwith Holofernes was caught by his eyes.", [.«holofernes»], []⟩, -- Jdt.10.17
-  ⟨"And his officers said to him: Who can despise the people of the Hebrews who have such beautiful women, that we should not think it worth our while for their sakes to fight against them?", [.«hebrews-douay»], []⟩, -- Jdt.10.18
+  ⟨"And his officers said to him: Who can despise the people of the Hebrews who have such beautiful women, that we should not think it worth our while for their sakes to fight against them?", [.«hebrews», .«hebrews-douay»], []⟩, -- Jdt.10.18
   ⟨"And Judith seeing Holofernes sitting under a canopy, which was woven of purple and gold, with emeralds and precious stones:", [.«holofernes», .«judith-douay»], []⟩, -- Jdt.10.19
   ⟨"After she had looked on his face bowed down to him, prostrating herself to the ground. And the servants of Holofernes lifted her up, by the command of their master.", [.«holofernes»], []⟩ -- Jdt.10.20
 ]
@@ -279,7 +279,7 @@ def chapter12 : Chapter := #[
   ⟨"And she went out in the nights into the valley of Bethulia, and washed herself in a fountain of water.", [.«bethulia»], [.«Wells & water», .«Water in Tobit and Judith», .«Story passages»]⟩, -- Jdt.12.7
   ⟨"And as she came up, she prayed to the Lord the God of Israel, that he would direct her way to the deliverance of his people.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Water in Tobit and Judith», .«Wells & water», .«Story passages»]⟩, -- Jdt.12.8
   ⟨"And going in, she remained pure in the tent, until she took her own meat in the evening.", [], [.«Water in Tobit and Judith», .«Wells & water», .«Story passages»]⟩, -- Jdt.12.9
-  ⟨"And it came to pass on the fourth day, that Holofernes made a supper for his servants, and said to Vagao his eunuch: Go, and persuade that Hebrew woman, to consent of her own accord to dwell with me.", [.«hebrew-douay», .«holofernes», .«vagao», .«vagao-judith»], []⟩, -- Jdt.12.10
+  ⟨"And it came to pass on the fourth day, that Holofernes made a supper for his servants, and said to Vagao his eunuch: Go, and persuade that Hebrew woman, to consent of her own accord to dwell with me.", [.«hebrew-douay», .«hebrews», .«holofernes», .«vagao», .«vagao-judith»], []⟩, -- Jdt.12.10
   ⟨"For it is looked upon as shameful among the Assyrians, if a woman mock a man, by doing so as to pass free from him.", [.«assyria», .«assyrians»], []⟩, -- Jdt.12.11
   ⟨"Then Vagao went in to Judith, and said: Let not my good maid be afraid to go in to my lord, that she may be honoured before his face, that she may eat with him and drink wine and be merry.", [.«judith-douay», .«vagao», .«vagao-judith»], []⟩, -- Jdt.12.12
   ⟨"And Judith answered him: Who am I, that I should gainsay my lord?", [.«judith-douay»], []⟩, -- Jdt.12.13
@@ -342,14 +342,14 @@ def chapter14 : Chapter := #[
   ⟨"Then Vagao going into his chamber, stood before the curtain, and made a clapping with his hands: for he thought that he was sleeping with Judith.", [.«judith-douay», .«vagao», .«vagao-judith»], []⟩, -- Jdt.14.13
   ⟨"But when with hearkening, he perceived no motion of one lying, he came near to the curtain, and lifting it up, and seeing the body of Holofernes, lying upon the ground, without the head, weltering in his blood, he cried out with a loud voice, with weeping, and rent his garments.", [.«holofernes»], []⟩, -- Jdt.14.14
   ⟨"And he went into the tent of Judith, and not finding her, he ran out to the people,", [.«judith-douay»], []⟩, -- Jdt.14.15
-  ⟨"And said: One Hebrew woman hath made confusion in the house of king Nabuchodonosor: for behold Holofernes lieth upon the ground, and his head is not upon him.", [.«hebrew-douay», .«holofernes», .«nabuchodonosor», .«nabuchodonosor-judith»], []⟩, -- Jdt.14.16
+  ⟨"And said: One Hebrew woman hath made confusion in the house of king Nabuchodonosor: for behold Holofernes lieth upon the ground, and his head is not upon him.", [.«hebrew-douay», .«hebrews», .«holofernes», .«nabuchodonosor», .«nabuchodonosor-judith»], []⟩, -- Jdt.14.16
   ⟨"Now when the chiefs of the army of the Assyrians had heard this, they all rent their garments, and an intolerable fear and dread fell upon them, and their minds were troubled exceedingly.", [.«assyria», .«assyrians»], []⟩, -- Jdt.14.17
   ⟨"And there was a very great cry in the midst of their camp.", [], []⟩ -- Jdt.14.18
 ]
 
 def chapter15 : Chapter := #[
   ⟨"And when all the army heard that Holofernes was beheaded, courage and counsel fled from them, and being seized with trembling and fear they thought only to save themselves by flight:", [.«holofernes»], []⟩, -- Jdt.15.1
-  ⟨"So that no one spoke to his neighbor, but hanging down the head, leaving all things behind, they made haste to escape from the Hebrews, who, as they heard, were coming armed upon them, and fled by the ways of the fields, and the paths of the hills.", [.«hebrews-douay»], []⟩, -- Jdt.15.2
+  ⟨"So that no one spoke to his neighbor, but hanging down the head, leaving all things behind, they made haste to escape from the Hebrews, who, as they heard, were coming armed upon them, and fled by the ways of the fields, and the paths of the hills.", [.«hebrews», .«hebrews-douay»], []⟩, -- Jdt.15.2
   ⟨"So the children of Israel seeing them fleeing, followed after them. And they went down sounding with trumpets and shouting after them.", [.«israel», .«israel-douay»], []⟩, -- Jdt.15.3
   ⟨"And because the Assyrians were not united together, they went without order in their flight; but the children of Israel pursuing in one body, defeated all that they could find.", [.«assyria», .«assyrians», .«israel», .«israel-douay»], []⟩, -- Jdt.15.4
   ⟨"And Ozias sent messengers through all the cities and countries of Israel.", [.«israel», .«israel-douay», .«ozias», .«ozias-bethulia»], []⟩, -- Jdt.15.5
@@ -377,7 +377,7 @@ def chapter16 : Chapter := #[
   ⟨"For she put off her the garments of widowhood, and put on her the garments of joy, to give joy to the children of Israel.", [.«israel», .«israel-douay»], []⟩, -- Jdt.16.9
   ⟨"She anointed her face with ointment, and bound up her locks with a crown, she took a new robe to deceive him.", [], []⟩, -- Jdt.16.10
   ⟨"Her sandals ravished his eyes, her beauty made his soul her captive, with a sword she cut off his head.", [], []⟩, -- Jdt.16.11
-  ⟨"The Persians quaked at her constancy, and the Medes at her boldness.", [.«medes», .«media», .«persians»], []⟩, -- Jdt.16.12
+  ⟨"The Persians quaked at her constancy, and the Medes at her boldness.", [.«medes», .«media», .«persia», .«persians»], []⟩, -- Jdt.16.12
   ⟨"Then the camp of the Assyrians howled, when my lowly ones appeared, parched with thirst.", [.«assyria», .«assyrians»], []⟩, -- Jdt.16.13
   ⟨"The sons of the damsels have pierced them through, and they have killed them like children fleeing away: they perished in battle before the face of the Lord my God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jdt.16.14
   ⟨"Let us sing a hymn to the Lord, let us sing a new hymn to our God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jdt.16.15
@@ -396,7 +396,7 @@ def chapter16 : Chapter := #[
   ⟨"And she abode in her husband’s house a hundred and five years, and made her handmaid free, and she died, and was buried with her husband in Bethulia.", [.«bethulia»], []⟩, -- Jdt.16.28
   ⟨"And all the people mourned for seven days.", [], []⟩, -- Jdt.16.29
   ⟨"And all the time of her life there was none that troubled Israel, nor many years after her death.", [.«israel», .«israel-douay»], []⟩, -- Jdt.16.30
-  ⟨"But the day of the festivity of this victory is received by the Hebrews in the number of holy days, and is religiously observed by the Jews from that time until this day.", [.«hebrews-douay», .«jews», .«judah»], []⟩ -- Jdt.16.31
+  ⟨"But the day of the festivity of this victory is received by the Hebrews in the number of holy days, and is religiously observed by the Jews from that time until this day.", [.«hebrews», .«hebrews-douay», .«jews», .«judah»], []⟩ -- Jdt.16.31
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3, chapter4, chapter5, chapter6, chapter7, chapter8, chapter9, chapter10, chapter11, chapter12, chapter13, chapter14, chapter15, chapter16]
