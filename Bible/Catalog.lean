@@ -5949,6 +5949,7 @@ def «saredatha» : Entry := ⟨.spelling, "saredatha"⟩
 def «saredites» : Entry := ⟨.spelling, "saredites"⟩
 def «sarephta» : Entry := ⟨.spelling, "sarephta"⟩
 def «sares» : Entry := ⟨.spelling, "sares"⟩
+def «sargon» : Talmud.Person := ⟨"bible/sargon"⟩
 def «saria» : Entry := ⟨.spelling, "saria"⟩
 def «sarid» : Entry := ⟨.place, "sarid"⟩
 def «sarion» : Entry := ⟨.spelling, "sarion"⟩

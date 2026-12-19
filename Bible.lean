@@ -409,3 +409,12 @@ import Bible.PsalmsWorks
 import Bible.PsalmsPraise
 import Bible.PsalmsAlphabet
 import Bible.PsalmsAscent
+import Bible.IsaiahVision
+import Bible.IsaiahRemnant
+import Bible.IsaiahCoasts
+import Bible.IsaiahCity
+import Bible.IsaiahRoad
+import Bible.IsaiahWitnesses
+import Bible.IsaiahReturn
+import Bible.IsaiahInvitation
+import Bible.IsaiahGlory

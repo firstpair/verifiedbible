@@ -7,7 +7,7 @@ namespace Bible.Canon
 namespace BIsa
 
 def chapter1 : Chapter := #[
-  ⟨"The vision of Isaias the son of Amos I which he saw concerning Juda and Jerusalem in the days of Ozias, Joathan, Achaz, and Ezechias, kings of Juda.", [.«ahaz», .«amos-douay», .«amoz», .«ezechias», .«hezekiah», .«isaiah», .«isaias», .«jerusalem», .«jerusalem-douay», .«joathan», .«jotham», .«juda», .«judah», .«ozias», .«uzziah»], []⟩, -- Isa.1.1
+  ⟨"The vision of Isaias the son of Amos, which he saw concerning Juda and Jerusalem in the days of Ozias, Joathan, Achaz, and Ezechias, kings of Juda.", [.«ahaz», .«amos-douay», .«amoz», .«ezechias», .«hezekiah», .«isaiah», .«isaias», .«jerusalem», .«jerusalem-douay», .«joathan», .«jotham», .«juda», .«judah», .«ozias», .«uzziah»], []⟩, -- Isa.1.1
   ⟨"Hear, O ye heavens, and give ear, O earth, for the Lord hath spoken. I have brought up children, and exalted them: but they have despised me.", [.«lord», .«lord-douay»], []⟩, -- Isa.1.2
   ⟨"The ox knoweth his owner, and the ass his master’s crib: but Israel hath not known me, and my people hath not understood.", [.«israel», .«israel-douay»], []⟩, -- Isa.1.3
   ⟨"Woe to the sinful nation, a people laden with iniquity, a wicked seed, ungracious children: they have forsaken the Lord, they have blasphemed the Holy One of Israel, they are gone away backwards.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.1.4
@@ -22,16 +22,16 @@ def chapter1 : Chapter := #[
   ⟨"Offer sacrifice no more in vain: incense is an abomination to me. The new moons, and the sabbaths, and other festivals I will not abide, your assemblies are wicked.", [.«sabbath»], []⟩, -- Isa.1.13
   ⟨"My soul hateth your new moons, and your solemnities: they are become troublesome to me, I am weary of bearing them.", [], []⟩, -- Isa.1.14
   ⟨"And when you stretch forth your hands, I will turn away my eyes from you: and when you multiply prayer, I will not hear: for your hands are full of blood.", [], []⟩, -- Isa.1.15
-  ⟨"Wash yourselves, be clean, take away the evil of your devices from my eyes: cease to do perversely,", [], []⟩, -- Isa.1.16
+  ⟨"Wash yourselves, be clean, take away the evil of your devices from my eyes: cease to do perversely,", [], [.«Water in Isaiah»]⟩, -- Isa.1.16
   ⟨"Learn to do well: seek judgment, relieve the oppressed, judge for the fatherless, defend the widow.", [], []⟩, -- Isa.1.17
-  ⟨"And then come, and accuse me, saith the Lord: if your sins be as scarlet, they shall be made as white as snow: and if they be red as crimson, they shall be white as wool.", [.«lord», .«lord-douay»], []⟩, -- Isa.1.18
+  ⟨"And then come, and accuse me, saith the Lord: if your sins be as scarlet, they shall be made as white as snow: and if they be red as crimson, they shall be white as wool.", [.«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.1.18
   ⟨"If you be willing, and will hearken to me, you shall eat the good things of the land.", [], []⟩, -- Isa.1.19
   ⟨"But if you will not, and will provoke me to wrath: the sword shall devour you because the mouth of the Lord hath spoken it.", [.«lord», .«lord-douay»], []⟩, -- Isa.1.20
   ⟨"How is the faithful city, that was full of judgment, become a harlot? justice dwelt in it, but now murderers.", [], []⟩, -- Isa.1.21
   ⟨"Thy silver is turned into dross: thy wine is mingled with water.", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.1.22
-  ⟨"Thy princes are faithless, companions of thieves: they all love bribes, the run after rewards. They judge not for the fatherless: and the widow’s cometh not in to them.", [], []⟩, -- Isa.1.23
+  ⟨"Thy princes are faithless, companions of thieves: they all love bribes, they run after rewards. They judge not for the fatherless: and the widow’s cause cometh not in to them.", [], []⟩, -- Isa.1.23
   ⟨"Therefore saith the Lord the God of hosts, the mighty one of Israel: Ah! I will comfort myself over my adversaries: and I will be revenged of my enemies.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.1.24
-  ⟨"And I will turn my hand to thee, and I will clean purge away thy dress, and I will take away all thy tin.", [], []⟩, -- Isa.1.25
+  ⟨"And I will turn my hand to thee, and I will clean purge away thy dross, and I will take away all thy tin.", [], []⟩, -- Isa.1.25
   ⟨"And I will restore thy judges as they were before, and thy counsellors as of old. After this thou shalt be called the city of the just, a faithful city.", [], []⟩, -- Isa.1.26
   ⟨"Sion shall be redeemed in judgment, and they shall bring her back in justice.", [.«jerusalem», .«sion»], []⟩, -- Isa.1.27
   ⟨"And he shall destroy the wicked, and the sinners together: and they that have forsaken the Lord, shall be consumed.", [.«lord», .«lord-douay»], []⟩, -- Isa.1.28
@@ -44,7 +44,7 @@ def chapter2 : Chapter := #[
   ⟨"The word that Isaias the son of Amos saw, concerning Juda and Jerusalem.", [.«amos-douay», .«amoz», .«isaiah», .«isaias», .«jerusalem», .«jerusalem-douay», .«juda», .«judah»], []⟩, -- Isa.2.1
   ⟨"And in the last days the mountain of the house of the Lord shall be prepared on the top of mountains, and it shall be exalted above the hills, and all nations shall flow unto it.", [.«lord», .«lord-douay»], []⟩, -- Isa.2.2
   ⟨"And many people shall go, and say: Come and let us go up to the mountain of the Lord, and to the house of the God of Jacob, and he will teach us his ways, and we will walk in his paths: for the law shall come forth from Sion, and the word of the Lord from Jerusalem.", [.«god», .«israel», .«jacob-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.2.3
-  ⟨"And he shall judge the Gentiles, and rebuke many people: and they shall turn their swords into ploughshares, and their spears into sickles: nation shall not lift up sword against nation, neither shall they be exercised any more to war.", [], []⟩, -- Isa.2.4
+  ⟨"And he shall judge the Gentiles, and rebuke many people: and they shall turn their swords into ploughshares, and their spears into sickles: nation shall not lift up sword against nation, neither shall they be exercised any more to war.", [.«gentile»], []⟩, -- Isa.2.4
   ⟨"O house of Jacob, come ye, and let us walk in the light of the Lord.", [.«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Isa.2.5
   ⟨"For thou hast cast off thy people, the house of Jacob: because they are filled as in times past, and have had soothsayers as the Philistines, and have adhered to strange children.", [.«israel», .«jacob-douay», .«philistia», .«philistines»], []⟩, -- Isa.2.6
   ⟨"Their land is filled with silver and gold: and there is no end of their treasures.", [], []⟩, -- Isa.2.7
@@ -70,8 +70,8 @@ def chapter3 : Chapter := #[
   ⟨"The strong man, and the man of war, the judge, and the prophet, and the cunning man, and the ancient.", [], []⟩, -- Isa.3.2
   ⟨"The captain over fifty, and the honourable in countenance, and the counsellor, and the architect, and the skillful in eloquent speech.", [], []⟩, -- Isa.3.3
   ⟨"And I will give children to be their princes, and the effeminate shall rule over them.", [], []⟩, -- Isa.3.4
-  ⟨"And the people shall rush one upon another, and every man against his neighbour: the child shall make it tumult against the ancient, and the base against the honourable.", [], []⟩, -- Isa.3.5
-  ⟨"For a man shall take hold or his brother, one of the house of his father, saying: Thou hast a garment, be thou our ruler, and let this ruin be under thy hand.", [], []⟩, -- Isa.3.6
+  ⟨"And the people shall rush one upon another, and every man against his neighbour: the child shall make a tumult against the ancient, and the base against the honourable.", [], []⟩, -- Isa.3.5
+  ⟨"For a man shall take hold of his brother, one of the house of his father, saying: Thou hast a garment, be thou our ruler, and let this ruin be under thy hand.", [], []⟩, -- Isa.3.6
   ⟨"In that day he shall answer, saying: I am no healer, and in my house there is no bread, nor clothing: make me not ruler of the people.", [], []⟩, -- Isa.3.7
   ⟨"For Jerusalem is ruined, and Juda is fallen: because their tongue, and their devices are against the Lord, to provoke the eyes of his majesty.", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Isa.3.8
   ⟨"The shew of their countenance hath answered them: and they have proclaimed abroad their sin as Sodom, and they have not hid it: woe to their souls, for evils are rendered to them.", [.«sodom»], []⟩, -- Isa.3.9
@@ -98,25 +98,25 @@ def chapter4 : Chapter := #[
   ⟨"And in that day seven women shall take hold of one man, saying: We will eat our own bread, and wear our own apparel: only let us be called by thy name, take away our reproach.", [], []⟩, -- Isa.4.1
   ⟨"In that day the bud of the Lord shall be in magnificence and glory, and the fruit of the earth shall be high, and a great joy to them that shall have escaped of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.4.2
   ⟨"And it shall come to pass, that every one that shall be left in Sion, and that shall remain in Jerusalem, shall be called holy, every one that is written in life in Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Isa.4.3
-  ⟨"If the Lord shall wash away the filth of the daughters of Sion, and shall wash away the blood of Jerusalem out of the midst thereof, by the spirit of judgment, and by the spirit of burning.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.4.4
+  ⟨"If the Lord shall wash away the filth of the daughters of Sion, and shall wash away the blood of Jerusalem out of the midst thereof, by the spirit of judgment, and by the spirit of burning.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], [.«Water in Isaiah»]⟩, -- Isa.4.4
   ⟨"And the Lord will create upon every place of mount Sion, and where he is called upon, a cloud by day, and a smoke and the brightness of a flaming fire in the night: for over all the glory shall be a protection.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.4.5
   ⟨"And there shall be a tabernacle for a shade in the daytime from the heat, and for a security and covert from the whirlwind, and from rain.", [], [.«Floods & storms», .«Water in Isaiah»]⟩ -- Isa.4.6
 ]
 
 def chapter5 : Chapter := #[
   ⟨"I will sing to my beloved the canticle of my cousin concerning his vineyard. My beloved had a vineyard on a hill in a fruitful place.", [], []⟩, -- Isa.5.1
-  ⟨"And he fenced it in, and picked the stones out of it, and planted it with the choicest vines, and built a tower in the midst thereof, and set up a winepress therein: and he looked that it should bring forth grapes, and it broutht forth wild grapes.", [], []⟩, -- Isa.5.2
+  ⟨"And he fenced it in, and picked the stones out of it, and planted it with the choicest vines, and built a tower in the midst thereof, and set up a winepress therein: and he looked that it should bring forth grapes, and it brought forth wild grapes.", [], []⟩, -- Isa.5.2
   ⟨"And now, O ye inhabitants of Jerusalem, and ye men of Juda, judge between me and my vineyard.", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah»], []⟩, -- Isa.5.3
-  ⟨"What is there that I ought to do more to my vineyard, that I have not done to it?", [], []⟩, -- Isa.5.4
-  ⟨"And now I will shew you wnat I will do to my vineyard. I will take away the hedge thereof, and it shall be wasted: I will break down the wall thereof, and it shall be trodden down.", [], []⟩, -- Isa.5.5
-  ⟨"And I will make it desolate: it shall not be pruned, and it shall not be digged: but briers and thorns shall come up: and I will command the clouds to rain no rain upon it.", [], []⟩, -- Isa.5.6
+  ⟨"What is there that I ought to do more to my vineyard, that I have not done to it? was it that I looked that it should bring forth grapes, and it hath brought forth wild grapes?", [], []⟩, -- Isa.5.4
+  ⟨"And now I will shew you what I will do to my vineyard. I will take away the hedge thereof, and it shall be wasted: I will break down the wall thereof, and it shall be trodden down.", [], []⟩, -- Isa.5.5
+  ⟨"And I will make it desolate: it shall not be pruned, and it shall not be digged: but briers and thorns shall come up: and I will command the clouds to rain no rain upon it.", [], [.«Water in Isaiah»]⟩, -- Isa.5.6
   ⟨"For the vineyard of the Lord of hosts is the house of Israel: and the man of Juda, his pleasant plant: and I looked that he should do judgment, and behold iniquity: and do justice, and behold a cry.", [.«israel», .«israel-douay», .«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Isa.5.7
   ⟨"Woe to you that join house to house and lay field to field, even to the end of the place: shall you alone dwell in the midst of the earth?", [], []⟩, -- Isa.5.8
   ⟨"These things are in my ears, saith the Lord of hosts: unless many great and fair houses shall become desolate, without an inhabitant.", [.«lord», .«lord-douay»], []⟩, -- Isa.5.9
   ⟨"For ten acres of vineyard shall yield one little measure, and thirty bushels of seed shall yield three bushels.", [], []⟩, -- Isa.5.10
   ⟨"Woe to you that rise up early in the morning to follow drunkenness, and to drink till the evening, to be inflamed with wine.", [], []⟩, -- Isa.5.11
   ⟨"The harp, and the lyre, and the timbrel, and the pipe, and wine are in your feasts: and the work of the Lord you regard not, nor do you consider the works of his hands.", [.«lord», .«lord-douay»], []⟩, -- Isa.5.12
-  ⟨"Therefore is my people led away captive, because they had not knowledge, and their nobles have perished with famine, and their multitude were dried up with thirst.", [], []⟩, -- Isa.5.13
+  ⟨"Therefore is my people led away captive, because they had not knowledge, and their nobles have perished with famine, and their multitude were dried up with thirst.", [], [.«Water in Isaiah»]⟩, -- Isa.5.13
   ⟨"Therefore hath hell enlarged her soul, and opened her mouth without any bounds, and their strong ones, and their people, and their high and glorious ones shall go down into it.", [.«sheol»], []⟩, -- Isa.5.14
   ⟨"And man shall be brought down, and man shall be humbled, and the eyes of the lofty shall be brought low.", [], []⟩, -- Isa.5.15
   ⟨"And the Lord of hosts shall be exalted in judgment, and the holy God shall be sanctified in justice.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.5.16
@@ -124,10 +124,10 @@ def chapter5 : Chapter := #[
   ⟨"Woe to you that draw iniquity with cords of vanity, and sin as the rope of a cart.", [], []⟩, -- Isa.5.18
   ⟨"That say: Let him make haste, and let his work come quickly, that we may see it: and let the counsel of the Holy One of Israel come, that we may know it.", [.«israel», .«israel-douay»], []⟩, -- Isa.5.19
   ⟨"Woe to you that call evil good, and good evil: that put darkness for light, and light for darkness: that put bitter for sweet, and sweet for bitter.", [], []⟩, -- Isa.5.20
-  ⟨"Woe to you that rue wise in your own eyes, and prudent in your own conceits.", [], []⟩, -- Isa.5.21
+  ⟨"Woe to you that are wise in your own eyes, and prudent in your own conceits.", [], []⟩, -- Isa.5.21
   ⟨"Woe to you that are mighty to drink wine, and stout men at drunkenness.", [], []⟩, -- Isa.5.22
   ⟨"That justify the wicked for gifts, and take away the justice of the just from him.", [], []⟩, -- Isa.5.23
-  ⟨"Therefore as the tongue of the fire devoureth the stubble, and the heat of the dame consumeth it: so shall their root be as ashes, and their bud shall go up as dust: for they have cast away the law of the Lord of hosts, and have blasphemed the word of the Holy One of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.5.24
+  ⟨"Therefore as the tongue of the fire devoureth the stubble, and the heat of the flame consumeth it: so shall their root be as ashes, and their bud shall go up as dust: for they have cast away the law of the Lord of hosts, and have blasphemed the word of the Holy One of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.5.24
   ⟨"Therefore is the wrath of the Lord kindled against his people, and he hath stretched out his hand upon them, and struck them: and the mountains were troubled, and their carcasses became as dung in the midst of the streets. For all this his anger is not turned away, but his hand is stretched out still.", [.«lord», .«lord-douay»], []⟩, -- Isa.5.25
   ⟨"And he will lift up a sign to the nations afar off, and will whistle to them from the ends of the earth: and behold they shall come with speed swiftly.", [], []⟩, -- Isa.5.26
   ⟨"There is none that shall faint, nor labour among them: they shall not slumber nor sleep, neither shall the girdle of their loins be loosed, nor the latchet of their shoes be broken.", [], []⟩, -- Isa.5.27
@@ -138,7 +138,7 @@ def chapter5 : Chapter := #[
 
 def chapter6 : Chapter := #[
   ⟨"In the year that king Ozias died, I saw the Lord sitting upon a throne high and elevated: and his train filled the temple.", [.«lord», .«lord-douay», .«ozias», .«uzziah»], []⟩, -- Isa.6.1
-  ⟨"Upon it stood the seraphims: the one had six wings, and the other had six wings: with two they covered his face, and with two they covered his feet, and with two they hew.", [.«seraph»], []⟩, -- Isa.6.2
+  ⟨"Upon it stood the seraphims: the one had six wings, and the other had six wings: with two they covered his face, and with two they covered his feet, and with two they flew.", [.«seraph»], []⟩, -- Isa.6.2
   ⟨"And they cried one to another, and said: Holy, holy, holy, the Lord God of hosts, all the earth is full of his glory.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.6.3
   ⟨"And the lintels of the doors were moved at the voice of him that cried, and the house was filled with smoke.", [], []⟩, -- Isa.6.4
   ⟨"And I said: Woe is me, because I have held my peace; because I am a man of unclean lips, and I dwell in the midst of a people that hath unclean lips, and I have seen with my eyes the King the Lord of hosts.", [.«lord», .«lord-douay»], []⟩, -- Isa.6.5
@@ -161,7 +161,7 @@ def chapter7 : Chapter := #[
   ⟨"Let us go up to Juda, and rouse it up, and draw it away to us, and make the son of Tabeel king in the midst thereof.", [.«juda», .«judah», .«tabeal»], []⟩, -- Isa.7.6
   ⟨"Thus saith the Lord God: It shall not stand, and this shall not be.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.7.7
   ⟨"But the head of Syria is Damascus, and the head of Damascus is Rasin: and within threescore and five years, Ephraim shall cease to be a people:", [.«damascus», .«damascus-douay», .«ephraim», .«ephraim-douay», .«rasin», .«rezin», .«syria», .«syria-douay»], []⟩, -- Isa.7.8
-  ⟨"And the head of Ephraim is Samaria and the head of Samaria the son of Romelia. If you will not believe, you shall not continue.", [.«ephraim», .«ephraim-douay», .«remaliah», .«romelia», .«samaria», .«samaria-douay»], []⟩, -- Isa.7.9
+  ⟨"And the head of Ephraim is Samaria, and the head of Samaria is the son of Romelia. If you will not believe, you shall not continue.", [.«ephraim», .«ephraim-douay», .«remaliah», .«romelia», .«samaria», .«samaria-douay»], []⟩, -- Isa.7.9
   ⟨"And the Lord spoke again to Achaz, saying:", [.«ahaz», .«lord», .«lord-douay»], []⟩, -- Isa.7.10
   ⟨"Ask thee a sign of the Lord thy God either unto the depth of hell, or unto the height above.", [.«god», .«lord», .«lord-douay», .«sheol»], []⟩, -- Isa.7.11
   ⟨"And Achaz said: I will not ask, and I will not tempt the Lord.", [.«ahaz», .«lord», .«lord-douay»], []⟩, -- Isa.7.12
@@ -181,7 +181,7 @@ def chapter7 : Chapter := #[
 ]
 
 def chapter8 : Chapter := #[
-  ⟨"And the Lord said to me: Take thee a great book, and write in it with a man’s pen. Take sway the spoils with speed, quickly take the prey.", [.«lord», .«lord-douay», .«maher-shalal-hash-baz»], []⟩, -- Isa.8.1
+  ⟨"And the Lord said to me: Take thee a great book, and write in it with a man’s pen. Take away the spoils with speed, quickly take the prey.", [.«lord», .«lord-douay», .«maher-shalal-hash-baz»], []⟩, -- Isa.8.1
   ⟨"And I took unto me faithful witnesses, Urias the priest, and Zacharias the son of Barachias.", [.«jeberechiah», .«uriah-h0223g», .«zacharias», .«zechariah-h2148z»], []⟩, -- Isa.8.2
   ⟨"And I went to the prophetess, and she conceived, and bore a son. And the Lord said to me: Call his name, Hasten to take away the spoils: Make haste to take away the prey.", [.«lord», .«lord-douay», .«maher-shalal-hash-baz»], []⟩, -- Isa.8.3
   ⟨"For before the child know to call his father and his mother, the strength of Damascus, and the spoils of Samaria shall be taken away before the king of the Assyrians.", [.«assyria», .«assyrians», .«damascus», .«damascus-douay», .«samaria», .«samaria-douay»], []⟩, -- Isa.8.4
@@ -194,7 +194,7 @@ def chapter8 : Chapter := #[
   ⟨"For thus saith the Lord to me: As he hath taught me, with a strong arm, that I should not walk in the way of this people, saying:", [.«lord», .«lord-douay»], []⟩, -- Isa.8.11
   ⟨"Say ye not: A conspiracy: for all that this people speaketh, is a conspiracy: neither fear ye their fear, nor be afraid.", [], []⟩, -- Isa.8.12
   ⟨"Sanctify the Lord of hosts himself: and let him be your fear, and let him be your dread.", [.«lord», .«lord-douay»], []⟩, -- Isa.8.13
-  ⟨"And he shall be a sanctification to you. But for a stone or stumbling, and for a rock of offence to the two houses of Israel, for a snare and a ruin to the inhabitants of Jerusalem.", [.«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Isa.8.14
+  ⟨"And he shall be a sanctification to you. But for a stone of stumbling, and for a rock of offence to the two houses of Israel, for a snare and a ruin to the inhabitants of Jerusalem.", [.«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Isa.8.14
   ⟨"And very many of them shall stumble and fall, and shall be broken in pieces, and shall be snared, and taken.", [], []⟩, -- Isa.8.15
   ⟨"Bind up the testimony, seal the law among my disciples.", [], []⟩, -- Isa.8.16
   ⟨"And I will wait for the Lord, who hath hid his face from the house of Jacob, and I will look for him.", [.«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Isa.8.17
@@ -206,10 +206,10 @@ def chapter8 : Chapter := #[
 ]
 
 def chapter9 : Chapter := #[
-  ⟨"At the first time the land of Zabulon, and the land of Nephtali was lightly touched: and at the last the way of the sea beyond the Jordan of the Galilee of the Gentiles was heavily loaded.", [.«galilee», .«galilee-douay», .«jordan», .«jordan-douay», .«naphtali», .«nephtali», .«zebulun»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Water in Isaiah»]⟩, -- Isa.9.1
+  ⟨"At the first time the land of Zabulon, and the land of Nephtali was lightly touched: and at the last the way of the sea beyond the Jordan of the Galilee of the Gentiles was heavily loaded.", [.«galilee», .«galilee-douay», .«gentile», .«jordan», .«jordan-douay», .«naphtali», .«nephtali», .«zebulun»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Water in Isaiah»]⟩, -- Isa.9.1
   ⟨"The people that walked in darkness, have seen a great light: to them that dwelt in the region of the shadow of death, light is risen.", [], []⟩, -- Isa.9.2
   ⟨"Thou hast multiplied the nation, and hast not increased the joy. They shall rejoice before thee, as they that rejoice in the harvest, as conquerors rejoice after taking a prey, when they divide the spoils.", [], []⟩, -- Isa.9.3
-  ⟨"For the yoke of their burden, and the rod of their shoulder, and the sceptre of their oppressor thou best overcome, as in the day of Median.", [.«midian»], []⟩, -- Isa.9.4
+  ⟨"For the yoke of their burden, and the rod of their shoulder, and the sceptre of their oppressor thou hast overcome, as in the day of Madian.", [.«madian», .«midian»], []⟩, -- Isa.9.4
   ⟨"For every violent taking of spoils, with tumult, and garment mingled with blood, shall be burnt, and be fuel for the fire.", [], []⟩, -- Isa.9.5
   ⟨"For a CHILD IS BORN to us, and a son is given to us, and the government is upon his shoulder: and his name shall be called, Wonderful, Counsellor, God the Mighty, the Father of the world to come, the Prince of Peace.", [.«god», .«lord»], []⟩, -- Isa.9.6
   ⟨"His empire shall be multiplied, and there shall be no end of peace: he shall sit upon the throne of David, and upon his kingdom; to establish it and strengthen it with judgment and with justice, from henceforth and for ever: the zeal of the Lord of hosts will perform this.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Isa.9.7
@@ -217,15 +217,15 @@ def chapter9 : Chapter := #[
   ⟨"And all the people of Ephraim shall know, and the inhabitants of Samaria that say in the pride and haughtiness of their heart:", [.«ephraim», .«ephraim-douay», .«samaria», .«samaria-douay»], []⟩, -- Isa.9.9
   ⟨"The bricks are fallen down, but we will build with square stones: they have cut down the sycamores, but we will change them for cedars.", [], []⟩, -- Isa.9.10
   ⟨"And the Lord shall set up the enemies of Rasin over him, and shall bring on his enemies in a crowd:", [.«lord», .«lord-douay», .«rasin», .«rezin»], []⟩, -- Isa.9.11
-  ⟨"The Syrians from the east, and the Philistines from the west: and they shall devour Israel with open mouth, For all this his indignation is not turned away, but his hand is stretched out still.", [.«israel», .«israel-douay», .«philistia», .«philistines», .«syria», .«syrians»], []⟩, -- Isa.9.12
+  ⟨"The Syrians from the east, and the Philistines from the west: and they shall devour Israel with open mouth. For all this his indignation is not turned away, but his hand is stretched out still.", [.«israel», .«israel-douay», .«philistia», .«philistines», .«syria», .«syrians»], []⟩, -- Isa.9.12
   ⟨"And the people are not returned to him who hath struck them, and have not sought after the Lord of hosts.", [.«lord», .«lord-douay»], []⟩, -- Isa.9.13
   ⟨"And the Lord shall destroy out of Israel the head and the tail, him that bendeth down, and him that holdeth back, in one day.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.9.14
   ⟨"The aged and honourable, he is the head: and the prophet that teacheth lies, he is the tail.", [], []⟩, -- Isa.9.15
   ⟨"And they that call this people blessed, shall cause them to err: and they that are called blessed, shall be thrown down headlong.", [], []⟩, -- Isa.9.16
-  ⟨"Therefore the Lord shell have no joy in their young men: neither shall he have mercy on their fatherless, and widows: for every one is a hypocrite and wicked, and every mouth hath spoken folly. For all this his indignation is not turned away, but his bend is stretched out still.", [.«lord», .«lord-douay»], []⟩, -- Isa.9.17
+  ⟨"Therefore the Lord shall have no joy in their young men: neither shall he have mercy on their fatherless, and widows: for every one is a hypocrite and wicked, and every mouth hath spoken folly. For all this his indignation is not turned away, but his hand is stretched out still.", [.«lord», .«lord-douay»], []⟩, -- Isa.9.17
   ⟨"For wickedness is kindled as a fire, it shall devour the brier and the thorn: and shall kindle in the thicket of the forest, and it shall be wrapped up in smoke ascending on high.", [], []⟩, -- Isa.9.18
   ⟨"By the wrath of the Lord of hosts the land is troubled, and the people shall be as fuel for the fire: no man shall spare his brother.", [.«lord», .«lord-douay»], []⟩, -- Isa.9.19
-  ⟨"And he shall turn to the right hand, and shall be hungry: and shall eat on the left hand, and shall not be filled: every one shell eat the flesh of his own arm: Manasses Ephraim, and Ephraim Manasses, and they together shall be against Juda.", [.«ephraim-douay», .«juda», .«manasses»], []⟩, -- Isa.9.20
+  ⟨"And he shall turn to the right hand, and shall be hungry: and shall eat on the left hand, and shall not be filled: every one shall eat the flesh of his own arm: Manasses Ephraim, and Ephraim Manasses, and they together shall be against Juda.", [.«ephraim», .«ephraim-douay», .«juda», .«judah», .«manasseh», .«manasses»], []⟩, -- Isa.9.20
   ⟨"After all these things his indignation is not turned away, but his hand is stretched out still.", [.«ephraim», .«judah», .«manasseh»], []⟩ -- Isa.9.21
 ]
 
@@ -270,7 +270,7 @@ def chapter11 : Chapter := #[
   ⟨"And there shall come forth a rod out of the root of Jesse, and a flower shall rise up out of his root.", [.«jesse», .«jesse-douay»], []⟩, -- Isa.11.1
   ⟨"And the spirit of the Lord shall rest upon him: the spirit of wisdom, and of understanding, the spirit of counsel, and of fortitude, the spirit of knowledge, and of godliness.", [.«lord», .«lord-douay»], []⟩, -- Isa.11.2
   ⟨"And he shall be filled with the spirit of the fear of the Lord. He shall not judge according to the sight of the eyes, nor reprove according to the hearing of the ears.", [.«lord», .«lord-douay»], []⟩, -- Isa.11.3
-  ⟨"But he shall judge the poor with justice, and shall reprove with equity for the meek of the earth: land he shall strike the earth with the rod of his mouth, and with the breath of his lips he shall slay the wicked.", [], []⟩, -- Isa.11.4
+  ⟨"But he shall judge the poor with justice, and shall reprove with equity for the meek of the earth: and he shall strike the earth with the rod of his mouth, and with the breath of his lips he shall slay the wicked.", [], []⟩, -- Isa.11.4
   ⟨"And justice shall be the girdle of his loins: and faith the girdle of his reins.", [], []⟩, -- Isa.11.5
   ⟨"The wolf shall dwell with the lamb: and the leopard shall lie down with the kid: the calf and the lion, and the sheep shall abide together, and a little child shall lead them.", [], []⟩, -- Isa.11.6
   ⟨"The calf and the bear shall feed: their young ones shall rest together: and the lion shall eat straw like the ox.", [], []⟩, -- Isa.11.7
@@ -287,7 +287,7 @@ def chapter11 : Chapter := #[
 
 def chapter12 : Chapter := #[
   ⟨"And thou shalt say in that day: I will give thanks to thee, O Lord, for thou wast angry with me: thy wrath is turned away, and thou hast comforted me.", [.«lord», .«lord-douay»], []⟩, -- Isa.12.1
-  ⟨"Behold, God is my saviour, I will deal confidently, and will not fear: O because the Lord is my strength, and my praise, and he is become my salvation.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.12.2
+  ⟨"Behold, God is my saviour, I will deal confidently, and will not fear: because the Lord is my strength, and my praise, and he is become my salvation.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.12.2
   ⟨"You shall draw waters with joy out of the saviour’s fountains:", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.12.3
   ⟨"And you shall say in that day: Praise ye the Lord, and call upon his name: make his works known among the people: remember that his name is high.", [.«lord», .«lord-douay»], []⟩, -- Isa.12.4
   ⟨"Sing ye to the Lord, for he hath done great things: shew this forth in all the earth.", [.«lord», .«lord-douay»], []⟩, -- Isa.12.5
@@ -299,7 +299,7 @@ def chapter13 : Chapter := #[
   ⟨"Upon the dark mountain lift ye up a banner, exalt the voice, lift up the hand, and let the rulers go into the gates.", [], []⟩, -- Isa.13.2
   ⟨"I have commanded my sanctified ones, and have called my strong ones in my wrath, them that rejoice in my glory.", [], []⟩, -- Isa.13.3
   ⟨"The noise of a multitude in the mountains, as it were of many people, the noise of the sound of kings, of nations gathered together: the Lord of hosts hath given charge to the troops of war.", [.«lord», .«lord-douay»], []⟩, -- Isa.13.4
-  ⟨"To them that come from a country afar off, from the end of heaven: tile Lord and the instruments of his wrath, to destroy the whole land.", [.«lord», .«lord-douay»], []⟩, -- Isa.13.5
+  ⟨"To them that come from a country afar off, from the end of heaven: the Lord and the instruments of his wrath, to destroy the whole land.", [.«lord», .«lord-douay»], []⟩, -- Isa.13.5
   ⟨"Howl ye, for the day of the Lord is near: it shall come as a destruction from the Lord.", [.«lord», .«lord-douay»], []⟩, -- Isa.13.6
   ⟨"Therefore shall all hands be faint, and every heart of man shall melt,", [], []⟩, -- Isa.13.7
   ⟨"And shall be broken. Gripings and pains shall take hold of them, they shall be in pain as a woman in labour. Every one shall be amazed at his neighbour, their countenances shall be as faces burnt.", [], []⟩, -- Isa.13.8
@@ -307,7 +307,7 @@ def chapter13 : Chapter := #[
   ⟨"For the stars of heaven, and their brightness shall not display their light: the sun shall be darkened in his rising, and the moon shall not shine with her light.", [], []⟩, -- Isa.13.10
   ⟨"And I will visit the evils of the world, and against the wicked for their iniquity: and I will make the pride of infidels to cease, and will bring down the arrogancy of the mighty.", [], []⟩, -- Isa.13.11
   ⟨"A man shall be more precious than gold, yea a man than the finest of gold.", [.«ophir»], []⟩, -- Isa.13.12
-  ⟨"For this I will trouble the heaven: and the earth shall be moved out of her place, for the indignation of the Lord of hosts, and for the day of his tierce wrath.", [.«lord», .«lord-douay»], []⟩, -- Isa.13.13
+  ⟨"For this I will trouble the heaven: and the earth shall be moved out of her place, for the indignation of the Lord of hosts, and for the day of his fierce wrath.", [.«lord», .«lord-douay»], []⟩, -- Isa.13.13
   ⟨"And they shall be as a doe fleeing away, and as a sheep: and there shall be none to gather them together: every man shall turn to his own people, and every one shall flee to his own land.", [], []⟩, -- Isa.13.14
   ⟨"Every one that shall be found, shall be slain: and every one that shall come to their aid, shall fall by the sword.", [], []⟩, -- Isa.13.15
   ⟨"Their infants shall be dashed in pieces before their eyes: their houses shall be pillaged, and their wives shall be ravished.", [], []⟩, -- Isa.13.16
@@ -356,7 +356,7 @@ def chapter14 : Chapter := #[
 
 def chapter15 : Chapter := #[
   ⟨"The burden of Moab. Because in the night Ar of Moab is laid waste, it is silent: because the wall of Moab is destroyed in the night, it is silent.", [.«ar», .«kir», .«moab», .«moab-douay»], []⟩, -- Isa.15.1
-  ⟨"The house is gone up, and Dibon to the high places to mourn over Nabo, and over Medaba, Moab hath howled: ton all their heads shall be baldness, and every beard shall be shaven.", [.«bajith», .«dibon», .«medaba», .«medeba», .«moab», .«moab-douay», .«nabo», .«nebo»], []⟩, -- Isa.15.2
+  ⟨"The house is gone up, and Dibon to the high places to mourn over Nabo, and over Medaba, Moab hath howled: on all their heads shall be baldness, and every beard shall be shaven.", [.«bajith», .«dibon», .«medaba», .«medeba», .«moab», .«moab-douay», .«nabo», .«nebo»], []⟩, -- Isa.15.2
   ⟨"In their streets they are girded with sackcloth: on the tops of their houses, and in their streets all shall howl and come down weeping.", [], []⟩, -- Isa.15.3
   ⟨"Hesebon shall cry, and Eleale, their voice is heard even to Jasa. For this shall the well appointed men of Moab howl, his soul shall howl to itself.", [.«eleale», .«elealeh», .«hesebon», .«heshbon», .«jahaz», .«jasa», .«moab», .«moab-douay»], []⟩, -- Isa.15.4
   ⟨"My heart shall cry to Moab, the bars thereof shall flee unto Segor a heifer of three years old: for by the ascent of Luith they shall go up weeping: and in the way of Oronaim they shall lift up a cry of destruction.", [.«eglath-shelishiyah», .«horonaim», .«luhith», .«luith», .«moab», .«moab-douay», .«oronaim», .«segor», .«zoar»], []⟩, -- Isa.15.5
@@ -404,7 +404,7 @@ def chapter18 : Chapter := #[
   ⟨"Woe to the land, the winged cymbal, which is beyond the rivers of Ethiopia,", [.«cush», .«ethiopia»], [.«Rivers & crossings», .«Water in Isaiah»]⟩, -- Isa.18.1
   ⟨"That sendeth ambassadors by the sea, and in vessels of bulrushes upon the waters. Go, ye swift angels, to a nation rent and torn in pieces: to a terrible people, after which there is no other: to a nation expecting and trodden under foot, whose land the rivers have spoiled.", [], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Water in Isaiah», .«Ships & boats»]⟩, -- Isa.18.2
   ⟨"All ye inhabitants of the world, who dwell on the earth, when the sign shall be lifted up on the mountains, you shall see, and you shall hear the sound of the trumpet.", [], []⟩, -- Isa.18.3
-  ⟨"For thus saith the Lord to me: I will take my rest, and consider in my place, as the noon light is clear, and as a cloud of dew in the day of harvest.", [.«lord», .«lord-douay»], []⟩, -- Isa.18.4
+  ⟨"For thus saith the Lord to me: I will take my rest, and consider in my place, as the noon light is clear, and as a cloud of dew in the day of harvest.", [.«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.18.4
   ⟨"For before the harvest it was all flourishing, and it shall bud without perfect ripeness, and the sprigs thereof shall be cut off with pruning hooks: and what is left shall be cut away and shaken out.", [], []⟩, -- Isa.18.5
   ⟨"And they shall be left together to the birds of the mountains, and the beasts of the earth: and the fowls shall be upon them all the summer, and all the beasts of the earth shall winter upon them.", [], []⟩, -- Isa.18.6
   ⟨"At that time shall a present be brought to the Lord of hosts, from a people rent and torn in pieces: from a terrible people, after which there hath been no other: from a nation expecting, expecting and trodden under foot, whose land the rivers have spoiled, to the place of the name of the Lord of hosts, to mount Sion.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], [.«Rivers & crossings», .«Water in Isaiah»]⟩ -- Isa.18.7
@@ -439,10 +439,10 @@ def chapter19 : Chapter := #[
 ]
 
 def chapter20 : Chapter := #[
-  ⟨"In the year that Tharthan entered into Azotus, when Sargon the king of the Assyrians had sent him, and he had fought against Azotus, and had taken it:", [.«ashdod», .«assyria», .«assyrians», .«azotus», .«sennacherib», .«tartan», .«tharthan»], []⟩, -- Isa.20.1
+  ⟨"In the year that Tharthan entered into Azotus, when Sargon the king of the Assyrians had sent him, and he had fought against Azotus, and had taken it:", [.«ashdod», .«assyria», .«assyrians», .«azotus», .«sargon», .«tartan», .«tharthan»], []⟩, -- Isa.20.1
   ⟨"At that same time the Lord spoke by the hand of Isaias the son of Amos, saying: Go, and loose the sackcloth from off thy loins, and take off thy shoes from thy feet. And he did so, and went naked, and barefoot.", [.«amos-douay», .«amoz», .«isaiah», .«isaias», .«lord», .«lord-douay»], []⟩, -- Isa.20.2
   ⟨"And the Lord said: As my servant Isaias hath walked, naked and barefoot, it shall be a sign and a wonder of three years upon Egypt, and upon Ethiopia,", [.«cush», .«egypt», .«egypt-douay», .«ethiopia», .«isaiah», .«isaias», .«lord», .«lord-douay»], []⟩, -- Isa.20.3
-  ⟨"So shall the king of the Assyrians lead away the prisoners of Egypt, and the captivity of Ethiopia, young and old. naked and barefoot, with their buttocks uncovered to the shame of Egypt.", [.«assyria», .«assyrians», .«cush», .«egypt», .«egypt-douay», .«ethiopia»], []⟩, -- Isa.20.4
+  ⟨"So shall the king of the Assyrians lead away the prisoners of Egypt, and the captivity of Ethiopia, young and old, naked and barefoot, with their buttocks uncovered to the shame of Egypt.", [.«assyria», .«assyrians», .«cush», .«egypt», .«egypt-douay», .«ethiopia»], []⟩, -- Isa.20.4
   ⟨"And they shall be afraid, and ashamed of Ethiopia their hope, and of Egypt their glory.", [.«cush», .«egypt», .«egypt-douay», .«ethiopia»], []⟩, -- Isa.20.5
   ⟨"And the inhabitants of this isle shall say in that day: Lo this was our hope, to whom we fled for help, to deliver us from the face of the king of the Assyrians: and how shall we be able to escape?", [.«assyria», .«assyrians»], [.«Seas & shores», .«Water in Isaiah»]⟩ -- Isa.20.6
 ]
@@ -451,14 +451,14 @@ def chapter21 : Chapter := #[
   ⟨"The burden of the desert of the sea. As whirlwinds come from the south, it cometh from the desert from a terrible land.", [.«negeb»], [.«Seas & shores», .«Floods & storms», .«Water in Isaiah»]⟩, -- Isa.21.1
   ⟨"A grievous vision is told me: he that is unfaithful dealeth unfaithfully: and he that is a spoiler, spoileth. Go up, O Elam, besiege, O Mede: I have made all the mourning thereof to cease.", [.«elam», .«media»], []⟩, -- Isa.21.2
   ⟨"Therefore are my loins filled with pain, anguish hath taken hold of me, as the anguish of a woman in labour: I fell down at the hearing of it, I was troubled at the seeing of it.", [], []⟩, -- Isa.21.3
-  ⟨"My heart failed, darkness amazed me: Babylon my beloved is become a wonder to me.", [.«babylon-douay»], []⟩, -- Isa.21.4
+  ⟨"My heart failed, darkness amazed me: Babylon my beloved is become a wonder to me.", [.«babylon», .«babylon-douay»], []⟩, -- Isa.21.4
   ⟨"Prepare the table, behold in the watchtower them that eat and drink: arise, ye princes, take up the shield.", [], []⟩, -- Isa.21.5
   ⟨"For thus hath the Lord said to me: Go, and set a watchman: and whatsoever he shall see, let him tell.", [.«lord», .«lord-douay»], []⟩, -- Isa.21.6
   ⟨"And he saw a chariot with two horsemen, a rider upon an ass, and a rider upon a camel: and he beheld them diligently with much heed.", [], []⟩, -- Isa.21.7
   ⟨"And a lion cried out: I am upon the watchtower of the Lord, standing continually by day: and I am upon my ward, standing whole nights.", [.«lord», .«lord-douay»], []⟩, -- Isa.21.8
   ⟨"Behold this man cometh, the rider upon the chariot with two horsemen, and he answered, and said: Babylon is fallen, she is fallen, and all the graven gods thereof are broken unto the ground.", [.«babylon», .«babylon-douay»], []⟩, -- Isa.21.9
-  ⟨"O my thrashing and the children of my door, that which I have heard of the Lord of hosts, the God of Israel, I have declared unto you.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.21.10
-  ⟨"The burden of Duma calleth to me out of Seir: Watchman, what of the eight? watchman, what of the night?", [.«duma», .«dumah-h1746h», .«seir», .«seir-douay»], []⟩, -- Isa.21.11
+  ⟨"O my thrashing and the children of my floor, that which I have heard of the Lord of hosts, the God of Israel, I have declared unto you.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.21.10
+  ⟨"The burden of Duma calleth to me out of Seir: Watchman, what of the night? watchman, what of the night?", [.«duma», .«dumah-h1746h», .«seir», .«seir-douay»], []⟩, -- Isa.21.11
   ⟨"The watchman said: The morning cometh, also the night: if you seek, seek: return, come.", [], []⟩, -- Isa.21.12
   ⟨"The burden in Arabia. In the forest at evening you shall sleep, in the paths of Dedanim.", [.«arabia», .«arabia-douay», .«dedan»], []⟩, -- Isa.21.13
   ⟨"Meeting the thirsty bring him water, you that inhabit the land of the south, meet with bread him that fleeth.", [.«tema»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.21.14
@@ -474,7 +474,7 @@ def chapter22 : Chapter := #[
   ⟨"Therefore have I said: Depart from me, I will weep bitterly: labour not to comfort me, for the devastation of the daughter of my people.", [], []⟩, -- Isa.22.4
   ⟨"For it is a day of slaughter and of treading down, and of weeping to the Lord the God of hosts in the valley of vision, searching the wall, and magnificent upon the mountain.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.22.5
   ⟨"And Elam took the quiver, the chariot of the horseman, and the shield was taken down from the wall.", [.«elam», .«kir-h7024b»], []⟩, -- Isa.22.6
-  ⟨"And thy choice valleys shall be full of chariots, and the horseman shall place themselves in the gate.", [], []⟩, -- Isa.22.7
+  ⟨"And thy choice valleys shall be full of chariots, and the horsemen shall place themselves in the gate.", [], []⟩, -- Isa.22.7
   ⟨"And the covering of Juda shall be discovered, and thou shalt see in that day the armoury of the house of the forest.", [.«house-of-the-forest», .«juda», .«judah»], []⟩, -- Isa.22.8
   ⟨"And you shall see the breaches of the city of David, that they are many: and you have gathered together the waters of the lower pool,", [.«david», .«david-douay», .«lower-pool», .«millo»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.22.9
   ⟨"And have numbered the houses of Jerusalem, and broken down houses to fortify the wall.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Isa.22.10
@@ -486,7 +486,7 @@ def chapter22 : Chapter := #[
   ⟨"What dost thou here, or as if thou wert somebody here? for thou hast hewed thee out a sepulchre here, thou hast hewed out a monument carefully in a high place, a dwelling for thyself in a rock.", [], []⟩, -- Isa.22.16
   ⟨"Behold the Lord will cause thee to be carried away, as a cock is carried away, and he will lift thee up as a garment.", [.«lord», .«lord-douay»], []⟩, -- Isa.22.17
   ⟨"He will crown thee with a crown of tribulation, he will toss thee like a ball into a large and spacious country: there shalt thou die, and there shall the chariot of thy glory be, the shame of the house of thy Lord.", [.«lord», .«lord-douay»], []⟩, -- Isa.22.18
-  ⟨"And I will drive thee out From thy station, and depose thee from thy ministry.", [], []⟩, -- Isa.22.19
+  ⟨"And I will drive thee out from thy station, and depose thee from thy ministry.", [], []⟩, -- Isa.22.19
   ⟨"And it shall come to pass in that day, that I will call my servant Eliacim the son of Helcias,", [.«eliacim», .«eliakim», .«helcias», .«hilkiah-h2518g»], []⟩, -- Isa.22.20
   ⟨"And I will clothe him with thy robe, and will strengthen him with thy girdle, and will give thy power into his hand: and he shall be as a father to the inhabitants of Jerusalem, and to the house of Juda.", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah»], []⟩, -- Isa.22.21
   ⟨"And I will lay the key of the house of David upon his shoulder: and he shall open, and none shall shut: and he shall shut, and none shall open.", [.«david», .«david-douay»], []⟩, -- Isa.22.22
@@ -507,7 +507,7 @@ def chapter23 : Chapter := #[
   ⟨"The Lord of hosts hath designed it, to pull down the pride of all glory, and bring to disgrace all the glorious ones of the earth.", [.«lord», .«lord-douay»], [.«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.23.9
   ⟨"Pass thy land as a river, O daughter of the sea, thou hast a girdle no more.", [.«nile», .«tarshish»], [.«Seas & shores», .«Rivers & crossings», .«Water in Isaiah», .«Fleets & trade», .«Nile»]⟩, -- Isa.23.10
   ⟨"He stretched out his hand over the sea, he troubled kingdoms: the Lord hath given a charge against Chanaan, to destroy the strong ones thereof.", [.«canaan», .«chanaan», .«lord», .«lord-douay»], [.«Seas & shores», .«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.23.11
-  ⟨"And he said: Thou shalt glory no more, O virgin daughter of Sidon, who art oppressed: arise and sail over to Cethim, there also thou shalt have no, rest.", [.«cethim», .«cyprus», .«sidon», .«sidon-douay»], [.«Voyages & harbours», .«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.23.12
+  ⟨"And he said: Thou shalt glory no more, O virgin daughter of Sidon, who art oppressed: arise and sail over to Cethim, there also thou shalt have no rest.", [.«cethim», .«cyprus», .«sidon», .«sidon-douay»], [.«Voyages & harbours», .«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.23.12
   ⟨"Behold the land of the Chaldeans, there was not such a people, the Assyrian founded it: they have led away the strong ones thereof into captivity, they have destroyed the houses thereof, they have brought it to ruin.", [.«assyria», .«chaldea», .«chaldeans»], [.«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.23.13
   ⟨"Howl, O ye ships of the sea, for your strength is laid waste.", [.«tarshish»], [.«Ships & boats», .«Seas & shores», .«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.23.14
   ⟨"And it shall come to pass in that day that thou, O Tyre, shalt be forgotten, seventy years, according to the days of one king: but after seventy years, there shall be unto Tyre as the song of a harlot.", [.«tyre», .«tyre-douay»], [.«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.23.15
@@ -536,7 +536,7 @@ def chapter24 : Chapter := #[
   ⟨"Fear, and the pit, and the snare are upon thee, O thou inhabitant of the earth.", [], []⟩, -- Isa.24.17
   ⟨"And it shall come to pass, that he that shall flee from the noise of the fear, shall fall into the pit: and he that shall rid himself out of the pit, shall be taken in the snare: for the flood-gates from on high are opened, and the foundations of the earth shall be shaken.", [], [.«Floods & storms», .«Water in Isaiah»]⟩, -- Isa.24.18
   ⟨"With breaking shall the earth be broken, with crushing shall the earth be crushed, with trembling shall the earth be moved.", [], []⟩, -- Isa.24.19
-  ⟨"With shaking shall the earth be shaken as a drunken man, and shall be removed as the tent of one night: and the iniquity thereof shall be heavy upon it, and it shall fell, and not rise again.", [], []⟩, -- Isa.24.20
+  ⟨"With shaking shall the earth be shaken as a drunken man, and shall be removed as the tent of one night: and the iniquity thereof shall be heavy upon it, and it shall fall, and not rise again.", [], []⟩, -- Isa.24.20
   ⟨"And it shall come to pass, that in that day the Lord shall visit upon the host of heaven on high, and upon the kings of the earth, on the earth.", [.«lord», .«lord-douay»], []⟩, -- Isa.24.21
   ⟨"And they shall be gathered together as in the gathering of one bundle into the pit, and they shall be shut up there in prison: and after many days they shall be visited.", [], []⟩, -- Isa.24.22
   ⟨"And the moon shall blush, and the sun shall be ashamed, when the Lord of hosts shall reign in mount Sion, and in Jerusalem, and shall be glorified in the sight of his ancients.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩ -- Isa.24.23
@@ -547,18 +547,18 @@ def chapter25 : Chapter := #[
   ⟨"For thou hast reduced the city to a heap, the strong city to ruin, the house of strangers, to be no city, and to be no more built up for ever.", [], []⟩, -- Isa.25.2
   ⟨"Therefore shall a strong people praise thee, the city of mighty nations shall fear thee.", [], []⟩, -- Isa.25.3
   ⟨"Because thou hast been a strength to the poor, a strength to the needy in his distress: a refuge from the whirlwind, a shadow from the heat. For the blast of the mighty is like a whirlwind beating against a wall.", [], [.«Floods & storms», .«Water in Isaiah»]⟩, -- Isa.25.4
-  ⟨"Thou shalt bring down the tumult of strangers, as heat in thirst: and as with heat under a burning cloud, thou shalt make the branch of the mighty to wither away.", [], []⟩, -- Isa.25.5
+  ⟨"Thou shalt bring down the tumult of strangers, as heat in thirst: and as with heat under a burning cloud, thou shalt make the branch of the mighty to wither away.", [], [.«Water in Isaiah»]⟩, -- Isa.25.5
   ⟨"And the Lord of hosts shall make unto all people in this mountain, a feast of fat things, a feast of wine, of fat things full of marrow, of wine purified from the lees.", [.«lord», .«lord-douay»], []⟩, -- Isa.25.6
   ⟨"And he shall destroy in this mountain the face of the bond with which all people were tied, and the web that he began over all nations.", [], []⟩, -- Isa.25.7
-  ⟨"He shall cast death down headlong for ever: and the Lord God shall wipe away tears from every face, and the reproach of his people he shall take away from off the whole earth: for the Lord hath spoken it.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.25.8
-  ⟨"And they shall say in that day: Lo, this is our God, we have waited for him, and he will save us: this is the Lord, we have patiently waited for him, we shall rejoice and be joyfull in his salvation.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.25.9
+  ⟨"He shall cast death down headlong for ever: and the Lord God shall wipe away tears from every face, and the reproach of his people he shall take away from off the whole earth: for the Lord hath spoken it.", [.«god», .«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.25.8
+  ⟨"And they shall say in that day: Lo, this is our God, we have waited for him, and he will save us: this is the Lord, we have patiently waited for him, we shall rejoice and be joyful in his salvation.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.25.9
   ⟨"For the hand of the Lord shall rest in this mountain: and Moab shall be trodden down under him, as straw is broken in pieces with the wain.", [.«lord», .«lord-douay», .«moab», .«moab-douay»], []⟩, -- Isa.25.10
   ⟨"And he shall stretch forth his hands under him, as he that swimmeth stretcheth forth his hands to swim: and he shall bring down his glory with the dashing of his hands.", [], [.«Rivers & crossings», .«Water in Isaiah»]⟩, -- Isa.25.11
   ⟨"And the bulwarks of thy high walls shall fall, and be brought low, and shall be pulled down to the ground, even to the dust.", [], []⟩ -- Isa.25.12
 ]
 
 def chapter26 : Chapter := #[
-  ⟨"In that day shall this canticle be sung the land of Juda. Sion the city of our strength a saviour, a wall and a bulwark shall be set therein.", [.«juda», .«judah», .«sion»], []⟩, -- Isa.26.1
+  ⟨"In that day shall this canticle be sung in the land of Juda. Sion the city of our strength a saviour, a wall and a bulwark shall be set therein.", [.«jerusalem», .«juda», .«judah», .«sion»], []⟩, -- Isa.26.1
   ⟨"Open ye the gates, and let the just nation, that keepeth the truth, enter in.", [], []⟩, -- Isa.26.2
   ⟨"The old error is passed away: thou wilt keep peace: peace, because we have hoped in thee.", [], []⟩, -- Isa.26.3
   ⟨"You have hoped in the Lord for evermore, in the Lord God mighty for ever.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.26.4
@@ -571,12 +571,12 @@ def chapter26 : Chapter := #[
   ⟨"Lord, let thy hand be exalted, and let them not see: let the envious people see, and be confounded: and let fire devour thy enemies.", [.«lord», .«lord-douay»], []⟩, -- Isa.26.11
   ⟨"Lord, thou wilt give us peace: for thou hast wrought all our works for us.", [.«lord», .«lord-douay»], []⟩, -- Isa.26.12
   ⟨"O Lord our God, other lords besides thee have had dominion over us, only in thee let us remember thy name.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.26.13
-  ⟨"Let not the dead live, let not the giants rise again: therefore hast thou visited and destroyed them, and best destroyed all their memory.", [], []⟩, -- Isa.26.14
+  ⟨"Let not the dead live, let not the giants rise again: therefore hast thou visited and destroyed them, and hast destroyed all their memory.", [], []⟩, -- Isa.26.14
   ⟨"Thou hast been favourable to the nation, O Lord, thou hast been favourable to the nation: art thou glorified? thou hast removed all the ends of the earth far off.", [.«lord», .«lord-douay»], []⟩, -- Isa.26.15
   ⟨"Lord, they have sought after thee in distress, in the tribulation of murmuring thy instruction was with them.", [.«lord», .«lord-douay»], []⟩, -- Isa.26.16
   ⟨"As a woman with child, when she draweth near the time of her delivery, is in pain, and crieth out in her pangs: so are we become in thy presence, O Lord.", [.«lord», .«lord-douay»], []⟩, -- Isa.26.17
   ⟨"We have conceived, and been as it were in labour, and have brought forth wind: we have not wrought salvation on the earth, therefore the inhabitants of the earth have not fallen.", [], []⟩, -- Isa.26.18
-  ⟨"Thy dead men shall live, my slain shall rise again: awake, and give praise, ye that dwell in the dust: for thy dew is the dew of the light: and the land of the giants thou shalt pull down into ruin.", [], []⟩, -- Isa.26.19
+  ⟨"Thy dead men shall live, my slain shall rise again: awake, and give praise, ye that dwell in the dust: for thy dew is the dew of the light: and the land of the giants thou shalt pull down into ruin.", [], [.«Water in Isaiah»]⟩, -- Isa.26.19
   ⟨"Go, my people, enter into thy chambers, shut thy doors upon thee, hide thyself a little for a moment, until the indignation pass away.", [], []⟩, -- Isa.26.20
   ⟨"For behold the Lord will come out of his place, to visit the iniquity of the inhabitant of the earth against him: and the earth shall disclose her blood, and shall cover her slain no more.", [.«lord», .«lord-douay»], []⟩ -- Isa.26.21
 ]
@@ -584,15 +584,15 @@ def chapter26 : Chapter := #[
 def chapter27 : Chapter := #[
   ⟨"In that day the Lord with his hard, and great, and strong sword shall visit leviathan the bar serpent, and leviathan the crooked serpent, and shall slay the whale that is in the sea.", [.«leviathan», .«lord», .«lord-douay»], [.«Seas & shores», .«Fish & fishing», .«Water in Isaiah»]⟩, -- Isa.27.1
   ⟨"In that day there shall be singing to the vineyard of pure wine.", [], []⟩, -- Isa.27.2
-  ⟨"I am the Lord that keep it, I will suddenly give it drink: lest any hurt come to it, I keep it night and day.", [.«lord», .«lord-douay»], []⟩, -- Isa.27.3
-  ⟨"There is no indignation in me: who shall make me a thorn and a brier in battle: shall march against it, shall I set it on fire together?", [], []⟩, -- Isa.27.4
+  ⟨"I am the Lord that keep it, I will suddenly give it drink: lest any hurt come to it, I keep it night and day.", [.«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.27.3
+  ⟨"There is no indignation in me: who shall make me a thorn and a brier in battle: shall I march against it, shall I set it on fire together?", [], []⟩, -- Isa.27.4
   ⟨"Or rather shall it take hold of my strength, shall it make peace with me, shall it make peace with me?", [], []⟩, -- Isa.27.5
   ⟨"When they shall rush in unto Jacob, Israel shall blossom and bud, and they shall fill the face of the world with seed.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Isa.27.6
   ⟨"Hath he struck him according to the stroke of him that struck him? or is he slain, as he killed them that were slain by him?", [], []⟩, -- Isa.27.7
   ⟨"In measure against measure, when it shall be cast off, thou shalt judge it. He hath meditated with his severe spirit in the day of heat.", [], []⟩, -- Isa.27.8
   ⟨"Therefore upon this shall the iniquity of the house of Jacob be forgiven: and this is all the fruit, that the sin thereof should be taken away, when he shall have made all the stones of the altar, as burnt stones broken in pieces, the groves and temples shall not stand.", [.«asherah», .«israel», .«jacob-douay»], []⟩, -- Isa.27.9
   ⟨"For the strong city shall be desolate, the beautiful city shall be forsaken, and shall be left as a wilderness: there the calf shall feed, and there shall he lie down, and shall consume its branches.", [], []⟩, -- Isa.27.10
-  ⟨"Its harvest shall be destroyed with drought, women shall come and teach it: for it is not a wise people, therefore he that made it, shall not have mercy on it: and he that formed it, shall not spare it.", [], []⟩, -- Isa.27.11
+  ⟨"Its harvest shall be destroyed with drought, women shall come and teach it: for it is not a wise people, therefore he that made it, shall not have mercy on it: and he that formed it, shall not spare it.", [], [.«Water in Isaiah»]⟩, -- Isa.27.11
   ⟨"And it shall come to pass, that in that day the Lord will strike from the channel of the river even to the torrent of Egypt, and you shall be gathered together one by one, O ye children of Israel.", [.«brook-of-egypt», .«egypt-douay», .«euphrates», .«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Rivers & crossings», .«Water in Isaiah», .«Euphrates», .«Brook of Egypt»]⟩, -- Isa.27.12
   ⟨"And it shall come to pass, that in that day a noise shall be made with a great trumpet, and they that were lost, shall come from the land of the Assyrians, and they that were outcasts in the land of Egypt, and they shall adore the Lord in the holy mount in Jerusalem.", [.«assyria», .«assyrians», .«egypt», .«egypt-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩ -- Isa.27.13
 ]
@@ -612,10 +612,10 @@ def chapter28 : Chapter := #[
   ⟨"To whom he said: This is my rest, refresh the weary, and this is my refreshing: and they would not hear.", [], []⟩, -- Isa.28.12
   ⟨"And the word of the Lord shall be to them: Command, command again; command, command again: expect, expect again; expect, expect again: a little there, a little there: that they may go, and fall backward, and be broken, and snared, and taken.", [.«lord», .«lord-douay»], []⟩, -- Isa.28.13
   ⟨"Wherefore hear the word of the Lord, ye scornful men, who rule over my people that is in Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.28.14
-  ⟨"For you have said: We have entered into a league with death, and we have made a covenant with hell. When the overflowing scourge shall pass through, it shall not come upon us: for we have placed our hope in lies, and by falsehood we are protected.", [.«sheol»], []⟩, -- Isa.28.15
+  ⟨"For you have said: We have entered into a league with death, and we have made a covenant with hell. When the overflowing scourge shall pass through, it shall not come upon us: for we have placed our hope in lies, and by falsehood we are protected.", [.«sheol»], [.«Water in Isaiah»]⟩, -- Isa.28.15
   ⟨"Therefore thus saith the Lord God: Behold I will lay a stone in the foundations of Sion, a tried stone, a corner stone, a precious stone, founded in the foundation. He that believeth, let him not hasten.", [.«god», .«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.28.16
   ⟨"And I will set judgment in weight, and justice in measure: and hail shall overturn the hope of falsehood: and waters shall overflow its protection.", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.28.17
-  ⟨"And Sour league with death shall be abolished, and your covenant with hell shall not stand: when the overflowing scourge shall pass, you shall be trodden down by it.", [.«sheol»], []⟩, -- Isa.28.18
+  ⟨"And your league with death shall be abolished, and your covenant with hell shall not stand: when the overflowing scourge shall pass, you shall be trodden down by it.", [.«sheol»], [.«Water in Isaiah»]⟩, -- Isa.28.18
   ⟨"Whensoever it shall pass through, it shall take you away: because in the morning early it shall pass through, in the day and in the night, and vexation alone shall make you understand what you hear.", [], []⟩, -- Isa.28.19
   ⟨"For the bed is straitened, so that one must fall out, and a short covering cannot cover both.", [], []⟩, -- Isa.28.20
   ⟨"For the Lord shall stand up as in the mountain of divisions: he shall be angry as in the valley which is in Gabaon: that he may do his work, his strange work: that he may perform his work, his work is strange to him.", [.«gabaon», .«gibeon», .«lord», .«lord-douay», .«perazim-mount»], []⟩, -- Isa.28.21
@@ -637,8 +637,8 @@ def chapter29 : Chapter := #[
   ⟨"And the multitude of them that fan thee, shall be like small dust: and as ashes passing away, the multitude of them that have prevailed against thee.", [], []⟩, -- Isa.29.5
   ⟨"And it shall be at an instant suddenly. A visitation shall come from the Lord of hosts in thunder, and with earthquake, and with a great noise of whirlwind and tempest, and with the flame of devouring fire.", [.«lord», .«lord-douay»], [.«Floods & storms», .«Water in Isaiah»]⟩, -- Isa.29.6
   ⟨"And the multitude of all nations that have fought against Ariel, shall be as the dream of a vision by night, and all that have fought, and besieged and prevailed against it.", [.«jerusalem»], []⟩, -- Isa.29.7
-  ⟨"And as he that is hungry dreameth, and eateth, but when he is awake, his soul is empty: and as he that is thirsty dreameth, and drinketh, and after he is awake, is yet faint with thirst, and his soul is empty: so shall be the multitude of all the Gentiles, that have fought against mount Sion.", [.«jerusalem», .«sion»], []⟩, -- Isa.29.8
-  ⟨"Be astonished, and wander, waver, and stagger: be drunk, and not with wine: stagger, and not with drunkenness.", [], []⟩, -- Isa.29.9
+  ⟨"And as he that is hungry dreameth, and eateth, but when he is awake, his soul is empty: and as he that is thirsty dreameth, and drinketh, and after he is awake, is yet faint with thirst, and his soul is empty: so shall be the multitude of all the Gentiles, that have fought against mount Sion.", [.«gentile», .«jerusalem», .«sion»], [.«Water in Isaiah»]⟩, -- Isa.29.8
+  ⟨"Be astonished, and wonder, waver, and stagger: be drunk, and not with wine: stagger, and not with drunkenness.", [], []⟩, -- Isa.29.9
   ⟨"For the Lord hath mingled for you the spirit of a deep sleep, he will shut up your eyes, he will cover your prophets and princes, that see visions.", [.«lord», .«lord-douay»], []⟩, -- Isa.29.10
   ⟨"And the vision of all shall be unto you as the words of a book that is sealed, which when they shall deliver to one that is learned, they shall say: Read this: and he shall answer: I cannot, for it is sealed.", [], []⟩, -- Isa.29.11
   ⟨"And the book shall be given to one that knoweth no letters, and it shall be said to him: Read: and he shall answer: I know no letters.", [], []⟩, -- Isa.29.12
@@ -674,12 +674,12 @@ def chapter30 : Chapter := #[
   ⟨"For thus saith the Lord God the Holy One of Israel: If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. And you would not:", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.30.15
   ⟨"But have said: No, but we will flee to horses: therefore shall you flee. And we will mount upon swift ones: therefore shall they be swifter that shall pursue after you.", [.«no»], []⟩, -- Isa.30.16
   ⟨"A thousand men shall flee for fear of one: and for fear of five shall you flee, till you be left as the mast of a ship on the top of a mountain, and as an ensign upon a hill.", [], [.«Ships & boats», .«Voyages & harbours», .«Water in Isaiah»]⟩, -- Isa.30.17
-  ⟨"Therefore the Lord waiteth that be may have mercy on you: and therefore shall he be exalted sparing you: because the Lord is the God of judgment: blessed are all they that wait for him.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.30.18
-  ⟨"For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, as soon as he shell hear, he will answer thee.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Isa.30.19
+  ⟨"Therefore the Lord waiteth that he may have mercy on you: and therefore shall he be exalted sparing you: because the Lord is the God of judgment: blessed are all they that wait for him.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.30.18
+  ⟨"For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, as soon as he shall hear, he will answer thee.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Isa.30.19
   ⟨"And the Lord will give you spare bread, and short water: and will not cause thy teacher to flee away from thee any more, and thy eyes shall see thy teacher.", [.«lord», .«lord-douay»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.30.20
   ⟨"And thy ears shall hear the word of one admonishing thee behind thy back: This is the way, walk ye in it: and go not aside neither to the right hand, nor to the left.", [], []⟩, -- Isa.30.21
   ⟨"And thou shalt defile the plates of thy graven things of silver, and the garment of thy molten things of gold, and shalt cast them away as the uncleanness of a menstruous woman. Thou shalt say to it: Get thee hence.", [], []⟩, -- Isa.30.22
-  ⟨"And rain shall be given to thy seed, wheresoever thou shalt sow in the land: and the bread of the corn of the land shall be most plentiful, and fat. The lamb in that day shall feed at large in thy possession:", [], []⟩, -- Isa.30.23
+  ⟨"And rain shall be given to thy seed, wheresoever thou shalt sow in the land: and the bread of the corn of the land shall be most plentiful, and fat. The lamb in that day shall feed at large in thy possession:", [], [.«Water in Isaiah»]⟩, -- Isa.30.23
   ⟨"And thy oxen, and the ass colts that till the ground, shall eat mingled provender as it was winnowed in the floor.", [], []⟩, -- Isa.30.24
   ⟨"And there shall be upon every high mountain, and upon every elevated hill rivers of running waters in the day of the slaughter of many, when the tower shall fall.", [], [.«Rivers & crossings», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.30.25
   ⟨"And the light of the moon shall be as the light of the sun, and the light of the sun shall be sevenfold, as the light of seven days: in the day when the Lord shall bind up the wound of his people, and shall heal the stroke of their wound.", [.«lord», .«lord-douay»], []⟩, -- Isa.30.26
@@ -693,29 +693,29 @@ def chapter30 : Chapter := #[
 ]
 
 def chapter31 : Chapter := #[
-  ⟨"Woe to them that go down to Egypt for help, trusting in horses, and putting their confidence in chariots, because they me many: and in horsemen, because they me very strong: and have not trusted in the Holy One of Israel, and have not sought after the Lord.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.31.1
+  ⟨"Woe to them that go down to Egypt for help, trusting in horses, and putting their confidence in chariots, because they are many: and in horsemen, because they are very strong: and have not trusted in the Holy One of Israel, and have not sought after the Lord.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.31.1
   ⟨"But he that is the wise one hath brought evil, and hath not removed his words: and he will rise up against the house of the wicked, and against the aid of them that work iniquity.", [], []⟩, -- Isa.31.2
   ⟨"Egypt is man, and not God: and their horses, flesh, and not spirit: and the Lord shall put down his hand, and the helper shall fall, and he that is helped shall fall, and they shall all be confounded together.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Isa.31.3
   ⟨"For thus saith the Lord to me: Like as the lion roareth, and the lion’s whelp upon his prey, and when a multitude of shepherds shall come against him, he will not fear at their voice, nor be afraid of their multitude: so shall the Lord of hosts come down to fight upon mount Sion, and upon the hill thereof.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.31.4
-  ⟨"As birds dying, so will the Lord of hosts protect Jerusalem, protecting and delivering, passing over and saving.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.31.5
+  ⟨"As birds flying, so will the Lord of hosts protect Jerusalem, protecting and delivering, passing over and saving.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.31.5
   ⟨"Return as you had deeply revolted, O children of Israel.", [.«israel», .«israel-douay»], []⟩, -- Isa.31.6
   ⟨"For in that day a man shall cast away his idols of silver, and his idols of gold, which your hands have made for you to sin.", [], []⟩, -- Isa.31.7
   ⟨"And the Assyrian shall fall by the sword not of a man, and the sword not of a man shall devour him, and he shall flee not at the face of the sword: and his young men shall be tributaries.", [.«assyria»], []⟩, -- Isa.31.8
-  ⟨"And his strength shall pass away with dread, and his princes fleeing shall be afraid: the Lord hath said it, whose die is in Sion, and his furnace in Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩ -- Isa.31.9
+  ⟨"And his strength shall pass away with dread, and his princes fleeing shall be afraid: the Lord hath said it, whose fire is in Sion, and his furnace in Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩ -- Isa.31.9
 ]
 
 def chapter32 : Chapter := #[
-  ⟨"Behold a king shall reign in justice, and princes shell rule in judgment.", [], []⟩, -- Isa.32.1
+  ⟨"Behold a king shall reign in justice, and princes shall rule in judgment.", [], []⟩, -- Isa.32.1
   ⟨"And a man shall be as when one is hid from the wind, and hideth himself from a storm, as rivers of waters in drought, and the shadow of a rock that standeth out in a desert land.", [], [.«Rivers & crossings», .«Floods & storms», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.32.2
   ⟨"The eyes of them that see shall not be dim, and the ears of them that hear shall hearken diligently.", [], []⟩, -- Isa.32.3
   ⟨"And the heart of fools shall understand knowledge, and the tongue of stammerers shall speak readily and plain.", [], []⟩, -- Isa.32.4
   ⟨"The fool shall no more be called prince: neither shall the deceitful be called great:", [], []⟩, -- Isa.32.5
-  ⟨"For the fool will speak foolish things, and his heart will work iniquity, to practise hypocrisy, and speak to the Lord deceitfully, and to make empty the soul of the hungry, and take away drink from the thirsty.", [.«lord», .«lord-douay»], []⟩, -- Isa.32.6
+  ⟨"For the fool will speak foolish things, and his heart will work iniquity, to practise hypocrisy, and speak to the Lord deceitfully, and to make empty the soul of the hungry, and take away drink from the thirsty.", [.«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.32.6
   ⟨"The vessels of the deceitful are most wicked: for he hath framed devices to destroy the meek, with lying words, when the poor man speaketh judgment.", [], []⟩, -- Isa.32.7
   ⟨"But the prince will devise such things as are worthy of a prince, and he shall stand above the rulers.", [], []⟩, -- Isa.32.8
   ⟨"Rise up, ye rich women, and hear my voice: ye confident daughters, give ear to my speech.", [], []⟩, -- Isa.32.9
   ⟨"For after days and a year, you that are confident shall be troubled: for the vintage is at an end, the gathering shall come no more.", [], []⟩, -- Isa.32.10
-  ⟨"Be astonished, ye rich women, be troubled, ye confident ones: strip yen, and be confounded, gird your loins.", [], []⟩, -- Isa.32.11
+  ⟨"Be astonished, ye rich women, be troubled, ye confident ones: strip you, and be confounded, gird your loins.", [], []⟩, -- Isa.32.11
   ⟨"Mourn for your breasts, for the delightful country, for the fruitful vineyard.", [], []⟩, -- Isa.32.12
   ⟨"Upon the land of my people shall thorns and briers come up: how much more upon all the houses of joy, of the city that rejoiced?", [], []⟩, -- Isa.32.13
   ⟨"For the house is forsaken, the multitude of the city is left, darkness and obscurity are come upon its dens for ever. A joy of wild asses, the pastures of flocks,", [], []⟩, -- Isa.32.14
@@ -723,7 +723,7 @@ def chapter32 : Chapter := #[
   ⟨"And judgment shall dwell in the wilderness, and justice shall sit in charmel.", [], []⟩, -- Isa.32.16
   ⟨"And the work of justice shall be peace, and the service of justice quietness, and security for ever.", [], []⟩, -- Isa.32.17
   ⟨"And my people shall sit in the beauty of peace, and in the tabernacles of confidence, and in wealthy rest.", [], []⟩, -- Isa.32.18
-  ⟨"But hail shall be in the descent of the forest, and the city shall be made very low.", [], []⟩, -- Isa.32.19
+  ⟨"But hail shall be in the descent of the forest, and the city shall be made very low.", [], [.«Water in Isaiah»]⟩, -- Isa.32.19
   ⟨"Blessed are ye that sow upon all waters, sending thither the foot of the ox and the ass.", [], [.«Wells & water», .«Water in Isaiah»]⟩ -- Isa.32.20
 ]
 
@@ -755,9 +755,9 @@ def chapter33 : Chapter := #[
 ]
 
 def chapter34 : Chapter := #[
-  ⟨"Come near, ye Gentiles, and hear, and hearken, ye people: let the earth hear, and all that is therein, the world, and every thing that cometh forth of it.", [], []⟩, -- Isa.34.1
-  ⟨"For the indignation of the Lord if upon all nations, and his fury upon all their armies: he hath killed them, and delivered them to slaughter.", [.«lord», .«lord-douay»], []⟩, -- Isa.34.2
-  ⟨"Their slain shall be cast forth, and out of their carcasses shall rise a slink: the mountains shall be melted with their blood.", [], []⟩, -- Isa.34.3
+  ⟨"Come near, ye Gentiles, and hear, and hearken, ye people: let the earth hear, and all that is therein, the world, and every thing that cometh forth of it.", [.«gentile»], []⟩, -- Isa.34.1
+  ⟨"For the indignation of the Lord is upon all nations, and his fury upon all their armies: he hath killed them, and delivered them to slaughter.", [.«lord», .«lord-douay»], []⟩, -- Isa.34.2
+  ⟨"Their slain shall be cast forth, and out of their carcasses shall rise a stink: the mountains shall be melted with their blood.", [], []⟩, -- Isa.34.3
   ⟨"And all the host of the heavens shall pine away, and the heavens shall be folded together as a book: and all their host shall fall down as the leaf falleth from the vine, and from the fig tree.", [], []⟩, -- Isa.34.4
   ⟨"For my sword is inebriated in heaven: behold it shall come down upon Idumea, and upon the people of my slaughter unto judgment.", [.«edom», .«idumea-douay»], []⟩, -- Isa.34.5
   ⟨"The sword of the Lord is filled with blood, it is made thick with the blood of lambs and buck goats, with the blood of rams full of marrow: for there is a victim of the Lord in Bosra and a great slaughter in the land of Edom.", [.«bosra», .«bozrah», .«edom», .«lord», .«lord-douay»], []⟩, -- Isa.34.6
@@ -793,14 +793,14 @@ def chapter36 : Chapter := #[
   ⟨"And there went out to him Eliacim the son of Helcias, who was over the house, and Sobna the scribe, and Joahe the son of Asaph the recorder.", [.«asaph-h0623h», .«eliacim», .«eliakim», .«helcias», .«hilkiah-h2518g», .«joah», .«joahe», .«shebna», .«sobna»], []⟩, -- Isa.36.3
   ⟨"And Rabsaces said to them: Tell Ezechias: Thus saith the great king, the king of the Assyrians: What is this confidence wherein thou trustest?", [.«assyria», .«assyrians», .«ezechias», .«hezekiah», .«rabsaces», .«rabshakeh»], []⟩, -- Isa.36.4
   ⟨"Or with what counsel or strength dost thou prepare for war? on whom dost thou trust, that thou art revolted from me?", [], []⟩, -- Isa.36.5
-  ⟨"Lo thou trustest upon this broken staff of a reed, upon Egypt: upon which if a man lean, it will go into his hand, and pierce it: so is Pharao king or Egypt to all that trust in him.", [.«egypt», .«egypt-douay», .«pharao», .«pharaoh-h6547l»], []⟩, -- Isa.36.6
+  ⟨"Lo thou trustest upon this broken staff of a reed, upon Egypt: upon which if a man lean, it will go into his hand, and pierce it: so is Pharao king of Egypt to all that trust in him.", [.«egypt», .«egypt-douay», .«pharao», .«pharaoh-h6547l»], []⟩, -- Isa.36.6
   ⟨"But if thou wilt answer me: We trust in the Lord our God: is it not he whose high places and altars Ezechias hath taken away, and hath said to Juda and Jerusalem: You shall worship before this altar?", [.«ezechias», .«god», .«hezekiah», .«jerusalem», .«jerusalem-douay», .«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Isa.36.7
   ⟨"And now deliver thyself up to my lord the king of the Assyrians, and I will give thee two thousand horses, and thou wilt not be able on thy part to find riders for them.", [.«assyria», .«assyrians»], []⟩, -- Isa.36.8
   ⟨"And how wilt thou stand against the face of the judge of one place, of the least of my master’s servants? But if thou trust in Egypt, in chariots and in horsemen:", [.«egypt», .«egypt-douay»], []⟩, -- Isa.36.9
   ⟨"And am I now come up without the Lord against this land to destroy it? The Lord said to me: Go up against this land, and destroy it.", [.«lord», .«lord-douay»], []⟩, -- Isa.36.10
-  ⟨"And Eliacim, and Sobna, and Joahe said to Rabsaces: Speak to thy servants in the Syrian tongue: for we understand it: speak not to us in the Jews’ language in the hearing of the people, that are upon the wall.", [.«aramaic», .«eliacim», .«eliakim», .«hebrew», .«jews», .«joah», .«joahe», .«rabsaces», .«rabshakeh», .«shebna», .«sobna», .«syrian»], []⟩, -- Isa.36.11
+  ⟨"And Eliacim, and Sobna, and Joahe said to Rabsaces: Speak to thy servants in the Syrian tongue: for we understand it: speak not to us in the Jews’ language in the hearing of the people, that are upon the wall.", [.«aramaic», .«eliacim», .«eliakim», .«hebrew», .«jews», .«joah», .«joahe», .«judah», .«rabsaces», .«rabshakeh», .«shebna», .«sobna», .«syrian»], []⟩, -- Isa.36.11
   ⟨"And Rabsaces said to them: Hath my master sent me to thy master and to thee, to speak all these words; and not rather to the men that sit on the wall; that they may eat their own dung, and drink their urine with you?", [.«rabsaces», .«rabshakeh»], []⟩, -- Isa.36.12
-  ⟨"Then Rabsaces stood, and cried out with a loud voice in the Jews’ language, and said: Hear the words of the great king, the king of the Assyrians.", [.«assyria», .«assyrians», .«hebrew», .«jews», .«rabsaces», .«rabshakeh»], []⟩, -- Isa.36.13
+  ⟨"Then Rabsaces stood, and cried out with a loud voice in the Jews’ language, and said: Hear the words of the great king, the king of the Assyrians.", [.«assyria», .«assyrians», .«hebrew», .«jews», .«judah», .«rabsaces», .«rabshakeh»], []⟩, -- Isa.36.13
   ⟨"Thus saith the king: Let not Ezechias deceive you, for he shall not be able to deliver you.", [.«ezechias», .«hezekiah»], []⟩, -- Isa.36.14
   ⟨"And let not Ezechias make you trust in the Lord, saying: The Lord will surely deliver us, and this city shall not be given into the hands of the king of the Assyrians.", [.«assyria», .«assyrians», .«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩, -- Isa.36.15
   ⟨"Do not hearken to Ezechias: for thus said the king of the Assyrians: Do with me that which is for your advantage, and come out to me, and eat ye every one of his vine, and every one of his fig tree, and drink ye every one the water of his cistern,", [.«assyria», .«assyrians», .«ezechias», .«hezekiah»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.36.16
@@ -823,7 +823,7 @@ def chapter37 : Chapter := #[
   ⟨"And Rabsaces returned, and found the king of the Assyrians besieging Lobna. For he had heard that he was departed from Lachis.", [.«assyria», .«assyrians», .«lachis», .«lachish», .«libnah», .«lobna», .«rabsaces», .«rabshakeh»], []⟩, -- Isa.37.8
   ⟨"And he heard say about Tharaca the king of Ethiopia: He is come forth to fight against thee. And when he heard it, he sent messengers to Ezechias, saying:", [.«cush», .«ethiopia», .«ezechias», .«hezekiah», .«tharaca», .«tirhakah»], []⟩, -- Isa.37.9
   ⟨"Thus shall you speak to Ezechias the king of Juda, saying: Let not thy God deceive thee, in whom thou trustest, saying: Jerusalem shall not be given into the hands of the king of the Assyrians.", [.«assyria», .«assyrians», .«ezechias», .«god», .«hezekiah», .«jerusalem», .«jerusalem-douay», .«juda», .«judah», .«lord»], []⟩, -- Isa.37.10
-  ⟨"Behold thou hast heard all that the kings of the Assyrians hare done to all countries which they have destroyed, and canst thou be delivered?", [.«assyria», .«assyrians»], []⟩, -- Isa.37.11
+  ⟨"Behold thou hast heard all that the kings of the Assyrians have done to all countries which they have destroyed, and canst thou be delivered?", [.«assyria», .«assyrians»], []⟩, -- Isa.37.11
   ⟨"Have the gods of the nations delivered them whom my fathers have destroyed, Gozam, and Haram, and Reseph, and the children of Eden, that were in Thalassar?", [.«eden-h5729», .«gozam», .«gozan», .«haram», .«haran», .«reseph», .«rezeph», .«telassar», .«thalassar»], []⟩, -- Isa.37.12
   ⟨"Where is the king of Emath, and the king of Arphad, and the king of the city of Sepharvaim, of Ana, and of Ava?", [.«ana», .«arpad», .«emath», .«hamath», .«hena», .«ivvah», .«sepharvaim»], []⟩, -- Isa.37.13
   ⟨"And Ezechias took the letter from the hand of the messengers, and read it, and went up to the house of the Lord, and Ezechias spread it before the Lord.", [.«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩, -- Isa.37.14
@@ -836,7 +836,7 @@ def chapter37 : Chapter := #[
   ⟨"And Isaias the son of Amos sent to Ezechias, saying: Thus saith the Lord the God of Israel: For the prayer thou hast made to me concerning Sennacherib the king of the Assyrians:", [.«amos-douay», .«amoz», .«assyria», .«assyrians», .«ezechias», .«god», .«hezekiah», .«isaiah», .«isaias», .«israel», .«israel-douay», .«lord», .«lord-douay», .«sennacherib», .«sennacherib-douay»], []⟩, -- Isa.37.21
   ⟨"This is the word which the Lord hath spoken of him: The virgin the daughter of Sion hath despised thee, and laughed thee to scorn: the daughter of Jerusalem hath wagged the head after thee.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.37.22
   ⟨"Whom hast thou reproached, and whom hast thou blasphemed, and against whom hast thou exalted thy voice, and lifted up thy eyes on high? Against the Holy One of Israel.", [.«israel», .«israel-douay»], []⟩, -- Isa.37.23
-  ⟨"By the hand of thy servants thou hast reproached the Lord: and hast said: With the multitude of my chariots I have gone up to the height of the mountains, to the top of Libanus: and I will out down its tall cedars, and its choice fir trees, and will enter to the top of its height, to the forest of its Carmel.", [.«lebanon», .«libanus», .«lord», .«lord-douay»], []⟩, -- Isa.37.24
+  ⟨"By the hand of thy servants thou hast reproached the Lord: and hast said: With the multitude of my chariots I have gone up to the height of the mountains, to the top of Libanus: and I will cut down its tall cedars, and its choice fir trees, and will enter to the top of its height, to the forest of its Carmel.", [.«lebanon», .«libanus», .«lord», .«lord-douay»], []⟩, -- Isa.37.24
   ⟨"I have digged, and drunk water, and have dried up with the sole of my foot, all the rivers shut up in banks.", [.«egypt»], [.«Rivers & crossings», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.37.25
   ⟨"Hast thou not heard what I have done to him of old? from the days of old I have formed it: and now I have brought it to effect: and it hath come to pass that hills fighting together, and fenced cities should be destroyed.", [], []⟩, -- Isa.37.26
   ⟨"The inhabitants of them were weak of hand, they trembled, and were confounded: they became like the grass of the field, and the herb of the pasture, and like the grass of the housetops, which withered before it was ripe.", [], []⟩, -- Isa.37.27
@@ -844,7 +844,7 @@ def chapter37 : Chapter := #[
   ⟨"When thou wast mad against me, thy pride came up to my ears: therefore I will put a ring in thy nose, and a bit between thy lips, and I will turn thee back by the way by which thou camest.", [], []⟩, -- Isa.37.29
   ⟨"But to thee this shall be a sign: Eat this year the things that spring of themselves, and in the second year eat fruits: but in the third year sow and reap, and plant vineyards, and eat the fruit of them.", [], []⟩, -- Isa.37.30
   ⟨"And that which shall be saved of the house of Juda, and which is left, shall take root downward, and shall bear fruit upward:", [.«juda», .«judah»], []⟩, -- Isa.37.31
-  ⟨"For out of Jerusalem shall go forth a, remnant, and salvation from mount Sion: the zeal of the Lord of hosts shall do this.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.37.32
+  ⟨"For out of Jerusalem shall go forth a remnant, and salvation from mount Sion: the zeal of the Lord of hosts shall do this.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.37.32
   ⟨"Wherefore thus saith the Lord concerning the king of the Assyrians: He shall not come into this city, nor shoot an arrow into it, nor come before it with shield, nor cast a trench about it.", [.«assyria», .«assyrians», .«lord», .«lord-douay»], []⟩, -- Isa.37.33
   ⟨"By the way that he came, he shall return, and into this city he shall not come, saith the Lord.", [.«lord», .«lord-douay»], []⟩, -- Isa.37.34
   ⟨"And I will protect this city, and will save it for my own sake, and for the sake of David my servant.", [.«david», .«david-douay»], []⟩, -- Isa.37.35
@@ -858,24 +858,24 @@ def chapter38 : Chapter := #[
   ⟨"And Ezechias turned his face toward the wall, and prayed to the Lord,", [.«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩, -- Isa.38.2
   ⟨"And said: I beseech thee, O Lord, remember how I have walked before thee in truth, and with a perfect heart, and have done that which is good in thy sight. And Ezechias wept with great weeping.", [.«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩, -- Isa.38.3
   ⟨"And the word of the Lord came to Isaias, saying:", [.«isaiah», .«isaias», .«lord», .«lord-douay»], []⟩, -- Isa.38.4
-  ⟨"Go and say to Ezechias: Thus saith the Lord the God of David thy father: I have heard thy prayer, and I have seen thy tears: behold I will add to thy days fifteen years:", [.«david», .«david-douay», .«ezechias», .«god», .«hezekiah», .«lord», .«lord-douay»], []⟩, -- Isa.38.5
+  ⟨"Go and say to Ezechias: Thus saith the Lord the God of David thy father: I have heard thy prayer, and I have seen thy tears: behold I will add to thy days fifteen years:", [.«david», .«david-douay», .«ezechias», .«god», .«hezekiah», .«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.38.5
   ⟨"And I will deliver thee and this city out of the hand of the king of the Assyrians, and I will protect it.", [.«assyria», .«assyrians»], []⟩, -- Isa.38.6
   ⟨"And this shall be a sign to thee from the Lord, that the Lord will do this word which he hath spoken:", [.«lord», .«lord-douay»], []⟩, -- Isa.38.7
   ⟨"Behold I will bring again the shadow of the lines, by which it is now gone down in the sun dial of Achaz with the sun, ten lines backward. And the sun returned ten lines by the degrees by which it was gone down.", [.«ahaz»], []⟩, -- Isa.38.8
   ⟨"The writing of Ezechias king of Juda, when he had been sick, and was recovered of his sickness.", [.«ezechias», .«hezekiah», .«juda», .«judah»], []⟩, -- Isa.38.9
   ⟨"I said: In the midst of my days I shall go to the gates of hell: I sought for the residue of my years.", [.«sheol»], []⟩, -- Isa.38.10
   ⟨"I said: I shall not see the Lord God in the land of the living. I shall behold man no more, nor the inhabitant of rest.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.38.11
-  ⟨"My generation is at an end, and it is rolled away from me, as a shepherd’s tent. My life is cut off, as by a weaver: whilst I was yet but beginning, he out me off: from morning even to night thou wilt make an end of me.", [], []⟩, -- Isa.38.12
+  ⟨"My generation is at an end, and it is rolled away from me, as a shepherd’s tent. My life is cut off, as by a weaver: whilst I was yet but beginning, he cut me off: from morning even to night thou wilt make an end of me.", [], []⟩, -- Isa.38.12
   ⟨"I hoped till morning, as a lion so hath he broken all my bones: from morning even to night thou wilt make an end of me.", [], []⟩, -- Isa.38.13
   ⟨"I will cry like a young swallow, I will meditate like a dove: my eyes are weakened looking upward: Lord, I suffer violence, answer thou for me.", [.«lord», .«lord-douay»], []⟩, -- Isa.38.14
   ⟨"What shall I say, or what shall he answer for me, whereas he himself hath done it? I will recount to thee all my years in the bitterness of my soul.", [], []⟩, -- Isa.38.15
   ⟨"O Lord, if man’s life be such, and the life of my spirit be in such things as these, thou shalt correct me, and make me to live.", [.«lord», .«lord-douay»], []⟩, -- Isa.38.16
-  ⟨"Behold in peace is my bitterness most bitter: but thou best delivered my soul that it should not perish, thou hast cast all my sins behind thy back.", [.«sheol»], []⟩, -- Isa.38.17
+  ⟨"Behold in peace is my bitterness most bitter: but thou hast delivered my soul that it should not perish, thou hast cast all my sins behind thy back.", [.«sheol»], []⟩, -- Isa.38.17
   ⟨"For hell shall not confess to thee, neither shall death praise thee: nor shall they that go down into the pit, look for thy truth.", [.«sheol»], []⟩, -- Isa.38.18
   ⟨"The living, the living, he shall give praise to thee, as I do this day: the father shall make thy truth known to the children.", [], []⟩, -- Isa.38.19
   ⟨"O Lord, save me, and we will sing our psalms all the days of our life in the house of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Isa.38.20
-  ⟨"Now Isaias had ordered that they should take a lump of figs, and lay it as it plaster upon the wound, and that he should be healed.", [.«isaiah», .«isaias»], []⟩, -- Isa.38.21
-  ⟨"And Ezechias bed said: What shall be the sign that I shall go up to the house of the Lord?", [.«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩ -- Isa.38.22
+  ⟨"Now Isaias had ordered that they should take a lump of figs, and lay it as a plaster upon the wound, and that he should be healed.", [.«isaiah», .«isaias»], []⟩, -- Isa.38.21
+  ⟨"And Ezechias had said: What shall be the sign that I shall go up to the house of the Lord?", [.«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩ -- Isa.38.22
 ]
 
 def chapter39 : Chapter := #[
@@ -883,7 +883,7 @@ def chapter39 : Chapter := #[
   ⟨"And Ezechias rejoiced at their coming, and he shewed them the storehouses of his aromatical spices, and of the silver, and of the gold, and of the sweet odours, and of the precious ointment, and all the storehouses of his furniture, and all things that were found in his treasures. There was nothing in his house, nor in all his dominion that Ezechias shewed them not.", [.«ezechias», .«hezekiah»], []⟩, -- Isa.39.2
   ⟨"Then Isaias the prophet came to king Ezechias, and said to him: What said these men, and from whence came they to thee? And Ezechias said: From a far country they came to me, from Babylon.", [.«babylon», .«babylon-douay», .«ezechias», .«hezekiah», .«isaiah», .«isaias»], []⟩, -- Isa.39.3
   ⟨"And he said: What saw they in thy house? And Ezechias said: All things that are in my house have they seen, there was not any thing which I have not shewn them in my treasures.", [.«ezechias», .«hezekiah»], []⟩, -- Isa.39.4
-  ⟨"And Isaias said to Ezechias: Rear the word of the Lord of hosts.", [.«ezechias», .«hezekiah», .«isaiah», .«isaias», .«lord», .«lord-douay»], []⟩, -- Isa.39.5
+  ⟨"And Isaias said to Ezechias: Hear the word of the Lord of hosts.", [.«ezechias», .«hezekiah», .«isaiah», .«isaias», .«lord», .«lord-douay»], []⟩, -- Isa.39.5
   ⟨"Behold the days shall come, that all that is in thy house, and that thy fathers have laid up in store until this day, shall be carried away into Babylon: there shall not any thing be left, saith the Lord.", [.«babylon», .«babylon-douay», .«lord», .«lord-douay»], []⟩, -- Isa.39.6
   ⟨"And of thy children, that shall issue from thee, whom thou shalt beget, they shall take away, and they shall be eunuchs in the palace of the king of Babylon.", [.«babylon», .«babylon-douay»], []⟩, -- Isa.39.7
   ⟨"And Ezechias said to Isaias: The word of the Lord, which he hath spoken, is good. And he said: Only let peace and truth be in my days.", [.«ezechias», .«hezekiah», .«isaiah», .«isaias», .«lord», .«lord-douay»], []⟩ -- Isa.39.8
@@ -895,8 +895,8 @@ def chapter40 : Chapter := #[
   ⟨"The voice of one crying in the desert: Prepare ye the way of the Lord, make straight in the wilderness the paths of our God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.40.3
   ⟨"Every valley shall be exalted, and every mountain and hill shall be made low, and the crooked shall become straight, and the rough ways plain.", [], []⟩, -- Isa.40.4
   ⟨"And the glory of the Lord shall be revealed, and all flesh together shall see, that the mouth of the Lord hath spoken.", [.«lord», .«lord-douay»], []⟩, -- Isa.40.5
-  ⟨"The voice of one, saying: Cry. And I said: What shall I cry? All flesh is grass, and all the glory thereof as the flower of the held.", [], []⟩, -- Isa.40.6
-  ⟨"The grass is withered, and the dower is fallen, because the spirit of the Lord hath blown upon it. Indeed the people is grass:", [.«lord», .«lord-douay»], []⟩, -- Isa.40.7
+  ⟨"The voice of one, saying: Cry. And I said: What shall I cry? All flesh is grass, and all the glory thereof as the flower of the field.", [], []⟩, -- Isa.40.6
+  ⟨"The grass is withered, and the flower is fallen, because the spirit of the Lord hath blown upon it. Indeed the people is grass:", [.«lord», .«lord-douay»], []⟩, -- Isa.40.7
   ⟨"The grass is withered, and the flower is fallen: but the word of our Lord endureth for ever.", [.«lord», .«lord-douay»], []⟩, -- Isa.40.8
   ⟨"Get thee up upon a high mountain, thou that bringest good tidings to Sion: lift up thy voice with strength, thou that bringest good tidings to Jerusalem: lift it up, fear not. Say to the cities of Juda: Behold your God:", [.«god», .«jerusalem», .«jerusalem-douay», .«juda», .«judah», .«lord», .«sion»], []⟩, -- Isa.40.9
   ⟨"Behold the Lord God shall come with strength, and his arm shall rule: Behold his reward is with him and his work is before him.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.40.10
@@ -904,7 +904,7 @@ def chapter40 : Chapter := #[
   ⟨"Who hath measured the waters in the hollow of his hand, and weighed the heavens with his palm? who hath poised with three fingers the bulk of the earth, and weighed the mountains in scales, and the hills in a balance?", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.40.12
   ⟨"Who hath forwarded the spirit of the Lord? or who hath been his counsellor, and hath taught him?", [.«lord», .«lord-douay»], []⟩, -- Isa.40.13
   ⟨"With whom hath he consulted, and who hath instructed him, and taught him the path of justice, and taught him knowledge, and shewed him the way of understanding?", [], []⟩, -- Isa.40.14
-  ⟨"Behold the Gentiles are as a drop of a bucket, and are counted as the smallest grain of a balance: behold the islands are as a little dust.", [], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.40.15
+  ⟨"Behold the Gentiles are as a drop of a bucket, and are counted as the smallest grain of a balance: behold the islands are as a little dust.", [.«gentile»], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.40.15
   ⟨"And Libanus shall not be enough to burn, nor the beasts thereof sufficient for a burnt offering.", [.«lebanon», .«libanus»], []⟩, -- Isa.40.16
   ⟨"All nations are before him as if they had no being at all, and are counted to him as nothing, and vanity.", [], []⟩, -- Isa.40.17
   ⟨"To whom then have you likened God? or what image will you make for him?", [.«god», .«lord»], []⟩, -- Isa.40.18
@@ -938,7 +938,7 @@ def chapter41 : Chapter := #[
   ⟨"Thou shalt seek them, and shalt not find the men that resist thee: they shall be as nothing: and as a thing consumed the men that war against thee.", [], []⟩, -- Isa.41.12
   ⟨"For I am the Lord thy God, who take thee by the hand, and say to thee: Fear not, I have helped thee.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.41.13
   ⟨"Fear not, thou worm of Jacob, you that are dead of Israel: I have helped thee, saith the Lord: and thy Redeemer the Holy One of Israel.", [.«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Isa.41.14
-  ⟨"I have made thee as a new thrashing wain, with teeth like a saw: thou shall thrash the mountains, and break them in pieces: and shalt make the hills as chaff.", [], []⟩, -- Isa.41.15
+  ⟨"I have made thee as a new thrashing wain, with teeth like a saw: thou shalt thrash the mountains, and break them in pieces: and shalt make the hills as chaff.", [], []⟩, -- Isa.41.15
   ⟨"Thou shalt fan them, and the wind shall carry them away, and the whirlwind shall scatter them: and thou shalt rejoice in the Lord, in the Holy One of Israel thou shalt be joyful.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Floods & storms», .«Water in Isaiah»]⟩, -- Isa.41.16
   ⟨"The needy and the poor seek for waters, and there are none: their tongue hath been dry with thirst. I the Lord will hear them, I the God of Israel will not forsake them.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.41.17
   ⟨"I will open rivers in the high hills, and fountains in the midst of the plains: I will turn the desert into pools of waters, and the impassable land into streams of waters.", [], [.«Rivers & crossings», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.41.18
@@ -949,7 +949,7 @@ def chapter41 : Chapter := #[
   ⟨"Shew the things that are to come hereafter, and we shall know that ye are gods. Do ye also good or evil, if you can: and let us speak, and see together.", [], []⟩, -- Isa.41.23
   ⟨"Behold, you are of nothing, and your work of that which hath no being: he that hath chosen you is an abomination.", [], []⟩, -- Isa.41.24
   ⟨"I have raised up one from the north, and he shall come from the rising of the sun: he shall call upon my name, and he shall make princes to be as dirt, and as the potter treading clay.", [], []⟩, -- Isa.41.25
-  ⟨"Who bath declared from the beginning, that we may know: and from time of old, that we may say: Thou art just. There is none that sheweth, nor that foretelleth, nor that heareth your words.", [], []⟩, -- Isa.41.26
+  ⟨"Who hath declared from the beginning, that we may know: and from time of old, that we may say: Thou art just. There is none that sheweth, nor that foretelleth, nor that heareth your words.", [], []⟩, -- Isa.41.26
   ⟨"The first shall say to Sion: Behold they are here, and to Jerusalem I will give an evangelist.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Isa.41.27
   ⟨"And I saw, and there was no one even among them to consult, or who, when I asked, could answer a word.", [], []⟩, -- Isa.41.28
   ⟨"Behold they are all in the wrong, and their works are vain: their idols are wind and vanity.", [], []⟩ -- Isa.41.29
@@ -964,12 +964,12 @@ def chapter42 : Chapter := #[
   ⟨"I the Lord have called thee in justice, and taken thee by the hand, and preserved thee. And I have given thee for a covenant of the people, for a light of the Gentiles:", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Isa.42.6
   ⟨"That thou mightest open the eyes of the blind, and bring forth the prisoner out of prison, and them that sit in darkness out of the prison house.", [], []⟩, -- Isa.42.7
   ⟨"I the Lord, this is my name: I will not give my glory to another, nor my praise to graven things.", [.«lord», .«lord-douay»], []⟩, -- Isa.42.8
-  ⟨"The things that were first, behold they are come: and new things do I declare: before they spring forth, I will make you head them.", [], []⟩, -- Isa.42.9
+  ⟨"The things that were first, behold they are come: and new things do I declare: before they spring forth, I will make you hear them.", [], []⟩, -- Isa.42.9
   ⟨"Sing ye to the Lord a new song, his praise is from the ends of the earth: you that go down to the sea, and all that are therein: ye islands, and ye inhabitants of them.", [.«lord», .«lord-douay»], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.42.10
   ⟨"Let the desert and the cities thereof be exalted: Cedar shall dwell in houses: ye inhabitants of Petra, give praise, they shall cry from the top of the mountains.", [.«kedar», .«petra», .«sela»], []⟩, -- Isa.42.11
   ⟨"They shall give glory to the Lord, and shall declare his praise in the islands.", [.«lord», .«lord-douay»], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.42.12
   ⟨"The Lord shall go forth as a mighty man, as a man of war shall he stir up zeal: he shall shout and cry: he shall prevail against his enemies.", [.«lord», .«lord-douay»], []⟩, -- Isa.42.13
-  ⟨"I have always held my peace, I have I kept silence, I have been patient, I will speak now as a woman in labour: I will destroy, and swallow up at once.", [], []⟩, -- Isa.42.14
+  ⟨"I have always held my peace, I have kept silence, I have been patient, I will speak now as a woman in labour: I will destroy, and swallow up at once.", [], []⟩, -- Isa.42.14
   ⟨"I will lay waste the mountains and hills, and will make all their grass to wither: and I will turn rivers into islands, and will dry up the standing pools.", [], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.42.15
   ⟨"And I will lead the blind into the way which they know not: and in the paths which they were ignorant of I will make them walk: I will make darkness light before them, and crooked things straight: these things have I done to them, and have not forsaken them.", [], []⟩, -- Isa.42.16
   ⟨"They are turned back: let them be greatly confounded, that trust in a graven thing, that say to a molten thing: You are our god.", [], []⟩, -- Isa.42.17
@@ -1010,7 +1010,7 @@ def chapter43 : Chapter := #[
   ⟨"Thou hast bought me no sweet cane with money, neither hast thou filled me with the fat of thy victims. But thou hast made me to serve with thy sins, thou hast wearied me with thy iniquities.", [], []⟩, -- Isa.43.24
   ⟨"I am, I am he that blot out thy iniquities for my own sake, and I will not remember thy sins.", [], []⟩, -- Isa.43.25
   ⟨"Put me in remembrance, and let us plead together: tell if thou hast any thing to justify thyself.", [], []⟩, -- Isa.43.26
-  ⟨"Thy brat father sinned, and thy teachers have transgressed against me.", [], []⟩, -- Isa.43.27
+  ⟨"Thy first father sinned, and thy teachers have transgressed against me.", [], []⟩, -- Isa.43.27
   ⟨"And I have profaned the holy princes, I have given Jacob to slaughter, and Israel to reproach.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩ -- Isa.43.28
 ]
 
@@ -1020,7 +1020,7 @@ def chapter44 : Chapter := #[
   ⟨"For I will pour out waters upon the thirsty ground, and streams upon the dry land: I will pour out my spirit upon thy seed, and my blessing upon thy stock.", [], [.«Rivers & crossings», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.44.3
   ⟨"And they shall spring up among the herbs, as willows beside the running waters.", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.44.4
   ⟨"One shall say: I am the Lord’s, and another shall call himself by the name of Jacob, and another shall subscribe with his hand, To the Lord, and surname himself by the name of Israel.", [.«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Isa.44.5
-  ⟨"Thus saith the Lord the king of Israel, and his redeemer the Lord of hosts: I am the brat, and I am the last, and besides me there is no God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.44.6
+  ⟨"Thus saith the Lord the king of Israel, and his redeemer the Lord of hosts: I am the first, and I am the last, and besides me there is no God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.44.6
   ⟨"Who is like to me? let him call and declare: and let him set before me the order, since I appointed the ancient people: and the things to come, and that shall be hereafter, let them shew unto them.", [], []⟩, -- Isa.44.7
   ⟨"Fear ye not, neither be ye troubled, from that time I have made thee to hear, and have declared: you are my witnesses. Is there a God besides me, a maker, whom I have not known?", [.«god», .«lord»], []⟩, -- Isa.44.8
   ⟨"The makers of idols are all of them nothing, and their best beloved things shall not profit them. They are their witnesses, that they do not see, nor understand, that they may be ashamed.", [], []⟩, -- Isa.44.9
@@ -1028,7 +1028,7 @@ def chapter44 : Chapter := #[
   ⟨"Behold, all the partakers thereof shall be confounded: for the makers are men: they shall all assemble together, they shall stand and fear, and shall be confounded together.", [], []⟩, -- Isa.44.11
   ⟨"The smith hath wrought with his file, with coals, and with hammers he hath formed it, and hath wrought with the strength of his arm: he shall hunger and faint, he shall drink no water, and shall be weary.", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.44.12
   ⟨"The carpenter hath stretched out his rule, he hath formed it with a plane: he hath made it with corners, and hath fashioned it round with the compass: and he hath made the image of a man as it were a beautiful man dwelling in a house.", [], []⟩, -- Isa.44.13
-  ⟨"He hath cut down cedars, taken the holm, and the oak that stood among the trees of the forest: he hath planted the pine tree, which the rain hath nourished.", [], []⟩, -- Isa.44.14
+  ⟨"He hath cut down cedars, taken the holm, and the oak that stood among the trees of the forest: he hath planted the pine tree, which the rain hath nourished.", [], [.«Water in Isaiah»]⟩, -- Isa.44.14
   ⟨"And it hath served men for fuel: he took thereof, and warmed himself: and he kindled it, and baked bread: but of the rest he made a god, and adored it: he made a graven thing, and bowed down before it.", [], []⟩, -- Isa.44.15
   ⟨"Part of it he burnt with fire, and with part of it he dressed his meat: he boiled pottage, and was filled, and was warmed, and said: Aha, I am warm, I have seen the fire.", [], []⟩, -- Isa.44.16
   ⟨"But the residue thereof he made a god, and a graven thing for himself: he boweth down before it, and adoreth it, and prayeth unto it, saying: Deliver me, for thou art my God.", [.«god», .«lord»], []⟩, -- Isa.44.17
@@ -1036,10 +1036,10 @@ def chapter44 : Chapter := #[
   ⟨"They do not consider in their mind, nor know, nor have the thought to say: I have burnt part of it in the fire, and I have baked bread upon the coals thereof: I have broiled flesh and have eaten, and of the residue thereof shall I make an idol? shall I fall down before the stock of a tree?", [], []⟩, -- Isa.44.19
   ⟨"Part thereof is ashes: his foolish heart adoreth it, and he will not save his soul, nor say: Perhaps there is a lie in my right hand.", [], []⟩, -- Isa.44.20
   ⟨"Remember these things, O Jacob, and Israel, for thou art my servant. I have formed thee, thou art my servant, O Israel, forget me not.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Isa.44.21
-  ⟨"I have blotted out thy iniquities as a cloud, and thy sins as a mist: return to me, for I have redeemed thee.", [], []⟩, -- Isa.44.22
+  ⟨"I have blotted out thy iniquities as a cloud, and thy sins as a mist: return to me, for I have redeemed thee.", [], [.«Water in Isaiah»]⟩, -- Isa.44.22
   ⟨"Give praise, O ye heavens, for the Lord hath shewn mercy: shout with joy, ye ends of the earth: ye mountains, resound with praise, thou, O forest, and every tree therein: for the Lord hath redeemed Jacob, and Israel shall be glorified.", [.«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Isa.44.23
   ⟨"Thus saith the Lord thy redeemer, and thy maker, from the womb: I am the Lord, that make all things, that alone stretch out the heavens, that establish the earth, and there is none with me.", [.«lord», .«lord-douay»], []⟩, -- Isa.44.24
-  ⟨"That make void the tokens of diviners, and make the soothsayers mad. That turn the wise backward, and that, make their knowledge foolish.", [], []⟩, -- Isa.44.25
+  ⟨"That make void the tokens of diviners, and make the soothsayers mad. That turn the wise backward, and that make their knowledge foolish.", [], []⟩, -- Isa.44.25
   ⟨"That raise up the word of my servant and perform the counsel of my messengers, who say to Jerusalem: Thou shalt be inhabited: and to the cities of Juda: You shall be built, and I will raise up the wastes thereof.", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah»], []⟩, -- Isa.44.26
   ⟨"Who say to the deep: Be thou desolate, and I will dry up thy rivers.", [], [.«Rivers & crossings», .«Water in Isaiah»]⟩, -- Isa.44.27
   ⟨"Who say to Cyrus: Thou art my shepherd, and thou shalt perform all my pleasure. Who say to Jerusalem: Thou shalt be built: and to the temple: Thy foundations shall be laid.", [.«cyrus», .«jerusalem», .«jerusalem-douay»], []⟩ -- Isa.44.28
@@ -1053,19 +1053,19 @@ def chapter45 : Chapter := #[
   ⟨"I am the Lord, and there is none else: there is no God, besides me: I girded thee, and thou hast not known me:", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.45.5
   ⟨"That they may know who are from the rising of the sun, and they who are from the west, that there is none besides me. I am the Lord, and there is none else:", [.«lord», .«lord-douay»], []⟩, -- Isa.45.6
   ⟨"I form the light, and create darkness, I make peace, and create evil: I the Lord that do all these things.", [.«lord», .«lord-douay»], []⟩, -- Isa.45.7
-  ⟨"Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour: and let justice spring up together: I the Lord have created him.", [.«lord», .«lord-douay»], []⟩, -- Isa.45.8
+  ⟨"Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour: and let justice spring up together: I the Lord have created him.", [.«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.45.8
   ⟨"Woe to him that gainsayeth his maker, a sherd of the earthen pots: shall the clay say to him that fashioneth it: What art thou making, and thy work is without hands?", [], []⟩, -- Isa.45.9
   ⟨"Woe to him that saith to his father: Why begettest thou? and to the woman: Why dost thou bring forth?", [], []⟩, -- Isa.45.10
   ⟨"Thus saith the Lord the Holy One of Israel, his maker: Ask me of things to come, concerning my children, and concerning the work of my hands give ye charge to me.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.45.11
   ⟨"I made the earth: and I created man upon it: my hand stretched forth the heavens, and I have commanded all their host.", [], []⟩, -- Isa.45.12
   ⟨"I have raised him up to justice, and I will direct all his ways: he shall build my city, and let go my captives, not for ransom, nor for presents, saith the Lord the God of hosts.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.45.13
-  ⟨"Thus saith the Lord: The labour of Egypt, and the merchandise of Ethiopia, and of Sabaim, men of stature shall come over to thee, and shall be thins: they shall walk after thee, they shall go bound with manacles: and they shall worship thee, and shall make supplication to thee: only in thee is God, and there is no God besides thee.", [.«cush», .«egypt», .«egypt-douay», .«ethiopia», .«god», .«lord», .«lord-douay», .«sabaim», .«sheba-h7614g»], []⟩, -- Isa.45.14
+  ⟨"Thus saith the Lord: The labour of Egypt, and the merchandise of Ethiopia, and of Sabaim, men of stature shall come over to thee, and shall be thine: they shall walk after thee, they shall go bound with manacles: and they shall worship thee, and shall make supplication to thee: only in thee is God, and there is no God besides thee.", [.«cush», .«egypt», .«egypt-douay», .«ethiopia», .«god», .«lord», .«lord-douay», .«sabaim», .«sheba-h7614g»], []⟩, -- Isa.45.14
   ⟨"Verily thou art a hidden God, the God of Israel the saviour.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Isa.45.15
   ⟨"They are all confounded and ashamed: the forgers of errors are gone together into confusion.", [], []⟩, -- Isa.45.16
-  ⟨"Israel is saved in the Lord with as eternal salvation: you shall not be confounded, and you shall not be ashamed for ever and ever.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.45.17
+  ⟨"Israel is saved in the Lord with an eternal salvation: you shall not be confounded, and you shall not be ashamed for ever and ever.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.45.17
   ⟨"For thus saith the Lord that created the heavens, God himself that formed the earth, and made it, the very maker thereof: he did not create it in vain: he formed it to be inhabited. I am the Lord, and there is no other.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.45.18
   ⟨"I have not spoken in secret, in a dark place of the earth: I have not said to the seed of Jacob: Seek me in vain. I am the Lord that speak justice, that declare right things.", [.«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Isa.45.19
-  ⟨"Assemble yourselves, and come, and draw near together, ye that are saved of the Gentiles: they have no knowledge that set up the wood of their graven work, and pray to a god that cannot save.", [], []⟩, -- Isa.45.20
+  ⟨"Assemble yourselves, and come, and draw near together, ye that are saved of the Gentiles: they have no knowledge that set up the wood of their graven work, and pray to a god that cannot save.", [.«gentile»], []⟩, -- Isa.45.20
   ⟨"Tell ye, and come, and consult together: who hath declared this from the beginning, who hath foretold this from that time? Have not I the Lord, and there is no God else besides me? A just God and a saviour, there is none besides me.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.45.21
   ⟨"Be converted to me, and you shall be saved, all ye ends of the earth: for I am God, and there is no other.", [.«god», .«lord»], []⟩, -- Isa.45.22
   ⟨"I have sworn by myself, the word of justice shall go out of my mouth, and shall not return:", [], []⟩, -- Isa.45.23
@@ -1081,7 +1081,7 @@ def chapter46 : Chapter := #[
   ⟨"Even to your old age I am the same, and to your grey hairs I will carry you: I have made you, and I will bear: I will carry and will save.", [], []⟩, -- Isa.46.4
   ⟨"To whom have you likened me, and made me equal, and compared me, and made me like?", [], []⟩, -- Isa.46.5
   ⟨"You that contribute gold out of the bag, and weigh out silver in the scales: and hire a goldsmith to make a god: and they fall down and worship.", [], []⟩, -- Isa.46.6
-  ⟨"They bear him on their shoulders and carry him, and set him in his piece, and he shall stand, and shall not stir out of his place. Yea, when they shall cry also unto him, he shall not hear: he shall not save them from tribulation.", [], []⟩, -- Isa.46.7
+  ⟨"They bear him on their shoulders and carry him, and set him in his place, and he shall stand, and shall not stir out of his place. Yea, when they shall cry also unto him, he shall not hear: he shall not save them from tribulation.", [], []⟩, -- Isa.46.7
   ⟨"Remember this, and be ashamed: return, ye transgressors, to the heart.", [], []⟩, -- Isa.46.8
   ⟨"Remember the former age, for I am God, and there is no God beside, neither is there the like to me:", [.«god», .«lord»], []⟩, -- Isa.46.9
   ⟨"Who shew from the beginning the things that shall be at last, and from ancient times the things that as yet are not done, saying: My counsel shall stand, and all my will shall be done:", [], []⟩, -- Isa.46.10
@@ -1095,16 +1095,16 @@ def chapter47 : Chapter := #[
   ⟨"Thy nakedness shall be discovered, and thy shame shall be seen: I will take vengeance, and no man shall resist me.", [], []⟩, -- Isa.47.3
   ⟨"Our redeemer, the Lord of hosts is his name, the Holy One of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.47.4
   ⟨"Sit thou silent, and get thee into darkness, O daughter of the Chaldeans: for thou shalt no more be called the lady of kingdoms.", [.«chaldea», .«chaldeans»], []⟩, -- Isa.47.5
-  ⟨"I was angry with my people, I have polluted my inheritance, and have given them into thy bend: thou hast shewn no mercy to them: upon the ancient thou hast laid thy yoke exceeding heavy.", [], []⟩, -- Isa.47.6
+  ⟨"I was angry with my people, I have polluted my inheritance, and have given them into thy hand: thou hast shewn no mercy to them: upon the ancient thou hast laid thy yoke exceeding heavy.", [], []⟩, -- Isa.47.6
   ⟨"And thou hast said: I shall be a lady for ever: thou hast not laid these things to thy heart, neither hast thou remembered thy latter end.", [], []⟩, -- Isa.47.7
   ⟨"And now hear these things, thou that art delicate, and dwellest confidently, that sayest in thy heart: I am, and there is none else besides me: I shall not sit as a widow, and I shall not know barrenness.", [], []⟩, -- Isa.47.8
   ⟨"These two things shall come upon thee suddenly in one day, barrenness and widowhood. All things are come upon thee, because of the multitude of thy sorceries, and for the great hardness of thy enchanters.", [], []⟩, -- Isa.47.9
-  ⟨"And thou best trusted in thy wickedness, and hast said: There is none that seeth me. Thy wisdom, and thy knowledge, this hath deceived thee. And thou best said in thy heart: I am, and besides me there is no other.", [], []⟩, -- Isa.47.10
-  ⟨"Evil shall come upon thee, and then shalt not know the rising thereof: and calamity shall fall violently upon thee, which thou canst not keep off: misery shall come upon thee suddenly, which thou shalt not know.", [], []⟩, -- Isa.47.11
+  ⟨"And thou hast trusted in thy wickedness, and hast said: There is none that seeth me. Thy wisdom, and thy knowledge, this hath deceived thee. And thou hast said in thy heart: I am, and besides me there is no other.", [], []⟩, -- Isa.47.10
+  ⟨"Evil shall come upon thee, and thou shalt not know the rising thereof: and calamity shall fall violently upon thee, which thou canst not keep off: misery shall come upon thee suddenly, which thou shalt not know.", [], []⟩, -- Isa.47.11
   ⟨"Stand now with thy enchanters, and with the multitude of thy sorceries, in which thou hast laboured from thy youth, if so be it may profit thee any thing, or if thou mayst become stronger.", [], []⟩, -- Isa.47.12
-  ⟨"Thou hast failed in the multitude or thy counsels: let now the astrologers stand and save thee, they that gazed at the stars, and counted the months, that from them they might tell the things that shall come to thee.", [], []⟩, -- Isa.47.13
-  ⟨"Behold they are as stubble, fire hath burnt them, they shall not deliver themselves from the power of the dames: there are no coals wherewith they may be warmed, nor fire, that they may sit thereat.", [], []⟩, -- Isa.47.14
-  ⟨"Such are all the things become to thee, in which thou best laboured: thy merchants from thy youth, every one hath erred in his own way, there is none that can save thee.", [], []⟩ -- Isa.47.15
+  ⟨"Thou hast failed in the multitude of thy counsels: let now the astrologers stand and save thee, they that gazed at the stars, and counted the months, that from them they might tell the things that shall come to thee.", [], []⟩, -- Isa.47.13
+  ⟨"Behold they are as stubble, fire hath burnt them, they shall not deliver themselves from the power of the flames: there are no coals wherewith they may be warmed, nor fire, that they may sit thereat.", [], []⟩, -- Isa.47.14
+  ⟨"Such are all the things become to thee, in which thou hast laboured: thy merchants from thy youth, every one hath erred in his own way, there is none that can save thee.", [], []⟩ -- Isa.47.15
 ]
 
 def chapter48 : Chapter := #[
@@ -1153,7 +1153,7 @@ def chapter49 : Chapter := #[
   ⟨"Lift up thy eyes round about, and see all these are gathered together, they are come to thee: I live, saith the Lord, thou shalt be clothed with all these as with an ornament, and as a bride thou shalt put them about thee.", [.«lord», .«lord-douay»], []⟩, -- Isa.49.18
   ⟨"For thy deserts, and thy desolate places, and the land of thy destruction shall now be too narrow by reason of the inhabitants, and they that swallowed thee up shall be chased far away.", [], []⟩, -- Isa.49.19
   ⟨"The children of thy barrenness shall still say in thy ears: The place is too strait for me, make me room to dwell in.", [], []⟩, -- Isa.49.20
-  ⟨"And thou shalt-say in thy heart: Who hath begotten these? I was barren and brought not forth, led away, and captive: and who hath brought up these? I was destitute and alone: and these, where were they?", [], []⟩, -- Isa.49.21
+  ⟨"And thou shalt say in thy heart: Who hath begotten these? I was barren and brought not forth, led away, and captive: and who hath brought up these? I was destitute and alone: and these, where were they?", [], []⟩, -- Isa.49.21
   ⟨"Thus saith the Lord God: Behold I will lift up my hand to the Gentiles, and will set up my standard to the people. And they shall bring thy sons in their arms, and carry thy daughters upon their shoulders.", [.«gentile», .«god», .«lord», .«lord-douay»], []⟩, -- Isa.49.22
   ⟨"And kings shall be thy nursing fathers, and queens thy nurses: they shall worship thee with their face toward the earth, and they shall lick up the dust of thy feet. And thou shalt know that I am the Lord, for they shall not be confounded that wait for him.", [.«lord», .«lord-douay»], []⟩, -- Isa.49.23
   ⟨"Shall the prey be taken from the strong? or can that which was taken by the mighty be delivered?", [], []⟩, -- Isa.49.24
@@ -1172,7 +1172,7 @@ def chapter50 : Chapter := #[
   ⟨"He is near that justifieth me, who will contend with me? let us stand together, who is my adversary? let him come near to me.", [], []⟩, -- Isa.50.8
   ⟨"Behold the Lord God is my helper: who is he that shall condemn me? Lo, they shall all be destroyed as a garment, the moth shall eat them up.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.50.9
   ⟨"Who is there among you that feareth the Lord, that heareth the voice of his servant, that hath walked in darkness, and hath no light? let him hope in the name of the Lord, and lean upon his God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.50.10
-  ⟨"Behold all you that kindle a fire, encompassed with dames, walk in the light of your fire, and in the dames which you have kindled: this is done to you by my hand, you shall sleep in sorrows.", [], []⟩ -- Isa.50.11
+  ⟨"Behold all you that kindle a fire, encompassed with flames, walk in the light of your fire, and in the flames which you have kindled: this is done to you by my hand, you shall sleep in sorrows.", [], []⟩ -- Isa.50.11
 ]
 
 def chapter51 : Chapter := #[
@@ -1183,12 +1183,12 @@ def chapter51 : Chapter := #[
   ⟨"My just one is near at hand, my saviour is gone forth, and my arms shall judge the people: the islands shall look for me, and shall patiently wait for my arm.", [], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.51.5
   ⟨"Lift up your eyes to heaven, and look down to the earth beneath: for the heavens shall vanish like smoke, and the earth shall be worn away like a garment, and the inhabitants thereof shall perish in like manner: but my salvation shall be for ever, and my justice shall not fail.", [], []⟩, -- Isa.51.6
   ⟨"Hearken to me, you that know what is just, my people who have my law in your heart: fear ye not the reproach of men, and be not afraid of their blasphemies.", [], []⟩, -- Isa.51.7
-  ⟨"For the worm shall eat them up as a garment: and the moth shall consume them as wool: but my salvation shall be for ever, and my justice from generation to generation,", [], []⟩, -- Isa.51.8
+  ⟨"For the worm shall eat them up as a garment: and the moth shall consume them as wool: but my salvation shall be for ever, and my justice from generation to generation.", [], []⟩, -- Isa.51.8
   ⟨"Arise, arise, put on strength, O thou arm of the Lord, arise as in the days of old, in the ancient generations. Hast not thou struck the proud one, and wounded the dragon?", [.«lord», .«lord-douay», .«rahab-h7294»], []⟩, -- Isa.51.9
   ⟨"Hast not thou dried up the sea, the water of the mighty deep, who madest the depth of the sea a way, that the delivered might pass over?", [], [.«Seas & shores», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.51.10
   ⟨"And now they that are redeemed by the Lord, shall return, and shall come into Sion singing praises, and joy everlasting shall be upon their heads, they shall obtain joy and gladness, sorrow and mourning shall flee away.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.51.11
   ⟨"I, I myself will comfort you: who art thou, that thou shouldst be afraid of a mortal man, and of the son of man, who shall wither away like grass?", [], []⟩, -- Isa.51.12
-  ⟨"And thou hast forgotten the Lord thy maker, who stretched out the heavens, and founded the earth: and thee hast been afraid continually all the day at the presence of his fury who afflicted thee, and had prepared himself to destroy thee: where is now the fury of the oppressor?", [.«lord», .«lord-douay»], []⟩, -- Isa.51.13
+  ⟨"And thou hast forgotten the Lord thy maker, who stretched out the heavens, and founded the earth: and thou hast been afraid continually all the day at the presence of his fury who afflicted thee, and had prepared himself to destroy thee: where is now the fury of the oppressor?", [.«lord», .«lord-douay»], []⟩, -- Isa.51.13
   ⟨"He shall quickly come that is going to open unto you, and he shall not kill unto utter destruction, neither shall his bread fail.", [.«sheol»], []⟩, -- Isa.51.14
   ⟨"But I am the Lord thy God, who trouble the sea, and the waves thereof swell: the Lord of hosts is my name.", [.«god», .«lord», .«lord-douay»], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.51.15
   ⟨"I have put my words in thy mouth, and have protected thee in the shadow of my hand, that thou mightest plant the heavens, and found the earth: and mightest say to Sion: Thou art my people.", [.«jerusalem», .«sion»], []⟩, -- Isa.51.16
@@ -1196,7 +1196,7 @@ def chapter51 : Chapter := #[
   ⟨"There is none that can uphold her among all the children that she hath brought forth: and there is none that taketh her by the hand among all the children that she hath brought up.", [], []⟩, -- Isa.51.18
   ⟨"There are two things that have happened to thee: who shall be sorry for thee? desolation, and destruction, and the famine, and the sword, who shall comfort thee?", [], []⟩, -- Isa.51.19
   ⟨"Thy children are cast forth, they have slept at the head of all the ways, as the wild ox that is snared: full of the indignation of the Lord, of the rebuke of thy God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.51.20
-  ⟨"Therefore hear this, thou poor little one, and thou that art drunk but no with wine.", [], []⟩, -- Isa.51.21
+  ⟨"Therefore hear this, thou poor little one, and thou that art drunk but not with wine.", [], []⟩, -- Isa.51.21
   ⟨"Thus saith thy Sovereign the Lord and thy God, who will fight for his people: Behold I have taken out of thy hand the cup of dead sleep, the dregs of the cup of my indignation, thou shalt not drink it again any more.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.51.22
   ⟨"And I will put it in the hand of them that have oppressed thee, and have said to thy soul: Bow down, that we may go over: and thou hast laid thy body as the ground, and as a way to them that went over.", [], []⟩ -- Isa.51.23
 ]
@@ -1211,7 +1211,7 @@ def chapter52 : Chapter := #[
   ⟨"How beautiful upon the mountains are the feet of him that bringeth good tidings, and that preacheth peace: of him that sheweth forth good, that preacheth salvation, that saith to Sion: Thy God shall reign!", [.«god», .«jerusalem», .«lord», .«sion»], []⟩, -- Isa.52.7
   ⟨"The voice of thy watchmen: they have lifted up their voice, they shall praise together: for they shall see eye to eye when the Lord shall convert Sion.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.52.8
   ⟨"Rejoice, and give praise together, O ye deserts of Jerusalem: for the Lord hath comforted his people: he hath redeemed Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.52.9
-  ⟨"The Lord hath prepared his holy arm in the sight of all the Gentiles: and all the ends of the earth shall see the salvation of our God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.52.10
+  ⟨"The Lord hath prepared his holy arm in the sight of all the Gentiles: and all the ends of the earth shall see the salvation of our God.", [.«gentile», .«god», .«lord», .«lord-douay»], []⟩, -- Isa.52.10
   ⟨"Depart, depart, go ye out from thence, touch no unclean thing: go out of the midst of her, be ye clean, you that carry the vessels of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Isa.52.11
   ⟨"For you shall not go out in a tumult, neither shall you make haste by flight: For the Lord will go before you, and the God of Israel will gather you together.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.52.12
   ⟨"Behold my servant shall understand, he shall be exalted, and extolled, and shall be exceeding high.", [], []⟩, -- Isa.52.13
@@ -1221,7 +1221,7 @@ def chapter52 : Chapter := #[
 
 def chapter53 : Chapter := #[
   ⟨"Who hath believed our report? and to whom is the arm of the Lord revealed?", [.«lord», .«lord-douay»], []⟩, -- Isa.53.1
-  ⟨"And he shall grow up as a tender plant before him, and as a root out of a thirsty ground: there is no beauty in him, nor comeliness: and we have seen him, and there was no sightliness, that we should be desirous of him:", [], []⟩, -- Isa.53.2
+  ⟨"And he shall grow up as a tender plant before him, and as a root out of a thirsty ground: there is no beauty in him, nor comeliness: and we have seen him, and there was no sightliness, that we should be desirous of him:", [], [.«Water in Isaiah»]⟩, -- Isa.53.2
   ⟨"Despised, and the most abject of men, a man of sorrows, and acquainted with infirmity: and his look was as it were hidden and despised, whereupon we esteemed him not.", [], []⟩, -- Isa.53.3
   ⟨"Surely he hath borne our infirmities and carried our sorrows: and we have thought him as it were a leper, and as one struck by God and afflicted.", [.«god», .«lord»], []⟩, -- Isa.53.4
   ⟨"But he was wounded for our iniquities, he was bruised for our sins: the chastisement of our peace was upon him, and by his bruises we are healed.", [], []⟩, -- Isa.53.5
@@ -1240,8 +1240,8 @@ def chapter54 : Chapter := #[
   ⟨"For thou shalt pass on to the right hand, and to the left: and thy seed shall inherit the Gentiles, and shall inhabit the desolate cities.", [.«gentile»], []⟩, -- Isa.54.3
   ⟨"Fear not, for thou shalt not be confounded, nor blush: for thou shalt not be put to shame, because thou shalt forget the shame of thy youth, and shalt remember no more the reproach of thy widowhood.", [], []⟩, -- Isa.54.4
   ⟨"For he that made thee shall rule over thee, the Lord of hosts is his name: and thy Redeemer, the Holy One of Israel, shall be called the God of all the earth.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.54.5
-  ⟨"For the Lord hath called thee as woman forsaken and mourning in spirit, and as a wife cast off from her youth, said thy God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.54.6
-  ⟨"For a, small moment have I forsaken thee, but with great mercies will I gather thee.", [], []⟩, -- Isa.54.7
+  ⟨"For the Lord hath called thee as a woman forsaken and mourning in spirit, and as a wife cast off from her youth, said thy God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.54.6
+  ⟨"For a small moment have I forsaken thee, but with great mercies will I gather thee.", [], []⟩, -- Isa.54.7
   ⟨"In a moment of indignation have I hid my face a little while from thee, but with everlasting kindness have I had mercy on thee, said the Lord thy Redeemer.", [.«lord», .«lord-douay»], []⟩, -- Isa.54.8
   ⟨"This thing is to me as in the days of Noe, to whom I swore, that I would no more bring in the waters of Noe upon the earth: so have I sworn not to be angry with thee, and not to rebuke thee.", [.«noah», .«noe»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.54.9
   ⟨"For the mountains shall be moved, and the hills shall tremble; but my mercy shall not depart from thee, and the covenant of my peace shall not be moved: said the Lord that hath mercy on thee.", [.«lord», .«lord-douay»], []⟩, -- Isa.54.10
@@ -1258,7 +1258,7 @@ def chapter55 : Chapter := #[
   ⟨"All you that thirst, come to the waters: and you that have no money make haste, buy, and eat: come ye, buy wine and milk without money, and without any price.", [], [.«Wells & water», .«Water in Isaiah», .«Story passages»]⟩, -- Isa.55.1
   ⟨"Why do you spend money for that which is not bread, and your labour for that which doth not satisfy you? Hearken diligently to me, and eat that which is good, and your soul shall be delighted in fatness.", [], [.«Water in Isaiah», .«Wells & water», .«Story passages»]⟩, -- Isa.55.2
   ⟨"Incline your ear and come to me: hear and your soul shall live, and I will make an everlasting covenant with you, the faithful mercies of David.", [.«david», .«david-douay»], [.«Water in Isaiah», .«Wells & water», .«Story passages»]⟩, -- Isa.55.3
-  ⟨"Behold I have given him for a witness to the people, for a leader and a master to the Gentiles.", [], []⟩, -- Isa.55.4
+  ⟨"Behold I have given him for a witness to the people, for a leader and a master to the Gentiles.", [.«gentile»], []⟩, -- Isa.55.4
   ⟨"Behold thou shalt call a nation, which thou knewest not: and the nations that knew not thee shall run to thee, because of the Lord thy God, and for the Holy One of Israel, for he hath glorified thee.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.55.5
   ⟨"Seek ye the Lord, while he may be found: call upon him, while he is near.", [.«lord», .«lord-douay»], []⟩, -- Isa.55.6
   ⟨"Let the wicked forsake his way, and the unjust man his thoughts, and let him return to the Lord, and he will have mercy on him, and to our God: for he is bountiful to forgive.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.55.7
@@ -1266,7 +1266,7 @@ def chapter55 : Chapter := #[
   ⟨"For as the heavens are exalted above the earth, so are my ways exalted above your ways, and my thoughts above your thoughts.", [], []⟩, -- Isa.55.9
   ⟨"And as the rain and the snow come down from heaven, and return no more thither, but soak the earth, and water it, and make it to spring, and give seed to the sower, and bread to the eater:", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.55.10
   ⟨"So shall my word be, which shall go forth from my mouth: it shall not return to me void, but it shall do whatsoever I please, and shall prosper in the things for which I sent it.", [], []⟩, -- Isa.55.11
-  ⟨"For you shall go out with joy, and be led forth with peace: the mountains and the hills shall sing praise before yen, and all the trees of the country shall clap their hands.", [], []⟩, -- Isa.55.12
+  ⟨"For you shall go out with joy, and be led forth with peace: the mountains and the hills shall sing praise before you, and all the trees of the country shall clap their hands.", [], []⟩, -- Isa.55.12
   ⟨"Instead of the shrub, shall come up the fir tree, and instead of the nettle, shall come up the myrtle tree: and the Lord shall be named for an everlasting sign, that shall not be taken away.", [.«lord», .«lord-douay»], []⟩ -- Isa.55.13
 ]
 
@@ -1281,7 +1281,7 @@ def chapter56 : Chapter := #[
   ⟨"The Lord God, who gathereth the scattered of Israel, saith: I will still gather unto him his congregation.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.56.8
   ⟨"All ye beasts of the field come to devour, all ye beasts of the forest.", [], []⟩, -- Isa.56.9
   ⟨"His watchmen are all blind, they are all ignorant: dumb dogs not able to bark, seeing vain things, sleeping and loving dreams.", [], []⟩, -- Isa.56.10
-  ⟨"And meet impudent dogs, they never had enough: the shepherds themselves knew no understanding: all have turned aside into their own way, every one after his own gain, from the first even to the last.", [], []⟩, -- Isa.56.11
+  ⟨"And most impudent dogs, they never had enough: the shepherds themselves knew no understanding: all have turned aside into their own way, every one after his own gain, from the first even to the last.", [], []⟩, -- Isa.56.11
   ⟨"Come, let us take wine, and be filled with drunkenness: and it shall be as today, so also tomorrow, and much more.", [], []⟩ -- Isa.56.12
 ]
 
@@ -1293,7 +1293,7 @@ def chapter57 : Chapter := #[
   ⟨"Who seek your comfort in idols under every green tree, sacrificing children in the torrents, under the high rocks?", [], [.«Rivers & crossings», .«Water in Isaiah»]⟩, -- Isa.57.5
   ⟨"In the parts of the torrent is thy portion, this is thy lot: and thou hast poured out libations to them, thou hast offered sacrifice. Shall I not be angry at these things?", [], [.«Rivers & crossings», .«Water in Isaiah»]⟩, -- Isa.57.6
   ⟨"Upon a high and lofty mountain thou hast laid thy bed, and hast gone up thither to offer victims.", [], []⟩, -- Isa.57.7
-  ⟨"And behind the door, and behind the post thou best set up thy remembrance: for thou hast discovered thyself near me, and hast received an adulterer: thou hast enlarged thy bed, and made a covenant with them: thou hast loved their bed with open hand.", [], []⟩, -- Isa.57.8
+  ⟨"And behind the door, and behind the post thou hast set up thy remembrance: for thou hast discovered thyself near me, and hast received an adulterer: thou hast enlarged thy bed, and made a covenant with them: thou hast loved their bed with open hand.", [], []⟩, -- Isa.57.8
   ⟨"And thou hast adorned thyself for the king with ointment, and hast multiplied thy perfumes. Thou hast sent thy messengers far off, and wast debased even to hell.", [.«sheol»], []⟩, -- Isa.57.9
   ⟨"Thou hast been wearied in the multitude of thy ways: yet thou saidst not: I will rest: thou hast found life of thy hand, therefore thou hast not asked.", [], []⟩, -- Isa.57.10
   ⟨"For whom hast thou been solicitous and afraid, that thou hast lied, and hast not been mindful of me, nor thought on me in thy heart? for I am silent, and as one that seeth not, and thou hast forgotten me.", [], []⟩, -- Isa.57.11
@@ -1311,9 +1311,9 @@ def chapter57 : Chapter := #[
 
 def chapter58 : Chapter := #[
   ⟨"Cry, cease not, lift up thy voice like a trumpet, and shew my people their wicked doings, and the house of Jacob their sins.", [.«israel», .«jacob-douay»], []⟩, -- Isa.58.1
-  ⟨"For they seek me from day to day, sad desire to know my ways, as a nation that hath done justice, and hath not forsaken the judgment of their God: they ask of me the judgments of justice: they are willing to approach to God.", [.«god», .«lord»], []⟩, -- Isa.58.2
+  ⟨"For they seek me from day to day, and desire to know my ways, as a nation that hath done justice, and hath not forsaken the judgment of their God: they ask of me the judgments of justice: they are willing to approach to God.", [.«god», .«lord»], []⟩, -- Isa.58.2
   ⟨"Why have we fasted, and thou hast not regarded: have we humbled our souls, and thou hast not taken notice? Behold in the day of your fast your own will is found, and you exact of all your debtors.", [], []⟩, -- Isa.58.3
-  ⟨"Behold you fast for debates and strife. and strike with the fist wickedly. Do not fast as you have done until this day, to make your cry to be heard on high.", [], []⟩, -- Isa.58.4
+  ⟨"Behold you fast for debates and strife, and strike with the fist wickedly. Do not fast as you have done until this day, to make your cry to be heard on high.", [], []⟩, -- Isa.58.4
   ⟨"Is this such a fast as I have chosen: for a man to afflict his soul for a day? is this it, to wind his head about like a circle, and to spread sackcloth and ashes? wilt thou call this a fast, and a day acceptable to the Lord?", [.«lord», .«lord-douay»], []⟩, -- Isa.58.5
   ⟨"Is not this rather the fast that I have chosen? loose the bands of wickedness, undo the bundles that oppress, let them that are broken go free, and break asunder every burden.", [], []⟩, -- Isa.58.6
   ⟨"Deal thy bread to the hungry, and bring the needy and the harbourless into thy house: when thou shalt see one naked, cover him, and despise not thy own flesh.", [], [.«Water in Isaiah»]⟩, -- Isa.58.7
@@ -1340,30 +1340,30 @@ def chapter59 : Chapter := #[
   ⟨"We shall roar all of us like bears, and shall lament as mournful doves. We have looked for judgment, and there is none: for salvation, and it is far from us.", [], []⟩, -- Isa.59.11
   ⟨"For our iniquities are multiplied before thee, and our sins have testified against us: for our wicked doings are with us, and we have known our iniquities:", [], []⟩, -- Isa.59.12
   ⟨"In sinning and lying against the Lord: and we have turned away so that we went not after our God, but spoke calumny and transgression: we have conceived, and uttered from the heart, words of falsehood.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.59.13
-  ⟨"And judgment is turned away backward, and justice hath stood far off: because truth bath fallen down in the street, and equity could not come in.", [], []⟩, -- Isa.59.14
+  ⟨"And judgment is turned away backward, and justice hath stood far off: because truth hath fallen down in the street, and equity could not come in.", [], []⟩, -- Isa.59.14
   ⟨"And truth hath been forgotten: and he that departed from evil, lay open to be a prey: and the Lord saw, and it appeared evil in his eyes, because there is no judgment.", [.«lord», .«lord-douay»], []⟩, -- Isa.59.15
   ⟨"And he saw that there is not a man: and he stood astonished, because there is none to oppose himself: and his own arm brought salvation to him, and his own justice supported him.", [], []⟩, -- Isa.59.16
   ⟨"He put on justice as a breastplate, and a helmet of salvation upon his head: he put on the garments of vengeance, and was clad with zeal as with a cloak.", [], []⟩, -- Isa.59.17
   ⟨"As unto revenge, as it were to repay wrath to his adversaries, and a reward to his enemies: he will repay the like to the islands.", [], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.59.18
   ⟨"And they from the west, shall fear the name of the Lord: and they from the rising of the sun, his glory: when he shall come as a violent stream, which the spirit of the Lord driveth on:", [.«lord», .«lord-douay»], [.«Rivers & crossings», .«Water in Isaiah»]⟩, -- Isa.59.19
-  ⟨"And there shall come a, redeemer to Sion, and to them that return from iniquity in Jacob, saith the Lord.", [.«israel», .«jacob-douay», .«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.59.20
+  ⟨"And there shall come a redeemer to Sion, and to them that return from iniquity in Jacob, saith the Lord.", [.«israel», .«jacob-douay», .«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.59.20
   ⟨"This is my covenant with them, saith the Lord: My spirit that is in thee, and my words that I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed, saith the Lord, from henceforth and for ever.", [.«lord», .«lord-douay»], []⟩ -- Isa.59.21
 ]
 
 def chapter60 : Chapter := #[
-  ⟨"Arise, be enlightened, O Jerusalem: for thy light is come, and the glory of the Lord is risen upon thee.", [.«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.60.1
+  ⟨"Arise, be enlightened, O Jerusalem: for thy light is come, and the glory of the Lord is risen upon thee.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.60.1
   ⟨"For behold darkness shall cover the earth, and a mist the people: but the Lord shall arise upon thee, and his glory shall be seen upon thee.", [.«lord», .«lord-douay»], []⟩, -- Isa.60.2
   ⟨"And the Gentiles shall walk in thy light, and kings in the brightness of thy rising.", [.«gentile»], []⟩, -- Isa.60.3
   ⟨"Lift up thy eyes round about, and see: all these are gathered together, they are come to thee: thy sons shall come from afar, and thy daughters shall rise up at thy side.", [], []⟩, -- Isa.60.4
-  ⟨"Then shalt thou see, and abound, and thy heart shall wonder and be enlarged, when the multitude of the sea shall be converted to thee, the. strength of the Gentiles shall come to thee.", [.«gentile»], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.60.5
+  ⟨"Then shalt thou see, and abound, and thy heart shall wonder and be enlarged, when the multitude of the sea shall be converted to thee, the strength of the Gentiles shall come to thee.", [.«gentile»], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.60.5
   ⟨"The multitude of camels shall cover thee, the dromedaries of Madian and Epha: all they from Saba shall come, bringing gold and frankincense: and shewing forth praise to the Lord.", [.«epha», .«ephah-h5891j», .«lord», .«lord-douay», .«madian», .«midian», .«saba», .«sheba»], []⟩, -- Isa.60.6
   ⟨"All the flocks of Cedar shall be gathered together unto thee, the rams of Nabaioth shall minister to thee: they shall be offered upon my acceptable altar, and I will glorify the house of my majesty.", [.«kedar», .«nabaioth», .«nebaioth»], []⟩, -- Isa.60.7
   ⟨"Who are these, that fly as clouds, and as doves to their windows?", [], [.«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.60.8
   ⟨"For, the islands wait for me, and the ships of the sea in the beginning: that I may bring thy sons from afar: their silver, and their gold with them, to the name of the Lord thy God, and to the Holy One of Israel, because he hath glorified thee.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay», .«tarshish»], [.«Ships & boats», .«Seas & shores», .«Water in Isaiah», .«Fleets & trade»]⟩, -- Isa.60.9
   ⟨"And the children of strangers shall build up thy walls, and their kings shall minister to thee: for in my wrath have I struck thee, and in my reconciliation have I had mercy upon thee.", [], []⟩, -- Isa.60.10
   ⟨"And thy gates shall be open continually: they shall not be shut day nor night, that the strength of the Gentiles may be brought to thee, and their kings may be brought.", [.«gentile»], []⟩, -- Isa.60.11
-  ⟨"For the nation and the kingdom that will not serve thee, shall perish: and the Gentiles shall be wasted with desolation.", [], []⟩, -- Isa.60.12
-  ⟨"The glory of Libanus shall come to thee, the Ar tree, and the box tree, and the pine tree together, to beautify the place of my sanctuary: and I will glorify the place of my feet.", [.«lebanon», .«libanus»], []⟩, -- Isa.60.13
+  ⟨"For the nation and the kingdom that will not serve thee, shall perish: and the Gentiles shall be wasted with desolation.", [.«gentile»], []⟩, -- Isa.60.12
+  ⟨"The glory of Libanus shall come to thee, the fir tree, and the box tree, and the pine tree together, to beautify the place of my sanctuary: and I will glorify the place of my feet.", [.«lebanon», .«libanus»], []⟩, -- Isa.60.13
   ⟨"And the children of them that afflict thee, shall come bowing down to thee, and all that slandered thee shall worship the steps of thy feet, and shall call thee the city of the Lord, the Sion of the Holy One of Israel.", [.«israel», .«israel-douay», .«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.60.14
   ⟨"Because thou wast forsaken, and hated, and there was none that passed through thee, I will make thee to be an everlasting glory, a joy unto generation and generation:", [], []⟩, -- Isa.60.15
   ⟨"And thou shalt suck the milk of the Gentiles, and thou shalt be nursed with the breasts of kings: and thou shalt know that I am the Lord thy Saviour, and thy Redeemer, the Mighty One of Jacob.", [.«gentile», .«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Isa.60.16
@@ -1378,7 +1378,7 @@ def chapter60 : Chapter := #[
 def chapter61 : Chapter := #[
   ⟨"The spirit of the Lord is upon me, because the Lord hath anointed me: he hath sent me to preach to the meek, to heal the contrite of heart, and to preach a release to the captives, and deliverance to them that are shut up.", [.«lord», .«lord-douay»], []⟩, -- Isa.61.1
   ⟨"To proclaim the acceptable year of the Lord, and the day of vengeance of our God: to comfort all that mourn:", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.61.2
-  ⟨"To appoint to the mourners of Sion, and to give them a crown for ashes, the oil of joy for mourning, a garment of praise for the spirit of grief: and they shall be called in it the mighty ones of justice, the planting of the Lord to glorify hint.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.61.3
+  ⟨"To appoint to the mourners of Sion, and to give them a crown for ashes, the oil of joy for mourning, a garment of praise for the spirit of grief: and they shall be called in it the mighty ones of justice, the planting of the Lord to glorify him.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Isa.61.3
   ⟨"And they shall build the places that have been waste from of old, and shall raise up ancient ruins, and shall repair the desolate cities, that were destroyed for generation and generation.", [], []⟩, -- Isa.61.4
   ⟨"And strangers shall stand and shall feed your flocks: and the sons of strangers shall be your husbandmen, and the dressers of your vines.", [], []⟩, -- Isa.61.5
   ⟨"But you shall be called the priests of the Lord: to you it shall be said: Ye ministers of our God: you shall eat the riches of the Gentiles, and you shall pride yourselves in their glory.", [.«gentile», .«god», .«lord», .«lord-douay»], []⟩, -- Isa.61.6
@@ -1395,7 +1395,7 @@ def chapter62 : Chapter := #[
   ⟨"And thou shalt be a crown of glory in the hand of the Lord, and a royal diadem in the hand of thy God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.62.3
   ⟨"Thou shalt no more be called Forsaken: and thy land shall no more be called Desolate: but thou shalt be called My pleasure in her, and thy land inhabited. Because the Lord hath been well pleased with thee: and thy land shall be inhabited.", [.«jerusalem», .«lord», .«lord-douay»], []⟩, -- Isa.62.4
   ⟨"For the young man shall dwell with the virgin, and thy children shall dwell in thee. And the bridegroom shall rejoice over the bride, and thy God shall rejoice over thee.", [.«god», .«lord»], []⟩, -- Isa.62.5
-  ⟨"Upon thy wails, O Jerusalem, I have appointed watchmen all the day, and all the night, they shall never hold their peace. You that are mindful of the Lord, hold not your peace,", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.62.6
+  ⟨"Upon thy walls, O Jerusalem, I have appointed watchmen all the day, and all the night, they shall never hold their peace. You that are mindful of the Lord, hold not your peace,", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Isa.62.6
   ⟨"And give him no silence till he establish, and till he make Jerusalem a praise in the earth.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Isa.62.7
   ⟨"The Lord hath sworn by his right hand, and by the arm of his strength: Surely I will no more give thy corn to be meat for thy enemies: and the sons of the strangers shall not drink thy wine, for which thou hast laboured.", [.«lord», .«lord-douay»], []⟩, -- Isa.62.8
   ⟨"For they that gather it, shall eat it, and shall praise the Lord: and they that bring it together, shall drink it in my holy courts.", [.«lord», .«lord-douay»], []⟩, -- Isa.62.9
@@ -1407,7 +1407,7 @@ def chapter62 : Chapter := #[
 def chapter63 : Chapter := #[
   ⟨"Who is this that cometh from Edom, with dyed garments from Bosra, this beautiful one in his robe, walking in the greatness of his strength. I, that speak justice, and am a defender to save.", [.«bosra», .«bozrah», .«edom»], []⟩, -- Isa.63.1
   ⟨"Why then is thy apparel red, and thy garments like theirs that tread in the winepress?", [], []⟩, -- Isa.63.2
-  ⟨"I have trodden the winepress alone, and of the Gentiles there is not a man with me: I have trampled on them in my indignation, and have trodden them down in my wrath, and their blood is sprinkled upon my garments, and I have stained all my apparel.", [], []⟩, -- Isa.63.3
+  ⟨"I have trodden the winepress alone, and of the Gentiles there is not a man with me: I have trampled on them in my indignation, and have trodden them down in my wrath, and their blood is sprinkled upon my garments, and I have stained all my apparel.", [.«gentile»], []⟩, -- Isa.63.3
   ⟨"For the day of vengeance is in my heart, the year of my redemption is come.", [], []⟩, -- Isa.63.4
   ⟨"I looked about, and there was none to help: I sought, and there was none to give aid: and my own arm hath saved for me, and my indignation itself hath helped me.", [], []⟩, -- Isa.63.5
   ⟨"And I have trodden down the people in my wrath, and have made them drunk in my indignation, and have brought down their strength to the earth.", [], []⟩, -- Isa.63.6
@@ -1417,7 +1417,7 @@ def chapter63 : Chapter := #[
   ⟨"But they provoked to wrath, and afflicted the spirit of his Holy One: and he was turned to be their enemy, and he fought against them.", [], []⟩, -- Isa.63.10
   ⟨"And he remembered the days of old of Moses, and of his people: Where is he that brought them up out of the sea, with the shepherds of his flock? where is he that put in the midst of them the spirit of his Holy One?", [.«moses», .«moses-douay»], [.«Seas & shores», .«Water in Isaiah»]⟩, -- Isa.63.11
   ⟨"He that brought out Moses by the right hand, by the arm of his majesty: that divided the waters before them, to make himself an everlasting name.", [.«moses», .«moses-douay»], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.63.12
-  ⟨"He that led them out through the deep, as a horse in the wilderness that stumbleth not.", [], []⟩, -- Isa.63.13
+  ⟨"He that led them out through the deep, as a horse in the wilderness that stumbleth not.", [], [.«Water in Isaiah»]⟩, -- Isa.63.13
   ⟨"As a beast that goeth down in the field, the spirit of the Lord was their leader: so didst thou lead thy people to make thyself a glorious name.", [.«lord», .«lord-douay»], []⟩, -- Isa.63.14
   ⟨"Look down from heaven, and behold from thy holy habitation and the place of thy glory: where is thy zeal, and thy strength, the multitude of thy bowels, and of thy mercies? they have held back themselves from me.", [], []⟩, -- Isa.63.15
   ⟨"For thou art our father, and Abraham hath not known us, and Israel hath been ignorant of us: thou, O Lord, art our father, our redeemer, from everlasting is thy name.", [.«abraham», .«abraham-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.63.16
@@ -1451,14 +1451,14 @@ def chapter65 : Chapter := #[
   ⟨"Your iniquities, and the iniquities of your fathers together, saith the Lord, who have sacrificed upon the mountains, and have reproached me upon the hills; and I will measure back their first work in their bosom.", [.«lord», .«lord-douay»], []⟩, -- Isa.65.7
   ⟨"Thus saith the Lord: As if a grain be found in a cluster, and it be said: Destroy it not, because it is a blessing: so will I do for the sake of my servants, that I may not destroy the whole.", [.«lord», .«lord-douay»], []⟩, -- Isa.65.8
   ⟨"And I will bring forth a seed out of Jacob, and out of Juda a possessor of my mountains: and my elect shall inherit it, and my servants shall dwell there.", [.«israel», .«jacob-douay», .«juda», .«judah»], []⟩, -- Isa.65.9
-  ⟨"And the plains shall be turned to folds of hocks, and the valley of Achor into a place for the herds to lie down in, for my people that have sought me.", [.«achor», .«achor-valley», .«sharon»], []⟩, -- Isa.65.10
+  ⟨"And the plains shall be turned to folds of flocks, and the valley of Achor into a place for the herds to lie down in, for my people that have sought me.", [.«achor», .«achor-valley», .«sharon»], []⟩, -- Isa.65.10
   ⟨"And you, that have forsaken the Lord, that have forgotten my holy mount, that set a table for fortune, and offer libations upon it,", [.«destiny», .«fortune», .«lord», .«lord-douay»], []⟩, -- Isa.65.11
   ⟨"I will number you in the sword, and you shall all fall by slaughter: because I called and you did not answer: I spoke, and you did not hear: and you did evil in my eyes, and you have chosen the things that displease me.", [], []⟩, -- Isa.65.12
-  ⟨"Therefore thus saith the Lord God: Behold my servants shall eat, and you shall be hungry: behold my servants shall drink, and you shall be thirsty.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.65.13
+  ⟨"Therefore thus saith the Lord God: Behold my servants shall eat, and you shall be hungry: behold my servants shall drink, and you shall be thirsty.", [.«god», .«lord», .«lord-douay»], [.«Water in Isaiah»]⟩, -- Isa.65.13
   ⟨"Behold my servants shall rejoice, and you shall be confounded: behold my servants shall praise for joyfulness of heart, and you shall cry for sorrow of heart, and shall howl for grief of spirit.", [], []⟩, -- Isa.65.14
   ⟨"And you shall leave your name for an execration to my elect: and the Lord God shall slay thee, and call his servants by another name.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.65.15
   ⟨"In which he that is blessed upon the earth, shall be blessed in God, amen: and he that sweareth in the earth, shall swear by God, amen: because the former distresses are forgotten, and because they are hid from my eyes.", [.«god», .«lord»], []⟩, -- Isa.65.16
-  ⟨"For behold I create new heavens, and a new earth: and the former things shall not be in remembrance, and they shell not come upon the heart.", [], []⟩, -- Isa.65.17
+  ⟨"For behold I create new heavens, and a new earth: and the former things shall not be in remembrance, and they shall not come upon the heart.", [], []⟩, -- Isa.65.17
   ⟨"But you shall be glad and rejoice for ever in these things, which I create: for behold I create Jerusalem a rejoicing, and the people thereof joy.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Isa.65.18
   ⟨"And I will rejoice in Jerusalem, and joy in my people, and the voice of weeping shall no more be heard in her, nor the voice of crying.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Isa.65.19
   ⟨"There shall no more be an infant of days there, nor an old man that shall not fill up his days: for the child shall die a hundred years old, and the sinner being a hundred years old shall be accursed.", [], []⟩, -- Isa.65.20

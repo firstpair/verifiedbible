@@ -5939,6 +5939,7 @@ def Key.«saredatha» : Key := .entry Catalog.«saredatha»
 def Key.«saredites» : Key := .entry Catalog.«saredites»
 def Key.«sarephta» : Key := .entry Catalog.«sarephta»
 def Key.«sares» : Key := .entry Catalog.«sares»
+def Key.«sargon» : Key := .person "sargon" Catalog.«sargon»
 def Key.«saria» : Key := .entry Catalog.«saria»
 def Key.«sarid» : Key := .entry Catalog.«sarid»
 def Key.«sarion» : Key := .entry Catalog.«sarion»
