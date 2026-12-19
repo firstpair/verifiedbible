@@ -45,11 +45,11 @@ def chapter2 : Chapter := #[
   ⟨"And they were all amazed, and wondered, saying: Behold, are not all these, that speak, Galileans?", [.«galileans», .«galilee»], []⟩, -- Act.2.7
   ⟨"And how have we heard, every man our own tongue wherein we were born?", [], []⟩, -- Act.2.8
   ⟨"Parthians, and Medes, and Elamites, and inhabitants of Mesopotamia, Judea, and Cappadocia, Pontus and Asia,", [.«asia», .«asia-douay», .«cappadocia», .«elam», .«elamites», .«judea», .«judea-douay», .«medes», .«media», .«mesopotamia», .«mesopotamia-douay», .«parthians», .«pontus»], []⟩, -- Act.2.9
-  ⟨"Phrygia, and Pamphylia, Egypt, and the parts of Libya about Cyrene, and strangers of Rome,", [.«cyrene», .«cyrene-douay», .«egypt», .«egypt-douay», .«judah», .«libya», .«libya-douay», .«pamphylia», .«pamphylia-douay», .«phrygia», .«rome», .«rome-douay»], []⟩, -- Act.2.10
+  ⟨"Phrygia, and Pamphylia, Egypt, and the parts of Libya about Cyrene, and strangers of Rome,", [.«cyrene», .«cyrene-douay», .«egypt», .«egypt-douay», .«libya», .«libya-douay», .«pamphylia», .«pamphylia-douay», .«phrygia», .«rome», .«rome-douay»], []⟩, -- Act.2.10
   ⟨"Jews also, and proselytes, Cretes, and Arabians: we have heard them speak in our own tongues the wonderful works of God.", [.«arabia», .«arabians», .«caphtor», .«cretes», .«god», .«jews», .«judah», .«lord»], []⟩, -- Act.2.11
   ⟨"And they were all astonished, and wondered, saying one to another: What meaneth this?", [], []⟩, -- Act.2.12
   ⟨"But others mocking, said: These men are full of new wine.", [], []⟩, -- Act.2.13
-  ⟨"But Peter standing up with the eleven, lifted up his voice, and spoke to them: Ye men of Judea, and all you that dwell in Jerusalem, be this known to you, and with your ears receive my words.", [.«jerusalem», .«jerusalem-douay», .«judah», .«judea-douay», .«peter»], []⟩, -- Act.2.14
+  ⟨"But Peter standing up with the eleven, lifted up his voice, and spoke to them: Ye men of Judea, and all you that dwell in Jerusalem, be this known to you, and with your ears receive my words.", [.«jerusalem», .«jerusalem-douay», .«judah», .«judea», .«judea-douay», .«peter»], []⟩, -- Act.2.14
   ⟨"For these are not drunk, as you suppose, seeing it is but the third hour of the day:", [], []⟩, -- Act.2.15
   ⟨"But this is that which was spoken of by the prophet Joel:", [.«joel-h3100t»], []⟩, -- Act.2.16
   ⟨"And it shall come to pass, in the last days, (saith the Lord,) I will pour out of my Spirit upon all flesh: and your sons and your daughters shall prophesy, and your young men shall see visions, and your old men shall dream dreams.", [.«lord», .«lord-douay»], []⟩, -- Act.2.17
@@ -61,7 +61,7 @@ def chapter2 : Chapter := #[
   ⟨"This same being delivered up, by the determinate counsel and foreknowledge of God, you by the hands of wicked men have crucified and slain.", [.«god», .«lord»], []⟩, -- Act.2.23
   ⟨"Whom God hath raised up, having loosed the sorrows of hell, as it was impossible that he should be holden by it.", [.«god», .«lord»], []⟩, -- Act.2.24
   ⟨"For David saith concerning him: I foresaw the Lord before my face: because he is at my right hand, that I may not be moved.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Act.2.25
-  ⟨"For this my heart hath been glad, and any tongue hath rejoiced: moreover my flesh also shall rest in hope.", [], []⟩, -- Act.2.26
+  ⟨"For this my heart hath been glad, and my tongue hath rejoiced: moreover my flesh also shall rest in hope.", [], []⟩, -- Act.2.26
   ⟨"Because thou wilt not leave my soul in hell, nor suffer thy Holy One to see corruption.", [.«sheol»], []⟩, -- Act.2.27
   ⟨"Thou hast made known to me the ways of life: thou shalt make me full of joy with thy countenance.", [], []⟩, -- Act.2.28
   ⟨"Ye men, brethren, let me freely speak to you of the patriarch David; that he died, and was buried; and his sepulchre is with us to this present day.", [.«david», .«david-douay»], []⟩, -- Act.2.29
@@ -78,7 +78,7 @@ def chapter2 : Chapter := #[
   ⟨"And with very many other words did he testify and exhort them, saying: Save yourselves from this perverse generation.", [], [.«Baptism in Acts»]⟩, -- Act.2.40
   ⟨"They therefore that received his word, were baptized; and there were added in that day about three thousand souls.", [], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.2.41
   ⟨"And they were persevering in the doctrine of the apostles, and in the communication of the breaking of bread, and in prayers.", [], []⟩, -- Act.2.42
-  ⟨"And fear came upon every soul: many wonders also and signs were done by the apostles in Jerusalem, and there was great fear in all.", [.«jerusalem-douay»], []⟩, -- Act.2.43
+  ⟨"And fear came upon every soul: many wonders also and signs were done by the apostles in Jerusalem, and there was great fear in all.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.2.43
   ⟨"And all they that believed, were together, and had all things common.", [], []⟩, -- Act.2.44
   ⟨"Their possessions and goods they sold, and divided them to all, according as every one had need.", [], []⟩, -- Act.2.45
   ⟨"And continuing daily with one accord in the temple, and breaking bread from house to house, they took their meat with gladness and simplicity of heart;", [], []⟩, -- Act.2.46
@@ -87,21 +87,21 @@ def chapter2 : Chapter := #[
 
 def chapter3 : Chapter := #[
   ⟨"Now Peter and John went up into the temple at the ninth hour of prayer.", [.«john-douay», .«john-g2491h», .«peter»], []⟩, -- Act.3.1
-  ⟨"And a certain man who was lame from his mother’s womb, was carried: whom they laid every day at the gate of the temple, which is called Beautiful, that he might ask alms of them that went into the temple.", [.«beautiful-gate»], []⟩, -- Act.3.2
-  ⟨"He, when he had seen Peter and John about to go into the temple, asked to receive an alms.", [.«john-douay», .«john-g2491h», .«peter»], []⟩, -- Act.3.3
-  ⟨"But Peter with John fastening his eyes upon him, said: Look upon us.", [.«john-douay», .«john-g2491h», .«peter»], []⟩, -- Act.3.4
-  ⟨"But he looked earnestly upon them, hoping that he should receive something of them.", [], []⟩, -- Act.3.5
-  ⟨"But Peter said: Silver and gold I have none; but what I have, I give thee: In the name of Jesus Christ of Nazareth, arise, and walk.", [.«jesus», .«jesus-douay», .«nazareth», .«peter»], []⟩, -- Act.3.6
-  ⟨"And taking him by the right hand, he lifted him up, and forthwith his feet and soles received strength.", [], []⟩, -- Act.3.7
-  ⟨"And he leaping up, stood, and walked, and went in with them into the temple, walking, and leaping, and praising God.", [.«god», .«lord»], []⟩, -- Act.3.8
-  ⟨"And all the people saw him walking and praising God.", [.«god», .«lord»], []⟩, -- Act.3.9
-  ⟨"And they knew him, that it was he who sat begging alms at the Beautiful gate of the temple: and they were filled with wonder and amazement at that which had happened to him.", [.«beautiful-gate»], []⟩, -- Act.3.10
-  ⟨"And as he held Peter and John, all the people ran to them to the porch which is called Solomon’s, greatly wondering.", [.«john-douay», .«john-g2491h», .«peter», .«solomon-douay», .«solomon-s-portico»], []⟩, -- Act.3.11
-  ⟨"But Peter seeing, made answer to the people: Ye men of Israel, why wonder you at this? or why look you upon us, as if by our strength or power we had made this man to walk?", [.«israel», .«israel-douay», .«peter»], []⟩, -- Act.3.12
+  ⟨"And a certain man who was lame from his mother’s womb, was carried: whom they laid every day at the gate of the temple, which is called Beautiful, that he might ask alms of them that went into the temple.", [.«beautiful-gate», .«man-beautiful-gate»], []⟩, -- Act.3.2
+  ⟨"He, when he had seen Peter and John about to go into the temple, asked to receive an alms.", [.«john-douay», .«john-g2491h», .«man-beautiful-gate», .«peter»], []⟩, -- Act.3.3
+  ⟨"But Peter with John fastening his eyes upon him, said: Look upon us.", [.«john-douay», .«john-g2491h», .«man-beautiful-gate», .«peter»], []⟩, -- Act.3.4
+  ⟨"But he looked earnestly upon them, hoping that he should receive something of them.", [.«man-beautiful-gate»], []⟩, -- Act.3.5
+  ⟨"But Peter said: Silver and gold I have none; but what I have, I give thee: In the name of Jesus Christ of Nazareth, arise, and walk.", [.«jesus», .«jesus-douay», .«man-beautiful-gate», .«nazareth», .«peter»], []⟩, -- Act.3.6
+  ⟨"And taking him by the right hand, he lifted him up, and forthwith his feet and soles received strength.", [.«man-beautiful-gate»], []⟩, -- Act.3.7
+  ⟨"And he leaping up, stood, and walked, and went in with them into the temple, walking, and leaping, and praising God.", [.«god», .«lord», .«man-beautiful-gate»], []⟩, -- Act.3.8
+  ⟨"And all the people saw him walking and praising God.", [.«god», .«lord», .«man-beautiful-gate»], []⟩, -- Act.3.9
+  ⟨"And they knew him, that it was he who sat begging alms at the Beautiful gate of the temple: and they were filled with wonder and amazement at that which had happened to him.", [.«beautiful-gate», .«man-beautiful-gate»], []⟩, -- Act.3.10
+  ⟨"And as he held Peter and John, all the people ran to them to the porch which is called Solomon’s, greatly wondering.", [.«john-douay», .«john-g2491h», .«man-beautiful-gate», .«peter», .«solomon-douay», .«solomon-s-portico»], []⟩, -- Act.3.11
+  ⟨"But Peter seeing, made answer to the people: Ye men of Israel, why wonder you at this? or why look you upon us, as if by our strength or power we had made this man to walk?", [.«israel», .«israel-douay», .«man-beautiful-gate», .«peter»], []⟩, -- Act.3.12
   ⟨"The God of Abraham, and the God of Isaac, and the God of Jacob, the God of our fathers, hath glorified his Son Jesus, whom you indeed delivered up and denied before the face of Pilate, when he judged he should be released.", [.«abraham», .«abraham-douay», .«god», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«jesus», .«jesus-douay», .«lord», .«pilate»], []⟩, -- Act.3.13
   ⟨"But you denied the Holy One and the Just, and desired a murderer to be granted unto you.", [], []⟩, -- Act.3.14
   ⟨"But the author of life you killed, whom God hath raised from the dead, of which we are witnesses.", [.«god», .«lord»], []⟩, -- Act.3.15
-  ⟨"And in the faith of his name, this man, whom you have seen and known, hath his name strengthened; and the faith which is by him, hath given this perfect soundness in the sight of you all.", [], []⟩, -- Act.3.16
+  ⟨"And in the faith of his name, this man, whom you have seen and known, hath his name strengthened; and the faith which is by him, hath given this perfect soundness in the sight of you all.", [.«man-beautiful-gate»], []⟩, -- Act.3.16
   ⟨"And now, brethren, I know that you did it through ignorance, as did also your rulers.", [], []⟩, -- Act.3.17
   ⟨"But those things which God before had shewed by the mouth of all the prophets, that his Christ should suffer, he hath so fulfilled.", [.«god», .«jesus», .«lord»], []⟩, -- Act.3.18
   ⟨"Be penitent, therefore, and be converted, that your sins may be blotted out.", [], []⟩, -- Act.3.19
@@ -122,13 +122,13 @@ def chapter4 : Chapter := #[
   ⟨"And it came to pass on the morrow, that their princes, and ancients, and scribes, were gathered together in Jerusalem;", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.4.5
   ⟨"And Annas the high priest, and Caiphas, and John, and Alexander, and as many as were of the kindred of the high priest.", [.«alexander-douay», .«alexander-g0223h», .«annas», .«caiaphas», .«caiphas», .«john-douay», .«john-g2491i»], []⟩, -- Act.4.6
   ⟨"And setting them in the midst, they asked: By what power, or by what name, have you done this?", [], []⟩, -- Act.4.7
-  ⟨"Then Peter, filled with the Holy Ghost, said to them: Ye princes of the people, and ancients, hear:", [.«israel», .«peter»], []⟩, -- Act.4.8
-  ⟨"If we this day are examined concerning the good deed done to the infirm man, by what means he hath been made whole:", [], []⟩, -- Act.4.9
-  ⟨"Be it known to you all, and to all the people of Israel, that by the name of our Lord Jesus Christ of Nazareth, whom you crucified, whom God hath raised from the dead, even by him this man standeth here before you whole.", [.«god», .«israel», .«israel-douay», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«nazareth»], []⟩, -- Act.4.10
+  ⟨"Then Peter, filled with the Holy Ghost, said to them: Ye princes of the people, and ancients, hear:", [.«peter»], []⟩, -- Act.4.8
+  ⟨"If we this day are examined concerning the good deed done to the infirm man, by what means he hath been made whole:", [.«man-beautiful-gate»], []⟩, -- Act.4.9
+  ⟨"Be it known to you all, and to all the people of Israel, that by the name of our Lord Jesus Christ of Nazareth, whom you crucified, whom God hath raised from the dead, even by him this man standeth here before you whole.", [.«god», .«israel», .«israel-douay», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«man-beautiful-gate», .«nazareth»], []⟩, -- Act.4.10
   ⟨"This is the stone which was rejected by you the builders, which is become the head of the corner.", [], []⟩, -- Act.4.11
   ⟨"Neither is there salvation in any other. For there is no other name under heaven given to men, whereby we must be saved.", [], []⟩, -- Act.4.12
   ⟨"Now seeing the constancy of Peter and of John, understanding that they were illiterate and ignorant men, they wondered; and they knew them that they had been with Jesus.", [.«jesus», .«jesus-douay», .«john-douay», .«john-g2491h», .«peter»], []⟩, -- Act.4.13
-  ⟨"Seeing the man also who had been healed standing with them, they could say nothing against it.", [], []⟩, -- Act.4.14
+  ⟨"Seeing the man also who had been healed standing with them, they could say nothing against it.", [.«man-beautiful-gate»], []⟩, -- Act.4.14
   ⟨"But they commanded them to go aside out of the council; and they conferred among themselves,", [], []⟩, -- Act.4.15
   ⟨"Saying: What shall we do to these men? for indeed a known miracle hath been done by them, to all the inhabitants of Jerusalem: it is manifest, and we cannot deny it.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.4.16
   ⟨"But that it may be no farther spread among the people, let us threaten them that they speak no more in this name to any man.", [], []⟩, -- Act.4.17
@@ -136,11 +136,11 @@ def chapter4 : Chapter := #[
   ⟨"But Peter and John answering, said to them: If it be just in the sight of God, to hear you rather than God, judge ye.", [.«god», .«john-douay», .«john-g2491h», .«lord», .«peter»], []⟩, -- Act.4.19
   ⟨"For we cannot but speak the things which we have seen and heard.", [], []⟩, -- Act.4.20
   ⟨"But they threatening, sent them away, not finding how they might punish them, because of the people; for all men glorified what had been done, in that which had come to pass.", [], []⟩, -- Act.4.21
-  ⟨"For the man was above forty years old, in whom that miraculous cure had been wrought.", [], []⟩, -- Act.4.22
+  ⟨"For the man was above forty years old, in whom that miraculous cure had been wrought.", [.«man-beautiful-gate»], []⟩, -- Act.4.22
   ⟨"And being let go, they came to their own company, and related all that the chief priests and ancients had said to them.", [], []⟩, -- Act.4.23
   ⟨"Who having heard it, with one accord lifted up their voice to God, and said: Lord, thou art he that didst make heaven and earth, the sea, and all things that are in them.", [.«god», .«lord», .«lord-douay»], [.«Seas & shores»]⟩, -- Act.4.24
   ⟨"Who, by the Holy Ghost, by the mouth of our father David, thy servant, hast said: Why did the Gentiles rage, and the people meditate vain things?", [.«david», .«david-douay», .«gentile»], []⟩, -- Act.4.25
-  ⟨"The kings of the earth stood up, and the princes assembled together against the Lord and his Christ.", [.«lord», .«lord-douay»], []⟩, -- Act.4.26
+  ⟨"The kings of the earth stood up, and the princes assembled together against the Lord and his Christ.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- Act.4.26
   ⟨"For of a truth there assembled together in this city against thy holy child Jesus, whom thou hast anointed, Herod, and Pontius Pilate, with the Gentiles and the people of Israel,", [.«gentile», .«herod», .«israel», .«israel-douay», .«jesus», .«jesus-douay», .«pilate»], []⟩, -- Act.4.27
   ⟨"To do what thy hand and thy counsel decreed to be done.", [], []⟩, -- Act.4.28
   ⟨"And now, Lord, behold their threatenings, and grant unto thy servants, that with all confidence they may speak thy word,", [.«lord», .«lord-douay»], []⟩, -- Act.4.29
@@ -150,7 +150,7 @@ def chapter4 : Chapter := #[
   ⟨"And with great power did the apostles give testimony of the resurrection of Jesus Christ our Lord; and great grace was in them all.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Act.4.33
   ⟨"For neither was there any one needy among them. For as many as were owners of lands or houses, sold them, and brought the price of the things they sold,", [], []⟩, -- Act.4.34
   ⟨"And laid it down before the feet of the apostles. And distribution was made to every one, according as he had need.", [], []⟩, -- Act.4.35
-  ⟨"And Joseph, who, by the apostles, was surnamed Barnabas, (which is, by interpretation, The son of consolation,) a Levite, a Cyprian born,", [.«barnabas», .«cyprian», .«cyprus», .«joseph-douay», .«levi»], []⟩, -- Act.4.36
+  ⟨"And Joseph, who, by the apostles, was surnamed Barnabas, (which is, by interpretation, The son of consolation,) a Levite, a Cyprian born,", [.«barnabas», .«cyprian», .«cyprus», .«joseph-douay», .«tribe-levi»], []⟩, -- Act.4.36
   ⟨"Having land, sold it, and brought the price, and laid it at the feet of the apostles.", [], []⟩ -- Act.4.37
 ]
 
@@ -161,10 +161,10 @@ def chapter5 : Chapter := #[
   ⟨"Whilst it remained, did it not remain to thee? and after it was sold, was it not in thy power? Why hast thou conceived this thing in thy heart? Thou hast not lied to men, but to God.", [.«god», .«lord»], []⟩, -- Act.5.4
   ⟨"And Ananias hearing these words, fell down, and gave up the ghost. And there came great fear upon all that heard it.", [.«ananias-douay», .«ananias-g0367g»], []⟩, -- Act.5.5
   ⟨"And the young men rising up, removed him, and carrying him out, buried him.", [], []⟩, -- Act.5.6
-  ⟨"And it was about the space of three hours after, when his wife, not knowing what had happened, came in.", [], []⟩, -- Act.5.7
-  ⟨"And Peter said to her: Tell me, woman, whether you sold the land for so much? And she said: Yea, for so much.", [.«peter»], []⟩, -- Act.5.8
-  ⟨"And Peter said unto her: Why have you agreed together to tempt the Spirit of the Lord? Behold the feet of them who have buried thy husband are at the door, and they shall carry thee out.", [.«lord», .«lord-douay», .«peter»], []⟩, -- Act.5.9
-  ⟨"Immediately she fell down before his feet, and gave up the ghost. And the young men coming in, found her dead: and carried her out, and buried her by her husband.", [], []⟩, -- Act.5.10
+  ⟨"And it was about the space of three hours after, when his wife, not knowing what had happened, came in.", [.«sapphira»], []⟩, -- Act.5.7
+  ⟨"And Peter said to her: Tell me, woman, whether you sold the land for so much? And she said: Yea, for so much.", [.«peter», .«sapphira»], []⟩, -- Act.5.8
+  ⟨"And Peter said unto her: Why have you agreed together to tempt the Spirit of the Lord? Behold the feet of them who have buried thy husband are at the door, and they shall carry thee out.", [.«lord», .«lord-douay», .«peter», .«sapphira»], []⟩, -- Act.5.9
+  ⟨"Immediately she fell down before his feet, and gave up the ghost. And the young men coming in, found her dead: and carried her out, and buried her by her husband.", [.«sapphira»], []⟩, -- Act.5.10
   ⟨"And there came great fear upon the whole church, and upon all that heard these things.", [], []⟩, -- Act.5.11
   ⟨"And by the hands of the apostles were many signs and wonders wrought among the people. And they were all with one accord in Solomon’s porch.", [.«solomon-douay», .«solomon-s-portico»], []⟩, -- Act.5.12
   ⟨"But of the rest no man durst join himself unto them; but the people magnified them.", [], []⟩, -- Act.5.13
@@ -195,12 +195,12 @@ def chapter5 : Chapter := #[
   ⟨"And now, therefore, I say to you, refrain from these men, and let them alone; for if this council or this work be of men, it will come to nought;", [], []⟩, -- Act.5.38
   ⟨"But if it be of God, you cannot overthrow it, lest perhaps you be found even to fight against God. And they consented to him.", [.«god», .«lord»], []⟩, -- Act.5.39
   ⟨"And calling in the apostles, after they had scourged them, they charged them that they should not speak at all in the name of Jesus; and they dismissed them.", [.«jesus», .«jesus-douay»], []⟩, -- Act.5.40
-  ⟨"And they indeed went from the presence of the council, rejoicing that they were accounted worthy to suffer reproach for the name of Jesus.", [.«jesus-douay»], []⟩, -- Act.5.41
+  ⟨"And they indeed went from the presence of the council, rejoicing that they were accounted worthy to suffer reproach for the name of Jesus.", [.«jesus», .«jesus-douay»], []⟩, -- Act.5.41
   ⟨"And every day they ceased not in the temple, and from house to house, to teach and preach Christ Jesus.", [.«jesus», .«jesus-douay»], []⟩ -- Act.5.42
 ]
 
 def chapter6 : Chapter := #[
-  ⟨"And in those days, the number of the disciples increasing, there arose a murmuring of the Greeks against the Hebrews, for that their widows were neglected in the daily ministration.", [.«greece», .«greeks», .«hebrews», .«hebrews-douay»], []⟩, -- Act.6.1
+  ⟨"And in those days, the number of the disciples increasing, there arose a murmuring of the Greeks against the Hebrews, for that their widows were neglected in the daily ministration.", [.«greeks», .«greeks-nt», .«hebrews», .«hebrews-douay», .«widows-jerusalem»], []⟩, -- Act.6.1
   ⟨"Then the twelve calling together the multitude of the disciples, said: It is not reason that we should leave the word of God, and serve tables.", [.«god», .«lord»], []⟩, -- Act.6.2
   ⟨"Wherefore, brethren, look ye out among you seven men of good reputation, full of the Holy Ghost and wisdom, whom we may appoint over this business.", [], []⟩, -- Act.6.3
   ⟨"But we will give ourselves continually to prayer, and to the ministry of the word.", [], []⟩, -- Act.6.4
@@ -218,10 +218,10 @@ def chapter6 : Chapter := #[
 ]
 
 def chapter7 : Chapter := #[
-  ⟨"Then the high priest said: Are these things so?", [], []⟩, -- Act.7.1
-  ⟨"Who said: Ye men, brethren, and fathers, hear. The God of glory appeared to our father Abraham, when he was in Mesopotamia, before he dwelt in Charan.", [.«abraham», .«abraham-douay», .«charan», .«god», .«haran», .«lord», .«mesopotamia», .«mesopotamia-douay»], []⟩, -- Act.7.2
+  ⟨"Then the high priest said: Are these things so?", [.«stephen»], []⟩, -- Act.7.1
+  ⟨"Who said: Ye men, brethren, and fathers, hear. The God of glory appeared to our father Abraham, when he was in Mesopotamia, before he dwelt in Charan.", [.«abraham», .«abraham-douay», .«charan», .«god», .«haran», .«lord», .«mesopotamia», .«mesopotamia-douay», .«stephen»], []⟩, -- Act.7.2
   ⟨"And said to him: Go forth out of thy country, and from thy kindred, and come into the land which I shall shew thee.", [], []⟩, -- Act.7.3
-  ⟨"Then he went out of the land of the Chaldeans, and dwelt in Charan. And from thence, after his father was dead, he removed him into this land, wherein you now dwell.", [.«chaldea», .«chaldeans», .«charan», .«haran»], []⟩, -- Act.7.4
+  ⟨"Then he went out of the land of the Chaldeans, and dwelt in Charan. And from thence, after his father was dead, he removed him into this land, wherein you now dwell.", [.«chaldea», .«chaldeans», .«charan», .«haran», .«terah»], []⟩, -- Act.7.4
   ⟨"And he gave him no inheritance in it; no, not the pace of a foot: but he promised to give it him in possession, and to his seed after him, when as yet he had no child.", [], []⟩, -- Act.7.5
   ⟨"And God said to him: That his seed should sojourn in a strange country, and that they should bring them under bondage, and treat them evil four hundred years.", [.«god», .«lord»], []⟩, -- Act.7.6
   ⟨"And the nation which they shall serve will I judge, said the Lord; and after these things they shall go out, and shall serve me in this place.", [.«lord», .«lord-douay»], []⟩, -- Act.7.7
@@ -233,29 +233,29 @@ def chapter7 : Chapter := #[
   ⟨"And at the second time, Joseph was known by his brethren, and his kindred was made known to Pharao.", [.«joseph», .«joseph-douay», .«pharao», .«pharaoh-h6547h»], []⟩, -- Act.7.13
   ⟨"And Joseph sending, called thither Jacob, his father, and all his kindred, seventy-five souls.", [.«israel», .«jacob-douay», .«joseph», .«joseph-douay»], []⟩, -- Act.7.14
   ⟨"So Jacob went down into Egypt; and he died, and our fathers.", [.«egypt», .«egypt-douay», .«israel», .«jacob-douay»], []⟩, -- Act.7.15
-  ⟨"And they were translated into Sichem, and were laid in the sepulchre, that Abraham bought for a sum of money of the sons of Hemor, the son of Sichem.", [.«abraham», .«abraham-douay», .«hamor», .«hemor», .«shechem», .«sichem»], []⟩, -- Act.7.16
+  ⟨"And they were translated into Sichem, and were laid in the sepulchre, that Abraham bought for a sum of money of the sons of Hemor, the son of Sichem.", [.«abraham», .«abraham-douay», .«hamor», .«hemor», .«shechem», .«sichem», .«sichem-acts»], []⟩, -- Act.7.16
   ⟨"And when the time of the promise drew near, which God had promised to Abraham, the people increased, and were multiplied in Egypt,", [.«abraham», .«abraham-douay», .«egypt», .«egypt-douay», .«god», .«lord»], []⟩, -- Act.7.17
   ⟨"Till another king arose in Egypt, who knew not Joseph.", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay»], []⟩, -- Act.7.18
   ⟨"This same dealing craftily with our race, afflicted our fathers, that they should expose their children, to the end they might not be kept alive.", [], []⟩, -- Act.7.19
   ⟨"At the same time was Moses born, and he was acceptable to God: who was nourished three months in his father’s house.", [.«god», .«lord», .«moses», .«moses-douay»], []⟩, -- Act.7.20
-  ⟨"And when he was exposed, Pharao’s daughter took him up, and nourished him for her own son.", [.«pharao», .«pharaoh-h6547i»], []⟩, -- Act.7.21
+  ⟨"And when he was exposed, Pharao’s daughter took him up, and nourished him for her own son.", [.«daughter-of-pharaoh-h6547o», .«moses», .«pharao», .«pharaoh-h6547i»], []⟩, -- Act.7.21
   ⟨"And Moses was instructed in all the wisdom of the Egyptians; and he was mighty in his words and in his deeds.", [.«egypt», .«egyptians», .«moses», .«moses-douay»], []⟩, -- Act.7.22
-  ⟨"And when he was full forty years old, it came into his heart to visit his brethren, the children of Israel.", [.«israel», .«israel-douay»], []⟩, -- Act.7.23
-  ⟨"And when he had seen one of them suffer wrong, he defended him; and striking the Egyptian, he avenged him who suffered the injury.", [.«egypt»], []⟩, -- Act.7.24
-  ⟨"And he thought that his brethren understood that God by his hand would save them; but they understood it not.", [.«god», .«lord»], []⟩, -- Act.7.25
+  ⟨"And when he was full forty years old, it came into his heart to visit his brethren, the children of Israel.", [.«israel», .«israel-douay», .«moses»], []⟩, -- Act.7.23
+  ⟨"And when he had seen one of them suffer wrong, he defended him; and striking the Egyptian, he avenged him who suffered the injury.", [.«egypt», .«moses»], []⟩, -- Act.7.24
+  ⟨"And he thought that his brethren understood that God by his hand would save them; but they understood it not.", [.«god», .«lord», .«moses»], []⟩, -- Act.7.25
   ⟨"And the day following, he shewed himself to them when they were at strife; and would have reconciled them in peace, saying: Men, ye are brethren; why hurt you one another?", [], []⟩, -- Act.7.26
   ⟨"But he that did the injury to his neighbour thrust him away, saying: Who hath appointed thee prince and judge over us?", [], []⟩, -- Act.7.27
-  ⟨"What, wilt thou kill me, as thou didst yesterday kill the Egyptian?", [.«egypt»], []⟩, -- Act.7.28
+  ⟨"What, wilt thou kill me, as thou didst yesterday kill the Egyptian?", [.«egypt», .«moses»], []⟩, -- Act.7.28
   ⟨"And Moses fled upon this word, and was a stranger in the land of Madian, where he begot two sons.", [.«madian», .«midian», .«moses», .«moses-douay»], []⟩, -- Act.7.29
-  ⟨"And when forty years were expired, there appeared to him in the desert of mount Sina, an angel in a flame of fire in a bush.", [.«sina», .«sinai»], []⟩, -- Act.7.30
+  ⟨"And when forty years were expired, there appeared to him in the desert of mount Sina, an angel in a flame of fire in a bush.", [.«moses», .«sina», .«sinai»], []⟩, -- Act.7.30
   ⟨"And Moses seeing it, wondered at the sight. And as he drew near to view it, the voice of the Lord came unto him, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Act.7.31
   ⟨"I am the God of thy fathers; the God of Abraham, the God of Isaac, and the God of Jacob. And Moses being terrified, durst not behold.", [.«abraham», .«abraham-douay», .«god», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«lord», .«moses», .«moses-douay»], []⟩, -- Act.7.32
-  ⟨"And the Lord said to him: Loose the shoes from thy feet, for the place wherein thou standest, is holy ground.", [.«lord», .«lord-douay»], []⟩, -- Act.7.33
-  ⟨"Seeing I have seen the affliction of my people which is in Egypt, and I have heard their groaning, and am come down to deliver them. And now come, and I will send thee into Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Act.7.34
+  ⟨"And the Lord said to him: Loose the shoes from thy feet, for the place wherein thou standest, is holy ground.", [.«lord», .«lord-douay», .«moses»], []⟩, -- Act.7.33
+  ⟨"Seeing I have seen the affliction of my people which is in Egypt, and I have heard their groaning, and am come down to deliver them. And now come, and I will send thee into Egypt.", [.«egypt», .«egypt-douay», .«moses»], []⟩, -- Act.7.34
   ⟨"This Moses, whom they refused, saying: Who hath appointed thee prince and judge? him God sent to be prince and redeemer by the hand of the angel who appeared to him in the bush.", [.«god», .«lord», .«moses», .«moses-douay»], []⟩, -- Act.7.35
-  ⟨"He brought them out, doing wonders and signs in the land of Egypt, and in the Red Sea, and in the desert forty years.", [.«egypt», .«egypt-douay», .«red-sea»], [.«Seas & shores», .«Red Sea»]⟩, -- Act.7.36
+  ⟨"He brought them out, doing wonders and signs in the land of Egypt, and in the Red Sea, and in the desert forty years.", [.«egypt», .«egypt-douay», .«moses», .«red-sea»], [.«Seas & shores», .«Red Sea»]⟩, -- Act.7.36
   ⟨"This is that Moses who said to the children of Israel: A prophet shall God raise up to you of your own brethren, as myself: him shall you hear.", [.«god», .«israel», .«israel-douay», .«lord», .«moses», .«moses-douay»], []⟩, -- Act.7.37
-  ⟨"This is he that was in the church in the wilderness, with the angel who spoke to him on mount Sina, and with our fathers; who received the words of life to give unto us.", [.«sina», .«sinai»], []⟩, -- Act.7.38
+  ⟨"This is he that was in the church in the wilderness, with the angel who spoke to him on mount Sina, and with our fathers; who received the words of life to give unto us.", [.«moses», .«sina», .«sinai»], []⟩, -- Act.7.38
   ⟨"Whom our fathers would not obey; but thrust him away, and in their hearts turned back into Egypt,", [.«egypt», .«egypt-douay»], []⟩, -- Act.7.39
   ⟨"Saying to Aaron: Make us gods to go before us. For as for this Moses, who brought us out of the land of Egypt, we know not what is become of him.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay», .«moses», .«moses-douay»], []⟩, -- Act.7.40
   ⟨"And they made a calf in those days, and offered sacrifices to the idol, and rejoiced in the works of their own hands.", [], []⟩, -- Act.7.41
@@ -271,12 +271,12 @@ def chapter7 : Chapter := #[
   ⟨"You stiffnecked and uncircumcised in heart and ears, you always resist the Holy Ghost: as your fathers did, so do you also.", [], []⟩, -- Act.7.51
   ⟨"Which of the prophets have not your fathers persecuted? And they have slain them who foretold of the coming of the Just One; of whom you have been now the betrayers and murderers:", [], []⟩, -- Act.7.52
   ⟨"Who have received the law by the disposition of angels, and have not kept it.", [], []⟩, -- Act.7.53
-  ⟨"Now hearing these things, they were cut to the heart, and they gnashed with their teeth at him.", [], []⟩, -- Act.7.54
-  ⟨"But he, being full of the Holy Ghost, looking up steadfastly to heaven, saw the glory of God, and Jesus standing on the right hand of God. And he said: Behold, I see the heavens opened, and the Son of man standing on the right hand of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Act.7.55
-  ⟨"And they crying out with a loud voice, stopped their ears, and with one accord ran violently upon him.", [], []⟩, -- Act.7.56
-  ⟨"And casting him forth without the city, they stoned him; and the witnesses laid down their garments at the feet of a young man, whose name was Saul.", [.«paul», .«saul-douay»], []⟩, -- Act.7.57
+  ⟨"Now hearing these things, they were cut to the heart, and they gnashed with their teeth at him.", [.«stephen»], []⟩, -- Act.7.54
+  ⟨"But he, being full of the Holy Ghost, looking up steadfastly to heaven, saw the glory of God, and Jesus standing on the right hand of God. And he said: Behold, I see the heavens opened, and the Son of man standing on the right hand of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«stephen»], []⟩, -- Act.7.55
+  ⟨"And they crying out with a loud voice, stopped their ears, and with one accord ran violently upon him.", [.«stephen»], []⟩, -- Act.7.56
+  ⟨"And casting him forth without the city, they stoned him; and the witnesses laid down their garments at the feet of a young man, whose name was Saul.", [.«paul», .«saul-douay», .«stephen»], []⟩, -- Act.7.57
   ⟨"And they stoned Stephen, invoking, and saying: Lord Jesus, receive my spirit.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«stephen»], []⟩, -- Act.7.58
-  ⟨"And falling on his knees, he cried with a loud voice, saying: Lord, lay not this sin to their charge. And when he had said this, he fell asleep in the Lord. And Saul was consenting to his death.", [.«lord», .«lord-douay», .«paul», .«saul-douay»], []⟩ -- Act.7.59
+  ⟨"And falling on his knees, he cried with a loud voice, saying: Lord, lay not this sin to their charge. And when he had said this, he fell asleep in the Lord. And Saul was consenting to his death.", [.«lord», .«lord-douay», .«paul», .«saul-douay», .«stephen»], []⟩ -- Act.7.59
 ]
 
 def chapter8 : Chapter := #[
@@ -298,27 +298,27 @@ def chapter8 : Chapter := #[
   ⟨"For he was not as yet come upon any of them; but they were only baptized in the name of the Lord Jesus.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.8.16
   ⟨"Then they laid their hands upon them, and they received the Holy Ghost.", [], [.«Baptism in Acts»]⟩, -- Act.8.17
   ⟨"And when Simon saw, that by the imposition of the hands of the apostles, the Holy Ghost was given, he offered them money,", [.«simon-douay», .«simon-g4613m»], [.«Baptism in Acts»]⟩, -- Act.8.18
-  ⟨"Saying: Give me also this power, that on whomsoever I shall lay my hands, he may receive the Holy Ghost. But Peter said to him:", [], [.«Baptism in Acts»]⟩, -- Act.8.19
+  ⟨"Saying: Give me also this power, that on whomsoever I shall lay my hands, he may receive the Holy Ghost. But Peter said to him:", [.«peter»], [.«Baptism in Acts»]⟩, -- Act.8.19
   ⟨"Keep thy money to thyself, to perish with thee, because thou hast thought that the gift of God may be purchased with money.", [.«god», .«lord», .«peter»], [.«Baptism in Acts»]⟩, -- Act.8.20
   ⟨"Thou hast no part nor lot in this matter. For thy heart is not right in the sight of God.", [.«god», .«lord»], [.«Baptism in Acts»]⟩, -- Act.8.21
   ⟨"Do penance therefore for this thy wickedness; and pray to God, that perhaps this thought of thy heart may be forgiven thee.", [.«god», .«lord»], []⟩, -- Act.8.22
   ⟨"For I see thou art in the gall of bitterness, and in the bonds of iniquity.", [], []⟩, -- Act.8.23
   ⟨"Then Simon answering, said: Pray you for me to the Lord, that none of these things which you have spoken may come upon me.", [.«lord», .«lord-douay», .«simon-douay», .«simon-g4613m»], []⟩, -- Act.8.24
   ⟨"And they indeed having testified and preached the word of the Lord, returned to Jerusalem, and preached the gospel to many countries of the Samaritans.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«samaria», .«samaritans»], []⟩, -- Act.8.25
-  ⟨"Now an angel of the Lord spoke to Philip, saying: Arise, go towards the south, to the way that goeth down from Jerusalem into Gaza: this is desert.", [.«gaza», .«gaza-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«philip», .«philip-douay»], [.«Story passages»]⟩, -- Act.8.26
-  ⟨"And rising up, he went. And behold a man of Ethiopia, an eunuch, of great authority under Candace the queen of the Ethiopians, who had charge over all her treasures, had come to Jerusalem to adore.", [.«candace», .«cush», .«ethiopia», .«ethiopians», .«jerusalem», .«jerusalem-douay»], [.«Story passages»]⟩, -- Act.8.27
-  ⟨"And he was returning, sitting in this chariot, and reading Isaias the prophet.", [.«isaiah», .«isaias»], [.«Story passages»]⟩, -- Act.8.28
-  ⟨"And the Spirit said to Philip: Go near, and join thyself to this chariot.", [.«philip», .«philip-douay»], [.«Story passages»]⟩, -- Act.8.29
-  ⟨"And Philip running thither, heard him reading the prophet Isaias. And he said: Thinkest thou that thou understandest what thou readest?", [.«isaiah», .«isaias», .«philip», .«philip-douay»], [.«Story passages»]⟩, -- Act.8.30
-  ⟨"Who said: And how can I, unless some man shew me? And he desired Philip that he would come up and sit with him.", [.«philip», .«philip-douay»], [.«Story passages»]⟩, -- Act.8.31
-  ⟨"And the place of the scripture which he was reading was this: He was led as a sheep to the slaughter; and like a lamb without voice before his shearer, so openeth he not his mouth.", [], [.«Story passages»]⟩, -- Act.8.32
-  ⟨"In humility his judgment was taken away. His generation who shall declare, for his life shall be taken from the earth?", [], [.«Story passages»]⟩, -- Act.8.33
-  ⟨"And the eunuch answering Philip, said: I beseech thee, of whom doth the prophet speak this? of himself, or of some other man?", [.«philip», .«philip-douay»], [.«Story passages»]⟩, -- Act.8.34
-  ⟨"Then Philip, opening his mouth, and beginning at this scripture, preached unto him Jesus.", [.«jesus», .«jesus-douay», .«philip», .«philip-douay»], [.«Wells & water», .«Story passages»]⟩, -- Act.8.35
-  ⟨"And as they went on their way, they came to a certain water; and the eunuch said: See, here is water: what doth hinder me from being baptized?", [], [.«Wells & water», .«Baptism in Acts», .«Story passages»]⟩, -- Act.8.36
-  ⟨"And Philip said: If thou believest with all thy heart, thou mayest. And he answering, said: I believe that Jesus Christ is the Son of God.", [.«god», .«jesus-douay», .«lord», .«philip», .«philip-douay»], [.«Baptism in Acts», .«Wells & water», .«Story passages»]⟩, -- Act.8.37
-  ⟨"And he commanded the chariot to stand still; and they went down into the water, both Philip and the eunuch: and he baptized him.", [.«philip», .«philip-douay»], [.«Wells & water», .«Baptism in Acts», .«Story passages»]⟩, -- Act.8.38
-  ⟨"And when they were come up out of the water, the Spirit of the Lord took away Philip; and the eunuch saw him no more. And he went on his way rejoicing.", [.«lord», .«lord-douay», .«philip», .«philip-douay»], [.«Wells & water», .«Baptism in Acts», .«Story passages»]⟩, -- Act.8.39
+  ⟨"Now an angel of the Lord spoke to Philip, saying: Arise, go towards the south, to the way that goeth down from Jerusalem into Gaza: this is desert.", [.«gaza», .«gaza-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«philip», .«philip-douay»], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.26
+  ⟨"And rising up, he went. And behold a man of Ethiopia, an eunuch, of great authority under Candace the queen of the Ethiopians, who had charge over all her treasures, had come to Jerusalem to adore.", [.«candace», .«cush», .«ethiopia», .«ethiopians», .«jerusalem», .«jerusalem-douay», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.27
+  ⟨"And he was returning, sitting in his chariot, and reading Isaias the prophet.", [.«isaiah», .«isaias», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.28
+  ⟨"And the Spirit said to Philip: Go near, and join thyself to this chariot.", [.«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.29
+  ⟨"And Philip running thither, heard him reading the prophet Isaias. And he said: Thinkest thou that thou understandest what thou readest?", [.«isaiah», .«isaias», .«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.30
+  ⟨"Who said: And how can I, unless some man shew me? And he desired Philip that he would come up and sit with him.", [.«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.31
+  ⟨"And the place of the scripture which he was reading was this: He was led as a sheep to the slaughter; and like a lamb without voice before his shearer, so openeth he not his mouth.", [], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.32
+  ⟨"In humility his judgment was taken away. His generation who shall declare, for his life shall be taken from the earth?", [], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.33
+  ⟨"And the eunuch answering Philip, said: I beseech thee, of whom doth the prophet speak this? of himself, or of some other man?", [.«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Story passages»]⟩, -- Act.8.34
+  ⟨"Then Philip, opening his mouth, and beginning at this scripture, preached unto him Jesus.", [.«jesus», .«jesus-douay», .«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Wells & water», .«Story passages»]⟩, -- Act.8.35
+  ⟨"And as they went on their way, they came to a certain water; and the eunuch said: See, here is water: what doth hinder me from being baptized?", [.«treasurer-ethiopia»], [.«Wells & water», .«Baptism in Acts», .«Story passages»]⟩, -- Act.8.36
+  ⟨"And Philip said: If thou believest with all thy heart, thou mayest. And he answering, said: I believe that Jesus Christ is the Son of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Baptism in Acts», .«Wells & water», .«Story passages»]⟩, -- Act.8.37
+  ⟨"And he commanded the chariot to stand still; and they went down into the water, both Philip and the eunuch: and he baptized him.", [.«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Wells & water», .«Baptism in Acts», .«Story passages»]⟩, -- Act.8.38
+  ⟨"And when they were come up out of the water, the Spirit of the Lord took away Philip; and the eunuch saw him no more. And he went on his way rejoicing.", [.«lord», .«lord-douay», .«philip», .«philip-douay», .«treasurer-ethiopia»], [.«Wells & water», .«Baptism in Acts», .«Story passages»]⟩, -- Act.8.39
   ⟨"But Philip was found in Azotus; and passing through, he preached the gospel to all the cities, till he came to Caesarea.", [.«ashdod», .«azotus», .«caesarea», .«philip», .«philip-douay»], []⟩ -- Act.8.40
 ]
 
@@ -333,7 +333,7 @@ def chapter9 : Chapter := #[
   ⟨"And Saul arose from the ground; and when his eyes were opened, he saw nothing. But they leading him by the hands, brought him to Damascus.", [.«damascus», .«damascus-douay», .«paul», .«saul-douay»], []⟩, -- Act.9.8
   ⟨"And he was there three days, without sight, and he did neither eat nor drink.", [], []⟩, -- Act.9.9
   ⟨"Now there was a certain disciple at Damascus, named Ananias. And the Lord said to him in a vision: Ananias. And he said: Behold I am here, Lord.", [.«ananias», .«ananias-douay», .«damascus», .«damascus-douay», .«lord», .«lord-douay»], []⟩, -- Act.9.10
-  ⟨"And the Lord said to him: Arise, and go into the street that is called Stait, and seek in the house of Judas, one named Saul of Tarsus. For behold he prayeth.", [.«judas-douay», .«judas-g2455l», .«lord», .«lord-douay», .«paul», .«saul-douay», .«stait», .«straight», .«tarsus»], []⟩, -- Act.9.11
+  ⟨"And the Lord said to him: Arise, and go into the street that is called Strait, and seek in the house of Judas, one named Saul of Tarsus. For behold he prayeth.", [.«judas-douay», .«judas-g2455l», .«lord», .«lord-douay», .«paul», .«saul-douay», .«straight», .«tarsus»], []⟩, -- Act.9.11
   ⟨"(And he saw a man named Ananias coming in, and putting his hands upon him, that he might receive his sight.)", [.«ananias», .«ananias-douay»], []⟩, -- Act.9.12
   ⟨"But Ananias answered: Lord, I have heard by many of this man, how much evil he hath done to thy saints in Jerusalem.", [.«ananias», .«ananias-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Act.9.13
   ⟨"And here he hath authority from the chief priests to bind all that invoke thy name.", [], []⟩, -- Act.9.14
@@ -351,7 +351,7 @@ def chapter9 : Chapter := #[
   ⟨"And when he was come into Jerusalem, he essayed to join himself to the disciples; and they all were afraid of him, not believing that he was a disciple.", [.«jerusalem», .«jerusalem-douay», .«paul»], []⟩, -- Act.9.26
   ⟨"But Barnabas took him, and brought him to the apostles, and told them how he had seen the Lord, and that he had spoken to him; and how in Damascus he had dealt confidently in the name of Jesus.", [.«barnabas», .«damascus», .«damascus-douay», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Act.9.27
   ⟨"And he was with them coming in and going out in Jerusalem, and dealing confidently in the name of the Lord.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Act.9.28
-  ⟨"He spoke also to the Gentiles, and disputed with the Greeks; but they sought to kill him.", [.«greece», .«greeks»], []⟩, -- Act.9.29
+  ⟨"He spoke also to the Gentiles, and disputed with the Greeks; but they sought to kill him.", [.«gentile», .«greeks», .«greeks-nt»], []⟩, -- Act.9.29
   ⟨"Which when the brethren had known, they brought him down to Caesarea, and sent him away to Tarsus.", [.«caesarea», .«tarsus»], []⟩, -- Act.9.30
   ⟨"Now the church had peace throughout all Judea, and Galilee, and Samaria; and was edified, walking in the fear of the Lord, and was filled with the consolation of the Holy Ghost.", [.«galilee», .«galilee-douay», .«judea», .«judea-douay», .«lord», .«lord-douay», .«samaria», .«samaria-douay»], []⟩, -- Act.9.31
   ⟨"And it came to pass that Peter, as he passed through, visiting all, came to the saints who dwelt at Lydda.", [.«lod», .«lydda», .«peter»], []⟩, -- Act.9.32
@@ -359,24 +359,24 @@ def chapter9 : Chapter := #[
   ⟨"And Peter said to him: Eneas, the Lord Jesus Christ healeth thee: arise, and make thy bed. And immediately he arose.", [.«aeneas», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«peter»], []⟩, -- Act.9.34
   ⟨"And all that dwelt at Lydda and Saron, saw him: who were converted to the Lord.", [.«lod», .«lord», .«lord-douay», .«lydda», .«sharon»], []⟩, -- Act.9.35
   ⟨"And in Joppe there was a certain disciple named Tabitha, which by interpretation is called Dorcas. This woman was full of good works and almsdeeds which she did.", [.«joppa», .«joppe», .«tabitha»], []⟩, -- Act.9.36
-  ⟨"And it came to pass in those days that she was sick, and died. Whom when they had washed, they laid her in an upper chamber.", [], []⟩, -- Act.9.37
+  ⟨"And it came to pass in those days that she was sick, and died. Whom when they had washed, they laid her in an upper chamber.", [.«tabitha»], []⟩, -- Act.9.37
   ⟨"And forasmuch as Lydda was nigh to Joppe, the disciples hearing that Peter was there, sent unto him two men, desiring him that he would not be slack to come unto them.", [.«joppa», .«joppe», .«lod», .«lydda», .«peter»], []⟩, -- Act.9.38
-  ⟨"And Peter rising up, went with them. And when he was come, they brought him into the upper chamber. And all the widows stood about him weeping, and shewing him the coats and garments which Dorcas made them.", [.«peter», .«tabitha»], []⟩, -- Act.9.39
+  ⟨"And Peter rising up, went with them. And when he was come, they brought him into the upper chamber. And all the widows stood about him weeping, and shewing him the coats and garments which Dorcas made them.", [.«peter», .«tabitha», .«widows-joppa»], []⟩, -- Act.9.39
   ⟨"And they all being put forth, Peter kneeling down prayed, and turning to the body, he said: Tabitha, arise. And she opened her eyes; and seeing Peter, she sat up.", [.«peter», .«tabitha»], []⟩, -- Act.9.40
-  ⟨"And giving her his hand, he lifted her up. And when he had called the saints and the widows, he presented her alive.", [], []⟩, -- Act.9.41
+  ⟨"And giving her his hand, he lifted her up. And when he had called the saints and the widows, he presented her alive.", [.«tabitha», .«widows-joppa»], []⟩, -- Act.9.41
   ⟨"And it was made known throughout all Joppe; and many believed in the Lord.", [.«joppa», .«joppe», .«lord», .«lord-douay»], []⟩, -- Act.9.42
   ⟨"And it came to pass, that he abode many days in Joppe, with one Simon a tanner.", [.«joppa», .«joppe», .«simon-douay», .«simon-g4613n»], [.«Baptism in Acts»]⟩ -- Act.9.43
 ]
 
 def chapter10 : Chapter := #[
   ⟨"And there was a certain man in Caesarea, named Cornelius, a centurion of that which is called the Italian band;", [.«caesarea», .«cornelius», .«italy»], []⟩, -- Act.10.1
-  ⟨"A religious man, and fearing God with all his house, giving much alms to the people, and always praying to God.", [.«god», .«lord»], []⟩, -- Act.10.2
+  ⟨"A religious man, and fearing God with all his house, giving much alms to the people, and always praying to God.", [.«cornelius», .«god», .«lord»], []⟩, -- Act.10.2
   ⟨"This man saw in a vision manifestly, about the ninth hour of the day, an angel of God coming in unto him, and saying to him: Cornelius.", [.«cornelius», .«god», .«lord»], []⟩, -- Act.10.3
-  ⟨"And he, beholding him, being seized with fear, said: What is it, Lord? And he said to him: Thy prayers and thy alms are ascended for a memorial in the sight of God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Act.10.4
-  ⟨"And now send men to Joppe, and call hither one Simon, who is surnamed Peter:", [.«joppa», .«joppe», .«peter», .«simon-douay»], [.«Baptism in Acts»]⟩, -- Act.10.5
+  ⟨"And he, beholding him, being seized with fear, said: What is it, Lord? And he said to him: Thy prayers and thy alms are ascended for a memorial in the sight of God.", [.«cornelius», .«god», .«lord», .«lord-douay»], []⟩, -- Act.10.4
+  ⟨"And now send men to Joppe, and call hither one Simon, who is surnamed Peter:", [.«cornelius», .«joppa», .«joppe», .«peter», .«simon-douay»], [.«Baptism in Acts»]⟩, -- Act.10.5
   ⟨"He lodgeth with one Simon a tanner, whose house is by the sea side. He will tell thee what thou must do.", [.«simon-douay», .«simon-g4613n»], [.«Seas & shores», .«Baptism in Acts»]⟩, -- Act.10.6
   ⟨"And when the angel who spoke to him was departed, he called two of his household servants, and a soldier who feared the Lord, of them that were under him.", [.«cornelius», .«lord», .«lord-douay»], []⟩, -- Act.10.7
-  ⟨"To whom when he had related all, he sent them to Joppe.", [.«joppa», .«joppe»], []⟩, -- Act.10.8
+  ⟨"To whom when he had related all, he sent them to Joppe.", [.«cornelius», .«joppa», .«joppe»], []⟩, -- Act.10.8
   ⟨"And on the next day, whilst they were going on their journey, and drawing nigh to the city, Peter went up to the higher parts of the house to pray, about the sixth hour.", [.«peter»], []⟩, -- Act.10.9
   ⟨"And being hungry, he was desirous to taste somewhat. And as they were preparing, there came upon him an ecstasy of mind.", [], []⟩, -- Act.10.10
   ⟨"And he saw the heaven opened, and a certain vessel descending, as it were a great linen sheet let down by the four corners from heaven to the earth:", [], []⟩, -- Act.10.11
@@ -393,8 +393,8 @@ def chapter10 : Chapter := #[
   ⟨"Who said: Cornelius, a centurion, a just man, and one that feareth God, and having good testimony from all the nation of the Jews, received an answer of an holy angel, to send for thee into his house, and to hear words of thee.", [.«cornelius», .«god», .«jews», .«judah», .«lord»], []⟩, -- Act.10.22
   ⟨"Then bringing them in, he lodged them. And the day following he arose, and went with them: and some of the brethren from Joppe accompanied him.", [.«joppa», .«joppe», .«peter»], []⟩, -- Act.10.23
   ⟨"And the morrow after, he entered into Caesarea. And Cornelius waited for them, having called together his kinsmen and special friends.", [.«caesarea», .«cornelius»], []⟩, -- Act.10.24
-  ⟨"And it came to pass, that when Peter was come in, Cornelius came to meet him, Cornelius came to meet him, and falling at his feet adored.", [.«cornelius», .«peter»], []⟩, -- Act.10.25
-  ⟨"But Peter lifted him up, saying: Arise, I myself also am a man.", [.«peter»], []⟩, -- Act.10.26
+  ⟨"And it came to pass, that when Peter was come in, Cornelius came to meet him, and falling at his feet adored.", [.«cornelius», .«peter»], []⟩, -- Act.10.25
+  ⟨"But Peter lifted him up, saying: Arise, I myself also am a man.", [.«cornelius», .«peter»], []⟩, -- Act.10.26
   ⟨"And talking with him, he went in, and found many that were come together.", [], []⟩, -- Act.10.27
   ⟨"And he said to them: You know how abominable it is for a man that is a Jew, to keep company or to come unto one of another nation: but God hath shewed to me, to call no man common or unclean.", [.«god», .«jew», .«judah», .«lord»], []⟩, -- Act.10.28
   ⟨"For which cause, making no doubt, I came when I was sent for. I ask, therefore, for what cause you have sent for me?", [], []⟩, -- Act.10.29
@@ -412,11 +412,11 @@ def chapter10 : Chapter := #[
   ⟨"Not to all the people, but to witnesses preordained by God, even to us, who did eat and drink with him after he arose again from the dead;", [.«god», .«lord»], []⟩, -- Act.10.41
   ⟨"And he commanded us to preach to the people, and to testify that it is he who was appointed by God, to be judge of the living and of the dead.", [.«god», .«lord»], []⟩, -- Act.10.42
   ⟨"To him all the prophets give testimony, that by his name all receive remission of sins, who believe in him.", [], []⟩, -- Act.10.43
-  ⟨"While Peter was yet speaking these words, the Holy Ghost fell on all them that heard the word.", [.«peter»], [.«Baptism in Acts»]⟩, -- Act.10.44
-  ⟨"And the faithful of the circumcision, who came with Peter, were astonished, for that the grace of the Holy Ghost was poured out upon the Gentiles also.", [.«gentile», .«peter»], [.«Baptism in Acts»]⟩, -- Act.10.45
-  ⟨"For they heard them speaking with tongues, and magnifying God.", [.«god», .«lord», .«peter»], [.«Baptism in Acts»]⟩, -- Act.10.46
-  ⟨"Then Peter answered: Can any man forbid water, that these should not be baptized, who have received the Holy Ghost, as well as we?", [], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.10.47
-  ⟨"And he commanded them to be baptized in the name of the Lord Jesus Christ. Then they desired him to tarry with them some days.", [.«jesus-douay», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩ -- Act.10.48
+  ⟨"While Peter was yet speaking these words, the Holy Ghost fell on all them that heard the word.", [.«cornelius», .«peter»], [.«Baptism in Acts»]⟩, -- Act.10.44
+  ⟨"And the faithful of the circumcision, who came with Peter, were astonished, for that the grace of the Holy Ghost was poured out upon the Gentiles also.", [.«cornelius», .«gentile», .«peter»], [.«Baptism in Acts»]⟩, -- Act.10.45
+  ⟨"For they heard them speaking with tongues, and magnifying God.", [.«cornelius», .«god», .«lord»], [.«Baptism in Acts»]⟩, -- Act.10.46
+  ⟨"Then Peter answered: Can any man forbid water, that these should not be baptized, who have received the Holy Ghost, as well as we?", [.«cornelius», .«peter»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.10.47
+  ⟨"And he commanded them to be baptized in the name of the Lord Jesus Christ. Then they desired him to tarry with them some days.", [.«cornelius», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩ -- Act.10.48
 ]
 
 def chapter11 : Chapter := #[
@@ -439,13 +439,13 @@ def chapter11 : Chapter := #[
   ⟨"If then God gave them the same grace, as to us also who believed in the Lord Jesus Christ; who was I, that could withstand God?", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], [.«Baptism in Acts»]⟩, -- Act.11.17
   ⟨"Having heard these things, they held their peace, and glorified God, saying: God then hath also to the Gentiles given repentance unto life.", [.«gentile», .«god», .«lord»], [.«Baptism in Acts»]⟩, -- Act.11.18
   ⟨"Now they who had been dispersed by the persecution that arose on occasion of Stephen, went about as far as Phenice and Cyprus and Antioch, speaking the word to none, but to the Jews only.", [.«antioch», .«antioch-douay», .«cyprus», .«cyprus-douay», .«jews», .«judah», .«phenice», .«phoenicia», .«stephen»], []⟩, -- Act.11.19
-  ⟨"But some of them were men of Cyprus and Cyrene, who, when they were entered into Antioch, spoke also to the Greeks, preaching the Lord Jesus.", [.«antioch», .«antioch-douay», .«cyprus», .«cyprus-douay», .«cyrene», .«cyrene-douay», .«greece», .«greeks», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Act.11.20
+  ⟨"But some of them were men of Cyprus and Cyrene, who, when they were entered into Antioch, spoke also to the Greeks, preaching the Lord Jesus.", [.«antioch», .«antioch-douay», .«cyprus», .«cyprus-douay», .«cyrene», .«cyrene-douay», .«greeks», .«greeks-nt», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Act.11.20
   ⟨"And the hand of the Lord was with them: and a great number believing, were converted to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Act.11.21
   ⟨"And the tidings came to the ears of the church that was at Jerusalem, touching these things: and they sent Barnabas as far as Antioch.", [.«antioch», .«antioch-douay», .«barnabas», .«jerusalem», .«jerusalem-douay»], []⟩, -- Act.11.22
   ⟨"Who, when he was come, and had seen the grace of God, rejoiced: and he exhorted them all with purpose of heart to continue in the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Act.11.23
   ⟨"For he was a good man, and full of the Holy Ghost and of faith. And a great multitude was added to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Act.11.24
-  ⟨"And Barnabas went to Tarsus to seek Saul: whom, when he had found, he brought to Antioch.", [.«antioch-douay», .«barnabas», .«paul», .«saul-douay», .«tarsus»], []⟩, -- Act.11.25
-  ⟨"And they conversed there in the church a whole year; and they taught a great multitude, so that at Antioch the disciples were first named Christians.", [.«antioch», .«antioch-douay», .«christians», .«jesus»], []⟩, -- Act.11.26
+  ⟨"And Barnabas went to Tarsus to seek Saul: whom, when he had found, he brought to Antioch.", [.«antioch», .«antioch-douay», .«barnabas», .«paul», .«saul-douay», .«tarsus»], []⟩, -- Act.11.25
+  ⟨"And they conversed there in the church a whole year; and they taught a great multitude, so that at Antioch the disciples were first named Christians.", [.«antioch», .«antioch-douay», .«christians», .«christians-nt»], []⟩, -- Act.11.26
   ⟨"And in these days there came prophets from Jerusalem to Antioch:", [.«antioch», .«antioch-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Act.11.27
   ⟨"And one of them named Agabus, rising up, signified by the Spirit, that there should be a great famine over the whole world, which came to pass under Claudius.", [.«agabus», .«claudius», .«claudius-douay»], []⟩, -- Act.11.28
   ⟨"And the disciples, every man according to his ability, purposed to send relief to the brethren who dwelt in Judea:", [.«judea», .«judea-douay»], []⟩, -- Act.11.29
@@ -466,8 +466,8 @@ def chapter12 : Chapter := #[
   ⟨"And Peter coming to himself, said: Now I know in very deed, that the Lord hath sent his angel, and hath delivered me out of the hand of Herod, and from all the expectation of the people of the Jews.", [.«herod-g2264i», .«jews», .«judah», .«lord», .«lord-douay», .«peter»], []⟩, -- Act.12.11
   ⟨"And considering, he came to the house of Mary the mother of John, who was surnamed Mark, where many were gathered together and praying.", [.«husband-of-mary», .«john-douay», .«mark», .«mary-g3137l»], []⟩, -- Act.12.12
   ⟨"And when he knocked at the door of the gate, a damsel came to hearken, whose name was Rhode.", [.«peter», .«rhoda», .«rhode»], []⟩, -- Act.12.13
-  ⟨"And as soon as she knew Peter’s voice, she opened not the gate for joy, but running in she told that Peter stood before the gate.", [.«peter»], []⟩, -- Act.12.14
-  ⟨"But they said to her: Thou art mad. But she affirmed that it was so. Then said they: It is his angel.", [], []⟩, -- Act.12.15
+  ⟨"And as soon as she knew Peter’s voice, she opened not the gate for joy, but running in she told that Peter stood before the gate.", [.«peter», .«rhoda»], []⟩, -- Act.12.14
+  ⟨"But they said to her: Thou art mad. But she affirmed that it was so. Then said they: It is his angel.", [.«rhoda»], []⟩, -- Act.12.15
   ⟨"But Peter continued knocking. And when they had opened, they saw him, and were astonished.", [.«peter»], []⟩, -- Act.12.16
   ⟨"But he beckoning to them with his hand to hold their peace, told how the Lord had brought him out of prison, and he said: Tell these things to James, and to the brethren. And going out, he went into another place.", [.«james-g2385i», .«lord», .«lord-douay»], []⟩, -- Act.12.17
   ⟨"Now when day was come, there was no small stir among the soldiers, what was become of Peter.", [.«peter»], []⟩, -- Act.12.18
@@ -484,9 +484,9 @@ def chapter13 : Chapter := #[
   ⟨"Now there were in the church which was at Antioch, prophets and doctors, among whom was Barnabas, and Simon who was called Niger, and Lucius of Cyrene, and Manahen, who was the foster brother of Herod the tetrarch, and Saul.", [.«antioch», .«antioch-douay», .«barnabas», .«cyrene», .«cyrene-douay», .«herod», .«lucius», .«lucius-douay», .«manaen», .«manahen», .«paul», .«saul-douay», .«simeon-g4826i», .«simon-douay»], []⟩, -- Act.13.1
   ⟨"And as they were ministering to the Lord, and fasting, the Holy Ghost said to them: Separate me Saul and Barnabas, for the work whereunto I have taken them.", [.«barnabas», .«lord», .«lord-douay», .«paul», .«saul-douay»], []⟩, -- Act.13.2
   ⟨"Then they, fasting and praying, and imposing their hands upon them, sent them away.", [], []⟩, -- Act.13.3
-  ⟨"So they being sent by the Holy Ghost, went to Seleucia: and from thence they sailed to Cyprus.", [.«cyprus», .«cyprus-douay», .«seleucia», .«seleucia-douay»], [.«Voyages & harbours», .«Paul’s voyages»]⟩, -- Act.13.4
-  ⟨"And when they were come to Salamina, they preached the word of God in the synagogues of the Jews. And they had John also in the ministry.", [.«god», .«jews», .«john-douay», .«judah», .«lord», .«mark», .«salamina», .«salamis»], [.«Paul’s voyages»]⟩, -- Act.13.5
-  ⟨"And when they had gone through the whole island, as far as Paphos, they found a certain man, a magician, a false prophet, a Jew, whose name was Bar-jesu:", [.«bar-jesus», .«jew», .«judah», .«paphos»], [.«Seas & shores»]⟩, -- Act.13.6
+  ⟨"So they being sent by the Holy Ghost, went to Seleucia: and from thence they sailed to Cyprus.", [.«barnabas», .«cyprus», .«cyprus-douay», .«paul», .«seleucia», .«seleucia-douay»], [.«Voyages & harbours», .«Paul’s voyages»]⟩, -- Act.13.4
+  ⟨"And when they were come to Salamina, they preached the word of God in the synagogues of the Jews. And they had John also in the ministry.", [.«barnabas», .«god», .«jews», .«john-douay», .«judah», .«lord», .«mark», .«paul», .«salamina», .«salamis»], [.«Paul’s voyages»]⟩, -- Act.13.5
+  ⟨"And when they had gone through the whole island, as far as Paphos, they found a certain man, a magician, a false prophet, a Jew, whose name was Bar-jesu:", [.«bar-jesus», .«jew», .«judah», .«paphos»], [.«Seas & shores», .«Paul’s voyages»]⟩, -- Act.13.6
   ⟨"Who was with the proconsul Sergius Paulus, a prudent man. He sending for Barnabas and Saul, desired to hear the word of God.", [.«barnabas», .«god», .«lord», .«paul», .«paulus», .«saul-douay», .«sergius», .«sergius-paulus»], []⟩, -- Act.13.7
   ⟨"But Elymas the magician (for so his name is interpreted) withstood them, seeking to turn away the proconsul from the faith.", [.«bar-jesus»], []⟩, -- Act.13.8
   ⟨"Then Saul, otherwise Paul, filled with the Holy Ghost, looking upon him,", [.«paul», .«saul-douay»], []⟩, -- Act.13.9
@@ -518,11 +518,11 @@ def chapter13 : Chapter := #[
   ⟨"And therefore, in another place also, he saith: Thou shalt not suffer thy holy one to see corruption.", [], []⟩, -- Act.13.35
   ⟨"For David, when he had served in his generation, according to the will of God, slept: and was laid unto his fathers, and saw corruption.", [.«david», .«david-douay», .«god», .«lord»], []⟩, -- Act.13.36
   ⟨"But he whom God hath raised from the dead, saw no corruption.", [.«god», .«lord»], []⟩, -- Act.13.37
-  ⟨"Be it known therefore to you, men, brethren, that through him forgiveness of sins is preached to you: and from all the things, from which you could not be justified by the law of Moses.", [.«moses-douay»], []⟩, -- Act.13.38
-  ⟨"In him every one that believeth, is justified.", [.«moses»], []⟩, -- Act.13.39
+  ⟨"Be it known therefore to you, men, brethren, that through him forgiveness of sins is preached to you: and from all the things, from which you could not be justified by the law of Moses.", [.«moses», .«moses-douay»], []⟩, -- Act.13.38
+  ⟨"In him every one that believeth, is justified.", [], []⟩, -- Act.13.39
   ⟨"Beware, therefore, lest that come upon you which is spoken in the prophets:", [], []⟩, -- Act.13.40
   ⟨"Behold, ye despisers, and wonder, and perish: for I work a work in your days, a work which you will not believe, if any man shall tell it you.", [], []⟩, -- Act.13.41
-  ⟨"And as they went out, they desired them, that on the next sabbath, they would speak unto them these words.", [.«gentile», .«judah», .«sabbath»], []⟩, -- Act.13.42
+  ⟨"And as they went out, they desired them, that on the next sabbath, they would speak unto them these words.", [.«sabbath»], []⟩, -- Act.13.42
   ⟨"And when the synagogue was broken up, many of the Jews, and of the strangers who served God, followed Paul and Barnabas: who speaking to them, persuaded them to continue in the grace of God.", [.«barnabas», .«god», .«jews», .«judah», .«lord», .«paul»], []⟩, -- Act.13.43
   ⟨"But the next sabbath day, the whole city almost came together, to hear the word of God.", [.«god», .«lord», .«sabbath»], []⟩, -- Act.13.44
   ⟨"And the Jews seeing the multitudes, were filled with envy, and contradicted those things which were said by Paul, blaspheming.", [.«jews», .«judah», .«paul»], []⟩, -- Act.13.45
@@ -536,16 +536,16 @@ def chapter13 : Chapter := #[
 ]
 
 def chapter14 : Chapter := #[
-  ⟨"And it came to pass in Iconium, that they entered together into the synagogue of the Jews, and so spoke that a very great multitude both of the Jews and of the Greeks did believe.", [.«greeks», .«iconium», .«javan», .«jews», .«judah»], []⟩, -- Act.14.1
+  ⟨"And it came to pass in Iconium, that they entered together into the synagogue of the Jews, and so spoke that a very great multitude both of the Jews and of the Greeks did believe.", [.«greeks», .«greeks-nt», .«iconium», .«jews», .«judah»], []⟩, -- Act.14.1
   ⟨"But the unbelieving Jews stirred up and incensed the minds of the Gentiles against the brethren.", [.«gentile», .«jews», .«judah»], []⟩, -- Act.14.2
   ⟨"A long time therefore they abode there, dealing confidently in the Lord, who gave testimony to the word of his grace, granting signs and wonders to be done by their hands.", [.«lord», .«lord-douay»], []⟩, -- Act.14.3
   ⟨"And the multitude of the city was divided; and some of them indeed held with the Jews, but some with the apostles.", [.«jews», .«judah»], []⟩, -- Act.14.4
   ⟨"And when there was an assault made by the Gentiles and the Jews with their rulers, to use them contumeliously, and to stone them:", [.«gentile», .«jews», .«judah»], []⟩, -- Act.14.5
   ⟨"They understanding it, fled to Lystra, and Derbe, cities of Lycaonia, and to the whole country round about, and were there preaching the gospel.", [.«derbe», .«lycaonia», .«lystra», .«lystra-douay»], []⟩, -- Act.14.6
-  ⟨"And there sat a certain man at Lystra, impotent in his feet, a cripple from his mother’s womb, who never had walked.", [.«lystra», .«lystra-douay»], []⟩, -- Act.14.7
-  ⟨"This same heard Paul speaking. Who looking upon him, and seeing that he had faith to be healed,", [.«paul»], []⟩, -- Act.14.8
-  ⟨"Said with a loud voice: Stand upright on thy feet. And he leaped up, and walked.", [], []⟩, -- Act.14.9
-  ⟨"And when the multitudes had seen what Paul had done, they lifted up their voice in the Lycaonian tongue, saying: The gods are come down to us in the likeness of men;", [.«lycaonia», .«paul»], []⟩, -- Act.14.10
+  ⟨"And there sat a certain man at Lystra, impotent in his feet, a cripple from his mother’s womb, who never had walked.", [.«lystra», .«lystra-douay», .«man-lystra»], []⟩, -- Act.14.7
+  ⟨"This same heard Paul speaking. Who looking upon him, and seeing that he had faith to be healed,", [.«man-lystra», .«paul»], []⟩, -- Act.14.8
+  ⟨"Said with a loud voice: Stand upright on thy feet. And he leaped up, and walked.", [.«man-lystra»], []⟩, -- Act.14.9
+  ⟨"And when the multitudes had seen what Paul had done, they lifted up their voice in the Lycaonian tongue, saying: The gods are come down to us in the likeness of men;", [.«lycaonia», .«man-lystra», .«paul»], []⟩, -- Act.14.10
   ⟨"And they called Barnabas, Jupiter: but Paul, Mercury; because he was chief speaker.", [.«barnabas», .«hermes-g2060g», .«jupiter», .«mercury», .«paul», .«zeus»], []⟩, -- Act.14.11
   ⟨"The priest also of Jupiter that was before the city, bringing oxen and garlands before the gate, would have offered sacrifice with the people.", [.«jupiter», .«zeus»], []⟩, -- Act.14.12
   ⟨"Which, when the apostles Barnabas and Paul had heard, rending their clothes, they leaped out among the people, crying,", [.«barnabas», .«paul»], []⟩, -- Act.14.13
@@ -599,7 +599,7 @@ def chapter15 : Chapter := #[
   ⟨"Which when they had read, they rejoiced for the consolation.", [], []⟩, -- Act.15.31
   ⟨"But Judas and Silas, being prophets also themselves, with many words comforted the brethren, and confirmed them.", [.«judas-douay», .«judas-g2455m», .«silas»], []⟩, -- Act.15.32
   ⟨"And after they had spent some time there, they were let go with peace by the brethren, unto them that had sent them.", [], []⟩, -- Act.15.33
-  ⟨"But it seemed good unto Silas to remain there; and Judas alone departed to Jerusalem.", [.«jerusalem-douay», .«judas-douay», .«silas»], []⟩, -- Act.15.34
+  ⟨"But it seemed good unto Silas to remain there; and Judas alone departed to Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«judas-douay», .«judas-g2455m», .«silas»], []⟩, -- Act.15.34
   ⟨"And Paul and Barnabas continued at Antioch, teaching and preaching, with many others, the word of the Lord.", [.«antioch», .«antioch-douay», .«barnabas», .«lord», .«lord-douay», .«paul»], []⟩, -- Act.15.35
   ⟨"And after some days, Paul said to Barnabas: Let us return and visit our brethren in all the cities wherein we have preached the word of the Lord, to see how they do.", [.«barnabas», .«lord», .«lord-douay», .«paul»], []⟩, -- Act.15.36
   ⟨"And Barnabas would have taken with them John also, that was surnamed Mark;", [.«barnabas», .«john-douay», .«mark»], []⟩, -- Act.15.37
@@ -610,42 +610,42 @@ def chapter15 : Chapter := #[
 ]
 
 def chapter16 : Chapter := #[
-  ⟨"And he came to Derbe and Lystra. And behold, there was a certain disciple there named Timothy, the son of a Jewish woman that believed; but his father was a Gentile.", [.«derbe», .«father-of-timothy», .«javan», .«jewish», .«judah», .«lystra», .«lystra-douay», .«timothy»], []⟩, -- Act.16.1
+  ⟨"And he came to Derbe and Lystra. And behold, there was a certain disciple there named Timothy, the son of a Jewish woman that believed; but his father was a Gentile.", [.«derbe», .«eunice», .«father-of-timothy», .«gentile», .«jewish», .«judah», .«lystra», .«lystra-douay», .«timothy»], []⟩, -- Act.16.1
   ⟨"To this man the brethren that were in Lystra and Iconium, gave a good testimony.", [.«iconium», .«lystra», .«lystra-douay»], []⟩, -- Act.16.2
-  ⟨"Him Paul would have to go along with him: and taking him he circumcised him, because of the Jews who were in those places. For they all knew that his father was a Gentile.", [.«javan», .«jews», .«judah», .«paul»], []⟩, -- Act.16.3
+  ⟨"Him Paul would have to go along with him: and taking him he circumcised him, because of the Jews who were in those places. For they all knew that his father was a Gentile.", [.«father-of-timothy», .«gentile», .«jews», .«judah», .«paul»], []⟩, -- Act.16.3
   ⟨"And as they passed through the cities, they delivered unto them the decrees for to keep, that were decreed by the apostles and ancients who were at Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.16.4
   ⟨"And the churches were confirmed in faith, and increased in number daily.", [], []⟩, -- Act.16.5
   ⟨"And when they had passed through Phrygia, and the country of Galatia, they were forbidden by the Holy Ghost to preach the word in Asia.", [.«asia», .«asia-douay», .«galatia», .«galatia-douay», .«phrygia»], []⟩, -- Act.16.6
   ⟨"And when they were come into Mysia, they attempted to go into Bythynia, and the Spirit of Jesus suffered them not.", [.«bithynia», .«bythynia», .«jesus», .«jesus-douay», .«mysia»], []⟩, -- Act.16.7
   ⟨"And when they had passed through Mysia, they went down to Troas.", [.«mysia», .«troas»], []⟩, -- Act.16.8
-  ⟨"And a vision was shewed to Paul in the night, which was a man of Macedonia standing and beseeching him, and saying: Pass over into Macedonia, and help us.", [.«macedonia», .«paul»], []⟩, -- Act.16.9
-  ⟨"And as soon as he had seen the vision, immediately we sought to go into Macedonia, being assured that God had called us to preach the gospel to them.", [.«god», .«lord», .«macedonia»], []⟩, -- Act.16.10
+  ⟨"And a vision was shewed to Paul in the night, which was a man of Macedonia standing and beseeching him, and saying: Pass over into Macedonia, and help us.", [.«macedonia», .«man-macedonia», .«paul»], [.«Paul’s voyages»]⟩, -- Act.16.9
+  ⟨"And as soon as he had seen the vision, immediately we sought to go into Macedonia, being assured that God had called us to preach the gospel to them.", [.«god», .«lord», .«macedonia», .«paul»], [.«Paul’s voyages»]⟩, -- Act.16.10
   ⟨"And sailing from Troas, we came with a straight course to Samothracia, and the day following to Neapolis;", [.«neapolis», .«samothrace», .«troas»], [.«Voyages & harbours», .«Paul’s voyages», .«Story passages»]⟩, -- Act.16.11
   ⟨"And from thence to Philippi, which is the chief city of part of Macedonia, a colony. And we were in this city some days conferring together.", [.«macedonia», .«philippi», .«rome»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.16.12
   ⟨"And upon the sabbath day, we went forth without the gate by a river side, where it seemed that there was prayer; and sitting down, we spoke to the women that were assembled.", [.«sabbath»], [.«Rivers & crossings», .«Baptism in Acts», .«Paul’s voyages», .«Story passages»]⟩, -- Act.16.13
   ⟨"And a certain woman named Lydia, a seller of purple, of the city of Thyatira, one that worshipped God, did hear: whose heart the Lord opened to attend to those things which were said by Paul.", [.«god», .«lord», .«lord-douay», .«lydia», .«paul», .«thyatira»], [.«Baptism in Acts», .«Paul’s voyages», .«Rivers & crossings», .«Story passages»]⟩, -- Act.16.14
   ⟨"And when she was baptized, and her household, she besought us, saying: If you have judged me to be faithful to the Lord, come into my house, and abide there. And she constrained us.", [.«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts», .«Paul’s voyages», .«Rivers & crossings», .«Story passages»]⟩, -- Act.16.15
-  ⟨"And it came to pass, as we went to prayer, a certain girl, having a pythonical spirit, met us, who brought to her masters much gain by divining.", [], []⟩, -- Act.16.16
-  ⟨"This same following Paul and us, cried out, saying: These men are the servants of the most high God, who preach unto you the way of salvation.", [.«god», .«lord», .«paul»], []⟩, -- Act.16.17
-  ⟨"And this she did many days. But Paul being grieved, turned, and said to the spirit: I command thee, in the name of Jesus Christ, to go out from her. And he went out the same hour.", [.«jesus», .«jesus-douay», .«paul»], []⟩, -- Act.16.18
-  ⟨"But her masters, seeing that the hope of their gain was gone, apprehending Paul and Silas, brought them into the marketplace to the rulers.", [.«paul», .«silas»], []⟩, -- Act.16.19
+  ⟨"And it came to pass, as we went to prayer, a certain girl, having a pythonical spirit, met us, who brought to her masters much gain by divining.", [.«girl-philippi»], []⟩, -- Act.16.16
+  ⟨"This same following Paul and us, cried out, saying: These men are the servants of the most high God, who preach unto you the way of salvation.", [.«girl-philippi», .«god», .«lord», .«paul»], []⟩, -- Act.16.17
+  ⟨"And this she did many days. But Paul being grieved, turned, and said to the spirit: I command thee, in the name of Jesus Christ, to go out from her. And he went out the same hour.", [.«girl-philippi», .«jesus», .«jesus-douay», .«paul»], []⟩, -- Act.16.18
+  ⟨"But her masters, seeing that the hope of their gain was gone, apprehending Paul and Silas, brought them into the marketplace to the rulers.", [.«girl-philippi», .«paul», .«silas»], []⟩, -- Act.16.19
   ⟨"And presenting them to the magistrates, they said: These men disturb our city, being Jews;", [.«jews», .«judah»], []⟩, -- Act.16.20
   ⟨"And preach a fashion which it is not lawful for us to receive nor observe, being Romans.", [.«romans», .«rome»], []⟩, -- Act.16.21
   ⟨"And the people ran together against them; and the magistrates rending off their clothes, commanded them to be beaten with rods.", [], []⟩, -- Act.16.22
-  ⟨"And when they had laid many stripes upon them, they cast them into prison, charging the gaoler to keep them diligently.", [], []⟩, -- Act.16.23
-  ⟨"Who having received such a charge, thrust them into the inner prison, and made their feet fast in the stocks.", [], []⟩, -- Act.16.24
+  ⟨"And when they had laid many stripes upon them, they cast them into prison, charging the gaoler to keep them diligently.", [.«gaoler-philippi»], []⟩, -- Act.16.23
+  ⟨"Who having received such a charge, thrust them into the inner prison, and made their feet fast in the stocks.", [.«gaoler-philippi»], []⟩, -- Act.16.24
   ⟨"And at midnight, Paul and Silas praying, praised God. And they that were in prison, heard them.", [.«god», .«lord», .«paul», .«silas»], []⟩, -- Act.16.25
   ⟨"And suddenly there was a great earthquake, so that the foundations of the prison were shaken. And immediately all the doors were opened, and the bands of all were loosed.", [], []⟩, -- Act.16.26
-  ⟨"And the keeper of the prison, awaking out of his sleep, and seeing the doors of the prison open, drawing his sword, would have killed himself, supposing that the prisoners had been fled.", [], []⟩, -- Act.16.27
-  ⟨"But Paul cried with a loud voice, saying: Do thyself no harm, for we all are here.", [.«paul»], []⟩, -- Act.16.28
-  ⟨"Then calling for a light, he went in, and trembling, fell down at the feet of Paul and Silas.", [.«paul», .«silas»], []⟩, -- Act.16.29
-  ⟨"And bringing them out, he said: Masters, what must I do, that I may be saved?", [], [.«Baptism in Acts»]⟩, -- Act.16.30
-  ⟨"But they said: Believe in the Lord Jesus, and thou shalt be saved, and thy house.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], [.«Baptism in Acts»]⟩, -- Act.16.31
-  ⟨"And they preached the word of the Lord to him and to all that were in his house.", [.«lord», .«lord-douay»], [.«Baptism in Acts»]⟩, -- Act.16.32
-  ⟨"And he, taking them the same hour of the night, washed their stripes, and himself was baptized, and all his house immediately.", [], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.16.33
-  ⟨"And when he had brought them into his own house, he laid the table for them, and rejoiced with all his house, believing God.", [.«god», .«lord»], [.«Baptism in Acts»]⟩, -- Act.16.34
+  ⟨"And the keeper of the prison, awaking out of his sleep, and seeing the doors of the prison open, drawing his sword, would have killed himself, supposing that the prisoners had been fled.", [.«gaoler-philippi»], []⟩, -- Act.16.27
+  ⟨"But Paul cried with a loud voice, saying: Do thyself no harm, for we all are here.", [.«gaoler-philippi», .«paul»], []⟩, -- Act.16.28
+  ⟨"Then calling for a light, he went in, and trembling, fell down at the feet of Paul and Silas.", [.«gaoler-philippi», .«paul», .«silas»], []⟩, -- Act.16.29
+  ⟨"And bringing them out, he said: Masters, what must I do, that I may be saved?", [.«gaoler-philippi»], [.«Baptism in Acts»]⟩, -- Act.16.30
+  ⟨"But they said: Believe in the Lord Jesus, and thou shalt be saved, and thy house.", [.«gaoler-philippi», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], [.«Baptism in Acts»]⟩, -- Act.16.31
+  ⟨"And they preached the word of the Lord to him and to all that were in his house.", [.«gaoler-philippi», .«lord», .«lord-douay»], [.«Baptism in Acts»]⟩, -- Act.16.32
+  ⟨"And he, taking them the same hour of the night, washed their stripes, and himself was baptized, and all his house immediately.", [.«gaoler-philippi»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.16.33
+  ⟨"And when he had brought them into his own house, he laid the table for them, and rejoiced with all his house, believing God.", [.«gaoler-philippi», .«god», .«lord»], [.«Baptism in Acts»]⟩, -- Act.16.34
   ⟨"And when the day was come, the magistrates sent the serjeants, saying, Let those men go.", [], []⟩, -- Act.16.35
-  ⟨"And the keeper of the prison told these words to Paul: The magistrates have sent to let you go; now therefore depart, and go in peace.", [.«paul»], []⟩, -- Act.16.36
+  ⟨"And the keeper of the prison told these words to Paul: The magistrates have sent to let you go; now therefore depart, and go in peace.", [.«gaoler-philippi», .«paul»], []⟩, -- Act.16.36
   ⟨"But Paul said to them: They have beaten us publicly, uncondemned, men that are Romans, and have cast us into prison: and now do they thrust us out privately? Not so; but let them come,", [.«paul», .«romans», .«rome»], []⟩, -- Act.16.37
   ⟨"And let us out themselves. And the serjeants told these words to the magistrates. And they were afraid, hearing that they were Romans.", [.«romans», .«rome»], []⟩, -- Act.16.38
   ⟨"And coming, they besought them; and bringing them out, they desired them to depart out of the city.", [], []⟩, -- Act.16.39
@@ -656,7 +656,7 @@ def chapter17 : Chapter := #[
   ⟨"And when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a synagogue of the Jews.", [.«amphipolis», .«apollonia», .«jews», .«judah», .«thessalonica»], []⟩, -- Act.17.1
   ⟨"And Paul, according to his custom, went in unto them; and for three sabbath days he reasoned with them out of the scriptures:", [.«paul», .«sabbath»], []⟩, -- Act.17.2
   ⟨"Declaring and insinuating that the Christ was to suffer, and to rise again from the dead; and that this is Jesus Christ, whom I preach to you.", [.«jesus», .«jesus-douay»], []⟩, -- Act.17.3
-  ⟨"And some of them believed, and were associated to Paul and Silas; and of those that served God, and of the Gentiles a great multitude, and of noble women not a few.", [.«god», .«javan», .«lord», .«paul», .«silas»], []⟩, -- Act.17.4
+  ⟨"And some of them believed, and were associated to Paul and Silas; and of those that served God, and of the Gentiles a great multitude, and of noble women not a few.", [.«gentile», .«god», .«lord», .«paul», .«silas»], []⟩, -- Act.17.4
   ⟨"But the Jews, moved with envy, and taking unto them some wicked men of the vulgar sort, and making a tumult, set the city in an uproar; and besetting Jason’s house, sought to bring them out unto the people.", [.«jason», .«jason-douay», .«jews», .«judah»], []⟩, -- Act.17.5
   ⟨"And not finding them, they drew Jason and certain brethren to the rulers of the city, crying: They that set the city in an uproar, are come hither also;", [.«jason», .«jason-douay»], []⟩, -- Act.17.6
   ⟨"Whom Jason hath received; and these all do contrary to the decrees of Caesar, saying that there is another king, Jesus.", [.«caesar», .«jason», .«jason-douay», .«jesus», .«jesus-douay»], []⟩, -- Act.17.7
@@ -664,10 +664,10 @@ def chapter17 : Chapter := #[
   ⟨"And having taken satisfaction of Jason and of the rest, they let them go.", [.«jason», .«jason-douay»], []⟩, -- Act.17.9
   ⟨"But the brethren immediately sent away Paul and Silas by night unto Berea. Who, when they were come thither, went into the synagogue of the Jews.", [.«berea», .«berea-douay», .«jews», .«judah», .«paul», .«silas»], []⟩, -- Act.17.10
   ⟨"Now these were more noble than those in Thessalonica, who received the word with all eagerness, daily searching the scriptures, whether these things were so.", [.«thessalonica»], []⟩, -- Act.17.11
-  ⟨"And many indeed of them believed, and of honourable women that were Gentiles, and of men not a few.", [.«javan»], []⟩, -- Act.17.12
+  ⟨"And many indeed of them believed, and of honourable women that were Gentiles, and of men not a few.", [.«gentile»], []⟩, -- Act.17.12
   ⟨"And when the Jews of Thessalonica had knowledge that the word of God was also preached by Paul at Berea, they came thither also, stirring up and troubling the multitude.", [.«berea», .«berea-douay», .«god», .«jews», .«judah», .«lord», .«paul», .«thessalonica»], []⟩, -- Act.17.13
-  ⟨"And then immediately the brethren sent away Paul, to go unto the sea; but Silas and Timothy remained there.", [.«paul», .«silas», .«timothy»], [.«Seas & shores»]⟩, -- Act.17.14
-  ⟨"And they that conducted Paul, brought him as far as Athens; and receiving a commandment from him to Silas and Timothy, that they should come to him with all speed, they departed.", [.«athens», .«paul», .«silas», .«timothy»], []⟩, -- Act.17.15
+  ⟨"And then immediately the brethren sent away Paul, to go unto the sea; but Silas and Timothy remained there.", [.«paul», .«silas», .«timothy»], [.«Seas & shores», .«Paul’s voyages»]⟩, -- Act.17.14
+  ⟨"And they that conducted Paul, brought him as far as Athens; and receiving a commandment from him to Silas and Timothy, that they should come to him with all speed, they departed.", [.«athens», .«paul», .«silas», .«timothy»], [.«Paul’s voyages»]⟩, -- Act.17.15
   ⟨"Now whilst Paul waited for them at Athens, his spirit was stirred within him, seeing the city wholly given to idolatry.", [.«athens», .«paul»], []⟩, -- Act.17.16
   ⟨"He disputed, therefore, in the synagogue with the Jews, and with them that served God, and in the marketplace, every day with them that were there.", [.«god», .«jews», .«judah», .«lord»], []⟩, -- Act.17.17
   ⟨"And certain philosophers of the Epicureans and of the Stoics disputed with him; and some said: What is it, that this word sower would say? But others: He seemeth to be a setter forth of new gods; because he preached to them Jesus and the resurrection.", [.«epicurean», .«epicureans», .«jesus», .«jesus-douay», .«stoic», .«stoics»], []⟩, -- Act.17.18
@@ -693,12 +693,12 @@ def chapter18 : Chapter := #[
   ⟨"After these things, departing from Athens, he came to Corinth.", [.«athens», .«corinth», .«paul»], []⟩, -- Act.18.1
   ⟨"And finding a certain Jew, named Aquila, born in Pontus, lately come from Italy, with Priscilla his wife, (because that Claudius had commanded all Jews to depart from Rome,) he came to them.", [.«aquila», .«claudius», .«claudius-douay», .«italy», .«jew», .«jews», .«judah», .«pontus», .«priscilla», .«rome», .«rome-douay»], []⟩, -- Act.18.2
   ⟨"And because he was of the same trade, he remained with them, and wrought; (now they were tentmakers by trade.)", [], []⟩, -- Act.18.3
-  ⟨"And he reasoned in the synagogue every sabbath, bringing in the name of the Lord Jesus; and he persuaded the Jews and the Greeks.", [.«greeks», .«javan», .«jesus-douay», .«jews», .«judah», .«lord», .«lord-douay», .«sabbath»], []⟩, -- Act.18.4
+  ⟨"And he reasoned in the synagogue every sabbath, bringing in the name of the Lord Jesus; and he persuaded the Jews and the Greeks.", [.«greeks», .«greeks-nt», .«jesus», .«jesus-douay», .«jews», .«judah», .«lord», .«lord-douay», .«sabbath»], []⟩, -- Act.18.4
   ⟨"And when Silas and Timothy were come from Macedonia, Paul was earnest in preaching, testifying to the Jews, that Jesus is the Christ.", [.«jesus», .«jesus-douay», .«jews», .«judah», .«macedonia», .«paul», .«silas», .«timothy»], []⟩, -- Act.18.5
   ⟨"But they gainsaying and blaspheming, he shook his garments, and said to them: Your blood be upon your own heads; I am clean: from henceforth I will go unto the Gentiles.", [.«gentile»], []⟩, -- Act.18.6
   ⟨"And departing thence, he entered into the house of a certain man, named Titus Justus, one that worshipped God, whose house was adjoining to the synagogue.", [.«god», .«justus», .«lord», .«titus-douay»], []⟩, -- Act.18.7
   ⟨"And Crispus, the ruler of the synagogue, believed in the Lord, with all his house; and many of the Corinthians hearing, believed, and were baptized.", [.«corinth», .«corinthians», .«crispus», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.18.8
-  ⟨"And the Lord said to Paul in the nights, by a vision: Do not fear, but speak; and hold not thy peace,", [.«lord», .«lord-douay», .«paul»], []⟩, -- Act.18.9
+  ⟨"And the Lord said to Paul in the night, by a vision: Do not fear, but speak; and hold not thy peace,", [.«lord», .«lord-douay», .«paul»], []⟩, -- Act.18.9
   ⟨"Because I am with thee: and no man shall set upon thee, to hurt thee; for I have much people in this city.", [], []⟩, -- Act.18.10
   ⟨"And he stayed there a year and six months, teaching among them the word of God.", [.«god», .«lord»], []⟩, -- Act.18.11
   ⟨"But when Gallio was proconsul of Achaia, the Jews with one accord rose up against Paul, and brought him to the judgment seat,", [.«achaia», .«gallio», .«jews», .«judah», .«paul»], []⟩, -- Act.18.12
@@ -711,13 +711,13 @@ def chapter18 : Chapter := #[
   ⟨"And he came to Ephesus, and left them there. But he himself entering into the synagogue, disputed with the Jews.", [.«ephesus», .«jews», .«judah»], [.«Paul’s voyages»]⟩, -- Act.18.19
   ⟨"And when they desired him, that he would tarry a longer time, he consented not;", [], [.«Paul’s voyages»]⟩, -- Act.18.20
   ⟨"But taking his leave, and saying: I will return to you again, God willing, he departed from Ephesus.", [.«ephesus», .«god», .«lord»], [.«Paul’s voyages»]⟩, -- Act.18.21
-  ⟨"And going down to Caesarea, he went up to Jerusalem, and saluted the church, and so came down to Antioch.", [.«antioch», .«antioch-douay», .«caesarea», .«jerusalem-douay»], [.«Paul’s voyages»]⟩, -- Act.18.22
+  ⟨"And going down to Caesarea, he went up to Jerusalem, and saluted the church, and so came down to Antioch.", [.«antioch», .«antioch-douay», .«caesarea», .«jerusalem», .«jerusalem-douay»], [.«Paul’s voyages»]⟩, -- Act.18.22
   ⟨"And after he had spent some time there, he departed, and went through the country of Galatia and Phrygia, in order, confirming all the disciples.", [.«galatia», .«galatia-douay», .«phrygia»], []⟩, -- Act.18.23
   ⟨"Now a certain Jew, named Apollo, born at Alexandria, an eloquent man, came to Ephesus, one mighty in the scriptures.", [.«alexandria», .«apollo», .«apollos», .«ephesus», .«jew», .«judah»], [.«Baptism in Acts»]⟩, -- Act.18.24
-  ⟨"This man was instructed in the way of the Lord; and being fervent in spirit, spoke, and taught diligently the things that are of Jesus, knowing only the baptism of John.", [.«jesus-douay», .«john», .«john-douay», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.18.25
-  ⟨"This man therefore began to speak boldly in the synagogue. Whom when Priscilla and Aquila had heard, they took him to them, and expounded to him the way of the Lord more diligently.", [.«aquila», .«lord», .«lord-douay», .«priscilla»], [.«Baptism in Acts»]⟩, -- Act.18.26
-  ⟨"And whereas he was desirous to go to Achaia, the brethren exhorting, wrote to the disciples to receive him. Who, when he was come, helped them much who had believed.", [.«achaia»], [.«Baptism in Acts»]⟩, -- Act.18.27
-  ⟨"For with much vigour he convinced the Jews openly, shewing by the scriptures, that Jesus is the Christ.", [.«jesus», .«jesus-douay», .«jews», .«judah»], []⟩ -- Act.18.28
+  ⟨"This man was instructed in the way of the Lord; and being fervent in spirit, spoke, and taught diligently the things that are of Jesus, knowing only the baptism of John.", [.«apollos», .«jesus», .«jesus-douay», .«john», .«john-douay», .«lord», .«lord-douay»], [.«Wells & water», .«Baptism in Acts»]⟩, -- Act.18.25
+  ⟨"This man therefore began to speak boldly in the synagogue. Whom when Priscilla and Aquila had heard, they took him to them, and expounded to him the way of the Lord more diligently.", [.«apollos», .«aquila», .«lord», .«lord-douay», .«priscilla»], [.«Baptism in Acts»]⟩, -- Act.18.26
+  ⟨"And whereas he was desirous to go to Achaia, the brethren exhorting, wrote to the disciples to receive him. Who, when he was come, helped them much who had believed.", [.«achaia», .«apollos»], [.«Baptism in Acts»]⟩, -- Act.18.27
+  ⟨"For with much vigour he convinced the Jews openly, shewing by the scriptures, that Jesus is the Christ.", [.«apollos», .«jesus», .«jesus-douay», .«jews», .«judah»], []⟩ -- Act.18.28
 ]
 
 def chapter19 : Chapter := #[
@@ -730,14 +730,14 @@ def chapter19 : Chapter := #[
   ⟨"And all the men were about twelve.", [], [.«Baptism in Acts»]⟩, -- Act.19.7
   ⟨"And entering into the synagogue, he spoke boldly for the space of three months, disputing and exhorting concerning the kingdom of God.", [.«god», .«lord»], []⟩, -- Act.19.8
   ⟨"But when some were hardened, and believed not, speaking evil of the way of the Lord, before the multitude, departing from them, he separated the disciples, disputing daily in the school of one Tyrannus.", [.«lord», .«lord-douay», .«tyrannus», .«tyrannus-douay»], []⟩, -- Act.19.9
-  ⟨"And this continued for the space of two years, so that all they who dwelt in Asia, heard the word of the Lord, both Jews and Gentiles.", [.«asia», .«asia-douay», .«javan», .«jews», .«judah», .«lord», .«lord-douay»], []⟩, -- Act.19.10
+  ⟨"And this continued for the space of two years, so that all they who dwelt in Asia, heard the word of the Lord, both Jews and Gentiles.", [.«asia», .«asia-douay», .«gentile», .«jews», .«judah», .«lord», .«lord-douay»], []⟩, -- Act.19.10
   ⟨"And God wrought by the hand of Paul more than common miracles.", [.«god», .«lord», .«paul»], []⟩, -- Act.19.11
   ⟨"So that even there were brought from his body to the sick, handkerchiefs and aprons, and the diseases departed from them, and the wicked spirits went out of them.", [], []⟩, -- Act.19.12
   ⟨"Now some also of the Jewish exorcists who went about, attempted to invoke over them that had evil spirits, the name of the Lord Jesus, saying: I conjure you by Jesus, whom Paul preacheth.", [.«jesus», .«jesus-douay», .«jewish», .«judah», .«lord», .«lord-douay», .«paul»], []⟩, -- Act.19.13
-  ⟨"And there were certain men, seven sons of Sceva, a Jew, a chief priest, that did this.", [.«jew», .«judah», .«sceva»], []⟩, -- Act.19.14
-  ⟨"But the wicked spirit, answering, said to them: Jesus I know, and Paul I know; but who are you?", [.«jesus», .«jesus-douay», .«paul»], []⟩, -- Act.19.15
-  ⟨"And the man in whom the wicked spirit was, leaping upon them, and mastering them both, prevailed against them, so that they fled out of that house naked and wounded.", [], []⟩, -- Act.19.16
-  ⟨"And this became known to all the Jews and the Gentiles that dwelt at Ephesus; and fear fell on them all, and the name of the Lord Jesus was magnified.", [.«ephesus», .«javan», .«jesus», .«jesus-douay», .«jews», .«judah», .«lord», .«lord-douay»], []⟩, -- Act.19.17
+  ⟨"And there were certain men, seven sons of Sceva, a Jew, a chief priest, that did this.", [.«jew», .«judah», .«sceva», .«sons-sceva»], []⟩, -- Act.19.14
+  ⟨"But the wicked spirit, answering, said to them: Jesus I know, and Paul I know; but who are you?", [.«jesus», .«jesus-douay», .«paul», .«sons-sceva»], []⟩, -- Act.19.15
+  ⟨"And the man in whom the wicked spirit was, leaping upon them, and mastering them both, prevailed against them, so that they fled out of that house naked and wounded.", [.«sons-sceva»], []⟩, -- Act.19.16
+  ⟨"And this became known to all the Jews and the Gentiles that dwelt at Ephesus; and fear fell on them all, and the name of the Lord Jesus was magnified.", [.«ephesus», .«gentile», .«jesus», .«jesus-douay», .«jews», .«judah», .«lord», .«lord-douay»], []⟩, -- Act.19.17
   ⟨"And many of them that believed, came confessing and declaring their deeds.", [], []⟩, -- Act.19.18
   ⟨"And many of them who had followed curious arts, brought together their books, and burnt them before all; and counting the price of them, they found the money to be fifty thousand pieces of silver.", [], []⟩, -- Act.19.19
   ⟨"So mightily grew the word of God, and was confirmed.", [.«god», .«lord»], []⟩, -- Act.19.20
@@ -751,11 +751,11 @@ def chapter19 : Chapter := #[
   ⟨"Having heard these things, they were full of anger, and cried out, saying: Great is Diana of the Ephesians.", [.«artemis», .«ephesians», .«ephesus»], []⟩, -- Act.19.28
   ⟨"And the whole city was filled with confusion; and having caught Gaius and Aristarchus, men of Macedonia, Paul’s companions, they rushed with one accord into the theatre.", [.«aristarchus», .«gaius-g1050g», .«macedonia», .«paul»], []⟩, -- Act.19.29
   ⟨"And when Paul would have entered in unto the people, the disciples suffered him not.", [.«paul»], []⟩, -- Act.19.30
-  ⟨"And some also of the rulers of Asia, who were his friends, sent unto him, desiring that he would not venture himself into the theatre.", [.«asia-douay», .«asiarch»], []⟩, -- Act.19.31
+  ⟨"And some also of the rulers of Asia, who were his friends, sent unto him, desiring that he would not venture himself into the theatre.", [.«asia», .«asia-douay», .«asiarch»], []⟩, -- Act.19.31
   ⟨"Now some cried one thing, some another. For the assembly was confused, and the greater part knew not for what cause they were come together.", [], []⟩, -- Act.19.32
   ⟨"And they drew forth Alexander out of the multitude, the Jews thrusting him forward. And Alexander beckoning with his hand for silence, would have given the people satisfaction.", [.«alexander-douay», .«alexander-g0223i», .«jews», .«judah»], []⟩, -- Act.19.33
   ⟨"But as soon as they perceived him to be a Jew, all with one voice, for the space of about two hours, cried out: Great is Diana of the Ephesians.", [.«artemis», .«ephesians», .«ephesus», .«jew», .«judah»], []⟩, -- Act.19.34
-  ⟨"And when the town clerk had appeased the multitudes, he said: Ye men of Ephesus, what man is there that knoweth not that the city of the Ephesians is a worshipper of the great Diana, and of Jupiter’s offspring.", [.«artemis», .«ephesians», .«ephesus», .«jupiter»], []⟩, -- Act.19.35
+  ⟨"And when the town clerk had appeased the multitudes, he said: Ye men of Ephesus, what man is there that knoweth not that the city of the Ephesians is a worshipper of the great Diana, and of Jupiter’s offspring.", [.«artemis», .«ephesians», .«ephesus», .«jupiter», .«zeus»], []⟩, -- Act.19.35
   ⟨"For as much therefore as these things cannot be contradicted, you ought to be quiet, and to do nothing rashly.", [], []⟩, -- Act.19.36
   ⟨"For you have brought hither these men, who are neither guilty of sacrilege, nor of blasphemy against your goddess.", [], []⟩, -- Act.19.37
   ⟨"But if Demetrius and the craftsmen that are with him, have a matter against any man, the courts of justice are open, and there are proconsuls: let them accuse one another.", [.«demetrius», .«demetrius-douay»], []⟩, -- Act.19.38
@@ -778,20 +778,20 @@ def chapter20 : Chapter := #[
   ⟨"And they brought the youth alive, and were not a little comforted.", [], []⟩, -- Act.20.12
   ⟨"But we, going aboard the ship, sailed to Assos, being there to take in Paul; for so he had appointed, himself purposing to travel by land.", [.«assos», .«paul»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Story passages»]⟩, -- Act.20.13
   ⟨"And when he had met with us at Assos, we took him in, and came to Mitylene.", [.«assos», .«mitylene»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.20.14
-  ⟨"And sailing thence, the day following we came over against Chios; and the next day we arrived at Samos; and the day following we came to Miletus.", [.«chios», .«miletus», .«samos», .«trogyllium»], [.«Voyages & harbours», .«Paul’s voyages», .«Story passages»]⟩, -- Act.20.15
+  ⟨"And sailing thence, the day following we came over against Chios; and the next day we arrived at Samos; and the day following we came to Miletus.", [.«chios», .«miletus», .«paul», .«samos», .«trogyllium»], [.«Voyages & harbours», .«Paul’s voyages», .«Story passages»]⟩, -- Act.20.15
   ⟨"For Paul had determined to sail by Ephesus, lest he should be stayed any time in Asia. For he hasted, if it were possible for him, to keep the day of Pentecost at Jerusalem.", [.«asia», .«asia-douay», .«ephesus», .«jerusalem», .«jerusalem-douay», .«paul», .«pentecost», .«weeks»], [.«Voyages & harbours», .«Paul’s voyages», .«Story passages»]⟩, -- Act.20.16
-  ⟨"And sending from Miletus to Ephesus, he called the ancients of the church.", [.«ephesus», .«miletus»], []⟩, -- Act.20.17
-  ⟨"And when they were come to him, and were together, he said to them: You know from the first day that I came into Asia, in what manner I have been with you, for all the time,", [.«asia», .«asia-douay»], []⟩, -- Act.20.18
+  ⟨"And sending from Miletus to Ephesus, he called the ancients of the church.", [.«elders-ephesus», .«ephesus», .«miletus», .«paul»], [.«Paul’s voyages»]⟩, -- Act.20.17
+  ⟨"And when they were come to him, and were together, he said to them: You know from the first day that I came into Asia, in what manner I have been with you, for all the time,", [.«asia», .«asia-douay», .«elders-ephesus»], []⟩, -- Act.20.18
   ⟨"Serving the Lord with all humility, and with tears, and temptations which befell me by the conspiracies of the Jews;", [.«jews», .«judah», .«lord», .«lord-douay»], []⟩, -- Act.20.19
   ⟨"How I have kept back nothing that was profitable to you, but have preached it to you, and taught you publicly, and from house to house,", [], []⟩, -- Act.20.20
-  ⟨"Testifying both to Jews and Gentiles penance towards God, and faith in our Lord Jesus Christ.", [.«god», .«javan», .«jesus», .«jesus-douay», .«jews», .«judah», .«lord», .«lord-douay»], []⟩, -- Act.20.21
+  ⟨"Testifying both to Jews and Gentiles penance towards God, and faith in our Lord Jesus Christ.", [.«gentile», .«god», .«jesus», .«jesus-douay», .«jews», .«judah», .«lord», .«lord-douay»], []⟩, -- Act.20.21
   ⟨"And now, behold, being bound in the spirit, I go to Jerusalem: not knowing the things which shall befall me there:", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.20.22
-  ⟨"Save that the Holy Ghost in every city witnesseth to me, saying: That bands and afflictions wait for me at Jerusalem.", [.«jerusalem-douay»], []⟩, -- Act.20.23
+  ⟨"Save that the Holy Ghost in every city witnesseth to me, saying: That bands and afflictions wait for me at Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.20.23
   ⟨"But I fear none of these things, neither do I count my life more precious than myself, so that I may consummate my course and the ministry of the word which I received from the Lord Jesus, to testify the gospel of the grace of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Act.20.24
   ⟨"And now behold, I know that all you, among whom I have gone preaching the kingdom of God, shall see my face no more.", [.«god», .«lord»], []⟩, -- Act.20.25
   ⟨"Wherefore I take you to witness this day, that I am clear from the blood of all men;", [], []⟩, -- Act.20.26
   ⟨"For I have not spared to declare unto you all the counsel of God.", [.«god», .«lord»], []⟩, -- Act.20.27
-  ⟨"Take heed to yourselves, and to the whole flock, wherein the Holy Ghost hath placed you bishops, to rule the church of God, which he hath purchased with his own blood.", [.«god», .«lord»], []⟩, -- Act.20.28
+  ⟨"Take heed to yourselves, and to the whole flock, wherein the Holy Ghost hath placed you bishops, to rule the church of God, which he hath purchased with his own blood.", [.«elders-ephesus», .«god», .«lord»], []⟩, -- Act.20.28
   ⟨"I know that, after my departure, ravening wolves will enter in among you, not sparing the flock.", [], []⟩, -- Act.20.29
   ⟨"And of your own selves shall arise men speaking perverse things, to draw away disciples after them.", [], []⟩, -- Act.20.30
   ⟨"Therefore watch, keeping in memory, that for three years I ceased not, with tears to admonish every one of you night and day.", [], []⟩, -- Act.20.31
@@ -799,9 +799,9 @@ def chapter20 : Chapter := #[
   ⟨"I have not coveted any man’s silver, gold, or apparel, as", [], []⟩, -- Act.20.33
   ⟨"You yourselves know: for such things as were needful for me and them that are with me, these hands have furnished.", [], []⟩, -- Act.20.34
   ⟨"I have shewed you all things, how that so labouring you ought to support the weak, and to remember the word of the Lord Jesus, how he said: It is a more blessed thing to give, rather than to receive.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Act.20.35
-  ⟨"And when he had said these things, kneeling down, he prayed with them all.", [], [.«Paul’s voyages»]⟩, -- Act.20.36
-  ⟨"And there was much weeping among them all; and falling on the neck of Paul, they kissed him,", [.«paul»], [.«Paul’s voyages»]⟩, -- Act.20.37
-  ⟨"Being grieved most of all for the word which he had said, that they should see his face no more. And they brought him on his way to the ship.", [], [.«Ships & boats», .«Paul’s voyages»]⟩ -- Act.20.38
+  ⟨"And when he had said these things, kneeling down, he prayed with them all.", [.«elders-ephesus», .«paul»], [.«Paul’s voyages»]⟩, -- Act.20.36
+  ⟨"And there was much weeping among them all; and falling on the neck of Paul, they kissed him,", [.«elders-ephesus», .«paul»], [.«Paul’s voyages»]⟩, -- Act.20.37
+  ⟨"Being grieved most of all for the word which he had said, that they should see his face no more. And they brought him on his way to the ship.", [.«elders-ephesus», .«paul»], [.«Ships & boats», .«Paul’s voyages»]⟩ -- Act.20.38
 ]
 
 def chapter21 : Chapter := #[
@@ -813,7 +813,7 @@ def chapter21 : Chapter := #[
   ⟨"And when we had bid one another farewell, we took ship; and they returned home.", [], [.«Ships & boats», .«Paul’s voyages», .«Story passages»]⟩, -- Act.21.6
   ⟨"But we having finished the voyage by sea, from Tyre came down to Ptolemais: and saluting the brethren, we abode one day with them.", [.«acco», .«ptolemais», .«tyre», .«tyre-douay»], [.«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.21.7
   ⟨"And the next day departing, we came to Caesarea. And entering into the house of Philip the evangelist, who was one of the seven, we abode with him.", [.«caesarea», .«paul», .«philip», .«philip-douay»], [.«Paul’s voyages»]⟩, -- Act.21.8
-  ⟨"And he had four daughters, virgins, who did prophesy.", [], []⟩, -- Act.21.9
+  ⟨"And he had four daughters, virgins, who did prophesy.", [.«daughters-philip»], []⟩, -- Act.21.9
   ⟨"And as we tarried there for some days, there came from Judea a certain prophet, named Agabus.", [.«agabus», .«judea», .«judea-douay»], []⟩, -- Act.21.10
   ⟨"Who, when he was come to us, took Paul’s girdle: and binding his own feet and hands, he said: Thus saith the Holy Ghost: The man whose girdle this is, the Jews shall bind in this manner in Jerusalem, and shall deliver him into the hands of the Gentiles.", [.«gentile», .«jerusalem», .«jerusalem-douay», .«jews», .«judah», .«paul»], []⟩, -- Act.21.11
   ⟨"Which when we had heard, both we and they that were of that place, desired him that he would not go up to Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.21.12
@@ -829,20 +829,20 @@ def chapter21 : Chapter := #[
   ⟨"What is it therefore? the multitude must needs come together: for they will hear that thou art come.", [], []⟩, -- Act.21.22
   ⟨"Do therefore this that we say to thee. We have four men, who have a vow on them.", [], []⟩, -- Act.21.23
   ⟨"Take these, and sanctify thyself with them: and bestow on them, that they may shave their heads: and all will know that the things which they have heard of thee, are false; but that thou thyself also walkest keeping the law.", [], []⟩, -- Act.21.24
-  ⟨"But as touching the Gentiles that believe, we have written, decreeing that they should only refrain themselves from that which has been offered to idols, and from blood, and from things strangles, and from fornication.", [.«gentile»], []⟩, -- Act.21.25
+  ⟨"But as touching the Gentiles that believe, we have written, decreeing that they should only refrain themselves from that which has been offered to idols, and from blood, and from things strangled, and from fornication.", [.«gentile»], []⟩, -- Act.21.25
   ⟨"Then Paul took the men, and the next day being purified with them, entered into the temple, giving notice of the accomplishment of the days of purification, until an oblation should be offered for every one of them.", [.«paul»], []⟩, -- Act.21.26
   ⟨"But when the seven days were drawing to an end, those Jews that were of Asia, when they saw him in the temple, stirred up all the people, and laid hands upon him, crying out:", [.«asia», .«asia-douay», .«jews», .«judah»], []⟩, -- Act.21.27
-  ⟨"Men of Israel, help: This is the man that teacheth all men every where against the people, and the law, and this place; and moreover hath brought in Gentiles into the temple, and hath violated this holy place.", [.«israel», .«israel-douay», .«javan»], []⟩, -- Act.21.28
+  ⟨"Men of Israel, help: This is the man that teacheth all men every where against the people, and the law, and this place; and moreover hath brought in Gentiles into the temple, and hath violated this holy place.", [.«gentile», .«israel», .«israel-douay»], []⟩, -- Act.21.28
   ⟨"(For they had seen Trophimus the Ephesian in the city with him, whom they supposed that Paul had brought into the temple.)", [.«ephesus», .«paul», .«trophimus»], []⟩, -- Act.21.29
   ⟨"And the whole city was in an uproar: and the people ran together. And taking Paul, they drew him out of the temple, and immediately the doors were shut.", [.«paul»], []⟩, -- Act.21.30
-  ⟨"And as they went about to kill him, it was told the tribune of the band, That all Jerusalem was in confusion.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Act.21.31
-  ⟨"Who, forthwith taking with him soldiers and centurions, ran down to them. And when they saw the tribune and the soldiers they left off beating Paul.", [.«paul»], []⟩, -- Act.21.32
-  ⟨"Then the tribune coming near, took him, and commanded him to be bound with two chains: and demanded who he was, and what he had done.", [], []⟩, -- Act.21.33
+  ⟨"And as they went about to kill him, it was told the tribune of the band, That all Jerusalem was in confusion.", [.«jerusalem», .«jerusalem-douay», .«lysias»], []⟩, -- Act.21.31
+  ⟨"Who, forthwith taking with him soldiers and centurions, ran down to them. And when they saw the tribune and the soldiers they left off beating Paul.", [.«lysias», .«paul»], []⟩, -- Act.21.32
+  ⟨"Then the tribune coming near, took him, and commanded him to be bound with two chains: and demanded who he was, and what he had done.", [.«lysias»], []⟩, -- Act.21.33
   ⟨"And some cried one thing, some another, among the multitude. And when he could not know the certainty for the tumult, he commanded him to be carried into the castle.", [], []⟩, -- Act.21.34
   ⟨"And when he was come to the stairs, it fell out that he was carried by the soldiers, because of the violence of the people.", [], []⟩, -- Act.21.35
   ⟨"For the multitude of the people followed after, crying: Away with him.", [], []⟩, -- Act.21.36
-  ⟨"And as Paul was about to be brought into the castle, he saith to the tribune: May speak something to thee? Who said: Canst thou speak Greek?", [.«greek», .«paul»], []⟩, -- Act.21.37
-  ⟨"Art not thou that Egyptian who before these days didst raise a tumult, and didst lead forth into the desert four thousand men that were murderers?", [.«egypt»], []⟩, -- Act.21.38
+  ⟨"And as Paul was about to be brought into the castle, he saith to the tribune: May I speak something to thee? Who said: Canst thou speak Greek?", [.«greek», .«lysias», .«paul»], []⟩, -- Act.21.37
+  ⟨"Art not thou that Egyptian who before these days didst raise a tumult, and didst lead forth into the desert four thousand men that were murderers?", [.«egypt», .«egyptian-tribune»], []⟩, -- Act.21.38
   ⟨"But Paul said to him: I am a Jew of Tarsus in Cilicia, a citizen of no mean city. And I beseech thee, suffer me to speak to the people.", [.«cilicia», .«cilicia-douay», .«jew», .«judah», .«paul», .«tarsus»], []⟩, -- Act.21.39
   ⟨"And when he had given him leave, Paul standing on the stairs, beckoned with his hand to the people. And a great silence being made, he spoke unto them in the Hebrew tongue, saying:", [.«hebrew», .«hebrew-douay», .«paul»], []⟩ -- Act.21.40
 ]
@@ -871,12 +871,12 @@ def chapter22 : Chapter := #[
   ⟨"And he said to me: Go, for unto the Gentiles afar off, will I send thee.", [.«gentile»], []⟩, -- Act.22.21
   ⟨"And they heard him until this word, and then lifted up their voice, saying: Away with such an one from the earth; for it is not fit that he should live.", [], []⟩, -- Act.22.22
   ⟨"And as they cried out and threw off their garments, and cast dust into the air,", [], []⟩, -- Act.22.23
-  ⟨"The tribune commanded him to be brought into the castle, and that he should be scourged and tortured: to know for what cause they did so cry out against him.", [], []⟩, -- Act.22.24
+  ⟨"The tribune commanded him to be brought into the castle, and that he should be scourged and tortured: to know for what cause they did so cry out against him.", [.«lysias»], []⟩, -- Act.22.24
   ⟨"And when they had bound him with thongs, Paul saith to the centurion that stood by him: Is it lawful for you to scourge a man that is a Roman, and uncondemned?", [.«paul», .«rome»], []⟩, -- Act.22.25
-  ⟨"Which the centurion hearing, went to the tribune, and told him, saying: What art thou about to do? For this man is a Roman citizen.", [.«rome»], []⟩, -- Act.22.26
-  ⟨"And the tribune coming, said to him: Tell me, art thou a Roman? But he said: Yea.", [.«rome»], []⟩, -- Act.22.27
-  ⟨"And the tribune answered: I obtained the being free of this city with a great sum. And Paul said: But I was born so.", [.«paul»], []⟩, -- Act.22.28
-  ⟨"Immediately therefore they departed from him that were about to torture him. The tribune also was afraid after he understood that he was a Roman citizen, and because he had bound him.", [.«rome»], []⟩, -- Act.22.29
+  ⟨"Which the centurion hearing, went to the tribune, and told him, saying: What art thou about to do? For this man is a Roman citizen.", [.«lysias», .«rome»], []⟩, -- Act.22.26
+  ⟨"And the tribune coming, said to him: Tell me, art thou a Roman? But he said: Yea.", [.«lysias», .«rome»], []⟩, -- Act.22.27
+  ⟨"And the tribune answered: I obtained the being free of this city with a great sum. And Paul said: But I was born so.", [.«lysias», .«paul»], []⟩, -- Act.22.28
+  ⟨"Immediately therefore they departed from him that were about to torture him. The tribune also was afraid after he understood that he was a Roman citizen, and because he had bound him.", [.«lysias», .«rome»], []⟩, -- Act.22.29
   ⟨"But on the next day, meaning to know more diligently for what cause he was accused by the Jews, he loosed him, and commanded the priests to come together, and all the council: and bringing forth Paul, he set him before them.", [.«jews», .«judah», .«paul»], []⟩ -- Act.22.30
 ]
 
@@ -890,27 +890,27 @@ def chapter23 : Chapter := #[
   ⟨"And when he had so said, there arose a dissension between the Pharisees and the Sadducees; and the multitude was divided.", [.«pharisee», .«pharisees», .«sadducee», .«sadducees»], []⟩, -- Act.23.7
   ⟨"For the Sadducees say that there is no resurrection, neither angel, nor spirit: but the Pharisees confess both.", [.«pharisee», .«pharisees», .«sadducee», .«sadducees»], []⟩, -- Act.23.8
   ⟨"And there arose a great cry. And some of the Pharisees rising up, strove, saying: We find no evil in this man. What if a spirit hath spoken to him, or an angel?", [.«pharisee», .«pharisees»], []⟩, -- Act.23.9
-  ⟨"And when there arose a great dissension, the tribune fearing lest Paul should be pulled in pieces by them, commanded the soldiers to go down, and to take him by force from among them, and to bring him into the castle.", [.«paul»], []⟩, -- Act.23.10
+  ⟨"And when there arose a great dissension, the tribune fearing lest Paul should be pulled in pieces by them, commanded the soldiers to go down, and to take him by force from among them, and to bring him into the castle.", [.«lysias», .«paul»], []⟩, -- Act.23.10
   ⟨"And the night following the Lord standing by him, said: Be constant; for as thou hast testified of me in Jerusalem, so must thou bear witness also at Rome.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«paul», .«rome», .«rome-douay»], []⟩, -- Act.23.11
   ⟨"And when day was come, some of the Jews gathered together, and bound themselves under a curse, saying, that they would neither eat, nor drink, till they killed Paul.", [.«jews», .«judah», .«paul»], []⟩, -- Act.23.12
   ⟨"And they were more than forty men that had made this conspiracy.", [], []⟩, -- Act.23.13
   ⟨"Who came to the chief priests and the ancients, and said: We have bound ourselves under a great curse that we will eat nothing till we have slain Paul.", [.«paul»], []⟩, -- Act.23.14
-  ⟨"Now therefore do you with the council signify to the tribune, that he bring him forth to you, as if you meant to know something more certain touching him. And we, before he come near, are ready to kill him.", [], []⟩, -- Act.23.15
-  ⟨"Which when Paul’s sister’s son had heard, of their lying in wait, he came and entered into the castle and told Paul.", [.«paul»], []⟩, -- Act.23.16
-  ⟨"And Paul, calling to him one of the centurions, said: Bring this young man to the tribune, for he hath some thing to tell him.", [.«paul»], []⟩, -- Act.23.17
-  ⟨"And he taking him, brought him to the tribune, and said: Paul, the prisoner, desired me to bring this young man unto thee, who hath some thing to say to thee.", [.«paul»], []⟩, -- Act.23.18
-  ⟨"And the tribune taking him by the hand, went aside with him privately, and asked him: What is it that thou hast to tell me?", [], []⟩, -- Act.23.19
-  ⟨"And he said: The Jews have agreed to desire thee, that thou wouldst bring forth Paul tomorrow into the council, as if they meant to inquire some thing more certain touching him.", [.«jews», .«judah», .«paul»], []⟩, -- Act.23.20
-  ⟨"But do not thou give credit to them; for there lie in wait for him more than forty men of them, who have bound themselves by oath neither to eat, nor to drink, till they have killed him: and they are now ready, looking for a promise from thee.", [], []⟩, -- Act.23.21
-  ⟨"The tribune therefore dismissed the young man, charging him that he should tell no man, that he had made known these things unto him.", [], []⟩, -- Act.23.22
+  ⟨"Now therefore do you with the council signify to the tribune, that he bring him forth to you, as if you meant to know something more certain touching him. And we, before he come near, are ready to kill him.", [.«lysias»], []⟩, -- Act.23.15
+  ⟨"Which when Paul’s sister’s son had heard, of their lying in wait, he came and entered into the castle and told Paul.", [.«nephew-paul», .«paul», .«sister-paul»], []⟩, -- Act.23.16
+  ⟨"And Paul, calling to him one of the centurions, said: Bring this young man to the tribune, for he hath some thing to tell him.", [.«lysias», .«nephew-paul», .«paul»], []⟩, -- Act.23.17
+  ⟨"And he taking him, brought him to the tribune, and said: Paul, the prisoner, desired me to bring this young man unto thee, who hath some thing to say to thee.", [.«lysias», .«nephew-paul», .«paul»], []⟩, -- Act.23.18
+  ⟨"And the tribune taking him by the hand, went aside with him privately, and asked him: What is it that thou hast to tell me?", [.«lysias», .«nephew-paul»], []⟩, -- Act.23.19
+  ⟨"And he said: The Jews have agreed to desire thee, that thou wouldst bring forth Paul tomorrow into the council, as if they meant to inquire some thing more certain touching him.", [.«jews», .«judah», .«nephew-paul», .«paul»], []⟩, -- Act.23.20
+  ⟨"But do not thou give credit to them; for there lie in wait for him more than forty men of them, who have bound themselves by oath neither to eat, nor to drink, till they have killed him: and they are now ready, looking for a promise from thee.", [.«nephew-paul»], []⟩, -- Act.23.21
+  ⟨"The tribune therefore dismissed the young man, charging him that he should tell no man, that he had made known these things unto him.", [.«lysias», .«nephew-paul»], []⟩, -- Act.23.22
   ⟨"Then having called two centurions, he said to them: Make ready two hundred soldiers to go as far as Caesarea, and seventy horsemen, and two hundred spearmen for the third hour of the night:", [.«caesarea»], []⟩, -- Act.23.23
   ⟨"And provide beasts, that they may set Paul on, and bring him safe to Felix the governor.", [.«felix», .«paul»], []⟩, -- Act.23.24
-  ⟨"(For he feared lest perhaps the Jews might take him away by force and kill him, and he should afterwards be slandered, as if he was to take money.) And he wrote a letter after this manner:", [.«jews»], []⟩, -- Act.23.25
+  ⟨"(For he feared lest perhaps the Jews might take him away by force and kill him, and he should afterwards be slandered, as if he was to take money.) And he wrote a letter after this manner:", [.«jews», .«judah»], []⟩, -- Act.23.25
   ⟨"Claudius Lysias to the most excellent governor, Felix, greeting.", [.«claudius-douay», .«felix», .«lysias», .«lysias-douay»], []⟩, -- Act.23.26
   ⟨"This man being taken by the Jews, and ready to be killed by them, I rescued coming in with an army, understanding that he is a Roman:", [.«jews», .«judah», .«rome»], []⟩, -- Act.23.27
   ⟨"And meaning to know the cause which they objected unto him, I brought him forth into their council.", [], []⟩, -- Act.23.28
   ⟨"Whom I found to be accused concerning questions of their law; but having nothing laid to his charge worthy of death or of bands.", [], []⟩, -- Act.23.29
-  ⟨"And when I was told of ambushes that they had prepared for him, I sent him to thee, signifying also to his accusers to plead before thee. Farewell.", [.«judah»], []⟩, -- Act.23.30
+  ⟨"And when I was told of ambushes that they had prepared for him, I sent him to thee, signifying also to his accusers to plead before thee. Farewell.", [], []⟩, -- Act.23.30
   ⟨"Then the soldiers, according as it was commanded them, taking Paul, brought him by night to Antipatris.", [.«antipatris», .«paul»], []⟩, -- Act.23.31
   ⟨"And the next day, leaving the horsemen to go with him, they returned to the castle.", [], []⟩, -- Act.23.32
   ⟨"Who, when they were come to Caesarea, and had delivered the letter to the governor, did also present Paul before him.", [.«caesarea», .«paul»], []⟩, -- Act.23.33
@@ -920,7 +920,7 @@ def chapter23 : Chapter := #[
 
 def chapter24 : Chapter := #[
   ⟨"And after five days the high priest Ananias came down, with some of the ancients, and one Tertullus an orator, who went to the governor against Paul.", [.«ananias-douay», .«ananias-g0367i», .«paul», .«tertullus»], []⟩, -- Act.24.1
-  ⟨"And Paul being called for, Tertullus began to accuse him, saying: Whereas through thee we live in much peace, and many things are rectified by thy providence,", [.«tertullus»], []⟩, -- Act.24.2
+  ⟨"And Paul being called for, Tertullus began to accuse him, saying: Whereas through thee we live in much peace, and many things are rectified by thy providence,", [.«paul», .«tertullus»], []⟩, -- Act.24.2
   ⟨"We accept it always and in all places, most excellent Felix, with all thanksgiving.", [.«felix»], []⟩, -- Act.24.3
   ⟨"But that I be no further tedious to thee, I desire thee of thy clemency to hear us in few words.", [], []⟩, -- Act.24.4
   ⟨"We have found this to be a pestilent man, and raising seditions among all the Jews throughout the world, and author of the sedition of the sect of the Nazarenes.", [.«jews», .«judah», .«nazarenes», .«nazareth»], []⟩, -- Act.24.5
@@ -936,7 +936,7 @@ def chapter24 : Chapter := #[
   ⟨"Having hope in God, which these also themselves look for, that there shall be a resurrection of the just and unjust.", [.«god», .«lord»], []⟩, -- Act.24.15
   ⟨"And herein do I endeavour to have always a conscience without offence toward God, and towards men.", [.«god», .«lord»], []⟩, -- Act.24.16
   ⟨"Now after many years, I came to bring alms to my nation, and offerings, and vows.", [], []⟩, -- Act.24.17
-  ⟨"In which I was found purified in the temple: neither with multitude, nor with tumult.", [.«judah»], []⟩, -- Act.24.18
+  ⟨"In which I was found purified in the temple: neither with multitude, nor with tumult.", [], []⟩, -- Act.24.18
   ⟨"But certain Jews of Asia, who ought to be present before thee, and to accuse, if they had any thing against me:", [.«asia», .«asia-douay», .«jews», .«judah»], []⟩, -- Act.24.19
   ⟨"Or let these men themselves say, if they found in me any iniquity, when standing before the council,", [], []⟩, -- Act.24.20
   ⟨"Except it be for this one voice only that I cried, standing among them, Concerning the resurrection of the dead am I judged this day by you.", [], []⟩, -- Act.24.21
@@ -1006,7 +1006,7 @@ def chapter26 : Chapter := #[
   ⟨"And Paul said: I am not mad, most excellent Festus, but I speak words of truth and soberness.", [.«festus», .«paul»], []⟩, -- Act.26.25
   ⟨"For the king knoweth of these things, to whom also I speak with confidence. For I am persuaded that none of these things are hidden from him. For neither was any of these things done in a corner.", [], []⟩, -- Act.26.26
   ⟨"Believest thou the prophets, O king Agrippa? I know that thou believest.", [.«agrippa»], []⟩, -- Act.26.27
-  ⟨"And Agrippa said to Paul: In a little thou persuadest me to become a Christian.", [.«agrippa», .«jesus», .«paul»], []⟩, -- Act.26.28
+  ⟨"And Agrippa said to Paul: In a little thou persuadest me to become a Christian.", [.«agrippa», .«christians-nt», .«paul»], []⟩, -- Act.26.28
   ⟨"And Paul said: I would to God, that both in a little and in much, not only thou, but also all that hear me, this day, should become such as I also am, except these bands.", [.«god», .«lord», .«paul»], []⟩, -- Act.26.29
   ⟨"And the king rose up, and the governor, and Bernice, and they that sat with them.", [.«bernice»], []⟩, -- Act.26.30
   ⟨"And when they were gone aside, they spoke among themselves, saying: This man hath done nothing worthy of death or of bands.", [], []⟩, -- Act.26.31
@@ -1014,66 +1014,66 @@ def chapter26 : Chapter := #[
 ]
 
 def chapter27 : Chapter := #[
-  ⟨"And when it was determined that he should sail into Italy, and that Paul, with the other prisoners, should be delivered to a centurion, named Julius, of the band Augusta,", [.«augusta», .«italy», .«julius», .«paul»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.1
-  ⟨"Going on board a ship of Adrumetum, we launched, meaning to sail by the coasts of Asia, Aristarchus, the Macedonian of Thessalonica, continuing with us.", [.«adramyttium», .«adrumetum», .«aristarchus», .«asia», .«asia-douay», .«macedonia», .«macedonian», .«thessalonica»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.27.2
-  ⟨"And the day following we came to Sidon. And Julius treating Paul courteously, permitted him to go to his friends, and to take care of himself.", [.«julius», .«paul», .«sidon», .«sidon-douay»], [.«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.3
-  ⟨"And when we had launched from thence, we sailed under Cyprus, because the winds were contrary.", [.«cyprus», .«cyprus-douay»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.4
-  ⟨"And sailing over the sea of Cilicia, and Pamphylia, we came to Lystra, which is in Lycia:", [.«cilicia», .«cilicia-douay», .«lycia», .«lycia-douay», .«lystra-douay», .«myra», .«pamphylia», .«pamphylia-douay»], [.«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.5
-  ⟨"And there the centurion finding a ship of Alexandria sailing into Italy, removed us into it.", [.«alexandria», .«italy», .«julius»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Story passages»]⟩, -- Act.27.6
-  ⟨"And when for many days we had sailed slowly, and were scarce come over against Gnidus, the wind not suffering us, we sailed near Crete by Salmone:", [.«caphtor», .«cnidus», .«crete», .«gnidus», .«salmone»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.7
-  ⟨"And with much ado sailing by it, we came into a certain place, which is called Good-havens, nigh to which was the city of Thalassa.", [.«fair-havens», .«lasea», .«thalassa»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.8
-  ⟨"And when much time was spent, and when sailing now was dangerous, because the fast was now past, Paul comforted them,", [.«paul»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.9
-  ⟨"Saying to them: Ye men, I see that the voyage beginneth to be with injury and much damage, not only of the lading and ship, but also of our lives.", [.«paul»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.10
-  ⟨"But the centurion believed the pilot and the master of the ship, more than those things which were said by Paul.", [.«julius», .«paul»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.11
-  ⟨"And whereas it was not a commodious haven to winter in, the greatest part gave counsel to sail thence, if by any means they might reach Phenice to winter there, which is a haven of Crete, looking towards the southwest and northwest.", [.«caphtor», .«crete», .«phenice», .«phoenix»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.12
-  ⟨"And the south wind gently blowing, thinking that they had obtained their purpose, when they had loosed from Asson, they sailed close by Crete.", [.«asson», .«caphtor», .«crete»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.13
-  ⟨"But not long after, there arose against it a tempestuous wind, called Euroaquilo.", [.«euroaquilo»], [.«Floods & storms», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.14
-  ⟨"And when the ship was caught, and could not bear up against the wind, giving up the ship to the winds, we were driven.", [], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.15
-  ⟨"And running under a certain island, that is called Cauda, we had much work to come by the boat.", [.«cauda»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.16
-  ⟨"Which being taken up, they used helps, undergirding the ship, and fearing lest they should fall into the quicksands, they let down the sail yard, and so were driven.", [.«syrtis»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.17
-  ⟨"And we being mightily tossed with the tempest, the next day they lightened the ship.", [], [.«Ships & boats», .«Floods & storms», .«Paul’s voyages», .«Story passages»]⟩, -- Act.27.18
-  ⟨"And the third day they cast out with their own hands the tackling of the ship.", [], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.19
-  ⟨"And when neither sun nor stars appeared for many days, and no small storm lay on us, all hope of our being saved was now taken away.", [], [.«Floods & storms», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.20
-  ⟨"And after they had fasted a long time, Paul standing forth in the midst of them, said: You should indeed, O ye men, have hearkened unto me, and not have loosed from Crete, and have gained this harm and loss.", [.«caphtor», .«crete», .«paul»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.21
-  ⟨"And now I exhort you to be of good cheer. For there shall be no loss of any man’s life among you, but only of the ship.", [], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.22
-  ⟨"For an angel of God, whose I am, and whom I serve, stood by me this night,", [.«god», .«lord»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.23
-  ⟨"Saying: Fear not, Paul, thou must be brought before Caesar; and behold, God hath given thee all them that sail with thee.", [.«caesar», .«god», .«lord», .«paul»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.24
-  ⟨"Wherefore, sirs, be of good cheer; for I believe God that it shall so be, as it hath been told me.", [.«god», .«lord»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.25
-  ⟨"And we must come unto a certain island.", [.«paul»], [.«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.26
-  ⟨"But after the fourteenth night was come, as we were sailing in Adria, about midnight, the shipmen deemed that they discovered some country.", [.«adriatic-sea»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.27
-  ⟨"Who also sounding, found twenty fathoms; and going on a little further, they found fifteen fathoms.", [], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.28
-  ⟨"Then fearing lest we should fall upon rough places, they cast four anchors out of the stern, and wished for the day.", [], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.29
-  ⟨"But as the shipmen sought to fly out of the ship, having let down the boat into the sea, under colour, as though they would have cast anchors out of the forepart of the ship,", [], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.30
-  ⟨"Paul said to the centurion, and to the soldiers: Except these stay in the ship, you cannot be saved.", [.«julius», .«paul»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.31
-  ⟨"Then the soldiers cut off the ropes of the boat, and let her fall off.", [], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.32
-  ⟨"And when it began to be light, Paul besought them all to take meat, saying: This day is the fourteenth day that you have waited, and continued fasting, taking nothing.", [.«paul»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.33
-  ⟨"Wherefore I pray you to take some meat for your health’s sake; for there shall not an hair of the head of any of you perish.", [], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.34
-  ⟨"And when he had said these things, taking bread, he gave thanks to God in the sight of them all; and when he had broken it, he began to eat.", [.«god», .«lord»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.35
-  ⟨"Then were they all of better cheer, and they also took some meat.", [], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.36
-  ⟨"And we were in all in the ship, two hundred threescore and sixteen souls.", [], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.37
-  ⟨"And when they had eaten enough, they lightened the ship, casting the wheat into the sea.", [], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.38
-  ⟨"And when it was day, they knew not the land; but they discovered a certain creek that had a shore, into which they minded, if they could, to thrust in the ship.", [], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.39
-  ⟨"And when they had taken up the anchors, they committed themselves to the sea, loosing withal the rudder bands; and hoisting up the mainsail to the wind, they made towards shore.", [], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.40
-  ⟨"And when we were fallen into a place where two seas met, they run the ship aground; and the forepart indeed, sticking fast, remained unmoveable: but the hinder part was broken with the violence of the sea.", [], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.41
-  ⟨"And the soldiers’ counsel was, that they should kill the prisoners, lest any of them, swimming out, should escape.", [], [.«Rivers & crossings», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.42
-  ⟨"But the centurion, willing to save Paul, forbade it to be done; and he commanded that they who could swim, should cast themselves first into the sea, and save themselves, and get to land.", [.«julius», .«paul»], [.«Seas & shores», .«Rivers & crossings», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.43
-  ⟨"And the rest, some they carried on boards, and some on those things that belonged to the ship. And so it came to pass, that every soul got safe to land.", [], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩ -- Act.27.44
+  ⟨"And when it was determined that he should sail into Italy, and that Paul, with the other prisoners, should be delivered to a centurion, named Julius, of the band Augusta,", [.«augusta», .«band-augusta», .«italy», .«julius», .«paul», .«voyage-prisoners»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.1
+  ⟨"Going on board a ship of Adrumetum, we launched, meaning to sail by the coasts of Asia, Aristarchus, the Macedonian of Thessalonica, continuing with us.", [.«adramyttium», .«adrumetum», .«aristarchus», .«asia», .«asia-douay», .«macedonia», .«macedonian», .«ship-adramyttium», .«thessalonica»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.27.2
+  ⟨"And the day following we came to Sidon. And Julius treating Paul courteously, permitted him to go to his friends, and to take care of himself.", [.«julius», .«paul», .«ship-adramyttium», .«sidon», .«sidon-douay»], [.«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.3
+  ⟨"And when we had launched from thence, we sailed under Cyprus, because the winds were contrary.", [.«cyprus», .«cyprus-douay», .«ship-adramyttium»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.4
+  ⟨"And sailing over the sea of Cilicia, and Pamphylia, we came to Lystra, which is in Lycia:", [.«cilicia», .«cilicia-douay», .«lycia», .«lycia-douay», .«lystra-douay», .«myra», .«pamphylia», .«pamphylia-douay», .«ship-adramyttium»], [.«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.5
+  ⟨"And there the centurion finding a ship of Alexandria sailing into Italy, removed us into it.", [.«alexandria», .«italy», .«julius», .«ship-wrecked»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Story passages»]⟩, -- Act.27.6
+  ⟨"And when for many days we had sailed slowly, and were scarce come over against Gnidus, the wind not suffering us, we sailed near Crete by Salmone:", [.«caphtor», .«cnidus», .«crete», .«gnidus», .«salmone», .«ship-wrecked»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.7
+  ⟨"And with much ado sailing by it, we came into a certain place, which is called Good-havens, nigh to which was the city of Thalassa.", [.«fair-havens», .«lasea», .«ship-wrecked», .«thalassa»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.8
+  ⟨"And when much time was spent, and when sailing now was dangerous, because the fast was now past, Paul comforted them,", [.«paul», .«ship-wrecked»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.9
+  ⟨"Saying to them: Ye men, I see that the voyage beginneth to be with injury and much damage, not only of the lading and ship, but also of our lives.", [.«paul», .«ship-wrecked»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.10
+  ⟨"But the centurion believed the pilot and the master of the ship, more than those things which were said by Paul.", [.«julius», .«master-alexandria», .«paul», .«pilot-alexandria», .«ship-wrecked»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.11
+  ⟨"And whereas it was not a commodious haven to winter in, the greatest part gave counsel to sail thence, if by any means they might reach Phenice to winter there, which is a haven of Crete, looking towards the southwest and northwest.", [.«caphtor», .«crete», .«phenice», .«phoenix», .«ship-wrecked»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.12
+  ⟨"And the south wind gently blowing, thinking that they had obtained their purpose, when they had loosed from Asson, they sailed close by Crete.", [.«asson», .«asson-crete», .«caphtor», .«crete», .«ship-wrecked»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.13
+  ⟨"But not long after, there arose against it a tempestuous wind, called Euroaquilo.", [.«euroaquilo», .«ship-wrecked», .«wind-euroaquilo»], [.«Floods & storms», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.14
+  ⟨"And when the ship was caught, and could not bear up against the wind, giving up the ship to the winds, we were driven.", [.«ship-wrecked», .«wind-euroaquilo»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.15
+  ⟨"And running under a certain island, that is called Cauda, we had much work to come by the boat.", [.«boat-alexandria», .«cauda», .«ship-wrecked»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.16
+  ⟨"Which being taken up, they used helps, undergirding the ship, and fearing lest they should fall into the quicksands, they let down the sail yard, and so were driven.", [.«boat-alexandria», .«ship-wrecked», .«syrtis»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.17
+  ⟨"And we being mightily tossed with the tempest, the next day they lightened the ship.", [.«ship-wrecked»], [.«Ships & boats», .«Floods & storms», .«Paul’s voyages», .«Story passages»]⟩, -- Act.27.18
+  ⟨"And the third day they cast out with their own hands the tackling of the ship.", [.«ship-wrecked»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.19
+  ⟨"And when neither sun nor stars appeared for many days, and no small storm lay on us, all hope of our being saved was now taken away.", [.«ship-wrecked»], [.«Floods & storms», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.27.20
+  ⟨"And after they had fasted a long time, Paul standing forth in the midst of them, said: You should indeed, O ye men, have hearkened unto me, and not have loosed from Crete, and have gained this harm and loss.", [.«caphtor», .«crete», .«paul», .«ship-wrecked»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.21
+  ⟨"And now I exhort you to be of good cheer. For there shall be no loss of any man’s life among you, but only of the ship.", [.«ship-wrecked»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.22
+  ⟨"For an angel of God, whose I am, and whom I serve, stood by me this night,", [.«god», .«lord», .«ship-wrecked»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.23
+  ⟨"Saying: Fear not, Paul, thou must be brought before Caesar; and behold, God hath given thee all them that sail with thee.", [.«caesar», .«god», .«lord», .«paul», .«ship-wrecked»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.24
+  ⟨"Wherefore, sirs, be of good cheer; for I believe God that it shall so be, as it hath been told me.", [.«god», .«lord», .«ship-wrecked»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.25
+  ⟨"And we must come unto a certain island.", [.«paul», .«ship-wrecked»], [.«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.26
+  ⟨"But after the fourteenth night was come, as we were sailing in Adria, about midnight, the shipmen deemed that they discovered some country.", [.«adriatic-sea», .«ship-wrecked», .«voyage-crew»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.27
+  ⟨"Who also sounding, found twenty fathoms; and going on a little further, they found fifteen fathoms.", [.«ship-wrecked», .«voyage-crew»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.28
+  ⟨"Then fearing lest we should fall upon rough places, they cast four anchors out of the stern, and wished for the day.", [.«ship-wrecked», .«voyage-crew»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.29
+  ⟨"But as the shipmen sought to fly out of the ship, having let down the boat into the sea, under colour, as though they would have cast anchors out of the forepart of the ship,", [.«boat-alexandria», .«ship-wrecked», .«voyage-crew»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.30
+  ⟨"Paul said to the centurion, and to the soldiers: Except these stay in the ship, you cannot be saved.", [.«boat-alexandria», .«julius», .«paul», .«ship-wrecked», .«voyage-crew», .«voyage-soldiers»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.31
+  ⟨"Then the soldiers cut off the ropes of the boat, and let her fall off.", [.«boat-alexandria», .«ship-wrecked», .«voyage-soldiers»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.32
+  ⟨"And when it began to be light, Paul besought them all to take meat, saying: This day is the fourteenth day that you have waited, and continued fasting, taking nothing.", [.«paul», .«ship-wrecked»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.33
+  ⟨"Wherefore I pray you to take some meat for your health’s sake; for there shall not an hair of the head of any of you perish.", [.«ship-wrecked»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.34
+  ⟨"And when he had said these things, taking bread, he gave thanks to God in the sight of them all; and when he had broken it, he began to eat.", [.«god», .«lord», .«ship-wrecked»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.35
+  ⟨"Then were they all of better cheer, and they also took some meat.", [.«ship-wrecked»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.36
+  ⟨"And we were in all in the ship, two hundred threescore and sixteen souls.", [.«ship-wrecked»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.37
+  ⟨"And when they had eaten enough, they lightened the ship, casting the wheat into the sea.", [.«ship-wrecked»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.38
+  ⟨"And when it was day, they knew not the land; but they discovered a certain creek that had a shore, into which they minded, if they could, to thrust in the ship.", [.«ship-wrecked»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.39
+  ⟨"And when they had taken up the anchors, they committed themselves to the sea, loosing withal the rudder bands; and hoisting up the mainsail to the wind, they made towards shore.", [.«ship-wrecked»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.40
+  ⟨"And when we were fallen into a place where two seas met, they run the ship aground; and the forepart indeed, sticking fast, remained unmoveable: but the hinder part was broken with the violence of the sea.", [.«ship-wrecked»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩, -- Act.27.41
+  ⟨"And the soldiers’ counsel was, that they should kill the prisoners, lest any of them, swimming out, should escape.", [.«ship-wrecked», .«voyage-prisoners», .«voyage-soldiers»], [.«Rivers & crossings», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.42
+  ⟨"But the centurion, willing to save Paul, forbade it to be done; and he commanded that they who could swim, should cast themselves first into the sea, and save themselves, and get to land.", [.«julius», .«paul», .«ship-wrecked», .«voyage-soldiers»], [.«Seas & shores», .«Rivers & crossings», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Act.27.43
+  ⟨"And the rest, some they carried on boards, and some on those things that belonged to the ship. And so it came to pass, that every soul got safe to land.", [.«ship-wrecked»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»]⟩ -- Act.27.44
 ]
 
 def chapter28 : Chapter := #[
-  ⟨"And when we had escaped, then we knew that the island was called Melita. But the barbarians shewed us no small courtesy.", [.«malta»], [.«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.1
-  ⟨"For kindling a fire, they refreshed us all, because of the present rain, and of the cold.", [], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.2
+  ⟨"And when we had escaped, then we knew that the island was called Melita. But the barbarians shewed us no small courtesy.", [.«malta», .«people-malta»], [.«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.1
+  ⟨"For kindling a fire, they refreshed us all, because of the present rain, and of the cold.", [.«people-malta»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.2
   ⟨"And when Paul had gathered together a bundle of sticks, and had laid them on the fire, a viper coming out of the heat, fastened on his hand.", [.«paul»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.3
-  ⟨"And when the barbarians saw the beast hanging on his hand, they said one to another: Undoubtedly this man is a murderer, who though he hath escaped the sea, yet vengeance doth not suffer him to live.", [], [.«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.4
+  ⟨"And when the barbarians saw the beast hanging on his hand, they said one to another: Undoubtedly this man is a murderer, who though he hath escaped the sea, yet vengeance doth not suffer him to live.", [.«people-malta»], [.«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.4
   ⟨"And he indeed shaking off the beast into the fire, suffered no harm.", [], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.5
-  ⟨"But they supposed that he would begin to swell up, and that he would suddenly fall down and die. But expecting long, and seeing that there came no harm to him, changing their minds, they said, that he was a god.", [], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.6
+  ⟨"But they supposed that he would begin to swell up, and that he would suddenly fall down and die. But expecting long, and seeing that there came no harm to him, changing their minds, they said, that he was a god.", [.«people-malta»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.6
   ⟨"Now in these places were possessions of the chief man of the island, named Publius, who receiving us, for three days entertained us courteously.", [.«publius»], [.«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.7
-  ⟨"And it happened that the father of Publius lay sick of a fever, and of a bloody flux. To whom Paul entered in; and when he had prayed, and laid his hands on him, he healed him.", [.«paul», .«publius»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.8
+  ⟨"And it happened that the father of Publius lay sick of a fever, and of a bloody flux. To whom Paul entered in; and when he had prayed, and laid his hands on him, he healed him.", [.«father-publius», .«paul», .«publius»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.8
   ⟨"Which being done, all that had diseases in the island, came and were healed:", [], [.«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.9
   ⟨"Who also honoured us with many honours, and when we were to set sail, they laded us with such things as were necessary.", [], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.28.10
-  ⟨"And after three months, we sailed in a ship of Alexandria, that had wintered in the island, whose sign was the Castors.", [.«alexandria», .«castors»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.11
-  ⟨"And when we were come to Syracusa, we tarried there three days.", [.«syracusa», .«syracuse»], [.«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.28.12
-  ⟨"From thence, compassing by the shore, we came to Rhegium: and after one day, the south wind blowing, we came the second day to Puteoli;", [.«puteoli», .«rhegium»], [.«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.28.13
+  ⟨"And after three months, we sailed in a ship of Alexandria, that had wintered in the island, whose sign was the Castors.", [.«alexandria», .«castors», .«ship-castors»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Story passages»]⟩, -- Act.28.11
+  ⟨"And when we were come to Syracusa, we tarried there three days.", [.«ship-castors», .«syracusa», .«syracuse»], [.«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.28.12
+  ⟨"From thence, compassing by the shore, we came to Rhegium: and after one day, the south wind blowing, we came the second day to Puteoli;", [.«puteoli», .«rhegium», .«ship-castors»], [.«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.28.13
   ⟨"Where, finding brethren, we were desired to tarry with them seven days: and so we went to Rome.", [.«rome», .«rome-douay»], [.«Paul’s voyages», .«Ships & boats», .«Story passages»]⟩, -- Act.28.14
   ⟨"And from thence, when the brethren had heard of us, they came to meet us as far as Appii Forum, and the Three Taverns: whom when Paul saw, he gave thanks to God, and took courage.", [.«appii», .«forum», .«forum-of-appius», .«god», .«lord», .«paul», .«taverns», .«three-taverns»], [.«Paul’s voyages», .«Story passages»]⟩, -- Act.28.15
   ⟨"And when we were come to Rome, Paul was suffered to dwell by himself, with a soldier that kept him.", [.«paul», .«rome», .«rome-douay»], [.«Paul’s voyages»]⟩, -- Act.28.16

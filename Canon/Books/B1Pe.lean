@@ -103,7 +103,7 @@ def chapter4 : Chapter := #[
   ⟨"But if you partake of the sufferings of Christ, rejoice that when his glory shall be revealed, you may also be glad with exceeding joy.", [.«jesus»], []⟩, -- 1Pe.4.13
   ⟨"If you be reproached for the name of Christ, you shall be blessed: for that which is of the honour, glory, and power of God, and that which is his Spirit, resteth upon you.", [.«god», .«jesus», .«lord»], []⟩, -- 1Pe.4.14
   ⟨"But let none of you suffer as a murderer, or a thief, or a railer, or a coveter of other men’s things.", [], []⟩, -- 1Pe.4.15
-  ⟨"But if as a Christian, let him not be ashamed, but let him glorify God in that name.", [.«god», .«jesus», .«lord»], []⟩, -- 1Pe.4.16
+  ⟨"But if as a Christian, let him not be ashamed, but let him glorify God in that name.", [.«christians-nt», .«god», .«jesus», .«lord»], []⟩, -- 1Pe.4.16
   ⟨"For the time is, that judgment should begin at the house of God. And if first at us, what shall be the end of them that believe not the gospel of God?", [.«god», .«lord»], []⟩, -- 1Pe.4.17
   ⟨"And if the just man shall scarcely be saved, where shall the ungodly and the sinner appear?", [], []⟩, -- 1Pe.4.18
   ⟨"Wherefore let them also that suffer according to the will of God, commend their souls in good deeds to the faithful Creator.", [.«god», .«lord»], []⟩ -- 1Pe.4.19
