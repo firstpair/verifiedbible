@@ -14,7 +14,7 @@ def chapter1 : Chapter := #[
   ⟨"And in the midst thereof the likeness of four living creatures: and this was their appearance: there was the likeness of a man in them.", [], []⟩, -- Ezk.1.5
   ⟨"Every one had four faces, and every one four wings.", [], []⟩, -- Ezk.1.6
   ⟨"Their feet were straight feet, and the sole of their foot was like the sole of a calf’s foot, and they sparkled like the appearance of glowing brass.", [], []⟩, -- Ezk.1.7
-  ⟨"And they had the hands of a man under their wings on their four sides: and they bad faces, and wings on the four sides,", [], []⟩, -- Ezk.1.8
+  ⟨"And they had the hands of a man under their wings on their four sides: and they had faces, and wings on the four sides,", [], []⟩, -- Ezk.1.8
   ⟨"And the wings of one were joined to the wings of another. They turned not when they went: but every one went straight forward.", [], []⟩, -- Ezk.1.9
   ⟨"And as for the likeness of their faces: there was the face of a man, and the face of a lion on the right side of all the four: and the face of an ox, on the left side of all the four: and the face of an eagle over all the four.", [], []⟩, -- Ezk.1.10
   ⟨"And their faces, and their wings were stretched upward: two wings of every one were joined, and two covered their bodies:", [], []⟩, -- Ezk.1.11
@@ -34,7 +34,7 @@ def chapter1 : Chapter := #[
   ⟨"For when a voice came from above the firmament, that was over their heads, they stood, and let down their wings.", [], []⟩, -- Ezk.1.25
   ⟨"And above the firmament that was over their heads, was the likeness of a throne, as the appearance of the sapphire stone, and upon the likeness of the throne, was a likeness as of the appearance of a man above upon it.", [], []⟩, -- Ezk.1.26
   ⟨"And I saw as it were the resemblance of amber as the appearance of fire within it round about: from his loins and upward, and from his loins downward, I saw as it were the resemblance of fire shining round about.", [], []⟩, -- Ezk.1.27
-  ⟨"As the appearance of the rainbow when it is in a cloud on a rainy day: this was the appearance of the brightness round about.", [], []⟩ -- Ezk.1.28
+  ⟨"As the appearance of the rainbow when it is in a cloud on a rainy day: this was the appearance of the brightness round about.", [], [.«Water in Ezekiel»]⟩ -- Ezk.1.28
 ]
 
 def chapter2 : Chapter := #[
@@ -85,14 +85,14 @@ def chapter4 : Chapter := #[
   ⟨"And take unto thee an iron pan, and set it for a wall of iron between thee and the city: and set thy face resolutely against it, and it shall be besieged, and thou shalt lay siege against it: it is a sign to the house of Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.4.3
   ⟨"And thou shalt sleep upon thy left side, and shalt lay the iniquities of the house of Israel upon it, according to the number of the days that thou shalt sleep upon it, and thou shalt take upon thee their iniquity.", [.«israel», .«israel-douay»], []⟩, -- Ezk.4.4
   ⟨"And I have laid upon thee the years of their iniquity, according to the number of the days three hundred and ninety days: and thou shalt bear the iniquity of the house of Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.4.5
-  ⟨"And when thou hast accomplished this, thou shalt sleep again upon thy right side, and thou shalt take upon thee the iniquity of the house of Juda forty days: a day for it year, yea, a day for a year I have appointed to thee.", [.«juda», .«judah»], []⟩, -- Ezk.4.6
+  ⟨"And when thou hast accomplished this, thou shalt sleep again upon thy right side, and thou shalt take upon thee the iniquity of the house of Juda forty days: a day for a year, yea, a day for a year I have appointed to thee.", [.«juda», .«judah»], []⟩, -- Ezk.4.6
   ⟨"And thou shalt turn thy face to the siege of Jerusalem, and thy arm shall be stretched out: and thou shalt prophesy against it.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Ezk.4.7
   ⟨"Behold I have encompassed thee with bands: and thou shalt not turn thyself from one side to the other, till thou hast ended the days of thy siege.", [], []⟩, -- Ezk.4.8
   ⟨"And take to thee wheat and barley, and beans, and lentils, and millet, and fitches, and put them in one vessel, and make thee bread thereof according to the number of the days that thou shalt lie upon thy side: three hundred and ninety days shalt thou eat thereof.", [], []⟩, -- Ezk.4.9
   ⟨"And thy meat that thou shalt eat, shall be in weight twenty staters a day: from time to time thou shalt eat it.", [], [.«Water in Ezekiel»]⟩, -- Ezk.4.10
   ⟨"And thou shalt drink water by measure, the sixth part of a hin: from time to time thou shalt drink it,", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.4.11
   ⟨"And thou shalt eat it as barley bread baked under the ashes: and thou shalt cover it, in their sight, with the dung that cometh out of a man.", [], []⟩, -- Ezk.4.12
-  ⟨"And the Lord said: So shall the children of Israel Beat their bread all filthy among the nations whither I will cast them out.", [.«gentile», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.4.13
+  ⟨"And the Lord said: So shall the children of Israel eat their bread all filthy among the nations whither I will cast them out.", [.«gentile», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.4.13
   ⟨"And I said: Ah, ah, ah, O Lord God, behold my soul hath not been defiled, and from my infancy even till now, I have not eaten any thing that died of itself, or was torn by beasts, and no unclean flesh hath entered into my mouth.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.4.14
   ⟨"And he said to me: Behold I have given thee neat’s dung for man’s dung, and thou shalt make thy bread therewith.", [], []⟩, -- Ezk.4.15
   ⟨"And he said to me: Son of man: Behold, I will break in pieces the staff of bread in Jerusalem: and they shall eat bread by weight, and with care: and they shall drink water by measure, and in distress.", [.«jerusalem», .«jerusalem-douay»], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.4.16
@@ -105,12 +105,12 @@ def chapter5 : Chapter := #[
   ⟨"And thou shalt take thereof a small number: and shalt bind them in the skirt of thy cloak.", [], []⟩, -- Ezk.5.3
   ⟨"And thou shalt take of them again, and shalt cast them in the midst of the fire, and shalt burn them with fire: and out of it shall come forth a fire into all the house of Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.5.4
   ⟨"Thus saith the Lord God: This is Jerusalem, I have set her in the midst of the nations, and the countries round about her.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.5.5
-  ⟨"And she hath despised my judgments, so as to be more wicked than the Gentiles; and my commandments, more than the countries that are round about her: for they have cast off my judgments, and have not walked in my commandments.", [], []⟩, -- Ezk.5.6
-  ⟨"Therefore thus saith the Lord God: Because you have surpassed the Gentiles that are round about you, and have not walked in my commandments, and have not kept my judgments, and have not done according to the judgments of the nations that are round about you:", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.5.7
-  ⟨"Therefore thus saith the Lord God: Behold I come against thee, and I myself will execute judgments in the midst of thee in the sight of the Gentiles.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.5.8
+  ⟨"And she hath despised my judgments, so as to be more wicked than the Gentiles; and my commandments, more than the countries that are round about her: for they have cast off my judgments, and have not walked in my commandments.", [.«gentile»], []⟩, -- Ezk.5.6
+  ⟨"Therefore thus saith the Lord God: Because you have surpassed the Gentiles that are round about you, and have not walked in my commandments, and have not kept my judgments, and have not done according to the judgments of the nations that are round about you:", [.«gentile», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.5.7
+  ⟨"Therefore thus saith the Lord God: Behold I come against thee, and I myself will execute judgments in the midst of thee in the sight of the Gentiles.", [.«gentile», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.5.8
   ⟨"And I will do in thee that which I have not done: and the like to which I will do no more, because of all thy abominations.", [], []⟩, -- Ezk.5.9
   ⟨"Therefore the fathers shall eat the sons in the midst of thee, and the sons shall eat their fathers: and I will execute judgments in thee, and I will scatter thy whole remnant into every wind.", [], []⟩, -- Ezk.5.10
-  ⟨"Therefore as I live, saith the Lord God: Because thou hast violated my sanctuary with all thy offences, and with ail thy abominations: I will also break thee in pieces, and my eye shall not spare, and I will not have any pity.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.5.11
+  ⟨"Therefore as I live, saith the Lord God: Because thou hast violated my sanctuary with all thy offences, and with all thy abominations: I will also break thee in pieces, and my eye shall not spare, and I will not have any pity.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.5.11
   ⟨"A third part of thee shall die with the pestilence, and shall be consumed with famine in the midst of thee: and a third part of thee shall fall by the sword round about thee: and a third part of thee will I scatter into every wind, and I will draw out a sword after them.", [], []⟩, -- Ezk.5.12
   ⟨"And I will accomplish my fury, and will cause my indignation to rest upon them, and I will be comforted: and they shall know that I the Lord have spoken it in my zeal, when I shall have accomplished my indignation in them.", [.«lord», .«lord-douay»], []⟩, -- Ezk.5.13
   ⟨"And I will make thee desolate, and a reproach among the nations that are round about thee, in the sight of every one that passeth by.", [], []⟩, -- Ezk.5.14
@@ -122,9 +122,9 @@ def chapter5 : Chapter := #[
 def chapter6 : Chapter := #[
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.6.1
   ⟨"Son of man, set thy face towards the mountains of Israel, and prophesy against them.", [.«israel», .«israel-douay»], []⟩, -- Ezk.6.2
-  ⟨"And say: Ye mountains of Israel, hear the word of the Lord God: Thus Faith the Lord God to the mountains, and to the hills, and to the rocks, and the valleys: Behold, I will bring upon you the sword, and I will destroy your high places.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.6.3
+  ⟨"And say: Ye mountains of Israel, hear the word of the Lord God: Thus saith the Lord God to the mountains, and to the hills, and to the rocks, and the valleys: Behold, I will bring upon you the sword, and I will destroy your high places.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.6.3
   ⟨"And I will throw down your altars, and your idols shall be broken in pieces: and I will cast down your slain before your idols.", [], []⟩, -- Ezk.6.4
-  ⟨"And I will lay the dead carcasses of the children of Israel before your idols: and I will scatter Sour bones round about your altars,", [.«israel», .«israel-douay»], []⟩, -- Ezk.6.5
+  ⟨"And I will lay the dead carcasses of the children of Israel before your idols: and I will scatter your bones round about your altars,", [.«israel», .«israel-douay»], []⟩, -- Ezk.6.5
   ⟨"In all your dwelling places. The cities shall be laid waste, and the high places shall be thrown down, and destroyed, and your altars shall be abolished, and shall be broken in pieces: and your idols shall be no more, and your temples shall be destroyed, and your works shall be defaced.", [], []⟩, -- Ezk.6.6
   ⟨"And the slain shall fall in the midst of you: and you shall know that I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.6.7
   ⟨"And I will leave in you some that shall escape the sword among the nations, when I shall have scattered you, through the countries.", [], []⟩, -- Ezk.6.8
@@ -178,7 +178,7 @@ def chapter8 : Chapter := #[
   ⟨"And he said to me: Go in, and see the wicked abominations which they commit here.", [], []⟩, -- Ezk.8.9
   ⟨"And I went in and saw, and behold every form of creeping things, and of living creatures, the abomination, and all the idols of the house of Israel, were painted on the wall all round about.", [.«israel», .«israel-douay»], []⟩, -- Ezk.8.10
   ⟨"And seventy men of the ancients of the house of Israel, and Jezonias the son of Saaphan stood in the midst of them, that stood before the pictures: and every one had a censer in his hand: and a cloud of smoke went up from the incense.", [.«israel», .«israel-douay», .«jaazaniah-h2970h», .«jezonias», .«saaphan», .«shaphan-h8227g»], []⟩, -- Ezk.8.11
-  ⟨"And he said to me: Surely thou seest. O son of man, what the ancients of the house of Israel do in the dark, every one in private in his chamber: for they say: The Lord seeth us not, the Lord hath forsaken the earth.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.8.12
+  ⟨"And he said to me: Surely thou seest, O son of man, what the ancients of the house of Israel do in the dark, every one in private in his chamber: for they say: The Lord seeth us not, the Lord hath forsaken the earth.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.8.12
   ⟨"And he said to me: If thou turn thee again, thou shalt see greater abominations which these commit.", [], []⟩, -- Ezk.8.13
   ⟨"And he brought me in by the door of the gate of the Lord’s house, which looked to the north: and behold women sat there mourning for Adonis.", [.«adonis», .«lord», .«lord-douay», .«tammuz»], []⟩, -- Ezk.8.14
   ⟨"And he said to me: Surely thou hast seen, O son of man: but turn thee again: and thou shalt see greater abominations than these.", [], []⟩, -- Ezk.8.15
@@ -191,10 +191,10 @@ def chapter9 : Chapter := #[
   ⟨"And he cried in my ears with a loud voice, saying: The visitations of the city are at hand, and every one hath a destroying weapon in his hand.", [], []⟩, -- Ezk.9.1
   ⟨"And behold six men came from the way of the upper gate, which looketh to the north: and each one had his weapon of destruction in his hand: and there was one man in the midst of them clothed with linen, with a writer’s inkhorn at his reins: and they went in, and stood by the brazen altar.", [], []⟩, -- Ezk.9.2
   ⟨"And the glory of the Lord of Israel went up from the cherub, upon which he was, to the threshold of the house: and he called to the man that was clothed with linen, and had a writer’s inkhorn at his loins.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.9.3
-  ⟨"And the Lord said to him: Go through the midst of the city, through the midst of Jerusalem: and mark Thau upon the foreheads of the men that sigh, and mourn for all the abominations that are committed in the midst thereof.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«thau»], []⟩, -- Ezk.9.4
+  ⟨"And the Lord said to him: Go through the midst of the city, through the midst of Jerusalem: and mark Thau upon the foreheads of the men that sigh, and mourn for all the abominations that are committed in the midst thereof.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«thau», .«thau-mark»], []⟩, -- Ezk.9.4
   ⟨"And to the others he said in my hearing: Go ye after him through the city, and strike: let not your eyes spare, nor be ye moved with pity.", [], []⟩, -- Ezk.9.5
-  ⟨"Utterly destroy old and young, maidens, children and women: but upon whomsoever you shall see Thau, kill him not, and begin ye at my sanctuary. So they began at the ancient men who mere before the house.", [.«thau»], []⟩, -- Ezk.9.6
-  ⟨"And he said to them: Defile the house, and ill the courts with the slain: go ye forth. And they went forth, and slew them that were in the city.", [], []⟩, -- Ezk.9.7
+  ⟨"Utterly destroy old and young, maidens, children and women: but upon whomsoever you shall see Thau, kill him not, and begin ye at my sanctuary. So they began at the ancient men who were before the house.", [.«thau», .«thau-mark»], []⟩, -- Ezk.9.6
+  ⟨"And he said to them: Defile the house, and fill the courts with the slain: go ye forth. And they went forth, and slew them that were in the city.", [], []⟩, -- Ezk.9.7
   ⟨"And the slaughter being ended I was left: and I fell upon my face, and crying, I said: Alas, alas, alas, O Lord God, wilt thou then destroy all the remnant of Israel, by pouring out thy fury upon Jerusalem?", [.«god», .«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.9.8
   ⟨"And he said to me: The iniquity of the house of Israel, and of Juda, is exceeding great, and the land is filled with blood, and the city is filled with perverseness: for they have said: The Lord hath forsaken the earth, and the Lord seeth not.", [.«israel», .«israel-douay», .«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Ezk.9.9
   ⟨"Therefore neither shall my eye spare, nor will I have pity: I will requite their way upon their head.", [], []⟩, -- Ezk.9.10
@@ -202,7 +202,7 @@ def chapter9 : Chapter := #[
 ]
 
 def chapter10 : Chapter := #[
-  ⟨"And saw and behold in the firmament that was over the heads of the cherubims, there appeared over them as it were the sapphire stone, as the appearance of the likeness of a throne.", [], []⟩, -- Ezk.10.1
+  ⟨"And I saw and behold in the firmament that was over the heads of the cherubims, there appeared over them as it were the sapphire stone, as the appearance of the likeness of a throne.", [], []⟩, -- Ezk.10.1
   ⟨"And he spoke to the man, that was clothed with linen, and said: Go in between the wheels that are under the cherubims and fill thy hand with the coals of fire that are between the cherubims, and pour them out upon the city. And he went in, in my sight:", [], []⟩, -- Ezk.10.2
   ⟨"And the cherubims stood on the right side of the house, when the man went in, and a cloud filled the inner court.", [], []⟩, -- Ezk.10.3
   ⟨"And the glory of the Lord was lifted up from above the cherub to the threshold of the house: and the house was filled with the cloud, and the court was filled with the brightness of the glory of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.10.4
@@ -238,11 +238,11 @@ def chapter11 : Chapter := #[
   ⟨"And I will cast you out of the midst thereof, and I will deliver you into the hand of the enemies, and I will execute judgments upon you.", [], []⟩, -- Ezk.11.9
   ⟨"You shall fall by the sword: I will judge you in the borders of Israel, and you shall know that I am the Lord.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.11.10
   ⟨"This shall not be as a caldron to you, and you shall not be as flesh in the midst thereof: I will judge you in the borders of Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.11.11
-  ⟨"And you shall know that I am the Lord: because you have not walked in my commandments, and have not done my judgments, but you have done according to the judgments of the nations that; are round about you.", [.«lord», .«lord-douay»], []⟩, -- Ezk.11.12
+  ⟨"And you shall know that I am the Lord: because you have not walked in my commandments, and have not done my judgments, but you have done according to the judgments of the nations that are round about you.", [.«lord», .«lord-douay»], []⟩, -- Ezk.11.12
   ⟨"And it came to pass, when I prophesied, that Pheltias the son of Banaias died: and I fell down upon my face, and cried with a loud voice: and said: Alas, alas, alas, O Lord God: wilt thou make an end of all the remnant of Israel?", [.«banaias», .«benaiah-h1141r», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay», .«pelatiah», .«pheltias»], []⟩, -- Ezk.11.13
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.11.14
   ⟨"Son of man, thy brethren, thy brethren, thy kinsmen, and all the house of Israel, all they to whom the inhabitants of Jerusalem have said: Get ye far from the Lord, the land is given in possession to us.", [.«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.11.15
-  ⟨"Therefore thus saith the Lord God: Because I have removed them far off among the Gentiles, and because I have scattered them among the countries: I will be to them a little sanctuary in the countries whither they are come.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.11.16
+  ⟨"Therefore thus saith the Lord God: Because I have removed them far off among the Gentiles, and because I have scattered them among the countries: I will be to them a little sanctuary in the countries whither they are come.", [.«gentile», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.11.16
   ⟨"Therefore speak to them: Thus saith the Lord God: I will gather you from among the peoples, and assemble you out of the countries wherein you are scattered, and I will give you the land of Israel.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.11.17
   ⟨"And they shall go in thither, and shall take away all the scandals, and all the abominations thereof from thence.", [], []⟩, -- Ezk.11.18
   ⟨"And I will give them one heart, and will put a new spirit in their bowels: and I will take away the stony heart out of their flesh, and will give them a heart of flesh:", [], []⟩, -- Ezk.11.19
@@ -281,7 +281,7 @@ def chapter12 : Chapter := #[
   ⟨"For there shall be no more any vain visions, nor doubtful divination in the midst of the children of Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.12.24
   ⟨"For I the Lord will speak: and what word soever I shall speak, it shall come to pass, and shall not be prolonged any more: but in your days, ye provoking house, I will speak the word, and will do it, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.12.25
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.12.26
-  ⟨"Son of man, behold the house of Israel, they that say: The vision that this man seeth, is for many days to come: and this men prophesieth of times afar off.", [.«israel», .«israel-douay»], []⟩, -- Ezk.12.27
+  ⟨"Son of man, behold the house of Israel, they that say: The vision that this man seeth, is for many days to come: and this man prophesieth of times afar off.", [.«israel», .«israel-douay»], []⟩, -- Ezk.12.27
   ⟨"Therefore say to them: Thus saith the Lord God: Not one word of mine shall be prolonged any more: the word that I shall speak shall be accomplished, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩ -- Ezk.12.28
 ]
 
@@ -340,7 +340,7 @@ def chapter14 : Chapter := #[
 def chapter15 : Chapter := #[
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.15.1
   ⟨"Son of man, what shall be made of the wood of the vine, out of all the trees of the woods that are among the trees of the forests?", [], []⟩, -- Ezk.15.2
-  ⟨"Shall wood be taken of if, to do any work, or shall a pin be made of it for any vessel to hang thereon?", [], []⟩, -- Ezk.15.3
+  ⟨"Shall wood be taken of it, to do any work, or shall a pin be made of it for any vessel to hang thereon?", [], []⟩, -- Ezk.15.3
   ⟨"Behold it is cast into the fire for fuel: the fire hath consumed both ends thereof, and the midst thereof is reduced to ashes: shall it be useful for any work?", [], []⟩, -- Ezk.15.4
   ⟨"Even when it was whole it was not fit for work: how much less, when the fire hath devoured and consumed it, shall any work be made of it?", [], []⟩, -- Ezk.15.5
   ⟨"Therefore thus saith the Lord God: As the vine tree among the trees of the forests which I have given to the fire to be consumed, so will I deliver up the inhabitants of Jerusalem.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.15.6
@@ -354,21 +354,21 @@ def chapter16 : Chapter := #[
   ⟨"And thou shalt say: Thus saith the Lord God to Jerusalem: Thy root, and thy nativity is of the land of Chanaan, thy father was an Amorrhite, and thy mother a Cethite.", [.«amorites», .«amorrhite», .«canaan», .«cethite», .«chanaan», .«god», .«heth», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.16.3
   ⟨"And when thou wast born, in the day of thy nativity thy navel was not cut, neither wast thou washed with water for thy health, nor salted with salt, nor swaddled with clouts.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.16.4
   ⟨"No eye had pity on thee to do any of these things for thee, out of compassion to thee: but thou wast cast out upon the face of the earth in the abjection of thy soul, in the day that thou wast born.", [.«no»], []⟩, -- Ezk.16.5
-  ⟨"And passing by thee, I saw that thou wast trodden under foot in thy own blood. and I said to thee when thou wast in thy blood: Live: I have said to thee: Live in thy blood.", [], []⟩, -- Ezk.16.6
+  ⟨"And passing by thee, I saw that thou wast trodden under foot in thy own blood: and I said to thee when thou wast in thy blood: Live: I have said to thee: Live in thy blood.", [], []⟩, -- Ezk.16.6
   ⟨"I caused thee to multiply as the bud of the field: and thou didst increase and grow great, and advancedst, and camest to woman’s ornament: thy breasts were fashioned, and thy hair grew: and thou wast naked, and full of confusion.", [], []⟩, -- Ezk.16.7
   ⟨"And I passed by thee, and saw thee: and behold thy time was the time of lovers: and I spread my garment over thee, and covered thy ignominy. And I swore to thee, and I entered into a covenant with thee, saith the Lord God: and thou becamest mine.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.16.8
   ⟨"And I washed thee with water, and cleansed away thy blood from thee: and I anointed thee with oil.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.16.9
-  ⟨"And I clothed thee with embroidery, and shed thee with violet coloured shoes: and I girded thee about with fine linen, and clothed thee with fine garments.", [], []⟩, -- Ezk.16.10
+  ⟨"And I clothed thee with embroidery, and shod thee with violet coloured shoes: and I girded thee about with fine linen, and clothed thee with fine garments.", [], []⟩, -- Ezk.16.10
   ⟨"I decked thee also with ornaments, and put bracelets on thy hands, and a chain about thy neck.", [], []⟩, -- Ezk.16.11
   ⟨"And I put a jewel upon thy forehead and earrings in thy ears, and a beautiful crown upon thy head.", [], []⟩, -- Ezk.16.12
-  ⟨"And thou wast adorned with gold, and silver, and wast clothed with fine linen, and embroidered work, and many colours: thou didst eat fine hour, and honey, and oil, and wast made exceeding beautiful: and wast advanced to be a queen.", [], []⟩, -- Ezk.16.13
+  ⟨"And thou wast adorned with gold, and silver, and wast clothed with fine linen, and embroidered work, and many colours: thou didst eat fine flour, and honey, and oil, and wast made exceeding beautiful: and wast advanced to be a queen.", [], []⟩, -- Ezk.16.13
   ⟨"And thy renown went forth among the nations for thy beauty: for thou wast perfect through my beauty, which I had put upon thee, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.16.14
   ⟨"But trusting in thy beauty, thou playedst the harlot because of thy renown, and thou hast prostituted thyself to every passenger, to be his.", [], []⟩, -- Ezk.16.15
   ⟨"And taking of thy garments thou hast made thee high places sewed together on each side: and hast played the harlot upon them, as hath not been done before, nor shall be hereafter.", [], []⟩, -- Ezk.16.16
   ⟨"And thou tookest thy beautiful vessels, of my gold, and my silver, which I gave thee, and thou madest thee images of men, and hast committed fornication with them.", [], []⟩, -- Ezk.16.17
   ⟨"And thou tookest thy garments of divers colours, and coveredst them: and settest my oil and my sweet incense before them.", [], []⟩, -- Ezk.16.18
   ⟨"And my bread which I gave thee, the fine flour, and oil, and honey, wherewith I fed thee, thou hast set before them for a sweet odour; and it was done, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.16.19
-  ⟨"And thou hast taken thy sons, and thy daughters, whom thou hast borne to me: and best sacrificed the same to them to be devoured. Is thy fornication small?", [], []⟩, -- Ezk.16.20
+  ⟨"And thou hast taken thy sons, and thy daughters, whom thou hast borne to me: and hast sacrificed the same to them to be devoured. Is thy fornication small?", [], []⟩, -- Ezk.16.20
   ⟨"Thou hast sacrificed and given my children to them, consecrating them by fire.", [], []⟩, -- Ezk.16.21
   ⟨"And after all thy abominations, and fornications, thou hast not remembered the days of thy youth, when thou wast naked, and full of confusion, trodden under foot in thy own blood.", [], []⟩, -- Ezk.16.22
   ⟨"And it came to pass after all thy wickedness (woe, woe to thee, saith the Lord God)", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.16.23
@@ -377,7 +377,7 @@ def chapter16 : Chapter := #[
   ⟨"And thou hast committed fornication with the Egyptians thy neighbours, men of large bodies, and hast multiplied thy fornications to provoke me.", [.«egypt», .«egyptians»], []⟩, -- Ezk.16.26
   ⟨"Behold, I will stretch out my hand upon thee, and will take away thy justification: and I will deliver thee up to the will of the daughters of the Philistines that hate thee, that are ashamed of thy wicked way.", [.«philistia», .«philistines»], []⟩, -- Ezk.16.27
   ⟨"Thou hast also committed fornication with the Assyrians, because thou wast not yet satisfied: and after thou hadst played the harlot with them, even so thou wast not contented.", [.«assyria», .«assyrians»], []⟩, -- Ezk.16.28
-  ⟨"Thou hast also multiplied thy fornications in the land of Chanaan with the Chaldeans: and neither so wast then satisfied.", [.«canaan», .«chaldea», .«chaldeans», .«chanaan»], []⟩, -- Ezk.16.29
+  ⟨"Thou hast also multiplied thy fornications in the land of Chanaan with the Chaldeans: and neither so wast thou satisfied.", [.«canaan», .«chaldea», .«chaldeans», .«chanaan»], []⟩, -- Ezk.16.29
   ⟨"Wherein shall I cleanse thy heart, saith the Lord God: seeing thou dost all these the works of a shameless prostitute?", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.16.30
   ⟨"Because thou hast built thy brothel house at the head of every way, and thou hast made thy high place in every street: and wast not as a harlot that by disdain enhanceth her price,", [], []⟩, -- Ezk.16.31
   ⟨"But as an adulteress, that bringeth in strangers over her husband.", [], []⟩, -- Ezk.16.32
@@ -418,13 +418,13 @@ def chapter17 : Chapter := #[
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.17.1
   ⟨"Son of man, put forth a riddle, and speak a parable to the house of Israel,", [.«israel», .«israel-douay»], []⟩, -- Ezk.17.2
   ⟨"And say: Thus saith the Lord God: A large eagle with great wings, long-limbed, full of feathers, and of variety, came to Libanus, and took away the marrow of the cedar.", [.«god», .«lebanon», .«libanus», .«lord», .«lord-douay»], []⟩, -- Ezk.17.3
-  ⟨"He cropped off the top of the twigs thereof: and carried it away into the land of Chanaan, and he set it in a city of merchants.", [.«chanaan»], []⟩, -- Ezk.17.4
+  ⟨"He cropped off the top of the twigs thereof: and carried it away into the land of Chanaan, and he set it in a city of merchants.", [.«canaan», .«chanaan»], []⟩, -- Ezk.17.4
   ⟨"And he took of the seed of the land, and put it in the ground for seed, that it might take a firm root over many waters: he planted it on the surface of the earth.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.17.5
   ⟨"And it sprung up and grew into a spreading vine of low stature, and the branches thereof looked towards him: and the roots thereof were under him. So it became a vine, and grew into branches, and shot forth sprigs.", [], [.«Water in Ezekiel»]⟩, -- Ezk.17.6
   ⟨"And there was another large eagle, with great wings, and many feathers: and behold this vine, bending as it were her roots towards him, stretched forth her branches to him, that he might water it by the furrows of her plantation.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.17.7
   ⟨"It was planted in a good ground upon many waters, that it might bring forth branches, and bear fruit, that it might become a large vine.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.17.8
-  ⟨"Say thou: Thus saith the Lord God: Shall it prosper then? shall he not pull up the roots thereof, and strip off its fruit, and dry up all the branches it hath shot forth, and make it wither: and this without a strong arm, or many people, to pluck it up by the root?", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.17.9
-  ⟨"Behold, it is planted: shall it prosper then? shall it not be dried up when the burning wind shall touch it, and shall it not wither in the furrows where it grew?", [], []⟩, -- Ezk.17.10
+  ⟨"Say thou: Thus saith the Lord God: Shall it prosper then? shall he not pull up the roots thereof, and strip off its fruit, and dry up all the branches it hath shot forth, and make it wither: and this without a strong arm, or many people, to pluck it up by the root?", [.«god», .«lord», .«lord-douay»], [.«Water in Ezekiel»]⟩, -- Ezk.17.9
+  ⟨"Behold, it is planted: shall it prosper then? shall it not be dried up when the burning wind shall touch it, and shall it not wither in the furrows where it grew?", [], [.«Water in Ezekiel»]⟩, -- Ezk.17.10
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.17.11
   ⟨"Say to the provoking house: Know you not what these things mean? Tell them: Behold the king of Babylon cometh to Jerusalem: and he shall take away the king and the princes thereof, and carry them with him to Babylon.", [.«babylon», .«babylon-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Ezk.17.12
   ⟨"And he shall take one of the king’s seed, and make a covenant with him, and take an oath of him. Yea, and he shall take away the mighty men of the land,", [], []⟩, -- Ezk.17.13
@@ -438,7 +438,7 @@ def chapter17 : Chapter := #[
   ⟨"And all his fugitives with all his bands shall fall by the sword: and the residue shall be scattered into every wind: and you shall know that I the Lord have spoken.", [.«lord», .«lord-douay»], []⟩, -- Ezk.17.21
   ⟨"Thus saith the Lord God: I myself will take of the marrow of the high cedar, and will set it: I will crop off a tender twig from the top of the branches thereof, and I will plant it on a mountain high and eminent.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.17.22
   ⟨"On the high mountains of Israel will I plant it, and it shall shoot forth into branches, and shall bear fruit, and it shall become a great cedar: and all birds shall dwell under it, and every fowl shall make its nest under the shadow of the branches thereof.", [.«israel», .«israel-douay»], []⟩, -- Ezk.17.23
-  ⟨"And all the trees of the country shall know that I the Lord have brought down the high tree, and exalted the low tree: and have dried up the green tree, and have caused the dry tree to flourish. I the Lord have spoken and have done it.", [.«lord», .«lord-douay»], []⟩ -- Ezk.17.24
+  ⟨"And all the trees of the country shall know that I the Lord have brought down the high tree, and exalted the low tree: and have dried up the green tree, and have caused the dry tree to flourish. I the Lord have spoken and have done it.", [.«lord», .«lord-douay»], [.«Water in Ezekiel»]⟩ -- Ezk.17.24
 ]
 
 def chapter18 : Chapter := #[
@@ -484,7 +484,7 @@ def chapter19 : Chapter := #[
   ⟨"But she seeing herself weakened, and that her hope was lost, took one of her young lions, and set him up for a lion.", [], []⟩, -- Ezk.19.5
   ⟨"And he went up and down among the lions, and became a lion: and he learned to catch the prey, and to devour men.", [], []⟩, -- Ezk.19.6
   ⟨"He learned to make widows, and to lay waste their cities: and the land became desolate, and the fulness thereof by the noise of his roaring.", [], []⟩, -- Ezk.19.7
-  ⟨"And the nations Game together against him on every side out of the provinces, and they spread their net over him, in their wounds he was taken.", [], []⟩, -- Ezk.19.8
+  ⟨"And the nations came together against him on every side out of the provinces, and they spread their net over him, in their wounds he was taken.", [], []⟩, -- Ezk.19.8
   ⟨"And they put him into a cage, they brought him in chains to the king of Babylon: and they cast him into prison, that his voice should no more be heard upon the mountains of Israel.", [.«babylon», .«babylon-douay», .«israel», .«israel-douay»], []⟩, -- Ezk.19.9
   ⟨"Thy mother is like a vine in thy blood planted by the water: her fruit and her branches have grown out of many waters.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.19.10
   ⟨"And she hath strong rods to make sceptres for them that bear rule, and her stature was exalted among the branches: and she saw her height in the multitude of her branches.", [], [.«Water in Ezekiel»]⟩, -- Ezk.19.11
@@ -497,7 +497,7 @@ def chapter20 : Chapter := #[
   ⟨"And it came to pass in the seventh year, in the fifth month, the tenth day of the month: there came men of the ancients of Israel to inquire of the Lord, and they sat before me.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.1
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.20.2
   ⟨"Son of man, speak to the ancients of Israel, and say to them: Thus saith the Lord God: Are you come to inquire of me? As I live, I will not answer you, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.3
-  ⟨"If thou judgest them, if thou judgest, son of man, declare to them the abominations of their fathers.", [], []⟩, -- Ezk.20.4
+  ⟨"If thou judgest them, if thou judgest, O son of man, declare to them the abominations of their fathers.", [], []⟩, -- Ezk.20.4
   ⟨"And say to them: Thus saith the Lord God: In the day when I chose Israel, and lifted up my hand for the race of the house of Jacob: and appeared to them in the land of Egypt, and lifted up my hand for them, saying: I am the Lord your God:", [.«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.5
   ⟨"In that day I lifted up my hand for them, to bring them out of the land of Egypt, into a land which I had provided for them, flowing with milk and honey, which excelleth amongst all lands.", [.«egypt», .«egypt-douay»], []⟩, -- Ezk.20.6
   ⟨"And I said to them: Let every man cast away the scandals of his eyes, and defile not yourselves with the idols of Egypt: I am the Lord your God.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.20.7
@@ -514,7 +514,7 @@ def chapter20 : Chapter := #[
   ⟨"And I said to their children in the wilderness: Walk not in the statutes of your fathers, and observe not their judgments, nor be ye defiled with their idols:", [], []⟩, -- Ezk.20.18
   ⟨"I am the Lord your God: walk ye in my statutes, and observe my judgments, and do them.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.20.19
   ⟨"And sanctify my sabbaths, that they may be a sign between me and you: and that you may know that I am the Lord your God.", [.«god», .«lord», .«lord-douay», .«sabbath»], []⟩, -- Ezk.20.20
-  ⟨"But their children provoked me, they walked not in my commandments, nor observed my judgments to do them: which if a man do, he shell live in them: and they violated my sabbaths: and I threatened to pour out my indignation upon them, and to accomplish my wrath in them in the desert.", [.«sabbath»], []⟩, -- Ezk.20.21
+  ⟨"But their children provoked me, they walked not in my commandments, nor observed my judgments to do them: which if a man do, he shall live in them: and they violated my sabbaths: and I threatened to pour out my indignation upon them, and to accomplish my wrath in them in the desert.", [.«sabbath»], []⟩, -- Ezk.20.21
   ⟨"But I turned away my hand, and wrought for my name’s sake, that it might not be violated before the nations, out of which I brought them forth in their sight.", [], []⟩, -- Ezk.20.22
   ⟨"Again I lifted up my hand upon them in the wilderness, to disperse them among the nations, and scatter them through the countries:", [], []⟩, -- Ezk.20.23
   ⟨"Because they had not done my judgments, and had cast off my statutes, and had violated my sabbaths, and their eyes had been after the idols of their fathers.", [.«sabbath»], []⟩, -- Ezk.20.24
@@ -522,10 +522,10 @@ def chapter20 : Chapter := #[
   ⟨"And I polluted them in their own gifts, when they offered all that opened the womb, for their offences: and they shall know that I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.20.26
   ⟨"Wherefore speak to the house of Israel, O son of man, and say to them: Thus saith the Lord God: Moreover in this also your fathers blasphemed me, when they had despised and contemned me;", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.27
   ⟨"And I had brought them into the land, for which I lifted up my hand to give it them: they saw every high hill, and every shady tree, and there they sacrificed their victims: and there they presented the provocation of their offerings, and there they set their sweet odours, and poured forth their libations.", [], []⟩, -- Ezk.20.28
-  ⟨"And I said to them: What meaneth the high place to which you go? and the name thereof was called High-place even to this day.", [.«gibeon»], []⟩, -- Ezk.20.29
+  ⟨"And I said to them: What meaneth the high place to which you go? and the name thereof was called High-place even to this day.", [.«bamah-ezekiel»], []⟩, -- Ezk.20.29
   ⟨"Wherefore say to the house of Israel: Thus saith the Lord God: Verily, you are defiled in the way of your fathers, and you commit fornication with their abominations.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.30
-  ⟨"And you defile yourselves with all your: idols unto this day, in the offering of your gifts, when you make your children pass through the fire: and shall I answer you, O house of Israel? As I live, saith the Lord God, I will not answer you.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.31
-  ⟨"Neither shall the thought of your mind come to pass, by which you say: We will be as the Gentiles, and as the families of the earth, to worship stocks and stones.", [], []⟩, -- Ezk.20.32
+  ⟨"And you defile yourselves with all your idols unto this day, in the offering of your gifts, when you make your children pass through the fire: and shall I answer you, O house of Israel? As I live, saith the Lord God, I will not answer you.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.31
+  ⟨"Neither shall the thought of your mind come to pass, by which you say: We will be as the Gentiles, and as the families of the earth, to worship stocks and stones.", [.«gentile»], []⟩, -- Ezk.20.32
   ⟨"As I live, saith the Lord God, I will reign over you with a strong hand, and with a stretched out arm, and with fury poured out.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.20.33
   ⟨"And I will bring you out from the people, and I will gather you out of the countries, in which you are scattered, I will reign over you with a strong hand, and with a stretched out arm, and with fury poured out.", [], []⟩, -- Ezk.20.34
   ⟨"And I will bring you into the wilderness of people, and there will I plead with you face to face.", [], []⟩, -- Ezk.20.35
@@ -540,7 +540,7 @@ def chapter20 : Chapter := #[
   ⟨"And you shall know that I am the Lord, when I shall have done well by you for my own name’s sake, and not according to your evil ways, nor according to your wicked deeds, O house of Israel, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.20.44
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.20.45
   ⟨"Son of man, set thy face against the way of the south, and drop towards the south, and prophesy against the forest of the south field.", [.«negeb»], []⟩, -- Ezk.20.46
-  ⟨"And any to the south forest: Hear the word of the Lord: Thus saith the Lord God: Behold I will kindle a fire in thee, and will burn in thee every green tree, and every dry tree: the dame of the fire shall not be quenched: and every face shall be burned in it, from the south even to the north.", [.«god», .«lord», .«lord-douay», .«negeb»], []⟩, -- Ezk.20.47
+  ⟨"And say to the south forest: Hear the word of the Lord: Thus saith the Lord God: Behold I will kindle a fire in thee, and will burn in thee every green tree, and every dry tree: the flame of the fire shall not be quenched: and every face shall be burned in it, from the south even to the north.", [.«god», .«lord», .«lord-douay», .«negeb»], []⟩, -- Ezk.20.47
   ⟨"And all flesh shall see, that I the Lord have kindled it, and it shall not be quenched.", [.«lord», .«lord-douay»], []⟩, -- Ezk.20.48
   ⟨"And I said: Ah, ah, ah, O Lord God: they say of me: Doth not this man speak by parables?", [.«god», .«lord», .«lord-douay»], []⟩ -- Ezk.20.49
 ]
@@ -573,7 +573,7 @@ def chapter21 : Chapter := #[
   ⟨"But thou profane wicked prince of Israel, whose day is come that hath been appointed in the time of iniquity:", [.«israel», .«israel-douay»], []⟩, -- Ezk.21.25
   ⟨"Thus saith the Lord God: Remove the diadem, take off the crown: is it not this that hath exalted the low one, and brought down him that was high?", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.21.26
   ⟨"I will shew it to be iniquity, iniquity, iniquity: but this was not done till he came to whom judgment belongeth, and I will give it him.", [], []⟩, -- Ezk.21.27
-  ⟨"And thou son of man, prophesy, and say: Thus saith the Lord God concerning the children of Ammon, and concerning their reproach, and thou shalt say: sword, O sword, come out of the scabbard to kill, be furbished to destroy, and to glitter,", [.«ammon», .«ammon-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.21.28
+  ⟨"And thou son of man, prophesy, and say: Thus saith the Lord God concerning the children of Ammon, and concerning their reproach, and thou shalt say: O sword, O sword, come out of the scabbard to kill, be furbished to destroy, and to glitter,", [.«ammon», .«ammon-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.21.28
   ⟨"Whilst they see vain things in thy regard, and they divine lies: to bring thee upon the necks of the wicked that are wounded, whose appointed day is come in the time of iniquity.", [], []⟩, -- Ezk.21.29
   ⟨"Return into thy sheath. I will judge thee in the place wherein thou wast created, in the land of thy nativity.", [], []⟩, -- Ezk.21.30
   ⟨"And I will pour out upon thee my indignation: in the fire of my rage will I blow upon thee, and will give thee into the hands of men that are brutish and contrive thy destruction.", [], []⟩, -- Ezk.21.31
@@ -584,7 +584,7 @@ def chapter22 : Chapter := #[
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.22.1
   ⟨"And thou son of man, dost thou not judge, dost thou not judge the city of blood?", [], []⟩, -- Ezk.22.2
   ⟨"And thou shalt shew her all her abominations, and shalt say: Thus saith the Lord God: This is the city that sheddeth blood in the midst of her, that her time may come: and that hath made idols against herself, to defile herself.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.22.3
-  ⟨"Thou art become guilty in thy blood which thou hast shed: and thou art defiled in thy idols which thou hast made: and thou hast made thy days to draw near, and hast brought on the time of thy years: therefore have I made thee a reproach to the Gentiles, and a mockery to all countries.", [], []⟩, -- Ezk.22.4
+  ⟨"Thou art become guilty in thy blood which thou hast shed: and thou art defiled in thy idols which thou hast made: and thou hast made thy days to draw near, and hast brought on the time of thy years: therefore have I made thee a reproach to the Gentiles, and a mockery to all countries.", [.«gentile»], []⟩, -- Ezk.22.4
   ⟨"Those that are near, and those that are far from thee, shall triumph over thee: thou filthy one, infamous, great in destruction.", [], []⟩, -- Ezk.22.5
   ⟨"Behold the princes of Israel, every one hath employed his arm in thee to shed blood.", [.«israel», .«israel-douay»], []⟩, -- Ezk.22.6
   ⟨"They have abused father and mother in thee, they have oppressed the stranger in the midst of thee, they have grieved the fatherless and widow in thee.", [], []⟩, -- Ezk.22.7
@@ -592,19 +592,19 @@ def chapter22 : Chapter := #[
   ⟨"Slanderers have been in thee to shed blood, and they have eaten upon the mountains in thee, they have committed wickedness in the midst of thee.", [], []⟩, -- Ezk.22.9
   ⟨"They have discovered the nakedness of their father in thee, they have humbled the uncleanness of the menstruous woman in thee.", [], []⟩, -- Ezk.22.10
   ⟨"And every one hath committed abomination with his neighbour’s wife, and the father in law hath wickedly defiled his daughter in law, the brother hath oppressed his sister the daughter of his father in thee.", [], []⟩, -- Ezk.22.11
-  ⟨"They have taken gifts in thee to shed blood: thou hast taken usury and increase, and hast covetously oppressed thy neighbours: and then hast forgotten me, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.22.12
-  ⟨"Behold, I have clapped my hands at thy covetousness, which thou hast exercised and at the blood that hath been shed: In the midst of thee.", [], []⟩, -- Ezk.22.13
-  ⟨"Shall thy heart endure, or shall thy hands prevail ill the days which I will bring upon thee: I the Lord have spoken, and will do it.", [.«lord», .«lord-douay»], []⟩, -- Ezk.22.14
+  ⟨"They have taken gifts in thee to shed blood: thou hast taken usury and increase, and hast covetously oppressed thy neighbours: and thou hast forgotten me, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.22.12
+  ⟨"Behold, I have clapped my hands at thy covetousness, which thou hast exercised and at the blood that hath been shed in the midst of thee.", [], []⟩, -- Ezk.22.13
+  ⟨"Shall thy heart endure, or shall thy hands prevail in the days which I will bring upon thee: I the Lord have spoken, and will do it.", [.«lord», .«lord-douay»], []⟩, -- Ezk.22.14
   ⟨"And I will disperse thee in the nations, and will scatter thee among the countries, and I will put an end to thy uncleanness in thee.", [], []⟩, -- Ezk.22.15
-  ⟨"And I will possess thee in the sight of the Gentiles, and thou shalt know that I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.22.16
+  ⟨"And I will possess thee in the sight of the Gentiles, and thou shalt know that I am the Lord.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Ezk.22.16
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.22.17
-  ⟨"Son of man, the house of Israel is become dress to me: all these are brass, and tin, and iron, and lead, in the midst of the furnace: they are become the dress of silver.", [.«israel», .«israel-douay»], []⟩, -- Ezk.22.18
-  ⟨"Therefore thus saith the Lord God: Because you are all turned into dress, therefore behold I will gather you together in the midst of Jerusalem.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.22.19
+  ⟨"Son of man, the house of Israel is become dross to me: all these are brass, and tin, and iron, and lead, in the midst of the furnace: they are become the dross of silver.", [.«israel», .«israel-douay»], []⟩, -- Ezk.22.18
+  ⟨"Therefore thus saith the Lord God: Because you are all turned into dross, therefore behold I will gather you together in the midst of Jerusalem.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.22.19
   ⟨"As they gather silver, and brass, and tin, and iron, and lead in the midst of the furnace: that I may kindle a fire in it to melt it: so will I gather you together in my fury and in my wrath, and will take my rest, and I will melt you down.", [], []⟩, -- Ezk.22.20
   ⟨"And I will gather you together, and will burn you in the fire of my wrath, and you shall be melted in the midst thereof.", [], []⟩, -- Ezk.22.21
   ⟨"As silver is melted in the midst of the furnace, so shall you be in the midst thereof: and you shall know that I am the Lord, when I have poured out my indignation upon you.", [.«lord», .«lord-douay»], []⟩, -- Ezk.22.22
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.22.23
-  ⟨"Son of man, say to her: Thou art a land that is unclean, and not rained upon in the day of wrath.", [], []⟩, -- Ezk.22.24
+  ⟨"Son of man, say to her: Thou art a land that is unclean, and not rained upon in the day of wrath.", [], [.«Water in Ezekiel»]⟩, -- Ezk.22.24
   ⟨"There is a conspiracy of prophets in the midst thereof: like a lion that roareth and catcheth the prey, they have devoured souls, they have taken riches and hire, they have made many widows in the midst thereof.", [], []⟩, -- Ezk.22.25
   ⟨"Her priests have despised my law, and have defiled my sanctuaries: they have put no difference between holy and profane: nor have distinguished between the polluted and the clean: and they have turned away their eyes from my sabbaths, and I was profaned in the midst of them.", [.«sabbath»], []⟩, -- Ezk.22.26
   ⟨"Her princes in the midst of her, are like wolves ravening the prey to shed blood, and to destroy souls, and to run after gains through covetousness.", [], []⟩, -- Ezk.22.27
@@ -635,7 +635,7 @@ def chapter23 : Chapter := #[
   ⟨"And she discovered her fornications, and discovered her disgrace: and my soul was alienated from her, as my soul was alienated from her sister.", [], []⟩, -- Ezk.23.18
   ⟨"For she multiplied her fornications, remembering the days of her youth, in which she played the harlot in the land of Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Ezk.23.19
   ⟨"And she was mad with lust after lying with them whose flesh is as the flesh of asses: and whose issue as the issue of horses.", [], []⟩, -- Ezk.23.20
-  ⟨"And thou hast renewed the wickedness of thy youth, when thy breasts were pressed in Egypt, and the papa of thy virginity broken.", [.«egypt», .«egypt-douay»], []⟩, -- Ezk.23.21
+  ⟨"And thou hast renewed the wickedness of thy youth, when thy breasts were pressed in Egypt, and the paps of thy virginity broken.", [.«egypt», .«egypt-douay»], []⟩, -- Ezk.23.21
   ⟨"Therefore, Ooliba, thus saith the Lord God: Behold I will raise up against thee all thy lovers with whom thy soul hath been glutted: and I will gather them together against thee round about.", [.«god», .«lord», .«lord-douay», .«oholibah», .«ooliba»], []⟩, -- Ezk.23.22
   ⟨"The children of Babylon, and all the Chaldeans, the nobles, and the kings, and princes, all the sons of the Assyrians, beautiful young men, all the captains, and rulers, the princes of princes, and the renowned horsemen.", [.«assyria», .«assyrians», .«babylon», .«babylon-douay», .«chaldea», .«chaldeans», .«koa», .«shoa»], []⟩, -- Ezk.23.23
   ⟨"And they shall come upon thee well appointed with chariot and wheel, a multitude of people: they shall be armed against thee on every side with breastplate, and buckler, and helmet: and I will set judgment before them, and they shall judge thee by their judgments.", [], []⟩, -- Ezk.23.24
@@ -654,14 +654,14 @@ def chapter23 : Chapter := #[
   ⟨"Because they have committed adultery, and blood is in their hands, and they have committed fornication with their idols: moreover also their children, whom they bore to me, they have offered to them to be devoured.", [], []⟩, -- Ezk.23.37
   ⟨"Yea, and they have done this to me. They polluted my sanctuary on the same day, and profaned my sabbaths.", [.«sabbath»], []⟩, -- Ezk.23.38
   ⟨"And when they sacrificed their children to their idols, and went into my sanctuary the same day to profane it: they did these things even in the midst of my house.", [], []⟩, -- Ezk.23.39
-  ⟨"They sent for men coming from afar, to whom they had sent a messenger: and behold they came: for whom thou didst wash thyself, and didst paint thy eyes, and wast adorned with women’s ornaments.", [], []⟩, -- Ezk.23.40
+  ⟨"They sent for men coming from afar, to whom they had sent a messenger: and behold they came: for whom thou didst wash thyself, and didst paint thy eyes, and wast adorned with women’s ornaments.", [], [.«Water in Ezekiel»]⟩, -- Ezk.23.40
   ⟨"Thou sattest on a very fine bed, and a table was decked before thee: whereupon thou didst set my incense, and my ointment.", [], []⟩, -- Ezk.23.41
   ⟨"And there was in her the voice of a multitude rejoicing: and to some that were brought of the multitude of men, and that came from the desert, they put bracelets on their hands, and beautiful crowns on their heads.", [.«sheba-h7614g»], []⟩, -- Ezk.23.42
   ⟨"And I said to her that was worn out in her adulteries: Now will this woman still continue in her fornication.", [], []⟩, -- Ezk.23.43
   ⟨"And they went in to her, as to a harlot: so went they in unto Oolla, and Ooliba, wicked women.", [.«oholah», .«oholibah», .«ooliba», .«oolla»], []⟩, -- Ezk.23.44
   ⟨"They therefore are just men: these shall judge them as adulteresses are judged, and as shedders of blood are judged: because they are adulteresses, and blood is in their hands.", [], []⟩, -- Ezk.23.45
   ⟨"For thus saith the Lord God: Bring a multitude upon them, and deliver them over to tumult and rapine:", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.23.46
-  ⟨"And lee the people stone them with stones, and let them be stabbed with their swords: they shall kill their sons and daughters, and their houses they shall burn with fire.", [], []⟩, -- Ezk.23.47
+  ⟨"And let the people stone them with stones, and let them be stabbed with their swords: they shall kill their sons and daughters, and their houses they shall burn with fire.", [], []⟩, -- Ezk.23.47
   ⟨"And I will take away wickedness out of the land: and all women shall learn, not to do according to the wickedness of them.", [], []⟩, -- Ezk.23.48
   ⟨"And they shall render your wickedness upon you, and you shall bear the sins of your idols: and you shall know that I am the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩ -- Ezk.23.49
 ]
@@ -676,13 +676,13 @@ def chapter24 : Chapter := #[
   ⟨"For her blood is in the midst of her, she hath shed it upon the smooth rock: she hath not shed it upon the ground, that it might be covered with dust.", [], []⟩, -- Ezk.24.7
   ⟨"And that I might bring my indignation upon her, and take my vengeance: I have shed her blood upon the smooth rock, that it should not be covered.", [], []⟩, -- Ezk.24.8
   ⟨"Therefore thus saith the Lord God: Woe to the bloody city, of which I will make a great bonfire.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.24.9
-  ⟨"Heap together the bones, which I will burn with Are: the flesh shall be consumed, and the whole composition shall be sodden, and the bones shall be consumed.", [], []⟩, -- Ezk.24.10
+  ⟨"Heap together the bones, which I will burn with fire: the flesh shall be consumed, and the whole composition shall be sodden, and the bones shall be consumed.", [], []⟩, -- Ezk.24.10
   ⟨"Then set it empty upon burning coals, that it may be hot, and the brass thereof may be melted: and let the filth of it be melted in the midst thereof, and let the rust of it be consumed.", [], []⟩, -- Ezk.24.11
   ⟨"Great pains have been taken, and the great rust thereof is not gone out, not even by fire.", [], []⟩, -- Ezk.24.12
   ⟨"Thy uncleanness is execrable: because I desired to cleanse thee, and thou art not cleansed from thy filthiness: neither shalt thou be cleansed, before I cause my indignation to rest in thee.", [], []⟩, -- Ezk.24.13
   ⟨"I the Lord have spoken: it shall come to pass, and I will do it: I will not pass by, nor spare, nor be pacified: I will judge thee according to thy ways, and according to thy doings, saith the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.24.14
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.24.15
-  ⟨"Son of man, behold I take from thee the desire of thy eyes with a stroke: and thou shalt not lament, nor weep: neither shall thy tears run down.", [], []⟩, -- Ezk.24.16
+  ⟨"Son of man, behold I take from thee the desire of thy eyes with a stroke: and thou shalt not lament, nor weep: neither shall thy tears run down.", [], [.«Water in Ezekiel»]⟩, -- Ezk.24.16
   ⟨"Sigh in silence, make no mourning for the dead: let the tire of thy head be upon thee, and thy shoes on thy feet, and cover not thy face, nor eat the meat of mourners.", [], []⟩, -- Ezk.24.17
   ⟨"So I spoke to the people in the morning, and my wife died in the evening: and I did in the morning as he had commanded me.", [.«a-wife-of-ezekiel»], []⟩, -- Ezk.24.18
   ⟨"And the people said to me: Why dost thou not tell us what these things mean that thou doest?", [], []⟩, -- Ezk.24.19
@@ -703,7 +703,7 @@ def chapter25 : Chapter := #[
   ⟨"Therefore will I deliver thee to the men of the east for an inheritance, and they shall place their sheepcotes in thee, and shall set up their tents in thee: they shall eat thy fruits: and they shall drink thy milk.", [.«east»], []⟩, -- Ezk.25.4
   ⟨"And I will make Rabbath a stable for camels, and the children of Ammon a couching place for flocks: and you shall know that I am the Lord.", [.«ammon», .«ammon-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.25.5
   ⟨"For thus saith the Lord God: Because thou hast clapped thy hands and stamped with thy foot, and hast rejoiced with all thy heart against the land of Israel:", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.25.6
-  ⟨"Therefore behold I: will stretch forth my hand upon thee, and will deliver thee to be the spoil of nations, and will cut thee off from among the people, and destroy thee out of the lands, and break thee in pieces: and thou shalt know that I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.25.7
+  ⟨"Therefore behold I will stretch forth my hand upon thee, and will deliver thee to be the spoil of nations, and will cut thee off from among the people, and destroy thee out of the lands, and break thee in pieces: and thou shalt know that I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.25.7
   ⟨"Thus saith the Lord God: Because Moab and Seir have said: Behold the house of Juda is like all other nations:", [.«god», .«juda», .«judah», .«lord», .«lord-douay», .«moab», .«moab-douay», .«seir», .«seir-douay»], []⟩, -- Ezk.25.8
   ⟨"Therefore behold I will open the shoulder of Moab from the cities, from his cities, I say, and his borders, the noble cities of the land of Bethiesimoth, and Beelmeon, and Cariathaim,", [.«baal-meon», .«beelmeon», .«beth-jeshimoth», .«bethiesimoth», .«cariathaim», .«kiriathaim», .«moab», .«moab-douay»], []⟩, -- Ezk.25.9
   ⟨"To the people of the east with the children of Ammon, and I will give it them for an inheritance: that there may be no more any remembrance of the children of Ammon among the nations.", [.«ammon», .«ammon-douay», .«east»], []⟩, -- Ezk.25.10
@@ -725,12 +725,12 @@ def chapter26 : Chapter := #[
   ⟨"Her daughters also that are in the field, shall be slain by the sword: and they shall know that I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.26.6
   ⟨"For thus saith the Lord God: Behold I will bring against Tyre Nabuchodonosor king of Babylon, the king of kings, from the north, with horses, and chariots, and horsemen, and companies, and much people.", [.«babylon», .«babylon-douay», .«god», .«lord», .«lord-douay», .«nabuchodonosor», .«nebuchadnezzar», .«tyre», .«tyre-douay»], []⟩, -- Ezk.26.7
   ⟨"Thy daughters that are in the field, he shall kill with the sword: and he shall compass thee with forts, and shall cast up a mount round about: and he shall lift up the buckler against thee.", [], []⟩, -- Ezk.26.8
-  ⟨"And he shall set engines of mar and battering rams against thy walls, and shall destroy thy towers with his arms.", [], []⟩, -- Ezk.26.9
+  ⟨"And he shall set engines of war and battering rams against thy walls, and shall destroy thy towers with his arms.", [], []⟩, -- Ezk.26.9
   ⟨"By reason of the multitude of his horses, their dust shall cover thee: thy walls shall shake at the noise of the horsemen, and wheels, and chariots, when they shall go in at thy gates, as by the entrance of a city that is destroyed.", [], []⟩, -- Ezk.26.10
   ⟨"With the hoofs of his horses he shall tread down all thy streets: thy people he shall kill with the sword, and thy famous statues shall fall to the ground.", [], []⟩, -- Ezk.26.11
   ⟨"They shall waste thy riches, they shall make a spoil of thy merchandise: and they shall destroy thy walls, and pull down thy fine houses: and they shall lay thy stones and thy timber, and thy dust in the midst of the waters.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.26.12
   ⟨"And I will make the multitude of thy songs to cease, and the sound of thy harps shall be heard no more.", [], []⟩, -- Ezk.26.13
-  ⟨"And I will make thee like a naked rock, thou shalt be a drying place for nets, neither shalt thou be built any more: for I have spoken it, saith. the Lord God.", [.«god», .«lord», .«lord-douay»], [.«Water in Ezekiel», .«Fleets & trade», .«Fish & fishing»]⟩, -- Ezk.26.14
+  ⟨"And I will make thee like a naked rock, thou shalt be a drying place for nets, neither shalt thou be built any more: for I have spoken it, saith the Lord God.", [.«god», .«lord», .«lord-douay»], [.«Water in Ezekiel», .«Fleets & trade», .«Fish & fishing»]⟩, -- Ezk.26.14
   ⟨"Thus saith the Lord God to Tyre: Shall not the islands shake at the sound of thy fall, and the groans of thy slain when they shall be killed in the midst of thee?", [.«god», .«lord», .«lord-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.26.15
   ⟨"Then all the princes of the sea shall come down from their thrones: and take off their robes, and cast away their broidered garments, and be clothed with astonishment: they shall sit on the ground, and with amazement shall wonder at thy sudden fall.", [], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.26.16
   ⟨"And taking up a lamentation over thee, they shall say to thee: How art thou fallen, that dwellest in the sea, renowned city that wast strong in the sea, with thy inhabitants whom all did dread?", [], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.26.17
@@ -746,13 +746,13 @@ def chapter27 : Chapter := #[
   ⟨"And say to Tyre that dwelleth at the entry of the sea, being the mart of the people for many islands: Thus saith the Lord God: O Tyre, thou hast said: I am of perfect beauty,", [.«god», .«lord», .«lord-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»]⟩, -- Ezk.27.3
   ⟨"And situate in the heart of the sea. Thy neighbours, that built thee, have perfected thy beauty:", [], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»]⟩, -- Ezk.27.4
   ⟨"With fir trees of Sanir they have built thee with all sea planks: they have taken cedars from Libanus to make thee masts.", [.«hermon-mount», .«lebanon», .«libanus», .«sanir»], [.«Voyages & harbours», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»]⟩, -- Ezk.27.5
-  ⟨"They have cut thy oars out of the oaks of Basan: and they have made thee benches of Indian ivory and cabins with things brought from the islands of Italy.", [.«asher», .«basan», .«bashan», .«cyprus», .«indian»], [.«Voyages & harbours», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»]⟩, -- Ezk.27.6
+  ⟨"They have cut thy oars out of the oaks of Basan: and they have made thee benches of Indian ivory and cabins with things brought from the islands of Italy.", [.«asher», .«basan», .«bashan», .«cyprus», .«india», .«indian», .«italy»], [.«Voyages & harbours», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»]⟩, -- Ezk.27.6
   ⟨"Fine broidered linen from Egypt was woven for thy sail, to be spread on thy mast: blue and purple from the islands of Elisa, were made thy covering.", [.«cyprus», .«egypt», .«egypt-douay», .«elisa»], [.«Voyages & harbours», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»]⟩, -- Ezk.27.7
-  ⟨"The inhabitants of Sidon, and the Arabians were thy rowers: thy wise men, O Tyre, were thy pilots.", [.«arabians», .«arvad», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Ships & boats», .«Water in Ezekiel», .«Fleets & trade», .«Story passages»]⟩, -- Ezk.27.8
+  ⟨"The inhabitants of Sidon, and the Arabians were thy rowers: thy wise men, O Tyre, were thy pilots.", [.«arabia», .«arabians», .«arvad», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Ships & boats», .«Water in Ezekiel», .«Fleets & trade», .«Story passages»]⟩, -- Ezk.27.8
   ⟨"The ancients of Gebal, and the wise men thereof furnished mariners for the service of thy various furniture: all the ships of the sea, and their mariners were thy factors.", [.«gebal»], [.«Ships & boats», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Story passages»]⟩, -- Ezk.27.9
   ⟨"The Persians, and Lydians, and the Libyans were thy soldiers in thy army: they hung up the buckler and the helmet in thee for thy ornament.", [.«libya», .«libyans», .«lud», .«lydians», .«persia», .«persians»], [.«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.27.10
   ⟨"The men of Arad were with thy army upon thy walls round about: the Pygmeans also that were in thy towers, hung up their quivers on thy walls round about: they perfected thy beauty.", [.«arvad», .«gamad», .«helech», .«pygmeans»], [.«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.27.11
-  ⟨"The Carthaginians thy merchants supplied thy fairs with a multitude of all kinds of riches, with silver, iron, tin, and lead.", [.«carthaginians», .«tarshish»], [.«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.27.12
+  ⟨"The Carthaginians thy merchants supplied thy fairs with a multitude of all kinds of riches, with silver, iron, tin, and lead.", [.«carthage-merchants», .«carthaginians», .«tarshish»], [.«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.27.12
   ⟨"Greece, Thubal, and Mosoch, they were thy merchants: they brought to thy people slaves and vessels of brass.", [.«greece», .«greece-douay», .«meshech», .«mosoch», .«thubal», .«tubal»], [.«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.27.13
   ⟨"From the house of Thogorma they brought horses, and horsemen, and mules to thy market.", [.«beth-togarmah», .«thogorma»], [.«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.27.14
   ⟨"The men of Dedan were thy merchants: many islands were the traffic of thy hand, they exchanged for thy price teeth of ivory and ebony.", [.«dedan»], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»]⟩, -- Ezk.27.15
@@ -790,13 +790,13 @@ def chapter28 : Chapter := #[
   ⟨"They shall kill thee, and bring thee down: and thou shalt die the death of them that are slain in the heart of the sea.", [.«sheol»], [.«Seas & shores», .«Water in Ezekiel»]⟩, -- Ezk.28.8
   ⟨"Wilt thou yet say before them that slay thee: I am God; whereas thou art a man, and not God, in the hand of them that slay thee?", [.«god», .«lord»], []⟩, -- Ezk.28.9
   ⟨"Thou shalt die the death of the uncircumcised by the hand of strangers: for I have spoken it, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.28.10
-  ⟨"And the word of the Lord came to me, saying: Son of man, take up a lamentation upon the king of Tyre:", [.«lord», .«lord-douay», .«tyre-douay»], []⟩, -- Ezk.28.11
+  ⟨"And the word of the Lord came to me, saying: Son of man, take up a lamentation upon the king of Tyre:", [.«lord», .«lord-douay», .«tyre», .«tyre-douay»], []⟩, -- Ezk.28.11
   ⟨"And say to him: Thus saith the Lord God: Thou wast the seal of resemblance, full of wisdom, and perfect in beauty.", [.«god», .«lord», .«lord-douay», .«tyre»], []⟩, -- Ezk.28.12
-  ⟨"Thou wast in the pleasures of the paradise of God: every precious stone teas thy covering: the sardius, the topaz, and the jasper, the chrysolite, and the onyx, and the beryl, the sapphire, and the carbuncle, and the emerald: gold the work of thy beauty: and thy pipes were prepared in the day that thou wast created.", [.«eden», .«god», .«lord»], []⟩, -- Ezk.28.13
+  ⟨"Thou wast in the pleasures of the paradise of God: every precious stone was thy covering: the sardius, the topaz, and the jasper, the chrysolite, and the onyx, and the beryl, the sapphire, and the carbuncle, and the emerald: gold the work of thy beauty: and thy pipes were prepared in the day that thou wast created.", [.«eden», .«god», .«lord»], []⟩, -- Ezk.28.13
   ⟨"Thou a cherub stretched out, and protecting, and I set thee in the holy mountain of God, thou hast walked in the midst of the stones of fire.", [.«god», .«lord»], []⟩, -- Ezk.28.14
   ⟨"Thou wast perfect in thy ways from the day of thy creation, until iniquity was found in thee.", [], []⟩, -- Ezk.28.15
   ⟨"By the multitude of thy merchandise, thy inner parts were filled with iniquity, and thou hast sinned: and I cast thee out from the mountain of God, and destroyed thee, O covering cherub, out of the midst of the stones of fire.", [.«god», .«lord»], []⟩, -- Ezk.28.16
-  ⟨"And thy heart was lifted up with thy beauty: thou best lost thy wisdom in thy beauty, I have cast thee to the ground: I have set thee before the face of kings, that they might behold thee.", [], []⟩, -- Ezk.28.17
+  ⟨"And thy heart was lifted up with thy beauty: thou hast lost thy wisdom in thy beauty, I have cast thee to the ground: I have set thee before the face of kings, that they might behold thee.", [], []⟩, -- Ezk.28.17
   ⟨"Thou hast defiled thy sanctuaries by the multitude of thy iniquities, and by the iniquity of thy traffic: therefore I will bring forth a fire from the midst of thee, to devour thee, and I will make thee as ashes upon the earth in the sight of all that see thee.", [], []⟩, -- Ezk.28.18
   ⟨"All that shall see thee among the nations, shall be astonished at thee: thou art brought to nothing, and thou shalt never be any more.", [], []⟩, -- Ezk.28.19
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.28.20
@@ -804,7 +804,7 @@ def chapter28 : Chapter := #[
   ⟨"And shalt say: Thus saith the Lord God: Behold I come against thee, Sidon, and I will be glorified in the midst of thee: and they shall know that I am the Lord, when I shall execute judgments in her, and shall be sanctified in her.", [.«god», .«lord», .«lord-douay», .«sidon», .«sidon-douay»], []⟩, -- Ezk.28.22
   ⟨"And I will send into her pestilence, and blood in her streets: and they shall fall being slain by the sword on all sides in the midst thereof: and they shall know that I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.28.23
   ⟨"And the house of Israel shall have no more a stumblingblock of bitterness, nor a thorn causing pain on every side round about them, of them that are against them: and they shall know that I am the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.28.24
-  ⟨"Thus saith the Lord God: When I shall have gathered together the house of Israel out of the people among whom they are scattered: I will be sanctified in them before the Gentiles: and they shall dwell in their own land, which I gave to my servant Jacob.", [.«god», .«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.28.25
+  ⟨"Thus saith the Lord God: When I shall have gathered together the house of Israel out of the people among whom they are scattered: I will be sanctified in them before the Gentiles: and they shall dwell in their own land, which I gave to my servant Jacob.", [.«gentile», .«god», .«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.28.25
   ⟨"And they shall dwell therein secure, and they shall build houses, and shall plant vineyards, and shall dwell with confidence, when I shall have executed judgments upon all that are their enemies round about: and they shall know that I am the Lord their God.", [.«god», .«lord», .«lord-douay»], []⟩ -- Ezk.28.26
 ]
 
@@ -846,9 +846,9 @@ def chapter30 : Chapter := #[
   ⟨"He and his people with him, the strongest of nations, shall be brought to destroy the land: and they shall draw their swords upon Egypt: and shall fill the land with the slain.", [.«egypt», .«egypt-douay»], []⟩, -- Ezk.30.11
   ⟨"And I will make the channels of the rivers dry, and will deliver the land into the hand of the wicked: and will lay waste the land and all that is therein by the hands of strangers, I the Lord have spoken it.", [.«lord», .«lord-douay», .«nile»], [.«Rivers & crossings», .«Water in Ezekiel», .«Nile»]⟩, -- Ezk.30.12
   ⟨"Thus saith the Lord God: I will also destroy the idols, and I will make an end of the idols of Memphis: and there shall be no more a prince of the land of Egypt: and I will cause a terror in the land of Egypt.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay», .«memphis»], []⟩, -- Ezk.30.13
-  ⟨"And I will destroy the land of Phatures, and will make a fire in Taphnis, and will execute judgments in Alexandria.", [.«pathros», .«phatures», .«taphnis», .«thebes», .«zoan»], []⟩, -- Ezk.30.14
-  ⟨"And I will pour out my indignation upon Pelusium the strength of Egypt, and will cut off the multitude of Alexandria.", [.«egypt», .«egypt-douay», .«pelusium», .«thebes»], []⟩, -- Ezk.30.15
-  ⟨"And I will make a fire in Egypt: Pelusium shall be in pain like a woman in labour, and Alexandria shall be laid waste, and in Memphis there shall be daily distresses.", [.«egypt», .«egypt-douay», .«memphis», .«pelusium», .«thebes»], []⟩, -- Ezk.30.16
+  ⟨"And I will destroy the land of Phatures, and will make a fire in Taphnis, and will execute judgments in Alexandria.", [.«alexandria», .«pathros», .«phatures», .«tahpanhes», .«taphnis», .«thebes», .«zoan»], []⟩, -- Ezk.30.14
+  ⟨"And I will pour out my indignation upon Pelusium the strength of Egypt, and will cut off the multitude of Alexandria.", [.«alexandria», .«egypt», .«egypt-douay», .«pelusium», .«thebes»], []⟩, -- Ezk.30.15
+  ⟨"And I will make a fire in Egypt: Pelusium shall be in pain like a woman in labour, and Alexandria shall be laid waste, and in Memphis there shall be daily distresses.", [.«alexandria», .«egypt», .«egypt-douay», .«memphis», .«pelusium», .«thebes»], []⟩, -- Ezk.30.16
   ⟨"The young men of Heliopolis, and of Bubastus shall fall by the sword, and they themselves shall go into captivity.", [.«bubastus», .«on», .«pi-beseth»], []⟩, -- Ezk.30.17
   ⟨"And in Taphnis the day shall be darkened, when I shall break there the sceptres of Egypt, and the pride of her power shall cease in her: a cloud shall cover her, and her daughters shall be led into captivity.", [.«egypt», .«egypt-douay», .«tahpanhes», .«taphnis»], []⟩, -- Ezk.30.18
   ⟨"And I will execute judgments in Egypt: and they shall know that I am the Lord.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.30.19
@@ -871,7 +871,7 @@ def chapter31 : Chapter := #[
   ⟨"And he was most beautiful for his greatness, and for the spreading of his branches: for his root was near great waters.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.31.7
   ⟨"The cedars in the paradise of God were not higher than he, the fir trees did not equal his top, neither were the plane trees to be compared with him for branches: no tree in the paradise of God was like him in his beauty.", [.«god», .«lord»], [.«Water in Ezekiel»]⟩, -- Ezk.31.8
   ⟨"For I made him beautiful and thick set with many branches: and all the trees of pleasure, that were in the paradise of God, envied him.", [.«eden», .«god», .«lord»], [.«Water in Ezekiel»]⟩, -- Ezk.31.9
-  ⟨"Therefore thus saith the Lord God Because he was exalted in height, and shot up his top green and thick, and his heart was lifted up in his height:", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.31.10
+  ⟨"Therefore thus saith the Lord God: Because he was exalted in height, and shot up his top green and thick, and his heart was lifted up in his height:", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.31.10
   ⟨"I have delivered him into the hands of the mighty one of the nations, he shall deal with him: I have cast him out according to his wickedness.", [], []⟩, -- Ezk.31.11
   ⟨"And strangers, and the most cruel of the nations shall cut him down, and cast him away upon the mountains, and his boughs shall fall in every valley, and his branches shall be broken on every rock of the country: and all the people of the earth shall depart from his shadow, and leave him.", [], []⟩, -- Ezk.31.12
   ⟨"All the fowls of the air dwelt upon his ruins, and all the beasts of the field were among his branches.", [], []⟩, -- Ezk.31.13
@@ -892,7 +892,7 @@ def chapter32 : Chapter := #[
   ⟨"And I will cover the heavens, when thou shalt be put out, and I will make the stars thereof dark: I will cover the sun with a cloud, and the moon shall not give her light.", [], []⟩, -- Ezk.32.7
   ⟨"I will make all the lights of heaven to mourn over thee: and I will cause darkness upon thy land, saith the Lord God, when thy wounded shall fall in the midst of the land, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.32.8
   ⟨"And I shall provoke to anger the heart of many people, when I shall have brought in thy destruction among the nations upon the lands, which thou knowest not.", [], []⟩, -- Ezk.32.9
-  ⟨"And I will make many people to be amazed at thee, and their kings shell be horribly afraid for thee, when my sword shall begin to fly upon their faces: and they shall be astonished on a sudden, every one for his own life, in the day of their ruin.", [], []⟩, -- Ezk.32.10
+  ⟨"And I will make many people to be amazed at thee, and their kings shall be horribly afraid for thee, when my sword shall begin to fly upon their faces: and they shall be astonished on a sudden, every one for his own life, in the day of their ruin.", [], []⟩, -- Ezk.32.10
   ⟨"For thus saith the Lord God: The sword of the king of Babylon shall come upon thee,", [.«babylon», .«babylon-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.32.11
   ⟨"By the swords of the mighty I will overthrow thy multitude: all these nations are invincible: and they shall waste the pride of Egypt, and the multitude thereof shall be destroyed.", [.«egypt», .«egypt-douay»], []⟩, -- Ezk.32.12
   ⟨"I will destroy also all the beasts thereof that were beside the great waters: and the foot of man shall trouble them no more, neither shall the hoof of beasts trouble them.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.32.13
@@ -908,7 +908,7 @@ def chapter32 : Chapter := #[
   ⟨"Whose graves are set in the lowest parts of the pit: and his multitude lay round about his grave: all of them slain, and fallen by the sword, they that heretofore spread terror in the land of the living.", [], []⟩, -- Ezk.32.23
   ⟨"There is Elam and all his multitude round about his grave, all of them slain, and fallen by the sword; that went down uncircumcised to the lowest parts of the earth: that caused their terror in the land of the living, and they have borne their shame with them that go down into the pit.", [.«elam»], []⟩, -- Ezk.32.24
   ⟨"In the midst of the slain they have set him a bed among all his people: their graves are round about him: all these are uncircumcised, and slain by the sword: for they spread their terror in the land of the living, and have borne their shame with them that descend into the pit: they are laid in the midst of the slain.", [], []⟩, -- Ezk.32.25
-  ⟨"There is Mosoch, and Thubal, and all their multitude: their graves are round about him: all of them uncircumcised and slain, and fallen by the sword: though they spread their terror in the land of the living.", [.«meshech-tubal», .«mosoch», .«thubal»], []⟩, -- Ezk.32.26
+  ⟨"There is Mosoch, and Thubal, and all their multitude: their graves are round about him: all of them uncircumcised and slain, and fallen by the sword: though they spread their terror in the land of the living.", [.«meshech», .«meshech-tubal», .«mosoch», .«thubal», .«tubal»], []⟩, -- Ezk.32.26
   ⟨"And they shall not sleep with the brave, and with them that fell uncircumcised, that went down to hell with their weapons, and laid their swords under their heads, and their iniquities were in their bones, because they were the terror of the mighty in the land of the living.", [.«sheol»], []⟩, -- Ezk.32.27
   ⟨"So thou also shalt be broken in the midst of the uncircumcised, and shalt sleep with them that are slain by the sword.", [], []⟩, -- Ezk.32.28
   ⟨"There is Edom, and her kings, and all her princes, who with their army are joined with them that are slain by the sword: and have slept with the uncircumcised, and with them that go down into the pit.", [.«edom»], []⟩, -- Ezk.32.29
@@ -936,7 +936,7 @@ def chapter33 : Chapter := #[
   ⟨"None of his sins, which he hath committed, shall be imputed to him: he hath done judgment and justice, he shall surely live.", [], []⟩, -- Ezk.33.16
   ⟨"And the children of thy people have said: The way of the Lord is not equitable: whereas their own way is unjust.", [.«lord», .«lord-douay»], []⟩, -- Ezk.33.17
   ⟨"For when the just shall depart from his justice, and commit iniquities, he shall die in them.", [], []⟩, -- Ezk.33.18
-  ⟨"And when the wicked shall depart from his wickedness, and shall do judgments, and justice: be shall live in them.", [], []⟩, -- Ezk.33.19
+  ⟨"And when the wicked shall depart from his wickedness, and shall do judgments, and justice: he shall live in them.", [], []⟩, -- Ezk.33.19
   ⟨"And you say: The way of the Lord is not right, I will judge every one of you according to his ways, O house of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.33.20
   ⟨"And it came to pass in the twelfth year of our captivity, in the tenth month, in the fifth day of the month, that there came to me one that was fled from Jerusalem, saying: The city is laid waste.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Ezk.33.21
   ⟨"And the hand of the Lord had been upon me in the evening, before he that was fled came: and he opened my mouth till he came to me in the morning, and my mouth being opened, I was silent no more.", [.«lord», .«lord-douay»], []⟩, -- Ezk.33.22
@@ -947,25 +947,25 @@ def chapter33 : Chapter := #[
   ⟨"Say thou thus to them: Thus saith the Lord God: As I live, they that dwell in the ruinous places, shall fall by the sword: and he that is in the field, shall be given to the beasts to be devoured: and they that are in holds, and caves, shall die of the pestilence.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.33.27
   ⟨"And I will make the land a wilderness, and a desert, and the proud strength thereof shall fail, and the mountains of Israel shall be desolate, because there is none to pass by them.", [.«israel», .«israel-douay»], []⟩, -- Ezk.33.28
   ⟨"And they shall know that I am the Lord, when I shall have made their land waste and desolate, for all their abominations which they have committed.", [.«lord», .«lord-douay»], []⟩, -- Ezk.33.29
-  ⟨"And thou son of man: the children of thy people, that talk of thee by the walls, and in the doors of the houses, and speak one to another each men to his neighbour, saying: Come, and let us hear what is the word that cometh forth from the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.33.30
+  ⟨"And thou son of man: the children of thy people, that talk of thee by the walls, and in the doors of the houses, and speak one to another each man to his neighbour, saying: Come, and let us hear what is the word that cometh forth from the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.33.30
   ⟨"And they come to thee, as if a people were coming in, and my people sit before thee: and hear thy words, and do them not: for they turn them into a song of their mouth, and their heart goeth after their covetousness.", [], []⟩, -- Ezk.33.31
   ⟨"And thou art to them as a musical song which is sung with a sweet and agreeable voice: and they hear thy words, and do them not.", [], []⟩, -- Ezk.33.32
-  ⟨"And when that which was foretold shall come to pass, (for behold it is coming,) then shall they know that a prophet bath been among them.", [], []⟩ -- Ezk.33.33
+  ⟨"And when that which was foretold shall come to pass, (for behold it is coming,) then shall they know that a prophet hath been among them.", [], []⟩ -- Ezk.33.33
 ]
 
 def chapter34 : Chapter := #[
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.34.1
-  ⟨"Son of man, prophesy concerning the shepherds of Israel: prophesy, and say to the shepherds: Thus saith the Lord God: Woe to the shepherds of Israel, that fed themselves: should not the hocks be fed by the shepherds?", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.34.2
+  ⟨"Son of man, prophesy concerning the shepherds of Israel: prophesy, and say to the shepherds: Thus saith the Lord God: Woe to the shepherds of Israel, that fed themselves: should not the flocks be fed by the shepherds?", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.34.2
   ⟨"You ate the milk, and you clothed yourselves with the wool, and you killed that which was fat: but my flock you did not feed.", [], []⟩, -- Ezk.34.3
   ⟨"The weak you have not strengthened, and that which was sick you have not healed, that which was broken you have not bound up, and that which was driven away you have not brought again, neither have you sought that which was lost: but you ruled over them with rigour, and with a high hand.", [], []⟩, -- Ezk.34.4
   ⟨"And my sheep were scattered, because there was no shepherd: and they became the prey of all the beasts of the field, and were scattered.", [], []⟩, -- Ezk.34.5
-  ⟨"My sheep have wandered in every mountain, and in every high hill: and my flocks mere scattered upon the face of the earth, and there was none that sought them, there was none, I say, that sought them.", [], []⟩, -- Ezk.34.6
+  ⟨"My sheep have wandered in every mountain, and in every high hill: and my flocks were scattered upon the face of the earth, and there was none that sought them, there was none, I say, that sought them.", [], []⟩, -- Ezk.34.6
   ⟨"Therefore, ye shepherds, hear the word of the Lord:", [.«lord», .«lord-douay»], []⟩, -- Ezk.34.7
   ⟨"As I live, saith the Lord God, forasmuch as my flocks have been made a spoil, and my sheep are become a prey to all the beasts of the field, because there was no shepherd: for my shepherds did not seek after my flock, but the shepherds fed themselves, and fed not my flocks:", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.34.8
   ⟨"Therefore, ye shepherds, hear the word of the Lord:", [.«lord», .«lord-douay»], []⟩, -- Ezk.34.9
-  ⟨"Thus saith the Lord God: Behold I myself come upon the shepherds, I will require my hock at their hand, and I will cause them to cease from feeding the flock any more, neither shall the shepherds feed themselves any more: and I will deliver my flock from their mouth, and it shall no more be meat for them.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.34.10
+  ⟨"Thus saith the Lord God: Behold I myself come upon the shepherds, I will require my flock at their hand, and I will cause them to cease from feeding the flock any more, neither shall the shepherds feed themselves any more: and I will deliver my flock from their mouth, and it shall no more be meat for them.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.34.10
   ⟨"For thus saith the Lord God: Behold I myself will seek my sheep, and will visit them.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.34.11
-  ⟨"As the shepherd visiteth his hock in the day when he shall be in the midst of his sheep that were scattered, so will I visit my sheep, and will deliver them out of all the places where they have been scattered in the cloudy and dark day.", [], []⟩, -- Ezk.34.12
+  ⟨"As the shepherd visiteth his flock in the day when he shall be in the midst of his sheep that were scattered, so will I visit my sheep, and will deliver them out of all the places where they have been scattered in the cloudy and dark day.", [], []⟩, -- Ezk.34.12
   ⟨"And I will bring them out from the peoples, and will gather them out of the countries, and will bring them to their own land: and I will feed them in the mountains of Israel, by the rivers, and in all the habitations of the land.", [.«israel», .«israel-douay»], [.«Rivers & crossings», .«Water in Ezekiel»]⟩, -- Ezk.34.13
   ⟨"I will feed them in the most fruitful pastures, and their pastures shall be in the high mountains of Israel: there shall they rest on the green grass, and be fed in fat pastures upon the mountains of Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.34.14
   ⟨"I will feed my sheep: and I will cause them to lie down, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.34.15
@@ -975,14 +975,14 @@ def chapter34 : Chapter := #[
   ⟨"And my sheep were fed with that which you had trodden with your feet: and they drank what your feet had troubled.", [], [.«Water in Ezekiel»]⟩, -- Ezk.34.19
   ⟨"Therefore thus saith the Lord God to you: Behold, I myself will judge between the fat cattle and the lean.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.34.20
   ⟨"Because you thrusted with sides and shoulders, and struck all the weak cattle with your horns, till they were scattered abroad:", [], []⟩, -- Ezk.34.21
-  ⟨"I will save my dock, and it shall be no more a spoil, and I will judge between cattle and cattle.", [], []⟩, -- Ezk.34.22
+  ⟨"I will save my flock, and it shall be no more a spoil, and I will judge between cattle and cattle.", [], []⟩, -- Ezk.34.22
   ⟨"AND I WILL SET UP ONE SHEPHERD OVER THEM, and he shall feed them, even my servant David: he shall feed them, and he shall be their shepherd.", [.«david», .«david-douay»], []⟩, -- Ezk.34.23
   ⟨"And I the Lord will be their God: and my servant David the prince in the midst of them: I the Lord have spoken it.", [.«david», .«david-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.34.24
   ⟨"And I will make a covenant of peace with them, and will cause the evil beasts to cease out of the land: and they that dwell in the wilderness shall sleep secure in the forests.", [], []⟩, -- Ezk.34.25
-  ⟨"And I will make them a blessing round about my hill: and I will send down the rain in its season, there shall be showers of blessing.", [], []⟩, -- Ezk.34.26
-  ⟨"And the tree of the field shall yield its fruit, and the earth shall yield her increase, and they shall be in their land without fear: and they shall know that I am the Lord, when I shall have broken the bonds of their yoke, and shall have delivered them out of the hand of those that rule over them.", [.«lord», .«lord-douay»], []⟩, -- Ezk.34.27
+  ⟨"And I will make them a blessing round about my hill: and I will send down the rain in its season, there shall be showers of blessing.", [], [.«Water in Ezekiel»]⟩, -- Ezk.34.26
+  ⟨"And the tree of the field shall yield its fruit, and the earth shall yield her increase, and they shall be in their land without fear: and they shall know that I am the Lord, when I shall have broken the bonds of their yoke, and shall have delivered them out of the hand of those that rule over them.", [.«lord», .«lord-douay»], [.«Water in Ezekiel»]⟩, -- Ezk.34.27
   ⟨"And they shall be no more for a spoil to the nations, neither shall the beasts of the earth devour them: but they shall dwell securely without any terror.", [], []⟩, -- Ezk.34.28
-  ⟨"And I will raise up for them a bud of renown: and they shall be no more consumed with famine in the land, neither shall they bear any more the reproach of the Gentiles.", [], []⟩, -- Ezk.34.29
+  ⟨"And I will raise up for them a bud of renown: and they shall be no more consumed with famine in the land, neither shall they bear any more the reproach of the Gentiles.", [.«gentile»], []⟩, -- Ezk.34.29
   ⟨"And they shall know that I the Lord their God am with them, and that they are my people the house of Israel: saith the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.34.30
   ⟨"And you my flocks, the flocks of my pasture are men: and I am the Lord your God, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩ -- Ezk.34.31
 ]
@@ -1002,7 +1002,7 @@ def chapter35 : Chapter := #[
   ⟨"And thou shalt know that I the Lord have heard all thy reproaches, that thou hast spoken against the mountains of Israel, saying: They are desolate, they are given to us to consume.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.35.12
   ⟨"And you rose up against me with your mouth, and have derogated from me by your words: I have heard them.", [], []⟩, -- Ezk.35.13
   ⟨"Thus saith the Lord God: When the whole earth shall rejoice, I will make thee a wilderness.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.35.14
-  ⟨"As thou best rejoiced over the inheritance of the house of Israel, because it was laid waste, so will I do to thee: thou shalt be laid waste, O mount Seir, and all Idumea: and they shall know that I am the Lord.", [.«edom», .«idumea-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«seir-douay», .«seir-mount»], []⟩ -- Ezk.35.15
+  ⟨"As thou hast rejoiced over the inheritance of the house of Israel, because it was laid waste, so will I do to thee: thou shalt be laid waste, O mount Seir, and all Idumea: and they shall know that I am the Lord.", [.«edom», .«idumea-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«seir-douay», .«seir-mount»], []⟩ -- Ezk.35.15
 ]
 
 def chapter36 : Chapter := #[
@@ -1011,8 +1011,8 @@ def chapter36 : Chapter := #[
   ⟨"Therefore prophesy, and say: Thus saith the Lord God: Because you have been desolate, and trodden under foot on every side, and made an inheritance to the rest of the nations, and are become the subject of the talk, and the reproach of the people:", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.36.3
   ⟨"Therefore, ye mountains of Israel, hear the word of the Lord God: Thus saith the Lord God to the mountains, and to the hills, to the brooks, and to the valleys, and to desolate places, and ruinous walls, and to the cities that are forsaken, that are spoiled, and derided by the rest of the nations round about.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Rivers & crossings», .«Water in Ezekiel»]⟩, -- Ezk.36.4
   ⟨"Therefore thus saith the Lord God: In the fire of my zeal I have spoken of the rest of the nations, and of all Edom, who have taken my land to themselves, for an inheritance with joy, and with all the heart, and with the mind: and have cast it out to lay it waste.", [.«edom», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.36.5
-  ⟨"Prophesy therefore concerning the land of Israel, and say to the mountains, and to the hills, to the ridges, and to the valleys: Thus saith the Lord God: Behold I have spoken in my zeal, and in my indignation, because you have borne the shame of the Gentiles.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.36.6
-  ⟨"Therefore thus saith the Lord God: I have lifted up my hand, that the Gentiles who are round about you, shall themselves bear their shame.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.36.7
+  ⟨"Prophesy therefore concerning the land of Israel, and say to the mountains, and to the hills, to the ridges, and to the valleys: Thus saith the Lord God: Behold I have spoken in my zeal, and in my indignation, because you have borne the shame of the Gentiles.", [.«gentile», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.36.6
+  ⟨"Therefore thus saith the Lord God: I have lifted up my hand, that the Gentiles who are round about you, shall themselves bear their shame.", [.«gentile», .«god», .«lord», .«lord-douay»], []⟩, -- Ezk.36.7
   ⟨"But as for you, O mountains of Israel, shoot ye forth your branches, and yield your fruit to my people of Israel: for they are at hand to come.", [.«israel», .«israel-douay»], []⟩, -- Ezk.36.8
   ⟨"For lo I am for you, and I will turn to you, and you shall be ploughed and sown.", [], []⟩, -- Ezk.36.9
   ⟨"And I will multiply men upon you, and all the house of Israel: and the cities shall be inhabited, and the ruinous places shall be repaired.", [.«israel», .«israel-douay»], []⟩, -- Ezk.36.10
@@ -1028,14 +1028,14 @@ def chapter36 : Chapter := #[
   ⟨"And when they entered among the nations whither they went, they profaned my holy name, when it was said of them: This is the people of the Lord, and they are come forth out of his land.", [.«lord», .«lord-douay»], []⟩, -- Ezk.36.20
   ⟨"And I have regarded my own holy name, which the house of Israel hath profaned among the nations to which they went in.", [.«israel», .«israel-douay»], []⟩, -- Ezk.36.21
   ⟨"Therefore thou shalt say to the house of Israel: Thus saith the Lord God: It is not for your sake that I will do this, O house of Israel, but for my holy name’s sake, which you have profaned among the nations whither you went.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.36.22
-  ⟨"And I will sanctify my great name, which was profaned among the Gentiles, which you have profaned in the midst of them: that the Gentiles may know that I am the Lord, saith the Lord of hosts, when I shall be sanctified in you before their eyes.", [.«lord», .«lord-douay»], []⟩, -- Ezk.36.23
-  ⟨"For I will take you from among the Gentiles, and will gather you together out of all the countries, and will bring you into your own land.", [], [.«Water in Ezekiel»]⟩, -- Ezk.36.24
+  ⟨"And I will sanctify my great name, which was profaned among the Gentiles, which you have profaned in the midst of them: that the Gentiles may know that I am the Lord, saith the Lord of hosts, when I shall be sanctified in you before their eyes.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Ezk.36.23
+  ⟨"For I will take you from among the Gentiles, and will gather you together out of all the countries, and will bring you into your own land.", [.«gentile»], [.«Water in Ezekiel»]⟩, -- Ezk.36.24
   ⟨"And I will pour upon you clean water, and you shall be cleansed from all your filthiness, and I will cleanse you from all your idols.", [], [.«Wells & water», .«Water in Ezekiel»]⟩, -- Ezk.36.25
   ⟨"And I will give you a new heart, and put a new spirit within you: and I will take away the stony heart out of your flesh, and will give you a heart of flesh.", [], [.«Water in Ezekiel»]⟩, -- Ezk.36.26
   ⟨"And I will put my spirit in the midst of you: and I will cause you to walk in my commandments, and to keep my judgments, and do them.", [], [.«Water in Ezekiel»]⟩, -- Ezk.36.27
   ⟨"And you shall dwell in the land which I gave to your fathers, and you shall be my people, and I will be your God.", [.«god», .«lord»], []⟩, -- Ezk.36.28
   ⟨"And I will save you from all your uncleannesses: and I will call for corn, and will multiply it, and will lay no famine upon you.", [], []⟩, -- Ezk.36.29
-  ⟨"And I will multiply the fruit of the tree, and the increase of the held, that you bear no more the reproach of famine among the nations.", [], []⟩, -- Ezk.36.30
+  ⟨"And I will multiply the fruit of the tree, and the increase of the field, that you bear no more the reproach of famine among the nations.", [], []⟩, -- Ezk.36.30
   ⟨"And you shall remember your wicked ways, and your doings that were not good: and your iniquities, and your wicked deeds shall displease you.", [], []⟩, -- Ezk.36.31
   ⟨"It is not for your sakes that I will do this, saith the Lord God, be it known to you: be confounded, and ashamed at your own ways, O house of Israel.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.36.32
   ⟨"Thus saith the Lord God: In the day that I shall cleanse you from all your iniquities, and shall cause the cities to be inhabited, and shall repair the ruinous places,", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.36.33
@@ -1043,7 +1043,7 @@ def chapter36 : Chapter := #[
   ⟨"They shall say: This land that was untilled is become as a garden of pleasure: and the cities that were abandoned, and desolate, and destroyed, are peopled and fenced.", [.«eden»], []⟩, -- Ezk.36.35
   ⟨"And the nations, that shall be left round about you, shall know that I the Lord have built up what was destroyed, and planted what was desolate, that I the Lord have spoken and done it.", [.«lord», .«lord-douay»], []⟩, -- Ezk.36.36
   ⟨"Thus saith the Lord God: Moreover in this shall the house of Israel find me, that I will do it for them: I will multiply them as a flock of men,", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.36.37
-  ⟨"As a holy dock, as the flock of Jerusalem in her solemn feasts: so shall the waste cities be full of flocks of men: and they shall know that I am the Lord.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩ -- Ezk.36.38
+  ⟨"As a holy flock, as the flock of Jerusalem in her solemn feasts: so shall the waste cities be full of flocks of men: and they shall know that I am the Lord.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩ -- Ezk.36.38
 ]
 
 def chapter37 : Chapter := #[
@@ -1081,7 +1081,7 @@ def chapter38 : Chapter := #[
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Ezk.38.1
   ⟨"Son of man, set thy face against Gog, the land of Magog, the chief prince of Mosoch and Thubal: and prophesy of him,", [.«gog», .«magog», .«meshech», .«mosoch», .«thubal», .«tubal»], []⟩, -- Ezk.38.2
   ⟨"And say to him: Thus saith the Lord God: Behold, I come against thee, O Gog, the chief prince of Mosoch and Thubal.", [.«god», .«gog», .«lord», .«lord-douay», .«meshech», .«mosoch», .«thubal», .«tubal»], []⟩, -- Ezk.38.3
-  ⟨"And I will turn thee about, and I will put a bit in thy jaws: and I will bring thee forth, and ail thy army, horses and horsemen all clothed with coats of mail, a great multitude, armed with spears and shields and swords.", [], []⟩, -- Ezk.38.4
+  ⟨"And I will turn thee about, and I will put a bit in thy jaws: and I will bring thee forth, and all thy army, horses and horsemen all clothed with coats of mail, a great multitude, armed with spears and shields and swords.", [], []⟩, -- Ezk.38.4
   ⟨"The Persians, Ethiopians, and Libyans with them, all with shields and helmets.", [.«cush», .«ethiopians», .«libya», .«libyans», .«persia», .«persians»], []⟩, -- Ezk.38.5
   ⟨"Gomer, and all his bands, the house of Thogorma, the northern parts and all his strength, and many peoples with thee.", [.«beth-togarmah», .«gomer», .«thogorma»], []⟩, -- Ezk.38.6
   ⟨"Prepare and make thyself ready, and all thy multitude that is assembled about thee, and be thou commander over them.", [], []⟩, -- Ezk.38.7
@@ -1092,14 +1092,14 @@ def chapter38 : Chapter := #[
   ⟨"To take spoils, and lay hold on the prey, to lay thy hand upon them that had been wasted, and afterwards restored, and upon the people that is gathered together out of the nations, which hath begun to possess and to dwell in the midst of the earth.", [], []⟩, -- Ezk.38.12
   ⟨"Saba, and Dedan, and the merchants of Tharsis, and all the lions thereof shall say to thee: Art thou come to take spoils? behold, thou hast gathered thy multitude to take a prey, to take silver, and gold, and to carry away goods and substance, and to take rich spoils.", [.«dedan», .«saba», .«sheba», .«tarshish», .«tharsis»], []⟩, -- Ezk.38.13
   ⟨"Therefore, thou son of man, prophesy and say to Gog: Thus saith the Lord God: Shalt thou not know, in that day, when my people of Israel shall dwell securely?", [.«god», .«gog», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.38.14
-  ⟨"And then shalt come out of thy place from the northern parts, thou and many people with thee, all of them riding upon horses, a great company and a mighty army.", [], []⟩, -- Ezk.38.15
+  ⟨"And thou shalt come out of thy place from the northern parts, thou and many people with thee, all of them riding upon horses, a great company and a mighty army.", [], []⟩, -- Ezk.38.15
   ⟨"And thou shalt come upon my people of Israel like a cloud, to cover the earth. Thou shalt be in the latter days, and I will bring thee upon my land: that the nations may know me, when I shall be sanctified in thee, O Gog, before their eyes.", [.«gog», .«israel», .«israel-douay»], []⟩, -- Ezk.38.16
   ⟨"Thus saith the Lord God: Thou then art he, of whom I have spoken in the days of old, by my servants the prophets of Israel, who prophesied in the days of those times that I would bring thee upon them.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.38.17
   ⟨"And it shall come to pass in that day, in the day of the coming of Gog upon the land of Israel, saith the Lord God, that my indignation shall come up in my wrath.", [.«god», .«gog», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.38.18
   ⟨"And I have spoken in my zeal, and in the fire of my anger, that in that day there shall be a great commotion upon the land of Israel:", [.«israel», .«israel-douay»], []⟩, -- Ezk.38.19
   ⟨"So that the fishes of the sea, and the birds of the air, and the beasts of the field, and every creeping thing that creepeth upon the ground, and all men that are upon the face of the earth, shall be moved at my presence: and the mountains shall be thrown down, and the hedges shall fall, and every wall shall fall to the ground.", [], [.«Seas & shores», .«Fish & fishing», .«Water in Ezekiel»]⟩, -- Ezk.38.20
   ⟨"And I will call in the sword against him in all my mountains, saith the Lord God: every man’s sword shall be pointed against his brother.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.38.21
-  ⟨"And I will judge him with pestilence, and with blood, and with violent rain, and vast hailstones: I will rain fire and brimstone upon him, and upon his army, and upon the many nations that are with him.", [], []⟩, -- Ezk.38.22
+  ⟨"And I will judge him with pestilence, and with blood, and with violent rain, and vast hailstones: I will rain fire and brimstone upon him, and upon his army, and upon the many nations that are with him.", [], [.«Water in Ezekiel»]⟩, -- Ezk.38.22
   ⟨"And I will be magnified, and I will be sanctified: and I will be known in the eyes of many nations: and they shall know that I am the Lord.", [.«lord», .«lord-douay»], []⟩ -- Ezk.38.23
 ]
 
@@ -1110,7 +1110,7 @@ def chapter39 : Chapter := #[
   ⟨"Thou shalt fall upon the mountains of Israel, thou and all thy bands, and thy nations that are with thee: I have given thee to the wild beasts, to the birds, and to every fowl, and to the beasts of the earth to be devoured.", [.«israel», .«israel-douay»], []⟩, -- Ezk.39.4
   ⟨"Thou shalt fall upon the face of the field: for I have spoken it, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.39.5
   ⟨"And I will send a fire on Magog, and on them that dwell confidently in the islands: and they shall know that I am the Lord.", [.«lord», .«lord-douay», .«magog»], [.«Seas & shores», .«Water in Ezekiel»]⟩, -- Ezk.39.6
-  ⟨"And I will make my holy name known in the midst of my people Israel, and my holy name shall be profaned no more: and the Gentiles shall know that I am the Lord, the Holy One of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.39.7
+  ⟨"And I will make my holy name known in the midst of my people Israel, and my holy name shall be profaned no more: and the Gentiles shall know that I am the Lord, the Holy One of Israel.", [.«gentile», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.39.7
   ⟨"Behold it cometh, and it is done, saith the Lord God: this is the day whereof I have spoken.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.39.8
   ⟨"And the inhabitants shall go forth of the cities of Israel, and shall set on fire and burn the weapons, the shields, and the spears, the bows and the arrows, and the handstaves and the pikes: and they shall burn them with fire seven years.", [.«israel», .«israel-douay»], []⟩, -- Ezk.39.9
   ⟨"And they shall not bring wood out of the countries, nor cut down out of the forests: for they shall burn the weapons with fire, and shall make a prey of them to whom they had been a prey, and they shall rob those that robbed them, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.39.10
@@ -1151,14 +1151,14 @@ def chapter40 : Chapter := #[
   ⟨"And he measured the gate from the roof of one little chamber to the roof of another, in breadth five and twenty cubits: door against door.", [], []⟩, -- Ezk.40.13
   ⟨"He made also fronts of sixty cubits: and to the front the court of the gate on every side round about.", [], []⟩, -- Ezk.40.14
   ⟨"And before the face of the gate which reached even to the face of the porch of the inner gate, fifty cubits.", [], []⟩, -- Ezk.40.15
-  ⟨"And slanting windows in the little chambers, and in their fronts, which were within the gate on every side round about: and in like, manner there wore also in the porches windows round about within, and before the fronts the representation of palm trees.", [], []⟩, -- Ezk.40.16
+  ⟨"And slanting windows in the little chambers, and in their fronts, which were within the gate on every side round about: and in like manner there were also in the porches windows round about within, and before the fronts the representation of palm trees.", [], []⟩, -- Ezk.40.16
   ⟨"And he brought me into the outward court, and behold there were chambers, and a pavement of stone in the court round about: thirty chambers encompassed the pavement.", [], []⟩, -- Ezk.40.17
   ⟨"And the pavement in the front of the gates according to the length of the gates was lower.", [], []⟩, -- Ezk.40.18
   ⟨"And he measured the breadth from the face of the lower gate to the front of the inner court without, a hundred cubits to the east, and to the north.", [], []⟩, -- Ezk.40.19
   ⟨"He measured also both the length and the breadth of the gate of the outward court, which looked northward.", [], []⟩, -- Ezk.40.20
   ⟨"And the little chambers thereof three on this side, and three on that side: and the front thereof, and the porch thereof according to the measure of the former gate, fifty cubits long, and five and twenty cubits broad.", [], []⟩, -- Ezk.40.21
   ⟨"And the windows thereof, and the porch, and the gravings according to the measure of the gate that looked to the east, and they went up to it by seven steps, and a porch was before it.", [], []⟩, -- Ezk.40.22
-  ⟨"And the gate of the inner court was over against the gate of the north, and that of the ease: and he measured from gate to gate a hundred cubits.", [], []⟩, -- Ezk.40.23
+  ⟨"And the gate of the inner court was over against the gate of the north, and that of the east: and he measured from gate to gate a hundred cubits.", [], []⟩, -- Ezk.40.23
   ⟨"And he brought me out to the way of the south, and behold the gate that looked to the south: and he measured the front thereof, and the porch thereof according to the former measures.", [], []⟩, -- Ezk.40.24
   ⟨"And the windows thereof, and the porches round about, as the other windows: the length was fifty cubits, and the breadth five and twenty cubits.", [], []⟩, -- Ezk.40.25
   ⟨"And there were seven steps to go up to it: and a porch before the doors thereof: and there were graven palm trees, one on this side, and another on that side in the front thereof.", [], []⟩, -- Ezk.40.26
@@ -1166,16 +1166,16 @@ def chapter40 : Chapter := #[
   ⟨"And he brought me into the inner court at the south gate: and he measured the gate according to the former measures.", [], []⟩, -- Ezk.40.28
   ⟨"The little chamber thereof, and the front thereof, and the porch thereof with the same measures: and the windows thereof, and the porch thereof round about it was fifty cubits in length, and five and twenty cubits in breadth.", [], []⟩, -- Ezk.40.29
   ⟨"And the porch round about was five and twenty cubits long, and five cubits broad.", [], []⟩, -- Ezk.40.30
-  ⟨"And the porch thereof to the outward court, and the palm trees thereof in the front: and there were eight steps to go up to It.", [], []⟩, -- Ezk.40.31
+  ⟨"And the porch thereof to the outward court, and the palm trees thereof in the front: and there were eight steps to go up to it.", [], []⟩, -- Ezk.40.31
   ⟨"And he brought me into the inner court by the way of the east: and he measured the gate according to the former measures.", [], []⟩, -- Ezk.40.32
   ⟨"The little chamber thereof, and the front thereof, and the porch thereof as before: and the windows thereof, and the porches thereof round about it was fifty cubits long, and five and twenty cubits broad.", [], []⟩, -- Ezk.40.33
   ⟨"And the porch thereof, that is, of the outward court: and the graven palm trees in the front thereof on this side and on that side: and the going up thereof was by eight steps.", [], []⟩, -- Ezk.40.34
   ⟨"And he brought me into the gate that looked to the north: and he measured according to the former measures.", [], []⟩, -- Ezk.40.35
   ⟨"The little chamber thereof, and the front thereof, and the porch thereof, and the windows thereof round about it was fifty cubits long, and five and twenty cubits broad.", [], []⟩, -- Ezk.40.36
   ⟨"And the porch thereof looked to the outward court: and the graving of palm trees in the front thereof was on this side and on that side: and the going up to it was by eight steps.", [], []⟩, -- Ezk.40.37
-  ⟨"And at every chamber was a door in the forefronts of the gates: there they washed the holocaust.", [], []⟩, -- Ezk.40.38
+  ⟨"And at every chamber was a door in the forefronts of the gates: there they washed the holocaust.", [], [.«Water in Ezekiel»]⟩, -- Ezk.40.38
   ⟨"And in the porch of the gate were two tables on this side, and two tables on that side: that the holocaust, and the sin offering, and the trespass offering might be slain thereon.", [], []⟩, -- Ezk.40.39
-  ⟨"And on the outward side, which goeth up to the entry of the gate that looketh toward the north, were two tables. and at the other side before the porch of the gate were two tables.", [], []⟩, -- Ezk.40.40
+  ⟨"And on the outward side, which goeth up to the entry of the gate that looketh toward the north, were two tables: and at the other side before the porch of the gate were two tables.", [], []⟩, -- Ezk.40.40
   ⟨"Four tables were on this side, and four tables on that side: at the sides of the gate were eight tables, upon which they slew the victims.", [], []⟩, -- Ezk.40.41
   ⟨"And the four tables for the holocausts were made of square stones: one cubit and a half long, and one cubit and a half broad, and one cubit high: to lay the vessels upon, in which the holocaust and the victim is slain.", [], []⟩, -- Ezk.40.42
   ⟨"And the borders of them were of one handbreadth, turned inwards round about: and upon the tables was the flesh of the offering.", [], []⟩, -- Ezk.40.43
@@ -1184,7 +1184,7 @@ def chapter40 : Chapter := #[
   ⟨"But the chamber that looketh towards the north shall be for the priests that watch over the ministry of the altar. These are the sons of Sadoc, who among the sons of Levi, come near to the Lord, to minister to him.", [.«levi», .«levi-douay», .«lord», .«lord-douay», .«zadok»], []⟩, -- Ezk.40.46
   ⟨"And he measured the court a hundred cubits long, and a hundred cubits broad foursquare: and the altar that was before the face of the temple.", [], []⟩, -- Ezk.40.47
   ⟨"And he brought me into the porch of the temple: and he measured the porch five cubits on this side, and five cubits on that side: and the breadth of the gate three cubits on this side, and three cubits on that side.", [], []⟩, -- Ezk.40.48
-  ⟨"And the length of the porch was twenty cubits, and the breadth eleven cubits, and there were eight, steps to go up to it. And there were pillars in the fronts: one on this side, and another on that side.", [], []⟩ -- Ezk.40.49
+  ⟨"And the length of the porch was twenty cubits, and the breadth eleven cubits, and there were eight steps to go up to it. And there were pillars in the fronts: one on this side, and another on that side.", [], []⟩ -- Ezk.40.49
 ]
 
 def chapter41 : Chapter := #[
@@ -1227,9 +1227,9 @@ def chapter42 : Chapter := #[
   ⟨"For the length of the chambers of the outward court was fifty cubits: and the length before the face of the temple, a hundred cubits.", [], []⟩, -- Ezk.42.8
   ⟨"And there was under these chambers, an entrance from the east, for them that went into them out of the outward court.", [], []⟩, -- Ezk.42.9
   ⟨"In the breadth of the outward wall of the court that was toward the east, over against the separate building, and there were chambers before the building.", [], []⟩, -- Ezk.42.10
-  ⟨"And the way before them was like the chambers which were toward the north: they wore as long as they, and as broad as they: and all the going is to them, and their fashions, and their doors were alike.", [], []⟩, -- Ezk.42.11
+  ⟨"And the way before them was like the chambers which were toward the north: they were as long as they, and as broad as they: and all the going in to them, and their fashions, and their doors were alike.", [], []⟩, -- Ezk.42.11
   ⟨"According to the doors of the chambers that were towards the south: there was a door in the head of the way, which way was before the porch, separated towards the east as one entereth in.", [], []⟩, -- Ezk.42.12
-  ⟨"And he said to me: The chambers of the north, and the chambers of the south, which are before the separate building: they are holy chambers, in which the priests shall eat, that approach to the Lord into the holy of holies: there they shall lay the most holy things, and the offering for sin, and for trespass: for it is a holy place.", [.«lord», .«lord-douay»], []⟩, -- Ezk.42.13
+  ⟨"And he said to me: The chambers of the north, and the chambers of the south, which are before the separate building: they are holy chambers, in which the priests shall eat, that approach to the Lord into the holy of holies: there they shall lay the most holy things, and the offering for sin, and for trespass: for it is a holy place.", [.«lord», .«lord-douay», .«most-holy-place»], []⟩, -- Ezk.42.13
   ⟨"And when the priests shall have entered in, they shall not go out of the holy places into the outward court: but there they shall lay their vestments, wherein they minister, for they are holy: and they shall put on other garments, and so they shall go forth to the people.", [.«holy-place»], []⟩, -- Ezk.42.14
   ⟨"Now when he had made an end of measuring the inner house, he brought me out by the way of the gate that looked toward the east: and he measured it on every side round about.", [], []⟩, -- Ezk.42.15
   ⟨"And he measured toward the east with the measuring reed, five hundred reeds with the measuring reed round about.", [], []⟩, -- Ezk.42.16
@@ -1254,8 +1254,8 @@ def chapter43 : Chapter := #[
   ⟨"This is the law of the house upon the top of the mountain: All its border round about is most holy: this then is the law of the house.", [], []⟩, -- Ezk.43.12
   ⟨"And these are the measures of the altar by the truest cubit, which is a cubit and a handbreadth: the bottom thereof was a cubit, and the breadth a cubit: and the border thereof unto its edge, and round about, one handbreadth: and this was the trench of the altar.", [], []⟩, -- Ezk.43.13
   ⟨"And from the bottom of the ground to the lowest brim two cubits, and the breadth of one cubit: and from the lesser brim to the greater brim four cubits, and the breadth of one cubit.", [], []⟩, -- Ezk.43.14
-  ⟨"And the Ariel itself was four cubits: and from the Ariel upward were four horns.", [], []⟩, -- Ezk.43.15
-  ⟨"And the Ariel was twelve cubits long, and twelve cubits broad, foursquare, with equal sides.", [], []⟩, -- Ezk.43.16
+  ⟨"And the Ariel itself was four cubits: and from the Ariel upward were four horns.", [.«ariel-altar»], []⟩, -- Ezk.43.15
+  ⟨"And the Ariel was twelve cubits long, and twelve cubits broad, foursquare, with equal sides.", [.«ariel-altar»], []⟩, -- Ezk.43.16
   ⟨"And the brim was fourteen cubits long, and fourteen cubits broad in the four corners thereof: and the crown round about it was half a cubit, and the bottom of it one cubit round about: and its steps turned toward the east.", [], []⟩, -- Ezk.43.17
   ⟨"And he said to me: Son of man, thus saith the Lord God: These are the ceremonies of the altar, in what day soever it shall be made: that holocausts may be offered upon it, and blood poured out.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.43.18
   ⟨"And thou shalt give to the priests, and the Levites, that are of the race of Sadoc, who approach to me, saith the Lord God, to offer to me a calf of the herd for sin.", [.«god», .«levi», .«levites», .«lord», .«lord-douay», .«zadok»], []⟩, -- Ezk.43.19
@@ -1264,9 +1264,9 @@ def chapter43 : Chapter := #[
   ⟨"And in the second day thou shalt offer a he goat without blemish for sin: and they shall expiate the altar, as they expiated it with the calf.", [], []⟩, -- Ezk.43.22
   ⟨"And when thou shalt have made an end of the expiation thereof, thou shalt offer a calf of the herd without blemish, and a ram of the flock without blemish.", [], []⟩, -- Ezk.43.23
   ⟨"And thou shalt offer them in the sight of the Lord: and the priests shall put salt upon them, and shall offer them a holocaust to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.43.24
-  ⟨"Seven days shalt thou offer a he goat for sill daily: they shall offer also a calf of the herd, and a ram of the flock without blemish.", [], []⟩, -- Ezk.43.25
+  ⟨"Seven days shalt thou offer a he goat for sin daily: they shall offer also a calf of the herd, and a ram of the flock without blemish.", [], []⟩, -- Ezk.43.25
   ⟨"Seven days shall they expiate the altar, and shall cleanse it: and they shall consecrate it.", [], []⟩, -- Ezk.43.26
-  ⟨"And the days being, expired, on the eighth day and thenceforward, the priests shall offer your holocausts upon the altar, and the peace offerings: and I will be pacified towards you, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩ -- Ezk.43.27
+  ⟨"And the days being expired, on the eighth day and thenceforward, the priests shall offer your holocausts upon the altar, and the peace offerings: and I will be pacified towards you, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩ -- Ezk.43.27
 ]
 
 def chapter44 : Chapter := #[
@@ -1282,14 +1282,14 @@ def chapter44 : Chapter := #[
   ⟨"Moreover the Levites that went away far from me, when the children of Israel went astray, and have wandered from me after their idols, and have borne their iniquity:", [.«israel», .«israel-douay», .«levi», .«levites»], []⟩, -- Ezk.44.10
   ⟨"They shall be officers in my sanctuary, and doorkeepers of the gates of the house, and ministers to the house: they shall slay the holocausts, and the victims of the people: and they shall stand in their sight, to minister to them.", [], []⟩, -- Ezk.44.11
   ⟨"Because they ministered to them before their idols, and were a stumblingblock of iniquity to the house of Israel: therefore have I lifted up my hand against them, saith the Lord God, and they shall bear their iniquity:", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.44.12
-  ⟨"And they shall not come near to me to do the office of priest to me, neither shall they come near to any of my holy things that are by the holy of holies: but they shall bear their shame, and their wickednesses which they have committed.", [], []⟩, -- Ezk.44.13
+  ⟨"And they shall not come near to me to do the office of priest to me, neither shall they come near to any of my holy things that are by the holy of holies: but they shall bear their shame, and their wickednesses which they have committed.", [.«most-holy-place»], []⟩, -- Ezk.44.13
   ⟨"And I will make them doorkeepers of the house, for all the service thereof, and for all that shall be done therein.", [], []⟩, -- Ezk.44.14
-  ⟨"But the priests, and Levites, the sons of Sadoc, who kept the ceremonies or my sanctuary, when the children of Israel went astray from me, they shall come near to me, to minister to me: and they shall stand before me, to offer me the fat, and the blood, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«levi», .«levites», .«lord», .«lord-douay», .«zadok»], []⟩, -- Ezk.44.15
+  ⟨"But the priests, and Levites, the sons of Sadoc, who kept the ceremonies of my sanctuary, when the children of Israel went astray from me, they shall come near to me, to minister to me: and they shall stand before me, to offer me the fat, and the blood, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«levi», .«levites», .«lord», .«lord-douay», .«zadok»], []⟩, -- Ezk.44.15
   ⟨"They shall enter into my sanctuary, and they shall come near to my table, to minister unto me, and to keep my ceremonies.", [], []⟩, -- Ezk.44.16
   ⟨"And when they shall enter in at the gates of the inner court, they shall be clothed with linen garments: neither shall any woollen come upon them, when they minister in the gates of the inner court and within.", [], []⟩, -- Ezk.44.17
   ⟨"They shall have linen mitres on their heads, and linen breeches on their loins, and they shall not be girded with any thing that causeth sweat.", [], []⟩, -- Ezk.44.18
   ⟨"And when they shall go forth to the outward court to the people, they shall put off their garments wherein they ministered, and lay them up in the store chamber of the sanctuary, and they shall clothe themselves with other garments: and they shall not sanctify the people with their vestments.", [], []⟩, -- Ezk.44.19
-  ⟨"Neither shall they shave their heads, nor wear long heir: but they shall only poll their heads.", [], []⟩, -- Ezk.44.20
+  ⟨"Neither shall they shave their heads, nor wear long hair: but they shall only poll their heads.", [], []⟩, -- Ezk.44.20
   ⟨"And no priest shall drink wine when he is to go into the inner court.", [], []⟩, -- Ezk.44.21
   ⟨"Neither shall they take to wife a widow, nor one that is divorced, but they shall take virgins of the seed of the house of Israel: but they may take a widow also, that is, the widow of a priest.", [.«israel», .«israel-douay»], []⟩, -- Ezk.44.22
   ⟨"And they shall teach my people the difference between holy and profane, and shew them how to discern between clean and unclean.", [], []⟩, -- Ezk.44.23
@@ -1307,15 +1307,15 @@ def chapter45 : Chapter := #[
   ⟨"And when you shall begin to divide the land by lot, separate ye firstfruits to the Lord, a portion of the land to be holy, in length twenty-five thousand and in breadth ten thousand: it shall be holy in all the borders thereof round about.", [.«lord», .«lord-douay»], []⟩, -- Ezk.45.1
   ⟨"And there shall be for the sanctuary on every side five hundred by five hundred, foursquare round about: and fifty cubits for the suburbs thereof round about.", [], []⟩, -- Ezk.45.2
   ⟨"And with this measure thou shalt measure the length of five and twenty thousand, and the breadth of ten thousand, and in it shall be the temple and the holy of holies.", [.«most-holy-place»], []⟩, -- Ezk.45.3
-  ⟨"The holy portion of the land shall be for the priests the ministers of the sanctuary, who come near to the ministry of the Lord: and it shall be a place for their houses, and for the holy place of the sanctuary.", [.«lord», .«lord-douay»], []⟩, -- Ezk.45.4
+  ⟨"The holy portion of the land shall be for the priests the ministers of the sanctuary, who come near to the ministry of the Lord: and it shall be a place for their houses, and for the holy place of the sanctuary.", [.«holy-place», .«lord», .«lord-douay»], []⟩, -- Ezk.45.4
   ⟨"And five and twenty thousand of length, and ten thousand of breadth shall be for the Levites, that minister in the house: they shall possess twenty store chambers.", [.«levi», .«levites»], []⟩, -- Ezk.45.5
   ⟨"And you shall appoint the possession of the city five thousand broad, and five and twenty thousand long, according to the separation of the sanctuary, for the whole house of Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.45.6
-  ⟨"For the prince also on the one side and on the other side, according to the separation of the sanctuary, and according to the possession of the city, over against the separation of the sanctuary, and over against the possession of the city: from the side of the sea even to the sea, and from the side of the east; even to the east. And the length according to every part from the west border to the east border.", [], [.«Seas & shores», .«Water in Ezekiel»]⟩, -- Ezk.45.7
-  ⟨"He shall have a portion of the lead in Israel: and the princes shall no more rob my people: but they shall give the land to the house of Israel according to their tribes:", [.«israel», .«israel-douay»], []⟩, -- Ezk.45.8
+  ⟨"For the prince also on the one side and on the other side, according to the separation of the sanctuary, and according to the possession of the city, over against the separation of the sanctuary, and over against the possession of the city: from the side of the sea even to the sea, and from the side of the east even to the east. And the length according to every part from the west border to the east border.", [], [.«Seas & shores», .«Water in Ezekiel»]⟩, -- Ezk.45.7
+  ⟨"He shall have a portion of the land in Israel: and the princes shall no more rob my people: but they shall give the land to the house of Israel according to their tribes:", [.«israel», .«israel-douay»], []⟩, -- Ezk.45.8
   ⟨"Thus saith the Lord God: Let it suffice you, O princes of Israel: cease from iniquity and robberies, and execute judgment and justice, separate your confines from my people, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.45.9
   ⟨"You shall have just balances, and a just ephi, and a just bate.", [], []⟩, -- Ezk.45.10
   ⟨"The ephi and the bate shall be equal, and of one measure: that the bate may contain the tenth part of a core, and the ephi the tenth part of a core: their weight shall be equal according to the measure of a core.", [], []⟩, -- Ezk.45.11
-  ⟨"And the sicle hath twenty obols. Now twenty sides, and five and twenty sides, and fifteen sides make a mna.", [], []⟩, -- Ezk.45.12
+  ⟨"And the sicle hath twenty obols. Now twenty sicles, and five and twenty sicles, and fifteen sicles make a mna.", [], []⟩, -- Ezk.45.12
   ⟨"And these are the firstfruits, which you shall take: the sixth part of an ephi of a core of wheat, and the sixth part of an ephi of a core of barley.", [], []⟩, -- Ezk.45.13
   ⟨"The measure of oil also, a bate of oil is the tenth part of a core: and ten bates make a core: for ten bates fill a core.", [], []⟩, -- Ezk.45.14
   ⟨"And one ram out of a flock of two hundred, of those that Israel feedeth for sacrifice, and for holocausts, and for peace offerings, to make atonement for them, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.45.15
@@ -1328,7 +1328,7 @@ def chapter45 : Chapter := #[
   ⟨"And the prince on that day shall offer for himself, and for all the people of the land, a calf for sin.", [], []⟩, -- Ezk.45.22
   ⟨"And in the solemnity of the seven days he shall offer for a holocaust to the Lord, seven calves, and seven rams without blemish daily for seven days: and for sin a he goat daily.", [.«lord», .«lord-douay»], []⟩, -- Ezk.45.23
   ⟨"And he shall offer the sacrifice of an ephi for every calf, and an ephi for every ram: and a hin of oil for every ephi.", [], []⟩, -- Ezk.45.24
-  ⟨"In the seventh month, in the fifteenth day of the month, in the solemn feast, he shall do the like for the seven days: as well in regard to the sin offering, as to the holocaust, and. the sacrifice, and the oil.", [], []⟩ -- Ezk.45.25
+  ⟨"In the seventh month, in the fifteenth day of the month, in the solemn feast, he shall do the like for the seven days: as well in regard to the sin offering, as to the holocaust, and the sacrifice, and the oil.", [], []⟩ -- Ezk.45.25
 ]
 
 def chapter46 : Chapter := #[
@@ -1340,12 +1340,12 @@ def chapter46 : Chapter := #[
   ⟨"And on the day of the new moon a calf of the herd without blemish: and the six lambs, and the rams shall be without blemish.", [], []⟩, -- Ezk.46.6
   ⟨"And he shall offer in sacrifice an ephi for a calf, an ephi also for a ram: but for the lambs, as his hand shall find: and a hin of oil for every ephi.", [], []⟩, -- Ezk.46.7
   ⟨"And when the prince is to go in, let him go in by the way of the porch of the gate, and let him go out the same way.", [], []⟩, -- Ezk.46.8
-  ⟨"But when the people of the land shall go in before the Lord in the solemn feasts, he that goeth in by the north gate to adore, shall go out by the way of the south gate: and he that; goeth in by the way of the south gate, shall go out by the way of the north gate: he shall not return by the way of the gate whereby he came in, but shall go out at that over against it.", [.«lord», .«lord-douay»], []⟩, -- Ezk.46.9
+  ⟨"But when the people of the land shall go in before the Lord in the solemn feasts, he that goeth in by the north gate to adore, shall go out by the way of the south gate: and he that goeth in by the way of the south gate, shall go out by the way of the north gate: he shall not return by the way of the gate whereby he came in, but shall go out at that over against it.", [.«lord», .«lord-douay»], []⟩, -- Ezk.46.9
   ⟨"And the prince in the midst of them, shall go in when they go in, and go out when they go out.", [], []⟩, -- Ezk.46.10
   ⟨"And in the fairs, and in the solemnities there shall be the sacrifice of an ephi to a calf, and an ephi to a ram: and to the lambs, the sacrifice shall be as his hand shall find: and a hin of oil to every ephi.", [], []⟩, -- Ezk.46.11
   ⟨"But when the prince shall offer a voluntary holocaust, or voluntary peace offerings to the Lord: the gate that looketh towards the east shall be opened to him, and he shall offer his holocaust, and his peace offerings, as it is wont to be done on the sabbath day: and he shall go out, and the gate shall be shut after he is gone forth.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Ezk.46.12
   ⟨"And he shall offer every day for a holocaust to the Lord, a lamb of the same year without blemish: he shall offer it always in the morning.", [.«lord», .«lord-douay»], []⟩, -- Ezk.46.13
-  ⟨"And he shall offer the sacrifice for it morning by morning, the sixth part of ephi: and the third part of a bin of oil be mingled with the fine hour: a to the Lord by ordinance continual and everlasting.", [.«lord», .«lord-douay»], []⟩, -- Ezk.46.14
+  ⟨"And he shall offer the sacrifice for it morning by morning, the sixth part of an ephi: and the third part of a hin of oil be mingled with the fine flour: a sacrifice to the Lord by ordinance continual and everlasting.", [.«lord», .«lord-douay»], []⟩, -- Ezk.46.14
   ⟨"He shall offer the lamb, and the sacrifice, and the oil morning by morning: an everlasting holocaust.", [], []⟩, -- Ezk.46.15
   ⟨"Thus saith the Lord God: If the prince give a gift to any of his sons: the inheritance of it shall go to his children, they shall possess it by inheritance.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.46.16
   ⟨"But if he give a legacy out of his inheritance to one of his servants, it shall be his until the year of release, and it shall return to the prince: but his inheritance shall go to his sons.", [], []⟩, -- Ezk.46.17
@@ -1359,11 +1359,11 @@ def chapter46 : Chapter := #[
 ]
 
 def chapter47 : Chapter := #[
-  ⟨"And he brought me again to the gate of the house, and behold waters issued out from under the threshold of the house toward the east: for the forefront, of the house looked toward the east: but the waters came down to the right side of the temple to the south part of the altar.", [], [.«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Story passages»]⟩, -- Ezk.47.1
+  ⟨"And he brought me again to the gate of the house, and behold waters issued out from under the threshold of the house toward the east: for the forefront of the house looked toward the east: but the waters came down to the right side of the temple to the south part of the altar.", [], [.«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Story passages»]⟩, -- Ezk.47.1
   ⟨"And he led me out by the way of the north gate, and he caused me to turn to the way without the outward gate to the way that looked toward the east: and behold there ran out waters on the right side.", [], [.«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Story passages»]⟩, -- Ezk.47.2
   ⟨"And when the man that had the line in his hand went out towards the east, he measured a thousand cubits: and he brought me through the water up to the ankles.", [], [.«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Story passages»]⟩, -- Ezk.47.3
   ⟨"And again he measured a thousand, and he brought me through the water up to the knees.", [], [.«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Story passages»]⟩, -- Ezk.47.4
-  ⟨"And he measured a thousand. and he brought me through the water up to the loins. And he measured a thousand, and it was a torrent, which I could not pass over: for the waters were risen so as to make a deep torrent, which could not be passed over.", [], [.«Rivers & crossings», .«Wells & water», .«Water in Ezekiel», .«Story passages»]⟩, -- Ezk.47.5
+  ⟨"And he measured a thousand, and he brought me through the water up to the loins. And he measured a thousand, and it was a torrent, which I could not pass over: for the waters were risen so as to make a deep torrent, which could not be passed over.", [], [.«Rivers & crossings», .«Wells & water», .«Water in Ezekiel», .«Story passages»]⟩, -- Ezk.47.5
   ⟨"And he said to me: Surely thou hast seen, O son of man. And he brought me out, and he caused me to turn to the bank of the torrent.", [], [.«Rivers & crossings», .«Water in Ezekiel», .«Wells & water», .«Story passages»]⟩, -- Ezk.47.6
   ⟨"And when I had turned myself, behold on the bank of the torrent were very many trees on both sides.", [], [.«Rivers & crossings», .«Water in Ezekiel», .«Wells & water», .«Story passages»]⟩, -- Ezk.47.7
   ⟨"And he said to me: These waters that issue forth toward the hillocks of sand to the east, and go down to the plains of the desert, shall go into the sea, and shall go out, and the waters shall be healed.", [.«arabah»], [.«Seas & shores», .«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Story passages»]⟩, -- Ezk.47.8
@@ -1377,7 +1377,7 @@ def chapter47 : Chapter := #[
   ⟨"Emath, Berotha, Sabarim, which is between the border of Damascus and the border of Emath, the house of Tichon, which is by the border of Auran.", [.«auran», .«berotha», .«berothah», .«damascus», .«damascus-douay», .«emath», .«hamath», .«hauran», .«hazer-hatticon», .«sabarim», .«sibraim», .«tichon»], [.«Water in Ezekiel»]⟩, -- Ezk.47.16
   ⟨"And the border from the sea even to the court of Enan, shall be the border of Damascus, and from the north to the north: the border of Emath, this is the north side.", [.«damascus», .«damascus-douay», .«emath», .«enan-douay», .«hamath», .«hazar-enan»], [.«Seas & shores», .«Water in Ezekiel»]⟩, -- Ezk.47.17
   ⟨"And the east side is from the midst of Auran, and from the midst of Damascus, and from the midst of Galaad, and from the midst of the land of Israel, Jordan making the bound to the east sea, and thus you shall measure the east side.", [.«auran», .«damascus», .«damascus-douay», .«galaad», .«gilead», .«hauran», .«israel», .«israel-douay», .«jordan», .«jordan-douay», .«tamar-h8559j»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Water in Ezekiel»]⟩, -- Ezk.47.18
-  ⟨"And the south side southward is from Thamar even to the waters of contradiction of Cades: and the torrent even to the great sea: and this is the south side southward.", [.«brook-of-egypt», .«cades», .«great-sea», .«meribah», .«tamar-h8559j»], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Water in Ezekiel», .«Brook of Egypt»]⟩, -- Ezk.47.19
+  ⟨"And the south side southward is from Thamar even to the waters of contradiction of Cades: and the torrent even to the great sea: and this is the south side southward.", [.«brook-of-egypt», .«cades», .«great-sea», .«kadesh», .«meribah», .«tamar-h8559j»], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Water in Ezekiel», .«Brook of Egypt»]⟩, -- Ezk.47.19
   ⟨"And the side toward the sea, is the great sea from the borders straight on, till thou come to Emath: this is the side of the sea.", [.«emath», .«great-sea», .«hamath»], [.«Seas & shores», .«Water in Ezekiel»]⟩, -- Ezk.47.20
   ⟨"And you shall divide this land unto you by the tribes of Israel:", [.«israel», .«israel-douay»], [.«Water in Ezekiel»]⟩, -- Ezk.47.21
   ⟨"And you shall divide it by lot for an inheritance to you, and to the strangers that shall come over to you, that shall beget children among you: and they shall be unto you as men of the same country born among the children of Israel: they shall divide the possession with you in the midst of the tribes of Israel.", [.«israel», .«israel-douay»], [.«Water in Ezekiel»]⟩, -- Ezk.47.22
@@ -1412,7 +1412,7 @@ def chapter48 : Chapter := #[
   ⟨"And by the border of Simeon, from the east side to the west side, one portion for Issachar.", [.«issachar», .«simeon», .«simeon-douay», .«tribe-issachar», .«tribe-simeon»], [.«Water in Ezekiel»]⟩, -- Ezk.48.25
   ⟨"And by the border of Issachar, from the east side to the west side, one portion for Zabulon.", [.«issachar», .«tribe-issachar», .«tribe-zebulun», .«zebulun»], [.«Water in Ezekiel»]⟩, -- Ezk.48.26
   ⟨"And by the border of Zabulon, from the east side to the side of the sea, one portion for Gad.", [.«gad», .«tribe-gad», .«tribe-zebulun», .«zebulun»], [.«Seas & shores», .«Water in Ezekiel»]⟩, -- Ezk.48.27
-  ⟨"And by the border of Gad, the south side southward: and the border shall be from Thamar, even to the waters of contradiction of Cades, the inheritance over against the great sea.", [.«brook-of-egypt», .«cades», .«gad», .«great-sea», .«meribah», .«tamar-h8559j», .«tribe-gad»], [.«Seas & shores», .«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Brook of Egypt»]⟩, -- Ezk.48.28
+  ⟨"And by the border of Gad, the south side southward: and the border shall be from Thamar, even to the waters of contradiction of Cades, the inheritance over against the great sea.", [.«brook-of-egypt», .«cades», .«gad», .«great-sea», .«kadesh», .«meribah», .«tamar-h8559j», .«tribe-gad»], [.«Seas & shores», .«Wells & water», .«Water in Ezekiel», .«Rivers & crossings», .«Brook of Egypt»]⟩, -- Ezk.48.28
   ⟨"This is the land which you shall divide by lot to the tribes of Israel: and these are the portions of them, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Water in Ezekiel»]⟩, -- Ezk.48.29
   ⟨"And these are the goings out of the city: on the north side thou shalt measure four thousand and five hundred.", [], [.«Water in Ezekiel»]⟩, -- Ezk.48.30
   ⟨"And the gates of the city according to the names of the tribes of Israel, three gates on the north side, the gate of Ruben one, the gate of Juda one, the gate of Levi one.", [.«israel», .«israel-douay», .«juda», .«judah», .«levi», .«levi-douay», .«reuben», .«ruben», .«tribe-judah», .«tribe-levi», .«tribe-reuben»], [.«Water in Ezekiel»]⟩, -- Ezk.48.31

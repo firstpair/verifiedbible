@@ -430,3 +430,15 @@ import Bible.JeremiahCisternRescue
 import Bible.JeremiahEgypt
 import Bible.JeremiahNations
 import Bible.JeremiahBabylon
+import Bible.EzekielChobar
+import Bible.EzekielGlory
+import Bible.EzekielVine
+import Bible.EzekielEagles
+import Bible.EzekielSisters
+import Bible.EzekielTyre
+import Bible.EzekielNile
+import Bible.EzekielShepherd
+import Bible.EzekielGog
+import Bible.EzekielTemple
+import Bible.EzekielPortions
+import Bible.EzekielBanks
