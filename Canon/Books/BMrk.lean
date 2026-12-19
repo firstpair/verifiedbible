@@ -369,17 +369,17 @@ def chapter9 : Chapter := #[
   ⟨"And coming to his disciples, he saw a great multitude about them, and the scribes disputing with them.", [], []⟩, -- Mrk.9.13
   ⟨"And presently all the people seeing Jesus, were astonished and struck with fear; and running to him, they saluted him.", [.«jesus-douay»], []⟩, -- Mrk.9.14
   ⟨"And he asked them: What do you question about among you?", [], []⟩, -- Mrk.9.15
-  ⟨"And one of the multitude, answering, said: Master, I have brought my son to thee, having a dumb spirit.", [], []⟩, -- Mrk.9.16
-  ⟨"Who, wheresoever he taketh him, dasheth him, and he foameth, and gnasheth with the teeth, and pineth away; and I spoke to thy disciples to cast him out, and they could not.", [], []⟩, -- Mrk.9.17
-  ⟨"Who answering them, said: O incredulous generation, how long shall I be with you? how long shall I suffer you? bring him unto me.", [], []⟩, -- Mrk.9.18
-  ⟨"And they brought him. And when he had seen him, immediately the spirit troubled him; and being thrown down upon the ground, he rolled about foaming.", [], []⟩, -- Mrk.9.19
-  ⟨"And he asked his father: How long time is it since this hath happened unto him? But he said: From his infancy:", [], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.9.20
-  ⟨"And oftentimes hath he cast him into the fire and into waters to destroy him. But if thou canst do any thing, help us, having compassion on us.", [], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mrk.9.21
-  ⟨"And Jesus saith to him: If thou canst believe, all things are possible to him that believeth.", [.«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.9.22
-  ⟨"And immediately the father of the boy crying out, with tears said: I do believe, Lord: help my unbelief.", [.«lord», .«lord-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.9.23
-  ⟨"And when Jesus saw the multitude running together, he threatened the unclean spirit, saying to him: Deaf and dumb spirit, I command thee, go out of him; and enter not any more into him.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.9.24
-  ⟨"And crying out, and greatly tearing him, he went out of him, and he became as dead, so that many said: He is dead.", [], []⟩, -- Mrk.9.25
-  ⟨"But Jesus taking him by the hand, lifted him up; and he arose.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.9.26
+  ⟨"And one of the multitude, answering, said: Master, I have brought my son to thee, having a dumb spirit.", [.«boy-after-descent», .«father-after-descent»], []⟩, -- Mrk.9.16
+  ⟨"Who, wheresoever he taketh him, dasheth him, and he foameth, and gnasheth with the teeth, and pineth away; and I spoke to thy disciples to cast him out, and they could not.", [.«boy-after-descent», .«father-after-descent»], []⟩, -- Mrk.9.17
+  ⟨"Who answering them, said: O incredulous generation, how long shall I be with you? how long shall I suffer you? bring him unto me.", [.«boy-after-descent»], []⟩, -- Mrk.9.18
+  ⟨"And they brought him. And when he had seen him, immediately the spirit troubled him; and being thrown down upon the ground, he rolled about foaming.", [.«boy-after-descent»], []⟩, -- Mrk.9.19
+  ⟨"And he asked his father: How long time is it since this hath happened unto him? But he said: From his infancy:", [.«boy-after-descent», .«father-after-descent»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.9.20
+  ⟨"And oftentimes hath he cast him into the fire and into waters to destroy him. But if thou canst do any thing, help us, having compassion on us.", [.«boy-after-descent», .«father-after-descent»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mrk.9.21
+  ⟨"And Jesus saith to him: If thou canst believe, all things are possible to him that believeth.", [.«father-after-descent», .«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.9.22
+  ⟨"And immediately the father of the boy crying out, with tears said: I do believe, Lord: help my unbelief.", [.«boy-after-descent», .«father-after-descent», .«lord», .«lord-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.9.23
+  ⟨"And when Jesus saw the multitude running together, he threatened the unclean spirit, saying to him: Deaf and dumb spirit, I command thee, go out of him; and enter not any more into him.", [.«boy-after-descent», .«jesus», .«jesus-douay»], []⟩, -- Mrk.9.24
+  ⟨"And crying out, and greatly tearing him, he went out of him, and he became as dead, so that many said: He is dead.", [.«boy-after-descent»], []⟩, -- Mrk.9.25
+  ⟨"But Jesus taking him by the hand, lifted him up; and he arose.", [.«boy-after-descent», .«jesus», .«jesus-douay»], []⟩, -- Mrk.9.26
   ⟨"And when he was come into the house, his disciples secretly asked him: Why could not we cast him out?", [], []⟩, -- Mrk.9.27
   ⟨"And he said to them: This kind can go out by nothing, but by prayer and fasting.", [], []⟩, -- Mrk.9.28
   ⟨"And departing from thence, they passed through Galilee, and he would not that any man should know it.", [.«galilee», .«galilee-douay»], []⟩, -- Mrk.9.29
@@ -586,13 +586,13 @@ def chapter13 : Chapter := #[
 def chapter14 : Chapter := #[
   ⟨"Now the feast of the pasch, and of the Azymes was after two days; and the chief priests and the scribes sought how they might by some wile lay hold on him, and kill him.", [.«azymes», .«passover»], []⟩, -- Mrk.14.1
   ⟨"But they said: Not on the festival day, lest there should be a tumult among the people.", [], []⟩, -- Mrk.14.2
-  ⟨"And when he was in Bethania, in the house of Simon the leper, and was at meat, there came a woman having an alabaster box of ointment of precious spikenard: and breaking the alabaster box, she poured it out upon his head.", [.«bethania», .«bethany», .«simon», .«simon-douay»], []⟩, -- Mrk.14.3
+  ⟨"And when he was in Bethania, in the house of Simon the leper, and was at meat, there came a woman having an alabaster box of ointment of precious spikenard: and breaking the alabaster box, she poured it out upon his head.", [.«bethania», .«bethany», .«simon», .«simon-douay», .«woman-bethany»], []⟩, -- Mrk.14.3
   ⟨"Now there were some that had indignation within themselves, and said: Why was this waste of the ointment made?", [], []⟩, -- Mrk.14.4
-  ⟨"For this ointment might have been sold for more than three hundred pence, and given to the poor. And they murmured against her.", [], []⟩, -- Mrk.14.5
-  ⟨"But Jesus said: Let her alone, why do you molest her? She hath wrought a good work upon me.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.14.6
+  ⟨"For this ointment might have been sold for more than three hundred pence, and given to the poor. And they murmured against her.", [.«woman-bethany»], []⟩, -- Mrk.14.5
+  ⟨"But Jesus said: Let her alone, why do you molest her? She hath wrought a good work upon me.", [.«jesus», .«jesus-douay», .«woman-bethany»], []⟩, -- Mrk.14.6
   ⟨"For the poor you have always with you: and whensoever you will, you may do them good: but me you have not always.", [], []⟩, -- Mrk.14.7
-  ⟨"She hath done what she could: she is come beforehand to anoint my body for burial.", [], []⟩, -- Mrk.14.8
-  ⟨"Amen, I say to you, wheresoever this gospel shall be preached in the whole world, that also which she hath done, shall be told for a memorial of her.", [], []⟩, -- Mrk.14.9
+  ⟨"She hath done what she could: she is come beforehand to anoint my body for burial.", [.«woman-bethany»], []⟩, -- Mrk.14.8
+  ⟨"Amen, I say to you, wheresoever this gospel shall be preached in the whole world, that also which she hath done, shall be told for a memorial of her.", [.«woman-bethany»], []⟩, -- Mrk.14.9
   ⟨"And Judas Iscariot, one of the twelve, went to the chief priests, to betray him to them.", [.«judas», .«judas-douay»], []⟩, -- Mrk.14.10
   ⟨"Who hearing it were glad; and they promised him they would give him money. And he sought how he might conveniently betray him.", [], []⟩, -- Mrk.14.11
   ⟨"Now on the first day of the unleavened bread, when they sacrificed the pasch, the disciples say to him: Whither wilt thou that we go, and prepare for thee to eat the pasch?", [.«passover»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.14.12
@@ -698,18 +698,18 @@ def chapter15 : Chapter := #[
   ⟨"And Jesus having cried out with a loud voice, gave up the ghost.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.15.37
   ⟨"And the veil of the temple was rent in two, from the top to the bottom.", [], []⟩, -- Mrk.15.38
   ⟨"And the centurion who stood over against him, seeing that crying out in this manner he had given up the ghost, said: Indeed this man was the son of God.", [.«god», .«lord»], []⟩, -- Mrk.15.39
-  ⟨"And there were also women looking on afar off: among whom was Mary Magdalen, and Mary the mother of James the less and of Joseph, and Salome:", [.«james-g2385h», .«joseph-douay», .«joses», .«magadan», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«salome»], []⟩, -- Mrk.15.40
+  ⟨"And there were also women looking on afar off: among whom was Mary Magdalen, and Mary the mother of James the less and of Joseph, and Salome:", [.«james-g2385h», .«joseph-douay», .«joses», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«salome»], []⟩, -- Mrk.15.40
   ⟨"Who also when he was in Galilee followed him, and ministered to him, and many other women that came up with him to Jerusalem.", [.«galilee», .«galilee-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Mrk.15.41
   ⟨"And when evening was now come, (because it was the Parasceve, that is, the day before the sabbath,)", [.«preparation-festival», .«sabbath»], []⟩, -- Mrk.15.42
-  ⟨"Joseph of Arimathea, a noble counsellor, who was also himself looking for the kingdom of God, came and went in boldly to Pilate, and begged the body of Jesus.", [.«god», .«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501i», .«lord», .«mizpah», .«pilate»], []⟩, -- Mrk.15.43
+  ⟨"Joseph of Arimathea, a noble counsellor, who was also himself looking for the kingdom of God, came and went in boldly to Pilate, and begged the body of Jesus.", [.«arimathea», .«god», .«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501i», .«lord», .«pilate»], []⟩, -- Mrk.15.43
   ⟨"But Pilate wondered that he should be already dead. And sending for the centurion, he asked him if he were already dead.", [.«pilate»], []⟩, -- Mrk.15.44
   ⟨"And when he had understood it by the centurion, he gave the body to Joseph.", [.«joseph-douay», .«joseph-g2501i»], []⟩, -- Mrk.15.45
   ⟨"And Joseph buying fine linen, and taking him down, wrapped him up in the fine linen, and laid him in a sepulchre which was hewed out of a rock. And he rolled a stone to the door of the sepulchre.", [.«joseph-douay»], []⟩, -- Mrk.15.46
-  ⟨"And Mary Magdalen, and Mary the mother of Joseph, beheld where he was laid.", [.«joseph-douay», .«joses», .«magadan», .«magdalen», .«mary», .«mary-magdalene»], []⟩ -- Mrk.15.47
+  ⟨"And Mary Magdalen, and Mary the mother of Joseph, beheld where he was laid.", [.«joseph-douay», .«joses», .«magdalen», .«mary», .«mary-magdalene»], []⟩ -- Mrk.15.47
 ]
 
 def chapter16 : Chapter := #[
-  ⟨"And when the sabbath was past, Mary Magdalen, and Mary the mother of James, and Salome, bought sweet spices, that coming, they might anoint Jesus.", [.«james-g2385h», .«jesus-douay», .«magadan», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«sabbath», .«salome»], []⟩, -- Mrk.16.1
+  ⟨"And when the sabbath was past, Mary Magdalen, and Mary the mother of James, and Salome, bought sweet spices, that coming, they might anoint Jesus.", [.«james-g2385h», .«jesus-douay», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«sabbath», .«salome»], []⟩, -- Mrk.16.1
   ⟨"And very early in the morning, the first day of the week, they come to the sepulchre, the sun being now risen.", [.«sabbath»], []⟩, -- Mrk.16.2
   ⟨"And they said one to another: Who shall roll us back the stone from the door of the sepulchre?", [], []⟩, -- Mrk.16.3
   ⟨"And looking, they saw the stone rolled back. For it was very great.", [], []⟩, -- Mrk.16.4
@@ -717,7 +717,7 @@ def chapter16 : Chapter := #[
   ⟨"Who saith to them: Be not affrighted; you seek Jesus of Nazareth, who was crucified: he is risen, he is not here, behold the place where they laid him.", [.«jesus», .«jesus-douay», .«nazareth», .«peter»], []⟩, -- Mrk.16.6
   ⟨"But go, tell his disciples and Peter that he goeth before you into Galilee; there you shall see him, as he told you.", [.«galilee», .«galilee-douay», .«peter»], []⟩, -- Mrk.16.7
   ⟨"But they going out, fled from the sepulchre. For a trembling and fear had seized them: and they said nothing to any man; for they were afraid.", [], []⟩, -- Mrk.16.8
-  ⟨"But he rising early the first day of the week, appeared first to Mary Magdalen, out of whom he had cast seven devils.", [.«magadan», .«magdalen», .«mary-magdalene», .«sabbath»], []⟩, -- Mrk.16.9
+  ⟨"But he rising early the first day of the week, appeared first to Mary Magdalen, out of whom he had cast seven devils.", [.«magdalen», .«mary-magdalene», .«sabbath»], []⟩, -- Mrk.16.9
   ⟨"She went and told them that had been with him, who were mourning and weeping.", [], []⟩, -- Mrk.16.10
   ⟨"And they hearing that he was alive, and had been seen by her, did not believe.", [], []⟩, -- Mrk.16.11
   ⟨"And after that he appeared in another shape to two of them walking, as they were going into the country.", [], []⟩, -- Mrk.16.12

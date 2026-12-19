@@ -12,11 +12,11 @@ def chapter1 : Chapter := #[
   ⟨"And Judas begot Phares and Zara of Thamar. And Phares begot Esron. And Esron begot Aram.", [.«esron», .«hezron», .«judah», .«judas-douay», .«perez», .«ram», .«tamar-h8559g», .«zerah»], []⟩, -- Mat.1.3
   ⟨"And Aram begot Aminadab. And Aminadab begot Naasson. And Naasson begot Salmon.", [.«amminadab», .«naasson», .«nahshon», .«ram», .«salmon»], []⟩, -- Mat.1.4
   ⟨"And Salmon begot Booz of Rahab. And Booz begot Obed of Ruth. And Obed begot Jesse.", [.«boaz», .«jesse», .«jesse-douay», .«obed», .«rahab», .«ruth», .«salmon»], []⟩, -- Mat.1.5
-  ⟨"And Jesse begot David the king. And David the king begot Solomon, of her that had been the wife of Urias.", [.«david», .«david-douay», .«jesse», .«jesse-douay», .«solomon», .«solomon-douay», .«uriah»], []⟩, -- Mat.1.6
+  ⟨"And Jesse begot David the king. And David the king begot Solomon, of her that had been the wife of Urias.", [.«bathsheba», .«david», .«david-douay», .«jesse», .«jesse-douay», .«solomon», .«solomon-douay», .«uriah»], []⟩, -- Mat.1.6
   ⟨"And Solomon begot Roboam. And Roboam begot Abia. And Abia begot Asa.", [.«abijah», .«asa», .«rehoboam», .«roboam», .«solomon», .«solomon-douay»], []⟩, -- Mat.1.7
   ⟨"And Asa begot Josaphat. And Josaphat begot Joram. And Joram begot Ozias.", [.«asa», .«jehoram», .«jehoshaphat», .«ozias», .«uzziah»], []⟩, -- Mat.1.8
   ⟨"And Ozias begot Joatham. And Joatham begot Achaz. And Achaz begot Ezechias.", [.«ahaz», .«ezechias», .«hezekiah», .«jotham», .«ozias», .«uzziah»], []⟩, -- Mat.1.9
-  ⟨"And Ezechias begot Manasses. And Manesses begot Amon. And Amon begot Josias.", [.«amon», .«ezechias», .«hezekiah», .«josiah», .«josias», .«manasseh-h4519h», .«manasses», .«manesses»], []⟩, -- Mat.1.10
+  ⟨"And Ezechias begot Manasses. And Manasses begot Amon. And Amon begot Josias.", [.«amon», .«ezechias», .«hezekiah», .«josiah», .«josias», .«manasseh-h4519h», .«manasses»], []⟩, -- Mat.1.10
   ⟨"And Josias begot Jechonias and his brethren in the transmigration of Babylon.", [.«babylon», .«babylon-douay», .«jechonias», .«jehoiachin», .«josiah», .«josias»], []⟩, -- Mat.1.11
   ⟨"And after the transmigration of Babylon, Jechonias begot Salathiel. And Salathiel begot Zorobabel.", [.«babylon», .«babylon-douay», .«jechonias», .«jehoiachin», .«salathiel», .«shealtiel», .«zerubbabel», .«zorobabel»], []⟩, -- Mat.1.12
   ⟨"And Zorobabel begot Abiud. And Abiud begot Eliacim. And Eliacim begot Azor.", [.«abiud», .«azor», .«eliacim», .«eliakim-g1662g», .«zerubbabel», .«zorobabel»], []⟩, -- Mat.1.13
@@ -35,22 +35,22 @@ def chapter1 : Chapter := #[
 ]
 
 def chapter2 : Chapter := #[
-  ⟨"When Jesus therefore was born in Bethlehem of Juda, in the days of king Herod, behold, there came wise men from the east to Jerusalem.", [.«bethlehem», .«herod-g2264g», .«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay», .«juda», .«judea»], []⟩, -- Mat.2.1
-  ⟨"Saying, Where is he that is born king of the Jews? For we have seen his star in the east, and are come to adore him.", [.«jews», .«judah»], []⟩, -- Mat.2.2
+  ⟨"When Jesus therefore was born in Bethlehem of Juda, in the days of king Herod, behold, there came wise men from the east to Jerusalem.", [.«bethlehem», .«herod-g2264g», .«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay», .«juda», .«judea», .«magi-matthew»], []⟩, -- Mat.2.1
+  ⟨"Saying, Where is he that is born king of the Jews? For we have seen his star in the east, and are come to adore him.", [.«jews», .«judah», .«magi-matthew»], []⟩, -- Mat.2.2
   ⟨"And king Herod hearing this, was troubled, and all Jerusalem with him.", [.«herod-g2264g», .«jerusalem», .«jerusalem-douay»], []⟩, -- Mat.2.3
   ⟨"And assembling together all the chief priests and the scribes of the people, he inquired of them where Christ should be born.", [.«jesus»], []⟩, -- Mat.2.4
   ⟨"But they said to him: In Bethlehem of Juda. For so it is written by the prophet:", [.«bethlehem», .«juda», .«judea»], []⟩, -- Mat.2.5
   ⟨"And thou Bethlehem the land of Juda art not the least among the princes of Juda: for out of thee shall come forth the captain that shall rule my people Israel.", [.«bethlehem», .«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- Mat.2.6
-  ⟨"Then Herod, privately calling the wise men, learned diligently of them the time of the star which appeared to them;", [.«herod-g2264g»], []⟩, -- Mat.2.7
-  ⟨"And sending them into Bethlehem, said: Go and diligently inquire after the child, and when you have found him, bring me word again, that I also may come to adore him.", [.«bethlehem»], []⟩, -- Mat.2.8
-  ⟨"Who having heard the king, went their way; and behold the star which they had seen in the east, went before them, until it came and stood over where the child was.", [], []⟩, -- Mat.2.9
-  ⟨"And seeing the star they rejoiced with exceeding great joy.", [], []⟩, -- Mat.2.10
-  ⟨"And entering into the house, they found the child with Mary his mother, and falling down they adored him; and opening their treasures, they offered him gifts; gold, frankincense, and myrrh.", [.«mary»], []⟩, -- Mat.2.11
-  ⟨"And having received an answer in sleep that they should not return to Herod, they went back another way into their country.", [.«herod-g2264g»], []⟩, -- Mat.2.12
+  ⟨"Then Herod, privately calling the wise men, learned diligently of them the time of the star which appeared to them;", [.«herod-g2264g», .«magi-matthew»], []⟩, -- Mat.2.7
+  ⟨"And sending them into Bethlehem, said: Go and diligently inquire after the child, and when you have found him, bring me word again, that I also may come to adore him.", [.«bethlehem», .«magi-matthew»], []⟩, -- Mat.2.8
+  ⟨"Who having heard the king, went their way; and behold the star which they had seen in the east, went before them, until it came and stood over where the child was.", [.«magi-matthew»], []⟩, -- Mat.2.9
+  ⟨"And seeing the star they rejoiced with exceeding great joy.", [.«magi-matthew»], []⟩, -- Mat.2.10
+  ⟨"And entering into the house, they found the child with Mary his mother, and falling down they adored him; and opening their treasures, they offered him gifts; gold, frankincense, and myrrh.", [.«magi-matthew», .«mary»], []⟩, -- Mat.2.11
+  ⟨"And having received an answer in sleep that they should not return to Herod, they went back another way into their country.", [.«herod-g2264g», .«magi-matthew»], []⟩, -- Mat.2.12
   ⟨"And after they were departed, behold an angel of the Lord appeared in sleep to Joseph, saying: Arise, and take the child and his mother, and fly into Egypt: and be there until I shall tell thee. For it will come to pass that Herod will seek the child to destroy him.", [.«egypt», .«egypt-douay», .«herod-g2264g», .«joseph-douay», .«joseph-g2501g», .«lord», .«lord-douay»], []⟩, -- Mat.2.13
-  ⟨"Who arose, and took the child and his mother by night, and retired into Egypt: and he was there until the death of Herod:", [.«egypt», .«egypt-douay»], []⟩, -- Mat.2.14
-  ⟨"That it might be fulfilled which the Lord spoke by the prophet, saying: Out of Egypt have I called my son.", [.«egypt», .«egypt-douay», .«herod-g2264g», .«lord», .«lord-douay»], []⟩, -- Mat.2.15
-  ⟨"Then Herod perceiving that he was deluded by the wise men, was exceeding angry; and sending killed all the men children that were in Bethlehem, and in all the borders thereof, from two years old and under, according to the time which he had diligently inquired of the wise men.", [.«bethlehem», .«herod-g2264g»], []⟩, -- Mat.2.16
+  ⟨"Who arose, and took the child and his mother by night, and retired into Egypt: and he was there until the death of Herod:", [.«egypt», .«egypt-douay», .«herod-g2264g»], []⟩, -- Mat.2.14
+  ⟨"That it might be fulfilled which the Lord spoke by the prophet, saying: Out of Egypt have I called my son.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Mat.2.15
+  ⟨"Then Herod perceiving that he was deluded by the wise men, was exceeding angry; and sending killed all the men children that were in Bethlehem, and in all the borders thereof, from two years old and under, according to the time which he had diligently inquired of the wise men.", [.«bethlehem», .«herod-g2264g», .«magi-matthew»], []⟩, -- Mat.2.16
   ⟨"Then was fulfilled that which was spoken by Jeremias the prophet, saying:", [.«jeremiah», .«jeremias»], []⟩, -- Mat.2.17
   ⟨"A voice in Rama was heard, lamentation and great mourning; Rachel bewailing her children, and would not be comforted, because they are not.", [.«rachel», .«ramah»], []⟩, -- Mat.2.18
   ⟨"But when Herod was dead, behold an angel of the Lord appeared in sleep to Joseph in Egypt,", [.«egypt», .«egypt-douay», .«herod-g2264g», .«joseph-douay», .«joseph-g2501g», .«lord», .«lord-douay»], []⟩, -- Mat.2.19
@@ -114,7 +114,7 @@ def chapter5 : Chapter := #[
   ⟨"Blessed are the poor in spirit: for theirs is the kingdom of heaven.", [], []⟩, -- Mat.5.3
   ⟨"Blessed are the meek: for they shall possess the land.", [], []⟩, -- Mat.5.4
   ⟨"Blessed are they that mourn: for they shall be comforted.", [], []⟩, -- Mat.5.5
-  ⟨"Blessed are they that hunger and thirst after justice: for they shall have their fill.", [], []⟩, -- Mat.5.6
+  ⟨"Blessed are they that hunger and thirst after justice: for they shall have their fill.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.5.6
   ⟨"Blessed are the merciful: for they shall obtain mercy.", [], []⟩, -- Mat.5.7
   ⟨"Blessed are the clean of heart: for they shall see God.", [.«god», .«lord»], []⟩, -- Mat.5.8
   ⟨"Blessed are the peacemakers: for they shall be called children of God.", [.«god», .«lord»], []⟩, -- Mat.5.9
@@ -153,7 +153,7 @@ def chapter5 : Chapter := #[
   ⟨"Give to him that asketh of thee and from him that would borrow of thee turn not away.", [], []⟩, -- Mat.5.42
   ⟨"You have heard that it hath been said, Thou shalt love thy neighbor, and hate thy enemy.", [], []⟩, -- Mat.5.43
   ⟨"But I say to you, Love your enemies: do good to them that hate you: and pray for them that persecute and calumniate you:", [], []⟩, -- Mat.5.44
-  ⟨"That you may be the children of your Father who is in heaven, who maketh his sun to rise upon the good, and bad, and raineth upon the just and the unjust.", [], []⟩, -- Mat.5.45
+  ⟨"That you may be the children of your Father who is in heaven, who maketh his sun to rise upon the good, and bad, and raineth upon the just and the unjust.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.5.45
   ⟨"For if you love them that love you, what reward shall you have? do not even the publicans this?", [], []⟩, -- Mat.5.46
   ⟨"And if you salute your brethren only, what do you more? do not also the heathens this?", [.«gentile»], []⟩, -- Mat.5.47
   ⟨"Be you therefore perfect, as also your heavenly Father is perfect.", [], []⟩ -- Mat.5.48
@@ -176,7 +176,7 @@ def chapter6 : Chapter := #[
   ⟨"For if you will forgive men their offences, your heavenly Father will forgive you also your offences.", [], []⟩, -- Mat.6.14
   ⟨"But if you will not forgive men, neither will your Father forgive you your offences.", [], []⟩, -- Mat.6.15
   ⟨"And when you fast, be not as the hypocrites, sad. For they disfigure their faces, that they may appear unto men to fast. Amen I say to you, they have received their reward.", [], []⟩, -- Mat.6.16
-  ⟨"But thou, when thou fastest anoint thy head, and wash thy face;", [], []⟩, -- Mat.6.17
+  ⟨"But thou, when thou fastest anoint thy head, and wash thy face;", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.6.17
   ⟨"That thou appear not to men to fast, but to thy Father who is in secret: and thy Father who seeth in secret, will repay thee.", [], []⟩, -- Mat.6.18
   ⟨"Lay not up to yourselves treasures on earth: where the rust, and moth consume, and where thieves break through and steal.", [], []⟩, -- Mat.6.19
   ⟨"But lay up to yourselves treasures in heaven: where neither the rust nor moth doth consume, and where thieves do not break through, nor steal.", [], []⟩, -- Mat.6.20
@@ -191,7 +191,7 @@ def chapter6 : Chapter := #[
   ⟨"But I say to you, that not even Solomon in all his glory was arrayed as one of these.", [.«solomon», .«solomon-douay»], []⟩, -- Mat.6.29
   ⟨"And if the grass of the field, which is today, and tomorrow is cast into the oven, God doth so clothe: how much more you, O ye of little faith?", [.«god», .«lord»], []⟩, -- Mat.6.30
   ⟨"Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed?", [], []⟩, -- Mat.6.31
-  ⟨"For after all these things do the heathens seek. For your Father knoweth that you have need of all these things.", [], []⟩, -- Mat.6.32
+  ⟨"For after all these things do the heathens seek. For your Father knoweth that you have need of all these things.", [.«gentile»], []⟩, -- Mat.6.32
   ⟨"Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you.", [.«god», .«lord»], []⟩, -- Mat.6.33
   ⟨"Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof.", [], []⟩ -- Mat.6.34
 ]
@@ -199,7 +199,7 @@ def chapter6 : Chapter := #[
 def chapter7 : Chapter := #[
   ⟨"Judge not, that you may not be judged,", [], []⟩, -- Mat.7.1
   ⟨"For with what judgment you judge, you shall be judged: and with what measure you mete, it shall be measured to you again.", [], []⟩, -- Mat.7.2
-  ⟨"Any why seest thou the mote that is in thy brother’s eye; and seest not the beam that is in thy own eye?", [], []⟩, -- Mat.7.3
+  ⟨"And why seest thou the mote that is in thy brother’s eye; and seest not the beam that is in thy own eye?", [], []⟩, -- Mat.7.3
   ⟨"Or how sayest thou to thy brother: Let me cast the mote out of thy eye; and behold a beam is in thy own eye?", [], []⟩, -- Mat.7.4
   ⟨"Thou hypocrite, cast out first the beam in thy own eye, and then shalt thou see to cast out the mote out of thy brother’s eye.", [], []⟩, -- Mat.7.5
   ⟨"Give not that which is holy to dogs; neither cast ye your pearls before swine, lest perhaps they trample them under their feet, and turning upon you, they tear you.", [], []⟩, -- Mat.7.6
@@ -225,7 +225,7 @@ def chapter7 : Chapter := #[
   ⟨"And every one that heareth these my words, and doth them not, shall be like a foolish man that built his house upon the sand,", [], [.«Floods & storms»]⟩, -- Mat.7.26
   ⟨"And the rain fell, and the floods came, and the winds blew, and they beat upon that house, and it fell, and great was the fall thereof.", [], [.«Floods & storms»]⟩, -- Mat.7.27
   ⟨"And it came to pass when Jesus had fully ended these words, the people were in admiration at his doctrine.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.7.28
-  ⟨"For he was teaching them as one having power, and not as the scribes and Pharisees.", [.«pharisees»], []⟩ -- Mat.7.29
+  ⟨"For he was teaching them as one having power, and not as the scribes and Pharisees.", [.«pharisee», .«pharisees»], []⟩ -- Mat.7.29
 ]
 
 def chapter8 : Chapter := #[
@@ -233,15 +233,15 @@ def chapter8 : Chapter := #[
   ⟨"And behold a leper came and adored him, saying: Lord, if thou wilt, thou canst make me clean.", [.«lord», .«lord-douay»], []⟩, -- Mat.8.2
   ⟨"And Jesus stretching forth his hand, touched him, saying: I will, be thou made clean. And forthwith his leprosy was cleansed.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.8.3
   ⟨"And Jesus saith to him: See thou tell no man: but go, shew thyself to the priest, and offer the gift which Moses commanded for a testimony unto them.", [.«jesus», .«jesus-douay», .«moses», .«moses-douay»], []⟩, -- Mat.8.4
-  ⟨"And when he had entered into Capharnaum, there came to him a centurion, beseeching him,", [.«capernaum», .«capharnaum»], []⟩, -- Mat.8.5
-  ⟨"And saying, Lord, my servant lieth at home sick of the palsy, and is grieviously tormented.", [.«lord», .«lord-douay»], []⟩, -- Mat.8.6
-  ⟨"And Jesus saith to him: I will come and heal him.", [.«jesus-douay»], []⟩, -- Mat.8.7
-  ⟨"And the centurion making answer, said: Lord, I am not worthy that thou shouldst enter under my roof: but only say the word, and my servant shall be healed.", [.«lord», .«lord-douay»], []⟩, -- Mat.8.8
-  ⟨"For I also am a man subject to authority, having under me soldiers; and I say to this, Go, and he goeth, and to another, Come, and he cometh, and to my servant, Do this, and he doeth it.", [], []⟩, -- Mat.8.9
-  ⟨"And Jesus hearing this, marvelled; and said to them that followed him: Amen I say to you, I have not found so great faith in Israel.", [.«israel», .«israel-douay», .«jesus», .«jesus-douay»], []⟩, -- Mat.8.10
+  ⟨"And when he had entered into Capharnaum, there came to him a centurion, beseeching him,", [.«capernaum», .«capharnaum», .«centurion-capernaum»], []⟩, -- Mat.8.5
+  ⟨"And saying, Lord, my servant lieth at home sick of the palsy, and is grievously tormented.", [.«centurion-capernaum», .«lord», .«lord-douay», .«servant-capernaum»], []⟩, -- Mat.8.6
+  ⟨"And Jesus saith to him: I will come and heal him.", [.«centurion-capernaum», .«jesus», .«jesus-douay»], []⟩, -- Mat.8.7
+  ⟨"And the centurion making answer, said: Lord, I am not worthy that thou shouldst enter under my roof: but only say the word, and my servant shall be healed.", [.«centurion-capernaum», .«lord», .«lord-douay», .«servant-capernaum»], []⟩, -- Mat.8.8
+  ⟨"For I also am a man subject to authority, having under me soldiers; and I say to this, Go, and he goeth, and to another, Come, and he cometh, and to my servant, Do this, and he doeth it.", [.«centurion-capernaum»], []⟩, -- Mat.8.9
+  ⟨"And Jesus hearing this, marvelled; and said to them that followed him: Amen I say to you, I have not found so great faith in Israel.", [.«centurion-capernaum», .«israel», .«israel-douay», .«jesus», .«jesus-douay»], []⟩, -- Mat.8.10
   ⟨"And I say to you that many shall come from the east and the west, and shall sit down with Abraham, and Isaac, and Jacob in the kingdom of heaven:", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel», .«jacob-douay»], []⟩, -- Mat.8.11
   ⟨"But the children of the kingdom shall be cast out into the exterior darkness: there shall be weeping and gnashing of teeth.", [], []⟩, -- Mat.8.12
-  ⟨"And Jesus said to the centurion: Go, and as thou hast believed, so be it done to thee. And the servant was healed at the same hour.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.8.13
+  ⟨"And Jesus said to the centurion: Go, and as thou hast believed, so be it done to thee. And the servant was healed at the same hour.", [.«centurion-capernaum», .«jesus», .«jesus-douay», .«servant-capernaum»], []⟩, -- Mat.8.13
   ⟨"And when Jesus was come into Peter’s house, he saw his wife’s mother lying, and sick of a fever:", [.«a-wife-of-peter», .«jesus», .«jesus-douay», .«motherinlaw-of-peter», .«peter»], []⟩, -- Mat.8.14
   ⟨"And he touched her hand, and the fever left her, and she arose and ministered to them.", [], []⟩, -- Mat.8.15
   ⟨"And when evening was come, they brought to him many that were possessed with devils: and he cast out the spirits with his word: and all that were sick he healed:", [], []⟩, -- Mat.8.16
@@ -251,17 +251,17 @@ def chapter8 : Chapter := #[
   ⟨"And Jesus saith to him: The foxes have holes, and the birds of the air nests: but the son of man hath not where to lay his head.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.8.20
   ⟨"And another of his disciples said to him: Lord, suffer me first to go and bury my father.", [.«lord», .«lord-douay»], []⟩, -- Mat.8.21
   ⟨"But Jesus said to him: Follow me, and let the dead bury their dead.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.8.22
-  ⟨"And when he entered into the boat, his disciples followed him:", [], [.«Ships & boats», .«Water in the Synoptic Gospels», .«Sea of Galilee», .«Floods & storms»]⟩, -- Mat.8.23
-  ⟨"And behold a great tempest arose in the sea, so that the boat was covered with waves, but he was asleep.", [], [.«Ships & boats», .«Seas & shores», .«Floods & storms», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mat.8.24
-  ⟨"And they came to him, and awaked him, saying: Lord, save us, we perish.", [.«lord», .«lord-douay»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms»]⟩, -- Mat.8.25
-  ⟨"And Jesus saith to them: Why are you fearful, O ye of little faith? Then rising up he commanded the winds, and the sea, and there came a great calm.", [.«jesus-douay»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms»]⟩, -- Mat.8.26
-  ⟨"But the men wondered, saying: What manner of man is this, for the winds and the sea obey him?", [], [.«Seas & shores», .«Water in the Synoptic Gospels», .«Sea of Galilee», .«Ships & boats», .«Floods & storms»]⟩, -- Mat.8.27
-  ⟨"And when he was come on the other side of the water, into the country of the Gerasens, there met him two that were possessed with devils, coming out of the sepulchres, exceeding fierce, so that none could pass by that way.", [.«gerasa», .«gerasens»], [.«Wells & water», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mat.8.28
-  ⟨"And behold they cried out, saying: What have we to do with thee, Jesus Son of God? art thou come hither to torment us before the time?", [.«god», .«jesus-douay», .«lord»], [.«Sea of Galilee»]⟩, -- Mat.8.29
+  ⟨"And when he entered into the boat, his disciples followed him:", [.«jesus»], [.«Ships & boats», .«Water in the Synoptic Gospels», .«Sea of Galilee», .«Floods & storms»]⟩, -- Mat.8.23
+  ⟨"And behold a great tempest arose in the sea, so that the boat was covered with waves, but he was asleep.", [.«jesus»], [.«Ships & boats», .«Seas & shores», .«Floods & storms», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mat.8.24
+  ⟨"And they came to him, and awaked him, saying: Lord, save us, we perish.", [.«jesus», .«lord», .«lord-douay»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms»]⟩, -- Mat.8.25
+  ⟨"And Jesus saith to them: Why are you fearful, O ye of little faith? Then rising up he commanded the winds, and the sea, and there came a great calm.", [.«jesus», .«jesus-douay»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms»]⟩, -- Mat.8.26
+  ⟨"But the men wondered, saying: What manner of man is this, for the winds and the sea obey him?", [.«jesus»], [.«Seas & shores», .«Water in the Synoptic Gospels», .«Sea of Galilee», .«Ships & boats», .«Floods & storms»]⟩, -- Mat.8.27
+  ⟨"And when he was come on the other side of the water, into the country of the Gerasens, there met him two that were possessed with devils, coming out of the sepulchres, exceeding fierce, so that none could pass by that way.", [.«gerasa», .«gerasens», .«two-gerasa»], [.«Wells & water», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Mat.8.28
+  ⟨"And behold they cried out, saying: What have we to do with thee, Jesus Son of God? art thou come hither to torment us before the time?", [.«god», .«jesus», .«jesus-douay», .«lord», .«two-gerasa»], [.«Sea of Galilee»]⟩, -- Mat.8.29
   ⟨"And there was, not far from them, an herd of many swine feeding.", [], [.«Sea of Galilee»]⟩, -- Mat.8.30
   ⟨"And the devils besought him, saying: If thou cast us out hence, send us into the herd of swine.", [], [.«Sea of Galilee»]⟩, -- Mat.8.31
   ⟨"And he said to them: Go. But they going out went into the swine, and behold the whole herd ran violently down a steep place into the sea: and they perished in the waters.", [], [.«Seas & shores», .«Wells & water», .«Sea of Galilee»]⟩, -- Mat.8.32
-  ⟨"And they that kept them fled: and coming into the city, told every thing, and concerning them that had been possessed by the devils.", [], [.«Sea of Galilee»]⟩, -- Mat.8.33
+  ⟨"And they that kept them fled: and coming into the city, told every thing, and concerning them that had been possessed by the devils.", [.«two-gerasa»], [.«Sea of Galilee»]⟩, -- Mat.8.33
   ⟨"And behold the whole city went out to meet Jesus, and when they saw him, they besought him that he would depart from their coasts.", [.«jesus», .«jesus-douay»], [.«Seas & shores», .«Sea of Galilee»]⟩ -- Mat.8.34
 ]
 
@@ -277,20 +277,20 @@ def chapter9 : Chapter := #[
   ⟨"And when Jesus passed on from hence, he saw a man sitting in the custom house, named Matthew; and he saith to him: Follow me. And he rose up and followed him.", [.«jesus», .«jesus-douay», .«matthew»], []⟩, -- Mat.9.9
   ⟨"And it came to pass as he was sitting at meat in the house, behold many publicans and sinners came, and sat down with Jesus and his disciples.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.10
   ⟨"And the Pharisees seeing it, said to his disciples: Why doth your master eat with publicans and sinners?", [.«pharisee», .«pharisees»], []⟩, -- Mat.9.11
-  ⟨"But Jesus hearing it, said: They that are in health need not a physician, but they that are ill.", [.«jesus-douay»], []⟩, -- Mat.9.12
+  ⟨"But Jesus hearing it, said: They that are in health need not a physician, but they that are ill.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.12
   ⟨"Go then and learn what this meaneth, I will have mercy and not sacrifice. For I am not come to call the just, but sinners.", [], []⟩, -- Mat.9.13
   ⟨"Then came to him the disciples of John, saying: Why do we and the Pharisees fast often, but thy disciples do not fast?", [.«john», .«john-douay», .«pharisee», .«pharisees»], []⟩, -- Mat.9.14
   ⟨"And Jesus said to them: Can the children of the bridegroom mourn, as long as the bridegroom is with them? But the days will come, when the bridegroom shall be taken away from them, and then they shall fast.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.15
   ⟨"And nobody putteth a piece of raw cloth unto an old garment. For it taketh away the fullness thereof from the garment, and there is made a greater rent.", [], []⟩, -- Mat.9.16
   ⟨"Neither do they put new wine into old bottles. Otherwise the bottles break, and the wine runneth out, and the bottles perish. But new wine they put into new bottles: and both are preserved.", [], []⟩, -- Mat.9.17
-  ⟨"And he was speaking these things unto them, behold a certain ruler came up, and adored him, saying: Lord, my daughter is even now dead; but come, lay thy hand upon her, and she shall live.", [.«lord», .«lord-douay»], []⟩, -- Mat.9.18
-  ⟨"And Jesus rising up followed him, with his disciples.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.19
+  ⟨"As he was speaking these things unto them, behold a certain ruler came up, and adored him, saying: Lord, my daughter is even now dead; but come, lay thy hand upon her, and she shall live.", [.«lord», .«lord-douay», .«ruler-matthew», .«rulers-daughter»], []⟩, -- Mat.9.18
+  ⟨"And Jesus rising up followed him, with his disciples.", [.«jesus», .«jesus-douay», .«ruler-matthew»], []⟩, -- Mat.9.19
   ⟨"And behold a woman who was troubled with an issue of blood twelve years, came behind him, and touched the hem of his garment.", [.«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.9.20
   ⟨"For she said within herself: If I shall touch only his garment, I shall be healed.", [.«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.9.21
   ⟨"But Jesus turning and seeing her, said: Be of good heart, daughter, thy faith hath made thee whole. And the woman was made whole from that hour.", [.«jesus», .«jesus-douay», .«woman-twelve-years»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.9.22
-  ⟨"And when Jesus was come into the house of the ruler, and saw the minstrels and the multitude making a rout,", [.«jesus», .«jesus-douay»], []⟩, -- Mat.9.23
-  ⟨"He said: Give place, for the girl is not dead, but sleepeth. And they laughed him to scorn.", [], []⟩, -- Mat.9.24
-  ⟨"And when the multitude was put forth, he went in, and took her by the hand. And the maid arose.", [], []⟩, -- Mat.9.25
+  ⟨"And when Jesus was come into the house of the ruler, and saw the minstrels and the multitude making a rout,", [.«jesus», .«jesus-douay», .«ruler-matthew», .«rulers-daughter»], []⟩, -- Mat.9.23
+  ⟨"He said: Give place, for the girl is not dead, but sleepeth. And they laughed him to scorn.", [.«rulers-daughter»], []⟩, -- Mat.9.24
+  ⟨"And when the multitude was put forth, he went in, and took her by the hand. And the maid arose.", [.«rulers-daughter»], []⟩, -- Mat.9.25
   ⟨"And the fame hereof went abroad into all that country.", [], []⟩, -- Mat.9.26
   ⟨"And as Jesus passed from thence, there followed him two blind men crying out and saying, Have mercy on us, O Son of David.", [.«david», .«david-douay», .«jesus», .«jesus-douay»], []⟩, -- Mat.9.27
   ⟨"And when he was come to the house, the blind men came to him. And Jesus saith to them, Do you believe, that I can do this unto you? They say to him, Yea, Lord.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Mat.9.28
@@ -308,8 +308,8 @@ def chapter9 : Chapter := #[
 
 def chapter10 : Chapter := #[
   ⟨"And having called his twelve disciples together, he gave them power over unclean spirits, to cast them out, and to heal all manner of diseases, and all manner of infirmities.", [], []⟩, -- Mat.10.1
-  ⟨"And the names of the twelve apostles are these: The first, Simon who is called Peter, and Andrew his brother,", [.«andrew», .«james», .«john-g2491h», .«peter», .«simon-douay», .«zebedee»], []⟩, -- Mat.10.2
-  ⟨"James the son of Zebedee, and John his brother, Philip and Bartholomew, Thomas and Matthew the publican, and James the son of Alpheus, and Thaddeus,", [.«alphaeus», .«bartholomew», .«james-g2385h», .«john-douay», .«judas-g2455g», .«matthew», .«philip-douay», .«philip-g5376g», .«thomas»], []⟩, -- Mat.10.3
+  ⟨"And the names of the twelve apostles are these: The first, Simon who is called Peter, and Andrew his brother,", [.«andrew», .«peter», .«simon-douay»], []⟩, -- Mat.10.2
+  ⟨"James the son of Zebedee, and John his brother, Philip and Bartholomew, Thomas and Matthew the publican, and James the son of Alpheus, and Thaddeus,", [.«alphaeus», .«bartholomew», .«james», .«james-g2385h», .«john-douay», .«john-g2491h», .«judas-g2455g», .«matthew», .«philip-douay», .«philip-g5376g», .«thomas», .«zebedee»], []⟩, -- Mat.10.3
   ⟨"Simon the Cananean, and Judas Iscariot, who also betrayed him.", [.«cananean», .«judas», .«judas-douay», .«simon-douay», .«simon-g4613g», .«zealot»], []⟩, -- Mat.10.4
   ⟨"These twelve Jesus sent: commanding them, saying: Go ye not into the way of the Gentiles, and into the city of the Samaritans enter ye not.", [.«gentile», .«jesus», .«jesus-douay», .«samaria», .«samaritans»], []⟩, -- Mat.10.5
   ⟨"But go ye rather to the lost sheep of the house of Israel.", [.«israel», .«israel-douay»], []⟩, -- Mat.10.6
@@ -342,7 +342,7 @@ def chapter10 : Chapter := #[
   ⟨"But he that shall deny me before men, I will also deny him before my Father who is in heaven.", [], []⟩, -- Mat.10.33
   ⟨"Do not think that I came to send peace upon earth: I came not to send peace, but the sword.", [], []⟩, -- Mat.10.34
   ⟨"For I came to set a man at variance against his father, and the daughter against her mother, and the daughter in law against her mother in law.", [], []⟩, -- Mat.10.35
-  ⟨"And as a man’s enemies shall be they of his own household.", [], []⟩, -- Mat.10.36
+  ⟨"And a man’s enemies shall be they of his own household.", [], []⟩, -- Mat.10.36
   ⟨"He that loveth father or mother more than me, is not worthy of me; and he that loveth son or daughter more than me, is not worthy of me.", [], []⟩, -- Mat.10.37
   ⟨"And he that taketh not up his cross, and followeth me, is not worthy of me.", [], []⟩, -- Mat.10.38
   ⟨"He that findeth his life, shall lose it: and he that shall lose his life for me, shall find it.", [], []⟩, -- Mat.10.39
@@ -393,7 +393,7 @@ def chapter12 : Chapter := #[
   ⟨"But I tell you that there is here a greater than the temple.", [], []⟩, -- Mat.12.6
   ⟨"And if you knew what this meaneth: I will have mercy, and not sacrifice: you would never have condemned the innocent.", [], []⟩, -- Mat.12.7
   ⟨"For the Son of man is Lord even of the sabbath.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Mat.12.8
-  ⟨"And when he has passed from thence, he came into their synagogues.", [], []⟩, -- Mat.12.9
+  ⟨"And when he had passed from thence, he came into their synagogues.", [], []⟩, -- Mat.12.9
   ⟨"And behold there was a man who had a withered hand, and they asked him, saying: Is it lawful to heal on the sabbath days? that they might accuse him.", [.«sabbath»], []⟩, -- Mat.12.10
   ⟨"But he said to them: What man shall there be among you, that hath one sheep: and if the same fall into a pit on the sabbath day, will he not take hold on it and lift it up?", [.«sabbath»], []⟩, -- Mat.12.11
   ⟨"How much better is a man than a sheep? Therefore it is lawful to do a good deed on the sabbath days.", [.«sabbath»], []⟩, -- Mat.12.12
@@ -427,7 +427,7 @@ def chapter12 : Chapter := #[
   ⟨"For as Jonas was in the whale’s belly three days and three nights: so shall the Son of man be in the heart of the earth three days and three nights.", [.«jonah»], [.«Fish & fishing», .«Jonah’s ship & fish»]⟩, -- Mat.12.40
   ⟨"The men of Ninive shall rise in judgment with this generation, and shall condemn it: because they did penance at the preaching of Jonas. And behold a greater than Jonas here.", [.«jonah», .«nineveh», .«ninive»], [.«Jonah’s ship & fish»]⟩, -- Mat.12.41
   ⟨"The queen of the south shall rise in judgment with this generation, and shall condemn it: because she came from the ends of the earth to hear the wisdom of Solomon, and behold a greater than Solomon here.", [.«queen-of-sheba», .«solomon», .«solomon-douay»], []⟩, -- Mat.12.42
-  ⟨"And when an unclean spirit is gone out of a man he walketh through dry places seeking rest, and findeth none.", [], []⟩, -- Mat.12.43
+  ⟨"And when an unclean spirit is gone out of a man he walketh through dry places seeking rest, and findeth none.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.12.43
   ⟨"Then he saith: I will return into my house from whence I came out. And coming he findeth it empty, swept, and garnished.", [], []⟩, -- Mat.12.44
   ⟨"Then he goeth, and taketh with him seven other spirits more wicked than himself, and they enter in and dwell there: and the last state of that man is made worse than the first. So shall it be also to this wicked generation.", [], []⟩, -- Mat.12.45
   ⟨"As he was yet speaking to the multitudes, behold his mother and his brethren stood without, seeking to speak to him.", [], []⟩, -- Mat.12.46
@@ -520,18 +520,18 @@ def chapter14 : Chapter := #[
   ⟨"And when he had commanded the multitudes to sit down upon the grass, he took the five loaves and the two fishes, and looking up to heaven, he blessed, and brake, and gave the loaves to his disciples, and the disciples to the multitudes.", [], [.«Fish & fishing», .«Sea of Galilee»]⟩, -- Mat.14.19
   ⟨"And they did all eat, and were filled. And they took up what remained, twelve full baskets of fragments.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mat.14.20
   ⟨"And the number of them that did eat, was five thousand men, besides women and children.", [], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mat.14.21
-  ⟨"And forthwith Jesus obliged his disciples to go up into the boat, and to go before him over the water, till he dismissed the people.", [.«jesus-douay»], [.«Ships & boats», .«Wells & water», .«Sea of Galilee», .«Story passages»]⟩, -- Mat.14.22
-  ⟨"And having dismissed the multitude, he went into a mountain alone to pray. And when it was evening, he was there alone.", [], [.«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Mat.14.23
+  ⟨"And forthwith Jesus obliged his disciples to go up into the boat, and to go before him over the water, till he dismissed the people.", [.«jesus», .«jesus-douay»], [.«Ships & boats», .«Wells & water», .«Sea of Galilee», .«Story passages»]⟩, -- Mat.14.22
+  ⟨"And having dismissed the multitude, he went into a mountain alone to pray. And when it was evening, he was there alone.", [.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Mat.14.23
   ⟨"But the boat in the midst of the sea was tossed with the waves: for the wind was contrary.", [], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.24
-  ⟨"And in the fourth watch of the night, he came to them walking upon the sea.", [], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.25
-  ⟨"And they seeing him walk upon the sea, were troubled, saying: It is an apparition. And they cried out for fear.", [], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.26
+  ⟨"And in the fourth watch of the night, he came to them walking upon the sea.", [.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.25
+  ⟨"And they seeing him walk upon the sea, were troubled, saying: It is an apparition. And they cried out for fear.", [.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.26
   ⟨"And immediately Jesus spoke to them, saying: Be of good heart: it is I, fear ye not.", [.«jesus», .«jesus-douay»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.27
-  ⟨"And Peter making answer, said: Lord, if it be thou, bid me come to thee upon the waters.", [.«lord», .«lord-douay», .«peter»], [.«Wells & water», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.28
+  ⟨"And Peter making answer, said: Lord, if it be thou, bid me come to thee upon the waters.", [.«jesus», .«lord», .«lord-douay», .«peter»], [.«Wells & water», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.28
   ⟨"And he said: Come. And Peter going down out of the boat, walked upon the water to come to Jesus.", [.«jesus», .«jesus-douay», .«peter»], [.«Ships & boats», .«Wells & water», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.29
-  ⟨"But seeing the wind strong, he was afraid: and when he began to sink, he cried out, saying: Lord, save me.", [.«lord», .«lord-douay»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.30
-  ⟨"And immediately Jesus stretching forth his hand took hold of him, and said to him: O thou of little faith, why didst thou doubt?", [.«jesus», .«jesus-douay»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.31
-  ⟨"And when they were come up into the boat, the wind ceased.", [], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.32
-  ⟨"And they that were in the boat came and adored him, saying: Indeed thou art the Son of God.", [.«god», .«lord»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mat.14.33
+  ⟨"But seeing the wind strong, he was afraid: and when he began to sink, he cried out, saying: Lord, save me.", [.«jesus», .«lord», .«lord-douay», .«peter»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.30
+  ⟨"And immediately Jesus stretching forth his hand took hold of him, and said to him: O thou of little faith, why didst thou doubt?", [.«jesus», .«jesus-douay», .«peter»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.31
+  ⟨"And when they were come up into the boat, the wind ceased.", [.«jesus», .«peter»], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Mat.14.32
+  ⟨"And they that were in the boat came and adored him, saying: Indeed thou art the Son of God.", [.«god», .«jesus», .«lord»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Mat.14.33
   ⟨"And having passed the water, they came into the country of Genesar.", [.«chinnereth», .«genesar»], [.«Wells & water», .«Sea of Galilee»]⟩, -- Mat.14.34
   ⟨"And when the men of that place had knowledge of him, they sent into all that country, and brought to him all that were diseased.", [], [.«Sea of Galilee»]⟩, -- Mat.14.35
   ⟨"And they besought him that they might touch but the hem of his garment. And as many as touched, were made whole.", [], [.«Sea of Galilee»]⟩ -- Mat.14.36
@@ -539,7 +539,7 @@ def chapter14 : Chapter := #[
 
 def chapter15 : Chapter := #[
   ⟨"Then came to him from Jerusalem scribes and Pharisees, saying:", [.«jerusalem», .«jerusalem-douay», .«jesus», .«pharisee», .«pharisees»], []⟩, -- Mat.15.1
-  ⟨"Why do thy disciples transgress the tradition of the ancients? For they wash not their hands when they eat bread.", [], []⟩, -- Mat.15.2
+  ⟨"Why do thy disciples transgress the tradition of the ancients? For they wash not their hands when they eat bread.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.15.2
   ⟨"But he answering, said to them: Why do you also transgress the commandment of God for your tradition? For God said:", [.«god», .«lord»], []⟩, -- Mat.15.3
   ⟨"Honour thy father and mother: And: He that shall curse father or mother, let him die the death.", [], []⟩, -- Mat.15.4
   ⟨"But you say: Whosoever shall say to father or mother, The gift whatsoever proceedeth from me, shall profit thee.", [], []⟩, -- Mat.15.5
@@ -557,9 +557,9 @@ def chapter15 : Chapter := #[
   ⟨"Do you not understand, that whatsoever entereth into the mouth, goeth into the belly, and is cast out into the privy?", [], []⟩, -- Mat.15.17
   ⟨"But the things which proceed out of the mouth, come forth from the heart, and those things defile a man.", [], []⟩, -- Mat.15.18
   ⟨"For from the heart come forth evil thoughts, murders, adulteries, fornications, thefts, false testimonies, blasphemies.", [], []⟩, -- Mat.15.19
-  ⟨"These are the things that defile a man. But to eat with unwashed hands doth not defile a man.", [], []⟩, -- Mat.15.20
+  ⟨"These are the things that defile a man. But to eat with unwashed hands doth not defile a man.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.15.20
   ⟨"And Jesus went from thence, and retired into the coasts of Tyre and Sidon.", [.«jesus», .«jesus-douay», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mat.15.21
-  ⟨"And behold a woman of Canaan who came out of those coasts, crying out, said to him: Have mercy on me, O Lord, thou son of David: my daughter is grieviously troubled by the devil.", [.«canaan», .«david», .«david-douay», .«lord», .«lord-douay», .«syrophoenician-mother», .«tyre-daughter»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mat.15.22
+  ⟨"And behold a woman of Canaan who came out of those coasts, crying out, said to him: Have mercy on me, O Lord, thou son of David: my daughter is grievously troubled by the devil.", [.«canaan», .«david», .«david-douay», .«lord», .«lord-douay», .«syrophoenician-mother», .«tyre-daughter»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mat.15.22
   ⟨"Who answered her not a word. And his disciples came and besought him, saying: Send her away, for she crieth after us:", [.«syrophoenician-mother»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.15.23
   ⟨"And he answering, said: I was not sent but to the sheep that are lost of the house of Israel.", [.«israel», .«israel-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.15.24
   ⟨"But she came and adored him, saying: Lord, help me.", [.«lord», .«lord-douay», .«syrophoenician-mother»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.15.25
@@ -580,7 +580,7 @@ def chapter15 : Chapter := #[
 ]
 
 def chapter16 : Chapter := #[
-  ⟨"And there came to him the Pharisees and Sadduccees tempting: and they asked him to shew them a sign from heaven.", [.«pharisee», .«pharisees», .«sadduccees», .«sadducee»], []⟩, -- Mat.16.1
+  ⟨"And there came to him the Pharisees and Sadducees tempting: and they asked him to shew them a sign from heaven.", [.«pharisee», .«pharisees», .«sadducee», .«sadducees»], []⟩, -- Mat.16.1
   ⟨"But he answered and said to them: When it is evening, you say, It will be fair weather, for the sky is red.", [], [.«Floods & storms»]⟩, -- Mat.16.2
   ⟨"And in the morning: Today there will be a storm, for the sky is red and lowering. You know then how to discern the face of the sky: and can you not know the signs of the times?", [], [.«Floods & storms»]⟩, -- Mat.16.3
   ⟨"A wicked and adulterous generation seeketh after a sign: and a sign shall not be given it, but the sign of Jonas the prophet. And he left them, and went away.", [.«jonah»], []⟩, -- Mat.16.4
@@ -594,7 +594,7 @@ def chapter16 : Chapter := #[
   ⟨"Then they understood that he said not that they should beware of the leaven of bread, but of the doctrine of the Pharisees and Sadducees.", [.«pharisee», .«pharisees», .«sadducee», .«sadducees»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.16.12
   ⟨"And Jesus came into the quarters of Cesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is?", [.«caesarea-philippi», .«jesus», .«jesus-douay»], []⟩, -- Mat.16.13
   ⟨"But they said: Some John the Baptist, and other some Elias, and others Jeremias, or one of the prophets.", [.«baptist», .«elias», .«elijah», .«jeremiah», .«jeremias», .«john», .«john-douay»], []⟩, -- Mat.16.14
-  ⟨"Jesus saith to them: But whom do you say that I am?", [.«jesus-douay»], []⟩, -- Mat.16.15
+  ⟨"Jesus saith to them: But whom do you say that I am?", [.«jesus», .«jesus-douay»], []⟩, -- Mat.16.15
   ⟨"Simon Peter answered and said: Thou art Christ, the Son of the living God.", [.«god», .«jesus», .«lord», .«peter», .«simon-douay»], []⟩, -- Mat.16.16
   ⟨"And Jesus answering, said to him: Blessed art thou, Simon Bar-Jona: because flesh and blood hath not revealed it to thee, but my Father who is in heaven.", [.«jesus», .«jesus-douay», .«john-g2491k», .«peter», .«simon-douay»], []⟩, -- Mat.16.17
   ⟨"And I say to thee: That thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it.", [.«peter», .«sheol»], []⟩, -- Mat.16.18
@@ -612,7 +612,7 @@ def chapter16 : Chapter := #[
 
 def chapter17 : Chapter := #[
   ⟨"And after six days Jesus taketh unto him Peter and James, and John his brother, and bringeth them up into a high mountain apart:", [.«james», .«jesus», .«jesus-douay», .«john-douay», .«john-g2491h», .«peter»], []⟩, -- Mat.17.1
-  ⟨"And he was transfigured before them. And his face did shine as the sun: and his garments became white as snow.", [], []⟩, -- Mat.17.2
+  ⟨"And he was transfigured before them. And his face did shine as the sun: and his garments became white as snow.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.17.2
   ⟨"And behold there appeared to them Moses and Elias talking with him.", [.«elias», .«elijah», .«moses», .«moses-douay»], []⟩, -- Mat.17.3
   ⟨"And Peter answering, said to Jesus: Lord, it is good for us to be here: if thou wilt, let us make here three tabernacles, one for thee, and one for Moses, and one for Elias.", [.«elias», .«elijah», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«peter»], []⟩, -- Mat.17.4
   ⟨"And as he was yet speaking, behold a bright cloud overshadowed them. And lo, a voice out of the cloud, saying: This is my beloved Son, in whom I am well pleased: hear ye him.", [], []⟩, -- Mat.17.5
@@ -624,24 +624,24 @@ def chapter17 : Chapter := #[
   ⟨"But he answering, said to them: Elias indeed shall come, and restore all things.", [.«elias», .«elijah»], []⟩, -- Mat.17.11
   ⟨"But I say to you, that Elias is already come, and they knew him not, but have done unto him whatsoever they had a mind. So also the Son of man shall suffer from them.", [.«elias», .«elijah»], []⟩, -- Mat.17.12
   ⟨"Then the disciples understood, that he had spoken to them of John the Baptist.", [.«baptist», .«john», .«john-douay»], []⟩, -- Mat.17.13
-  ⟨"And when he was come to the multitude, there came to him a man falling down on his knees before him, saying: Lord, have pity on my son, for he is a lunatic, and suffereth much: for he falleth often into the fire, and often into the water.", [.«lord», .«lord-douay»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mat.17.14
-  ⟨"And I brought him to thy disciples, and they could not cure him.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.17.15
-  ⟨"Then Jesus answered and said: O unbelieving and perverse generation, how long shall I be with you? How long shall I suffer you? bring him hither to me.", [.«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.17.16
-  ⟨"And Jesus rebuked him, and the devil went out of him, and the child was cured from that hour.", [.«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.17.17
+  ⟨"And when he was come to the multitude, there came to him a man falling down on his knees before him, saying: Lord, have pity on my son, for he is a lunatic, and suffereth much: for he falleth often into the fire, and often into the water.", [.«boy-after-descent», .«father-after-descent», .«lord», .«lord-douay»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mat.17.14
+  ⟨"And I brought him to thy disciples, and they could not cure him.", [.«boy-after-descent», .«father-after-descent»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.17.15
+  ⟨"Then Jesus answered and said: O unbelieving and perverse generation, how long shall I be with you? How long shall I suffer you? bring him hither to me.", [.«boy-after-descent», .«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.17.16
+  ⟨"And Jesus rebuked him, and the devil went out of him, and the child was cured from that hour.", [.«boy-after-descent», .«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.17.17
   ⟨"Then came the disciples to Jesus secretly, and said: Why could not we cast him out?", [.«jesus», .«jesus-douay»], []⟩, -- Mat.17.18
-  ⟨"Jesus said to them: Because of your unbelief. For, amen I say to you, if you have faith as a grain of mustard seed, you shall say to this mountain, Remove from hence hither, and it shall remove; and nothing shall be impossible to you.", [.«jesus-douay»], []⟩, -- Mat.17.19
+  ⟨"Jesus said to them: Because of your unbelief. For, amen I say to you, if you have faith as a grain of mustard seed, you shall say to this mountain, Remove from hence hither, and it shall remove; and nothing shall be impossible to you.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.17.19
   ⟨"But this kind is not cast out but by prayer and fasting.", [], []⟩, -- Mat.17.20
   ⟨"And when they abode together in Galilee, Jesus said to them: The Son of man shall be betrayed into the hands of men:", [.«galilee», .«galilee-douay», .«jesus», .«jesus-douay»], []⟩, -- Mat.17.21
   ⟨"And they shall kill him, and the third day he shall rise again. And they were troubled exceedingly.", [], []⟩, -- Mat.17.22
-  ⟨"And when they were come to Capharnaum, they that received the didrachmas, came to Peter and said to him: Doth not your master pay the didrachmas?", [.«capernaum», .«capharnaum», .«peter»], [.«Sea of Galilee»]⟩, -- Mat.17.23
+  ⟨"And when they were come to Capharnaum, they that received the didrachmas, came to Peter and said to him: Doth not your master pay the didrachmas?", [.«capernaum», .«capharnaum», .«didrachma-collectors», .«peter»], [.«Sea of Galilee»]⟩, -- Mat.17.23
   ⟨"He said: Yes. And when he was come into the house, Jesus prevented him, saying: What is thy opinion, Simon? The kings of the earth, of whom do they receive tribute or custom? of their own children, or of strangers?", [.«jesus», .«jesus-douay», .«peter», .«simon-douay»], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mat.17.24
   ⟨"And he said: Of strangers. Jesus said to him: Then the children are free.", [.«jesus», .«jesus-douay», .«peter»], [.«Sea of Galilee», .«Fish & fishing»]⟩, -- Mat.17.25
-  ⟨"But that we may not scandalize them, go to the sea, and cast in a hook: and that fish which shall first come up, take: and when thou hast opened its mouth, thou shalt find a stater: take that, and give it to them for me and thee.", [], [.«Seas & shores», .«Fish & fishing», .«Sea of Galilee»]⟩ -- Mat.17.26
+  ⟨"But that we may not scandalize them, go to the sea, and cast in a hook: and that fish which shall first come up, take: and when thou hast opened its mouth, thou shalt find a stater: take that, and give it to them for me and thee.", [.«didrachma-collectors», .«jesus», .«peter»], [.«Seas & shores», .«Fish & fishing», .«Sea of Galilee»]⟩ -- Mat.17.26
 ]
 
 def chapter18 : Chapter := #[
   ⟨"At that hour the disciples came to Jesus, saying: Who thinkest thou is the greater in the kingdom of heaven?", [.«jesus», .«jesus-douay»], []⟩, -- Mat.18.1
-  ⟨"And Jesus calling unto him a little child, set him in the midst of them,", [.«jesus-douay»], []⟩, -- Mat.18.2
+  ⟨"And Jesus calling unto him a little child, set him in the midst of them,", [.«jesus», .«jesus-douay»], []⟩, -- Mat.18.2
   ⟨"And said: Amen I say to you, unless you be converted, and become as little children, you shall not enter into the kingdom of heaven.", [], []⟩, -- Mat.18.3
   ⟨"Whosoever therefore shall humble himself as this little child, he is the greater in the kingdom of heaven.", [], []⟩, -- Mat.18.4
   ⟨"And he that shall receive one such little child in my name, receiveth me.", [], []⟩, -- Mat.18.5
@@ -694,7 +694,7 @@ def chapter19 : Chapter := #[
   ⟨"But Jesus said to them: Suffer the little children, and forbid them not to come to me: for the kingdom of heaven is for such.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.19.14
   ⟨"And when he had imposed hands upon them, he departed from thence.", [], []⟩, -- Mat.19.15
   ⟨"And behold one came and said to him: Good master, what good shall I do that I may have life everlasting?", [], []⟩, -- Mat.19.16
-  ⟨"Who said to him: Why asketh thou me concerning good? One is good, God. But if thou wilt enter into life, keep the commandments.", [.«god», .«lord»], []⟩, -- Mat.19.17
+  ⟨"Who said to him: Why askest thou me concerning good? One is good, God. But if thou wilt enter into life, keep the commandments.", [.«god», .«lord»], []⟩, -- Mat.19.17
   ⟨"He said to him: Which? And Jesus said: Thou shalt do no murder, Thou shalt not commit adultery, Thou shalt not steal, Thou shalt not bear false witness.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.19.18
   ⟨"Honour thy father and thy mother: and, Thou shalt love thy neighbor as thyself.", [], []⟩, -- Mat.19.19
   ⟨"The young man saith to him: All these I have kept from my youth, what is yet wanting to me?", [], []⟩, -- Mat.19.20
@@ -735,7 +735,7 @@ def chapter20 : Chapter := #[
   ⟨"And Jesus answering, said: You know not what you ask. Can you drink the chalice that I shall drink? They say to him: We can.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.20.22
   ⟨"He saith to them: My chalice indeed you shall drink; but to sit on my right or left hand, is not mine to give to you, but to them for whom it is prepared by my Father.", [], []⟩, -- Mat.20.23
   ⟨"And the ten hearing it, were moved with indignation against the two brethren.", [], []⟩, -- Mat.20.24
-  ⟨"But Jesus called them to him, and said: You know that the princes of the Gentiles lord it over them; and they that are the greater, exercise power upon them.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.20.25
+  ⟨"But Jesus called them to him, and said: You know that the princes of the Gentiles lord it over them; and they that are the greater, exercise power upon them.", [.«gentile», .«jesus», .«jesus-douay»], []⟩, -- Mat.20.25
   ⟨"It shall not be so among you: but whosoever will be the greater among you, let him be your minister:", [], []⟩, -- Mat.20.26
   ⟨"And he that will be first among you, shall be your servant.", [], []⟩, -- Mat.20.27
   ⟨"Even as the Son of man is not come to be ministered unto, but to minister, and to give his life a redemption for many.", [], []⟩, -- Mat.20.28
@@ -816,7 +816,7 @@ def chapter22 : Chapter := #[
   ⟨"Tell us therefore what dost thou think, is it lawful to give tribute to Caesar, or not?", [.«caesar», .«tiberius»], []⟩, -- Mat.22.17
   ⟨"But Jesus knowing their wickedness, said: Why do you tempt me, ye hypocrites?", [.«jesus», .«jesus-douay»], []⟩, -- Mat.22.18
   ⟨"Shew me the coin of the tribute. And they offered him a penny.", [], []⟩, -- Mat.22.19
-  ⟨"And Jesus saith to them: Whose image and inscription is this?", [.«jesus-douay»], []⟩, -- Mat.22.20
+  ⟨"And Jesus saith to them: Whose image and inscription is this?", [.«jesus», .«jesus-douay»], []⟩, -- Mat.22.20
   ⟨"They say to him: Caesar’s. Then he saith to them: Render therefore to Caesar the things that are Caesar’s; and to God, the things that are God’s.", [.«caesar», .«god», .«lord», .«tiberius»], []⟩, -- Mat.22.21
   ⟨"And hearing this they wondered, and leaving him, went their ways.", [], []⟩, -- Mat.22.22
   ⟨"That day there came to him the Sadducees, who say there is no resurrection; and asked him,", [.«sadducee», .«sadducees»], []⟩, -- Mat.22.23
@@ -833,7 +833,7 @@ def chapter22 : Chapter := #[
   ⟨"But the Pharisees hearing that he had silenced the Sadducees, came together:", [.«pharisee», .«pharisees», .«sadducee», .«sadducees»], []⟩, -- Mat.22.34
   ⟨"And one of them, a doctor of the law, asking him, tempting him:", [], []⟩, -- Mat.22.35
   ⟨"Master, which is the greatest commandment in the law?", [], []⟩, -- Mat.22.36
-  ⟨"Jesus said to him: Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole mind.", [.«god», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Mat.22.37
+  ⟨"Jesus said to him: Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole mind.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Mat.22.37
   ⟨"This is the greatest and the first commandment.", [], []⟩, -- Mat.22.38
   ⟨"And the second is like to this: Thou shalt love thy neighbor as thyself.", [], []⟩, -- Mat.22.39
   ⟨"On these two commandments dependeth the whole law and the prophets.", [], []⟩, -- Mat.22.40
@@ -855,7 +855,7 @@ def chapter23 : Chapter := #[
   ⟨"And salutations in the market place, and to be called by men, Rabbi.", [.«rabbi»], []⟩, -- Mat.23.7
   ⟨"But be not you called Rabbi. For one is your master; and all you are brethren.", [.«rabbi»], []⟩, -- Mat.23.8
   ⟨"And call none your father upon earth; for one is your father, who is in heaven.", [], []⟩, -- Mat.23.9
-  ⟨"Neither be ye called masters; for one is you master, Christ.", [.«jesus»], []⟩, -- Mat.23.10
+  ⟨"Neither be ye called masters; for one is your master, Christ.", [.«jesus»], []⟩, -- Mat.23.10
   ⟨"He that is the greatest among you shall be your servant.", [], []⟩, -- Mat.23.11
   ⟨"And whosoever shall exalt himself shall be humbled: and he that shall humble himself shall be exalted.", [], []⟩, -- Mat.23.12
   ⟨"But woe to you scribes and Pharisees, hypocrites; because you shut the kingdom of heaven against men, for you yourselves do not enter in; and those that are going in, you suffer not to enter.", [.«pharisee», .«pharisees»], []⟩, -- Mat.23.13
@@ -866,7 +866,7 @@ def chapter23 : Chapter := #[
   ⟨"And whosoever shall swear by the altar, it is nothing; but whosoever shall swear by the gift that is upon it, is a debtor.", [], []⟩, -- Mat.23.18
   ⟨"Ye blind: for whether is greater, the gift, or the altar that sanctifieth the gift?", [], []⟩, -- Mat.23.19
   ⟨"He therefore that sweareth by the altar, sweareth by it, and by all things that are upon it:", [], []⟩, -- Mat.23.20
-  ⟨"And whosoever shall swear by temple, sweareth by it, and by him that dwelleth in it:", [], []⟩, -- Mat.23.21
+  ⟨"And whosoever shall swear by the temple, sweareth by it, and by him that dwelleth in it:", [], []⟩, -- Mat.23.21
   ⟨"And he that sweareth by heaven, sweareth by the throne of God, and by him that sitteth thereon.", [.«god», .«lord»], []⟩, -- Mat.23.22
   ⟨"Woe to you scribes and Pharisees, hypocrites; because you tithe mint, and anise, and cummin, and have left the weightier things of the law; judgment, and mercy, and faith. These things you ought to have done, and not to leave those undone.", [.«pharisee», .«pharisees»], []⟩, -- Mat.23.23
   ⟨"Blind guides, who strain out a gnat, and swallow a camel.", [], []⟩, -- Mat.23.24
@@ -880,10 +880,10 @@ def chapter23 : Chapter := #[
   ⟨"Fill ye up then the measure of your fathers.", [], []⟩, -- Mat.23.32
   ⟨"You serpents, generation of vipers, how will you flee from the judgment of hell?", [.«sheol»], []⟩, -- Mat.23.33
   ⟨"Therefore behold I send to you prophets, and wise men, and scribes: and some of them you will put to death and crucify, and some you will scourge in your synagogues, and persecute from city to city:", [], []⟩, -- Mat.23.34
-  ⟨"That upon you may come all the just blood that hath been shed upon the earth, from the blood of Abel the just, even unto the blood of Zacharias the son of Barachias, whom you killed between the temple and the altar.", [.«abel», .«jehoiada», .«zacharias», .«zechariah-h2148w»], []⟩, -- Mat.23.35
+  ⟨"That upon you may come all the just blood that hath been shed upon the earth, from the blood of Abel the just, even unto the blood of Zacharias the son of Barachias, whom you killed between the temple and the altar.", [.«abel», .«barachias-matthew», .«zacharias», .«zacharias-matthew»], []⟩, -- Mat.23.35
   ⟨"Amen I say to you, all these things shall come upon this generation.", [], []⟩, -- Mat.23.36
   ⟨"Jerusalem, Jerusalem, thou that killest the prophets, and stonest them that are sent unto thee, how often would I have gathered together thy children, as the hen doth gather her chickens under her wings, and thou wouldest not?", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Mat.23.37
-  ⟨"Behold, you house shall be left to you, desolate.", [], []⟩, -- Mat.23.38
+  ⟨"Behold, your house shall be left to you, desolate.", [], []⟩, -- Mat.23.38
   ⟨"For I say to you, you shall not see me henceforth till you say: Blessed is he that cometh in the name of the Lord.", [.«lord», .«lord-douay»], []⟩ -- Mat.23.39
 ]
 
@@ -976,16 +976,16 @@ def chapter25 : Chapter := #[
   ⟨"And all nations shall be gathered together before him, and he shall separate them one from another, as the shepherd separateth the sheep from the goats:", [], []⟩, -- Mat.25.32
   ⟨"And he shall set the sheep on his right hand, but the goats on his left.", [], []⟩, -- Mat.25.33
   ⟨"Then shall the king say to them that shall be on his right hand: Come, ye blessed of my Father, possess you the kingdom prepared for you from the foundation of the world.", [], []⟩, -- Mat.25.34
-  ⟨"For I was hungry, and you gave me to eat; I was thirsty, and you gave me to drink; I was a stranger, and you took me in:", [], []⟩, -- Mat.25.35
+  ⟨"For I was hungry, and you gave me to eat; I was thirsty, and you gave me to drink; I was a stranger, and you took me in:", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.25.35
   ⟨"Naked, and you covered me: sick, and you visited me: I was in prison, and you came to me.", [], []⟩, -- Mat.25.36
-  ⟨"Then shall the just answer him, saying: Lord, when did we see thee hungry, and fed thee; thirsty, and gave thee drink?", [.«lord», .«lord-douay»], []⟩, -- Mat.25.37
+  ⟨"Then shall the just answer him, saying: Lord, when did we see thee hungry, and fed thee; thirsty, and gave thee drink?", [.«lord», .«lord-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.25.37
   ⟨"And when did we see thee a stranger, and took thee in? or naked, and covered thee?", [], []⟩, -- Mat.25.38
   ⟨"Or when did we see thee sick or in prison, and came to thee?", [], []⟩, -- Mat.25.39
   ⟨"And the king answering, shall say to them: Amen I say to you, as long as you did it to one of these my least brethren, you did it to me.", [], []⟩, -- Mat.25.40
   ⟨"Then he shall say to them also that shall be on his left hand: Depart from me, you cursed, into everlasting fire which was prepared for the devil and his angels.", [.«satan»], []⟩, -- Mat.25.41
-  ⟨"For I was hungry, and you gave me not to eat: I was thirsty, and you gave me not to drink.", [], []⟩, -- Mat.25.42
+  ⟨"For I was hungry, and you gave me not to eat: I was thirsty, and you gave me not to drink.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.25.42
   ⟨"I was a stranger, and you took me not in: naked, and you covered me not: sick and in prison, and you did not visit me.", [], []⟩, -- Mat.25.43
-  ⟨"Then they also shall answer him, saying: Lord, when did we see thee hungry, or thirsty, or a stranger, or naked, or sick, or in prison, and did not minister to thee?", [.«lord», .«lord-douay»], []⟩, -- Mat.25.44
+  ⟨"Then they also shall answer him, saying: Lord, when did we see thee hungry, or thirsty, or a stranger, or naked, or sick, or in prison, and did not minister to thee?", [.«lord», .«lord-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.25.44
   ⟨"Then he shall answer them, saying: Amen I say to you, as long as you did it not to one of these least, neither did you do it to me.", [], []⟩, -- Mat.25.45
   ⟨"And these shall go into everlasting punishment: but the just, into life everlasting.", [], []⟩ -- Mat.25.46
 ]
@@ -997,18 +997,18 @@ def chapter26 : Chapter := #[
   ⟨"And they consulted together, that by subtilty they might apprehend Jesus, and put him to death.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.26.4
   ⟨"But they said: Not on the festival day, lest perhaps there should be a tumult among the people.", [], []⟩, -- Mat.26.5
   ⟨"And when Jesus was in Bethania, in the house of Simon the leper,", [.«bethania», .«bethany», .«jesus», .«jesus-douay», .«simon», .«simon-douay»], []⟩, -- Mat.26.6
-  ⟨"There came to him a woman having an alabaster box of precious ointment, and poured it on his head as he was at table.", [], []⟩, -- Mat.26.7
+  ⟨"There came to him a woman having an alabaster box of precious ointment, and poured it on his head as he was at table.", [.«woman-bethany»], []⟩, -- Mat.26.7
   ⟨"And the disciples seeing it, had indignation, saying: To what purpose is this waste?", [], []⟩, -- Mat.26.8
   ⟨"For this might have been sold for much, and given to the poor.", [], []⟩, -- Mat.26.9
-  ⟨"And Jesus knowing it, said to them: Why do you trouble this woman? for she hath wrought a good work upon me.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.26.10
+  ⟨"And Jesus knowing it, said to them: Why do you trouble this woman? for she hath wrought a good work upon me.", [.«jesus», .«jesus-douay», .«woman-bethany»], []⟩, -- Mat.26.10
   ⟨"For the poor you have always with you: but me you have not always.", [], []⟩, -- Mat.26.11
-  ⟨"For she in pouring this ointment upon my body, hath done it for my burial.", [], []⟩, -- Mat.26.12
-  ⟨"Amen I say to you, wheresoever this gospel shall be preached in the whole world, that also which she hath done, shall be told for a memory of her.", [], []⟩, -- Mat.26.13
+  ⟨"For she in pouring this ointment upon my body, hath done it for my burial.", [.«woman-bethany»], []⟩, -- Mat.26.12
+  ⟨"Amen I say to you, wheresoever this gospel shall be preached in the whole world, that also which she hath done, shall be told for a memory of her.", [.«woman-bethany»], []⟩, -- Mat.26.13
   ⟨"Then went one of the twelve, who was called Judas Iscariot, to the chief priests,", [.«judas», .«judas-douay»], []⟩, -- Mat.26.14
   ⟨"And said to them: What will you give me, and I will deliver him unto you? But they appointed him thirty pieces of silver.", [], []⟩, -- Mat.26.15
   ⟨"And from thenceforth he sought opportunity to betray him.", [], []⟩, -- Mat.26.16
   ⟨"And on the first day of the Azymes, the disciples came to Jesus, saying: Where wilt thou that we prepare for thee to eat the pasch?", [.«azymes», .«jesus», .«jesus-douay», .«passover»], []⟩, -- Mat.26.17
-  ⟨"But Jesus said: Go ye into the city to a certain man, and say to him: the master saith, My time is near at hand, with thee I make the pasch with my disciples.", [.«jesus-douay», .«passover»], []⟩, -- Mat.26.18
+  ⟨"But Jesus said: Go ye into the city to a certain man, and say to him: the master saith, My time is near at hand, with thee I make the pasch with my disciples.", [.«jesus», .«jesus-douay», .«passover», .«passover-host»], []⟩, -- Mat.26.18
   ⟨"And the disciples did as Jesus appointed to them, and they prepared the pasch.", [.«jesus», .«jesus-douay», .«passover»], []⟩, -- Mat.26.19
   ⟨"But when it was evening, he sat down with his twelve disciples.", [], []⟩, -- Mat.26.20
   ⟨"And whilst they were eating, he said: Amen I say to you, that one of you is about to betray me.", [], []⟩, -- Mat.26.21
@@ -1055,7 +1055,7 @@ def chapter26 : Chapter := #[
   ⟨"And the high priest rising up, said to him: Answerest thou nothing to the things which these witness against thee?", [], []⟩, -- Mat.26.62
   ⟨"But Jesus held his peace. And the high priest said to him: I adjure thee by the living God, that thou tell us if thou be the Christ the Son of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Mat.26.63
   ⟨"Jesus saith to him: Thou hast said it. Nevertheless I say to you, hereafter you shall see the Son of man sitting on the right hand of the power of God, and coming in the clouds of heaven.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Mat.26.64
-  ⟨"Then the high priests rent his garments, saying: He hath blasphemed; what further need have we of witnesses? Behold, now you have heard the blasphemy:", [], []⟩, -- Mat.26.65
+  ⟨"Then the high priest rent his garments, saying: He hath blasphemed; what further need have we of witnesses? Behold, now you have heard the blasphemy:", [], []⟩, -- Mat.26.65
   ⟨"What think you? But they answering, said: He is guilty of death.", [], []⟩, -- Mat.26.66
   ⟨"Then did they spit in his face, and buffeted him: and others struck his face with the palms of their hands,", [], []⟩, -- Mat.26.67
   ⟨"Saying: Prophesy unto us, O Christ, who is he that struck thee?", [.«jesus»], []⟩, -- Mat.26.68
@@ -1087,7 +1087,7 @@ def chapter27 : Chapter := #[
   ⟨"And he had then a notorious prisoner, that was called Barabbas.", [.«barabbas»], []⟩, -- Mat.27.16
   ⟨"They therefore being gathered together, Pilate said: Whom will you that I release to you, Barabbas, or Jesus that is called Christ?", [.«barabbas», .«jesus», .«jesus-douay», .«pilate»], []⟩, -- Mat.27.17
   ⟨"For he knew that for envy they had delivered him.", [], []⟩, -- Mat.27.18
-  ⟨"And as he was sitting in the place of judgment, his wife sent to him, saying: Have thou nothing to do with that just man; for I have suffered many things this day in a dream because of him.", [], []⟩, -- Mat.27.19
+  ⟨"And as he was sitting in the place of judgment, his wife sent to him, saying: Have thou nothing to do with that just man; for I have suffered many things this day in a dream because of him.", [.«pilate», .«pilate-wife»], []⟩, -- Mat.27.19
   ⟨"But the chief priests and ancients persuaded the people, that they should ask Barabbas, and make Jesus away.", [.«barabbas», .«jesus», .«jesus-douay»], []⟩, -- Mat.27.20
   ⟨"And the governor answering, said to them: Whether will you of the two to be released unto you? But they said, Barabbas.", [.«barabbas»], []⟩, -- Mat.27.21
   ⟨"Pilate saith to them: What shall I do then with Jesus that is called Christ? They say all: Let him be crucified.", [.«jesus», .«jesus-douay», .«pilate»], []⟩, -- Mat.27.22
@@ -1122,14 +1122,14 @@ def chapter27 : Chapter := #[
   ⟨"And behold the veil of the temple was rent in two from the top even to the bottom, and the earth quaked, and the rocks were rent.", [], []⟩, -- Mat.27.51
   ⟨"And the graves were opened: and many bodies of the saints that had slept arose,", [], []⟩, -- Mat.27.52
   ⟨"And coming out of the tombs after his resurrection, came into the holy city, and appeared to many.", [], []⟩, -- Mat.27.53
-  ⟨"Now the centurion and they that were with him watching Jesus, having seen the earthquake, and the things that were done, were sore afraid, saying: Indeed this was the Son of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Mat.27.54
+  ⟨"Now the centurion and they that were with him watching Jesus, having seen the earthquake, and the things that were done, were sore afraid, saying: Indeed this was the Son of God.", [.«centurion-cross», .«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Mat.27.54
   ⟨"And there were there many women afar off, who had followed Jesus from Galilee, ministering unto him:", [.«galilee», .«galilee-douay», .«jesus», .«jesus-douay»], []⟩, -- Mat.27.55
-  ⟨"Among whom was Mary Magdalen, and Mary the mother of James and Joseph, and the mother of the sons of Zebedee.", [.«james-g2385h», .«joseph-douay», .«joses», .«magadan», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«zebedee»], []⟩, -- Mat.27.56
-  ⟨"And when it was evening, there came a certain rich man of Arimathea, named Joseph, who also himself was a disciple of Jesus.", [.«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501i», .«mizpah»], []⟩, -- Mat.27.57
+  ⟨"Among whom was Mary Magdalen, and Mary the mother of James and Joseph, and the mother of the sons of Zebedee.", [.«james-g2385h», .«joseph-douay», .«joses», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«salome», .«zebedee»], []⟩, -- Mat.27.56
+  ⟨"And when it was evening, there came a certain rich man of Arimathea, named Joseph, who also himself was a disciple of Jesus.", [.«arimathea», .«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501i»], []⟩, -- Mat.27.57
   ⟨"He went to Pilate, and asked the body of Jesus. Then Pilate commanded that the body should be delivered.", [.«jesus», .«jesus-douay», .«pilate»], []⟩, -- Mat.27.58
   ⟨"And Joseph taking the body, wrapped it up in a clean linen cloth.", [.«joseph-douay», .«joseph-g2501i»], []⟩, -- Mat.27.59
   ⟨"And laid it in his own new monument, which he had hewed out in a rock. And he rolled a great stone to the door of the monument, and went his way.", [], []⟩, -- Mat.27.60
-  ⟨"And there was there Mary Magdalen, and the other Mary sitting over against the sepulchre.", [.«magadan», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Mat.27.61
+  ⟨"And there was there Mary Magdalen, and the other Mary sitting over against the sepulchre.", [.«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Mat.27.61
   ⟨"And the next day, which followed the day of preparation, the chief priests and the Pharisees came together to Pilate,", [.«pharisee», .«pharisees», .«pilate», .«preparation-festival»], []⟩, -- Mat.27.62
   ⟨"Saying: Sir, we have remembered, that that seducer said, while he was yet alive: After three days I will rise again.", [.«sir»], []⟩, -- Mat.27.63
   ⟨"Command therefore the sepulchre to be guarded until the third day: lest perhaps his disciples come and steal him away, and say to the people: He is risen from the dead; and the last error shall be worse than the first.", [], []⟩, -- Mat.27.64
@@ -1138,9 +1138,9 @@ def chapter27 : Chapter := #[
 ]
 
 def chapter28 : Chapter := #[
-  ⟨"And in the end of the sabbath, when it began to dawn towards the first day of the week, came Mary Magdalen and the other Mary, to see the sepulchre.", [.«magadan», .«magdalen», .«mary-g3137k», .«mary-magdalene», .«sabbath»], []⟩, -- Mat.28.1
+  ⟨"And in the end of the sabbath, when it began to dawn towards the first day of the week, came Mary Magdalen and the other Mary, to see the sepulchre.", [.«magdalen», .«mary-g3137k», .«mary-magdalene», .«sabbath»], []⟩, -- Mat.28.1
   ⟨"And behold there was a great earthquake. For an angel of the Lord descended from heaven, and coming, rolled back the stone, and sat upon it.", [.«lord», .«lord-douay»], []⟩, -- Mat.28.2
-  ⟨"And his countenance was as lightning, and his raiment as snow.", [], []⟩, -- Mat.28.3
+  ⟨"And his countenance was as lightning, and his raiment as snow.", [], [.«Water in the Synoptic Gospels»]⟩, -- Mat.28.3
   ⟨"And for fear of him, the guards were struck with terror, and became as dead men.", [], []⟩, -- Mat.28.4
   ⟨"And the angel answering, said to the women: Fear not you; for I know that you seek Jesus who was crucified.", [.«jesus», .«jesus-douay»], []⟩, -- Mat.28.5
   ⟨"He is not here, for he is risen, as he said. Come, and see the place where the Lord was laid.", [.«lord», .«lord-douay»], []⟩, -- Mat.28.6
@@ -1154,7 +1154,7 @@ def chapter28 : Chapter := #[
   ⟨"And if the governor shall hear this, we will persuade him, and secure you.", [], []⟩, -- Mat.28.14
   ⟨"So they taking the money, did as they were taught: and this word was spread abroad among the Jews even unto this day.", [.«jews», .«judah»], []⟩, -- Mat.28.15
   ⟨"And the eleven disciples went into Galilee, unto the mountain where Jesus had appointed them.", [.«galilee», .«galilee-douay», .«jesus», .«jesus-douay»], []⟩, -- Mat.28.16
-  ⟨"And seeing them they adored: but some doubted.", [], []⟩, -- Mat.28.17
+  ⟨"And seeing him they adored: but some doubted.", [], []⟩, -- Mat.28.17
   ⟨"And Jesus coming, spoke to them, saying: All power is given to me in heaven and in earth.", [.«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.28.18
   ⟨"Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.", [], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mat.28.19
   ⟨"Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world.", [], [.«Water in the Synoptic Gospels»]⟩ -- Mat.28.20

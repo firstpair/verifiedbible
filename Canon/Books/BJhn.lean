@@ -867,7 +867,7 @@ def chapter19 : Chapter := #[
   ⟨"Pilate answered: What I have written, I have written.", [.«pilate»], []⟩, -- Jhn.19.22
   ⟨"The soldiers therefore, when they had crucified him, took his garments, (and they made four parts, to every soldier a part,) and also his coat. Now the coat was without seam, woven from the top throughout.", [.«jesus»], []⟩, -- Jhn.19.23
   ⟨"They said then one to another: Let us not cut it, but let us cast lots for it, whose it shall be; that the scripture might be fulfilled, saying: They have parted my garments among them, and upon my vesture they have cast lot. And the soldiers indeed did these things.", [], []⟩, -- Jhn.19.24
-  ⟨"Now there stood by the cross of Jesus, his mother, and his mother’s sister, Mary of Cleophas, and Mary Magdalen.", [.«alphaeus», .«jesus», .«jesus-douay», .«magadan», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Jhn.19.25
+  ⟨"Now there stood by the cross of Jesus, his mother, and his mother’s sister, Mary of Cleophas, and Mary Magdalen.", [.«alphaeus», .«jesus», .«jesus-douay», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Jhn.19.25
   ⟨"When Jesus therefore had seen his mother and the disciple standing whom he loved, he saith to his mother: Woman, behold thy son.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.19.26
   ⟨"After that, he saith to the disciple: Behold thy mother. And from that hour, the disciple took her to his own.", [], []⟩, -- Jhn.19.27
   ⟨"Afterwards, Jesus knowing that all things were now accomplished, that the scripture might be fulfilled, said: I thirst.", [.«jesus», .«jesus-douay»], [.«Water in John»]⟩, -- Jhn.19.28
@@ -880,7 +880,7 @@ def chapter19 : Chapter := #[
   ⟨"And he that saw it, hath given testimony, and his testimony is true. And he knoweth that he saith true; that you also may believe.", [], [.«Water in John»]⟩, -- Jhn.19.35
   ⟨"For these things were done, that the scripture might be fulfilled: You shall not break a bone of him.", [], [.«Water in John»]⟩, -- Jhn.19.36
   ⟨"And again another scripture saith: They shall look on him whom they pierced.", [], [.«Water in John»]⟩, -- Jhn.19.37
-  ⟨"And after these things, Joseph of Arimathea (because he was a disciple of Jesus, but secretly for fear of the Jews) besought Pilate that he might take away the body of Jesus. And Pilate gave leave. He came therefore, and took the body of Jesus.", [.«jesus», .«jesus-douay», .«jews», .«joseph-douay», .«joseph-g2501i», .«judah», .«mizpah», .«pilate»], []⟩, -- Jhn.19.38
+  ⟨"And after these things, Joseph of Arimathea (because he was a disciple of Jesus, but secretly for fear of the Jews) besought Pilate that he might take away the body of Jesus. And Pilate gave leave. He came therefore, and took the body of Jesus.", [.«arimathea», .«jesus», .«jesus-douay», .«jews», .«joseph-douay», .«joseph-g2501i», .«judah», .«pilate»], []⟩, -- Jhn.19.38
   ⟨"And Nicodemus also came, (he who at the first came to Jesus by night,) bringing a mixture of myrrh and aloes, about an hundred pound weight.", [.«jesus», .«jesus-douay», .«nicodemus»], []⟩, -- Jhn.19.39
   ⟨"They took therefore the body of Jesus, and bound it in linen cloths, with the spices, as the manner of the Jews is to bury.", [.«jesus», .«jesus-douay», .«jews», .«judah»], []⟩, -- Jhn.19.40
   ⟨"Now there was in the place where he was crucified, a garden; and in the garden a new sepulchre, wherein no man yet had been laid.", [], []⟩, -- Jhn.19.41
@@ -888,7 +888,7 @@ def chapter19 : Chapter := #[
 ]
 
 def chapter20 : Chapter := #[
-  ⟨"And on the first day of the week, Mary Magdalen cometh early, when it was yet dark, unto the sepulchre; and she saw the stone taken away from the sepulchre.", [.«magadan», .«magdalen», .«mary-magdalene», .«sabbath»], []⟩, -- Jhn.20.1
+  ⟨"And on the first day of the week, Mary Magdalen cometh early, when it was yet dark, unto the sepulchre; and she saw the stone taken away from the sepulchre.", [.«magdalen», .«mary-magdalene», .«sabbath»], []⟩, -- Jhn.20.1
   ⟨"She ran, therefore, and cometh to Simon Peter, and to the other disciple whom Jesus loved, and saith to them: They have taken away the Lord out of the sepulchre, and we know not where they have laid him.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«peter», .«simon-douay»], []⟩, -- Jhn.20.2
   ⟨"Peter therefore went out, and that other disciple, and they came to the sepulchre.", [.«peter»], []⟩, -- Jhn.20.3
   ⟨"And they both ran together, and that other disciple did outrun Peter, and came first to the sepulchre.", [.«peter»], []⟩, -- Jhn.20.4
@@ -905,7 +905,7 @@ def chapter20 : Chapter := #[
   ⟨"Jesus saith to her: Woman, why weepest thou? whom seekest thou? She, thinking it was the gardener, saith to him: Sir, if thou hast taken him hence, tell me where thou hast laid him, and I will take him away.", [.«jesus», .«jesus-douay», .«sir»], []⟩, -- Jhn.20.15
   ⟨"Jesus saith to her: Mary. She turning, saith to him: Rabboni (which is to say, Master).", [.«aramaic», .«jesus», .«jesus-douay», .«mary-magdalene», .«rabbi»], []⟩, -- Jhn.20.16
   ⟨"Jesus saith to her: Do not touch me, for I am not yet ascended to my Father. But go to my brethren, and say to them: I ascend to my Father and to your Father, to my God and your God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Jhn.20.17
-  ⟨"Mary Magdalen cometh, and telleth the disciples: I have seen the Lord, and these things he said to me.", [.«lord», .«lord-douay», .«magadan», .«magdalen», .«mary-magdalene»], []⟩, -- Jhn.20.18
+  ⟨"Mary Magdalen cometh, and telleth the disciples: I have seen the Lord, and these things he said to me.", [.«lord», .«lord-douay», .«magdalen», .«mary-magdalene»], []⟩, -- Jhn.20.18
   ⟨"Now when it was late that same day, the first of the week, and the doors were shut, where the disciples were gathered together, for fear of the Jews, Jesus came and stood in the midst, and said to them: Peace be to you.", [.«jesus», .«jesus-douay», .«jews», .«judah», .«sabbath»], []⟩, -- Jhn.20.19
   ⟨"And when he had said this, he shewed them his hands and his side. The disciples therefore were glad, when they saw the Lord.", [.«lord», .«lord-douay»], []⟩, -- Jhn.20.20
   ⟨"He said therefore to them again: Peace be to you. As the Father hath sent me, I also send you.", [.«jesus»], []⟩, -- Jhn.20.21

@@ -328,15 +328,15 @@ def chapter6 : Chapter := #[
 
 def chapter7 : Chapter := #[
   ⟨"And when he had finished all his words in the hearing of the people, he entered into Capharnaum.", [.«capernaum», .«capharnaum»], []⟩, -- Luk.7.1
-  ⟨"And the servant of a certain centurion, who was dear to him, being sick, was ready to die.", [], []⟩, -- Luk.7.2
-  ⟨"And when he had heard of Jesus, he sent unto him the ancients of the Jews, desiring him to come and heal his servant.", [.«jesus», .«jesus-douay», .«jews», .«judah»], []⟩, -- Luk.7.3
-  ⟨"And when they came to Jesus, they besought him earnestly, saying to him: He is worthy that thou shouldest do this for him.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.7.4
-  ⟨"For he loveth our nation; and he hath built us a synagogue.", [], []⟩, -- Luk.7.5
-  ⟨"And Jesus went with them. And when he was now not far from the house, the centurion sent his friends to him, saying: Lord, trouble not thyself; for I am not worthy that thou shouldest enter under my roof.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Luk.7.6
-  ⟨"For which cause neither did I think myself worthy to come to thee; but say the word, and my servant shall be healed.", [], []⟩, -- Luk.7.7
-  ⟨"For I also am a man subject to authority, having under me soldiers: and I say to one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doth it.", [], []⟩, -- Luk.7.8
-  ⟨"Which Jesus hearing, marvelled: and turning about to the multitude that followed him, he said: Amen I say to you, I have not found so great faith, not even in Israel.", [.«israel», .«israel-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.7.9
-  ⟨"And they who were sent, being returned to the house, found the servant whole who had been sick.", [], []⟩, -- Luk.7.10
+  ⟨"And the servant of a certain centurion, who was dear to him, being sick, was ready to die.", [.«centurion-capernaum», .«servant-capernaum»], []⟩, -- Luk.7.2
+  ⟨"And when he had heard of Jesus, he sent unto him the ancients of the Jews, desiring him to come and heal his servant.", [.«centurion-capernaum», .«jesus», .«jesus-douay», .«jews», .«judah», .«servant-capernaum»], []⟩, -- Luk.7.3
+  ⟨"And when they came to Jesus, they besought him earnestly, saying to him: He is worthy that thou shouldest do this for him.", [.«centurion-capernaum», .«jesus», .«jesus-douay»], []⟩, -- Luk.7.4
+  ⟨"For he loveth our nation; and he hath built us a synagogue.", [.«centurion-capernaum»], []⟩, -- Luk.7.5
+  ⟨"And Jesus went with them. And when he was now not far from the house, the centurion sent his friends to him, saying: Lord, trouble not thyself; for I am not worthy that thou shouldest enter under my roof.", [.«centurion-capernaum», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Luk.7.6
+  ⟨"For which cause neither did I think myself worthy to come to thee; but say the word, and my servant shall be healed.", [.«centurion-capernaum», .«servant-capernaum»], []⟩, -- Luk.7.7
+  ⟨"For I also am a man subject to authority, having under me soldiers: and I say to one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doth it.", [.«centurion-capernaum»], []⟩, -- Luk.7.8
+  ⟨"Which Jesus hearing, marvelled: and turning about to the multitude that followed him, he said: Amen I say to you, I have not found so great faith, not even in Israel.", [.«centurion-capernaum», .«israel», .«israel-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.7.9
+  ⟨"And they who were sent, being returned to the house, found the servant whole who had been sick.", [.«centurion-capernaum», .«servant-capernaum»], []⟩, -- Luk.7.10
   ⟨"And it came to pass afterwards, that he went into a city that is called Naim; and there went with him his disciples, and a great multitude.", [.«naim», .«nain»], []⟩, -- Luk.7.11
   ⟨"And when he came nigh to the gate of the city, behold a dead man was carried out, the only son of his mother; and she was a widow: and a great multitude of the city was with her.", [], []⟩, -- Luk.7.12
   ⟨"Whom when the Lord had seen, being moved with mercy towards her, he said to her: Weep not.", [.«lord», .«lord-douay»], []⟩, -- Luk.7.13
@@ -381,7 +381,7 @@ def chapter7 : Chapter := #[
 
 def chapter8 : Chapter := #[
   ⟨"And it came to pass afterwards, that he travelled through the cities and towns, preaching and evangelizing the kingdom of God; and the twelve with him:", [.«god», .«lord»], []⟩, -- Luk.8.1
-  ⟨"And certain women who had been healed of evil spirits and infirmities; Mary who is called Magdalen, out of whom seven devils were gone forth,", [.«magadan», .«magdalen», .«mary-magdalene»], []⟩, -- Luk.8.2
+  ⟨"And certain women who had been healed of evil spirits and infirmities; Mary who is called Magdalen, out of whom seven devils were gone forth,", [.«magdalen», .«mary-magdalene»], []⟩, -- Luk.8.2
   ⟨"And Joanna the wife of Chusa, Herod’s steward, and Susanna, and many others who ministered unto him of their substance.", [.«chusa», .«chuza», .«herod», .«joanna», .«susanna»], []⟩, -- Luk.8.3
   ⟨"And when a very great multitude was gathered together, and hastened out of the cities unto him, he spoke by a similitude.", [], []⟩, -- Luk.8.4
   ⟨"The sower went out to sow his seed. And as he sowed, some fell by the way side, and it was trodden down, and the fowls of the air devoured it.", [], []⟩, -- Luk.8.5
@@ -476,12 +476,12 @@ def chapter9 : Chapter := #[
   ⟨"And a voice came out of the cloud, saying: This is my beloved Son; hear him.", [], []⟩, -- Luk.9.35
   ⟨"And whilst the voice was uttered, Jesus was found alone. And they held their peace, and told no man in those days any of these things which they had seen.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.9.36
   ⟨"And it came to pass the day following, when they came down from the mountain, there met him a great multitude.", [], []⟩, -- Luk.9.37
-  ⟨"And behold a man among the crowd cried out, saying: Master, I beseech thee, look upon my son, because he is my only one.", [], []⟩, -- Luk.9.38
-  ⟨"And lo, a spirit seizeth him, and he suddenly crieth out, and he throweth him down and teareth him, so that he foameth; and bruising him, he hardly departeth from him.", [], []⟩, -- Luk.9.39
-  ⟨"And I desired thy disciples to cast him out, and they could not.", [], []⟩, -- Luk.9.40
-  ⟨"And Jesus answering, said: O faithless and perverse generation, how long shall I be with you, and suffer you? Bring hither thy son.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.9.41
-  ⟨"And as he was coming to him, the devil threw him down, and tore him.", [.«jesus»], []⟩, -- Luk.9.42
-  ⟨"And Jesus rebuked the unclean spirit, and cured the boy, and restored him to his father.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.9.43
+  ⟨"And behold a man among the crowd cried out, saying: Master, I beseech thee, look upon my son, because he is my only one.", [.«boy-after-descent», .«father-after-descent»], []⟩, -- Luk.9.38
+  ⟨"And lo, a spirit seizeth him, and he suddenly crieth out, and he throweth him down and teareth him, so that he foameth; and bruising him, he hardly departeth from him.", [.«boy-after-descent», .«father-after-descent»], []⟩, -- Luk.9.39
+  ⟨"And I desired thy disciples to cast him out, and they could not.", [.«boy-after-descent», .«father-after-descent»], []⟩, -- Luk.9.40
+  ⟨"And Jesus answering, said: O faithless and perverse generation, how long shall I be with you, and suffer you? Bring hither thy son.", [.«boy-after-descent», .«father-after-descent», .«jesus», .«jesus-douay»], []⟩, -- Luk.9.41
+  ⟨"And as he was coming to him, the devil threw him down, and tore him.", [.«boy-after-descent», .«jesus»], []⟩, -- Luk.9.42
+  ⟨"And Jesus rebuked the unclean spirit, and cured the boy, and restored him to his father.", [.«boy-after-descent», .«father-after-descent», .«jesus», .«jesus-douay»], []⟩, -- Luk.9.43
   ⟨"And all were astonished at the mighty power of God. But while all wondered at all the things he did, he said to his disciples: Lay you up in your hearts these words, for it shall come to pass, that the Son of man shall be delivered into the hands of men.", [.«god», .«lord»], []⟩, -- Luk.9.44
   ⟨"But they understood not this word; and it was hid from them, so that they perceived it not. And they were afraid to ask him concerning this word.", [], []⟩, -- Luk.9.45
   ⟨"And there entered a thought into them, which of them should be greater.", [], []⟩, -- Luk.9.46
@@ -1165,7 +1165,7 @@ def chapter23 : Chapter := #[
   ⟨"And all the multitude of them that were come together to that sight, and saw the things that were done, returned striking their breasts.", [], []⟩, -- Luk.23.48
   ⟨"And all his acquaintance, and the women that had followed him from Galilee, stood afar off, beholding these things.", [.«galilee», .«galilee-douay»], []⟩, -- Luk.23.49
   ⟨"And behold there was a man named Joseph, who was a counsellor, a good and just man,", [.«joseph-douay», .«joseph-g2501i»], []⟩, -- Luk.23.50
-  ⟨"(The same had not consented to their counsel and doings;) of Arimathea, a city of Judea; who also himself looked for the kingdom of God.", [.«god», .«judah», .«judea-douay», .«lord», .«mizpah»], []⟩, -- Luk.23.51
+  ⟨"(The same had not consented to their counsel and doings;) of Arimathea, a city of Judea; who also himself looked for the kingdom of God.", [.«arimathea», .«god», .«joseph-g2501i», .«judah», .«judea-douay», .«lord»], []⟩, -- Luk.23.51
   ⟨"This man went to Pilate, and begged the body of Jesus.", [.«jesus», .«jesus-douay», .«pilate»], []⟩, -- Luk.23.52
   ⟨"And taking him down, he wrapped him in fine linen, and laid him in a sepulchre that was hewed in stone, wherein never yet any man had been laid.", [], []⟩, -- Luk.23.53
   ⟨"And it was the day of the Parasceve, and the sabbath drew on.", [.«preparation-festival», .«sabbath»], []⟩, -- Luk.23.54
@@ -1183,7 +1183,7 @@ def chapter24 : Chapter := #[
   ⟨"Saying: The Son of man must be delivered into the hands of sinful men, and be crucified, and the third day rise again.", [], []⟩, -- Luk.24.7
   ⟨"And they remembered his words.", [], []⟩, -- Luk.24.8
   ⟨"And going back from the sepulchre, they told all these things to the eleven, and to all the rest.", [], []⟩, -- Luk.24.9
-  ⟨"And it was Mary Magdalen, and Joanna, and Mary of James, and the other women that were with them, who told these things to the apostles.", [.«james-g2385h», .«joanna», .«magadan», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Luk.24.10
+  ⟨"And it was Mary Magdalen, and Joanna, and Mary of James, and the other women that were with them, who told these things to the apostles.", [.«james-g2385h», .«joanna», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Luk.24.10
   ⟨"And these words seemed to them as idle tales; and they did not believe them.", [], []⟩, -- Luk.24.11
   ⟨"But Peter rising up, ran to the sepulchre, and stooping down, he saw the linen cloths laid by themselves; and went away wondering in himself at that which was come to pass.", [.«peter»], []⟩, -- Luk.24.12
   ⟨"And behold, two of them went, the same day, to a town which was sixty furlongs from Jerusalem, named Emmaus.", [.«emmaus», .«emmaus-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.13
