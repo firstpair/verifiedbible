@@ -364,3 +364,6 @@ import Bible.EzekielTalmudAgreements
 import Bible.IsaiahTalmudOne
 import Bible.IsaiahTalmudTwo
 import Bible.ShoreBoundaries
+import Bible.ProverbsInstructionAgreements
+import Bible.ProverbsSpeechAgreements
+import Bible.ProverbsJudgmentAgreements
