@@ -500,7 +500,7 @@ def chapter9 : Chapter := #[
   ⟨"But he said to another: Follow me. And he said: Lord, suffer me first to go, and to bury my father.", [.«lord», .«lord-douay»], []⟩, -- Luk.9.59
   ⟨"And Jesus said to him: Let the dead bury their dead: but go thou, and preach the kingdom of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Luk.9.60
   ⟨"And another said: I will follow thee, Lord; but let me first take my leave of them that are at my house.", [.«lord», .«lord-douay»], []⟩, -- Luk.9.61
-  ⟨"Jesus said to him: No man putting his hand to the plough, and looking back, is fit for the kingdom of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«no»], []⟩ -- Luk.9.62
+  ⟨"Jesus said to him: No man putting his hand to the plough, and looking back, is fit for the kingdom of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩ -- Luk.9.62
 ]
 
 def chapter10 : Chapter := #[
@@ -581,7 +581,7 @@ def chapter11 : Chapter := #[
   ⟨"For as Jonas was a sign to the Ninivites; so shall the Son of man also be to this generation.", [.«jonah», .«nineveh», .«ninivites»], [.«Jonah’s ship & fish»]⟩, -- Luk.11.30
   ⟨"The queen of the south shall rise in the judgment with the men of this generation, and shall condemn them: because she came from the ends of the earth to hear the wisdom of Solomon; and behold more than Solomon here.", [.«queen-of-sheba», .«sheba», .«solomon», .«solomon-douay»], [.«Jonah’s ship & fish»]⟩, -- Luk.11.31
   ⟨"The men of Ninive shall rise in the judgment with this generation, and shall condemn it; because they did penance at the preaching of Jonas; and behold more than Jonas here.", [.«jonah», .«nineveh», .«ninive»], [.«Jonah’s ship & fish»]⟩, -- Luk.11.32
-  ⟨"No man lighteth a candle, and putteth it in a hidden place, nor under a bushel; but upon a candlestick, that they that come in, may see the light.", [.«no»], []⟩, -- Luk.11.33
+  ⟨"No man lighteth a candle, and putteth it in a hidden place, nor under a bushel; but upon a candlestick, that they that come in, may see the light.", [], []⟩, -- Luk.11.33
   ⟨"The light of thy body is thy eye. If thy eye be single, thy whole body will be lightsome: but if it be evil, thy body also will be darksome.", [], []⟩, -- Luk.11.34
   ⟨"Take heed therefore, that the light which is in thee, be not darkness.", [], []⟩, -- Luk.11.35
   ⟨"If then thy whole body be lightsome, having no part of darkness; the whole shall be lightsome; and as a bright lamp, shall enlighten thee.", [], []⟩, -- Luk.11.36
@@ -670,9 +670,9 @@ def chapter12 : Chapter := #[
 def chapter13 : Chapter := #[
   ⟨"And there were present, at that very time, some that told him of the Galileans, whose blood Pilate had mingled with their sacrifices.", [.«galileans», .«galilee», .«pilate»], []⟩, -- Luk.13.1
   ⟨"And he answering, said to them: Think you that these Galileans were sinners above all the men of Galilee, because they suffered such things?", [.«galileans», .«galilee», .«galilee-douay»], []⟩, -- Luk.13.2
-  ⟨"No, I say to you: but unless you shall do penance, you shall all likewise perish.", [.«no»], []⟩, -- Luk.13.3
+  ⟨"No, I say to you: but unless you shall do penance, you shall all likewise perish.", [], []⟩, -- Luk.13.3
   ⟨"Or those eighteen upon whom the tower fell in Siloe, and slew them: think you, that they also were debtors above all the men that dwelt in Jerusalem?", [.«jerusalem», .«jerusalem-douay», .«shelah-h7975a», .«siloe»], []⟩, -- Luk.13.4
-  ⟨"No, I say to you; but except you do penance, you shall all likewise perish.", [.«no»], []⟩, -- Luk.13.5
+  ⟨"No, I say to you; but except you do penance, you shall all likewise perish.", [], []⟩, -- Luk.13.5
   ⟨"He spoke also this parable: A certain man had a fig tree planted in his vineyard, and he came seeking fruit on it, and found none.", [], []⟩, -- Luk.13.6
   ⟨"And he said to the dresser of the vineyard: Behold, for these three years I come seeking fruit on this fig tree, and I find none. Cut it down therefore: why cumbereth it the ground?", [], []⟩, -- Luk.13.7
   ⟨"But he answering, said to him: Lord, let it alone this year also, until I dig about it, and dung it.", [.«lord», .«lord-douay»], []⟩, -- Luk.13.8
@@ -791,7 +791,7 @@ def chapter16 : Chapter := #[
   ⟨"He that is faithful in that which is least, is faithful also in that which is greater: and he that is unjust in that which is little, is unjust also in that which is greater.", [], []⟩, -- Luk.16.10
   ⟨"If then you have not been faithful in the unjust mammon; who will trust you with that which is the true?", [], []⟩, -- Luk.16.11
   ⟨"And if you have not been faithful in that which is another’s; who will give you that which is your own?", [], []⟩, -- Luk.16.12
-  ⟨"No servant can serve two masters: for either he will hate the one, and love the other; or he will hold to the one, and despise the other. You cannot serve God and mammon.", [.«god», .«lord», .«no»], []⟩, -- Luk.16.13
+  ⟨"No servant can serve two masters: for either he will hate the one, and love the other; or he will hold to the one, and despise the other. You cannot serve God and mammon.", [.«god», .«lord»], []⟩, -- Luk.16.13
   ⟨"Now the Pharisees, who were covetous, heard all these things: and they derided him.", [.«pharisee», .«pharisees»], []⟩, -- Luk.16.14
   ⟨"And he said to them: You are they who justify yourselves before men, but God knoweth your hearts; for that which is high to men, is an abomination before God.", [.«god», .«lord»], []⟩, -- Luk.16.15
   ⟨"The law and the prophets were until John; from that time the kingdom of God is preached, and every one useth violence towards it.", [.«god», .«john», .«john-douay», .«lord»], []⟩, -- Luk.16.16
@@ -808,7 +808,7 @@ def chapter16 : Chapter := #[
   ⟨"And he said: Then, father, I beseech thee, that thou wouldst send him to my father’s house, for I have five brethren,", [.«rich-man-lazarus»], []⟩, -- Luk.16.27
   ⟨"That he may testify unto them, lest they also come into this place of torments.", [.«rich-man-lazarus»], []⟩, -- Luk.16.28
   ⟨"And Abraham said to him: They have Moses and the prophets; let them hear them.", [.«abraham», .«abraham-douay», .«moses», .«moses-douay», .«rich-man-lazarus»], []⟩, -- Luk.16.29
-  ⟨"But he said: No, father Abraham: but if one went to them from the dead, they will do penance.", [.«abraham», .«abraham-douay», .«no», .«rich-man-lazarus»], []⟩, -- Luk.16.30
+  ⟨"But he said: No, father Abraham: but if one went to them from the dead, they will do penance.", [.«abraham», .«abraham-douay», .«rich-man-lazarus»], []⟩, -- Luk.16.30
   ⟨"And he said to him: If they hear not Moses and the prophets, neither will they believe, if one rise again from the dead.", [.«moses», .«moses-douay», .«rich-man-lazarus»], []⟩ -- Luk.16.31
 ]
 
@@ -1129,7 +1129,7 @@ def chapter23 : Chapter := #[
   ⟨"And Herod and Pilate were made friends, that same day; for before they were enemies one to another.", [.«herod», .«pilate»], []⟩, -- Luk.23.12
   ⟨"And Pilate, calling together the chief priests, and the magistrates, and the people,", [.«pilate»], []⟩, -- Luk.23.13
   ⟨"Said to them: You have presented unto me this man, as one that perverteth the people; and behold I, having examined him before you, find no cause in this man, in those things wherein you accuse him.", [], []⟩, -- Luk.23.14
-  ⟨"No, nor Herod neither. For I sent you to him, and behold, nothing worthy of death is done to him.", [.«herod», .«no»], []⟩, -- Luk.23.15
+  ⟨"No, nor Herod neither. For I sent you to him, and behold, nothing worthy of death is done to him.", [.«herod»], []⟩, -- Luk.23.15
   ⟨"I will chastise him therefore, and release him.", [], []⟩, -- Luk.23.16
   ⟨"Now of necessity he was to release unto them one upon the feast day.", [], []⟩, -- Luk.23.17
   ⟨"But the whole multitude together cried out, saying: Away with this man, and release unto us Barabbas:", [.«barabbas»], []⟩, -- Luk.23.18

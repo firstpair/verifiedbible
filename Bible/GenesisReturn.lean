@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.GenesisReturn
 
 -- Jacob's present to Esau in Douay's numbers.
@@ -96,9 +98,14 @@ theorem amalek : 5 + 1 = 6 := by decide
 Seven from Eliphaz, four from Rahuel and three from Oolibama’s sons: fourteen. -/
 theorem fourteenDukes : 7 + 4 + 3 = 14 := by decide
 
-/-! Gen.36.21 Gen.36.23 Gen.36.26 Gen.36.27 Gen.36.28 Gen.36.30 | seir lotan zibeon anah | How many sons had Seir the Horrite?
-Lotan, Sobal, Sebeon, Ana, Dison, Eser and Disan: seven dukes in the land of Seir. -/
-theorem seirSeven : ["Lotan", "Sobal", "Sebeon", "Ana", "Dison", "Eser", "Disan"].length = 7 := by decide
+/-! Gen.36.20 Gen.36.21 Gen.36.23 Gen.36.24 Gen.36.26 Gen.36.27 Gen.36.28 Gen.36.29 Gen.36.30 | seir-h8165b lotan shobal zibeon ana-seir dishon ezer dishan aiah-h0345g anah | How many sons are in Seir’s two-part list?
+The list starts with Lotan, Sobal, Sebeon and Ana. Dison, Eser and Disan complete it. The following list of Sebeon’s sons is a new generation. Its Ana does not supply an eighth item in the first list. -/
+theorem seirSeven (children : Talmud.Person → List Talmud.Person)
+    (roll : children Catalog.«seir-h8165b» = [Catalog.lotan,Catalog.shobal,Catalog.zibeon,Catalog.«ana-seir»] ++ [Catalog.dishon,Catalog.ezer,Catalog.dishan])
+    (nextRoll : children Catalog.zibeon = [Catalog.«aiah-h0345g»,Catalog.anah]) :
+    (children Catalog.«seir-h8165b»).length = 7 ∧ (children Catalog.«seir-h8165b»).Nodup ∧ Catalog.anah ∈ children Catalog.zibeon ∧ Catalog.anah ∉ children Catalog.«seir-h8165b» := by
+  rw [roll,nextRoll]
+  decide
 
 /-! Gen.36.31 Gen.36.32 Gen.36.33 Gen.36.34 Gen.36.35 | edom bela-h1106g beor-h1160g jobab husham | How many kings reigned in Edom?
 “The kings that ruled in the land of Edom, before the children of Israel had a king”: eight, none the son of the last. -/

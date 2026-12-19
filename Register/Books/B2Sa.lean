@@ -15,6 +15,7 @@ import Bible.JordanHistory
 import Bible.JudgesAgreements
 import Bible.KingdomAgreements
 import Bible.LawAndHistory
+import Bible.NamesAtWater
 import Bible.OneKingsAgreements
 import Bible.PreacherAgreements
 import Bible.PriestlyAgreements
@@ -769,7 +770,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelMighty.asaelFirst, []⟩,
   ⟨reading% Bible.PsalmsMemory.selmon, [reading% Bible.TwoSamuelMighty.asaelFirst]⟩,
   ⟨reading% Bible.TwoSamuelMighty.asaelFirst, []⟩,
-  ⟨reading% Bible.SamuelWaters.torrent, []⟩,
+  ⟨reading% Bible.NamesAtWater.torrent, [reading% Bible.SamuelWaters.torrent]⟩,
   ⟨reading% Bible.TwoSamuelMighty.thirtySeven, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.thirtySeven, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.thirtySeven, []⟩,

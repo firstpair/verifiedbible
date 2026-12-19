@@ -214,7 +214,7 @@ def chapter9 : Chapter := #[
 def chapter10 : Chapter := #[
   ⟨"Dying flies spoil the sweetness of the ointment. Wisdom and glory is more precious than a small and shortlived folly.", [], []⟩, -- Ecc.10.1
   ⟨"The heart of a wise man is in his right hand, and the heart of a fool is in his left hand.", [], []⟩, -- Ecc.10.2
-  ⟨"Yea, and the fool when he walketh in the way, whereas be himself is a fool, esteemeth all men fools.", [], []⟩, -- Ecc.10.3
+  ⟨"Yea, and the fool when he walketh in the way, whereas he himself is a fool, esteemeth all men fools.", [], []⟩, -- Ecc.10.3
   ⟨"If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease.", [], []⟩, -- Ecc.10.4
   ⟨"There is an evil that I have seen under the sun, as it were by an error proceeding from the face of the prince:", [], []⟩, -- Ecc.10.5
   ⟨"A fool set in high dignity, and the rich sitting beneath.", [], []⟩, -- Ecc.10.6

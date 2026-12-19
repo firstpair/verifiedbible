@@ -133,7 +133,7 @@ def chapter7 : Chapter := #[
   ⟨"And indeed they that are of the sons of Levi, who receive the priesthood, have a commandment to take tithes of the people according to the law, that is to say, of their brethren: though they themselves also came out of the loins of Abraham.", [.«abraham», .«abraham-douay», .«levi», .«levi-douay»], []⟩, -- Heb.7.5
   ⟨"But he, whose pedigree is not numbered among them, received tithes of Abraham, and blessed him that had the promises.", [.«abraham», .«abraham-douay»], []⟩, -- Heb.7.6
   ⟨"And without all contradiction, that which is less, is blessed by the better.", [], []⟩, -- Heb.7.7
-  ⟨"And here indeed, men that die, receive thithes: but there he hath witness, that he liveth.", [], []⟩, -- Heb.7.8
+  ⟨"And here indeed, men that die, receive tithes: but there he hath witness, that he liveth.", [], []⟩, -- Heb.7.8
   ⟨"And (as it may be said) even Levi who received tithes, paid tithes in Abraham:", [.«abraham», .«abraham-douay», .«levi», .«levi-douay»], []⟩, -- Heb.7.9
   ⟨"For he was yet in the loins of his father, when Melchisedech met him.", [.«melchisedech», .«melchizedek»], []⟩, -- Heb.7.10
   ⟨"If then perfection was by the Levitical priesthood, (for under it the people received the law,) what further need was there that another priest should rise according to the order of Melchisedech, and not be called according to the order of Aaron?", [.«aaron», .«aaron-douay», .«levi», .«melchisedech», .«melchizedek»], []⟩, -- Heb.7.11
@@ -283,7 +283,7 @@ def chapter11 : Chapter := #[
   ⟨"Women received their dead raised to life again. But others were racked, not accepting deliverance, that they might find a better resurrection.", [], []⟩, -- Heb.11.35
   ⟨"And others had trial of mockeries and stripes, moreover also of bands and prisons.", [], []⟩, -- Heb.11.36
   ⟨"They were stoned, they were cut asunder, they were tempted, they were put to death by the sword, they wandered about in sheepskins, in goatskins, being in want, distressed, afflicted:", [], []⟩, -- Heb.11.37
-  ⟨"Of whom the world was not worthy; wandering in deserts, in mountains, and in dens, and in caved of the earth.", [], []⟩, -- Heb.11.38
+  ⟨"Of whom the world was not worthy; wandering in deserts, in mountains, and in dens, and in caves of the earth.", [], []⟩, -- Heb.11.38
   ⟨"And all these being approved by the testimony of faith, received not the promise;", [], []⟩, -- Heb.11.39
   ⟨"God providing some better thing for us, that they should not be perfected without us.", [.«god», .«lord»], []⟩ -- Heb.11.40
 ]

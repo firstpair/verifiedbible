@@ -24,10 +24,10 @@ def chapter1 : Chapter := #[
   ⟨"John beareth witness of him, and crieth out, saying: This was he of whom I spoke: He that shall come after me, is preferred before me: because he was before me.", [.«john», .«john-douay»], []⟩, -- Jhn.1.15
   ⟨"And of his fulness we all have received, and grace for grace.", [.«jesus»], []⟩, -- Jhn.1.16
   ⟨"For the law was given by Moses; grace and truth came by Jesus Christ.", [.«jesus», .«jesus-douay», .«moses», .«moses-douay»], []⟩, -- Jhn.1.17
-  ⟨"No man hath seen God at any time: the only begotten Son who is in the bosom of the Father, he hath declared him.", [.«god», .«jesus», .«lord», .«no»], []⟩, -- Jhn.1.18
+  ⟨"No man hath seen God at any time: the only begotten Son who is in the bosom of the Father, he hath declared him.", [.«god», .«jesus», .«lord»], []⟩, -- Jhn.1.18
   ⟨"And this is the testimony of John, when the Jews sent from Jerusalem priests and Levites to him, to ask him: Who art thou?", [.«jerusalem», .«jerusalem-douay», .«jews», .«john», .«john-douay», .«judah», .«levites», .«tribe-levi»], [.«Water in John»]⟩, -- Jhn.1.19
   ⟨"And he confessed, and did not deny: and he confessed: I am not the Christ.", [.«jesus»], [.«Water in John»]⟩, -- Jhn.1.20
-  ⟨"And they asked him: What then? Art thou Elias? And he said: I am not. Art thou the prophet? And he answered: No.", [.«elias», .«elijah», .«no»], [.«Water in John»]⟩, -- Jhn.1.21
+  ⟨"And they asked him: What then? Art thou Elias? And he said: I am not. Art thou the prophet? And he answered: No.", [.«elias», .«elijah»], [.«Water in John»]⟩, -- Jhn.1.21
   ⟨"They said therefore unto him: Who art thou, that we may give an answer to them that sent us? What sayest thou of thyself?", [], [.«Water in John»]⟩, -- Jhn.1.22
   ⟨"He said: I am the voice of one crying out in the wilderness, make straight the way of the Lord, as said the prophet Isaias.", [.«isaiah», .«isaias», .«lord», .«lord-douay»], [.«Water in John»]⟩, -- Jhn.1.23
   ⟨"And they that were sent, were of the Pharisees.", [.«pharisee», .«pharisees»], [.«Water in John»]⟩, -- Jhn.1.24
@@ -138,15 +138,15 @@ def chapter4 : Chapter := #[
   ⟨"For his disciples were gone into the city to buy meats.", [], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.4.8
   ⟨"Then that Samaritan woman saith to him: How dost thou, being a Jew, ask of me to drink, who am a Samaritan woman? For the Jews do not communicate with the Samaritans.", [.«jacobs-well», .«jew», .«jews», .«judah», .«samaria», .«samaritans», .«woman-at-well»], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.4.9
   ⟨"Jesus answered, and said to her: If thou didst know the gift of God, and who he is that saith to thee, Give me to drink; thou perhaps wouldst have asked of him, and he would have given thee living water.", [.«god», .«jacobs-well», .«jesus», .«jesus-douay», .«lord», .«woman-at-well»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.4.10
-  ⟨"The woman saith to him: Sir, thou hast nothing wherein to draw, and the well is deep; from whence then hast thou living water?", [.«jacobs-well», .«sir», .«woman-at-well»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.4.11
+  ⟨"The woman saith to him: Sir, thou hast nothing wherein to draw, and the well is deep; from whence then hast thou living water?", [.«jacobs-well», .«woman-at-well»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.4.11
   ⟨"Art thou greater than our father Jacob, who gave us the well, and drank thereof himself, and his children, and his cattle?", [.«israel», .«jacob-douay», .«jacobs-well», .«woman-at-well»], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.4.12
   ⟨"Jesus answered, and said to her: Whosoever drinketh of this water, shall thirst again; but he that shall drink of the water that I will give him, shall not thirst for ever:", [.«jacobs-well», .«jesus», .«jesus-douay», .«woman-at-well»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.4.13
   ⟨"But the water that I will give him, shall become in him a fountain of water, springing up into life everlasting.", [.«jacobs-well», .«woman-at-well»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.4.14
-  ⟨"The woman saith to him: Sir, give me this water, that I may not thirst, nor come hither to draw.", [.«jacobs-well», .«sir», .«woman-at-well»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.4.15
+  ⟨"The woman saith to him: Sir, give me this water, that I may not thirst, nor come hither to draw.", [.«jacobs-well», .«woman-at-well»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.4.15
   ⟨"Jesus saith to her: Go, call thy husband, and come hither.", [.«jesus», .«jesus-douay», .«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.16
   ⟨"The woman answered, and said: I have no husband. Jesus said to her: Thou hast said well, I have no husband:", [.«jesus», .«jesus-douay», .«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.17
   ⟨"For thou hast had five husbands: and he whom thou now hast, is not thy husband. This thou hast said truly.", [.«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.18
-  ⟨"The woman saith to him: Sir, I perceive that thou art a prophet.", [.«sir», .«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.19
+  ⟨"The woman saith to him: Sir, I perceive that thou art a prophet.", [.«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.19
   ⟨"Our fathers adored on this mountain, and you say, that at Jerusalem is the place where men must adore.", [.«jerusalem», .«jerusalem-douay», .«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.20
   ⟨"Jesus saith to her: Woman, believe me, that the hour cometh, when you shall neither on this mountain, nor in Jerusalem, adore the Father.", [.«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay», .«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.21
   ⟨"You adore that which you know not: we adore that which we know; for salvation is of the Jews.", [.«jews», .«judah», .«woman-at-well»], [.«Water in John»]⟩, -- Jhn.4.22
@@ -191,7 +191,7 @@ def chapter5 : Chapter := #[
   ⟨"And an angel of the Lord descended at certain times into the pond; and the water was moved. And he that went down first into the pond after the motion of the water, was made whole, of whatsoever infirmity he lay under.", [.«lord», .«lord-douay»], [.«Rivers & crossings», .«Wells & water», .«Water in John»]⟩, -- Jhn.5.4
   ⟨"And there was a certain man there, that had been eight and thirty years under his infirmity.", [.«man-bethesda»], [.«Water in John», .«Wells & water»]⟩, -- Jhn.5.5
   ⟨"Him when Jesus had seen lying, and knew that he had been now a long time, he saith to him: Wilt thou be made whole?", [.«jesus», .«jesus-douay», .«man-bethesda»], [.«Water in John», .«Wells & water»]⟩, -- Jhn.5.6
-  ⟨"The infirm man answered him: Sir, I have no man, when the water is troubled, to put me into the pond. For whilst I am coming, another goeth down before me.", [.«man-bethesda», .«sir»], [.«Rivers & crossings», .«Wells & water», .«Water in John»]⟩, -- Jhn.5.7
+  ⟨"The infirm man answered him: Sir, I have no man, when the water is troubled, to put me into the pond. For whilst I am coming, another goeth down before me.", [.«man-bethesda»], [.«Rivers & crossings», .«Wells & water», .«Water in John»]⟩, -- Jhn.5.7
   ⟨"Jesus saith to him: Arise, take up thy bed, and walk.", [.«jesus», .«jesus-douay», .«man-bethesda»], [.«Water in John», .«Wells & water»]⟩, -- Jhn.5.8
   ⟨"And immediately the man was made whole: and he took up his bed, and walked. And it was the sabbath that day.", [.«man-bethesda», .«sabbath»], [.«Water in John», .«Wells & water»]⟩, -- Jhn.5.9
   ⟨"The Jews therefore said to him that was healed: It is the sabbath; it is not lawful for thee to take up thy bed.", [.«jews», .«judah», .«man-bethesda», .«sabbath»], [.«Water in John»]⟩, -- Jhn.5.10
@@ -278,7 +278,7 @@ def chapter6 : Chapter := #[
   ⟨"The Jews therefore murmured at him, because he had said: I am the living bread which came down from heaven.", [.«jews», .«judah»], [.«Water in John»]⟩, -- Jhn.6.41
   ⟨"And they said: Is not this Jesus, the son of Joseph, whose father and mother we know? How then saith he, I came down from heaven?", [.«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501g», .«mary»], [.«Water in John»]⟩, -- Jhn.6.42
   ⟨"Jesus therefore answered, and said to them: Murmur not among yourselves.", [.«jesus», .«jesus-douay»], [.«Water in John»]⟩, -- Jhn.6.43
-  ⟨"No man can come to me, except the Father, who hath sent me, draw him; and I will raise him up in the last day.", [.«no»], [.«Water in John»]⟩, -- Jhn.6.44
+  ⟨"No man can come to me, except the Father, who hath sent me, draw him; and I will raise him up in the last day.", [], [.«Water in John»]⟩, -- Jhn.6.44
   ⟨"It is written in the prophets: And they shall all be taught of God. Every one that hath heard of the Father, and hath learned, cometh to me.", [.«god», .«lord»], [.«Water in John»]⟩, -- Jhn.6.45
   ⟨"Not that any man hath seen the Father; but he who is of God, he hath seen the Father.", [.«god», .«lord»], [.«Water in John»]⟩, -- Jhn.6.46
   ⟨"Amen, amen I say unto you: He that believeth in me, hath everlasting life.", [], [.«Water in John»]⟩, -- Jhn.6.47
@@ -321,7 +321,7 @@ def chapter7 : Chapter := #[
   ⟨"When he had said these things, he himself stayed in Galilee.", [.«galilee», .«galilee-douay»], []⟩, -- Jhn.7.9
   ⟨"But after his brethren were gone up, then he also went up to the feast, not openly, but, as it were, in secret.", [], []⟩, -- Jhn.7.10
   ⟨"The Jews therefore sought him on the festival day, and said: Where is he?", [.«jews», .«judah»], []⟩, -- Jhn.7.11
-  ⟨"And there was much murmuring among the multitude concerning him. For some said: He is a good man. And others said: No, but he seduceth the people.", [.«no»], []⟩, -- Jhn.7.12
+  ⟨"And there was much murmuring among the multitude concerning him. For some said: He is a good man. And others said: No, but he seduceth the people.", [], []⟩, -- Jhn.7.12
   ⟨"Yet no man spoke openly of him, for fear of the Jews.", [.«jews», .«judah»], []⟩, -- Jhn.7.13
   ⟨"Now about the midst of the feast, Jesus went up into the temple, and taught.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.7.14
   ⟨"And the Jews wondered, saying: How doth this man know letters, having never learned?", [.«jews», .«judah»], []⟩, -- Jhn.7.15
@@ -376,7 +376,7 @@ def chapter8 : Chapter := #[
   ⟨"And again stooping down, he wrote on the ground.", [], []⟩, -- Jhn.8.8
   ⟨"But they hearing this, went out one by one, beginning at the eldest. And Jesus alone remained, and the woman standing in the midst.", [.«jesus», .«jesus-douay», .«woman-in-temple»], []⟩, -- Jhn.8.9
   ⟨"Then Jesus lifting up himself, said to her: Woman, where are they that accused thee? Hath no man condemned thee?", [.«jesus», .«jesus-douay», .«woman-in-temple»], []⟩, -- Jhn.8.10
-  ⟨"Who said: No man, Lord. And Jesus said: Neither will I condemn thee. Go, and now sin no more.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«no», .«woman-in-temple»], []⟩, -- Jhn.8.11
+  ⟨"Who said: No man, Lord. And Jesus said: Neither will I condemn thee. Go, and now sin no more.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«woman-in-temple»], []⟩, -- Jhn.8.11
   ⟨"Again therefore, Jesus spoke to them, saying: I am the light of the world: he that followeth me, walketh not in darkness, but shall have the light of life.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.8.12
   ⟨"The Pharisees therefore said to him: Thou givest testimony of thyself: thy testimony is not true.", [.«pharisee», .«pharisees»], []⟩, -- Jhn.8.13
   ⟨"Jesus answered, and said to them: Although I give testimony of myself, my testimony is true: for I know whence I came, and whither I go: but you know not whence I come, or whither I go.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.8.14
@@ -436,7 +436,7 @@ def chapter9 : Chapter := #[
   ⟨"When he had said these things, he spat on the ground, and made clay of the spittle, and spread the clay on his eyes,", [.«jesus», .«man-siloe»], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.9.6
   ⟨"And said to him: Go, wash in the pool of Siloe, which is interpreted, Sent. He went therefore, and washed, and he came seeing.", [.«jesus», .«man-siloe», .«shelah-h7975a», .«siloe»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.9.7
   ⟨"The neighbours therefore, and they who had seen him before that he was a beggar, said: Is not this he that sat and begged? Some said: This is he.", [.«man-siloe»], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.9.8
-  ⟨"But others said: No, but he is like him. But he said: I am he.", [.«man-siloe», .«no»], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.9.9
+  ⟨"But others said: No, but he is like him. But he said: I am he.", [.«man-siloe»], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.9.9
   ⟨"They said therefore to him: How were thy eyes opened?", [.«man-siloe»], [.«Water in John», .«Wells & water», .«Story passages»]⟩, -- Jhn.9.10
   ⟨"He answered: That man that is called Jesus made clay, and anointed my eyes, and said to me: Go to the pool of Siloe, and wash. And I went, I washed, and I see.", [.«jesus», .«jesus-douay», .«man-siloe», .«shelah-h7975a», .«siloe»], [.«Wells & water», .«Water in John», .«Story passages»]⟩, -- Jhn.9.11
   ⟨"And they said to him: Where is he? He saith: I know not.", [.«man-siloe»], [.«Water in John»]⟩, -- Jhn.9.12
@@ -489,7 +489,7 @@ def chapter10 : Chapter := #[
   ⟨"As the Father knoweth me, and I know the Father: and I lay down my life for my sheep.", [], []⟩, -- Jhn.10.15
   ⟨"And other sheep I have, that are not of this fold: them also I must bring, and they shall hear my voice, and there shall be one fold and one shepherd.", [], []⟩, -- Jhn.10.16
   ⟨"Therefore doth the Father love me: because I lay down my life, that I may take it again.", [], []⟩, -- Jhn.10.17
-  ⟨"No man taketh it away from me: but I lay it down of myself, and I have power to lay it down: and I have power to take it up again. This commandment have I received of my Father.", [.«no»], []⟩, -- Jhn.10.18
+  ⟨"No man taketh it away from me: but I lay it down of myself, and I have power to lay it down: and I have power to take it up again. This commandment have I received of my Father.", [], []⟩, -- Jhn.10.18
   ⟨"A dissension rose again among the Jews for these words.", [.«jews», .«judah»], []⟩, -- Jhn.10.19
   ⟨"And many of them said: He hath a devil, and is mad: why hear you him?", [], []⟩, -- Jhn.10.20
   ⟨"Others said: These are not the words of one that hath a devil: Can a devil open the eyes of the blind?", [], []⟩, -- Jhn.10.21
@@ -597,7 +597,7 @@ def chapter12 : Chapter := #[
   ⟨"For which reason also the people came to meet him, because they heard that he had done this miracle.", [], []⟩, -- Jhn.12.18
   ⟨"The Pharisees therefore said among themselves: Do you see that we prevail nothing? behold, the whole world is gone after him.", [.«pharisee», .«pharisees»], []⟩, -- Jhn.12.19
   ⟨"Now there were certain Gentiles among them, who came up to adore on the festival day.", [.«gentile»], []⟩, -- Jhn.12.20
-  ⟨"These therefore came to Philip, who was of Bethsaida of Galilee, and desired him, saying: Sir, we would see Jesus.", [.«bethsaida», .«galilee», .«galilee-douay», .«jesus», .«jesus-douay», .«philip-douay», .«philip-g5376g», .«sir»], []⟩, -- Jhn.12.21
+  ⟨"These therefore came to Philip, who was of Bethsaida of Galilee, and desired him, saying: Sir, we would see Jesus.", [.«bethsaida», .«galilee», .«galilee-douay», .«jesus», .«jesus-douay», .«philip-douay», .«philip-g5376g»], []⟩, -- Jhn.12.21
   ⟨"Philip cometh, and telleth Andrew. Again Andrew and Philip told Jesus.", [.«andrew», .«jesus», .«jesus-douay», .«philip-douay», .«philip-g5376g»], []⟩, -- Jhn.12.22
   ⟨"But Jesus answered them, saying: The hour is come, that the Son of man should be glorified.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.12.23
   ⟨"Amen, amen I say to you, unless the grain of wheat falling into the ground die,", [], []⟩, -- Jhn.12.24
@@ -676,7 +676,7 @@ def chapter14 : Chapter := #[
   ⟨"And if I shall go, and prepare a place for you, I will come again, and will take you to myself; that where I am, you also may be.", [], []⟩, -- Jhn.14.3
   ⟨"And whither I go you know, and the way you know.", [], []⟩, -- Jhn.14.4
   ⟨"Thomas saith to him: Lord, we know not whither thou goest; and how can we know the way?", [.«lord», .«lord-douay», .«thomas»], []⟩, -- Jhn.14.5
-  ⟨"Jesus saith to him: I am the way, and the truth, and the life. No man cometh to the Father, but by me.", [.«jesus», .«jesus-douay», .«no»], []⟩, -- Jhn.14.6
+  ⟨"Jesus saith to him: I am the way, and the truth, and the life. No man cometh to the Father, but by me.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.14.6
   ⟨"If you had known me, you would without doubt have known my Father also: and from henceforth you shall know him, and you have seen him.", [], []⟩, -- Jhn.14.7
   ⟨"Philip saith to him: Lord, shew us the Father, and it is enough for us.", [.«lord», .«lord-douay», .«philip-douay», .«philip-g5376g»], []⟩, -- Jhn.14.8
   ⟨"Jesus saith to him: Have I been so long a time with you; and have you not known me? Philip, he that seeth me seeth the Father also. How sayest thou, Shew us the Father?", [.«jesus», .«jesus-douay», .«philip-douay», .«philip-g5376g»], []⟩, -- Jhn.14.9
@@ -902,7 +902,7 @@ def chapter20 : Chapter := #[
   ⟨"And she saw two angels in white, sitting, one at the head, and one at the feet, where the body of Jesus had been laid.", [.«jesus», .«jesus-douay», .«mary-magdalene»], []⟩, -- Jhn.20.12
   ⟨"They say to her: Woman, why weepest thou? She saith to them: Because they have taken away my Lord; and I know not where they have laid him.", [.«lord», .«lord-douay», .«mary-magdalene»], []⟩, -- Jhn.20.13
   ⟨"When she had thus said, she turned herself back, and saw Jesus standing; and she knew not that it was Jesus.", [.«jesus», .«jesus-douay», .«mary-magdalene»], []⟩, -- Jhn.20.14
-  ⟨"Jesus saith to her: Woman, why weepest thou? whom seekest thou? She, thinking it was the gardener, saith to him: Sir, if thou hast taken him hence, tell me where thou hast laid him, and I will take him away.", [.«jesus», .«jesus-douay», .«mary-magdalene», .«sir»], []⟩, -- Jhn.20.15
+  ⟨"Jesus saith to her: Woman, why weepest thou? whom seekest thou? She, thinking it was the gardener, saith to him: Sir, if thou hast taken him hence, tell me where thou hast laid him, and I will take him away.", [.«jesus», .«jesus-douay», .«mary-magdalene»], []⟩, -- Jhn.20.15
   ⟨"Jesus saith to her: Mary. She turning, saith to him: Rabboni (which is to say, Master).", [.«aramaic», .«jesus», .«jesus-douay», .«mary-magdalene», .«rabbi»], []⟩, -- Jhn.20.16
   ⟨"Jesus saith to her: Do not touch me, for I am not yet ascended to my Father. But go to my brethren, and say to them: I ascend to my Father and to your Father, to my God and your God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«mary-magdalene»], []⟩, -- Jhn.20.17
   ⟨"Mary Magdalen cometh, and telleth the disciples: I have seen the Lord, and these things he said to me.", [.«lord», .«lord-douay», .«magdalen», .«mary-magdalene»], []⟩, -- Jhn.20.18
@@ -926,7 +926,7 @@ def chapter21 : Chapter := #[
   ⟨"There were together Simon Peter, and Thomas, who is called Didymus, and Nathanael, who was of Cana of Galilee, and the sons of Zebedee, and two others of his disciples.", [.«cana», .«galilee», .«galilee-douay», .«james», .«john-g2491h», .«nathanael», .«peter», .«simon-douay», .«thomas», .«two-disciples-tiberias», .«zebedee»], [.«Water in John», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Jhn.21.2
   ⟨"Simon Peter saith to them: I go a fishing. They say to him: We also come with thee. And they went forth, and entered into the ship: and that night they caught nothing.", [.«peter», .«simon-douay»], [.«Ships & boats», .«Fish & fishing», .«Water in John», .«Sea of Galilee», .«Story passages»]⟩, -- Jhn.21.3
   ⟨"But when the morning was come, Jesus stood on the shore: yet the disciples knew not that it was Jesus.", [.«chinnereth», .«jesus», .«jesus-douay», .«peter»], [.«Seas & shores», .«Water in John», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Jhn.21.4
-  ⟨"Jesus therefore said to them: Children, have you any meat? They answered him: No.", [.«jesus», .«jesus-douay», .«no», .«peter»], [.«Water in John», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Jhn.21.5
+  ⟨"Jesus therefore said to them: Children, have you any meat? They answered him: No.", [.«jesus», .«jesus-douay», .«peter»], [.«Water in John», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Jhn.21.5
   ⟨"He saith to them: Cast the net on the right side of the ship, and you shall find. They cast therefore; and now they were not able to draw it, for the multitude of fishes.", [.«jesus», .«peter»], [.«Ships & boats», .«Fish & fishing», .«Water in John», .«Sea of Galilee», .«Story passages»]⟩, -- Jhn.21.6
   ⟨"That disciple therefore whom Jesus loved, said to Peter: It is the Lord. Simon Peter, when he heard that it was the Lord, girt his coat about him, (for he was naked,) and cast himself into the sea.", [.«beloved-disciple», .«chinnereth», .«jesus», .«jesus-douay», .«lord», .«lord-douay», .«peter», .«simon-douay»], [.«Seas & shores», .«Water in John», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Jhn.21.7
   ⟨"But the other disciples came in the ship, (for they were not far from the land, but as it were two hundred cubits,) dragging the net with fishes.", [.«chinnereth»], [.«Ships & boats», .«Fish & fishing», .«Water in John», .«Sea of Galilee», .«Story passages»]⟩, -- Jhn.21.8

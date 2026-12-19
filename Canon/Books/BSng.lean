@@ -138,7 +138,7 @@ def chapter8 : Chapter := #[
   ⟨"Put me as a seal upon thy heart, as a seal upon thy arm, for love is strong as death, jealousy as hard as hell, the lamps thereof are fire and flames.", [.«sheol»], [.«Wells of wisdom», .«Story passages»]⟩, -- Sng.8.6
   ⟨"Many waters cannot quench charity, neither can the floods drown it: if a man should give all the substance of his house for love, he shall despise it as nothing.", [], [.«Floods & storms», .«Wells & water», .«Wells of wisdom», .«Story passages»]⟩, -- Sng.8.7
   ⟨"Our sister is little, and hath no breasts. What shall we do to our sister in the day when she is to be spoken to?", [], []⟩, -- Sng.8.8
-  ⟨"If she be a wall: let us build upon it bulwarks of silver: if she be a door, let us join it together with boards or cedar.", [], []⟩, -- Sng.8.9
+  ⟨"If she be a wall: let us build upon it bulwarks of silver: if she be a door, let us join it together with boards of cedar.", [], []⟩, -- Sng.8.9
   ⟨"I am a wall: and my breasts are as a tower since I am become in his presence as one finding peace.", [], []⟩, -- Sng.8.10
   ⟨"The peaceable had a vineyard, in that which hath people: he let out the same to keepers, every man bringeth for the fruit thereof a thousand pieces of silver.", [.«hermon-mount», .«solomon»], []⟩, -- Sng.8.11
   ⟨"My vineyard is before me. A thousand are for thee, the peaceable, and two hundred for them that keep the fruit thereof.", [.«solomon»], []⟩, -- Sng.8.12

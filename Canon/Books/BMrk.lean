@@ -75,7 +75,7 @@ def chapter2 : Chapter := #[
   ⟨"And the disciples of John and the Pharisees used to fast; and they come and say to him: Why do the disciples of John and of the Pharisees fast; but thy disciples do not fast?", [.«john», .«john-douay», .«pharisee», .«pharisees»], []⟩, -- Mrk.2.18
   ⟨"And Jesus saith to them: Can the children of the marriage fast, as long as the bridegroom is with them? As long as they have the bridegroom with them, they cannot fast.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.2.19
   ⟨"But the days will come when the bridegroom shall be taken away from them; and then they shall fast in those days.", [], []⟩, -- Mrk.2.20
-  ⟨"No man seweth a piece of raw cloth to an old garment: otherwise the new piecing taketh away from the old, and there is made a greater rent.", [.«no»], []⟩, -- Mrk.2.21
+  ⟨"No man seweth a piece of raw cloth to an old garment: otherwise the new piecing taketh away from the old, and there is made a greater rent.", [], []⟩, -- Mrk.2.21
   ⟨"And no man putteth new wine into old bottles: otherwise the wine will burst the bottles, and both the wine will be spilled, and the bottles will be lost. But new wine must be put into new bottles.", [], []⟩, -- Mrk.2.22
   ⟨"And it came to pass again, as the Lord walked through the corn fields on the sabbath, that his disciples began to go forward, and to pluck the ears of corn.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Mrk.2.23
   ⟨"And the Pharisees said to him: Behold, why do they on the sabbath day that which is not lawful?", [.«pharisee», .«pharisees», .«sabbath»], []⟩, -- Mrk.2.24
@@ -112,7 +112,7 @@ def chapter3 : Chapter := #[
   ⟨"And if a kingdom be divided against itself, that kingdom cannot stand.", [], []⟩, -- Mrk.3.24
   ⟨"And if a house be divided against itself, that house cannot stand.", [], []⟩, -- Mrk.3.25
   ⟨"And if Satan be risen up against himself, he is divided, and cannot stand, but hath an end.", [.«satan»], []⟩, -- Mrk.3.26
-  ⟨"No man can enter into the house of a strong man and rob him of his goods, unless he first bind the strong man, and then shall he plunder his house.", [.«no»], []⟩, -- Mrk.3.27
+  ⟨"No man can enter into the house of a strong man and rob him of his goods, unless he first bind the strong man, and then shall he plunder his house.", [], []⟩, -- Mrk.3.27
   ⟨"Amen I say to you, that all sins shall be forgiven unto the sons of men, and the blasphemies wherewith they shall blaspheme:", [], []⟩, -- Mrk.3.28
   ⟨"But he that shall blaspheme against the Holy Ghost, shall never have forgiveness, but shall be guilty of an everlasting sin.", [], []⟩, -- Mrk.3.29
   ⟨"Because they said: He hath an unclean spirit.", [], []⟩, -- Mrk.3.30

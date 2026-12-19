@@ -658,7 +658,7 @@ def chapter24 : Chapter := #[
   ⟨"Out of the cities they have made men to groan, and the soul of the wounded hath cried out, and God doth not suffer it to pass unrevenged.", [.«god», .«lord»], []⟩, -- Job.24.12
   ⟨"They have been rebellious to the light, they have not known his ways, neither have they returned by his paths.", [], []⟩, -- Job.24.13
   ⟨"The murderer riseth at the very break of day, he killeth the needy, and the poor man: but in the night he will be as a thief.", [], []⟩, -- Job.24.14
-  ⟨"The eye of the adulterer observeth darkness, saying: No eye shall see me: and he will cover his face.", [.«no»], []⟩, -- Job.24.15
+  ⟨"The eye of the adulterer observeth darkness, saying: No eye shall see me: and he will cover his face.", [], []⟩, -- Job.24.15
   ⟨"He diggeth through houses in the dark, as in the day they had appointed for themselves, and they have not known the light.", [], []⟩, -- Job.24.16
   ⟨"If the morning suddenly appear, it is to them the shadow of death: and they walk in darkness as if it were in light.", [], []⟩, -- Job.24.17
   ⟨"He is light upon the face of the water: cursed be his portion on the earth, let him not walk by the way of the vineyards.", [], [.«Wells & water», .«Water in Job»]⟩, -- Job.24.18

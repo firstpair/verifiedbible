@@ -31,7 +31,7 @@ def chapter2 : Chapter := #[
   ⟨"Thou therefore, my son, be strong in the grace which is in Christ Jesus:", [.«jesus», .«jesus-douay»], []⟩, -- 2Ti.2.1
   ⟨"And the things which thou hast heard of me by many witnesses, the same commend to faithful men, who shall be fit to teach others also.", [], []⟩, -- 2Ti.2.2
   ⟨"Labour as a good soldier of Christ Jesus.", [.«jesus», .«jesus-douay»], []⟩, -- 2Ti.2.3
-  ⟨"No man, being a soldier to God, entangleth himself with secular businesses; that he may please him to whom he hath engaged himself.", [.«god», .«lord», .«no»], []⟩, -- 2Ti.2.4
+  ⟨"No man, being a soldier to God, entangleth himself with secular businesses; that he may please him to whom he hath engaged himself.", [.«god», .«lord»], []⟩, -- 2Ti.2.4
   ⟨"For he also that striveth for the mastery, is not crowned, except he strive lawfully.", [], []⟩, -- 2Ti.2.5
   ⟨"The husbandman, that laboureth, must first partake of the fruits.", [], []⟩, -- 2Ti.2.6
   ⟨"Understand what I say: for the Lord will give thee in all things understanding.", [.«lord», .«lord-douay»], []⟩, -- 2Ti.2.7

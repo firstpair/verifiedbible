@@ -44,13 +44,18 @@ The procession passes the gate of Ephraim, the old gate and the Fish Gate. Two t
 theorem procession : [Catalog.«ephraim-gate»,Catalog.«yeshanah-gate»,Catalog.«fish-gate»,Catalog.«tower-of-hananel»,Catalog.«tower-of-the-hundred»,Catalog.«sheep-gate»,Catalog.«guard-gate»].filter (fun p => p != Catalog.«tower-of-hananel» && p != Catalog.«tower-of-the-hundred») = [Catalog.«ephraim-gate»,Catalog.«yeshanah-gate»,Catalog.«fish-gate»,Catalog.«sheep-gate»,Catalog.«guard-gate»] := by
   decide
 
-/-! Tob.6.1 Tob.6.2 Tob.6.3 Tob.6.6 Tob.6.7 | tobias tobias-younger raphael tigris rages-media | Which Tobias asks about the fish on the way to Rages?
-The younger traveller lodges by the Tigris, cries out and later asks the angel about what he was told to keep. Rages is the destination for the provisions. The shared Tobias heading is a separate directory key. -/
+/-! Tob.6.1 Tob.6.2 Tob.6.3 Tob.6.6 Tob.6.7 | tobias-younger tigris raphael rages-media media tobias | Where does the younger Tobias lodge, and where are the provisions to last until?
+He spends the night by the Tigris. The fish provides food for the way to Rages in the land of the Medes. The traveller who asks Raphael about the remedies has his own entry alongside the shared spelling Tobias. -/
 theorem traveller (lodges : Talmud.Person → Catalog.Entry → Prop)
     (asks : Talmud.Person → Talmud.Person → Prop)
+    (provisioned : Talmud.Person → Catalog.Entry → Prop)
+    (region : Catalog.Entry → Catalog.Entry)
     (night : lodges Catalog.«tobias-younger» Catalog.tigris)
-    (question : asks Catalog.«tobias-younger» Catalog.raphael) : ∃ p place, lodges p place ∧ asks p Catalog.raphael ∧ p.slug ≠ Catalog.tobias.slug ∧ place ≠ Catalog.«rages-media» := by
-  exact ⟨_,_,night,question,by decide,by decide⟩
+    (question : asks Catalog.«tobias-younger» Catalog.raphael)
+    (journey : provisioned Catalog.«tobias-younger» Catalog.«rages-media»)
+    (medes : region Catalog.«rages-media» = Catalog.media) :
+    ∃ p bank city, lodges p bank ∧ asks p Catalog.raphael ∧ provisioned p city ∧ region city = Catalog.media ∧ p.slug ≠ Catalog.tobias.slug ∧ bank ≠ city := by
+  exact ⟨_,_,_,night,question,journey,medes,by decide,by decide⟩
 
 /-! Tob.11.4 Tob.11.13 Tob.12.3 | tobias tobias-younger raphael gabelus-tob | Who receives the instruction and who receives the money?
 Raphael speaks to the younger Tobias, who acts on the instruction concerning the fish. The later account credits the guide with receiving the money of Gabelus. The speaker in the first scene is the collector in the second. -/

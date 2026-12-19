@@ -36,7 +36,7 @@ def chapter2 : Chapter := #[
   ⟨"Great shall be the glory of this last house more than of the first, saith the Lord of hosts: and in this place I will give peace, saith the Lord of hosts.", [.«lord», .«lord-douay»], []⟩, -- Hag.2.10
   ⟨"In the four and twentieth day of the ninth month, in the second year of Darius the king, the word of the Lord came to Aggeus the prophet, saying:", [.«aggeus», .«darius», .«darius-douay», .«haggai», .«lord», .«lord-douay»], []⟩, -- Hag.2.11
   ⟨"Thus saith the Lord of hosts: Ask the priests the law, saying:", [.«lord», .«lord-douay»], []⟩, -- Hag.2.12
-  ⟨"If a man carry sanctified flesh in the skirt of his garment, and touch with his skirt, bread, or pottage, or wine, or oil, or any meat: shall it be sanctified? And the priests answered, and said: No.", [.«no»], []⟩, -- Hag.2.13
+  ⟨"If a man carry sanctified flesh in the skirt of his garment, and touch with his skirt, bread, or pottage, or wine, or oil, or any meat: shall it be sanctified? And the priests answered, and said: No.", [], []⟩, -- Hag.2.13
   ⟨"And Aggeus said: If one that is unclean by occasion of a soul touch any of all these things, shall it be defiled? And the priests answered, and said: It shall be defiled.", [.«aggeus», .«haggai»], []⟩, -- Hag.2.14
   ⟨"And Aggeus answered, and said: So is this people, and so is this nation before my face, saith the Lord, and so is all the work of their hands: and all that they have offered there, shall be defiled.", [.«aggeus», .«haggai», .«lord», .«lord-douay»], []⟩, -- Hag.2.15
   ⟨"And now consider in your hearts, from this day and upward, before there was a stone laid upon a stone in the temple of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Hag.2.16

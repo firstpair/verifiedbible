@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.PatriarchWaters
 
 /-! Gen.10.4 Gen.10.5 | javan | Can a shared ancestor identify the language of an island?
@@ -34,12 +36,18 @@ theorem troughs :
     (∀ b : Bool, timing b b = exposure b b) ∧ timing true false ≠ exposure true false := by
   exact ⟨fun _ => rfl, by decide⟩
 
-/-! Gen.36.20 Gen.36.24 Gen.36.25 | ana anah sebeon | Which Ana does the narrator associate with the discovery?
-The Douay text calls the discovery hot waters and identifies the herdsman by his father Sebeon. If each son has a single father and Seir and Sebeon are distinct, the two entries called Ana cannot be collapsed on the spelling alone. The argument leaves the translation of the discovery open. -/
-theorem ana {Person : Type} (father : Person → Person) (first finder seir sebeon : Person)
-    (earlier : father first = seir) (later : father finder = sebeon)
-    (distinct : seir ≠ sebeon) : first ≠ finder :=
-  fun same => distinct (earlier.symm.trans ((congrArg father same).trans later))
+/-! Gen.36.20 Gen.36.24 Gen.36.25 1Ch.1.38 1Ch.1.40 | ana-seir seir-h8165b anah zibeon ana sebeon | Which Ana found hot waters in the wilderness?
+The finder tends his father Sebeon’s asses. Both lists put another Ana alongside Sebeon among Seir’s sons. A single father function would give one father two different values if the two entries were merged. The conclusion depends on reading each list as immediate descent. -/
+theorem ana (father : Talmud.Person → Talmud.Person)
+    (discovered : Talmud.Person → Prop)
+    (earlier : father Catalog.«ana-seir» = Catalog.«seir-h8165b»)
+    (later : father Catalog.anah = Catalog.zibeon)
+    (found : discovered Catalog.anah) :
+    ∃ p, discovered p ∧ father p = Catalog.zibeon ∧ p ≠ Catalog.«ana-seir» := by
+  refine ⟨_,found,later,?_⟩
+  intro eq
+  have same : Catalog.zibeon = Catalog.«seir-h8165b» := later.symm.trans ((congrArg father eq).trans earlier)
+  exact (by decide : Catalog.zibeon ≠ Catalog.«seir-h8165b») same
 
 /-! Gen.41.48 Gen.41.49 Gen.41.56 | joseph | Does losing count of grain make distribution impossible?
 Joseph stores grain locally before the comparison to sea sand. If two stores exceed a counting threshold in total and a sale draws only from the first store within its stock, the sale and the remaining stores still balance. -/

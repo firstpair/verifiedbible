@@ -227,8 +227,8 @@ def chapter6 : Chapter := #[
   ⟨"And thou shalt write them in the entry, and on the doors of thy house.", [], []⟩, -- Deu.6.9
   ⟨"And when the Lord thy God shall have brought thee into the land, for which he swore to thy fathers Abraham, Isaac, and Jacob: and shall have given thee great and goodly cities, which thou didst not build,", [.«abraham», .«abraham-douay», .«god», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Deu.6.10
   ⟨"Houses full of riches, which thou didst not set up, cisterns which thou didst not dig, vineyards and oliveyards, which thou didst not plant,", [], [.«Wells & water», .«Waters of Deuteronomy»]⟩, -- Deu.6.11
-  ⟨"And thou shalt have eaten and be full:", [.«egypt»], [.«Waters of Deuteronomy»]⟩, -- Deu.6.12
-  ⟨"Take heed diligently lest thou forget the Lord, who brought thee out of the land of Egypt, out of the house of bondage. Thou shalt fear the Lord thy God, and shalt serve him only, and thou shalt swear by his name.", [.«egypt-douay», .«god», .«lord», .«lord-douay»], [.«Waters of Deuteronomy»]⟩, -- Deu.6.13
+  ⟨"And thou shalt have eaten and be full:", [], [.«Waters of Deuteronomy»]⟩, -- Deu.6.12
+  ⟨"Take heed diligently lest thou forget the Lord, who brought thee out of the land of Egypt, out of the house of bondage. Thou shalt fear the Lord thy God, and shalt serve him only, and thou shalt swear by his name.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], [.«Waters of Deuteronomy»]⟩, -- Deu.6.13
   ⟨"You shall not go after the strange gods of all the nations, that are round about you:", [], []⟩, -- Deu.6.14
   ⟨"Because the Lord thy God is a jealous God in the midst of thee: lest at any time the wrath of the Lord thy God be kindled against thee, and take thee away from the face of the earth.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.6.15
   ⟨"Thou shalt not tempt the Lord thy God, as thou temptedst him in the place of temptation.", [.«god», .«lord», .«lord-douay», .«massah»], []⟩, -- Deu.6.16
@@ -257,7 +257,7 @@ def chapter7 : Chapter := #[
   ⟨"Keep therefore the precepts and ceremonies and judgments, which I command thee this day to do.", [], []⟩, -- Deu.7.11
   ⟨"If after thou hast heard these judgments, thou keep and do them, the Lord thy God will also keep his covenant to thee, and the mercy which he swore to thy fathers:", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.7.12
   ⟨"And he will love thee and multiply thee, and will bless the fruit of thy womb, and the fruit of thy land, thy corn, and thy vintage, thy oil, and thy herds, and the flocks of thy sheep upon the land, for which he swore to thy fathers that he would give it thee.", [], []⟩, -- Deu.7.13
-  ⟨"Blessed shalt thou be among all people. No one shall be barren among you of either sex, neither of men nor cattle.", [.«no»], []⟩, -- Deu.7.14
+  ⟨"Blessed shalt thou be among all people. No one shall be barren among you of either sex, neither of men nor cattle.", [], []⟩, -- Deu.7.14
   ⟨"The Lord will take away from thee all sickness: and the grievous infirmities of Egypt, which thou knowest, he will not bring upon thee, but upon thy enemies.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Deu.7.15
   ⟨"Thou shalt consume all the people, which the Lord thy God will deliver to thee. Thy eye shall not spare them, neither shalt thou serve their gods, lest they be thy ruin.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.7.16
   ⟨"If thou say in thy heart: These nations are more than I, how shall I be able to destroy them?", [], []⟩, -- Deu.7.17
@@ -505,7 +505,7 @@ def chapter16 : Chapter := #[
   ⟨"Observe the month of new corn, which is the first of the spring, that thou mayst celebrate the phase to the Lord thy God: because in this month the Lord thy God brought thee out of Egypt by night.", [.«abib», .«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay», .«passover»], []⟩, -- Deu.16.1
   ⟨"And thou shalt sacrifice the phase to the Lord thy God, of sheep, and of oxen, in the place which the Lord thy God shall choose, that his name may dwell there.", [.«god», .«lord», .«lord-douay», .«passover»], []⟩, -- Deu.16.2
   ⟨"Thou shalt not eat with it leavened bread: seven days shalt thou eat without leaven, the bread of affliction, because thou camest out of Egypt in fear: that thou mayst remember the day of thy coming out of Egypt, all the days of thy life.", [.«egypt», .«egypt-douay»], []⟩, -- Deu.16.3
-  ⟨"No leaven shall be seen in all thy coasts for seven days, neither shall any of the flesh of that which was sacrificed the first day in the evening remain until morning.", [.«no»], [.«Waters of Deuteronomy»]⟩, -- Deu.16.4
+  ⟨"No leaven shall be seen in all thy coasts for seven days, neither shall any of the flesh of that which was sacrificed the first day in the evening remain until morning.", [], [.«Waters of Deuteronomy»]⟩, -- Deu.16.4
   ⟨"Thou mayst not immolate the phase in any one of thy cities, which the Lord thy God will give thee:", [.«god», .«lord», .«lord-douay», .«passover»], []⟩, -- Deu.16.5
   ⟨"But in the place which the Lord thy God shall choose, that his name may dwell there: thou shalt immolate the phase in the evening, at the going down of the sun, at which time thou camest out of Egypt.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay», .«passover»], []⟩, -- Deu.16.6
   ⟨"And thou shalt dress, and eat it in the place which the Lord thy God shall choose, and in the morning rising up thou shalt go into thy dwellings.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.16.7
@@ -517,7 +517,7 @@ def chapter16 : Chapter := #[
   ⟨"Thou shalt celebrate the solemnity also of tabernacles seven days, when thou hast gathered in thy fruit of the barnfloor and of the winepress.", [], []⟩, -- Deu.16.13
   ⟨"And thou shalt make merry in thy festival time, thou, thy son, and thy daughter, thy manservant, and thy maidservant, the Levite also and the stranger, and the fatherless and the widow that are within thy gates.", [.«tribe-levi»], []⟩, -- Deu.16.14
   ⟨"Seven days shalt thou celebrate feasts to the Lord thy God in the place which the Lord shall choose: and the Lord thy God will bless thee in all thy fruits, and in every work of thy hands, and thou shalt be in joy.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.16.15
-  ⟨"Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose: in the feast of unleavened bread, in the feast of weeks, and in the feast of tabernacles. No one shall appear with his hands empty before the Lord:", [.«god», .«lord», .«lord-douay», .«no», .«weeks»], []⟩, -- Deu.16.16
+  ⟨"Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose: in the feast of unleavened bread, in the feast of weeks, and in the feast of tabernacles. No one shall appear with his hands empty before the Lord:", [.«god», .«lord», .«lord-douay», .«weeks»], []⟩, -- Deu.16.16
   ⟨"But every one shall offer according to what he hath, according to the blessing of the Lord his God, which he shall give him.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.16.17
   ⟨"Thou shalt appoint judges and magistrates in all thy gates, which the Lord thy God shall give thee, in all thy tribes: that they may judge the people with just judgment,", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.16.18
   ⟨"And not go aside to either part. Thou shalt not accept person nor gifts: for gifts blind the eyes of the wise, and change the words of the just.", [], []⟩, -- Deu.16.19
@@ -677,14 +677,14 @@ def chapter22 : Chapter := #[
   ⟨"She was alone in the field: she cried, and there was no man to help her.", [], []⟩, -- Deu.22.27
   ⟨"If a man find a damsel that is a virgin, who is not espoused, and taking her, lie with her, and the matter come to judgment:", [], []⟩, -- Deu.22.28
   ⟨"He that lay with her shall give to the father of the maid fifty sicles of silver, and shall have her to wife, because he hath humbled her: he may not put her away all the days of his life.", [], []⟩, -- Deu.22.29
-  ⟨"No man shall take his father’s wife, nor remove his covering.", [.«no»], []⟩ -- Deu.22.30
+  ⟨"No man shall take his father’s wife, nor remove his covering.", [], []⟩ -- Deu.22.30
 ]
 
 def chapter23 : Chapter := #[
   ⟨"An eunuch, whose testicles are broken or cut away, or yard cut off, shall not enter into the church of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Deu.23.1
   ⟨"A mamzer, that is to say, one born of a prostitute, shall not enter into the church of the Lord, until the tenth generation.", [.«lord», .«lord-douay»], []⟩, -- Deu.23.2
   ⟨"The Ammonite and the Moabite, even after the tenth generation shall not enter into the church of the Lord for ever:", [.«ammon», .«lord», .«lord-douay», .«moab»], [.«Waters of Deuteronomy»]⟩, -- Deu.23.3
-  ⟨"Because they would not meet you with bread and water in the way, when you came out of Egypt: and because they hired against thee Balaam, the son of Beor, from Mesopotamia in Syria, to curse thee.", [.«balaam», .«beor», .«egypt», .«egypt-douay», .«mesopotamia», .«mesopotamia-douay», .«pethor», .«syria-douay»], [.«Wells & water», .«Waters of Deuteronomy»]⟩, -- Deu.23.4
+  ⟨"Because they would not meet you with bread and water in the way, when you came out of Egypt: and because they hired against thee Balaam, the son of Beor, from Mesopotamia in Syria, to curse thee.", [.«balaam», .«beor», .«egypt», .«egypt-douay», .«mesopotamia», .«mesopotamia-douay», .«pethor», .«syria», .«syria-douay»], [.«Wells & water», .«Waters of Deuteronomy»]⟩, -- Deu.23.4
   ⟨"And the Lord thy God would not hear Balaam, and he turned his cursing into thy blessing, because he loved thee.", [.«balaam», .«god», .«lord», .«lord-douay»], [.«Waters of Deuteronomy»]⟩, -- Deu.23.5
   ⟨"Thou shalt not make peace with them, neither shalt thou seek their prosperity all the days of thy life for ever.", [], []⟩, -- Deu.23.6
   ⟨"Thou shalt not abhor the Edomite, because he is thy brother: nor the Egyptian, because thou wast a stranger in his land.", [.«edom», .«egypt»], []⟩, -- Deu.23.7
@@ -934,7 +934,7 @@ def chapter30 : Chapter := #[
 
 def chapter31 : Chapter := #[
   ⟨"And Moses went, and spoke all these words to all Israel,", [.«israel», .«israel-douay», .«moses», .«moses-douay»], []⟩, -- Deu.31.1
-  ⟨"And he said to them: I am this day a hundred and twenty years old, I can no longer go out and come in, especially as the Lord also hath said to me: O Thou shalt not pass over this Jordan.", [.«jordan», .«jordan-douay», .«lord», .«lord-douay»], [.«Rivers & crossings», .«Jordan River», .«Waters of Deuteronomy»]⟩, -- Deu.31.2
+  ⟨"And he said to them: I am this day a hundred and twenty years old, I can no longer go out and come in, especially as the Lord also hath said to me: Thou shalt not pass over this Jordan.", [.«jordan», .«jordan-douay», .«lord», .«lord-douay»], [.«Rivers & crossings», .«Jordan River», .«Waters of Deuteronomy»]⟩, -- Deu.31.2
   ⟨"The Lord thy God then will pass over before thee: he will destroy all these nations in thy sight, and thou shalt possess them: and this Josue shall go over before thee, as the Lord hath spoken.", [.«god», .«joshua», .«josue», .«lord», .«lord-douay»], []⟩, -- Deu.31.3
   ⟨"And the Lord shall do to them as he did to Sehon and Og the kings of the Amorrhites, and to their land, and shall destroy them.", [.«amorites», .«amorrhites», .«lord», .«lord-douay», .«og», .«sehon», .«sihon»], []⟩, -- Deu.31.4
   ⟨"Therefore when the Lord shall have delivered these also to you, you shall do in like manner to them as I have commanded you,", [.«lord», .«lord-douay»], []⟩, -- Deu.31.5

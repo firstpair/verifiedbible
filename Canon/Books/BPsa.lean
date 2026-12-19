@@ -776,7 +776,7 @@ def chapter41 : Chapter := #[
   ⟨"Deep calleth on deep, at the noise of thy flood-gates. All thy heights and thy billows have passed over me.", [], [.«Seas & shores», .«Floods & storms», .«Water in the Psalms»]⟩, -- Psa.41.8
   ⟨"In the daytime the Lord hath commanded his mercy; and a canticle to him in the night. With me is prayer to the God of my life.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.41.9
   ⟨"I will say to God: Thou art my support. Why hast thou forgotten me? and why go I mourning, whilst my enemy afflicteth me?", [.«god», .«lord»], []⟩, -- Psa.41.10
-  ⟨"Whilst my bones are broken, my enemies who trouble me have reproached me; Whilst they say to me day be day: Where is thy God?", [.«god», .«lord»], []⟩, -- Psa.41.11
+  ⟨"Whilst my bones are broken, my enemies who trouble me have reproached me; Whilst they say to me day by day: Where is thy God?", [.«god», .«lord»], []⟩, -- Psa.41.11
   ⟨"Why art thou cast down, O my soul? and why dost thou disquiet me? Hope thou in God, for I will still give praise to him: the salvation of my countenance, and my God.", [.«god», .«lord»], []⟩ -- Psa.41.12
 ]
 
@@ -893,7 +893,7 @@ def chapter48 : Chapter := #[
   ⟨"I will incline my ear to a parable; I will open my proposition on the psaltery.", [], []⟩, -- Psa.48.5
   ⟨"Why shall I fear in the evil day? the iniquity of my heel shall encompass me.", [], []⟩, -- Psa.48.6
   ⟨"They that trust in their own strength, and glory in the multitude of their riches,", [], []⟩, -- Psa.48.7
-  ⟨"No brother can redeem, nor shall man redeem: he shall not give to God his ransom,", [.«god», .«lord», .«no»], []⟩, -- Psa.48.8
+  ⟨"No brother can redeem, nor shall man redeem: he shall not give to God his ransom,", [.«god», .«lord»], []⟩, -- Psa.48.8
   ⟨"Nor the price of the redemption of his soul: and shall labour for ever,", [], []⟩, -- Psa.48.9
   ⟨"And shall still live unto the end.", [.«sheol»], []⟩, -- Psa.48.10
   ⟨"He shall not see destruction, when he shall see the wise dying: the senseless and the fool shall perish together: And they shall leave their riches to strangers:", [], []⟩, -- Psa.48.11
@@ -1091,7 +1091,7 @@ def chapter58 : Chapter := #[
 
 def chapter59 : Chapter := #[
   ⟨"Unto the end, for them that shall be changed, for the inscription of a title, to David himself, for doctrine,", [.«aram-naharaim», .«aram-zobah», .«david», .«david-douay», .«edom», .«joab», .«miktam», .«salt-valley», .«shushan-eduth»], []⟩, -- Psa.59.1
-  ⟨"When he set fire to Mesopotamia of Syria and Sobal and Joab returned and slew of Edom, in the vale of the saltpits, twelve thousand men.", [.«aram-naharaim», .«aram-zobah», .«edom», .«joab», .«mesopotamia-douay», .«salt-valley», .«sobal», .«syria-douay»], []⟩, -- Psa.59.2
+  ⟨"When he set fire to Mesopotamia of Syria and Sobal and Joab returned and slew of Edom, in the vale of the saltpits, twelve thousand men.", [.«aram-naharaim», .«aram-zobah», .«edom», .«joab», .«mesopotamia», .«mesopotamia-douay», .«salt-valley», .«sobal», .«syria», .«syria-douay»], []⟩, -- Psa.59.2
   ⟨"O God, thou hast cast us off, and hast destroyed us; thou hast been angry, and hast had mercy on us.", [.«god», .«lord»], []⟩, -- Psa.59.3
   ⟨"Thou hast moved the earth, and hast troubled it: heal thou the breaches thereof, for it has been moved.", [], []⟩, -- Psa.59.4
   ⟨"Thou hast shewn thy people hard things; thou hast made us drink wine of sorrow.", [], []⟩, -- Psa.59.5
@@ -1632,7 +1632,7 @@ def chapter82 : Chapter := #[
 
 def chapter83 : Chapter := #[
   ⟨"Unto the end, for the winepresses, a psalm for the sons of Core.", [.«core», .«gittith», .«korah»], []⟩, -- Psa.83.1
-  ⟨"How lovely are thy tabernacles, O Lord of host!", [.«lord», .«lord-douay»], []⟩, -- Psa.83.2
+  ⟨"How lovely are thy tabernacles, O Lord of hosts!", [.«lord», .«lord-douay»], []⟩, -- Psa.83.2
   ⟨"My soul longeth and fainteth for the courts of the Lord. My heart and my flesh have rejoiced in the living God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.83.3
   ⟨"For the sparrow hath found herself a house, and the turtle a nest for herself where she may lay her young ones: Thy altars, O Lord of hosts, my king and my God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.83.4
   ⟨"Blessed are they that dwell in thy house, O Lord: they shall praise thee for ever and ever.", [.«lord», .«lord-douay», .«selah»], []⟩, -- Psa.83.5
@@ -2210,7 +2210,7 @@ def chapter107 : Chapter := #[
 
 def chapter108 : Chapter := #[
   ⟨"Unto the end, a psalm for David.", [.«david», .«david-douay»], []⟩, -- Psa.108.1
-  ⟨"O God, be not thou silent in thy praise: for the mouth of the wicked and the mouth of the deceitful man is opened against me.", [.«god», .«lord»], []⟩, -- Psa.108.2
+  ⟨"O God, be not thou silent in my praise: for the mouth of the wicked and the mouth of the deceitful man is opened against me.", [.«god», .«lord»], []⟩, -- Psa.108.2
   ⟨"They have spoken against me with deceitful tongues; and they have compassed me about with words of hatred; and have fought against me without cause.", [], []⟩, -- Psa.108.3
   ⟨"Instead of making me a return of love, they detracted me: but I gave myself to prayer.", [], []⟩, -- Psa.108.4
   ⟨"And they repaid me evil for good: and hatred for my love.", [], []⟩, -- Psa.108.5
@@ -2578,7 +2578,7 @@ def chapter120 : Chapter := #[
   ⟨"The Lord is thy keeper, the Lord is thy protection upon thy right hand.", [.«lord», .«lord-douay»], []⟩, -- Psa.120.5
   ⟨"The sun shall not burn thee by day: nor the moon by night.", [], []⟩, -- Psa.120.6
   ⟨"The Lord keepeth thee from all evil: may the Lord keep thy soul.", [.«lord», .«lord-douay»], []⟩, -- Psa.120.7
-  ⟨"May the Lord keep thy going in and thy going out; from henceforth now and for ever.", [.«lord», .«lord-douay»], []⟩ -- Psa.120.8
+  ⟨"May the Lord keep thy coming in and thy going out; from henceforth now and for ever.", [.«lord», .«lord-douay»], []⟩ -- Psa.120.8
 ]
 
 def chapter121 : Chapter := #[

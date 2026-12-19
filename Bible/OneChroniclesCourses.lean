@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.OneChroniclesCourses
 
 -- The twenty-four priestly lots in order (24:7–18).
@@ -97,9 +99,19 @@ theorem stars (finished : Bool) (h : finished = false) : (!finished) = true := b
 Twelve overseers: treasures, tillage, vineyards, wine, olives, oil, herds, oxen, camels, asses and sheep. -/
 theorem substance : ["treasures", "stores", "tillage", "vineyards", "wine cellars", "oliveyards", "oil", "herds of Saron", "oxen in the valleys", "camels", "asses", "sheep"].length = 12 := by decide
 
-/-! 1Ch.27.32 1Ch.27.33 1Ch.27.34 | david hachmoni jehiel-h3171i jonadab-h3122g ahithophel archites hushai abiathar benaiah-h1141k jehoiada-h3077i joab | Who were the king’s counsellors?
-Jonathan his uncle, Achitophel, and Chusai the king’s friend. -/
-theorem counsellors : ["Jonathan", "Jahiel", "Achitophel", "Chusai"].length = 4 := by decide
+/-! 1Ch.27.32 1Ch.27.33 1Ch.27.34 | david jonathan-counsellor jehiel-h3171i ahithophel hachmoni hushai joab archites abiathar benaiah-h1141k jehoiada-h3077i | Does the list assign all four men at the start to one office?
+Jonathan the king’s uncle and Jahiel son of Hachamoni are with David’s sons. Jonathan and Achitophel are called counsellors. The text calls Chusai the king’s friend and closes with Joab over the army. The two initial lists share Jonathan alone. -/
+theorem counsellors (withSons counsel : Talmud.Person → List Talmud.Person)
+    (tutors : withSons Catalog.david = [Catalog.«jonathan-counsellor»,Catalog.«jehiel-h3171i»])
+    (advisers : counsel Catalog.david = [Catalog.«jonathan-counsellor»,Catalog.ahithophel])
+    (son friend commands : Talmud.Person → Talmud.Person → Prop)
+    (line : son Catalog.«jehiel-h3171i» Catalog.hachmoni)
+    (court : friend Catalog.hushai Catalog.david)
+    (army : commands Catalog.joab Catalog.david) :
+    (withSons Catalog.david).filter (· ∈ counsel Catalog.david) = [Catalog.«jonathan-counsellor»] ∧
+    ∃ tutor ally officer, tutor ∈ withSons Catalog.david ∧ son tutor Catalog.hachmoni ∧ friend ally Catalog.david ∧ commands officer Catalog.david ∧ [tutor,ally,officer].Nodup := by
+  rw [tutors,advisers]
+  exact ⟨by decide,_,_,_,by decide,line,court,army,by decide⟩
 
 /-! 1Ch.28.1 1Ch.28.2 1Ch.28.3 1Ch.28.4 1Ch.28.5 1Ch.28.6 1Ch.28.7 | david israel jerusalem judah solomon | Why was Solomon chosen?
 “Thou art a man of war, and hast shed blood”; of many sons, Solomon was chosen to sit on the throne. -/

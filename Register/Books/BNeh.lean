@@ -9,6 +9,7 @@ import Bible.Gates
 import Bible.HarbourRoutes
 import Bible.JordanHistory
 import Bible.LawAndHistory
+import Bible.NamesAtWater
 import Bible.NehemiahLaw
 import Bible.NehemiahWall
 import Bible.Readings
@@ -65,7 +66,7 @@ def chapter2 : Array Bundle := #[
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.gates, []⟩,
   ⟨reading% Bible.NehemiahWall.gates, []⟩,
-  ⟨reading% Bible.Fishing.gate, [reading% Bible.FishingAccounts.gate, reading% Bible.NehemiahWall.gates]⟩,
+  ⟨reading% Bible.Fishing.gate, [reading% Bible.FishingAccounts.gate, reading% Bible.NamesAtWater.twoSections, reading% Bible.NehemiahWall.gates]⟩,
   ⟨reading% Bible.NehemiahWall.gates, []⟩,
   ⟨reading% Bible.NehemiahWall.gates, []⟩,
   ⟨reading% Bible.NehemiahWall.gates, []⟩,
@@ -83,7 +84,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.roundAgain, []⟩,
   ⟨reading% Bible.NehemiahWall.roundAgain, []⟩,
   ⟨reading% Bible.NehemiahWall.roundAgain, []⟩,
-  ⟨reading% Bible.NehemiahWall.roundAgain, []⟩,
+  ⟨reading% Bible.NamesAtWater.twoSections, [reading% Bible.NehemiahWall.roundAgain]⟩,
   ⟨reading% Bible.JordanHistory.origin, [reading% Bible.NehemiahWall.roundAgain]⟩,
   ⟨reading% Bible.NehemiahWall.roundAgain, []⟩,
   ⟨reading% Bible.NehemiahWall.roundAgain, []⟩,

@@ -11,6 +11,32 @@ namespace Bible.Canon
 
 def textAt (r : Ref) := (lookup library r).map Verse.text
 
+/-- An insertion found in the Challoner text in Project Gutenberg 1581.
+The surrounding punctuation and spelling follow the present reader. -/
+structure AlternateClause where
+  address : Ref
+  left : String
+  insertion : String
+  right : String
+
+def longerReadings : List AlternateClause := [
+  ⟨⟨.Mrk, 8, 6⟩, "", "And he commanded the people to sit down on the ground. ",
+    "And taking the seven loaves, giving thanks, he broke, and gave to his disciples for to set before them; and they set them before the people."⟩,
+  ⟨⟨.Eph, 1, 18⟩, "The eyes of your heart enlightened, that you may know what the hope is of ",
+    "his calling and what are the riches of ", "the glory of his inheritance in the saints."⟩,
+  ⟨⟨.Heb, 11, 9⟩, "By faith he abode in the land", " of promise, as in a strange country",
+    ", dwelling in cottages, with Isaac and Jacob, the co-heirs of the same promise."⟩
+]
+
+set_option maxRecDepth 8192 in
+theorem reader_clauses :
+    ∀ v ∈ longerReadings,
+      textAt v.address = some (v.left ++ v.right) ∧
+      textAt v.address ≠ some (v.left ++ v.insertion ++ v.right) := by
+  simp only [longerReadings, List.forall_mem_cons, List.not_mem_nil, false_implies,
+    implies_true, and_true]
+  decide
+
 def subscriptionsByName (key : Key) : List GreekSubscription :=
   greekSubscriptions.filter fun note => (note.forms.map Prod.fst).contains key
 

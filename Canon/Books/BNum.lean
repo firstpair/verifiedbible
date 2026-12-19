@@ -50,7 +50,7 @@ def chapter1 : Chapter := #[
   ⟨"Forty-one thousand and five hundred.", [.«asher»], []⟩, -- Num.1.41
   ⟨"Of the sons of Nephtali, by their generations and families and houses of their kindreds, were reckoned up by the names of every one from twenty years old and upward, all that were able to go forth to war,", [.«naphtali», .«nephtali»], []⟩, -- Num.1.42
   ⟨"Fifty-three thousand four hundred.", [.«naphtali»], []⟩, -- Num.1.43
-  ⟨"These era they who were numbered by Moses and Aaron, and the twelve princes of Israel, every one by the houses of their kindreds.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«moses», .«moses-douay»], []⟩, -- Num.1.44
+  ⟨"These are they who were numbered by Moses and Aaron, and the twelve princes of Israel, every one by the houses of their kindreds.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«moses», .«moses-douay»], []⟩, -- Num.1.44
   ⟨"And the whole number of the children of Israel by their houses and families, from twenty years old and upward, that were able to go to war,", [.«israel», .«israel-douay»], []⟩, -- Num.1.45
   ⟨"Were six hundred and three thousand five hundred and fifty men.", [], []⟩, -- Num.1.46
   ⟨"But the Levites in the tribes of their families were not numbered with them.", [.«levi», .«levites»], []⟩, -- Num.1.47
@@ -110,7 +110,7 @@ def chapter3 : Chapter := #[
   ⟨"And observe whatsoever appertaineth to the service of the multitude before the tabernacle of the testimony,", [], []⟩, -- Num.3.7
   ⟨"And let them keep the vessels of the tabernacle, serving in the ministry thereof.", [.«israel»], []⟩, -- Num.3.8
   ⟨"And thou shalt give the Levites for a gift,", [.«aaron», .«israel», .«levi», .«levites»], []⟩, -- Num.3.9
-  ⟨"To Aaron and to his sons, to whom they are delivered by the children of Israel. But thou shalt appoint Aaron and his sons over the service of priesthood. The stranger that approacheth to minister, shall be put to death.", [.«aaron», .«aaron-douay», .«israel-douay»], []⟩, -- Num.3.10
+  ⟨"To Aaron and to his sons, to whom they are delivered by the children of Israel. But thou shalt appoint Aaron and his sons over the service of priesthood. The stranger that approacheth to minister, shall be put to death.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay»], []⟩, -- Num.3.10
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.3.11
   ⟨"I have taken the Levites from the children of Israel, for every firstborn that openeth the womb among the children of Israel, and the Levites shall be mine.", [.«israel», .«israel-douay», .«levi», .«levites»], []⟩, -- Num.3.12
   ⟨"For every firstborn is mine: since I struck the firstborn in the land of Egypt: I have sanctified to myself whatsoever is firstborn in Israel both of man and beast, they are mine: I am the Lord.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Num.3.13
@@ -144,11 +144,11 @@ def chapter3 : Chapter := #[
   ⟨"And thou shalt take the Levites to me for all the firstborn of the children of Israel, I am the Lord: and their cattle for all the firstborn of the cattle of the children of Israel:", [.«israel», .«israel-douay», .«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- Num.3.41
   ⟨"Moses reckoned up, as the Lord had commanded, the firstborn of the children of Israel:", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.3.42
   ⟨"And the males by their names, from one month and upward, were twenty-two thousand two hundred and seventy-three.", [], []⟩, -- Num.3.43
-  ⟨"And the Lord spoke to Moses, saving:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.3.44
+  ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.3.44
   ⟨"Take the Levites for the firstborn of the children of Israel, and the cattle of the Levites for their cattle, and the Levites shall be mine. I am the Lord.", [.«israel», .«israel-douay», .«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- Num.3.45
   ⟨"But for the price of the two hundred and seventy-three, of the firstborn of the children of Israel, that exceed the number of the Levites,", [.«israel», .«israel-douay», .«levi», .«levites»], []⟩, -- Num.3.46
-  ⟨"Thou shalt take five sides for every head, according to the weight of the sanctuary. A sicle hath twenty obols.", [], []⟩, -- Num.3.47
-  ⟨"And then shalt give the money to Aaron and his sons, the price of them that are above.", [.«aaron», .«aaron-douay»], []⟩, -- Num.3.48
+  ⟨"Thou shalt take five sicles for every head, according to the weight of the sanctuary. A sicle hath twenty obols.", [], []⟩, -- Num.3.47
+  ⟨"And thou shalt give the money to Aaron and his sons, the price of them that are above.", [.«aaron», .«aaron-douay»], []⟩, -- Num.3.48
   ⟨"Moses therefore took the money of them that were above, and whom they had redeemed from the Levites,", [.«levi», .«levites», .«moses», .«moses-douay»], []⟩, -- Num.3.49
   ⟨"For the firstborn of the children of Israel, one thousand three hundred and sixty-five sicles, according to the weight of the sanctuary,", [.«israel», .«israel-douay»], []⟩, -- Num.3.50
   ⟨"And gave it to Aaron and his sons, according to the word that the Lord had commanded him.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses»], []⟩ -- Num.3.51
@@ -161,7 +161,7 @@ def chapter4 : Chapter := #[
   ⟨"This is the service of the sons of Caath:", [.«caath», .«kohath»], []⟩, -- Num.4.4
   ⟨"When the camp is to set forward, Aaron and his sons shall go into the tabernacle of the covenant, and the holy of holies, and shall take down the veil that hangeth before the door, and shall wrap up the ark of the testimony in it,", [.«aaron», .«aaron-douay»], []⟩, -- Num.4.5
   ⟨"And shall cover it again with a cover of violet skins, and shall spread over it a cloth all of violet, and shall put in the bars.", [], []⟩, -- Num.4.6
-  ⟨"They shall wrap up also the table of proposition in a cloth of violet, and shall put with it the censers and little mortars, the cups and bowls to pour out the libations: the leaves shall be always on it:", [], []⟩, -- Num.4.7
+  ⟨"They shall wrap up also the table of proposition in a cloth of violet, and shall put with it the censers and little mortars, the cups and bowls to pour out the libations: the loaves shall be always on it:", [], []⟩, -- Num.4.7
   ⟨"And they shall spread over it a cloth of scarlet, which again they shall cover with a covering of violet skins, and shall put in the bars.", [], []⟩, -- Num.4.8
   ⟨"They shall take also a cloth of violet wherewith they shall cover the candlestick with the lamps and tongs thereof and the snuffers and all the oil vessels, which are necessary for the dressing of the lamps:", [], []⟩, -- Num.4.9
   ⟨"And over all they shall put a cover of violet skins and put in the bars.", [], []⟩, -- Num.4.10
@@ -176,8 +176,8 @@ def chapter4 : Chapter := #[
   ⟨"But do this to them, that they may live, and not die, by touching the holies of holies. Aaron and his sons shall go in, and they shall appoint every man his work, and shall divide the burdens that every man is to carry.", [.«aaron», .«aaron-douay»], []⟩, -- Num.4.19
   ⟨"Let not others by any curiosity see the things that are in the sanctuary before they be wrapped up, otherwise they shall die.", [], []⟩, -- Num.4.20
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.4.21
-  ⟨"Take the sum of the soils of Gerson also by their houses and families and kindreds.", [.«gershon», .«gerson»], []⟩, -- Num.4.22
-  ⟨"From thirty Sears old and upward, unto fifty years old. Number them all that go in and minister in the tabernacle of the covenant.", [.«sears»], []⟩, -- Num.4.23
+  ⟨"Take the sum of the sons of Gerson also by their houses and families and kindreds.", [.«gershon», .«gerson»], []⟩, -- Num.4.22
+  ⟨"From thirty years old and upward, unto fifty years old. Number them all that go in and minister in the tabernacle of the covenant.", [], []⟩, -- Num.4.23
   ⟨"This is the office of the family of the Gersonites:", [.«gershon», .«gersonites»], []⟩, -- Num.4.24
   ⟨"To carry the curtains of the tabernacle and the roof of the covenant, the other covering, and the violet covering over all, and the hanging that hangeth in the entry of the tabernacle of the covenant,", [], []⟩, -- Num.4.25
   ⟨"The curtains of the court, and the veil in the entry that is before the tabernacle. All things that pertain to the altar, the cords and the vessels of the ministry,", [], []⟩, -- Num.4.26
@@ -254,7 +254,7 @@ def chapter6 : Chapter := #[
   ⟨"And the priest shall offer one for sin, and the other for a holocaust, and shall pray for him, for that he hath sinned by the dead: and he shall sanctify his head that day:", [], []⟩, -- Num.6.11
   ⟨"And shall consecrate to the Lord the days of his separation, offering a lamb of one year for sin: yet so that the former days be made void, because his sanctification was profaned.", [.«lord», .«lord-douay», .«nazirites»], []⟩, -- Num.6.12
   ⟨"This is the law of consecration. When the days which he had determined by vow shall be expired, he shall bring him to the door of the tabernacle of the covenant,", [.«nazirites»], []⟩, -- Num.6.13
-  ⟨"And shall offer his oblation to the Lord: one he lamb of a year old without blemish for a holocaust, and one awe lamb of a year old without blemish for a sin offering, and one ram without blemish for a victim of peace offering,", [.«lord», .«lord-douay»], []⟩, -- Num.6.14
+  ⟨"And shall offer his oblation to the Lord: one he lamb of a year old without blemish for a holocaust, and one ewe lamb of a year old without blemish for a sin offering, and one ram without blemish for a victim of peace offering,", [.«lord», .«lord-douay»], []⟩, -- Num.6.14
   ⟨"A basket also of unleavened bread, tempered with oil, and wafers without leaven anointed with oil, and the libations of each:", [], []⟩, -- Num.6.15
   ⟨"And the priest shall present them before the Lord, and shall offer both the sin offering and the holocaust.", [.«lord», .«lord-douay»], []⟩, -- Num.6.16
   ⟨"But the ram he shall immolate for a sacrifice of peace offering to the Lord, offering at the same time the basket of unleavened bread, and the libations that are due by custom.", [.«lord», .«lord-douay»], []⟩, -- Num.6.17
@@ -284,43 +284,43 @@ def chapter7 : Chapter := #[
   ⟨"And the Lord said to Moses: Let each of the princes one day after another offer their gifts for the dedication of the altar.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.7.11
   ⟨"The first day Nahasson the son of Aminadab of the tribe of Juda offered his offering:", [.«amminadab», .«juda», .«judah», .«nahasson», .«nahshon», .«tribe-judah»], []⟩, -- Num.7.12
   ⟨"And his offering was a silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.13
-  ⟨"A little mortar of ten sides of gold full of incense:", [], []⟩, -- Num.7.14
+  ⟨"A little mortar of ten sicles of gold full of incense:", [], []⟩, -- Num.7.14
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.15
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.16
   ⟨"And for the sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of a year old. This was the offering of Nahasson the son of Aminadab.", [.«amminadab», .«nahasson», .«nahshon»], []⟩, -- Num.7.17
   ⟨"The second day Nathanael the son of Suar, prince of the tribe of Issachar, made his offering,", [.«issachar», .«nethanel», .«suar», .«tribe-issachar», .«zuar»], []⟩, -- Num.7.18
-  ⟨"A silver dish weighing one hundred and thirty sides, a silver bowl of seventy sides, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.19
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.20
+  ⟨"A silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.19
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.20
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.21
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.22
   ⟨"And for the sacrifice of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Nathanael the son of Suar.", [.«nethanel», .«suar», .«zuar»], []⟩, -- Num.7.23
   ⟨"The third day the prince of the sons of Zabulon, Eliab the son of Helon,", [.«eliab-h0446g», .«helon», .«zebulun»], []⟩, -- Num.7.24
-  ⟨"Offered a silver dish weighing one hundred and thirty sides, a silver bowl of seventy sides by the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.25
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.26
+  ⟨"Offered a silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles by the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.25
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.26
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.27
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.28
   ⟨"And for the sacrifice of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This is the oblation of Eliab the son of Helon.", [.«eliab-h0446g», .«helon»], []⟩, -- Num.7.29
   ⟨"The fourth day the prince of the sons of Ruben, Elisur the son of Sedeur,", [.«elisur», .«elizur», .«reuben», .«ruben», .«sedeur», .«shedeur»], []⟩, -- Num.7.30
-  ⟨"Offered a silver dish weighing one hundred and thirty sides, a silver bowl of seventy sides according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.31
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.32
+  ⟨"Offered a silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.31
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.32
   ⟨"An ox of the herd, and a ram, and a lamb of a year old, for a holocaust:", [], []⟩, -- Num.7.33
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.34
   ⟨"And for victims of peace offerings two oxen, five rams, five buck goats. five lambs of a year old. This was the offering of Elisur the son of Sedeur.", [.«elisur», .«elizur», .«sedeur», .«shedeur»], []⟩, -- Num.7.35
   ⟨"The fifth day the prince of the sons of Simeon, Salamiel the son of Surisaddai,", [.«salamiel», .«shelumiel», .«simeon», .«simeon-douay», .«surisaddai», .«zurishaddai»], []⟩, -- Num.7.36
-  ⟨"Offered a silver dish weighing one hundred and thirty sides, a silver bowl of seventy sides after the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.37
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.38
+  ⟨"Offered a silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles after the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.37
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.38
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.39
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.40
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Salamiel the son of Surisaddai.", [.«salamiel», .«shelumiel», .«surisaddai», .«zurishaddai»], []⟩, -- Num.7.41
   ⟨"The sixth day the prince of the sons of Gad, Eliasaph the son of Duel,", [.«deuel», .«duel», .«eliasaph», .«gad»], []⟩, -- Num.7.42
-  ⟨"Offered a silver dish weighing a hundred and thirty sides, a silver bowl of seventy sides by the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.43
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.44
+  ⟨"Offered a silver dish weighing a hundred and thirty sicles, a silver bowl of seventy sicles by the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.43
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.44
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.45
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.46
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Eliasaph the son of Duel.", [.«deuel», .«duel», .«eliasaph»], []⟩, -- Num.7.47
-  ⟨"The seventh day the prince of the sons of Ephraim, Elisama the son Ammiud,", [.«ammihud», .«ammiud», .«elisama», .«elishama», .«ephraim», .«ephraim-douay»], []⟩, -- Num.7.48
-  ⟨"Offered a silver dish weighing a hundred and thirty sides, a silver bowl of seventy sides according to the weight of the sanctuary, both full of hour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.49
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.50
+  ⟨"The seventh day the prince of the sons of Ephraim, Elisama the son of Ammiud,", [.«ammihud», .«ammiud», .«elisama», .«elishama», .«ephraim», .«ephraim-douay»], []⟩, -- Num.7.48
+  ⟨"Offered a silver dish weighing a hundred and thirty sicles, a silver bowl of seventy sicles according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.49
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.50
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.51
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.52
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Elisama the son of Ammiud.", [.«ammihud», .«ammiud», .«elisama», .«elishama»], []⟩, -- Num.7.53
@@ -331,32 +331,32 @@ def chapter7 : Chapter := #[
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.58
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Gamaliel the son of Phadassur.", [.«gamaliel», .«pedahzur», .«phadassur»], []⟩, -- Num.7.59
   ⟨"The ninth day the prince of the sons of Benjamin, Abidan the son of Gedeon,", [.«abidan», .«benjamin», .«benjamin-douay», .«gedeon», .«gideoni»], []⟩, -- Num.7.60
-  ⟨"Offered a silver dish weighing a hundred and thirty sides, a silver bowl of seventy sides by the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.61
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.62
+  ⟨"Offered a silver dish weighing a hundred and thirty sicles, a silver bowl of seventy sicles by the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.61
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.62
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a, holocaust:", [], []⟩, -- Num.7.63
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.64
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Abidan the son of Gedeon.", [.«abidan», .«gedeon», .«gideoni»], []⟩, -- Num.7.65
   ⟨"The tenth day the prince of the sons of Dan, Ahiezer the son of Ammisaddai,", [.«ahiezer», .«ammisaddai», .«ammishaddai», .«dan»], []⟩, -- Num.7.66
-  ⟨"Offered a silver dish weighing a hundred and thirty sides, a silver bowl of seventy sides, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.67
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.68
+  ⟨"Offered a silver dish weighing a hundred and thirty sicles, a silver bowl of seventy sicles, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.67
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.68
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.69
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.70
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Ahiezer the son of Ammisaddai.", [.«ahiezer», .«ammisaddai», .«ammishaddai»], []⟩, -- Num.7.71
   ⟨"The eleventh day the prince of the sons of Aser, Phegiel the son of Ochran,", [.«asher», .«ochran», .«pagiel», .«phegiel»], []⟩, -- Num.7.72
-  ⟨"Offered a silver dish weighing a hundred and thirty sides, a silver bowl of seventy sides, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.73
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.74
+  ⟨"Offered a silver dish weighing a hundred and thirty sicles, a silver bowl of seventy sicles, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.73
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.74
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.75
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.76
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Phegiel the son of Ochran.", [.«ochran», .«pagiel», .«phegiel»], []⟩, -- Num.7.77
   ⟨"The twelfth day the prince of the sons of Nephtali, Ahira the son of Enan,", [.«ahira», .«enan», .«enan-douay», .«naphtali», .«nephtali»], []⟩, -- Num.7.78
-  ⟨"Offered a silver dish weighing a hundred and thirty sides, a silver bowl of seventy sides, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.79
-  ⟨"A little mortar of gold weighing ten sides full of incense:", [], []⟩, -- Num.7.80
+  ⟨"Offered a silver dish weighing a hundred and thirty sicles, a silver bowl of seventy sicles, according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.79
+  ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.80
   ⟨"An ox of the herd, and a ram, and a lamb of a year old for a holocaust:", [], []⟩, -- Num.7.81
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.82
   ⟨"And for sacrifices of peace offerings, two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Ahira the son of Enan.", [.«ahira», .«enan», .«enan-douay»], []⟩, -- Num.7.83
   ⟨"These were the offerings made by the princes of Israel in the dedication of the altar, in the day wherein it was consecrated. Twelve dishes of silver: twelve silver bowls: twelve little mortars of gold:", [.«israel», .«israel-douay»], []⟩, -- Num.7.84
-  ⟨"Each dish weighing a hundred and thirty sides of silver, and each bowl seventy sides: that is, putting all the vessels of silver together, two thousand four hundred sides, by the weight of the sanctuary.", [], []⟩, -- Num.7.85
-  ⟨"Twelve little mortars of gold full of incense, weighing ten sides apiece, by the weight of the sanctuary: that is, in all a hundred and twenty sides of gold.", [], []⟩, -- Num.7.86
+  ⟨"Each dish weighing a hundred and thirty sicles of silver, and each bowl seventy sicles: that is, putting all the vessels of silver together, two thousand four hundred sicles, by the weight of the sanctuary.", [], []⟩, -- Num.7.85
+  ⟨"Twelve little mortars of gold full of incense, weighing ten sicles apiece, by the weight of the sanctuary: that is, in all a hundred and twenty sicles of gold.", [], []⟩, -- Num.7.86
   ⟨"Twelve oxen out of the herd for a holocaust, twelve rams, twelve lambs of a year old, and their libations: twelve buck goats for sin.", [], []⟩, -- Num.7.87
   ⟨"And for sacrifices of peace offerings, oxen twenty-four, rams sixty, buck goats sixty, lambs of a year old sixty. These things were offered in the dedication of the altar, when it was anointed.", [], []⟩, -- Num.7.88
   ⟨"And when Moses entered into the tabernacle of the covenant, to consult the oracle, he heard the voice of one speaking to him from the propitiatory, that was over the ark between the two cherubims, and from this place he spoke to him.", [.«moses», .«moses-douay»], []⟩ -- Num.7.89
@@ -364,7 +364,7 @@ def chapter7 : Chapter := #[
 
 def chapter8 : Chapter := #[
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.8.1
-  ⟨"Speak to Aaron, and thou shalt say to him: When thou shalt place the seven lamps, let the candlestick be set up on the south side. Give orders therefore that the lamps look over against the north, towards the table of the leaves of proposition, over against that part shall they give light, towards which the candlestick looketh.", [.«aaron», .«aaron-douay»], []⟩, -- Num.8.2
+  ⟨"Speak to Aaron, and thou shalt say to him: When thou shalt place the seven lamps, let the candlestick be set up on the south side. Give orders therefore that the lamps look over against the north, towards the table of the loaves of proposition, over against that part shall they give light, towards which the candlestick looketh.", [.«aaron», .«aaron-douay»], []⟩, -- Num.8.2
   ⟨"And Aaron did so, and he put the lamps upon the candlestick, as the Lord had commanded Moses.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.8.3
   ⟨"Now this was the work of the candlestick, it was of beaten gold, both the shaft in the middle, and all that came out of both sides of the branches: according to the pattern which the Lord had shewn to Moses, so he made the candlestick.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.8.4
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.8.5
@@ -377,13 +377,13 @@ def chapter8 : Chapter := #[
   ⟨"The Levites also shall put their hands upon the heads of the oxen, of which thou shalt sacrifice one for sin, and the other for a holocaust to the Lord, to pray for them.", [.«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- Num.8.12
   ⟨"And thou shalt set the Levites in the sight of Aaron and of his sons, and shalt consecrate them being offered to the Lord,", [.«aaron», .«aaron-douay», .«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- Num.8.13
   ⟨"And shalt separate them from the midst of the children of Israel, to be mine.", [.«israel», .«israel-douay», .«levi»], []⟩, -- Num.8.14
-  ⟨"And afterwards they shall enter into the tabernacle of the covenant, to serve me. And thus shalt thou purify and consecrate them for an oblation of the Lord: for as a gift they were given me by the children of Israel.", [.«israel-douay», .«levi», .«lord», .«lord-douay»], []⟩, -- Num.8.15
+  ⟨"And afterwards they shall enter into the tabernacle of the covenant, to serve me. And thus shalt thou purify and consecrate them for an oblation of the Lord: for as a gift they were given me by the children of Israel.", [.«israel», .«israel-douay», .«levi», .«lord», .«lord-douay»], []⟩, -- Num.8.15
   ⟨"I have taken them instead of the firstborn that open every womb in Israel,", [.«israel», .«israel-douay»], []⟩, -- Num.8.16
   ⟨"For all the firstborn of the children of Israel, both of men and of beasts, are mine. From the day that I slew every firstborn in the land of Egypt, have I sanctified them to myself:", [.«egypt», .«egypt-douay», .«israel», .«israel-douay»], []⟩, -- Num.8.17
   ⟨"And I have taken the Levites for all the firstborn of the children of Israel:", [.«israel», .«israel-douay», .«levi», .«levites»], []⟩, -- Num.8.18
   ⟨"And have delivered them for a gift to Aaron and his sons out of the midst of the people, to serve me for Israel in the tabernacle of the covenant, and to pray for them, lest there should be a plague among the people, if they should presume to approach unto my sanctuary.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«levi»], []⟩, -- Num.8.19
   ⟨"And Moses and Aaron and all the multitude of the children of Israel did with the Levites all that the Lord had commanded Moses:", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«levi», .«levites», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.8.20
-  ⟨"And they were purified, and washed their garments. And Aaron lifted them up in the sight of the Lard, and prayed for them,", [.«aaron», .«aaron-douay», .«lard», .«levi»], []⟩, -- Num.8.21
+  ⟨"And they were purified, and washed their garments. And Aaron lifted them up in the sight of the Lord, and prayed for them,", [.«aaron», .«aaron-douay», .«levi», .«lord», .«lord-douay»], []⟩, -- Num.8.21
   ⟨"That being purified they might go into the tabernacle of the covenant to do their services before Aaron and his sons. As the Lord had commanded Moses touching the Levites, so was it done.", [.«aaron», .«aaron-douay», .«levi», .«levites», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.8.22
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.8.23
   ⟨"This is the law of the Levites: From twenty-five years old and upwards, they shall go in to minister in the tabernacle of the covenant.", [.«levi», .«levites»], []⟩, -- Num.8.24
@@ -438,7 +438,7 @@ def chapter10 : Chapter := #[
   ⟨"And the sons of Ruben also marched, by their troops and ranks, whose prince was Helisur the son of Sedeur.", [.«elizur», .«helisur», .«reuben», .«ruben», .«sedeur», .«shedeur»], []⟩, -- Num.10.18
   ⟨"And in the tribe of Simeon, the prince was Salamiel the son of Surisaddai.", [.«salamiel», .«shelumiel», .«simeon», .«simeon-douay», .«surisaddai», .«tribe-simeon», .«zurishaddai»], []⟩, -- Num.10.19
   ⟨"And in the tribe of Gad, the prince was Eliasaph the son of Duel.", [.«deuel», .«duel», .«eliasaph», .«gad», .«tribe-gad»], []⟩, -- Num.10.20
-  ⟨"Then the Caathites also marched carrying the sanctuary. So long was the tabernacle carried, till they same to the place of setting it up.", [.«caathites», .«kohath»], []⟩, -- Num.10.21
+  ⟨"Then the Caathites also marched carrying the sanctuary. So long was the tabernacle carried, till they came to the place of setting it up.", [.«caathites», .«kohath»], []⟩, -- Num.10.21
   ⟨"The sons of Ephraim also moved their camp by their troops, in whose army the prince was Elisama the son of Ammiud.", [.«ammihud», .«ammiud», .«elisama», .«elishama», .«ephraim», .«ephraim-douay»], []⟩, -- Num.10.22
   ⟨"And in the tribe of the sons of Manasses, the prince was Gamaliel the son of Phadassur.", [.«gamaliel», .«manasseh», .«manasses», .«pedahzur», .«phadassur»], []⟩, -- Num.10.23
   ⟨"And in the tribe of Benjamin, the prince was Abidan the son of Gedeon.", [.«abidan», .«benjamin», .«benjamin-douay», .«gedeon», .«gideoni», .«tribe-benjamin»], []⟩, -- Num.10.24
@@ -480,8 +480,8 @@ def chapter11 : Chapter := #[
   ⟨"And Moses said: There are six hundred thousand footmen of this people, and sayest thou: I will give them flesh to eat a whole month?", [.«moses», .«moses-douay»], []⟩, -- Num.11.21
   ⟨"Shall then a multitude of sheep and oxen be killed, that it may suffice for their food? or shall the fishes of the sea be gathered together to fill them?", [], [.«Seas & shores», .«Fish & fishing», .«Waters of the wilderness»]⟩, -- Num.11.22
   ⟨"And the Lord answered him: Is the hand of the Lord unable? Thou shalt presently see whether my word shall come to pass or no.", [.«lord», .«lord-douay», .«moses»], []⟩, -- Num.11.23
-  ⟨"Moses therefore came, and told the people the words of the Lord, and assembled seventy men of the ancients of Israel, and made them to stand about the tabernacle.", [.«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.11.24
-  ⟨"And the Lord came down in a cloud, and spoke to him, taking away of the spirit that was in Moses, and giving to the seventy men. And when the spirit had rested on them they prophesied, nor did they cease afterwards.", [.«lord», .«lord-douay», .«moses-douay»], []⟩, -- Num.11.25
+  ⟨"Moses therefore came, and told the people the words of the Lord, and assembled seventy men of the ancients of Israel, and made them to stand about the tabernacle.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.11.24
+  ⟨"And the Lord came down in a cloud, and spoke to him, taking away of the spirit that was in Moses, and giving to the seventy men. And when the spirit had rested on them they prophesied, nor did they cease afterwards.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.11.25
   ⟨"Now there remained in the camp two of the men, of whom one was called Eldad, and the other Medad, upon whom the spirit rested; for they also had been enrolled, but were not gone forth to the tabernacle.", [.«eldad», .«medad»], []⟩, -- Num.11.26
   ⟨"And when they prophesied in the camp, there ran a young man, and told Moses, saying: Eldad and Medad prophesy in the camp.", [.«eldad», .«medad», .«moses», .«moses-douay»], []⟩, -- Num.11.27
   ⟨"Forthwith Josue the son of Nun, the minister of Moses, and chosen out of many, said: My lord Moses forbid them.", [.«joshua», .«josue», .«moses», .«moses-douay», .«nun»], []⟩, -- Num.11.28
@@ -543,7 +543,7 @@ def chapter13 : Chapter := #[
   ⟨"But it hath very strong inhabitants, and the cities are great and walled. We saw there the race of Enac.", [.«anak», .«enac»], []⟩, -- Num.13.29
   ⟨"Amalec dwelleth in the south, the Hethite and the Jebusite and the Amorrhite in the mountains: but the Chanaanite abideth by the sea and near the streams of the Jordan.", [.«amalec», .«amalek», .«amorites», .«amorrhite», .«canaan», .«chanaanite», .«heth», .«hethite», .«jebusites», .«jordan», .«jordan-douay», .«negeb»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River»]⟩, -- Num.13.30
   ⟨"In the mean time Caleb, to still the murmuring of the people that rose against Moses, said: Let us go up and possess the land, for we shall be able to conquer it.", [.«caleb», .«caleb-douay», .«moses», .«moses-douay»], []⟩, -- Num.13.31
-  ⟨"But the others, that had been with him, said: No, we are not able to go up to this people, because they are stronger than we.", [.«no»], []⟩, -- Num.13.32
+  ⟨"But the others, that had been with him, said: No, we are not able to go up to this people, because they are stronger than we.", [], []⟩, -- Num.13.32
   ⟨"And they spoke ill of the land, which they had viewed, before the children of Israel, saying: The land which we have viewed, devoureth its inhabitants: the people, that we beheld, are of a tall stature.", [.«israel», .«israel-douay»], []⟩, -- Num.13.33
   ⟨"There we saw certain monsters of the sons of Enac, of the giant kind: in comparison of whom, we seemed like locusts.", [.«anak», .«enac», .«nephilim»], []⟩ -- Num.13.34
 ]
@@ -565,23 +565,23 @@ def chapter14 : Chapter := #[
   ⟨"And the inhabitants of this land, (who have heard that thou, O Lord, art among this people, and art seen face to face, and thy cloud protecteth them, and thou goest before them in a pillar of a cloud by day, and in a pillar of fire by night,)", [.«lord», .«lord-douay»], []⟩, -- Num.14.14
   ⟨"May hear that thou hast killed so great a multitude as it were one man and may say:", [], []⟩, -- Num.14.15
   ⟨"He could not bring the people into the land for which he had sworn, therefore did he kill them in the wilderness.", [], []⟩, -- Num.14.16
-  ⟨"Let their the strength of the Lord be magnified, as thou hast sworn, saying:", [.«lord», .«lord-douay»], []⟩, -- Num.14.17
+  ⟨"Let then the strength of the Lord be magnified, as thou hast sworn, saying:", [.«lord», .«lord-douay»], []⟩, -- Num.14.17
   ⟨"The Lord is patient and full of mercy, taking away iniquity and wickedness, and leaving no man clear, who visitest the sins of the fathers upon the children unto the third and fourth generation.", [.«lord», .«lord-douay»], []⟩, -- Num.14.18
   ⟨"Forgive, I beseech thee, the sins of this people, according to the greatness of thy mercy, as thou hast been merciful to them from their going out of Egypt unto this place.", [.«egypt», .«egypt-douay»], []⟩, -- Num.14.19
   ⟨"And the Lord said: I have forgiven according to thy word.", [.«lord», .«lord-douay»], []⟩, -- Num.14.20
   ⟨"As I live: and the whole earth shall be filled with the glory of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Num.14.21
   ⟨"But yet all the men that have seen my majesty, and the signs that I have done in Egypt, and in the wilderness, and have tempted me now ten times, and have not obeyed my voice,", [.«egypt», .«egypt-douay»], []⟩, -- Num.14.22
-  ⟨"Shall not see the land for which I aware to their fathers, neither shall any one of them that hath detracted me behold it.", [], []⟩, -- Num.14.23
+  ⟨"Shall not see the land for which I swore to their fathers, neither shall any one of them that hath detracted me behold it.", [], []⟩, -- Num.14.23
   ⟨"My servant Caleb, who being full of another spirit hath followed me, I will bring into this land which he hath gone round: and his seed shall possess it.", [.«caleb», .«caleb-douay»], []⟩, -- Num.14.24
   ⟨"For the Amalecite and the Chanaanite dwell in the valleys. Tomorrow remove the camp, and return into the wilderness by the way of the Red Sea.", [.«amalecite», .«amalek», .«canaan», .«chanaanite», .«red-sea»], [.«Seas & shores», .«Red Sea»]⟩, -- Num.14.25
   ⟨"And the Lord spoke to Moses and Aaron, saying:", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.14.26
   ⟨"How long doth this wicked multitude murmur against me? I have heard the murmurings of the children of Israel.", [.«israel», .«israel-douay»], []⟩, -- Num.14.27
   ⟨"Say therefore to them: As I live, saith the Lord: According as you have spoken in my hearing, so will I do to you.", [.«lord», .«lord-douay»], []⟩, -- Num.14.28
   ⟨"In the wilderness shall your carcasses lie. All you that were numbered from twenty years old and upward, and have murmured against me,", [], []⟩, -- Num.14.29
-  ⟨"Shall not enter into the land, over which I lifted up my bend to make you dwell therein, except Caleb the son of Jephone, and Josue the son of Nun.", [.«caleb», .«caleb-douay», .«jephone», .«jephunneh», .«joshua», .«josue», .«nun»], []⟩, -- Num.14.30
+  ⟨"Shall not enter into the land, over which I lifted up my hand to make you dwell therein, except Caleb the son of Jephone, and Josue the son of Nun.", [.«caleb», .«caleb-douay», .«jephone», .«jephunneh», .«joshua», .«josue», .«nun»], []⟩, -- Num.14.30
   ⟨"But your children, of whom you said, that they should be a prey to the enemies, will I bring in: that they may see the land which you have despised.", [], []⟩, -- Num.14.31
   ⟨"Your carcasses shall lie in the wilderness.", [], []⟩, -- Num.14.32
-  ⟨"Your children shall wander in the desert forty years, and shall bear your fornication, until the carcasses of their fathers be consumed ill the desert,", [], []⟩, -- Num.14.33
+  ⟨"Your children shall wander in the desert forty years, and shall bear your fornication, until the carcasses of their fathers be consumed in the desert,", [], []⟩, -- Num.14.33
   ⟨"According to the number of the forty days, wherein you viewed the land: year shall be counted for a day. And forty years you shall receive your iniquities, and shall know my revenge:", [], []⟩, -- Num.14.34
   ⟨"For as I have spoken, so will I do to all this wicked multitude, that hath risen up together against me: in this wilderness shall it faint away and die.", [], []⟩, -- Num.14.35
   ⟨"Therefore all the men, whom Moses had sent to view the land, and who at their return had made the whole multitude to murmur against him, speaking ill of the land that it was naught,", [.«moses», .«moses-douay»], []⟩, -- Num.14.36
@@ -602,7 +602,7 @@ def chapter15 : Chapter := #[
   ⟨"And shall make an offering to the Lord, for a holocaust, or a victim, paying your vows, or voluntarily offering gifts, or in your solemnities burning a sweet savour unto the Lord, of oxen or of sheep:", [.«lord», .«lord-douay»], []⟩, -- Num.15.3
   ⟨"Whosoever immolateth the victim, shall offer a sacrifice of fine flour, the tenth part of an ephi, tempered with the fourth part of a hin of oil:", [], []⟩, -- Num.15.4
   ⟨"And he shall give the same measure of wine to pour out in libations for the holocaust or for the victim. For every lamb,", [], []⟩, -- Num.15.5
-  ⟨"And for every ram there shall be a sacrifice of hour of two tenths, which shall be tempered with the third part of a hin of oil:", [], []⟩, -- Num.15.6
+  ⟨"And for every ram there shall be a sacrifice of flour of two tenths, which shall be tempered with the third part of a hin of oil:", [], []⟩, -- Num.15.6
   ⟨"And he shall offer the third part of the same measure of wine for the libation, for a sweet savour to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Num.15.7
   ⟨"But when thou offerest a holocaust or sacrifice of oxen, to fulfill thy vow or for victims of peace offerings,", [], []⟩, -- Num.15.8
   ⟨"Thou shalt give for every ox three tenths of flour tempered with half a hin of oil,", [], []⟩, -- Num.15.9
@@ -612,8 +612,8 @@ def chapter15 : Chapter := #[
   ⟨"Both they that are born in the land, and the strangers,", [], []⟩, -- Num.15.13
   ⟨"Shall offer sacrifices after the same rite.", [], []⟩, -- Num.15.14
   ⟨"There shall be all one law and judgment both for you and for them who are strangers in the land.", [], []⟩, -- Num.15.15
-  ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses-douay»], []⟩, -- Num.15.16
-  ⟨"Speak to the children of Israel, and thou shalt say to them:", [.«israel-douay», .«moses»], []⟩, -- Num.15.17
+  ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.15.16
+  ⟨"Speak to the children of Israel, and thou shalt say to them:", [.«israel», .«israel-douay», .«moses»], []⟩, -- Num.15.17
   ⟨"When you are come into the land which I will give you,", [.«israel»], []⟩, -- Num.15.18
   ⟨"And shall eat of the bread of that country, you shall separate firstfruits to the Lord,", [.«lord», .«lord-douay»], []⟩, -- Num.15.19
   ⟨"Of the things you eat. As you separate firstfruits of your barnfloors:", [], []⟩, -- Num.15.20
@@ -627,14 +627,14 @@ def chapter15 : Chapter := #[
   ⟨"And the priest shall pray for him, because he sinned ignorantly before the Lord: and he shall obtain his pardon, and it shall be forgiven him.", [.«lord», .«lord-douay»], []⟩, -- Num.15.28
   ⟨"The same law shall be for all that sin by ignorance, whether they be natives or strangers.", [.«israel»], []⟩, -- Num.15.29
   ⟨"But the soul that committeth any thing through pride, whether he be born in the land or a stranger (because he hath been rebellious against the Lord) shall be cut off from among his people:", [.«lord», .«lord-douay»], []⟩, -- Num.15.30
-  ⟨"For he hath contemned the word the Lord, and made void his precept: therefore shall he be destroyed, and shall bear his iniquity.", [.«lord», .«lord-douay»], []⟩, -- Num.15.31
+  ⟨"For he hath contemned the word of the Lord, and made void his precept: therefore shall he be destroyed, and shall bear his iniquity.", [.«lord», .«lord-douay»], []⟩, -- Num.15.31
   ⟨"And it came to pass, when the children of Israel were in the wilderness, and had found a man gathering sticks on the sabbath day,", [.«israel», .«israel-douay», .«sabbath»], []⟩, -- Num.15.32
   ⟨"That they brought him to Moses and Aaron and the whole multitude.", [.«aaron», .«aaron-douay», .«moses», .«moses-douay»], []⟩, -- Num.15.33
   ⟨"And they put him into prison, not knowing what they should do with him.", [], []⟩, -- Num.15.34
   ⟨"And the Lord said to Moses: Let that man die, let all the multitude stone him without the camp.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.15.35
   ⟨"And when they had brought him out, they stoned him, and he died as the Lord had commanded.", [.«lord», .«lord-douay», .«moses»], []⟩, -- Num.15.36
   ⟨"The Lord also said to Moses:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.15.37
-  ⟨"Speak to the children of Israel, and thou shalt tell them I to make to themselves fringes in the corners of their garments, putting in them ribands of blue:", [.«israel», .«israel-douay»], []⟩, -- Num.15.38
+  ⟨"Speak to the children of Israel, and thou shalt tell them to make to themselves fringes in the corners of their garments, putting in them ribands of blue:", [.«israel», .«israel-douay»], []⟩, -- Num.15.38
   ⟨"That when they shall see them, they may remember all the commandments of the Lord, and not follow their own thoughts and eyes going astray after divers things,", [.«lord», .«lord-douay»], []⟩, -- Num.15.39
   ⟨"But rather being mindful of the precepts of the Lord, may do them and be holy to their God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Num.15.40
   ⟨"I am the Lord your God, who brought you out of the land of Egypt, that I might be your God.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], []⟩ -- Num.15.41
@@ -655,7 +655,7 @@ def chapter16 : Chapter := #[
   ⟨"Then Moses sent to call Dathan and Abiron the sons of Eliab. But they answered: We will not come.", [.«abiram», .«abiron», .«dathan», .«dathan-douay», .«eliab-h0446h», .«moses», .«moses-douay»], [.«Waters of the wilderness»]⟩, -- Num.16.12
   ⟨"Is it a small matter to thee, that thou hast brought us out of a land that flowed with milk and honey, to kill us in the desert, except thou rule also like a lord over us?", [], [.«Waters of the wilderness»]⟩, -- Num.16.13
   ⟨"Thou hast brought us indeed into a land that floweth with rivers of milk and honey, and hast given us possessions of fields and vineyards; wilt thou also pull out our eyes? We will not come.", [], [.«Rivers & crossings», .«Waters of the wilderness»]⟩, -- Num.16.14
-  ⟨"Moses therefore being very angry, raid to the Lord: Respect not their sacrifices: thou knowest that I have not taken of them so much as a young ass at any time, nor have injured any of them.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.15
+  ⟨"Moses therefore being very angry, said to the Lord: Respect not their sacrifices: thou knowest that I have not taken of them so much as a young ass at any time, nor have injured any of them.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.15
   ⟨"And he said to Core: Do thou and thy congregation stand apart before the Lord tomorrow, and Aaron apart.", [.«aaron», .«aaron-douay», .«core», .«korah», .«lord», .«lord-douay», .«moses»], []⟩, -- Num.16.16
   ⟨"Take every one of you censers, and put incense upon them, offering to the Lord two hundred and fifty censers: let Aaron also hold his censer.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩, -- Num.16.17
   ⟨"When they had done this, Moses and Aaron standing,", [.«aaron», .«aaron-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.18
@@ -683,7 +683,7 @@ def chapter16 : Chapter := #[
   ⟨"That the children of Israel might have for the time to come wherewith they should be admonished, that no stranger or any one that is not of seed of Aaron should come near to offer incense to the Lord, lest he should suffer as Core suffered, and all his congregation, according as the Lord spoke to Moses.", [.«aaron», .«aaron-douay», .«core», .«israel», .«israel-douay», .«korah», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.40
   ⟨"The following day all the multitude of the children of Israel murmured against Moses and Aaron, saying: You have killed the people of the Lord.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.41
   ⟨"And when there arose a sedition, and the tumult increased,", [.«aaron», .«moses»], []⟩, -- Num.16.42
-  ⟨"Moses and Aaron fled to the tabernacle of the covenant. And when the were gone into it, the cloud covered it, and the glory of the Lord appeared.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.43
+  ⟨"Moses and Aaron fled to the tabernacle of the covenant. And when they were gone into it, the cloud covered it, and the glory of the Lord appeared.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.43
   ⟨"And the Lord said to Moses:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.44
   ⟨"Get you out from the midst of this multitude, this moment will I destroy them. And as they were lying on the ground,", [], []⟩, -- Num.16.45
   ⟨"Moses said to Aaron: Take the censer, and putting fire in it from the altar, put incense upon it, and go quickly to the people to pray for them: for already wrath is gone out from the Lord, and the plague rageth.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.16.46
@@ -703,7 +703,7 @@ def chapter17 : Chapter := #[
   ⟨"And when Moses had laid them up before the Lord in the tabernacle of the testimony:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.17.7
   ⟨"He returned on the following day, and found that the rod of Aaron for the house of Levi, was budded: and that the buds swelling it had bloomed blossoms, which spreading the leaves, were formed into almonds.", [.«aaron», .«aaron-douay», .«levi», .«levi-douay», .«moses»], []⟩, -- Num.17.8
   ⟨"Moses therefore brought out all the rods from before the Lord to all the children of Israel: and they saw, and every one received their rods.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.17.9
-  ⟨"And the Lord said to Moses: Carry back the rod of Aaron into the tabernacle of the testimony, that it may be kept there for a token of the rebellious children of Israel, and that their complaints may cease from me lest they die.", [.«aaron», .«aaron-douay», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.17.10
+  ⟨"And the Lord said to Moses: Carry back the rod of Aaron into the tabernacle of the testimony, that it may be kept there for a token of the rebellious children of Israel, and that their complaints may cease from me lest they die.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.17.10
   ⟨"And Moses did as the Lord had commanded.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.17.11
   ⟨"And the children of Israel said to Moses: Behold we are consumed, we all perish.", [.«israel», .«israel-douay», .«moses», .«moses-douay»], []⟩, -- Num.17.12
   ⟨"Whosoever approacheth to the tabernacle of the Lord, he dieth. Are we all to a man to be utterly destroyed?", [.«lord», .«lord-douay»], []⟩ -- Num.17.13
@@ -758,7 +758,7 @@ def chapter19 : Chapter := #[
   ⟨"He that toucheth the corpse of a man, and is therefore unclean seven days,", [], []⟩, -- Num.19.11
   ⟨"Shall be sprinkled with this water on the third day, and on the seventh, and so shall be cleansed. If he were not sprinkled on the third day, he cannot be cleansed on the seventh.", [], [.«Wells & water», .«Ritual water in Numbers»]⟩, -- Num.19.12
   ⟨"Every one that toucheth the corpse of a man, and is not sprinkled with mixture, shall profane the tabernacle of the Lord, and shall perish out of Israel: because he was not sprinkled with the water of expiation, he shall be unclean, and his uncleanness shall remain upon him.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Wells & water», .«Ritual water in Numbers»]⟩, -- Num.19.13
-  ⟨"This is the law of a mall that dieth in a tent: All that go into his tent and all the vessels that are there, shall be unclean seven days.", [], []⟩, -- Num.19.14
+  ⟨"This is the law of a man that dieth in a tent: All that go into his tent and all the vessels that are there, shall be unclean seven days.", [], []⟩, -- Num.19.14
   ⟨"The vessel that hath no cover, nor binding over it, shall be unclean.", [], []⟩, -- Num.19.15
   ⟨"If any man in the field touch the corpse of a man that was slain, or that died of himself, or his bone, or his grave, he shall be unclean seven days.", [], []⟩, -- Num.19.16
   ⟨"And they shall take of the ashes of the burning and of the sin offering, and shall pour living waters upon them into a vessel.", [], [.«Wells & water», .«Ritual water in Numbers»]⟩, -- Num.19.17
@@ -791,20 +791,20 @@ def chapter20 : Chapter := #[
   ⟨"And the children of Israel said: We will go by the beaten way: and if we and our cattle drink of thy waters, we will give thee what is just: there shall be no difficulty in the price, only let us pass speedily.", [.«israel», .«israel-douay»], [.«Wells & water», .«Waters of the wilderness»]⟩, -- Num.20.19
   ⟨"But he answered: Thou shalt not pass. And immediately he came forth to meet them with an infinite multitude, and a strong hand,", [.«edom»], []⟩, -- Num.20.20
   ⟨"Neither would he condescend to their desire to grant them passage through his borders. Wherefore Israel turned another way from him.", [.«edom», .«israel», .«israel-douay»], [.«Waters of the wilderness»]⟩, -- Num.20.21
-  ⟨"And when they had removed the camp from Cades, they came to mount Her, which is in the borders of the land of Edom:", [.«cades», .«hor-mount», .«israel», .«kadesh»], []⟩, -- Num.20.22
+  ⟨"And when they had removed the camp from Cades, they came to mount Hor, which is in the borders of the land of Edom:", [.«cades», .«hor-mount», .«israel», .«kadesh»], []⟩, -- Num.20.22
   ⟨"Where the Lord spoke to Moses:", [.«aaron», .«edom», .«hor-mount», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.20.23
   ⟨"Let Aaron, saith he, go to his people: for he shall not go into the land which I have given the children of Israel, because he was incredulous to my words, at the waters of contradiction.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«meribah»], [.«Wells & water», .«Waters of the wilderness»]⟩, -- Num.20.24
   ⟨"Take Aaron and his son with him, and bring them up into mount Hor:", [.«aaron», .«aaron-douay», .«eleazar», .«hor-mount»], []⟩, -- Num.20.25
   ⟨"And when thou hast stripped the father of his vesture, thou shalt vest therewith Eleazar his son: Aaron shall be gathered to his people, and die there.", [.«aaron», .«aaron-douay», .«eleazar», .«eleazar-douay»], []⟩, -- Num.20.26
   ⟨"Moses did as the Lord had commanded: and they went up into mount Hor before all the multitude.", [.«hor-mount», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.20.27
   ⟨"And when he had stripped Aaron of his vestments, he vested Eleazar his son with them.", [.«aaron», .«aaron-douay», .«eleazar», .«eleazar-douay», .«moses»], []⟩, -- Num.20.28
-  ⟨"And Aaron being dead in the top of the mountain, he came down with Eleazar.", [.«aaron-douay», .«eleazar-douay»], []⟩, -- Num.20.29
+  ⟨"And Aaron being dead in the top of the mountain, he came down with Eleazar.", [.«aaron-douay», .«eleazar», .«eleazar-douay»], []⟩, -- Num.20.29
   ⟨"And all the multitude seeing that Aaron was dead, mourned for him thirty days throughout all their families.", [.«aaron», .«aaron-douay», .«israel»], []⟩ -- Num.20.30
 ]
 
 def chapter21 : Chapter := #[
   ⟨"And when king Arad the Chanaanite, who dwelt towards the south, had heard this, to wit, that Israel was come by the way of the spies, he fought against them, and overcoming them carried off their spoils.", [.«arad», .«atharim», .«canaan», .«chanaanite», .«israel», .«israel-douay», .«negeb»], []⟩, -- Num.21.1
-  ⟨"But Israel binding himself by vow to the Lord, said: It thou wilt deliver this people into my hand, I will utterly destroy their cities.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Num.21.2
+  ⟨"But Israel binding himself by vow to the Lord, said: If thou wilt deliver this people into my hand, I will utterly destroy their cities.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Num.21.2
   ⟨"And the Lord heard the prayers of Israel, and delivered up the Chanaanite, and they cut them off and destroyed their cities: and they called the name of that place Horma, that is to say, Anathema.", [.«canaan», .«chanaanite», .«horma», .«hormah», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Num.21.3
   ⟨"And they marched from mount Hor, by the way that leadeth to the Red Sea, to compass the land of Edom. And the people began to be weary of their journey and labour:", [.«edom», .«hor-mount», .«red-sea»], [.«Seas & shores», .«Red Sea»]⟩, -- Num.21.4
   ⟨"And speaking against God and Moses, they said: Why didst thou bring us out of Egypt, to die in the wilderness? There is no bread, nor have we any waters: our soul now loatheth this very light food.", [.«egypt», .«egypt-douay», .«god», .«lord», .«moses», .«moses-douay»], [.«Wells & water»]⟩, -- Num.21.5
@@ -845,7 +845,7 @@ def chapter22 : Chapter := #[
   ⟨"And Balac the son of Sephor, seeing all that Israel had done to the Amorrhite,", [.«amorites», .«amorrhite», .«balak», .«israel», .«israel-douay», .«sephor», .«zippor»], []⟩, -- Num.22.2
   ⟨"And that the Moabites were in great fear of him, and were not able to sustain his assault,", [.«israel», .«moab», .«moabites»], []⟩, -- Num.22.3
   ⟨"He said to the elders of Madian: So will this people destroy all that dwell in our borders, as the ox is wont to eat the grass to the very roots. Now he was at that time king in Moab.", [.«balak», .«madian», .«midian», .«moab», .«moab-douay», .«zippor»], []⟩, -- Num.22.4
-  ⟨"He sent therefore messengers to Balaam the son of Beer, a soothsayer, who dwelt by the river of the land of the children of Ammon, to call him, and to say: Behold a people is come out of Egypt, that hath covered the face of the earth, sitting over against me.", [.«amaw», .«ammon-douay», .«balaam», .«beor», .«egypt», .«egypt-douay», .«euphrates», .«pethor»], [.«Rivers & crossings», .«Euphrates»]⟩, -- Num.22.5
+  ⟨"He sent therefore messengers to Balaam the son of Beor, a soothsayer, who dwelt by the river of the land of the children of Ammon, to call him, and to say: Behold a people is come out of Egypt, that hath covered the face of the earth, sitting over against me.", [.«amaw», .«ammon-douay», .«balaam», .«beor», .«egypt», .«egypt-douay», .«euphrates», .«pethor»], [.«Rivers & crossings», .«Euphrates»]⟩, -- Num.22.5
   ⟨"Come therefore, and curse this people, because it is mightier than I: if by any means I may beat them and drive them out of my land: for I know that he whom thou shalt bless is blessed, and he whom thou shalt curse is cursed.", [], []⟩, -- Num.22.6
   ⟨"And the ancients of Moab, and the elders of Madian, went with the price of divination in their hands. And when they were come to Balaam, and had told him all the words of Balac:", [.«balaam», .«balak», .«madian», .«midian», .«moab», .«moab-douay»], []⟩, -- Num.22.7
   ⟨"He answered: Tarry here this night, and I will answer whatsoever the Lord shall say to me. And while they stayed with Balaam, God came and said to him:", [.«balaam», .«god», .«lord», .«lord-douay», .«moab»], []⟩, -- Num.22.8
@@ -860,7 +860,7 @@ def chapter22 : Chapter := #[
   ⟨"For I am ready to honour thee, and will give thee whatsoever thou wilt: come and curse this people.", [], []⟩, -- Num.22.17
   ⟨"Balaam answered: If Balac would give me his house full of silver and gold, I cannot alter the word of the Lord my God, to speak either more or less.", [.«balaam», .«balak», .«god», .«lord», .«lord-douay»], []⟩, -- Num.22.18
   ⟨"I pray you to stay here this night also, that I may know what the Lord will answer me once more.", [.«lord», .«lord-douay»], []⟩, -- Num.22.19
-  ⟨"God therefore came to Balaam in the night, and said to him: It these men be come to call thee, arise and go with them: yet so, that thou do what I shall command thee.", [.«balaam», .«god», .«lord»], []⟩, -- Num.22.20
+  ⟨"God therefore came to Balaam in the night, and said to him: If these men be come to call thee, arise and go with them: yet so, that thou do what I shall command thee.", [.«balaam», .«god», .«lord»], []⟩, -- Num.22.20
   ⟨"Balaam arose in the morning, and saddling his ass went with them.", [.«balaam», .«moab»], []⟩, -- Num.22.21
   ⟨"And God was angry. And an angel of the Lord stood in the way against Balaam, who sat on the ass, and had two servants with him.", [.«god», .«lord», .«lord-douay»], []⟩, -- Num.22.22
   ⟨"The ass seeing the angel standing in the way, with a drawn sword, turned herself out of the way, and went into the field. And when Balaam beat her, and had a mind to bring her again to the way,", [.«balaam»], []⟩, -- Num.22.23
@@ -896,14 +896,14 @@ def chapter23 : Chapter := #[
   ⟨"I shall see him from the tops of the rocks, and shall consider him from the hills. This people shall dwell alone, and shall not be reckoned among the nations.", [], []⟩, -- Num.23.9
   ⟨"Who can count the dust of Jacob, and know the number of the stock of Israel? Let my soul die the death of the just, and my last end be like to them.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Num.23.10
   ⟨"And Balac said to Balaam: What is this that thou dost? I sent for thee to curse my enemies: and thou contrariwise blessest them.", [.«balaam», .«balak»], []⟩, -- Num.23.11
-  ⟨"He answered him: Call I speak any thing else but what the Lord commandeth?", [.«lord», .«lord-douay»], []⟩, -- Num.23.12
-  ⟨"Balac therefore said: Come with me to another place from whence thou mayest see part of Israel, and canst not see them all: curse them from thence.", [.«balak», .«israel-douay»], []⟩, -- Num.23.13
+  ⟨"He answered him: Can I speak any thing else but what the Lord commandeth?", [.«lord», .«lord-douay»], []⟩, -- Num.23.12
+  ⟨"Balac therefore said: Come with me to another place from whence thou mayest see part of Israel, and canst not see them all: curse them from thence.", [.«balak», .«israel», .«israel-douay»], []⟩, -- Num.23.13
   ⟨"And when he had brought him to a high place, upon the top of mount Phasga, Balaam built seven altars, and laying on every one a calf and a ram,", [.«phasga», .«pisgah», .«zophim»], []⟩, -- Num.23.14
   ⟨"He said to Balac: Stand here by thy burnt offering while I go to meet him.", [.«balak»], []⟩, -- Num.23.15
   ⟨"And when the Lord had met him, and had put the word in his mouth, he said: Return to Balac, and thus shalt thou say to him.", [.«balaam», .«balak», .«lord», .«lord-douay»], []⟩, -- Num.23.16
   ⟨"Returning he found him standing by his burnt sacrifice, and the princes of the Moabites with him. And Balac said to him: What hath the Lord spoken?", [.«balak», .«lord», .«lord-douay», .«moab», .«moabites»], []⟩, -- Num.23.17
   ⟨"But he taking up his parable, said: Stand, O Balac, and give ear: hear, thou son of Sephor:", [.«balak», .«sephor», .«zippor»], []⟩, -- Num.23.18
-  ⟨"God is not a man, that he should lie, nor as the son of man, that he should be changed. Hath he said then, and will he not do? hath he spoken, and will he not fulfill?", [.«god», .«lord»], []⟩, -- Num.23.19
+  ⟨"God is not a man, that he should lie, nor is the son of man, that he should be changed. Hath he said then, and will he not do? hath he spoken, and will he not fulfill?", [.«god», .«lord»], []⟩, -- Num.23.19
   ⟨"I was brought to bless, the blessing I am not able to hinder.", [], []⟩, -- Num.23.20
   ⟨"There is no idol in Jacob, neither is there an image god to be seen in Israel. The Lord his God is with him, and the sound of the victory of the king in him.", [.«god», .«israel», .«israel-douay», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Num.23.21
   ⟨"God hath brought him out of Egypt, whose strength is like to the rhinoceros.", [.«egypt», .«egypt-douay», .«god», .«lord»], []⟩, -- Num.23.22
@@ -920,11 +920,11 @@ def chapter23 : Chapter := #[
 def chapter24 : Chapter := #[
   ⟨"And when Balaam saw that it pleased the Lord that he should bless Israel. he went not as he had gone before, to seek divination: but setting his face towards the desert,", [.«balaam», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Num.24.1
   ⟨"And lifting up his eyes, he saw Israel abiding in their tents by their tribes: and the spirit of God rushing upon him,", [.«balaam», .«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Num.24.2
-  ⟨"He took up his parable and said: Balaam the son of Beor hath said: The man hath said, whose eye ire stopped up:", [.«balaam», .«beor»], []⟩, -- Num.24.3
+  ⟨"He took up his parable and said: Balaam the son of Beor hath said: The man hath said, whose eye is stopped up:", [.«balaam», .«beor»], []⟩, -- Num.24.3
   ⟨"The hearer of the words of God hath said, he that hath beheld the vision of the Almighty, he that falleth, and so his eyes are opened:", [.«almighty», .«god», .«lord»], []⟩, -- Num.24.4
   ⟨"How beautiful are thy tabernacles, O Jacob, and thy tents, O Israel!", [.«israel», .«israel-douay», .«jacob-douay»], [.«Waters of the wilderness»]⟩, -- Num.24.5
   ⟨"As woody valleys, as watered gardens near the rivers, as tabernacles which the Lord hath pitched, as cedars by the waterside.", [.«lord», .«lord-douay»], [.«Rivers & crossings», .«Wells & water», .«Waters of the wilderness»]⟩, -- Num.24.6
-  ⟨"Water shall flow out of his bucket, and his seed shall be in many waters. For Agag his king shall be removed, and his kingdom shall be taken awry.", [.«agag-h0090g»], [.«Wells & water», .«Waters of the wilderness»]⟩, -- Num.24.7
+  ⟨"Water shall flow out of his bucket, and his seed shall be in many waters. For Agag his king shall be removed, and his kingdom shall be taken away.", [.«agag-h0090g»], [.«Wells & water», .«Waters of the wilderness»]⟩, -- Num.24.7
   ⟨"God hath brought him out of Egypt, whose strength is like to the rhinoceros. They shall devour the nations that are his enemies, and break their bones, and pierce them with arrows.", [.«egypt», .«egypt-douay», .«god», .«lord»], []⟩, -- Num.24.8
   ⟨"Lying down he hath slept as a lion, and as a lioness, whom none shall dare to rouse. He that blesseth thee, shall also himself be blessed: he that curseth thee shall be reckoned accursed.", [], []⟩, -- Num.24.9
   ⟨"And Balac being angry against Balaam, clapped his hands together and said: I called thee to curse my enemies, and thou on the contrary hast blessed them three times.", [.«balaam», .«balak»], []⟩, -- Num.24.10
@@ -941,7 +941,7 @@ def chapter24 : Chapter := #[
   ⟨"He saw also the Cinite: and took up his parable, and said: Thy habitation indeed is strong: but though thou build thy nest in a rock,", [.«cinite», .«kenite»], []⟩, -- Num.24.21
   ⟨"And thou be chosen of the stock of Cin, how long shalt thou be able to continue? For Assur shall take thee captive.", [.«assyria», .«cin», .«kain»], []⟩, -- Num.24.22
   ⟨"And taking up his parable, again he said: Alas, who shall live when God shall do these things?", [.«god», .«lord»], [.«Story passages»]⟩, -- Num.24.23
-  ⟨"They shall come in galleys from Italy, they shall overcome the Assyrians, and shall waste the Hebrews, and at the last they themselves also shall perish.", [.«assyria», .«assyrians», .«cyprus», .«eber», .«hebrews-douay»], [.«Ships & boats», .«Story passages»]⟩, -- Num.24.24
+  ⟨"They shall come in galleys from Italy, they shall overcome the Assyrians, and shall waste the Hebrews, and at the last they themselves also shall perish.", [.«assyria», .«assyrians», .«cyprus», .«eber», .«hebrews», .«hebrews-douay»], [.«Ships & boats», .«Story passages»]⟩, -- Num.24.24
   ⟨"And Balaam rose, and returned to his place: Balac also returned the way that he came.", [.«balaam», .«balak»], []⟩ -- Num.24.25
 ]
 
@@ -959,11 +959,11 @@ def chapter25 : Chapter := #[
   ⟨"Phinees the son of Eleazar the son of Aaron the priest, hath turned away my wrath from the children of Israel: because he was moved with my zeal against them, that I myself might not destroy the children of Israel in my zeal.", [.«aaron», .«aaron-douay», .«eleazar», .«eleazar-douay», .«israel», .«israel-douay», .«phinees», .«phinehas»], []⟩, -- Num.25.11
   ⟨"Therefore say to him: Behold I give him the peace of my covenant,", [], []⟩, -- Num.25.12
   ⟨"And the covenant of the priesthood for ever shall be both to him and his seed, because he hath been zealous for his God, and hath made atonement for the wickedness of the children of Israel.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Num.25.13
-  ⟨"And the name of the Israelite, was slain with the woman of Madian, was Zambri the son of Salu, a prince the kindred and tribe of Simeon.", [.«madian», .«midian», .«salu», .«simeon», .«simeon-douay», .«tribe-simeon», .«zambri», .«zimri-h2174g»], []⟩, -- Num.25.14
+  ⟨"And the name of the Israelite, that was slain with the woman of Madian, was Zambri the son of Salu, a prince of the kindred and tribe of Simeon.", [.«madian», .«midian», .«salu», .«simeon», .«simeon-douay», .«tribe-simeon», .«zambri», .«zimri-h2174g»], []⟩, -- Num.25.14
   ⟨"And the Madianite woman, that was slain with him, was called Cozbi the daughter of Sur, a most noble prince among the Madianites.", [.«cozbi», .«madianite», .«madianites», .«midian», .«zur-h6698g»], []⟩, -- Num.25.15
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.25.16
   ⟨"Let the Madianites find you enemies, and slay you them:", [.«madianites», .«midian»], []⟩, -- Num.25.17
-  ⟨"Because they also have acted like enemies against you, and have guilefully deceived you by the idol Phogor, and Cozbi their sister, a daughter of a prince of Madian, who was slain in the day the plague for the sacrilege of Phogor.", [.«cozbi», .«madian», .«midian», .«peor», .«phogor»], []⟩ -- Num.25.18
+  ⟨"Because they also have acted like enemies against you, and have guilefully deceived you by the idol Phogor, and Cozbi their sister, a daughter of a prince of Madian, who was slain in the day of the plague for the sacrilege of Phogor.", [.«cozbi», .«madian», .«midian», .«peor», .«phogor»], []⟩ -- Num.25.18
 ]
 
 def chapter26 : Chapter := #[
@@ -972,7 +972,7 @@ def chapter26 : Chapter := #[
   ⟨"Moses therefore and Eleazar the priest, being in the plains of Moab upon the Jordan over against Jericho, spoke to them that were", [.«eleazar», .«eleazar-douay», .«jericho», .«jericho-douay», .«jordan», .«jordan-douay», .«moab-douay», .«moab-plains», .«moses», .«moses-douay»], [.«Rivers & crossings», .«Jordan River»]⟩, -- Num.26.3
   ⟨"From twenty years old and upward, as the Lord had commanded: and this is the number of them:", [.«egypt», .«israel», .«lord», .«lord-douay», .«moses»], []⟩, -- Num.26.4
   ⟨"Ruben the firstborn of Israel. His sons were Henoch, of whom is the family of the Henochites: and Phallu, of whom is the family of the Phalluites:", [.«hanoch», .«henoch», .«henochites», .«israel», .«israel-douay», .«pallu», .«phalluites», .«reuben», .«ruben»], []⟩, -- Num.26.5
-  ⟨"And Hesron, of whom is the family of the Hesronites: and Charmi, of whom is the family of the Charmites.", [.«carmi», .«charmi», .«charmites», .«hesron», .«hesronites», .«hezron», .«hezron-h2696g»], []⟩, -- Num.26.6
+  ⟨"And Hesron, of whom is the family of the Hesronites: and Charmi, of whom is the family of the Charmites.", [.«carmi», .«charmi», .«charmites», .«hesron», .«hesronites», .«hezron-h2696g»], []⟩, -- Num.26.6
   ⟨"These are the families of the stock of Ruben: whose number was found to be forty-three thousand seven hundred and thirty.", [.«reuben», .«ruben»], []⟩, -- Num.26.7
   ⟨"The son of Phallu was Eliab.", [.«eliab-h0446h», .«pallu»], []⟩, -- Num.26.8
   ⟨"His sons, were Namuel and Dathan and Abiron. These are Dathan and Abiron the princes of the people, that rose against Moses and Aaron in the sedition of Core, when they rebelled against the Lord:", [.«aaron», .«aaron-douay», .«abiram», .«abiron», .«core», .«dathan», .«dathan-douay», .«eliab-h0446h», .«korah», .«lord», .«lord-douay», .«moses», .«moses-douay», .«namuel», .«nemuel»], []⟩, -- Num.26.9
@@ -981,7 +981,7 @@ def chapter26 : Chapter := #[
   ⟨"The sons of Simeon by their kindreds: Namuel, of him is the family of the Namuelites: Jamin, of him is the family of the Jaminites: Jachin, of him is the family of the Jachinites:", [.«jachin», .«jachinites», .«jamin», .«jaminites», .«jemuel», .«namuel», .«namuelites», .«simeon», .«simeon-douay»], []⟩, -- Num.26.12
   ⟨"Zare, of him is the family of the Zarites: Saul, of him is the family of the Saulites.", [.«saul-douay», .«saulites», .«shaul-h7586h», .«zare», .«zarites», .«zerah-h2226l»], []⟩, -- Num.26.13
   ⟨"These are the families of the stock of Simeon, of which the whole number was twenty-two thousand two hundred.", [.«simeon», .«simeon-douay»], []⟩, -- Num.26.14
-  ⟨"The sons of Gad by their kindreds: Sephon, of hin; Is the family of the Sephonites: Aggi, of him is the family of the Aggites: Suni, of him is the family of the Sunites:", [.«aggi», .«aggites», .«gad», .«haggi», .«sephon», .«sephonites», .«shuni», .«suni», .«sunites», .«ziphion»], []⟩, -- Num.26.15
+  ⟨"The sons of Gad by their kindreds: Sephon, of him is the family of the Sephonites: Aggi, of him is the family of the Aggites: Suni, of him is the family of the Sunites:", [.«aggi», .«aggites», .«gad», .«haggi», .«sephon», .«sephonites», .«shuni», .«suni», .«sunites», .«ziphion»], []⟩, -- Num.26.15
   ⟨"Ozni, of him is the family of the Oznites: Her, of him is the family of the Herites:", [.«eri», .«ezbon», .«herites», .«oznites»], []⟩, -- Num.26.16
   ⟨"Arod, of him is the family of the Arodites: Ariel, of him is the family of the Arielites.", [.«areli», .«arielites», .«arod», .«arodites»], []⟩, -- Num.26.17
   ⟨"These are the families of Gad, of which the whole number was forty thousand five hundred.", [.«gad»], []⟩, -- Num.26.18
@@ -1004,9 +1004,9 @@ def chapter26 : Chapter := #[
   ⟨"And the sons of Ephraim by their kindreds were these: Suthala, of whom is the family of the Suthalaites: Becher, of whom is the family of the Becherites: Thehen, of whom is the family of the Thehenites.", [.«becher-h1071h», .«becherites», .«ephraim», .«ephraim-douay», .«shuthelah», .«suthala», .«suthalaites», .«tahan-h8465g», .«thehen», .«thehenites»], []⟩, -- Num.26.35
   ⟨"Now the son of Suthala was Heran, of whom is the family of the Heranites.", [.«eran», .«heran», .«heranites», .«shuthelah», .«suthala»], []⟩, -- Num.26.36
   ⟨"These are the kindreds of the sons of Ephraim: whose number was thirty-two thousand five hundred.", [.«ephraim», .«ephraim-douay», .«joseph»], []⟩, -- Num.26.37
-  ⟨"These are the sons of Joseph by their families. The sons of Benjamin in their kindreds: Bela, of whom is the family of the Belaites: Asbel, of whom is the family of the Asbelites: Ahiram, of whom is the family of the Ahiramites:", [.«ahiram», .«ahiramites», .«asbel», .«asbelites», .«ashbel», .«bela», .«belaites», .«benjamin», .«benjamin-douay», .«joseph-douay»], []⟩, -- Num.26.38
+  ⟨"These are the sons of Joseph by their families. The sons of Benjamin in their kindreds: Bela, of whom is the family of the Belaites: Asbel, of whom is the family of the Asbelites: Ahiram, of whom is the family of the Ahiramites:", [.«ahiram», .«ahiramites», .«asbel», .«asbelites», .«ashbel», .«bela», .«belaites», .«benjamin», .«benjamin-douay», .«joseph», .«joseph-douay»], []⟩, -- Num.26.38
   ⟨"Supham, of whom is the family of the Suphamites: Hupham, of whom is the family of the Huphamites.", [.«huphamites», .«huppim», .«muppim», .«supham», .«suphamites»], []⟩, -- Num.26.39
-  ⟨"The sons of Bela: Hered, and Noeman. Of Hered, is the family of the Heredites: of Noeman, the family of tile Noemanites.", [.«ard-h0714h», .«bela», .«hered», .«heredites», .«naaman-h5283h», .«noeman», .«noemanites»], []⟩, -- Num.26.40
+  ⟨"The sons of Bela: Hered, and Noeman. Of Hered, is the family of the Heredites: of Noeman, the family of the Noemanites.", [.«ard-h0714h», .«bela», .«hered», .«heredites», .«naaman-h5283h», .«noeman», .«noemanites»], []⟩, -- Num.26.40
   ⟨"These are the sons of Benjamin by their kindreds, whose number was forty-five thousand six hundred.", [.«benjamin», .«benjamin-douay»], []⟩, -- Num.26.41
   ⟨"The sons of Dan by their kindreds: Suham, of whom is the family of the Suhamites: These are the kindreds of Dan by their families.", [.«dan», .«hushim», .«suham», .«suhamites»], []⟩, -- Num.26.42
   ⟨"All were Suhamites, whose number was sixty-four thousand four hundred.", [.«hushim», .«suhamites»], []⟩, -- Num.26.43
@@ -1025,7 +1025,7 @@ def chapter26 : Chapter := #[
   ⟨"Whatsoever shall fall by lot, that shall be taken by the more, or the fewer.", [], []⟩, -- Num.26.56
   ⟨"This also is the number of the sons of Levi by their families: Gerson, of whom is the family of the Gersonites: Caath, of whom is the family of the Caathites: Merari, of whom is the family of the Merarites.", [.«caath», .«caathites», .«gershon», .«gerson», .«gersonites», .«kohath», .«levi», .«levi-douay», .«merari», .«merari-douay», .«merarites»], []⟩, -- Num.26.57
   ⟨"These are the families of Levi: The family of Lobni, the family of Hebroni, the family of Moholi, the family of Musi, the family of Core. Now Caath beget Amram:", [.«amram», .«caath», .«core», .«hebron-h2275b», .«hebroni», .«kohath», .«korah», .«levi», .«levi-douay», .«libni», .«lobni», .«mahli», .«moholi», .«mushi», .«musi»], []⟩, -- Num.26.58
-  ⟨"Who had to wife Jochabed the daughter of Levi, who was horn to him in Egypt. She bore to her husband Amram sons, Aaron and Moses, and Mary their sister.", [.«aaron», .«aaron-douay», .«amram», .«egypt», .«egypt-douay», .«jochabed», .«jochebed», .«levi», .«levi-douay», .«miriam», .«moses», .«moses-douay»], []⟩, -- Num.26.59
+  ⟨"Who had to wife Jochabed the daughter of Levi, who was born to him in Egypt. She bore to her husband Amram sons, Aaron and Moses, and Mary their sister.", [.«aaron», .«aaron-douay», .«amram», .«egypt», .«egypt-douay», .«jochabed», .«jochebed», .«levi», .«levi-douay», .«miriam», .«moses», .«moses-douay»], []⟩, -- Num.26.59
   ⟨"Of Aaron were born Nadab and Abiu, and Eleazar and Ithamar:", [.«aaron», .«aaron-douay», .«abihu», .«abiu», .«eleazar», .«eleazar-douay», .«ithamar», .«nadab»], []⟩, -- Num.26.60
   ⟨"Of whom Nadab and Abiu died, when they had offered the strange fire before the Lord.", [.«abihu», .«abiu», .«lord», .«lord-douay», .«nadab»], []⟩, -- Num.26.61
   ⟨"And all that were numbered, were twenty-three thousand males from one month old and upward: for they were not reckoned up among the children of Israel, neither was a possession given to them with the rest.", [.«israel», .«israel-douay»], []⟩, -- Num.26.62
@@ -1038,10 +1038,10 @@ def chapter27 : Chapter := #[
   ⟨"Then came the daughters of Salphaad, the son of Hepher, the son of Galaad, the son of Machir, the son of Manasses, who was the son of Joseph: and their names are Maala, and Noa, and Hegla, and Melcha, and Thersa.", [.«galaad», .«gilead-h1568h», .«hegla», .«hepher», .«hoglah», .«joseph», .«joseph-douay», .«maala», .«machir», .«mahlah», .«manasseh», .«manasses», .«melcha», .«milcah-h4435h», .«noa», .«noah-h5270», .«salphaad», .«thersa», .«tirzah-h8656g», .«zelophehad»], []⟩, -- Num.27.1
   ⟨"And they stood before Moses and Eleazar the priest, and all the princes of the people at the door of the tabernacle of the covenant, and said:", [.«eleazar», .«eleazar-douay», .«moses», .«moses-douay»], []⟩, -- Num.27.2
   ⟨"Our father died in the desert, and was not in the sedition, that was raised against the Lord under Core, but he died in his own sin: and he had no male children. Why is his name taken away out of his family, because he had no son? Give us a possession among the kinsmen of our father.", [.«core», .«korah», .«lord», .«lord-douay»], []⟩, -- Num.27.3
-  ⟨"And Moses referred their cause to the judgment of the Lord.", [.«lord», .«lord-douay», .«moses-douay»], []⟩, -- Num.27.4
+  ⟨"And Moses referred their cause to the judgment of the Lord.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.27.4
   ⟨"And the Lord said to him:", [.«lord», .«lord-douay», .«moses»], []⟩, -- Num.27.5
   ⟨"The daughters of Salphaad demand a just thing: Give them a possession among their father’s kindred, and let them succeed him in his inheritance.", [.«moses», .«salphaad»], []⟩, -- Num.27.6
-  ⟨"And to the children of Israel thou shalt speak these things:", [.«israel-douay», .«zelophehad»], []⟩, -- Num.27.7
+  ⟨"And to the children of Israel thou shalt speak these things:", [.«israel», .«israel-douay», .«zelophehad»], []⟩, -- Num.27.7
   ⟨"When a man dieth without a son, his inheritance shall pass to his daughter.", [.«israel»], []⟩, -- Num.27.8
   ⟨"If he have no daughter, his brethren shall succeed him.", [], []⟩, -- Num.27.9
   ⟨"And if he have no brethren, you shall give the inheritance to his father’s brethren.", [], []⟩, -- Num.27.10
@@ -1068,7 +1068,7 @@ def chapter28 : Chapter := #[
   ⟨"And the tenth part of an ephi of flour, which shall be tempered with the purest oil, of the measure of the fourth part of a hin.", [], []⟩, -- Num.28.5
   ⟨"It is the continual holocaust which you offered in mount Sinai for a most sweet. odour of a sacrifice by fire to the Lord.", [.«lord», .«lord-douay», .«sinai»], []⟩, -- Num.28.6
   ⟨"And for a libation you shall offer of wine the fourth part of a hin for every lamb in the sanctuary of the Lord.", [.«holy-place», .«lord», .«lord-douay»], []⟩, -- Num.28.7
-  ⟨"And you shall offer the other lamb in like manner ill the evening according to all the rites of the morning sacrifice, and of the libations thereof, an oblation of most sweet odour to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Num.28.8
+  ⟨"And you shall offer the other lamb in like manner in the evening according to all the rites of the morning sacrifice, and of the libations thereof, an oblation of most sweet odour to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Num.28.8
   ⟨"And on the sabbath day you shall offer two lambs of a year old without blemish, and two tenths of flour tempered with oil in sacrifice, and the libations,", [.«sabbath»], []⟩, -- Num.28.9
   ⟨"Which regularly are poured out every sabbath for the perpetual holocaust.", [.«sabbath»], []⟩, -- Num.28.10
   ⟨"And on the first day of the month you shall offer a holocaust to the Lord, two calves of the herd, one ram, and seven lambs of a year old, without blemish,", [.«lord», .«lord-douay»], []⟩, -- Num.28.11
@@ -1117,7 +1117,7 @@ def chapter29 : Chapter := #[
   ⟨"The third day you shall offer eleven calves, two rams, and fourteen lambs of a year old, without blemish:", [], []⟩, -- Num.29.20
   ⟨"And the sacrifices and the libations of every one for the calves and for the rams and for the lambs you shall offer according to the rite:", [], []⟩, -- Num.29.21
   ⟨"And a buck goat for sin, besides the perpetual holocaust, and the sacrifice, and the libation thereof.", [], []⟩, -- Num.29.22
-  ⟨"The fourth day you shall offer tell calves, two rams, and fourteen lambs of a year old, without blemish:", [], []⟩, -- Num.29.23
+  ⟨"The fourth day you shall offer ten calves, two rams, and fourteen lambs of a year old, without blemish:", [], []⟩, -- Num.29.23
   ⟨"And the sacrifices and the libations of every one for the calves and for the rams and for the lambs you shall celebrate in right manner:", [], []⟩, -- Num.29.24
   ⟨"And a buck goat for sin, besides the perpetual holocaust, and the sacrifice and the libation thereof.", [], []⟩, -- Num.29.25
   ⟨"The fifth day you shall offer nine calves, two rams, and fourteen lambs of a year old, without blemish:", [], []⟩, -- Num.29.26
@@ -1129,7 +1129,7 @@ def chapter29 : Chapter := #[
   ⟨"The seventh day you shall offer seven calves and two rams, and fourteen lambs of a year old, without blemish:", [], []⟩, -- Num.29.32
   ⟨"And the sacrifices and the libations of every one for the calves and for the rams and for the lambs you shall celebrate according to the rite:", [], []⟩, -- Num.29.33
   ⟨"And a buck goat for sin, besides the perpetual holocaust, and the sacrifice and the libation thereof.", [], []⟩, -- Num.29.34
-  ⟨"On the eighth day, which is moat solemn, you shall do no servile work:", [], []⟩, -- Num.29.35
+  ⟨"On the eighth day, which is most solemn, you shall do no servile work:", [], []⟩, -- Num.29.35
   ⟨"But you shall offer a holocaust for a most sweet odour to the Lord, one calf, one ram, and seven lambs of a year old, without blemish:", [.«lord», .«lord-douay»], []⟩, -- Num.29.36
   ⟨"And the sacrifices and the libations of every one for the calves and for the rams and for the lambs you shall celebrate according to the rite:", [], []⟩, -- Num.29.37
   ⟨"And a buck goat for sin, besides the perpetual holocaust, and the sacrifice and the libation thereof.", [], []⟩, -- Num.29.38
@@ -1164,7 +1164,7 @@ def chapter31 : Chapter := #[
   ⟨"And they gave a thousand of every tribe, that is to say, twelve thousand men well appointed for battle.", [.«israel»], []⟩, -- Num.31.5
   ⟨"And Moses sent them with Phinees the son of Eleazar the priest, and he delivered to him the holy vessels, and the trumpets to sound.", [.«eleazar», .«eleazar-douay», .«moses», .«moses-douay», .«phinees», .«phinehas»], []⟩, -- Num.31.6
   ⟨"And when they had fought against the Madianites and had overcome them, they slew all the men.", [.«madianites», .«midian», .«moses»], []⟩, -- Num.31.7
-  ⟨"And their kings Evi, and Recem, and Sur, and Hur, and Rebe, five princes of the nation: Balaam also the son of Beer they killed with the sword.", [.«balaam», .«beor», .«evi», .«hur-h2354h», .«midian», .«reba», .«rebe», .«recem», .«rekem-h7552g», .«zur-h6698h»], []⟩, -- Num.31.8
+  ⟨"And their kings Evi, and Recem, and Sur, and Hur, and Rebe, five princes of the nation: Balaam also the son of Beor they killed with the sword.", [.«balaam», .«beor», .«evi», .«hur-h2354h», .«midian», .«reba», .«rebe», .«recem», .«rekem-h7552g», .«zur-h6698h»], []⟩, -- Num.31.8
   ⟨"And they took their women, and their children captives, and all their cattle, and all their goods: and all their possessions they plundered:", [.«israel», .«midian»], []⟩, -- Num.31.9
   ⟨"And all their cities, and their villages, and castles, they burned.", [], []⟩, -- Num.31.10
   ⟨"And they carried away the booty, and all that they had taken both of men and of beasts.", [], []⟩, -- Num.31.11
@@ -1178,7 +1178,7 @@ def chapter31 : Chapter := #[
   ⟨"And stay without the camp seven days. He that hath killed a man, or touched one that is killed, shall be purified the third day and the seventh day.", [], []⟩, -- Num.31.19
   ⟨"And of all the spoil, every garment, or vessel, or any thing made for use, of the skins, or hair of goats, or of wood, shall be purified.", [], []⟩, -- Num.31.20
   ⟨"Eleazar also the priest spoke to the men of the army, that had fought, in this manner: This is the ordinance of the law, which the Lord hath commanded Moses:", [.«eleazar», .«eleazar-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.31.21
-  ⟨"Gold, and silver, and brass, and iron, and lend, and tin,", [], []⟩, -- Num.31.22
+  ⟨"Gold, and silver, and brass, and iron, and lead, and tin,", [], []⟩, -- Num.31.22
   ⟨"And all that may pass through the fire, shall be purified by fire, but whatsoever cannot abide the fire, shall be sanctified with the water of expiation:", [], [.«Wells & water», .«Ritual water in Numbers»]⟩, -- Num.31.23
   ⟨"And you shall wash your garments the seventh day, and being purified, you shall afterwards enter into the camp.", [], []⟩, -- Num.31.24
   ⟨"And the Lord said to Moses:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.31.25
@@ -1319,7 +1319,7 @@ def chapter33 : Chapter := #[
 
 def chapter34 : Chapter := #[
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.34.1
-  ⟨"Command the children of Israel, and then shalt say to them: When you are entered into the land of Chanaan, and it shall be fallen into your possession by lot, it shall be bounded by these limits:", [.«canaan», .«chanaan», .«israel», .«israel-douay»], []⟩, -- Num.34.2
+  ⟨"Command the children of Israel, and thou shalt say to them: When you are entered into the land of Chanaan, and it shall be fallen into your possession by lot, it shall be bounded by these limits:", [.«canaan», .«chanaan», .«israel», .«israel-douay»], []⟩, -- Num.34.2
   ⟨"The south side shall begin from the wilderness of Sin, which is by Edom: and shall have the most salt sea for its furthest limits eastward:", [.«edom», .«salt-sea», .«zin»], [.«Seas & shores», .«Waters of the wilderness»]⟩, -- Num.34.3
   ⟨"Which limits shall go round on the south side by the ascent of the Scorpion and so into Senna, and reach toward the south as far as Cadesbarne, from whence the frontiers shall go out to the town called Adar, and shall reach as far as Asemona.", [.«adar-douay», .«akrabbim», .«asemona», .«azmon», .«cadesbarne», .«hazar-addar», .«kadesh», .«zin»], []⟩, -- Num.34.4
   ⟨"And the limits shall fetch a compass from Asemona to the torrent of Egypt, and shall end in the shore of the great sea.", [.«asemona», .«azmon», .«brook-of-egypt», .«egypt-douay»], [.«Seas & shores», .«Rivers & crossings», .«Brook of Egypt»]⟩, -- Num.34.5
@@ -1383,7 +1383,7 @@ def chapter35 : Chapter := #[
   ⟨"You shall not take money of him that is guilty of blood, but he shall die forthwith.", [], []⟩, -- Num.35.31
   ⟨"The banished and fugitives before the death of the high priest may by no means return into their own cities.", [], []⟩, -- Num.35.32
   ⟨"Defile not the land of your habitation, which is stained with the blood of the innocent: neither can it otherwise be expiated, but by his blood that hath shed the blood of another.", [], []⟩, -- Num.35.33
-  ⟨"And thus shall your possession he cleansed, myself abiding with you. For I am the Lord that dwell among the children of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩ -- Num.35.34
+  ⟨"And thus shall your possession be cleansed, myself abiding with you. For I am the Lord that dwell among the children of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩ -- Num.35.34
 ]
 
 def chapter36 : Chapter := #[

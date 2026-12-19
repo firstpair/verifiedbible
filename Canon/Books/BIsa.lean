@@ -672,7 +672,7 @@ def chapter30 : Chapter := #[
   ⟨"Therefore shall this iniquity be to you as a breach that falleth, and is found wanting in a high wall, for the destruction thereof shall come on a sudden, when it is not looked for.", [], []⟩, -- Isa.30.13
   ⟨"And it shall be broken small, as the potter’s vessel is broken all to pieces with mighty breaking, and there shall not a sherd be found of the pieces thereof, wherein a little fire may be carried from the hearth, or a little water be drawn out of the pit.", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.30.14
   ⟨"For thus saith the Lord God the Holy One of Israel: If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. And you would not:", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.30.15
-  ⟨"But have said: No, but we will flee to horses: therefore shall you flee. And we will mount upon swift ones: therefore shall they be swifter that shall pursue after you.", [.«no»], []⟩, -- Isa.30.16
+  ⟨"But have said: No, but we will flee to horses: therefore shall you flee. And we will mount upon swift ones: therefore shall they be swifter that shall pursue after you.", [], []⟩, -- Isa.30.16
   ⟨"A thousand men shall flee for fear of one: and for fear of five shall you flee, till you be left as the mast of a ship on the top of a mountain, and as an ensign upon a hill.", [], [.«Ships & boats», .«Voyages & harbours», .«Water in Isaiah»]⟩, -- Isa.30.17
   ⟨"Therefore the Lord waiteth that he may have mercy on you: and therefore shall he be exalted sparing you: because the Lord is the God of judgment: blessed are all they that wait for him.", [.«god», .«lord», .«lord-douay»], []⟩, -- Isa.30.18
   ⟨"For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, as soon as he shall hear, he will answer thee.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Isa.30.19
@@ -783,7 +783,7 @@ def chapter35 : Chapter := #[
   ⟨"Then shall the lame man leap as a hart, and the tongue of the dumb shall be free: for waters are broken out in the desert, and streams in the wilderness.", [], [.«Rivers & crossings», .«Wells & water», .«Water in Isaiah»]⟩, -- Isa.35.6
   ⟨"And that which was dry land, shall become a pool, and the thirsty land springs of water. In the dens where dragons dwelt before, shall rise up the verdure of the reed and the bulrush.", [], [.«Wells & water», .«Water in Isaiah»]⟩, -- Isa.35.7
   ⟨"And a path and a way shall be there, and it shall be called the holy way: the unclean shall not pass over it, and this shall be unto you a straight way, so that fools shall not err therein.", [.«way-of-holiness»], []⟩, -- Isa.35.8
-  ⟨"No lion shall be there, nor shall any mischievous beast go up by it, nor be found there: but they shall walk there that shall be delivered.", [.«no»], []⟩, -- Isa.35.9
+  ⟨"No lion shall be there, nor shall any mischievous beast go up by it, nor be found there: but they shall walk there that shall be delivered.", [], []⟩, -- Isa.35.9
   ⟨"And the redeemed of the Lord shall return, and shall come into Sion with praise, and everlasting joy shall be upon their heads: they shall obtain joy and gladness, and sorrow and mourning shall flee away.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩ -- Isa.35.10
 ]
 
@@ -1251,7 +1251,7 @@ def chapter54 : Chapter := #[
   ⟨"And thou shalt be founded in justice: depart far from oppression, for thou shalt not fear; and from terror, for it shall not come near thee.", [], []⟩, -- Isa.54.14
   ⟨"Behold, an inhabitant shall come, who was not with me, he that was a stranger to thee before, shall be joined to thee.", [], []⟩, -- Isa.54.15
   ⟨"Behold, I have created the smith that bloweth the coals in the fire, and bringeth forth an instrument for his work, and I have created the killer to destroy.", [], []⟩, -- Isa.54.16
-  ⟨"No weapon that is formed against thee shall prosper: and every tongue that resisteth thee in judgment, thou shalt condemn. This is the inheritance of the servants of the Lord, and their justice with me, saith the Lord.", [.«lord», .«lord-douay», .«no»], []⟩ -- Isa.54.17
+  ⟨"No weapon that is formed against thee shall prosper: and every tongue that resisteth thee in judgment, thou shalt condemn. This is the inheritance of the servants of the Lord, and their justice with me, saith the Lord.", [.«lord», .«lord-douay»], []⟩ -- Isa.54.17
 ]
 
 def chapter55 : Chapter := #[

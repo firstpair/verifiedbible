@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.TwoSamuelMighty
 
 -- David's officers at the end of the revolt (20:23–26).
@@ -57,9 +59,17 @@ theorem buried : ["Saul", "Jonathan", "the seven"].length = 3 := by decide
 Saph by Sobochai, and Goliath the Gethite, whose spear staff was like a weaver’s beam. -/
 theorem atGob : (giants.drop 1).take 2 = ["Saph", "Goliath the Gethite"] := by decide
 
-/-! 2Sa.21.20 2Sa.21.21 2Sa.21.22 | gath jonathan shimeah rapha david | Who was the fourth?
-A man of great stature in Geth with six fingers and six toes, slain by Jonathan son of Samae: four born of Arapha. -/
-theorem fourGiants : giants.length = 4 ∧ 6 + 6 + 6 + 6 = 24 := by decide
+/-! 2Sa.21.20 2Sa.21.21 2Sa.21.22 | jonathan-shimeah shimeah david huge-man gath rapha israel | Who brings the fourth battle at Geth to its close?
+The four episodes end with Jonathan son of Samae facing the man with six digits on each hand and foot. The kinship identifies Jonathan in the family of David. The count of four refers to opponents, while twenty-four counts the last opponent’s digits. -/
+theorem fourGiants (son brother : Talmud.Person → Talmud.Person → Prop)
+    (defeats : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
+    (digits : Talmud.Person → Nat)
+    (kin : son Catalog.«jonathan-shimeah» Catalog.shimeah)
+    (line : brother Catalog.shimeah Catalog.david)
+    (victory : defeats Catalog.«jonathan-shimeah» Catalog.«huge-man» Catalog.gath)
+    (measure : digits Catalog.«huge-man» = 6 + 6 + 6 + 6) :
+    giants.length = 4 ∧ ∃ victor parent foe, son victor parent ∧ brother parent Catalog.david ∧ defeats victor foe Catalog.gath ∧ digits foe = 24 := by
+  exact ⟨by decide,_,_,_,kin,line,victory,measure⟩
 
 /-! 2Sa.22.1 2Sa.22.2 2Sa.22.3 2Sa.22.4 2Sa.22.6 2Sa.22.7 | david saul sheol | What does David call the Lord?
 Rock, strength, saviour, strong one, shield, horn of salvation, lifter up and refuge. -/

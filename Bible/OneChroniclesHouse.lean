@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.OneChroniclesHouse
 
 -- The census returned by Joab (21:5), Levi and Benjamin not numbered (21:6).
@@ -60,13 +62,32 @@ theorem help (strong helps : Bool) (h : helps = strong) (hs : strong = true) : h
 Seven thousand chariots and forty thousand footmen, with Sophach their general. -/
 theorem syrians : 7000 + 40000 = 47000 := by decide
 
-/-! 1Ch.20.1 1Ch.20.2 1Ch.20.3 | ammon david jerusalem joab | What was in the crown of Melchom?
-A talent of gold and most precious stones; David took it on his own head. -/
-theorem crown : 1 = 1 := rfl
+/-! 1Ch.20.1 1Ch.20.2 1Ch.20.3 | joab ammon david jerusalem | Does the gold weight give the weight of the entire crown?
+Joab attacks Rabba of Ammon while David remains in Jerusalem. The crown is reported with a talent of gold and precious stones. Counting the gold alone gives a strict lower bound if the stones have positive weight in the same units. -/
+theorem crown (attacks stays : Talmud.Person → Catalog.Entry → Prop)
+    (expedition : attacks Catalog.joab Catalog.ammon)
+    (home : stays Catalog.david Catalog.jerusalem)
+    (talent gold stones total : Nat)
+    (report : gold = talent)
+    (gems : 0 < stones)
+    (parts : gold + stones ≤ total) :
+    ∃ commander king, attacks commander Catalog.ammon ∧ stays king Catalog.jerusalem ∧ commander ≠ king ∧ talent < total := by
+  exact ⟨_,_,expedition,home,by decide,by omega⟩
 
-/-! 1Ch.20.4 1Ch.20.5 1Ch.20.6 1Ch.20.7 | gezer hushathites philistia rapha saph sibbecai elhanan gath goliath jaare-oregim lahmi huge-man david israel jonadab-h3122g shimeah | Who were born of Rapha in Geth?
-Saphai, Lahmi the brother of Goliath, and the man of six fingers and toes, twenty-four in all. -/
-theorem sixFingers : 6 + 6 + 6 + 6 = 24 := by decide
+/-! 1Ch.20.4 1Ch.20.5 1Ch.20.6 1Ch.20.7 | sibbecai saph elhanan lahmi jonathan-shimeah huge-man shimeah gezer hushathites philistia rapha gath goliath jaare-oregim david israel | Which of the three encounters gives the count of fingers and toes?
+The first victory is at Gazer and the second concerns Goliath’s brother, indexed as Lahmi. In Geth the tall man insults Israel and Jonathan son of Samaa kills him. Six digits on each of four limbs give twenty-four on that man alone. -/
+theorem sixFingers (killed : Talmud.Person → Talmud.Person → Prop)
+    (son : Talmud.Person → Talmud.Person → Prop)
+    (digits : Talmud.Person → Nat)
+    (first : killed Catalog.sibbecai Catalog.saph)
+    (second : killed Catalog.elhanan Catalog.lahmi)
+    (third : killed Catalog.«jonathan-shimeah» Catalog.«huge-man»)
+    (kin : son Catalog.«jonathan-shimeah» Catalog.shimeah)
+    (count : digits Catalog.«huge-man» = 2 * 6 + 2 * 6) :
+    ∃ victor foe, killed victor foe ∧ son victor Catalog.shimeah ∧ digits foe = 24 ∧
+    ∀ p ∈ [(Catalog.sibbecai,Catalog.saph),(Catalog.elhanan,Catalog.lahmi),(victor,foe)], killed p.1 p.2 := by
+  refine ⟨_,_,third,kin,count,?_⟩
+  simp [first,second,third]
 
 /-! 1Ch.21.1 1Ch.21.2 1Ch.21.3 1Ch.21.4 | david israel satan beersheba dan joab jerusalem | Who moved David to number Israel?
 Satan rose up; Joab answered: “Why doth my lord seek this thing, which may be imputed as a sin to Israel?” -/

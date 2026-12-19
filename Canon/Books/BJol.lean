@@ -37,7 +37,7 @@ def chapter2 : Chapter := #[
   ⟨"They shall leap like the noise of chariots upon the tops of mountains, like the noise of a flame of fire devouring the stubble, as a strong people prepared to battle.", [], []⟩, -- Jol.2.5
   ⟨"At their presence the people shall be in grievous pains: all faces shall be made like a kettle.", [], []⟩, -- Jol.2.6
   ⟨"They shall run like valiant men: like men of war they shall scale the wall: the men shall march every one on his way, and they shall not turn aside from their ranks.", [], []⟩, -- Jol.2.7
-  ⟨"No one shall press upon his brother: they shall walk every one in his path: yea, and they shall fall through the windows, and shall take no harm.", [.«no»], []⟩, -- Jol.2.8
+  ⟨"No one shall press upon his brother: they shall walk every one in his path: yea, and they shall fall through the windows, and shall take no harm.", [], []⟩, -- Jol.2.8
   ⟨"They shall enter into the city: they shall run upon the wall, they shall climb up the houses, they shall come in at the windows as a thief.", [], []⟩, -- Jol.2.9
   ⟨"At their presence the earth hath trembled, the heavens are moved: the sun and moon are darkened, and the stars have withdrawn their shining.", [], []⟩, -- Jol.2.10
   ⟨"And the Lord hath uttered his voice before the face of his army: for his armies are exceeding great, for they are strong and execute his word: for the day of the Lord is great and very terrible: and who can stand it?", [.«lord», .«lord-douay»], []⟩, -- Jol.2.11

@@ -74,7 +74,7 @@ def chapter4 : Chapter := #[
   ⟨"And having dipped his finger in the blood, he shall sprinkle with it seven times before the Lord, before the veil of the sanctuary.", [.«lord», .«lord-douay»], []⟩, -- Lev.4.6
   ⟨"And he shall put some of the same blood upon the horns of the altar of the sweet incense most acceptable to the Lord, which is in the tabernacle of the testimony. And he shall pour all the rest of the blood at the foot of the altar of holocaust in the entry of the tabernacle.", [.«lord», .«lord-douay»], []⟩, -- Lev.4.7
   ⟨"And he shall take off the fat of the calf for the sin offering, as well that which covereth the entrails, as all the inwards:", [], []⟩, -- Lev.4.8
-  ⟨"The two little kidneys, and the caul that is upon them, which is by the hanks, and the fat of the liver with the little kidneys,", [], []⟩, -- Lev.4.9
+  ⟨"The two little kidneys, and the caul that is upon them, which is by the flanks, and the fat of the liver with the little kidneys,", [], []⟩, -- Lev.4.9
   ⟨"As it is taken off from the calf of the sacrifice of peace offerings, and he shall burn them upon the altar of holocaust.", [], []⟩, -- Lev.4.10
   ⟨"But the skin and all the flesh with the head and the feet and the bowels and the dung,", [], []⟩, -- Lev.4.11
   ⟨"And the rest of the body he shall carry forth without the camp into a clean place where the ashes are wont to be poured out, and he shall burn them upon a pile of wood, they shall be burnt in the place where the ashes are poured out.", [], []⟩, -- Lev.4.12
@@ -170,8 +170,8 @@ def chapter7 : Chapter := #[
   ⟨"And every sacrifice of flour that is baked in the oven, and whatsoever is dressed on the gridiron, or in the fryingpan, shall be the priest’s that offereth it:", [], []⟩, -- Lev.7.9
   ⟨"Whether they be tempered with oil, or dry, all the sons of Aaron shall have one as much as another.", [.«aaron», .«aaron-douay»], []⟩, -- Lev.7.10
   ⟨"This is the law of the sacrifice of peace offerings that is offered to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.7.11
-  ⟨"If the oblation be for thanksgiving, they shall offer leaves without leaven tempered with oil, and unleavened wafers anointed with oil, and fine flour fried, and cakes tempered and mingled with oil:", [], []⟩, -- Lev.7.12
-  ⟨"Moreover leaves of leavened bread with the sacrifice of thanks, which is offered for peace offerings:", [], []⟩, -- Lev.7.13
+  ⟨"If the oblation be for thanksgiving, they shall offer loaves without leaven tempered with oil, and unleavened wafers anointed with oil, and fine flour fried, and cakes tempered and mingled with oil:", [], []⟩, -- Lev.7.12
+  ⟨"Moreover loaves of leavened bread with the sacrifice of thanks, which is offered for peace offerings:", [], []⟩, -- Lev.7.13
   ⟨"Of which one shall be offered to the Lord for firstfruits, and shall be the priest’s that shall pour out the blood of the victim.", [.«lord», .«lord-douay»], []⟩, -- Lev.7.14
   ⟨"And the flesh of it shall be eaten the same day, neither shall any of it remain until the morning.", [], []⟩, -- Lev.7.15
   ⟨"If any man by vow, or of his own accord offer a sacrifice, it shall in like manner be eaten the same day: and if any of it remain until the morrow, it is lawful to eat it:", [], []⟩, -- Lev.7.16
@@ -193,7 +193,7 @@ def chapter7 : Chapter := #[
   ⟨"The right shoulder also of the victims of peace offerings shall fall to the priest for firstfruits.", [], []⟩, -- Lev.7.32
   ⟨"He among the sons of Aaron, that offereth the blood, and the fat, he shall have the right shoulder also for his portion.", [.«aaron», .«aaron-douay»], []⟩, -- Lev.7.33
   ⟨"For the breast that is elevated and the shoulder that is separated I have taken of the children of Israel, from off their victims of peace offerings, and have given them to Aaron the priest, and to his sons, by a law for ever, from all the people of Israel.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay»], []⟩, -- Lev.7.34
-  ⟨"This is the anointing of Aaron and his sons, in the ceremonies of the Lord, in the day when Moses offered them, that they might do the office of priesthood,", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses-douay»], []⟩, -- Lev.7.35
+  ⟨"This is the anointing of Aaron and his sons, in the ceremonies of the Lord, in the day when Moses offered them, that they might do the office of priesthood,", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.7.35
   ⟨"And the things that the Lord commanded to be given them by the children of Israel, by a perpetual observance in their generations.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Lev.7.36
   ⟨"This is the law of holocaust, and of the sacrifice for sin, and for trespass, and for consecration, and the victims of peace offerings:", [], []⟩, -- Lev.7.37
   ⟨"Which the Lord appointed to Moses in mount Sinai, when he commanded the children of Israel, that they should offer their oblations to the Lord in the desert of Sinai.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai», .«sinai-wilderness»], []⟩ -- Lev.7.38
@@ -231,7 +231,7 @@ def chapter8 : Chapter := #[
   ⟨"And he took of the ram of consecration, the breast for his portion, elevating it before the Lord, as the Lord had commanded him.", [.«lord», .«lord-douay», .«moses»], []⟩, -- Lev.8.29
   ⟨"And taking the ointment, and the blood that was upon the altar, he sprinkled Aaron, and his vestments, and his sons, and their vestments with it.", [.«aaron», .«aaron-douay», .«moses»], []⟩, -- Lev.8.30
   ⟨"And when he had sanctified them in their vestments, he commanded them, saying: Boil the flesh before the door of the tabernacle, and there eat it. Eat ye also the loaves of consecration, that are laid in the basket, as the Lord commanded me, saying: Aaron and his sons shall eat them:", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses»], []⟩, -- Lev.8.31
-  ⟨"And whatsoever shall be left of the flesh and the leaves, shall be consumed with fire.", [], []⟩, -- Lev.8.32
+  ⟨"And whatsoever shall be left of the flesh and the loaves, shall be consumed with fire.", [], []⟩, -- Lev.8.32
   ⟨"And you shall not go out of the door of the tabernacle for seven days, until the day wherein the time of your consecration shall be expired. For in seven days the consecration is finished:", [], []⟩, -- Lev.8.33
   ⟨"As at this present it hath been done, that the rite of the sacrifice might be accomplished.", [], []⟩, -- Lev.8.34
   ⟨"Day and night shall you remain in the tabernacle observing the watches of the Lord, lest you die: for so it hath been commanded me.", [.«lord», .«lord-douay»], []⟩, -- Lev.8.35
@@ -556,7 +556,7 @@ def chapter17 : Chapter := #[
   ⟨"And bringeth it not to the door of the tabernacle of the testimony, that it may be offered to the Lord, shall perish from among his people.", [.«lord», .«lord-douay»], []⟩, -- Lev.17.9
   ⟨"If any man whosoever of the house of Israel, and of the strangers that sojourn among them, eat blood, I will set my face against his soul, and will cut him off from among his people:", [.«israel», .«israel-douay»], []⟩, -- Lev.17.10
   ⟨"Because the life of the flesh is in the blood: and I have given it to you, that you may make atonement with it upon the altar for your souls, and the blood may be for an expiation of the soul.", [], []⟩, -- Lev.17.11
-  ⟨"Therefore I have said to the children of Israel: No soul of you, nor of the strangers that sojourn among you, shall eat blood.", [.«israel», .«israel-douay», .«no»], []⟩, -- Lev.17.12
+  ⟨"Therefore I have said to the children of Israel: No soul of you, nor of the strangers that sojourn among you, shall eat blood.", [.«israel», .«israel-douay»], []⟩, -- Lev.17.12
   ⟨"Any man whosoever of the children of Israel, and of the strangers that sojourn among you, if by hunting or fowling, he take a wild beast or a bird, which is lawful to eat, let him pour out its blood, and cover it with earth.", [.«israel», .«israel-douay»], []⟩, -- Lev.17.13
   ⟨"For the life of all flesh is in the blood: therefore I said to the children of Israel: You shall not eat the blood of any flesh at all, because the life of the flesh is in the blood, and whosoever eateth it, shall be cut off.", [.«israel», .«israel-douay»], []⟩, -- Lev.17.14
   ⟨"The soul that eateth that which died of itself, or has been caught by a beast, whether he be one of your own country or a stranger, shall wash his clothes and himself with water, and shall be defiled until the evening: and in this manner he shall be made clean.", [], [.«Wells & water», .«Waters of Leviticus»]⟩, -- Lev.17.15
@@ -569,7 +569,7 @@ def chapter18 : Chapter := #[
   ⟨"You shall not do according to the custom of the land of Egypt, in which you dwelt: neither shall you act according to the manner of the country of Chanaan, into which I will bring you, nor shall you walk in their ordinances.", [.«canaan», .«chanaan», .«egypt», .«egypt-douay»], []⟩, -- Lev.18.3
   ⟨"You shall do my judgments, and shall observe my precepts, and shall walk in them. I am the Lord your God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Lev.18.4
   ⟨"Keep my laws and my judgments, which if a man do, he shall live in them. I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.18.5
-  ⟨"No man shall approach to her that is near of kin to him, to uncover her nakedness. I am the Lord.", [.«lord», .«lord-douay», .«no»], []⟩, -- Lev.18.6
+  ⟨"No man shall approach to her that is near of kin to him, to uncover her nakedness. I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.18.6
   ⟨"Thou shalt not uncover the nakedness of thy father, or the nakedness of thy mother: she is thy mother, thou shalt not uncover her nakedness.", [], []⟩, -- Lev.18.7
   ⟨"Thou shalt not uncover the nakedness of thy father’s wife: for it is the nakedness of thy father.", [], []⟩, -- Lev.18.8
   ⟨"Thou shalt not uncover the nakedness of thy sister by father or by mother, whether born at home or abroad.", [], []⟩, -- Lev.18.9
@@ -674,9 +674,9 @@ def chapter21 : Chapter := #[
   ⟨"Neither shall they shave their head, nor their beard, nor make incisions in their flesh.", [], []⟩, -- Lev.21.5
   ⟨"They shall be holy to their God, and shall not profane his name: for they offer the burnt offering of the Lord, and the bread of their God, and therefore they shall be holy.", [.«god», .«lord», .«lord-douay»], []⟩, -- Lev.21.6
   ⟨"They shall not take to wife a harlot or a vile prostitute, nor one that has been put away from her husband: because they are consecrated to their God,", [.«god», .«lord»], []⟩, -- Lev.21.7
-  ⟨"And offer the leaves of proposition. Let them therefore be holy, because I also am holy, the Lord, who sanctify them.", [.«lord», .«lord-douay»], []⟩, -- Lev.21.8
+  ⟨"And offer the loaves of proposition. Let them therefore be holy, because I also am holy, the Lord, who sanctify them.", [.«lord», .«lord-douay»], []⟩, -- Lev.21.8
   ⟨"If the daughter of a priest be taken in whoredom, and dishonour the name of her father, she shall be burnt with fire.", [], []⟩, -- Lev.21.9
-  ⟨"The high priest, that is to say, the priest, is the greatest among his brethren. upon whose head the oil of unction hath been poured, and whose hands have been consecrated for the priesthood, and who hath been vested with the holy vestments, shall not uncover his head, he shall not rend his garments:", [], []⟩, -- Lev.21.10
+  ⟨"The high priest, that is to say, the priest, who is the greatest among his brethren, upon whose head the oil of unction hath been poured, and whose hands have been consecrated for the priesthood, and who hath been vested with the holy vestments, shall not uncover his head, he shall not rend his garments:", [], []⟩, -- Lev.21.10
   ⟨"Nor shall he go in at all to any dead person: not even for his father, or his mother, shall he be defiled:", [], []⟩, -- Lev.21.11
   ⟨"Neither shall he go out of the holy places, lest he defile the sanctuary of the Lord, because the oil of the holy unction of his God is upon him. I am the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Lev.21.12
   ⟨"He shall take a virgin unto his wife:", [], []⟩, -- Lev.21.13
@@ -703,7 +703,7 @@ def chapter22 : Chapter := #[
   ⟨"And the sun is down, then being purified, he shall eat of the sanctified things, because it is his meat.", [], [.«Waters of Leviticus»]⟩, -- Lev.22.7
   ⟨"That which dieth of itself, and that which was taken by a beast, they shall not eat, nor be defiled therewith, I am the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.22.8
   ⟨"Let them keep my precepts, that they may not fall into sin, and die in the sanctuary, when they shall have defiled it. I am the Lord who sanctify them.", [.«lord», .«lord-douay»], []⟩, -- Lev.22.9
-  ⟨"No stranger shall eat of the sanctified things: a sojourner of the priests, or a hired servant, shall not eat of them.", [.«no»], []⟩, -- Lev.22.10
+  ⟨"No stranger shall eat of the sanctified things: a sojourner of the priests, or a hired servant, shall not eat of them.", [], []⟩, -- Lev.22.10
   ⟨"But he whom the priest hath bought, and he that is his servant, born in his house, these shall eat of them.", [], []⟩, -- Lev.22.11
   ⟨"If the daughter of a priest be married to any of the people, she shall not eat of those things that are sanctified, nor of the firstfruits.", [], []⟩, -- Lev.22.12
   ⟨"But if she be a widow, or divorced, and having no children return to her father’s house, she shall eat of her father’s meats, as she was wont to do when she was a maid, no stranger hath leave to eat of them.", [], []⟩, -- Lev.22.13
@@ -746,14 +746,14 @@ def chapter23 : Chapter := #[
   ⟨"You shall not eat either bread, or parched corn, or frumenty of the harvest, until the day that you shall offer thereof to your God. It is a precept for ever throughout your generations, and all your dwellings.", [.«god», .«lord»], []⟩, -- Lev.23.14
   ⟨"You shall count therefore from the morrow after the sabbath, wherein you offered the sheaf of the firstfruits, seven full weeks.", [.«sabbath»], []⟩, -- Lev.23.15
   ⟨"Even unto the morrow after the seventh week be expired, that is to say, fifty days, and so you shall offer a new sacrifice to the Lord.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Lev.23.16
-  ⟨"Out of all your dwellings, two leaves of the firstfruits, of two tenths of flour leavened, which you shall bake for the firstfruits of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.17
-  ⟨"And you shall offer with the leaves seven lambs without blemish of the first year, and one calf from the herd, and two rams, and they shall be for a holocaust with their libations far a most sweet odour to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.18
+  ⟨"Out of all your dwellings, two loaves of the firstfruits, of two tenths of flour leavened, which you shall bake for the firstfruits of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.17
+  ⟨"And you shall offer with the loaves seven lambs without blemish of the first year, and one calf from the herd, and two rams, and they shall be for a holocaust with their libations for a most sweet odour to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.18
   ⟨"You shall offer also a buck goat for sin, and two lambs of the first year for sacrifices of peace offerings.", [], []⟩, -- Lev.23.19
-  ⟨"And when the priest hath lifted them up with the leaves of the firstfruits before the Lord, they shall fall to his use.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.20
+  ⟨"And when the priest hath lifted them up with the loaves of the firstfruits before the Lord, they shall fall to his use.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.20
   ⟨"And you shall call this day most solemn, and most holy. You shall do no servile work therein. It shall be an everlasting ordinance in all your dwellings and generations.", [], []⟩, -- Lev.23.21
   ⟨"And when you reap the corn of your land, you shall not cut it to the very ground: neither shall you gather the ears that remain; but you shall leave them for the poor and for the strangers. I am the Lord your God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Lev.23.22
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.23.23
-  ⟨"Say to the children of Israel: The seventh month, on the first day of the month, you shall keep a sabbath, a memorial, with she sound of trumpets, and it shall be called holy.", [.«israel», .«israel-douay»], []⟩, -- Lev.23.24
+  ⟨"Say to the children of Israel: The seventh month, on the first day of the month, you shall keep a sabbath, a memorial, with the sound of trumpets, and it shall be called holy.", [.«israel», .«israel-douay»], []⟩, -- Lev.23.24
   ⟨"You shall do no servile work therein, and you shall offer a holocaust to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.25
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.23.26
   ⟨"Upon the tenth day of this seventh month shall be the day of atonement, it shall be most solemn, and shall be called holy: and you shall afflict your souls on that day, and shall offer a holocaust to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.27
@@ -761,7 +761,7 @@ def chapter23 : Chapter := #[
   ⟨"Every soul that is not afflicted on this day, shall perish from among his people:", [], []⟩, -- Lev.23.29
   ⟨"And every soul that shall do any work, the same will I destroy from among his people.", [], []⟩, -- Lev.23.30
   ⟨"You shall do no work therefore on that day: it shall be an everlasting ordinance unto you in all your generations, and dwellings.", [], []⟩, -- Lev.23.31
-  ⟨"It is a sabbath of rest, and you shell afflict your souls beginning on the ninth day of the month: from evening until evening you shall celebrate your sabbaths.", [.«sabbath»], []⟩, -- Lev.23.32
+  ⟨"It is a sabbath of rest, and you shall afflict your souls beginning on the ninth day of the month: from evening until evening you shall celebrate your sabbaths.", [.«sabbath»], []⟩, -- Lev.23.32
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.23.33
   ⟨"Say to the children of Israel: From the fifteenth day of this same seventh month, shall be kept the feast of tabernacles seven days to the Lord.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Lev.23.34
   ⟨"The first day shall be called most solemn and most holy: you shall do no servile work therein. And seven days you shall offer holocausts to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.35
@@ -778,12 +778,12 @@ def chapter23 : Chapter := #[
 
 def chapter24 : Chapter := #[
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.24.1
-  ⟨"Command the children of Israel, that they bring unto thee the finest and dearest oil of olives, to furnish the lamps continually,", [.«israel», .«israel-douay»], []⟩, -- Lev.24.2
+  ⟨"Command the children of Israel, that they bring unto thee the finest and clearest oil of olives, to furnish the lamps continually,", [.«israel», .«israel-douay»], []⟩, -- Lev.24.2
   ⟨"Without the veil of the testimony in the tabernacle of the covenant. And Aaron shall set them from evening until morning before the Lord, by a perpetual service and rite in your generations.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩, -- Lev.24.3
   ⟨"They shall be set upon the most pure candlestick before the Lord continually.", [.«lord», .«lord-douay»], []⟩, -- Lev.24.4
-  ⟨"Thou shalt take also fine hour, and shalt bake twelve leaves thereof, two tenths shall be in every loaf:", [], []⟩, -- Lev.24.5
+  ⟨"Thou shalt take also fine flour, and shalt bake twelve loaves thereof, two tenths shall be in every loaf:", [], []⟩, -- Lev.24.5
   ⟨"And thou shalt set them six and six one against another upon the most clean table before the Lord:", [.«lord», .«lord-douay»], []⟩, -- Lev.24.6
-  ⟨"And thou shalt put upon them the dearest frankincense, that the bread may be for a memorial of the oblation of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.24.7
+  ⟨"And thou shalt put upon them the clearest frankincense, that the bread may be for a memorial of the oblation of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.24.7
   ⟨"Every sabbath they shall be changed before the Lord, being received of the children of Israel by an everlasting covenant:", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«sabbath»], []⟩, -- Lev.24.8
   ⟨"And they shall be Aaron’s and his sons’, that they may eat them in the holy place: because it is most holy of the sacrifices of the Lord by a perpetual right.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩, -- Lev.24.9
   ⟨"And behold there went out the son of a woman of Israel, whom she had of an Egyptian, among the children of Israel, and fell at words in the camp with a man of Israel.", [.«egypt», .«israel», .«israel-douay»], []⟩, -- Lev.24.10
@@ -821,7 +821,7 @@ def chapter25 : Chapter := #[
   ⟨"The more years remain after the jubilee, the more shall the price increase: and the less time is counted, so much the less shall the purchase cost. For he shall sell to thee the time of the fruits.", [], []⟩, -- Lev.25.16
   ⟨"Do not afflict your countrymen, but let every one fear his God: because I am the Lord your God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Lev.25.17
   ⟨"Do my precepts, and keep my judgments, and fulfill them: that you may dwell in the land without any fear,", [], []⟩, -- Lev.25.18
-  ⟨"And the ground may yield you its fruits, of which you may eat your fill, fearing no mall’s invasion.", [], []⟩, -- Lev.25.19
+  ⟨"And the ground may yield you its fruits, of which you may eat your fill, fearing no man’s invasion.", [], []⟩, -- Lev.25.19
   ⟨"But if you say: What shall we eat the seventh year, if we sow not, nor gather our fruits?", [], []⟩, -- Lev.25.20
   ⟨"I will give you my blessing the sixth year, and it shall yield the fruits of three years:", [], []⟩, -- Lev.25.21
   ⟨"And the eighth year you shall sow, and shall eat of the old fruits, until the ninth year: till new grow up, you shall eat the old store.", [], []⟩, -- Lev.25.22
@@ -869,7 +869,7 @@ def chapter26 : Chapter := #[
   ⟨"I will give peace in your coasts: you shall sleep, and there shall be none to make you afraid. I will take away evil beasts: and the sword shall not pass through your quarters.", [], [.«Waters of Leviticus»]⟩, -- Lev.26.6
   ⟨"You shall pursue your enemies, and they shall fall before you.", [], []⟩, -- Lev.26.7
   ⟨"Five of yours shall pursue a hundred others, and a hundred of you ten thousand: your enemies shall fall before you by the sword.", [], []⟩, -- Lev.26.8
-  ⟨"I will look on you, and make you increase: you shell be multiplied, and I will establish my covenant with you.", [], []⟩, -- Lev.26.9
+  ⟨"I will look on you, and make you increase: you shall be multiplied, and I will establish my covenant with you.", [], []⟩, -- Lev.26.9
   ⟨"You shall eat the oldest of the old store, and, new coming on, you shall cast away the old.", [], []⟩, -- Lev.26.10
   ⟨"I will set my tabernacle in the midst of you, and my soul shall not cast you off.", [], []⟩, -- Lev.26.11
   ⟨"I will walk among you, and will be your God, and you shall be my people.", [.«god», .«lord»], []⟩, -- Lev.26.12
@@ -882,7 +882,7 @@ def chapter26 : Chapter := #[
   ⟨"And I will break the pride of your stubbornness, and I will make to you the heaven above as iron, and the earth as brass:", [], []⟩, -- Lev.26.19
   ⟨"Your labour shall be spent in vain, the ground shall not bring forth her increase, nor the trees yield their fruit.", [], []⟩, -- Lev.26.20
   ⟨"If you walk contrary to me, and will not hearken to me, I will bring seven times more plagues upon you for your sins:", [], []⟩, -- Lev.26.21
-  ⟨"And I will send in upon you the beasts of the held, to destroy you and your cattle, and make you few in number, and that your highways may be desolate.", [], []⟩, -- Lev.26.22
+  ⟨"And I will send in upon you the beasts of the field, to destroy you and your cattle, and make you few in number, and that your highways may be desolate.", [], []⟩, -- Lev.26.22
   ⟨"And if even so you will not amend, but will walk contrary to me:", [], []⟩, -- Lev.26.23
   ⟨"I also will walk contrary to you, and will strike you seven times for your sins.", [], []⟩, -- Lev.26.24
   ⟨"And I will bring in upon you the sword that shall avenge my covenant. And when you shall flee into the cities, I will send the pestilence in the midst of you, and you shall be delivered into the hands of your enemies,", [], []⟩, -- Lev.26.25
@@ -911,20 +911,20 @@ def chapter26 : Chapter := #[
 def chapter27 : Chapter := #[
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.27.1
   ⟨"Speak to the children of Israel, and thou shalt say to them: The man that shall have made a vow, and promised his soul to God, shall give the price according to estimation.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Lev.27.2
-  ⟨"If it be a man from twenty years old unto sixty years old, he shall give fifty sides of silver, after the weight of the sanctuary:", [], []⟩, -- Lev.27.3
+  ⟨"If it be a man from twenty years old unto sixty years old, he shall give fifty sicles of silver, after the weight of the sanctuary:", [], []⟩, -- Lev.27.3
   ⟨"If a woman, thirty.", [], []⟩, -- Lev.27.4
   ⟨"But from the fifth year until the twentieth, a man shall give twenty sicles: a woman ten.", [], []⟩, -- Lev.27.5
-  ⟨"From one month until the fifth year. for a male shall be given five sides: for a female three.", [], []⟩, -- Lev.27.6
-  ⟨"A man that is sixty years old or upward, shall give fifteen aisles: a woman ten.", [], []⟩, -- Lev.27.7
-  ⟨"If he be poor, and not able to pay tile estimation, he shall stand before tile priest: and as much as he shall value him at, and see him able to pay, so much shall he give.", [], []⟩, -- Lev.27.8
-  ⟨"But a beast that may be sacrificed to the Lord, if ally one shall vow, shall be holy,", [.«lord», .«lord-douay»], []⟩, -- Lev.27.9
+  ⟨"From one month until the fifth year. for a male shall be given five sicles: for a female three.", [], []⟩, -- Lev.27.6
+  ⟨"A man that is sixty years old or upward, shall give fifteen sicles: a woman ten.", [], []⟩, -- Lev.27.7
+  ⟨"If he be poor, and not able to pay the estimation, he shall stand before the priest: and as much as he shall value him at, and see him able to pay, so much shall he give.", [], []⟩, -- Lev.27.8
+  ⟨"But a beast that may be sacrificed to the Lord, if any one shall vow, shall be holy,", [.«lord», .«lord-douay»], []⟩, -- Lev.27.9
   ⟨"And cannot be changed, that is to say, neither a better for a worse, nor a worse for a better. And if he shall change it: both that which was changed, and that for which it was changed, shall be consecrated to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.27.10
-  ⟨"An unclean beast, which cannot be sacrificed to the Lord, if my man shall vow, shall be brought before the priest:", [.«lord», .«lord-douay»], []⟩, -- Lev.27.11
+  ⟨"An unclean beast, which cannot be sacrificed to the Lord, if any man shall vow, shall be brought before the priest:", [.«lord», .«lord-douay»], []⟩, -- Lev.27.11
   ⟨"Who judging whether it be good or bad, shall set the price:", [], []⟩, -- Lev.27.12
   ⟨"Which if he that offereth it will give, he shall add above the estimation the fifth part.", [], []⟩, -- Lev.27.13
   ⟨"If a man shall vow his house, and sanctify it to the Lord, the priest shall consider it, whether it be good or bad, and it shall be sold according to the price, which he shall appoint.", [.«lord», .«lord-douay»], []⟩, -- Lev.27.14
   ⟨"But if he that vowed, will redeem it, he shall give the fifth part of the estimation over and above, and shall have the house.", [], []⟩, -- Lev.27.15
-  ⟨"And if he vow the field of his possession, and consecrate it to the Lord, the price shall be rated according to the measure of the seed. If the ground be sowed with thirty bushels of barley, let it be sold for fifty sides of silver.", [.«lord», .«lord-douay»], []⟩, -- Lev.27.16
+  ⟨"And if he vow the field of his possession, and consecrate it to the Lord, the price shall be rated according to the measure of the seed. If the ground be sowed with thirty bushels of barley, let it be sold for fifty sicles of silver.", [.«lord», .«lord-douay»], []⟩, -- Lev.27.16
   ⟨"If he vow his field immediately from the year of jubilee that is beginning, as much as it may be worth, at so much it shall be rated.", [], []⟩, -- Lev.27.17
   ⟨"But if some time after, the priest shall reckon the money according to the number of years that remain until the jubilee, and the price shall be abated.", [], []⟩, -- Lev.27.18
   ⟨"And if he that had vowed, will redeem his field, he shall add the fifth part of the money of the estimation, and shall possess it.", [], []⟩, -- Lev.27.19
@@ -933,7 +933,7 @@ def chapter27 : Chapter := #[
   ⟨"If a field that was bought, and not of a man’s ancestors’ possession, be sanctified to the Lord,", [.«lord», .«lord-douay»], []⟩, -- Lev.27.22
   ⟨"The priest shall reckon the price according to the number of years: unto the jubilee: and he that had vowed, shall give that to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.27.23
   ⟨"But in the jubilee, it shall return to the former owner, who had sold it, and had it in the lot of his possession.", [], []⟩, -- Lev.27.24
-  ⟨"All estimation shall be made according to the side of the sanctuary. A sicle hath twenty obols.", [], []⟩, -- Lev.27.25
+  ⟨"All estimation shall be made according to the sicle of the sanctuary. A sicle hath twenty obols.", [], []⟩, -- Lev.27.25
   ⟨"The firstborn, which belong to the Lord, no man may sanctify and vow: whether it be bullock, or sheep, they are the Lord’s.", [.«lord», .«lord-douay»], []⟩, -- Lev.27.26
   ⟨"And if it be an unclean beast, he that offereth it shall redeem it, according to thy estimation, and shall add the fifth part of the price. If he will not redeem it, it shall be sold to another for how much soever it was estimated by thee.", [], []⟩, -- Lev.27.27
   ⟨"Any thing that is devoted to the Lord, whether it be man, or beast, or field, shall not be sold, neither may it be redeemed. Whatsoever is once consecrated shall be holy of holies to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.27.28

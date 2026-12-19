@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.OneChroniclesNations
 
 -- From Adam to Noe and his sons (1:1–4).
@@ -70,9 +72,24 @@ theorem cetura : ["Zamran", "Jecsan", "Madan", "Madian", "Jesboc", "Sue"].length
 Eliphaz, Rahuel, Jehus, Ihelom and Core; Amalec born of Thamna to Eliphaz. -/
 theorem esau : ["Eliphaz", "Rahuel", "Jehus", "Ihelom", "Core"].length = 5 := by decide
 
-/-! 1Ch.1.38 1Ch.1.39 1Ch.1.40 1Ch.1.41 1Ch.1.42 | anah dishan dishon ezer lotan seir-h8165b shobal hemam hori timna aiah-h0345g alvan ebal manahath onam-h0208g shepho cheran dishon-h1787h eshban hemdan ithran-h3506g akan aran bilhan uz-h5780i zaavan | Who were the sons of Seir?
-Lotan, Sobal, Sebeon, Ana, Dison, Eser and Disan; Thamna was Lotan’s sister. -/
-theorem seir : ["Lotan", "Sobal", "Sebeon", "Ana", "Dison", "Eser", "Disan"].length = 7 := by decide
+/-! 1Ch.1.38 1Ch.1.39 1Ch.1.40 1Ch.1.41 1Ch.1.42 | seir-h8165b lotan shobal zibeon ana-seir dishon ezer dishan hori hemam alvan manahath ebal shepho onam-h0208g aiah-h0345g anah dishon-h1787h hemdan eshban ithran-h3506g cheran bilhan zaavan akan uz-h5780i aran timna | Which names repeat in successive generations of Seir’s family?
+The register first names seven sons. It returns to Lotan, Sobal, Sebeon, Eser and Disan as heads of smaller lists. The Ana alongside Sebeon and the Ana who follows Aia are separate entries, as are the two occurrences of Dison in the two father lists. -/
+theorem seir (sons : Talmud.Person → List Talmud.Person)
+    (roll : sons Catalog.«seir-h8165b» = [Catalog.lotan,Catalog.shobal,Catalog.zibeon,Catalog.«ana-seir»,Catalog.dishon,Catalog.ezer,Catalog.dishan])
+    (lot : sons Catalog.lotan = [Catalog.hori,Catalog.hemam])
+    (sobal : sons Catalog.shobal = [Catalog.alvan,Catalog.manahath,Catalog.ebal,Catalog.shepho,Catalog.«onam-h0208g»])
+    (sebeon : sons Catalog.zibeon = [Catalog.«aiah-h0345g»,Catalog.anah])
+    (son : sons Catalog.anah = [Catalog.«dishon-h1787h»])
+    (dison : sons Catalog.«dishon-h1787h» = [Catalog.hemdan,Catalog.eshban,Catalog.«ithran-h3506g»,Catalog.cheran])
+    (eser : sons Catalog.ezer = [Catalog.bilhan,Catalog.zaavan,Catalog.akan])
+    (disan : sons Catalog.dishan = [Catalog.«uz-h5780i»,Catalog.aran]) :
+    (sons Catalog.«seir-h8165b»).length = 7 ∧ Catalog.anah ∉ sons Catalog.«seir-h8165b» ∧ Catalog.anah ∈ sons Catalog.zibeon ∧
+     (sons Catalog.anah).head? = some Catalog.«dishon-h1787h» ∧ Catalog.«dishon-h1787h» ∉ sons Catalog.«seir-h8165b» ∧
+     ([Catalog.lotan,Catalog.shobal,Catalog.zibeon,Catalog.«dishon-h1787h»,Catalog.ezer,Catalog.dishan].map (fun p => (sons p).length)) = [2,5,2,4,3,2] := by
+  rw [roll,sebeon,son]
+  refine ⟨by decide,by decide,by decide,rfl,by decide,?_⟩
+  simp only [List.map_cons,List.map_nil,lot,sobal,sebeon,dison,eser,disan]
+  rfl
 
 /-! 1Ch.1.43 1Ch.1.44 1Ch.1.45 1Ch.1.46 1Ch.1.47 1Ch.1.48 1Ch.1.49 1Ch.1.50 | bela-h1106g beor-h1160g dinhabah edom israel bozrah jobab zerah-h2226h husham teman avith bedad hadad-h1908g midian moab masrekah samlah euphrates rehoboth shaul achbor-h5907g baal-hanan hadad-h1908h matred mehetabel mezahab pau | How many kings reigned in Edom before Israel had a king?
 Eight, from Bale son of Beor to Adad of Phau. -/
@@ -94,9 +111,16 @@ theorem judaFive : 3 + 2 = 5 := by decide
 Achar, by the theft of the anathema; Zare had five sons. -/
 theorem achar : ["Zamri", "Ethan", "Eman", "Chalchal", "Dara"].length = 5 := by decide
 
-/-! 1Ch.2.9 1Ch.2.10 1Ch.2.11 1Ch.2.12 | a-wife-of-hezron caleb-h3612h hezron jerahmeel ram amminadab judah nahshon boaz salmon jesse obed | What is the line from Hesron to Isai?
-Ram, Aminadab, Nahasson prince of Juda, Salma, Booz, Obed, Isai. -/
-theorem toIsai : ["Hesron", "Ram", "Aminadab", "Nahasson", "Salma", "Booz", "Obed", "Isai"].length = 8 := by decide
+/-! 1Ch.2.9 1Ch.2.10 1Ch.2.11 1Ch.2.12 | jerahmeel hezron ram caleb-h3612h amminadab nahshon salmon boaz obed jesse a-wife-of-hezron judah | How many father-to-child steps lead from Hesron to Isai along Ram’s branch?
+Ram is one of three sons in the opening verse. Reading forward through Aminadab, Nahasson, Salma, Booz and Obed gives seven steps. The first of the two final steps makes Booz the grandfather of Isai. -/
+theorem toIsai (father : Talmud.Person → Talmud.Person)
+    (brothers : father Catalog.jerahmeel = Catalog.hezron ∧ father Catalog.ram = Catalog.hezron ∧ father Catalog.«caleb-h3612h» = Catalog.hezron)
+    (princes : father Catalog.amminadab = Catalog.ram ∧ father Catalog.nahshon = Catalog.amminadab)
+    (line : father Catalog.salmon = Catalog.nahshon ∧ father Catalog.boaz = Catalog.salmon)
+    (last : father Catalog.obed = Catalog.boaz ∧ father Catalog.jesse = Catalog.obed) :
+    let climb := fun p => father (father p)
+  climb Catalog.jesse = Catalog.boaz ∧ father (climb (climb (climb Catalog.jesse))) = Catalog.hezron := by
+  simp [brothers.2.1,princes.1,princes.2,line.1,line.2,last.1,last.2]
 
 /-! 1Ch.2.13 1Ch.2.14 1Ch.2.15 | abinadab-h0041i eliab jesse shimeah nethanel-h5417h raddai david ozem | Which son of Isai was David?
 The seventh. -/

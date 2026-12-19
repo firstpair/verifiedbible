@@ -64,7 +64,7 @@ def chapter4 : Chapter := #[
   ⟨"And he said to me: What seest thou? And I said: I have looked, and behold a candlestick all of gold, and its lamp upon the top of it: and the seven lights thereof upon it: and seven funnels for the lights that were upon the top thereof.", [], []⟩, -- Zec.4.2
   ⟨"And two olive trees over it: one upon the right side of the lamp, and the other upon the left side thereof.", [], []⟩, -- Zec.4.3
   ⟨"And I answered, and said to the angel that spoke in me, saying: What are these things, my lord?", [], []⟩, -- Zec.4.4
-  ⟨"And the angel that spoke in me answered, and said to me: Knowest thou not what these things are? And I said: No, my lord.", [.«no»], []⟩, -- Zec.4.5
+  ⟨"And the angel that spoke in me answered, and said to me: Knowest thou not what these things are? And I said: No, my lord.", [], []⟩, -- Zec.4.5
   ⟨"And he answered, and spoke to me, saying: This is the word of the Lord to Zorobabel, saying: Not with an army, nor by might, but by my spirit, saith the Lord of hosts.", [.«lord», .«lord-douay», .«zerubbabel», .«zorobabel»], []⟩, -- Zec.4.6
   ⟨"Who art thou, O great mountain, before Zorobabel? thou shalt become a plain: and he shall bring out the chief stone, and shall give equal grace to the grace thereof.", [.«zerubbabel», .«zorobabel»], []⟩, -- Zec.4.7
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Zec.4.8
@@ -72,7 +72,7 @@ def chapter4 : Chapter := #[
   ⟨"For who hath despised little days? and they shall rejoice, and shall see the tin plummet in the hand of Zorobabel. These are the seven eyes of the Lord, that run to and fro through the whole earth.", [.«lord», .«lord-douay», .«zerubbabel», .«zorobabel»], []⟩, -- Zec.4.10
   ⟨"And I answered, and said to him: What are these two olive trees upon the right side of the candlestick, and upon the left side thereof?", [], []⟩, -- Zec.4.11
   ⟨"And I answered again, and said to him: What are the two olive branches, that are by the two golden beaks, in which are the funnels of gold?", [], []⟩, -- Zec.4.12
-  ⟨"And he spoke to me, saying: Knowest thou not what these are? And I said: No, my lord.", [.«no»], []⟩, -- Zec.4.13
+  ⟨"And he spoke to me, saying: Knowest thou not what these are? And I said: No, my lord.", [], []⟩, -- Zec.4.13
   ⟨"And he said: These are two sons of oil who stand before the Lord of the whole earth.", [.«lord», .«lord-douay»], []⟩ -- Zec.4.14
 ]
 

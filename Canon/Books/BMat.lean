@@ -183,7 +183,7 @@ def chapter6 : Chapter := #[
   ⟨"For where thy treasure is, there is thy heart also.", [], []⟩, -- Mat.6.21
   ⟨"The light of thy body is thy eye. If thy eye be single, thy whole body shall be lightsome.", [], []⟩, -- Mat.6.22
   ⟨"But if thy eye be evil thy whole body shall be darksome. If then the light that is in thee, be darkness: the darkness itself how great shall it be!", [], []⟩, -- Mat.6.23
-  ⟨"No man can serve two masters. For either he will hate the one, and love the other: or he will sustain the one, and despise the other. You cannot serve God and mammon.", [.«god», .«lord», .«no»], []⟩, -- Mat.6.24
+  ⟨"No man can serve two masters. For either he will hate the one, and love the other: or he will sustain the one, and despise the other. You cannot serve God and mammon.", [.«god», .«lord»], []⟩, -- Mat.6.24
   ⟨"Therefore I say to you, be not solicitous for your life, what you shall eat, nor for your body, what you shall put on. Is not the life more than the meat: and the body more than the raiment?", [], []⟩, -- Mat.6.25
   ⟨"Behold the birds of the air, for they neither sow, nor do they reap, nor gather into barns: and your heavenly Father feedeth them. Are not you of much more value than they?", [], []⟩, -- Mat.6.26
   ⟨"And which of you by taking thought, can add to his stature by one cubit?", [], []⟩, -- Mat.6.27
@@ -464,9 +464,9 @@ def chapter13 : Chapter := #[
   ⟨"Another parable he proposed to them, saying: The kingdom of heaven is likened to a man that sowed good seeds in his field.", [], []⟩, -- Mat.13.24
   ⟨"But while men were asleep, his enemy came and oversowed cockle among the wheat and went his way.", [], []⟩, -- Mat.13.25
   ⟨"And when the blade was sprung up, and had brought forth fruit, then appeared also the cockle.", [], []⟩, -- Mat.13.26
-  ⟨"And the servants of the goodman of the house coming said to him: Sir, didst thou not sow good seed in thy field? whence then hath it cockle?", [.«sir»], []⟩, -- Mat.13.27
+  ⟨"And the servants of the goodman of the house coming said to him: Sir, didst thou not sow good seed in thy field? whence then hath it cockle?", [], []⟩, -- Mat.13.27
   ⟨"And he said to them: An enemy hath done this. And the servants said to him: Wilt thou that we go and gather it up?", [], []⟩, -- Mat.13.28
-  ⟨"And he said: No, lest perhaps gathering up the cockle, you root up the wheat also together with it.", [.«no»], []⟩, -- Mat.13.29
+  ⟨"And he said: No, lest perhaps gathering up the cockle, you root up the wheat also together with it.", [], []⟩, -- Mat.13.29
   ⟨"Suffer both to grow until the harvest, and in the time of the harvest I will say to the reapers: Gather up first the cockle, and bind it into bundles to burn, but the wheat gather ye into my barn.", [], []⟩, -- Mat.13.30
   ⟨"Another parable he proposed unto them, saying: The kingdom of heaven is like to a grain of mustard seed, which a man took and sowed in his field.", [], []⟩, -- Mat.13.31
   ⟨"Which is the least indeed of all seeds; but when it is grown up, it is greater than all herbs, and becometh a tree, so that the birds of the air come, and dwell in the branches thereof.", [], []⟩, -- Mat.13.32
@@ -777,7 +777,7 @@ def chapter21 : Chapter := #[
   ⟨"And answering Jesus, they said: We know not. He also said to them: Neither do I tell you by what authority I do these things.", [.«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Mat.21.27
   ⟨"But what think you? A certain man had two sons; and coming to the first, he said: Son, go work today in my vineyard.", [], []⟩, -- Mat.21.28
   ⟨"And he answering, said: I will not. But afterwards, being moved with repentance, he went.", [], []⟩, -- Mat.21.29
-  ⟨"And coming to the other, he said in like manner. And he answering, said: I go, Sir; and he went not.", [.«sir»], []⟩, -- Mat.21.30
+  ⟨"And coming to the other, he said in like manner. And he answering, said: I go, Sir; and he went not.", [], []⟩, -- Mat.21.30
   ⟨"Which of the two did the father’s will? They say to him: The first. Jesus saith to them: Amen I say to you, that the publicans and the harlots shall go into the kingdom of God before you.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Mat.21.31
   ⟨"For John came to you in the way of justice, and you did not believe him. But the publicans and the harlots believed him: but you, seeing it, did not even afterwards repent, that you might believe him.", [.«john», .«john-douay»], []⟩, -- Mat.21.32
   ⟨"Hear ye another parable. There was a man an householder, who planted a vineyard, and made a hedge round about it, and dug in it a press, and built a tower, and let it out to husbandmen; and went into a strange country.", [], []⟩, -- Mat.21.33
@@ -1131,7 +1131,7 @@ def chapter27 : Chapter := #[
   ⟨"And laid it in his own new monument, which he had hewed out in a rock. And he rolled a great stone to the door of the monument, and went his way.", [], []⟩, -- Mat.27.60
   ⟨"And there was there Mary Magdalen, and the other Mary sitting over against the sepulchre.", [.«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Mat.27.61
   ⟨"And the next day, which followed the day of preparation, the chief priests and the Pharisees came together to Pilate,", [.«pharisee», .«pharisees», .«pilate», .«preparation-festival»], []⟩, -- Mat.27.62
-  ⟨"Saying: Sir, we have remembered, that that seducer said, while he was yet alive: After three days I will rise again.", [.«sir»], []⟩, -- Mat.27.63
+  ⟨"Saying: Sir, we have remembered, that that seducer said, while he was yet alive: After three days I will rise again.", [], []⟩, -- Mat.27.63
   ⟨"Command therefore the sepulchre to be guarded until the third day: lest perhaps his disciples come and steal him away, and say to the people: He is risen from the dead; and the last error shall be worse than the first.", [], []⟩, -- Mat.27.64
   ⟨"Pilate saith to them: You have a guard; go, guard it as you know.", [.«pilate»], []⟩, -- Mat.27.65
   ⟨"And they departing, made the sepulchre sure, sealing the stone, and setting guards.", [], []⟩ -- Mat.27.66

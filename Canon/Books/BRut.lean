@@ -21,10 +21,10 @@ def chapter1 : Chapter := #[
   ⟨"Return again, my daughters, and go your ways: for I am now spent with age, and not fit for wedlock. Although I might conceive this night, and bear children,", [], []⟩, -- Rut.1.12
   ⟨"If you would wait till they were grown up, and come to man’s estate, you would be old women before you marry. Do not so, my daughters, I beseech you: for I am grieved the more for your distress, and the hand of the Lord is gone out against me.", [.«lord», .«lord-douay»], []⟩, -- Rut.1.13
   ⟨"And they lifted up their voice, and began to weep again: Orpha kissed her mother in law and returned: Ruth stuck close to her mother in law.", [.«orpah», .«orpha», .«ruth»], []⟩, -- Rut.1.14
-  ⟨"And Noemi said to her: Behold thy kinswoman is returned to her people, and to her gods, go thou with her.", [.«noemi»], []⟩, -- Rut.1.15
+  ⟨"And Noemi said to her: Behold thy kinswoman is returned to her people, and to her gods, go thou with her.", [.«naomi», .«noemi»], []⟩, -- Rut.1.15
   ⟨"She answered: Be not against me, to desire that I should leave thee and depart: for whithersoever thou shalt go, I will go: and where thou shalt dwell, I also will dwell. Thy people shall be my people, and thy God my God.", [.«god», .«lord», .«ruth»], []⟩, -- Rut.1.16
   ⟨"The land that shall receive thee dying, in the same will I die: and there will I be buried. The Lord do so and so to me, and add more also, if aught but death part me and thee.", [.«lord», .«lord-douay»], []⟩, -- Rut.1.17
-  ⟨"Then Noemi, seeing that Ruth was steadfastly determined to go with her, would not be against it, nor persuade her any more to return to her friends:", [.«noemi»], []⟩, -- Rut.1.18
+  ⟨"Then Noemi, seeing that Ruth was steadfastly determined to go with her, would not be against it, nor persuade her any more to return to her friends:", [.«naomi», .«noemi»], []⟩, -- Rut.1.18
   ⟨"So they went together and came to Bethlehem. And when they were come into the city, the report was quickly spread among all: and the women said: This is that Noemi.", [.«bethlehem», .«naomi», .«noemi»], []⟩, -- Rut.1.19
   ⟨"But she said to them: Call me not Noemi, (that is, beautiful,) but call me Mara, (that is, bitter,) for the Almighty hath quite filled me with bitterness.", [.«almighty», .«lord», .«naomi», .«noemi»], []⟩, -- Rut.1.20
   ⟨"I went out full, and the Lord hath brought me back empty. Why then do you call me Noemi, whom the Lord hath humbled and the Almighty hath afflicted?", [.«almighty», .«lord», .«lord-douay», .«naomi», .«noemi»], []⟩, -- Rut.1.21
@@ -75,7 +75,7 @@ def chapter3 : Chapter := #[
   ⟨"And again he said: Spread thy mantle, wherewith thou art covered, and hold it with both hands. And when she spread it and held it, he measured six measures of barley, and laid it upon her. And she carried it and went into the city,", [], []⟩, -- Rut.3.15
   ⟨"And came to her mother in law; who said to her: What hast thou done, daughter? And she told her all that the man had done to her.", [], []⟩, -- Rut.3.16
   ⟨"And she said: Behold he hath given me six measures of barley: for he said: I will not have thee return empty to thy mother in law.", [], []⟩, -- Rut.3.17
-  ⟨"And Noemi said: Wait my daughter, till we see what end the thing will have. For the man will not rest until he have accomplished what he hath said.", [.«noemi»], []⟩ -- Rut.3.18
+  ⟨"And Noemi said: Wait my daughter, till we see what end the thing will have. For the man will not rest until he have accomplished what he hath said.", [.«naomi», .«noemi»], []⟩ -- Rut.3.18
 ]
 
 def chapter4 : Chapter := #[
@@ -85,7 +85,7 @@ def chapter4 : Chapter := #[
   ⟨"I would have thee to understand this, and would tell thee before all that sit here, and before the ancients of my people. If thou wilt take possession of it by the right of kindred: buy it and possess it: but if it please thee not, tell me so, that I may know what I have to do. For there is no near kinsman besides thee, who art first, and me, who am second. But he answered: I will buy the field.", [], []⟩, -- Rut.4.4
   ⟨"And Booz said to him: When thou shalt buy the field at the woman’s hand, thou must take also Ruth the Moabitess, who was the wife of the deceased: to raise up the name of thy kinsman in his inheritance.", [.«boaz», .«moab», .«moabitess», .«naomi», .«ruth»], []⟩, -- Rut.4.5
   ⟨"He answered: I yield up my right of next akin: for I must not cut off the posterity of my own family. Do thou make use of my privilege, which I profess I do willingly forego.", [], []⟩, -- Rut.4.6
-  ⟨"Now this in former times was the manner in Israel between kinsmen, that if at any time one yielded his right to another: that the grant might be sure, the man put off his shoe, and gave it to his neighhour; this was a testimony of cession of right in Israel.", [.«israel», .«israel-douay»], []⟩, -- Rut.4.7
+  ⟨"Now this in former times was the manner in Israel between kinsmen, that if at any time one yielded his right to another: that the grant might be sure, the man put off his shoe, and gave it to his neighbour; this was a testimony of cession of right in Israel.", [.«israel», .«israel-douay»], []⟩, -- Rut.4.7
   ⟨"So Booz said to his kinsman: Put off thy shoe. And immediately he took it off from his foot.", [.«boaz»], []⟩, -- Rut.4.8
   ⟨"And he said to the ancients and to all the people: You are witnesses this day, that I have bought all that was Elimelech’s, and Chelion’s, and Mahalon’s, of the hand of Noemi:", [.«boaz», .«chelion», .«chilion», .«elimelech», .«mahalon», .«mahlon», .«naomi», .«noemi»], []⟩, -- Rut.4.9
   ⟨"And have taken to wife Ruth the Moabitess, the wife of Mahalon, to raise up the name of the deceased in his inheritance lest his name be cut off, from among his family and his brethren and his people. You, I say, are witnesses of this thing.", [.«mahalon», .«mahlon», .«moab», .«moabitess», .«ruth»], []⟩, -- Rut.4.10

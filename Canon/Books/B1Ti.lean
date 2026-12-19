@@ -80,7 +80,7 @@ def chapter4 : Chapter := #[
   ⟨"These things command and teach.", [], []⟩, -- 1Ti.4.11
   ⟨"Let no man despise thy youth: but be thou an example of the faithful in word, in conversation, in charity, in faith, in chastity.", [], []⟩, -- 1Ti.4.12
   ⟨"Till I come, attend unto reading, to exhortation, and to doctrine.", [], []⟩, -- 1Ti.4.13
-  ⟨"Neglect not the grace that is in thee, which was given thee by prophesy, with imposition of the hands of the priesthood.", [], []⟩, -- 1Ti.4.14
+  ⟨"Neglect not the grace that is in thee, which was given thee by prophecy, with imposition of the hands of the priesthood.", [], []⟩, -- 1Ti.4.14
   ⟨"Meditate upon these things, be wholly in these things: that thy profiting may be manifest to all.", [], []⟩, -- 1Ti.4.15
   ⟨"Take heed to thyself and to doctrine: be earnest in them. For in doing this thou shalt both save thyself and them that hear thee.", [], []⟩ -- 1Ti.4.16
 ]

@@ -74,6 +74,7 @@ import Bible.MarkAgreements
 import Bible.MarkRoad
 import Bible.MatthewAgreements
 import Bible.MicahAgreements
+import Bible.NamesAtWater
 import Bible.NazariteAgreements
 import Bible.NeighbourAgreements
 import Bible.Nile
@@ -271,11 +272,11 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
-  ⟨reading% Bible.GenesisCreation.methuselahFlood, []⟩,
-  ⟨reading% Bible.GenesisCreation.methuselahFlood, []⟩,
-  ⟨reading% Bible.GenesisCreation.methuselahFlood, []⟩,
-  ⟨reading% Bible.GenesisCreation.methuselahFlood, []⟩,
-  ⟨reading% Bible.GenesisCreation.methuselahFlood, []⟩
+  ⟨reading% Bible.GenesisCreation.methuselahFlood, [reading% Bible.NamesAtWater.lastLines]⟩,
+  ⟨reading% Bible.GenesisCreation.methuselahFlood, [reading% Bible.NamesAtWater.lastLines]⟩,
+  ⟨reading% Bible.GenesisCreation.methuselahFlood, [reading% Bible.NamesAtWater.lastLines]⟩,
+  ⟨reading% Bible.GenesisCreation.methuselahFlood, [reading% Bible.NamesAtWater.lastLines]⟩,
+  ⟨reading% Bible.GenesisCreation.methuselahFlood, [reading% Bible.NamesAtWater.lastLines]⟩
 ]
 
 def chapter6 : Array Bundle := #[
@@ -1291,16 +1292,16 @@ def chapter36 : Array Bundle := #[
   ⟨reading% Bible.GenesisReturn.fourteenDukes, []⟩,
   ⟨reading% Bible.GenesisReturn.fourteenDukes, []⟩,
   ⟨reading% Bible.GenesisReturn.fourteenDukes, []⟩,
-  ⟨reading% Bible.PatriarchWaters.ana, []⟩,
+  ⟨reading% Bible.GenesisReturn.seirSeven, [reading% Bible.PatriarchWaters.ana]⟩,
   ⟨reading% Bible.GenesisReturn.seirSeven, []⟩,
   ⟨reading% Bible.VowAgreements.examples, []⟩,
   ⟨reading% Bible.GenesisReturn.seirSeven, []⟩,
+  ⟨reading% Bible.GenesisReturn.seirSeven, [reading% Bible.PatriarchWaters.ana]⟩,
   ⟨reading% Bible.PatriarchWaters.ana, []⟩,
-  ⟨reading% Bible.PatriarchWaters.ana, []⟩,
   ⟨reading% Bible.GenesisReturn.seirSeven, []⟩,
   ⟨reading% Bible.GenesisReturn.seirSeven, []⟩,
   ⟨reading% Bible.GenesisReturn.seirSeven, []⟩,
-  ⟨reading% Bible.VowAgreements.examples, []⟩,
+  ⟨reading% Bible.GenesisReturn.seirSeven, [reading% Bible.VowAgreements.examples]⟩,
   ⟨reading% Bible.GenesisReturn.seirSeven, []⟩,
   ⟨reading% Bible.GenesisReturn.eightKings, []⟩,
   ⟨reading% Bible.GenesisReturn.eightKings, []⟩,

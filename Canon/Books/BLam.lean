@@ -15,7 +15,7 @@ def chapter1 : Chapter := #[
   ⟨"Vau. And from the daughter of Sion all her beauty is departed: her princes are become like rams that find no pastures: and they are gone away without strength before the face of the pursuer.", [.«jerusalem», .«sion»], []⟩, -- Lam.1.6
   ⟨"Zain. Jerusalem hath remembered the days of her affliction, and prevarication of all her desirable things which she had from the days of old, when her people fell in the enemy’s hand, and there was no helper: the enemies have seen her, and have mocked at her sabbaths.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Lam.1.7
   ⟨"Heth. Jerusalem hath grievously sinned, therefore is she become unstable: all that honoured her have despised her, because they have seen her shame: but she sighed and turned backward.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Lam.1.8
-  ⟨"Teth. Her filthiness is on her feet, and she hath not remembered her end: she is wonderfully cast down, not having a comforter: behold, O Lord, my affliction, because the enemy is lifted up.", [.«lord», .«lord-douay», .«teth»], []⟩, -- Lam.1.9
+  ⟨"Teth. Her filthiness is on her feet, and she hath not remembered her end: she is wonderfully cast down, not having a comforter: behold, O Lord, my affliction, because the enemy is lifted up.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.9
   ⟨"Jod. The enemy hath put out his hand to all her desirable things: for she hath seen the Gentiles enter into her sanctuary, of whom thou gavest commandment that they should not enter into thy church.", [], []⟩, -- Lam.1.10
   ⟨"Caph. All her people sigh, they seek bread: they have given all their precious things for food to relieve the soul: see, O Lord, and consider, for I am become vile.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.11
   ⟨"Lamed. O all ye that pass by the way, attend, and see if there be any sorrow like to my sorrow: for he hath made a vintage of me, as the Lord spoke in the day of his fierce anger.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.12
@@ -24,7 +24,7 @@ def chapter1 : Chapter := #[
   ⟨"Samech. The Lord hath taken away all my mighty men out of the midst of me: he hath called against me the time, to destroy my chosen men: the Lord hath trodden the winepress for the virgin daughter of Juda.", [.«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Lam.1.15
   ⟨"Ain. Therefore do I weep, and my eyes run down with water: because the comforter, the relief of my soul, is far from me: my children are desolate because the enemy hath prevailed.", [], [.«Wells & water», .«Rivers of exile»]⟩, -- Lam.1.16
   ⟨"Phe. Sion hath spread forth her hands, there is none to comfort her: the Lord hath commanded against Jacob, his enemies are round about him: Jerusalem is as a menstruous woman among them.", [.«israel», .«jacob-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«sion»], []⟩, -- Lam.1.17
-  ⟨"Sade. The Lord is just, for I have provoked his mouth to wrath: hear, I pray you, all ye people, and see my sorrow: my virgins, and my young men are gone into captivity.", [.«lord», .«lord-douay», .«sade»], []⟩, -- Lam.1.18
+  ⟨"Sade. The Lord is just, for I have provoked his mouth to wrath: hear, I pray you, all ye people, and see my sorrow: my virgins, and my young men are gone into captivity.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.18
   ⟨"Coph. I called for my friends, but they deceived me: my priests and my ancients pined away in the city: while they sought their food, to relieve their souls.", [], []⟩, -- Lam.1.19
   ⟨"Res. Behold, O Lord, for I am in distress, my bowels are troubled: my heart is turned within me, for I am full of bitterness: abroad the sword destroyeth, and at home there is death alike.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.20
   ⟨"Sin. They have heard that I sigh, and there is none to comfort me: all my enemies have heard of my evil, they have rejoiced that thou hast done it: thou hast brought a day of consolation, and they shall be like unto me.", [], []⟩, -- Lam.1.21
@@ -40,7 +40,7 @@ def chapter2 : Chapter := #[
   ⟨"Vau. And he hath destroyed his tent as a garden, he hath thrown down his tabernacle: the Lord hath caused feasts and sabbaths to be forgotten in Sion: and hath delivered up king and priest to reproach, and to the indignation of his wrath.", [.«jerusalem», .«lord», .«lord-douay», .«sabbath», .«sion»], []⟩, -- Lam.2.6
   ⟨"Zain. The Lord hath cast off his altar, he hath cursed his sanctuary: he hath delivered the walls of the towers thereof into the hand of the enemy: they have made a noise in the house of the Lord, as in the day of a solemn feast.", [.«lord», .«lord-douay»], []⟩, -- Lam.2.7
   ⟨"Heth. The Lord hath purposed to destroy the wall of the daughter of Sion: he hath stretched out his line, and hath not withdrawn his hand from destroying: and the bulwark hath mourned, and the wall hath been destroyed together.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Lam.2.8
-  ⟨"Teth. Her gates are sunk into the ground: he hath destroyed, and broken her bars: her king and her princes are among the Gentiles: the law is no more, and her prophets have found no vision from the Lord.", [.«gentile», .«lord», .«lord-douay», .«teth»], []⟩, -- Lam.2.9
+  ⟨"Teth. Her gates are sunk into the ground: he hath destroyed, and broken her bars: her king and her princes are among the Gentiles: the law is no more, and her prophets have found no vision from the Lord.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Lam.2.9
   ⟨"Jod. The ancients of the daughter of Sion sit upon the ground, they have held their peace: they have sprinkled their heads with dust, they are girded with haircloth, the virgins of Jerusalem hang down their heads to the ground.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Lam.2.10
   ⟨"Caph. My eyes have failed with weeping, my bowels are troubled: my liver is poured out upon the earth, for the destruction of the daughter of my people, when the children, and the sucklings, fainted away in the streets of the city.", [], []⟩, -- Lam.2.11
   ⟨"Lamed. They said to their mothers: Where is corn and wine? when they fainted away as the wounded in the streets of the city: when they breathed out their souls in the bosoms of their mothers.", [], []⟩, -- Lam.2.12
@@ -49,7 +49,7 @@ def chapter2 : Chapter := #[
   ⟨"Samech. All they that passed by the way have clapped their hands at thee: they have hissed, and wagged their heads at the daughter of Jerusalem, saying: Is this the city of perfect beauty, the joy of all the earth?", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Lam.2.15
   ⟨"Phe. All thy enemies have opened their mouth against thee: they have hissed, and gnashed with the teeth, and have said: We will swallow her up: lo, this is the day which we looked for: we have found it, we have seen it.", [], []⟩, -- Lam.2.16
   ⟨"Ain. The Lord hath done that which he purposed, he hath fulfilled his word, which he commanded in the days of old: he hath destroyed, and hath not spared, and he hath caused the enemy to rejoice over thee, and hath set up the horn of thy adversaries.", [.«lord», .«lord-douay»], []⟩, -- Lam.2.17
-  ⟨"Sade. Their heart cried to the Lord upon the walls of the daughter of Sion: Let tears run down like a torrent day and night: give thyself no rest, and let not the apple of thy eye cease.", [.«jerusalem», .«lord», .«lord-douay», .«sade», .«sion»], [.«Rivers & crossings», .«Rivers of exile»]⟩, -- Lam.2.18
+  ⟨"Sade. Their heart cried to the Lord upon the walls of the daughter of Sion: Let tears run down like a torrent day and night: give thyself no rest, and let not the apple of thy eye cease.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], [.«Rivers & crossings», .«Rivers of exile»]⟩, -- Lam.2.18
   ⟨"Coph. Arise, give praise in the night, in the beginning of the watches: pour out thy heart like water before the face of the Lord: lift up thy hands to him for the life of thy little children, that have fainted for hunger at the top of all the streets.", [.«lord», .«lord-douay»], [.«Wells & water», .«Rivers of exile»]⟩, -- Lam.2.19
   ⟨"Res. Behold, O Lord, and consider whom thou hast thus dealt with: shall women then eat their own fruit, their children of a span long? shall the priest and the prophet be slain in the sanctuary of the Lord?", [.«lord», .«lord-douay»], []⟩, -- Lam.2.20
   ⟨"Sin. The child and the old man lie without on the ground: my virgins and my young men are fallen by the sword: thou hast slain them in the day of thy wrath: thou hast killed, and shewn them no pity.", [], []⟩, -- Lam.2.21
@@ -81,9 +81,9 @@ def chapter3 : Chapter := #[
   ⟨"Heth. The mercies of the Lord that we are not consumed: because his commiserations have not failed.", [.«lord», .«lord-douay»], []⟩, -- Lam.3.22
   ⟨"Heth. They are new every morning, great is thy faithfulness.", [], []⟩, -- Lam.3.23
   ⟨"Heth. The Lord is my portion, said my soul: therefore will I wait for him.", [.«lord», .«lord-douay»], []⟩, -- Lam.3.24
-  ⟨"Teth. The Lord is good to them that hope in him, to the soul that seeketh him.", [.«lord», .«lord-douay», .«teth»], []⟩, -- Lam.3.25
-  ⟨"Teth. It is good to wait with silence for the salvation of God.", [.«god», .«lord», .«teth»], []⟩, -- Lam.3.26
-  ⟨"Teth. It is good for a man, when he hath borne the yoke from his youth.", [.«teth»], []⟩, -- Lam.3.27
+  ⟨"Teth. The Lord is good to them that hope in him, to the soul that seeketh him.", [.«lord», .«lord-douay»], []⟩, -- Lam.3.25
+  ⟨"Teth. It is good to wait with silence for the salvation of God.", [.«god», .«lord»], []⟩, -- Lam.3.26
+  ⟨"Teth. It is good for a man, when he hath borne the yoke from his youth.", [], []⟩, -- Lam.3.27
   ⟨"Jod. He shall sit solitary, and hold his peace: because he hath taken it up upon himself.", [], []⟩, -- Lam.3.28
   ⟨"Jod. He shall put his mouth in the dust, if so be there may be hope.", [], []⟩, -- Lam.3.29
   ⟨"Jod. He shall give his cheek to him that striketh him, he shall be filled with reproaches.", [], []⟩, -- Lam.3.30
@@ -108,9 +108,9 @@ def chapter3 : Chapter := #[
   ⟨"Ain. My eye is afflicted, and hath not been quiet, because there was no rest:", [], [.«Rivers of exile»]⟩, -- Lam.3.49
   ⟨"Ain. Till the Lord regarded and looked down from the heavens.", [.«lord», .«lord-douay»], [.«Rivers of exile»]⟩, -- Lam.3.50
   ⟨"Ain. My eye hath wasted my soul because of all the daughters of my city.", [], []⟩, -- Lam.3.51
-  ⟨"Sade. My enemies have chased me and caught me like a bird, without cause.", [.«sade»], []⟩, -- Lam.3.52
-  ⟨"Sade. My life is fallen into the pit, and they have laid a stone over me.", [.«sade»], []⟩, -- Lam.3.53
-  ⟨"Sade. Waters have flowed over my head: I said: I am cut off.", [.«sade»], [.«Wells & water», .«Rivers of exile»]⟩, -- Lam.3.54
+  ⟨"Sade. My enemies have chased me and caught me like a bird, without cause.", [], []⟩, -- Lam.3.52
+  ⟨"Sade. My life is fallen into the pit, and they have laid a stone over me.", [], []⟩, -- Lam.3.53
+  ⟨"Sade. Waters have flowed over my head: I said: I am cut off.", [], [.«Wells & water», .«Rivers of exile»]⟩, -- Lam.3.54
   ⟨"Coph. I have called upon thy name, O Lord, from the lowest pit.", [.«lord», .«lord-douay»], [.«Rivers of exile»]⟩, -- Lam.3.55
   ⟨"Coph. Thou hast heard my voice: turn not away thy ear from my sighs, and cries.", [], [.«Rivers of exile»]⟩, -- Lam.3.56
   ⟨"Coph. Thou drewest near in the day, when I called upon thee, thou saidst: Fear not.", [], [.«Rivers of exile»]⟩, -- Lam.3.57
@@ -134,7 +134,7 @@ def chapter4 : Chapter := #[
   ⟨"Vau. And the iniquity of the daughter of my people is made greater than the sin of Sodom, which was overthrown in a moment, and hands took nothing in her.", [.«sodom»], []⟩, -- Lam.4.6
   ⟨"Zain. Her Nazarites were whiter than snow, purer than milk, more ruddy than the old ivory, fairer than the sapphire.", [.«nazarites», .«nazirites»], [.«Rivers of exile»]⟩, -- Lam.4.7
   ⟨"Heth. Their face is now made blacker than coals, and they are not known in the streets: their skin hath stuck to their bones, it is withered, and is become like wood.", [], []⟩, -- Lam.4.8
-  ⟨"Teth. It was better with them that were slain by the sword, than with them that died with hunger: for these pined away being consumed for want of the fruits of the earth.", [.«teth»], []⟩, -- Lam.4.9
+  ⟨"Teth. It was better with them that were slain by the sword, than with them that died with hunger: for these pined away being consumed for want of the fruits of the earth.", [], []⟩, -- Lam.4.9
   ⟨"Jod. The hands of the pitiful women have sodden their own children: they were their meat in the destruction of the daughter of my people.", [], []⟩, -- Lam.4.10
   ⟨"Caph. The Lord hath accomplished his wrath, he hath poured out his fierce anger: and he hath kindled a fire in Sion, and it hath devoured the foundations thereof.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Lam.4.11
   ⟨"Lamed. The kings of the earth, and all the inhabitants of the world would not have believed, that the adversary and the enemy should enter in by the gates of Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Lam.4.12
@@ -143,7 +143,7 @@ def chapter4 : Chapter := #[
   ⟨"Samech. Depart you that are defiled, they cried out to them: Depart, get ye hence, touch not: for they quarrelled, and being removed, they said among the Gentiles: He will no more dwell among them.", [], []⟩, -- Lam.4.15
   ⟨"Phe. The face of the Lord hath divided them, he will no more regard them: they respected not the persons of the priests, neither had they pity on the ancient.", [.«lord», .«lord-douay»], []⟩, -- Lam.4.16
   ⟨"Ain. While we were yet standing, our eyes failed, expecting help for us in vain, when we looked attentively towards a nation that was not able to save.", [], []⟩, -- Lam.4.17
-  ⟨"Sade. Our steps have slipped in the way of our streets, our end draweth near: our days are fulfilled, for our end is come.", [.«sade»], []⟩, -- Lam.4.18
+  ⟨"Sade. Our steps have slipped in the way of our streets, our end draweth near: our days are fulfilled, for our end is come.", [], []⟩, -- Lam.4.18
   ⟨"Coph. Our persecutors were swifter than the eagles of the air: they pursued us upon the mountains, they lay in wait for us in the wilderness.", [], []⟩, -- Lam.4.19
   ⟨"Res. The breath of our mouth, Christ the Lord, is taken in our sins: to whom we said: Under thy shadow we shall live among the Gentiles.", [.«lord», .«lord-douay»], []⟩, -- Lam.4.20
   ⟨"Sin. Rejoice, and be glad, O daughter of Edom, that dwellest in the land of Hus: to thee also shall the cup come, thou shalt be made drunk, and naked.", [.«edom», .«hus», .«uz»], []⟩, -- Lam.4.21

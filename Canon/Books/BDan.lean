@@ -92,7 +92,7 @@ def chapter3 : Chapter := #[
   ⟨"Upon this therefore, at the time when all the people heard the sound of the trumpet, the flute, and the harp, of the sackbut, and the psaltery, of the symphony, and of all kind of music: all the nations, tribes, and languages fell down and adored the golden statue which king Nabuchodonosor had set up.", [.«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Dan.3.7
   ⟨"And presently at that very time some Chaldeans came and accused the Jews,", [.«chaldea», .«chaldeans», .«jews», .«judah»], []⟩, -- Dan.3.8
   ⟨"And said to king Nabuchodonosor: O king, live for ever:", [.«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Dan.3.9
-  ⟨"Thou, O king, hast made a decree that every man that shall bear the sound of the trumpet, the flute, and the harp, of the sackbut, and the psaltery, of the symphony, and of all kind of music, shall prostrate himself, and adore the golden statue:", [], []⟩, -- Dan.3.10
+  ⟨"Thou, O king, hast made a decree that every man that shall hear the sound of the trumpet, the flute, and the harp, of the sackbut, and the psaltery, of the symphony, and of all kind of music, shall prostrate himself, and adore the golden statue:", [], []⟩, -- Dan.3.10
   ⟨"And that if any man shall not fall down and adore, he should be cast into a furnace of burning fire.", [], []⟩, -- Dan.3.11
   ⟨"Now there are certain Jews whom thou hast set over the works of the province of Babylon, Sidrach, Misach, and Abdenago: these men, O king, have slighted thy decree: they worship not thy gods, nor do they adore the golden statue which thou hast set up.", [.«abdenago», .«azariah», .«babylon», .«babylon-douay», .«hananiah», .«jews», .«judah», .«misach», .«mishael», .«sidrach»], []⟩, -- Dan.3.12
   ⟨"Then Nabuchodonosor in fury, and in wrath, commanded that Sidrach, Misach, and Abdenago should be brought: who immediately were brought before the king.", [.«abdenago», .«azariah», .«hananiah», .«misach», .«mishael», .«nabuchodonosor», .«nebuchadnezzar», .«sidrach»], []⟩, -- Dan.3.13
@@ -114,10 +114,10 @@ def chapter3 : Chapter := #[
   ⟨"For we have sinned, and committed iniquity, departing from thee: and we have trespassed in all things:", [], []⟩, -- Dan.3.29
   ⟨"And we have not hearkened to thy commandments, nor have we observed nor done as thou hadst commanded us, that it might go well with us.", [], []⟩, -- Dan.3.30
   ⟨"Wherefore all that thou hast brought upon us, and every thing that thou hast done to us, thou hast done in true judgment:", [], []⟩, -- Dan.3.31
-  ⟨"And thou hast delivered us into the hands of our enemies that are unjust, and most wicked, and prevaricators, and to a king unjust, and most wicked beyond all that axe upon the earth.", [], []⟩, -- Dan.3.32
+  ⟨"And thou hast delivered us into the hands of our enemies that are unjust, and most wicked, and prevaricators, and to a king unjust, and most wicked beyond all that are upon the earth.", [], []⟩, -- Dan.3.32
   ⟨"And now we cannot open our mouths: we are become a shame and reproach to thy servants, and to them that worship thee.", [], []⟩, -- Dan.3.33
   ⟨"Deliver us not up for ever, we beseech thee, for thy name’s sake, and abolish not thy covenant.", [], []⟩, -- Dan.3.34
-  ⟨"And take not away thy mercy from us for the sake of Abraham thy beloved, and Isaac thy servant, and Israel thy holy one:", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel-douay»], []⟩, -- Dan.3.35
+  ⟨"And take not away thy mercy from us for the sake of Abraham thy beloved, and Isaac thy servant, and Israel thy holy one:", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel», .«israel-douay»], []⟩, -- Dan.3.35
   ⟨"To whom thou hast spoken, promising that thou wouldst multiply their seed as the stars of heaven, and as the sand that is on the sea shore.", [], [.«Seas & shores»]⟩, -- Dan.3.36
   ⟨"For we, O Lord, are diminished more than any nation, and are brought low in all the earth this day for our sins.", [.«lord», .«lord-douay»], []⟩, -- Dan.3.37
   ⟨"Neither is there at this time prince, or leader, or prophet, or holocaust, or sacrifice, or oblation, or incense, or place of firstfruits before thee,", [], []⟩, -- Dan.3.38
@@ -165,7 +165,7 @@ def chapter3 : Chapter := #[
   ⟨"O all ye fowls of the air, bless the Lord: praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three», .«Story passages»]⟩, -- Dan.3.80
   ⟨"O all ye beasts and cattle, bless the Lord: praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.81
   ⟨"O ye sons of men, bless the Lord, praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.82
-  ⟨"O let Israel bless the Lord: let them praise and exalt him above all for ever.", [.«israel-douay», .«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.83
+  ⟨"O let Israel bless the Lord: let them praise and exalt him above all for ever.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.83
   ⟨"O ye priests of the Lord, bless the Lord: praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.84
   ⟨"O ye servants of the Lord, bless the Lord: praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.85
   ⟨"O ye spirits and souls of the just, bless the Lord: praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.86
@@ -182,7 +182,7 @@ def chapter3 : Chapter := #[
   ⟨"Then the king promoted Sidrach, Misach, and Abdenago, in the province of Babylon.", [.«abdenago», .«azariah», .«babylon», .«babylon-douay», .«hananiah», .«misach», .«mishael», .«sidrach»], []⟩, -- Dan.3.97
   ⟨"Nabuchodonosor the king, to all peoples, nations, and tongues, that dwell in all the earth, peace be multiplied unto you.", [.«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Dan.3.98
   ⟨"The most high God hath wrought signs and wonders toward me. It hath seemed good to me therefore to publish", [.«god», .«lord»], []⟩, -- Dan.3.99
-  ⟨"His signs, because they are great: and his wonders, because they are mighty: and his kingdom is an everlasting kingdom, I and his power to all generations.", [], []⟩ -- Dan.3.100
+  ⟨"His signs, because they are great: and his wonders, because they are mighty: and his kingdom is an everlasting kingdom, and his power to all generations.", [], []⟩ -- Dan.3.100
 ]
 
 def chapter4 : Chapter := #[
@@ -200,9 +200,9 @@ def chapter4 : Chapter := #[
   ⟨"Nevertheless leave the stump of its roots in the earth, and let it be tied with a band of iron, and of brass, among the grass, that is without, and let it be wet with the dew of heaven, and let its portion be with the wild beasts in the grass of the earth.", [], []⟩, -- Dan.4.12
   ⟨"Let his heart be changed from man’s, and let a beast’s heart be given him; and let seven times pass over him.", [], []⟩, -- Dan.4.13
   ⟨"This is the decree by the sentence of the watchers, and the word and demand of the holy ones; till the living know that the most High ruleth in the kingdom of men; and he will give it to whomsoever it shall please him, and he will appoint the basest man over it.", [.«lord»], []⟩, -- Dan.4.14
-  ⟨"I king Nabuchodonosor saw this dream: thou, therefore, O Baltassar, tell me quickly the interpretation: for all the wise men of my kingdom axe not able to declare the meaning of it to me: but thou art able, because the spirit of the holy gods is in thee.", [.«baltassar», .«daniel», .«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Dan.4.15
+  ⟨"I king Nabuchodonosor saw this dream: thou, therefore, O Baltassar, tell me quickly the interpretation: for all the wise men of my kingdom are not able to declare the meaning of it to me: but thou art able, because the spirit of the holy gods is in thee.", [.«baltassar», .«daniel», .«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Dan.4.15
   ⟨"Then Daniel, whose name was Baltassar, began silently to think within himself for about one hour: and his thoughts troubled him. But the king answering, said: Baltassar, let not the dream and the interpretation thereof trouble thee. Baltassar answered, and said: My lord, the dream be to them that hate thee, and the interpretation thereof to thy enemies.", [.«baltassar», .«daniel», .«daniel-douay»], []⟩, -- Dan.4.16
-  ⟨"The tree which thou sawest which was high and strong, whose height reached to the skies, and the sight thereof into all tire earth:", [], []⟩, -- Dan.4.17
+  ⟨"The tree which thou sawest which was high and strong, whose height reached to the skies, and the sight thereof into all the earth:", [], []⟩, -- Dan.4.17
   ⟨"And the branches thereof were most beautiful, and its fruit exceeding much, and in it was food for all, under which the beasts of the field dwelt, and the birds of the air had their abode in its branches.", [], []⟩, -- Dan.4.18
   ⟨"It is thou, O king, who art grown great and become mighty: for thy greatness hath grown, and hath reached to heaven, and thy power unto the ends of the earth.", [], []⟩, -- Dan.4.19
   ⟨"And whereas the king saw a watcher, and a holy one come down from heaven, and say: Cut down the tree and destroy it, but leave the stump of the roots thereof in the earth, and let it be bound with iron and brass among the grass without, and let it be sprinkled with the dew of heaven, and let his feeding be with the wild beasts, till seven times pass over him.", [], []⟩, -- Dan.4.20
@@ -217,7 +217,7 @@ def chapter4 : Chapter := #[
   ⟨"And they shall cast thee out from among men, and thy dwelling shall be with cattle and wild beasts: thou shalt eat grass like an ox, and seven times shall pass over thee, till thou know that the most High ruleth in the kingdom of men, and giveth it to whomsoever he will.", [.«lord»], []⟩, -- Dan.4.29
   ⟨"The same hour the word was fulfilled upon Nabuchodonosor, and he was driven away from among men, and did eat grass like an ox, and his body was wet with the dew of heaven: till his hairs grew like the feathers of eagles, and his nails like birds’ claws.", [.«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Dan.4.30
   ⟨"Now at the end of the days, I Nabuchodonosor lifted up my eyes to heaven, and my sense was restored to me: and I blessed the most High, and I praised and glorified him that liveth for ever: for his power is an everlasting power, and his kingdom is to all generations.", [.«lord», .«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Dan.4.31
-  ⟨"And all the inhabitants of the earth are reputed as nothing before him: for he doth according to his will, I as well with the powers of heaven, as among the inhabitants of the earth: and there is none that can resist his hand, and say to him: Why hast thou done it?", [], []⟩, -- Dan.4.32
+  ⟨"And all the inhabitants of the earth are reputed as nothing before him: for he doth according to his will, as well with the powers of heaven, as among the inhabitants of the earth: and there is none that can resist his hand, and say to him: Why hast thou done it?", [], []⟩, -- Dan.4.32
   ⟨"At the same time my sense returned to me, and I came to the honour and glory of my kingdom: and my shape returned to me: and my nobles, and my magistrates sought for me, and I was restored to my kingdom: and greater majesty was added to me.", [], []⟩, -- Dan.4.33
   ⟨"Therefore I Nabuchodonosor do now praise, and magnify, and glorify the King of heaven: because all his works are true, and his ways judgments, and them that walk in pride he is able to abase.", [.«nabuchodonosor», .«nebuchadnezzar»], []⟩ -- Dan.4.34
 ]
@@ -280,7 +280,7 @@ def chapter6 : Chapter := #[
   ⟨"And Daniel answering the king, said: O king, live for ever:", [.«daniel», .«daniel-douay»], []⟩, -- Dan.6.21
   ⟨"My God hath sent his angel, and hath shut up the mouths of the lions, and they have not hurt me: forasmuch as before him justice hath been found in me: yea and before thee, O king, I have done no offence.", [.«god», .«lord»], []⟩, -- Dan.6.22
   ⟨"Then was the king exceeding glad for him, and he commanded that Daniel should be taken out of the den: and Daniel was taken out of the den, and no hurt was found in him, because he believed in his God.", [.«daniel», .«daniel-douay», .«god», .«lord»], []⟩, -- Dan.6.23
-  ⟨"And by the king’s commandment, those men were brought that bad accused Daniel: and they were cast into the lions’ den, they and their children, and their wives: and they did not reach the bottom of the den, before the lions caught them, and broke all their bones in pieces.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.6.24
+  ⟨"And by the king’s commandment, those men were brought that had accused Daniel: and they were cast into the lions’ den, they and their children, and their wives: and they did not reach the bottom of the den, before the lions caught them, and broke all their bones in pieces.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.6.24
   ⟨"Then king Darius wrote to all people, tribes, and languages, dwelling in the whole earth: PEACE be multiplied unto you.", [.«darius-douay», .«darius-h1867i»], []⟩, -- Dan.6.25
   ⟨"It is decreed by me, that in all my empire and my kingdom all men dread and fear the God of Daniel. For he is the living and eternal God for ever: and his kingdom shall not be destroyed, and his power shall be for ever.", [.«daniel», .«daniel-douay», .«god», .«lord»], []⟩, -- Dan.6.26
   ⟨"He is the deliverer, and saviour, doing signs and wonders in heaven, and in earth: who hath delivered Daniel out of the lions’ den.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.6.27
@@ -375,7 +375,7 @@ def chapter9 : Chapter := #[
   ⟨"Seventy weeks are shortened upon thy people, and upon thy holy city, that transgression may be finished, and sin may have an end, and iniquity may be abolished; and everlasting justice may be brought; and vision and prophecy may be fulfilled; and the saint of saints may be anointed.", [], []⟩, -- Dan.9.24
   ⟨"Know thou therefore, and take notice: that from the going forth of the word, to build up Jerusalem again, unto Christ the prince, there shall be seven weeks, and sixty-two weeks: and the street shall be built again, and the walls in straitness of times.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Dan.9.25
   ⟨"And after sixty-two weeks Christ shall be slain: and the people that shall deny him shall not be his. And a people with their leader that shall come, shall destroy the city and the sanctuary: and the end thereof shall be waste, and after the end of the war the appointed desolation.", [], []⟩, -- Dan.9.26
-  ⟨"And he shall confirm the covenant with many, in one week: and in the half of the week the victim and the sacrifice shall fall: and there shall be in the temple the abomination of desolation: and the desolation shall continue even to the consummation, and to the end.", [], []⟩ -- Dan.9.27
+  ⟨"And he shall confirm the covenant with many, in one week: and in the half of the week the victim and the sacrifice shall fail: and there shall be in the temple the abomination of desolation: and the desolation shall continue even to the consummation, and to the end.", [], []⟩ -- Dan.9.27
 ]
 
 def chapter10 : Chapter := #[
@@ -415,7 +415,7 @@ def chapter11 : Chapter := #[
   ⟨"And his sons shall be provoked, and they shall assemble a multitude of great forces: and he shall come with haste like a flood: and he shall return and be stirred up, and he shall join battle with his forces.", [], [.«Floods & storms»]⟩, -- Dan.11.10
   ⟨"And the king of the south being provoked shall go forth, and shall fight against the king of the north, and shall prepare an exceeding great multitude, and a multitude shall be given into his hand.", [], []⟩, -- Dan.11.11
   ⟨"And he shall take a multitude, and his heart shall be lifted up, and he shall cast down many thousands: but he shall not prevail.", [], []⟩, -- Dan.11.12
-  ⟨"For the king of the north shall return and shall prepare a multitude much greater than before: and in the end of times and years, be shall come in haste with a great army, and much riches.", [], []⟩, -- Dan.11.13
+  ⟨"For the king of the north shall return and shall prepare a multitude much greater than before: and in the end of times and years, he shall come in haste with a great army, and much riches.", [], []⟩, -- Dan.11.13
   ⟨"And in those times many shall rise up against the king of the south, and the children of prevaricators of thy people shall lift up themselves to fulfill the vision, and they shall fall.", [], []⟩, -- Dan.11.14
   ⟨"And the king of the north shall come, and shall cast up a mount, and shall take the best fenced cities: and the arms of the south shall not withstand, and his chosen ones shall rise up to resist, and they shall not have strength.", [], []⟩, -- Dan.11.15
   ⟨"And he shall come upon him and do according to his pleasure, and there shall be none to stand against his face: and he shall stand in the glorious land, and it shall be consumed by his hand.", [], []⟩, -- Dan.11.16
@@ -470,7 +470,7 @@ def chapter13 : Chapter := #[
   ⟨"Now there was a man that dwelt in Babylon, and his name was Joakim:", [.«babylon», .«babylon-douay», .«joakim», .«joakim-babylon»], []⟩, -- Dan.13.1
   ⟨"And he took a wife whose name was Susanna, the daughter of Helcias, a very beautiful woman, and one that feared God.", [.«god», .«helcias», .«helcias-babylon», .«lord», .«susanna-babylon»], []⟩, -- Dan.13.2
   ⟨"For her parents being just, had instructed their daughter according to the law of Moses.", [.«moses», .«moses-douay»], []⟩, -- Dan.13.3
-  ⟨"Now Joakim was very rich, and had an orchard near his house: and the Jews resorted to him, because he was the most honourable of them all.", [.«jews», .«joakim», .«joakim-babylon»], []⟩, -- Dan.13.4
+  ⟨"Now Joakim was very rich, and had an orchard near his house: and the Jews resorted to him, because he was the most honourable of them all.", [.«jews», .«joakim», .«joakim-babylon», .«judah»], []⟩, -- Dan.13.4
   ⟨"And there were two of the ancients of the people appointed judges that year, of whom the Lord said: Iniquity came out from Babylon from the ancient judges, that seemed to govern the people.", [.«babylon», .«babylon-douay», .«lord», .«lord-douay»], []⟩, -- Dan.13.5
   ⟨"These men frequented the house of Joakim, and all that had any matters of judgment came to them.", [.«joakim», .«joakim-babylon»], []⟩, -- Dan.13.6
   ⟨"And when the people departed away at noon, Susanna went in, and walked in her husband’s orchard.", [.«susanna-babylon»], []⟩, -- Dan.13.7
@@ -505,7 +505,7 @@ def chapter13 : Chapter := #[
   ⟨"And the elders said: As we walked in the orchard alone, this woman came in with two maids, and shut the doors of the orchard, and sent away the maids from her.", [], []⟩, -- Dan.13.36
   ⟨"Then a young man that was there hid came to her, and lay with her.", [], []⟩, -- Dan.13.37
   ⟨"But we that were in a corner of the orchard, seeing this wickedness, ran up to them, and we saw them lie together.", [], []⟩, -- Dan.13.38
-  ⟨"And him indeed we could not take, because he was stronger than us, and opening the doors be leaped out:", [], []⟩, -- Dan.13.39
+  ⟨"And him indeed we could not take, because he was stronger than us, and opening the doors he leaped out:", [], []⟩, -- Dan.13.39
   ⟨"But having taken this woman, we asked who the young man was, but she would not tell us: of this thing we are witnesses.", [], []⟩, -- Dan.13.40
   ⟨"The multitude believed them as being the elders and the judges of the people, and they condemned her to death.", [], []⟩, -- Dan.13.41
   ⟨"Then Susanna cried out with a loud voice, and said: O eternal God, who knowest hidden things, who knowest all things before they come to pass,", [.«god», .«lord», .«susanna-babylon»], []⟩, -- Dan.13.42
@@ -514,16 +514,16 @@ def chapter13 : Chapter := #[
   ⟨"And when she was led to be put to death, the Lord raised up the holy spirit of a young boy, whose name was Daniel.", [.«daniel», .«daniel-douay», .«lord», .«lord-douay»], []⟩, -- Dan.13.45
   ⟨"And he cried out with a loud voice I am clear from the blood of this woman.", [], []⟩, -- Dan.13.46
   ⟨"Then all the people turning themselves towards him, said: What meaneth this word that thou hast spoken?", [], []⟩, -- Dan.13.47
-  ⟨"But he standing in the midst of them, said: Are ye so foolish, ye children of Israel, that without examination or knowledge of the truth, you have condemned a daughter of Israel?", [.«israel-douay»], []⟩, -- Dan.13.48
+  ⟨"But he standing in the midst of them, said: Are ye so foolish, ye children of Israel, that without examination or knowledge of the truth, you have condemned a daughter of Israel?", [.«israel», .«israel-douay»], []⟩, -- Dan.13.48
   ⟨"Return to judgment, for they have borne false witness against her.", [], []⟩, -- Dan.13.49
   ⟨"So all the people turned again in haste, and the old men said to him: Come, and sit thou down among us, and shew it us: seeing God hath given thee the honour of old age.", [.«god», .«lord»], []⟩, -- Dan.13.50
   ⟨"And Daniel said to the people: Separate these two far from one another, and I will examine them.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.13.51
   ⟨"So when they were put asunder one from the other, he called one of them, and said to him: O thou that art grown old in evil days, now are thy sins come out, which thou hast committed before:", [], []⟩, -- Dan.13.52
-  ⟨"In judging unjust judgments, oppressing the innocent, and letting the guilty to go free, whereas the Lord saith: I The innocent and the just thou shalt not kill.", [.«lord», .«lord-douay»], []⟩, -- Dan.13.53
+  ⟨"In judging unjust judgments, oppressing the innocent, and letting the guilty to go free, whereas the Lord saith: The innocent and the just thou shalt not kill.", [.«lord», .«lord-douay»], []⟩, -- Dan.13.53
   ⟨"Now then, if thou sawest her, tell me under what tree thou sawest them conversing together. He said: Under a mastic tree.", [], []⟩, -- Dan.13.54
   ⟨"And Daniel said: Well hast thou lied against thy own head: for behold the angel of God having received the sentence of him, shall cut thee in two.", [.«daniel», .«daniel-douay», .«god», .«lord»], []⟩, -- Dan.13.55
   ⟨"And having put him aside, he commanded that the other should come, and he said to him: O thou seed of Chanaan, and not of Juda, beauty hath deceived thee, and lust hath perverted thy heart:", [.«chanaan», .«juda»], []⟩, -- Dan.13.56
-  ⟨"Thus did you do to the daughters of Israel, and they for fear conversed with you: but a daughter of Juda would not abide your wickedness.", [.«israel-douay», .«juda»], []⟩, -- Dan.13.57
+  ⟨"Thus did you do to the daughters of Israel, and they for fear conversed with you: but a daughter of Juda would not abide your wickedness.", [.«israel», .«israel-douay», .«juda»], []⟩, -- Dan.13.57
   ⟨"Now therefore tell me, under what tree didst thou take them conversing together. And he answered: Under a holm tree.", [], []⟩, -- Dan.13.58
   ⟨"And Daniel said to him: Well hast thou also lied against thy own head: for the angel of the Lord waiteth with a sword to cut thee in two, and to destroy you.", [.«daniel», .«daniel-douay», .«lord», .«lord-douay»], []⟩, -- Dan.13.59
   ⟨"With that all the assembly cried out with a loud voice, and they blessed God, who saveth them that trust in him.", [.«god», .«lord»], []⟩, -- Dan.13.60

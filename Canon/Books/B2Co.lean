@@ -209,7 +209,7 @@ def chapter10 : Chapter := #[
   ⟨"But I beseech you, that I may not be bold when I am present, with that confidence wherewith I am thought to be bold, against some, who reckon us as if we walked according to the flesh.", [], []⟩, -- 2Co.10.2
   ⟨"For though we walk in the flesh, we do not war according to the flesh.", [], []⟩, -- 2Co.10.3
   ⟨"For the weapons of our warfare are not carnal, but mighty to God unto the pulling down of fortifications, destroying counsels,", [.«god», .«lord»], []⟩, -- 2Co.10.4
-  ⟨"And every height that exhalteth itself against the knowledge of God, and bringing into captivity every understanding unto the obedience of Christ;", [.«god», .«jesus», .«lord»], []⟩, -- 2Co.10.5
+  ⟨"And every height that exalteth itself against the knowledge of God, and bringing into captivity every understanding unto the obedience of Christ;", [.«god», .«jesus», .«lord»], []⟩, -- 2Co.10.5
   ⟨"And having in readiness to revenge all disobedience, when your obedience shall be fulfilled.", [], []⟩, -- 2Co.10.6
   ⟨"See the things that are according to outward appearance. If any man trust to himself, that he is Christ’s, let him think this again with himself, that as he is Christ’s, so are we also.", [.«jesus»], []⟩, -- 2Co.10.7
   ⟨"For if also I should boast somewhat more of our power, which the Lord hath given us unto edification, and not for your destruction, I should not be ashamed.", [.«lord», .«lord-douay»], []⟩, -- 2Co.10.8

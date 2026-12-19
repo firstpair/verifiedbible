@@ -16,6 +16,7 @@ import Bible.JordanHistory
 import Bible.KingsWaters
 import Bible.LakeNames
 import Bible.LawAndHistory
+import Bible.NamesAtWater
 import Bible.Nile
 import Bible.OneChroniclesArk
 import Bible.OneChroniclesCourses
@@ -23,6 +24,7 @@ import Bible.OneChroniclesHouse
 import Bible.OneChroniclesNations
 import Bible.OneChroniclesReturn
 import Bible.OneChroniclesTribes
+import Bible.PatriarchWaters
 import Bible.Readings
 import Bible.RoyalAgreements
 import Bible.SamuelWaters
@@ -72,9 +74,9 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesNations.esau, []⟩,
   ⟨reading% Bible.OneChroniclesNations.esau, []⟩,
   ⟨reading% Bible.OneChroniclesNations.esau, []⟩,
+  ⟨reading% Bible.OneChroniclesNations.seir, [reading% Bible.PatriarchWaters.ana]⟩,
   ⟨reading% Bible.OneChroniclesNations.seir, []⟩,
-  ⟨reading% Bible.OneChroniclesNations.seir, []⟩,
-  ⟨reading% Bible.OneChroniclesNations.seir, []⟩,
+  ⟨reading% Bible.OneChroniclesNations.seir, [reading% Bible.PatriarchWaters.ana]⟩,
   ⟨reading% Bible.OneChroniclesNations.seir, []⟩,
   ⟨reading% Bible.OneChroniclesNations.seir, []⟩,
   ⟨reading% Bible.OneChroniclesNations.eightKings, []⟩,
@@ -102,8 +104,8 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesNations.achar, []⟩,
   ⟨reading% Bible.OneChroniclesNations.toIsai, []⟩,
   ⟨reading% Bible.OneChroniclesNations.toIsai, []⟩,
-  ⟨reading% Bible.OneChroniclesNations.toIsai, []⟩,
-  ⟨reading% Bible.OneChroniclesNations.toIsai, []⟩,
+  ⟨reading% Bible.NamesAtWater.twoUses, [reading% Bible.OneChroniclesNations.toIsai]⟩,
+  ⟨reading% Bible.NamesAtWater.twoUses, [reading% Bible.OneChroniclesNations.toIsai]⟩,
   ⟨reading% Bible.OneChroniclesNations.davidSeventh, []⟩,
   ⟨reading% Bible.OneChroniclesNations.davidSeventh, []⟩,
   ⟨reading% Bible.OneChroniclesNations.davidSeventh, []⟩,
@@ -517,7 +519,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesArk.roll, []⟩,
   ⟨reading% Bible.OneChroniclesArk.roll, []⟩,
   ⟨reading% Bible.OneChroniclesArk.roll, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.roll, [reading% Bible.SamuelWaters.torrent]⟩,
+  ⟨reading% Bible.NamesAtWater.torrent, [reading% Bible.OneChroniclesArk.roll, reading% Bible.SamuelWaters.torrent]⟩,
   ⟨reading% Bible.OneChroniclesArk.roll, []⟩,
   ⟨reading% Bible.OneChroniclesArk.roll, []⟩,
   ⟨reading% Bible.OneChroniclesArk.roll, []⟩,
@@ -548,8 +550,8 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesArk.eleven, []⟩,
   ⟨reading% Bible.OneChroniclesArk.eleven, []⟩,
   ⟨reading% Bible.OneChroniclesArk.eleven, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.eleven, []⟩,
-  ⟨reading% Bible.JordanHistory.season, [reading% Bible.OneChroniclesArk.eleven]⟩,
+  ⟨reading% Bible.NamesAtWater.atFlood, [reading% Bible.OneChroniclesArk.eleven]⟩,
+  ⟨reading% Bible.JordanHistory.season, [reading% Bible.NamesAtWater.atFlood, reading% Bible.OneChroniclesArk.eleven]⟩,
   ⟨reading% Bible.OneChroniclesArk.peace, []⟩,
   ⟨reading% Bible.OneChroniclesArk.peace, []⟩,
   ⟨reading% Bible.ChroniclesAgreements.greetings, [reading% Bible.ChroniclesAgreements.clothing, reading% Bible.ChroniclesAgreements.royalty, reading% Bible.OneChroniclesArk.peace]⟩,

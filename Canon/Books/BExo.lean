@@ -53,7 +53,7 @@ def chapter2 : Chapter := #[
   ⟨"They answered: A man of Egypt delivered us from the hands of the shepherds: and he drew water also with us, and gave the sheep to drink.", [.«egypt», .«egypt-douay»], [.«Wells & water»]⟩, -- Exo.2.19
   ⟨"But he said: Where is he? why have you let the man go? call him that he may eat bread.", [], [.«Wells & water»]⟩, -- Exo.2.20
   ⟨"And Moses swore that he would dwell with him. And he took Sephora his daughter to wife:", [.«moses», .«moses-douay», .«sephora», .«zipporah»], []⟩, -- Exo.2.21
-  ⟨"And she bore him a son, whom he called Gersam, saying: I have been a stranger in a foreign country. And she bore another, whom he called Eliezer, saying: For the God of my father, my helper hath delivered me out of the hand of Pharao.", [.«gersam», .«gershom», .«god», .«lord», .«pharao»], []⟩, -- Exo.2.22
+  ⟨"And she bore him a son, whom he called Gersam, saying: I have been a stranger in a foreign country. And she bore another, whom he called Eliezer, saying: For the God of my father, my helper hath delivered me out of the hand of Pharao.", [.«gersam», .«gershom», .«god», .«lord», .«pharao», .«pharaoh-h6547i»], []⟩, -- Exo.2.22
   ⟨"Now after a long time the king of Egypt died: and the children of Israel groaning, cried out because of the works: and their cry went up unto God from the works.", [.«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Exo.2.23
   ⟨"And he heard their groaning, and remembered the covenant which he made with Abraham, Isaac, and Jacob.", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel», .«jacob-douay»], []⟩, -- Exo.2.24
   ⟨"And the Lord looked upon the children of Israel, and he knew them.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩ -- Exo.2.25
@@ -156,9 +156,9 @@ def chapter6 : Chapter := #[
   ⟨"And Moses told all this to the children of Israel: but they did not hearken to him, for anguish of spirit, and most painful work.", [.«israel», .«israel-douay», .«moses», .«moses-douay»], []⟩, -- Exo.6.9
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.6.10
   ⟨"Go in, and speak to Pharao king of Egypt, that he let the children of Israel go out of his land.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.6.11
-  ⟨"Moses answered before the Lord Behold the children of Israel do no hearken to me; and how will Pharao hear me, especially as I am of uncircumcised lips?", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.6.12
+  ⟨"Moses answered before the Lord: Behold the children of Israel do not hearken to me; and how will Pharao hear me, especially as I am of uncircumcised lips?", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.6.12
   ⟨"And the Lord spoke to Moses and Aaron, and he gave them a charge unto the children of Israel, and unto Pharao the king of Egypt, that they should bring forth the children of Israel out of the land of Egypt.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.6.13
-  ⟨"These are the heads of their house by their families. The sons of Rubel the firstborn of Israel: Henoch and Phallu, Hesron and Charmi.", [.«carmi», .«charmi», .«hanoch», .«henoch», .«hesron», .«hezron-h2696g», .«israel», .«israel-douay», .«pallu», .«reuben», .«rubel»], []⟩, -- Exo.6.14
+  ⟨"These are the heads of their house by their families. The sons of Ruben the firstborn of Israel: Henoch and Phallu, Hesron and Charmi.", [.«carmi», .«charmi», .«hanoch», .«henoch», .«hesron», .«hezron-h2696g», .«israel», .«israel-douay», .«pallu», .«reuben», .«ruben»], []⟩, -- Exo.6.14
   ⟨"These are the kindreds of Ruben. The sons of Simeon: Jamuel, and Jamin and Ahod, and Jachin, and Soar, and Saul the son of a Chanaanitess: these are the families of Simeon.", [.«ahod», .«canaanite-woman», .«chanaanitess», .«jachin», .«jamin», .«jamuel», .«jemuel», .«ohad», .«ruben», .«saul-douay», .«shaul-h7586h», .«simeon», .«simeon-douay», .«soar», .«zerah-h2226l»], []⟩, -- Exo.6.15
   ⟨"And these are the names of the sons of Levi by their kindreds: Gerson, and Caath, and Merari. And the years of the life of Levi were a hundred and thirty seven.", [.«caath», .«gershon», .«gerson», .«kohath», .«levi», .«levi-douay», .«merari», .«merari-douay»], []⟩, -- Exo.6.16
   ⟨"The sons of Gerson: Lobni and Semei, by their kindreds.", [.«gershon», .«gerson», .«libni», .«lobni», .«shimei-h8096g»], []⟩, -- Exo.6.17
@@ -194,7 +194,7 @@ def chapter7 : Chapter := #[
   ⟨"And the Lord said to Moses: Pharao’s heart is hardened, he will not let the people go.", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.7.14
   ⟨"Go to him in the morning, behold he will go out to the waters: and thou shalt stand to meet him on the bank of the river: and thou shalt take in thy hand the rod that was turned into a serpent.", [.«nile», .«pharaoh»], [.«Rivers & crossings», .«Wells & water», .«Nile»]⟩, -- Exo.7.15
   ⟨"And thou shalt say to him: The Lord God of the Hebrews sent me to thee saying: Let my people go to sacrifice to me in the desert: and hitherto thou wouldst not hear.", [.«god», .«hebrews», .«hebrews-douay», .«lord», .«lord-douay»], [.«Rivers & crossings»]⟩, -- Exo.7.16
-  ⟨"Thus therefore saith the Lord: In this thou shalt know that I am the Lord: behold I will strike with the rods that is in my hand, the water of the river, and it shall be turned into blood.", [.«lord», .«lord-douay», .«nile»], [.«Rivers & crossings», .«Wells & water», .«Nile»]⟩, -- Exo.7.17
+  ⟨"Thus therefore saith the Lord: In this thou shalt know that I am the Lord: behold I will strike with the rod that is in my hand, the water of the river, and it shall be turned into blood.", [.«lord», .«lord-douay», .«nile»], [.«Rivers & crossings», .«Wells & water», .«Nile»]⟩, -- Exo.7.17
   ⟨"And the fishes that are in the river shall die, and the waters shall be corrupted, and the Egyptians shall be afflicted when they drink the water of the river.", [.«egypt», .«egyptians», .«nile»], [.«Rivers & crossings», .«Fish & fishing», .«Wells & water», .«Nile»]⟩, -- Exo.7.18
   ⟨"The Lord also said to Moses: Say to Aaron, Take thy rod, and stretch forth thy hand upon the waters of Egypt, and upon their rivers, and streams and pools, and all the ponds of waters, that they may be turned into blood: and let blood be in all the land of Egypt, both in vessels of wood and of stone.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«nile»], [.«Rivers & crossings», .«Wells & water», .«Nile», .«Story passages»]⟩, -- Exo.7.19
   ⟨"And Moses and Aaron did as the Lord had commanded: and lifting up the rod he struck the water of the river before Pharao and his servants: and it was turned into blood.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«nile», .«pharao», .«pharaoh»], [.«Rivers & crossings», .«Wells & water», .«Nile», .«Story passages»]⟩, -- Exo.7.20
@@ -212,7 +212,7 @@ def chapter8 : Chapter := #[
   ⟨"And the frogs shall come in to thee and to thy people, and to all thy servants.", [], []⟩, -- Exo.8.4
   ⟨"And the Lord said to Moses: Say to Aaron, Stretch forth thy hand upon the streams and upon the rivers and the pools, and bring forth frogs upon the land of Egypt.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«nile»], [.«Rivers & crossings», .«Wells & water», .«Nile»]⟩, -- Exo.8.5
   ⟨"And Aaron stretched forth his hand upon the waters of Egypt, and the frogs came up, and covered the land of Egypt.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay»], [.«Wells & water»]⟩, -- Exo.8.6
-  ⟨"And the magicians also by their enchantments did in like manner, and the brought forth frogs upon all the land of Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Exo.8.7
+  ⟨"And the magicians also by their enchantments did in like manner, and they brought forth frogs upon all the land of Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Exo.8.7
   ⟨"But Pharao called Moses and Aaron and said to them: Pray ye to the Lord to take away the frogs from me and from my people; and I will let the people go to sacrifice to the Lord.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.8.8
   ⟨"And Moses said to Pharao: Set me a time when I shall pray for thee, and for thy servants, and for thy people, that the frogs may be driven away from thee and from thy house, and from thy servants, and from thy people: and may remain only in the river.", [.«moses», .«moses-douay», .«nile», .«pharao», .«pharaoh»], [.«Rivers & crossings», .«Nile»]⟩, -- Exo.8.9
   ⟨"And he answered: Tomorrow. But he said: I will do according to thy word; that thou mayst know that there is none like to the Lord our God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.8.10
@@ -224,12 +224,12 @@ def chapter8 : Chapter := #[
   ⟨"And the Lord said to Moses: Say to Aaron, Stretch forth thy rod, and strike the dust of the earth: and may there be sciniphs in all the land of Egypt.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.8.16
   ⟨"And they did so. And Aaron stretched forth his hand, holding the rod: and he struck the dust of the earth, and there came sciniphs on men and on beasts: all the dust of the earth was turned into sciniphs through all the land of Egypt.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay»], []⟩, -- Exo.8.17
   ⟨"And the magicians with their enchantments practiced in like manner, to bring forth sciniphs, and they could not and there were sciniphs as well on men as on beasts.", [], []⟩, -- Exo.8.18
-  ⟨"And the magicians said to Pharao This is the finger of God. And Pharao heart was hardened, and he hearkened not unto them, as the Lord had commanded.", [.«god», .«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.8.19
+  ⟨"And the magicians said to Pharao: This is the finger of God. And Pharao’s heart was hardened, and he hearkened not unto them, as the Lord had commanded.", [.«god», .«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.8.19
   ⟨"The Lord also said to Moses: Arise early, and stand before Pharao: for he will go forth to the waters: and thou shalt say to him: Thus saith the Lord: Let my people go to sacrifice to me.", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], [.«Wells & water»]⟩, -- Exo.8.20
   ⟨"But if thou wilt not let them go, behold I will send in upon thee, and upon thy servants, and upon thy houses all kind of flies: and the houses of the Egyptians shall be filled with flies of divers kinds, and the whole land wherein they shall be.", [.«egypt», .«egyptians»], []⟩, -- Exo.8.21
-  ⟨"And I will make the land of Gessen wherein my people is, wonderful in that lay, so that flies shall not be there: and thou shalt know that I am the Lord in the midst of the earth.", [.«gessen», .«goshen», .«lord», .«lord-douay»], []⟩, -- Exo.8.22
+  ⟨"And I will make the land of Gessen wherein my people is, wonderful in that day, so that flies shall not be there: and thou shalt know that I am the Lord in the midst of the earth.", [.«gessen», .«goshen», .«lord», .«lord-douay»], []⟩, -- Exo.8.22
   ⟨"And I will put a division between my people and thy people: tomorrow shall this sign be.", [], []⟩, -- Exo.8.23
-  ⟨"And the Lord did so. And there came a very grievous swarm of flies into he houses of Pharao and of his servants, and into all the land of Egypt: and the land was corrupted by this kind of flies.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.8.24
+  ⟨"And the Lord did so. And there came a very grievous swarm of flies into the houses of Pharao and of his servants, and into all the land of Egypt: and the land was corrupted by this kind of flies.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.8.24
   ⟨"And Pharao called Moses and Aaron, and said to them: Go, and sacrifice to your God in this land.", [.«aaron», .«aaron-douay», .«god», .«lord», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.8.25
   ⟨"And Moses said: It cannot be so: for we shall sacrifice the abominations of the Egyptians to the Lord our God: now if we kill those things which the Egyptians worship, in their presence, they will stone us.", [.«egypt», .«egyptians», .«god», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.8.26
   ⟨"We will go three days’ journey into the wilderness: and we will sacrifice to the Lord our God, as he hath commanded us.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.8.27
@@ -271,7 +271,7 @@ def chapter9 : Chapter := #[
   ⟨"Pray ye to the Lord, that the thunderings of God and the hail may cease: that I may let you go, and that you may stay here no longer.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.9.28
   ⟨"Moses said: As soon as I am gone out of the city, I will stretch forth my hands to the Lord, and the thunders shall cease, and the hail shall be no more: that thou mayst know that the earth is the Lord’s.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.9.29
   ⟨"But I know that neither thou, nor thy servants do yet fear the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.9.30
-  ⟨"The flax therefore and the barley were hurt, because the barley was green, and the flax was now boiled:", [], []⟩, -- Exo.9.31
+  ⟨"The flax therefore and the barley were hurt, because the barley was green, and the flax was now bolled:", [], []⟩, -- Exo.9.31
   ⟨"But the wheat, and other winter corn were not hurt, because they were lateward.", [], []⟩, -- Exo.9.32
   ⟨"And when Moses was gone from Pharao out of the city, he stretched forth his hands to the Lord: and the thunders and the hail ceased, neither did there drop any more rain upon the earth.", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.9.33
   ⟨"And Pharao seeing that the rain and the hail, and the thunders were ceased, increased his sin.", [.«pharao», .«pharaoh»], []⟩, -- Exo.9.34
@@ -280,7 +280,7 @@ def chapter9 : Chapter := #[
 
 def chapter10 : Chapter := #[
   ⟨"And the Lord said to Moses: Go in to Pharao; for I have hardened his heart, and the heart of his servants: that I may work these my signs in him.", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.1
-  ⟨"And thou mayest tell in the ears of thy sons, and of they grandsons, how often I have plagued the Egyptians, and wrought my signs amongst them: and you may know that I am the Lord:", [.«egypt», .«egyptians», .«lord», .«lord-douay»], []⟩, -- Exo.10.2
+  ⟨"And thou mayest tell in the ears of thy sons, and of thy grandsons, how often I have plagued the Egyptians, and wrought my signs amongst them: and you may know that I am the Lord:", [.«egypt», .«egyptians», .«lord», .«lord-douay»], []⟩, -- Exo.10.2
   ⟨"Therefore Moses and Aaron went in to Pharao, and said to him: Thus saith the Lord God of the Hebrews: How long refusest thou to submit to me? let my people go, to sacrifice to me.", [.«aaron», .«aaron-douay», .«god», .«hebrews», .«hebrews-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.3
   ⟨"But if thou resist, and wilt not let them go, behold I will bring in tomorrow the locust into thy coasts:", [], []⟩, -- Exo.10.4
   ⟨"To cover the face of the earth that nothing thereof may appear, but that which the hail hath left may be eaten: for they shall feed upon all the trees that spring in the fields.", [], []⟩, -- Exo.10.5
@@ -288,7 +288,7 @@ def chapter10 : Chapter := #[
   ⟨"And Pharao’s servants said to him: How long shall we endure this scandal? let the men go to sacrifice to the Lord their God. Dost thou not see that Egypt is undone?", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.7
   ⟨"And they called back Moses and Aaron to Pharao: and he said to them: Go, sacrifice to the Lord your God: who are they that shall go?", [.«aaron», .«aaron-douay», .«god», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.8
   ⟨"Moses said: We will go with our young and old, with our sons and daughters, with our sheep and herds: for it is the solemnity of the Lord our God.", [.«god», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.9
-  ⟨"And Pharao answered: So be the Lord with you, as I shall let you and your children go: who can doubt but that you intend some great evil?", [.«lord», .«lord-douay», .«pharao»], []⟩, -- Exo.10.10
+  ⟨"And Pharao answered: So be the Lord with you, as I shall let you and your children go: who can doubt but that you intend some great evil?", [.«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.10
   ⟨"It shall not be so: but go ye men only, and sacrifice to the Lord: for this yourselves also desired. And immediately they were cast out from Pharao’s presence.", [.«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.11
   ⟨"And the Lord said to Moses: Stretch forth thy hand upon the land of Egypt unto the locust, that it may come upon it, and devour every herb that is left after the hail.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.12
   ⟨"And Moses stretched forth his rod upon the land of Egypt: and the Lord brought a burning wind all that day, and night: and when it was morning, the burning wind raised the locusts:", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.13
@@ -296,17 +296,17 @@ def chapter10 : Chapter := #[
   ⟨"And they covered the whole face of the earth, wasting all things. And the grass of the earth was devoured, and what fruits soever were on the trees, which the hail had left: and there remained not any thing that was green on the trees, or in the herbs of the earth in all Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Exo.10.15
   ⟨"Wherefore Pharao in haste called Moses and Aaron, and said to them: I have sinned against the Lord your God, and against you.", [.«aaron», .«aaron-douay», .«god», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.16
   ⟨"But now forgive me my sin this time also, and pray to the Lord your God, that he take away from me this death.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.10.17
-  ⟨"And Moses going forth from the presence of Pharao, prayed to the Lord.", [.«lord», .«lord-douay», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.18
+  ⟨"And Moses going forth from the presence of Pharao, prayed to the Lord.", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.18
   ⟨"And he made a very strong wind to blow from the west, and it took the locusts and cast them into the Red Sea: there remained not so much as one in all the coasts of Egypt.", [.«egypt», .«egypt-douay», .«red-sea»], [.«Seas & shores», .«Red Sea»]⟩, -- Exo.10.19
   ⟨"And the Lord hardened Pharao’s heart, neither did he let the children of Israel go.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.20
-  ⟨"And the Lord said to Moses: Stretch out they hand towards heaven: and may there be darkness upon the land of Egypt, so thick that it may be felt.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.21
-  ⟨"And Moses stretch forth his hand towards heaven: and there came horrible darkness in all the land of Egypt for three days.", [.«egypt», .«egypt-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.22
-  ⟨"No man saw his brother, nor moved himself out of the place where he was: but wheresoever the children of Israel dwelt there was light.", [.«israel», .«israel-douay», .«no»], []⟩, -- Exo.10.23
+  ⟨"And the Lord said to Moses: Stretch out thy hand towards heaven: and may there be darkness upon the land of Egypt, so thick that it may be felt.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.21
+  ⟨"And Moses stretched forth his hand towards heaven: and there came horrible darkness in all the land of Egypt for three days.", [.«egypt», .«egypt-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.22
+  ⟨"No man saw his brother, nor moved himself out of the place where he was: but wheresoever the children of Israel dwelt there was light.", [.«israel», .«israel-douay»], []⟩, -- Exo.10.23
   ⟨"And Pharao called Moses and Aaron, and said to them: Go sacrifice to the Lord: let your sheep only, and herds remain; let your children go with you.", [.«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.24
   ⟨"Moses said: Thou shalt give us also sacrifices and burnt offerings, to the Lord our God.", [.«god», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.25
   ⟨"All the flocks shall go with us: there shall not a hoof remain of them: for they are necessary for the service of the Lord our God: especially as we know not what must be offered, till we come to the very place.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.10.26
   ⟨"And the Lord hardened Pharao’s heart, and he would not let them go.", [.«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.27
-  ⟨"And Pharao said to Moses: Get thee from me, and beware thou see not my face any more: in what day soever thou shalt come in my sight, thou shalt die.", [.«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.28
+  ⟨"And Pharao said to Moses: Get thee from me, and beware thou see not my face any more: in what day soever thou shalt come in my sight, thou shalt die.", [.«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.28
   ⟨"Moses answered: So shall it be as thou hast spoken, I will not see thy face any more.", [.«moses», .«moses-douay»], []⟩ -- Exo.10.29
 ]
 
@@ -354,7 +354,7 @@ def chapter12 : Chapter := #[
   ⟨"And the children of Israel going forth did as the Lord had commanded Moses and Aaron.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.12.28
   ⟨"And it came to pass at midnight, the Lord slew every firstborn in the land of Egypt, from the firstborn of Pharao, who sat on his throne, unto the firstborn of the captive woman that was in the prison, and all the firstborn of cattle.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.12.29
   ⟨"And Pharao arose in the night, and all his servants, and all Egypt: for there was not a house wherein there lay not one dead.", [.«egypt», .«egypt-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.12.30
-  ⟨"And Pharao calling Moses and Aaron, in the night, said: Arise and go forth from among my people, you and the children of Israel: go, sacrifice to the Lord as you say.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao»], []⟩, -- Exo.12.31
+  ⟨"And Pharao calling Moses and Aaron, in the night, said: Arise and go forth from among my people, you and the children of Israel: go, sacrifice to the Lord as you say.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.12.31
   ⟨"Your sheep and herds take along with you, as you demanded, and departing, bless me.", [], []⟩, -- Exo.12.32
   ⟨"And the Egyptians pressed the people to go forth out of the land speedily, saying: We shall all die.", [.«egypt», .«egyptians»], []⟩, -- Exo.12.33
   ⟨"The people therefore took dough before it was leavened: and tying it in their cloaks, put it on their shoulders.", [], []⟩, -- Exo.12.34
@@ -362,11 +362,11 @@ def chapter12 : Chapter := #[
   ⟨"And the Lord gave favour to the people in the sight of the Egyptians, so that they lent unto them: and they stripped the Egyptians.", [.«egypt», .«egyptians», .«lord», .«lord-douay»], []⟩, -- Exo.12.36
   ⟨"And the children of Israel set forward from Ramesse to Socoth, being about six hundred thousand men on foot, beside children.", [.«israel», .«israel-douay», .«rameses», .«ramesse», .«socoth», .«succoth-h5523h»], []⟩, -- Exo.12.37
   ⟨"And a mixed multitude without number went up also with them, sheep and herds and beasts of divers kinds, exceeding many.", [], []⟩, -- Exo.12.38
-  ⟨"And they baked the meal, which a little before they had brought out of Egypt, in dough: and they made earth cakes unleavened: for it could not be leavened, the Egyptians pressing them to depart, and not suffering them to make any stay: neither did they think of preparing any meat.", [.«egypt», .«egypt-douay», .«egyptians»], []⟩, -- Exo.12.39
+  ⟨"And they baked the meal, which a little before they had brought out of Egypt, in dough: and they made hearth cakes unleavened: for it could not be leavened, the Egyptians pressing them to depart, and not suffering them to make any stay: neither did they think of preparing any meat.", [.«egypt», .«egypt-douay», .«egyptians»], []⟩, -- Exo.12.39
   ⟨"And the abode of the children of Israel that they made in Egypt, was four hundred and thirty years.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay»], []⟩, -- Exo.12.40
   ⟨"Which being expired, the same day all the army of the Lord went forth out of the land of Egypt.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Exo.12.41
   ⟨"This is the observable night of the Lord, when he brought them forth out of the land of Egypt: this night all the children of Israel must observe in their generations.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Exo.12.42
-  ⟨"And the Lord said to Moses and Aaron: This is the service of the Phase: No foreigner shall eat of it.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«no», .«passover»], []⟩, -- Exo.12.43
+  ⟨"And the Lord said to Moses and Aaron: This is the service of the Phase: No foreigner shall eat of it.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«passover»], []⟩, -- Exo.12.43
   ⟨"But every bought servant shall be circumcised, and so shall eat.", [], []⟩, -- Exo.12.44
   ⟨"The stranger and the hireling shall not eat thereof.", [], []⟩, -- Exo.12.45
   ⟨"In one house shall it be eaten, neither shall you carry forth of the flesh thereof out of the house, neither shall you break a bone thereof.", [], []⟩, -- Exo.12.46
@@ -428,7 +428,7 @@ def chapter14 : Chapter := #[
   ⟨"And the Egyptians pursuing went in after them, and all Pharao’s horses, his chariots and horsemen through the midst of the sea,", [.«egypt», .«egyptians», .«pharao», .«pharaoh»], [.«Seas & shores», .«Red Sea», .«Story passages»]⟩, -- Exo.14.23
   ⟨"And now the morning watch was come, and behold the Lord looking upon the Egyptian army through the pillar of fire and of the cloud, slew their host.", [.«egypt», .«lord», .«lord-douay»], [.«Red Sea», .«Story passages»]⟩, -- Exo.14.24
   ⟨"And overthrew the wheels of the chariots, and they were carried into the deep. And the Egyptians said: Let us flee from Israel: for the Lord fighteth for them against us.", [.«egypt», .«egyptians», .«israel», .«israel-douay», .«lord», .«lord-douay»], [.«Red Sea», .«Story passages»]⟩, -- Exo.14.25
-  ⟨"And the Lord said to Moses: Stretch forth they hand over the sea, that the waters may come again upon the Egyptians, upon their chariots and horsemen.", [.«egypt», .«egyptians», .«lord», .«lord-douay», .«moses», .«moses-douay»], [.«Seas & shores», .«Wells & water», .«Red Sea»]⟩, -- Exo.14.26
+  ⟨"And the Lord said to Moses: Stretch forth thy hand over the sea, that the waters may come again upon the Egyptians, upon their chariots and horsemen.", [.«egypt», .«egyptians», .«lord», .«lord-douay», .«moses», .«moses-douay»], [.«Seas & shores», .«Wells & water», .«Red Sea»]⟩, -- Exo.14.26
   ⟨"And when Moses had stretched forth his hand towards the sea, it returned at the first break of day to the former place: and as the Egyptians were fleeing away, the waters came upon them, and the Lord shut them up in the middle of the waves.", [.«egypt», .«egyptians», .«lord», .«lord-douay», .«moses», .«moses-douay»], [.«Seas & shores», .«Wells & water», .«Red Sea»]⟩, -- Exo.14.27
   ⟨"And the waters returned, and covered the chariots and the horsemen of all the army of Pharao, who had come into the sea after them, neither did there so much as one of them remain.", [.«pharao», .«pharaoh»], [.«Seas & shores», .«Wells & water», .«Red Sea»]⟩, -- Exo.14.28
   ⟨"But the children of Israel marched through the midst of the sea upon dry land, and the waters were to them as a wall on the right hand and on the left:", [.«israel», .«israel-douay»], [.«Seas & shores», .«Wells & water», .«Red Sea»]⟩, -- Exo.14.29
@@ -443,7 +443,7 @@ def chapter15 : Chapter := #[
   ⟨"Pharao’s chariots and his army he hath cast into the sea: his chosen captains are drowned in the Red Sea.", [.«pharao», .«pharaoh», .«red-sea»], [.«Seas & shores», .«Floods & storms», .«Red Sea»]⟩, -- Exo.15.4
   ⟨"The depths have covered them, they are sunk to the bottom like a stone.", [], [.«Red Sea», .«Floods & storms»]⟩, -- Exo.15.5
   ⟨"Thy right hand, O Lord, is magnified in strength: thy right hand, O Lord, hath slain the enemy.", [.«lord», .«lord-douay»], [.«Red Sea»]⟩, -- Exo.15.6
-  ⟨"And in the multitude of they glory thou hast put down thy adversaries: thou hast sent thy wrath, which hath devoured them like stubble.", [], [.«Red Sea»]⟩, -- Exo.15.7
+  ⟨"And in the multitude of thy glory thou hast put down thy adversaries: thou hast sent thy wrath, which hath devoured them like stubble.", [], [.«Red Sea»]⟩, -- Exo.15.7
   ⟨"And with the blast of thy anger the waters were gathered together: the flowing water stood, the depth were gathered together in the midst of the sea.", [], [.«Seas & shores», .«Wells & water», .«Red Sea»]⟩, -- Exo.15.8
   ⟨"The enemy said: I will pursue and overtake, I will divide the spoils, my soul shall have its fill: I will draw my sword, my hand shall slay them.", [], [.«Red Sea»]⟩, -- Exo.15.9
   ⟨"Thy wind blew and the sea covered them: they sunk as lead in the mighty waters.", [], [.«Seas & shores», .«Wells & water», .«Red Sea»]⟩, -- Exo.15.10
@@ -463,7 +463,7 @@ def chapter15 : Chapter := #[
   ⟨"And the people murmured against Moses, saying: What shall we drink?", [.«moses», .«moses-douay»], [.«Wells & water», .«Story passages»]⟩, -- Exo.15.24
   ⟨"But he cried to the Lord, and he shewed him a tree, which when he had cast into the waters, they were turned into sweetness. There he appointed him ordinances, and judgments, and there he proved him,", [.«lord», .«lord-douay»], [.«Wells & water», .«Story passages»]⟩, -- Exo.15.25
   ⟨"Saying: If thou wilt hear the voice of the Lord thy God, and do what is right before him, and obey his commandments, and keep all his precepts, none of the evils that I laid upon Egypt, will I bring upon thee: for I am the Lord thy healer.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], [.«Wells & water», .«Story passages»]⟩, -- Exo.15.26
-  ⟨"And the children of Israel came into Elim, where there were twelve fountains of water, and seventy palm trees: and they encamped by the waters.", [.«elim», .«israel-douay»], [.«Wells & water», .«Story passages»]⟩ -- Exo.15.27
+  ⟨"And the children of Israel came into Elim, where there were twelve fountains of water, and seventy palm trees: and they encamped by the waters.", [.«elim», .«israel», .«israel-douay»], [.«Wells & water», .«Story passages»]⟩ -- Exo.15.27
 ]
 
 def chapter16 : Chapter := #[
@@ -486,7 +486,7 @@ def chapter16 : Chapter := #[
   ⟨"And the children of Israel did so: and they gathered, one more, another less.", [.«israel», .«israel-douay»], []⟩, -- Exo.16.17
   ⟨"And they measured by the measure of a gomor: neither had he more that had gathered more: nor did he find less that had provided less: but every one had gathered, according to what they were able to eat.", [], []⟩, -- Exo.16.18
   ⟨"And Moses said to them: Let no man leave thereof till the morning.", [.«moses», .«moses-douay»], []⟩, -- Exo.16.19
-  ⟨"And they hearkened not to him, but some of them left until the morning, and it began to be full of worms, an it putrified, and Moses was angry with them.", [.«moses», .«moses-douay»], []⟩, -- Exo.16.20
+  ⟨"And they hearkened not to him, but some of them left until the morning, and it began to be full of worms, and it putrified, and Moses was angry with them.", [.«moses», .«moses-douay»], []⟩, -- Exo.16.20
   ⟨"Now every one of them gathered in the morning, as much as might suffice to eat: and after the sun grew hot, it melted.", [], []⟩, -- Exo.16.21
   ⟨"But on the sixth day they gathered twice as much, that is, two gomors every man: and all the rulers of the multitude came, and told Moses.", [.«moses», .«moses-douay»], []⟩, -- Exo.16.22
   ⟨"And he said to them: This is what the Lord hath spoken: Tomorrow is the rest of the sabbath sanctified to the Lord. Whatsoever work is to be done, do it: and the meats that are to be dressed, dress them: and whatsoever shall remain, lay it up until the morning.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Exo.16.23
@@ -512,7 +512,7 @@ def chapter17 : Chapter := #[
   ⟨"And Moses cried to the Lord, saying: What shall I do to this people? Yet a little more and they will stone me.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], [.«Wells & water»]⟩, -- Exo.17.4
   ⟨"And the Lord said to Moses: Go before the people, and take with thee of the ancients of Israel: and take in thy hand the rod wherewith thou didst strike the river, and go.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«nile»], [.«Rivers & crossings», .«Wells & water», .«Nile»]⟩, -- Exo.17.5
   ⟨"Behold I will stand there before thee, upon the rock Horeb: and thou shalt strike the rock, and water shall come out of it that the people may drink. Moses did so before the ancients of Israel:", [.«horeb», .«israel», .«israel-douay», .«moses», .«moses-douay», .«sinai»], [.«Wells & water»]⟩, -- Exo.17.6
-  ⟨"And he called the name of that place Temptation, because the chiding of the children of Israel, and for that they tempted the Lord, saying: Is the Lord amongst us or not?", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«massah», .«meribah-h4809g»], [.«Wells & water»]⟩, -- Exo.17.7
+  ⟨"And he called the name of that place Temptation, because of the chiding of the children of Israel, and for that they tempted the Lord, saying: Is the Lord amongst us or not?", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«massah», .«meribah-h4809g»], [.«Wells & water»]⟩, -- Exo.17.7
   ⟨"And Amalec came, and fought against Israel in Raphidim.", [.«amalec», .«amalek», .«israel», .«israel-douay», .«raphidim», .«rephidim»], []⟩, -- Exo.17.8
   ⟨"And Moses said to Josue: Choose out men: and go out and fight against Amalec: tomorrow I will stand on the top of the hill having the rod of God in my hand.", [.«amalec», .«amalek», .«god», .«joshua», .«josue», .«lord», .«moses», .«moses-douay»], []⟩, -- Exo.17.9
   ⟨"Josue did as Moses had spoken, and he fought against Amalec; but Moses, and Aaron, and Hur went up upon the top of the hill.", [.«aaron», .«aaron-douay», .«amalec», .«amalek», .«hur», .«joshua», .«josue», .«moses», .«moses-douay»], []⟩, -- Exo.17.10
@@ -542,7 +542,7 @@ def chapter18 : Chapter := #[
   ⟨"And Moses answered him: The people come to me to seek the judgment of God.", [.«god», .«lord», .«moses», .«moses-douay»], []⟩, -- Exo.18.15
   ⟨"And when any controversy falleth out among them, they come to me to judge between them, and to shew the precepts of God, and his laws.", [.«god», .«lord»], []⟩, -- Exo.18.16
   ⟨"But he said: The thing thou dost is not good.", [.«moses»], []⟩, -- Exo.18.17
-  ⟨"Thou are spent with foolish labour, both thou and this people that is with thee: the business is above thy strength, thou alone canst not bear it.", [], []⟩, -- Exo.18.18
+  ⟨"Thou art spent with foolish labour, both thou and this people that is with thee: the business is above thy strength, thou alone canst not bear it.", [], []⟩, -- Exo.18.18
   ⟨"But hear my words and counsels, and God shall be with thee. Be thou to the people in those things that pertain to God, to bring their words to him:", [.«god», .«lord»], []⟩, -- Exo.18.19
   ⟨"And to shew the people the ceremonies and the manner of worshipping, and the way wherein they ought to walk, and the work that they ought to do.", [], []⟩, -- Exo.18.20
   ⟨"And provide out of all the people able men, such as fear God, in whom there is truth, and that hate avarice, and appoint of them rulers of thousands, and of hundreds, and of fifties, and of tens.", [.«god», .«lord»], []⟩, -- Exo.18.21
@@ -567,7 +567,7 @@ def chapter19 : Chapter := #[
   ⟨"And he said to him: Go to the people, and sanctify them today, and tomorrow, and let them wash their garments.", [.«moses»], []⟩, -- Exo.19.10
   ⟨"And let them be ready against the third day: for on the third day the Lord will come down in the sight of all the people upon mount Sinai.", [.«lord», .«lord-douay», .«sinai»], []⟩, -- Exo.19.11
   ⟨"And thou shalt appoint certain limits to the people round about, and thou shalt say to them: Take heed you go not up into the mount, and that ye touch not the borders thereof: every one that toucheth the mount dying he shall die.", [], []⟩, -- Exo.19.12
-  ⟨"No hands shall touch him, but he shall be stoned to death, or shall be shot through with arrows: whether it be beast, or man, he shall not live. When the trumpet shall begin to sound, then let them go up into the mount.", [.«no»], []⟩, -- Exo.19.13
+  ⟨"No hands shall touch him, but he shall be stoned to death, or shall be shot through with arrows: whether it be beast, or man, he shall not live. When the trumpet shall begin to sound, then let them go up into the mount.", [], []⟩, -- Exo.19.13
   ⟨"And Moses came down from the mount to the people, and sanctified them. And when they had washed their garments,", [.«moses», .«moses-douay»], []⟩, -- Exo.19.14
   ⟨"He said to them: Be ready against the third day, and come not near your wives.", [], []⟩, -- Exo.19.15
   ⟨"And now the third day was come, and the morning appeared: and behold thunders began to be heard, and lightning to flash, and a very thick cloud to cover the mount, and the noise of the trumpet sounded exceeding loud, and the people that was in the camp, feared.", [], []⟩, -- Exo.19.16
@@ -577,7 +577,7 @@ def chapter19 : Chapter := #[
   ⟨"And the Lord came down upon mount Sinai, in the very top of the mount, and he called Moses unto the top thereof. And when he was gone up thither,", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai»], []⟩, -- Exo.19.20
   ⟨"He said unto him: Go down, and charge the people: lest they should have a mind to pass the limits to see the Lord, and a very great multitude of them should perish.", [.«lord», .«lord-douay», .«moses»], []⟩, -- Exo.19.21
   ⟨"The priests also that come to the Lord, let them be sanctified, lest he strike them.", [.«lord», .«lord-douay»], []⟩, -- Exo.19.22
-  ⟨"And Moses said to the Lord: The people cannot come up to mount Sinai: for thou did charge, and command, saying: Set limits about the mount, and sanctify it.", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai»], []⟩, -- Exo.19.23
+  ⟨"And Moses said to the Lord: The people cannot come up to mount Sinai: for thou didst charge, and command, saying: Set limits about the mount, and sanctify it.", [.«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai»], []⟩, -- Exo.19.23
   ⟨"And the Lord said to him: Go, get thee down: and thou shalt come up, thou and Aaron with thee: but let not the priests and the people pass the limits, nor come up to the Lord, lest he kill them.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩, -- Exo.19.24
   ⟨"And Moses went down to the people and told them all.", [.«moses», .«moses-douay»], []⟩ -- Exo.19.25
 ]
@@ -640,7 +640,7 @@ def chapter21 : Chapter := #[
   ⟨"If any man strike the eye of his manservant or maidservant, and leave them but one eye, he shall let them go free for the eye which he put out.", [], []⟩, -- Exo.21.26
   ⟨"Also if he strike out a tooth of his manservant or maidservant, he shall in like manner make them free.", [], []⟩, -- Exo.21.27
   ⟨"If an ox gore a man or a woman, and they die, he shall be stoned: and his flesh shall not be eaten, but the owner of the ox shall be quit.", [], []⟩, -- Exo.21.28
-  ⟨"But if the ox was wont to push with his horn yesterday and the day before, and they warned his master, and he did not shut him up, and he shall kill a man or a woman: then the ox shall be stoned, an his owner also shall be put to death.", [], []⟩, -- Exo.21.29
+  ⟨"But if the ox was wont to push with his horn yesterday and the day before, and they warned his master, and he did not shut him up, and he shall kill a man or a woman: then the ox shall be stoned, and his owner also shall be put to death.", [], []⟩, -- Exo.21.29
   ⟨"And if they set a price upon him, he shall give for his life whatsoever is laid upon him.", [], []⟩, -- Exo.21.30
   ⟨"If he have gored a son, or a daughter, he shall fall under the like sentence.", [], []⟩, -- Exo.21.31
   ⟨"If he assault a bondman or a bond woman, he shall give thirty sicles of silver to their master, and the ox shall be stoned.", [], []⟩, -- Exo.21.32
@@ -717,7 +717,7 @@ def chapter23 : Chapter := #[
   ⟨"By little and little I will drive them out from before thee, till thou be increased, and dost possess the land.", [], []⟩, -- Exo.23.30
   ⟨"And I will set thy bounds from the Red Sea to the sea of the Palestines, and from the desert to the river: I will deliver the inhabitants of the land into your hands, and will drive them out from before you.", [.«euphrates», .«great-sea», .«palestines», .«philistia», .«red-sea»], [.«Seas & shores», .«Rivers & crossings», .«Red Sea», .«Euphrates»]⟩, -- Exo.23.31
   ⟨"Thou shalt not enter into league with them, nor with their gods.", [], []⟩, -- Exo.23.32
-  ⟨"Let them not dwell in thy land, lest perhaps thy make thee sin against me, if thou serve their god: which undoubtedly will be a scandal to thee.", [], []⟩ -- Exo.23.33
+  ⟨"Let them not dwell in thy land, lest perhaps they make thee sin against me, if thou serve their god: which undoubtedly will be a scandal to thee.", [], []⟩ -- Exo.23.33
 ]
 
 def chapter24 : Chapter := #[
@@ -800,7 +800,7 @@ def chapter26 : Chapter := #[
   ⟨"And there shall hang down a cubit on the one side, and another on the other side, which is over and above in the length of the curtains, fencing both sides of the tabernacle.", [], []⟩, -- Exo.26.13
   ⟨"Thou shalt make also another cover to the roof, of rams’ skins dyed red; and over that again another cover of violet coloured skins.", [], []⟩, -- Exo.26.14
   ⟨"Thou shalt make also the boards of the tabernacle standing upright of setim wood.", [], []⟩, -- Exo.26.15
-  ⟨"Let every one of them be ten cubits in length, and in breadth on cubit and a half.", [], []⟩, -- Exo.26.16
+  ⟨"Let every one of them be ten cubits in length, and in breadth one cubit and a half.", [], []⟩, -- Exo.26.16
   ⟨"In the sides of the boards shall be made two mortises, whereby one board may be joined to another board: and after this manner shall all the boards be prepared.", [], []⟩, -- Exo.26.17
   ⟨"Of which twenty shall be in the south side southward.", [], []⟩, -- Exo.26.18
   ⟨"For which thou shalt cast forty sockets of silver, that under every board may be put two sockets at the two corners.", [], []⟩, -- Exo.26.19
@@ -817,7 +817,7 @@ def chapter26 : Chapter := #[
   ⟨"And thou shalt rear up the tabernacle according to the pattern that was shewn thee in the mount.", [], []⟩, -- Exo.26.30
   ⟨"Thou shalt make also a veil of violet and purple, and scarlet twice dyed, and fine twisted linen, wrought with embroidered work, and goodly variety:", [], []⟩, -- Exo.26.31
   ⟨"And thou shalt hang it up before four pillars of setim wood, which themselves also shall be overlaid with gold, and shall have heads of gold, but sockets of silver.", [], []⟩, -- Exo.26.32
-  ⟨"And the veils shall be hanged on with rings, and within it thou shalt put the ark of the testimony, and the sanctuary, and the holy of holies shall be divided with it.", [.«holy-place»], []⟩, -- Exo.26.33
+  ⟨"And the veil shall be hanged on with rings, and within it thou shalt put the ark of the testimony, and the sanctuary, and the holy of holies shall be divided with it.", [.«holy-place»], []⟩, -- Exo.26.33
   ⟨"And thou shalt set the propitiatory upon the ark of the testimony in the holy of holies.", [], []⟩, -- Exo.26.34
   ⟨"And the table without the veil: and over against the table the candlestick in the south side of the tabernacle; for the table shall stand in the north side.", [], []⟩, -- Exo.26.35
   ⟨"Thou shalt make also a hanging in the entrance of the tabernacle of violet and purple, and scarlet twice dyed, and fine twisted linen with embroidered work.", [], []⟩, -- Exo.26.36
@@ -834,7 +834,7 @@ def chapter27 : Chapter := #[
   ⟨"And thou shalt draw them through rings, and they shall be on both sides of the altar to carry it.", [], []⟩, -- Exo.27.7
   ⟨"Thou shalt not make it solid, but empty and hollow in the inside, as it was shewn thee in the mount.", [], []⟩, -- Exo.27.8
   ⟨"Thou shalt make also the court of the tabernacle, in the south side whereof southward there shall be hangings of fine twisted linen of a hundred cubits long for one side.", [], []⟩, -- Exo.27.9
-  ⟨"And twenty pillars with as many sockets of brass, the heads of which with their engraving of silver.", [], []⟩, -- Exo.27.10
+  ⟨"And twenty pillars with as many sockets of brass, the heads of which with their engraving shall be of silver.", [], []⟩, -- Exo.27.10
   ⟨"In like manner also on the north side there shall be hangings of a hundred cubits long, twenty pillars, and as many sockets of brass, and their heads with their engraving of silver.", [], []⟩, -- Exo.27.11
   ⟨"But in the breadth of the court, that looketh to the west, there shall be hangings of fifty cubits, and ten pillars, and as many sockets.", [], []⟩, -- Exo.27.12
   ⟨"In that breadth also of the court, which looketh to the east, there shall be fifty cubits.", [], []⟩, -- Exo.27.13
@@ -928,7 +928,7 @@ def chapter29 : Chapter := #[
   ⟨"And thou shalt take the ram of the consecration, and shalt boil the flesh thereof in the holy place:", [], []⟩, -- Exo.29.31
   ⟨"And Aaron and his sons shall eat it. The loaves also, that are in the basket, they shall eat in the entry of the tabernacle of the testimony,", [.«aaron», .«aaron-douay»], []⟩, -- Exo.29.32
   ⟨"That it may be an atoning sacrifice, and the hands of the offerers may be sanctified. A stranger shall not eat of them, because they are holy.", [], []⟩, -- Exo.29.33
-  ⟨"And if there remain of the consecrated flash, or of the bread till the morning, thou shalt burn the remainder with fire: they shall not be eaten, because they are sanctified.", [], []⟩, -- Exo.29.34
+  ⟨"And if there remain of the consecrated flesh, or of the bread till the morning, thou shalt burn the remainder with fire: they shall not be eaten, because they are sanctified.", [], []⟩, -- Exo.29.34
   ⟨"All that I have commanded thee, thou shalt do unto Aaron and his sons. Seven days shalt thou consecrate their hands:", [.«aaron», .«aaron-douay»], []⟩, -- Exo.29.35
   ⟨"And thou shalt offer a calf for sin every day for expiation. And thou shalt cleanse the altar when thou hast offered the victim of expiation, and shalt anoint it to sanctify it.", [], []⟩, -- Exo.29.36
   ⟨"Seven days shalt thou expiate the altar and sanctify it, and it shall be most holy. Every one that shall touch it shall be holy.", [], []⟩, -- Exo.29.37
@@ -979,7 +979,7 @@ def chapter30 : Chapter := #[
   ⟨"What man soever shall compound such, and shall give thereof to a stranger, he shall be cut off from his people.", [], []⟩, -- Exo.30.33
   ⟨"And the Lord said to Moses: Take unto thee spices, stacte, and onycha, galbanum of sweet savour, and the clearest frankincense, all shall be of equal weight.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.30.34
   ⟨"And thou shalt make incense compounded by the work of the perfumer, well tempered together, and pure, and most worthy of sanctification.", [], []⟩, -- Exo.30.35
-  ⟨"And when thou has beaten all into very small powder, thou shalt set of it before the tabernacle of the testimony, in the place where I will appear to thee. Most holy shall this incense be to you.", [], []⟩, -- Exo.30.36
+  ⟨"And when thou hast beaten all into very small powder, thou shalt set of it before the tabernacle of the testimony, in the place where I will appear to thee. Most holy shall this incense be to you.", [], []⟩, -- Exo.30.36
   ⟨"You shall not make such a composition for your own uses, because it is holy to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Exo.30.37
   ⟨"What man soever shall make the like, to enjoy the smell thereof, he shall perish out of his people.", [], []⟩ -- Exo.30.38
 ]
@@ -998,7 +998,7 @@ def chapter31 : Chapter := #[
   ⟨"The oil of unction, and the incense of spices in the sanctuary, all things which I have commanded thee, shall they make.", [.«holy-place»], []⟩, -- Exo.31.11
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.31.12
   ⟨"Speak to the children of Israel, and thou shalt say to them: See that thou keep my sabbath: because it is a sign between me and you in your generations: that you may know that I am the Lord, who sanctify you.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«sabbath»], []⟩, -- Exo.31.13
-  ⟨"Keep you my sabbath: for it is holy unto you: he that shall profane it, shall be put to death: he that shall do my work in it, his soul shall perish out of the midst of his people.", [.«sabbath»], []⟩, -- Exo.31.14
+  ⟨"Keep you my sabbath: for it is holy unto you: he that shall profane it, shall be put to death: he that shall do any work in it, his soul shall perish out of the midst of his people.", [.«sabbath»], []⟩, -- Exo.31.14
   ⟨"Six days shall you do work: in the seventh day is the sabbath, the rest holy to the Lord. Every one that shall do any work on this day, shall die.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Exo.31.15
   ⟨"Let the children of Israel keep the sabbath, and celebrate it in their generations. It is an everlasting covenant", [.«israel», .«israel-douay», .«sabbath»], []⟩, -- Exo.31.16
   ⟨"Between me and the children of Israel, and a perpetual sign. For in six days the Lord made heaven and earth, and in the seventh he ceased from work.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Exo.31.17
@@ -1018,7 +1018,7 @@ def chapter32 : Chapter := #[
   ⟨"Let me alone, that my wrath may be kindled against them, and that I may destroy them, and I will make of thee a great nation.", [], []⟩, -- Exo.32.10
   ⟨"But Moses besought the Lord his God, saying: Why, O Lord, is thy indignation kindled against thy people, whom thou hast brought out of the land of Egypt, with great power, and with a mighty hand?", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.32.11
   ⟨"Let not the Egyptians say, I beseech thee: He craftily brought them out, that he might kill them in the mountains, and destroy them from the earth: let thy anger cease, and be appeased upon the wickedness of thy people.", [.«egypt», .«egyptians»], []⟩, -- Exo.32.12
-  ⟨"Remember Abraham, Isaac, and Israel, thy servants, to whom thou sworest by thy own self, saying: I will multiply your seed as the stars of heaven: and this whole land that I have spoken of, I will give to you seed, and you shall possess it for ever.", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel», .«israel-douay»], []⟩, -- Exo.32.13
+  ⟨"Remember Abraham, Isaac, and Israel, thy servants, to whom thou sworest by thy own self, saying: I will multiply your seed as the stars of heaven: and this whole land that I have spoken of, I will give to your seed, and you shall possess it for ever.", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel», .«israel-douay»], []⟩, -- Exo.32.13
   ⟨"And the Lord was appeased from doing the evil which he had spoken against his people.", [.«lord», .«lord-douay»], []⟩, -- Exo.32.14
   ⟨"And Moses returned from the mount, carrying the two tables of the testimony in his hand, written on both sides,", [.«moses», .«moses-douay»], []⟩, -- Exo.32.15
   ⟨"And made by the work of God: the writing also of God was graven in the tables.", [.«god», .«lord»], []⟩, -- Exo.32.16
@@ -1044,11 +1044,11 @@ def chapter32 : Chapter := #[
 ]
 
 def chapter33 : Chapter := #[
-  ⟨"And the Lord spoke to Moses, saying: God, get thee up from this place, thou and thy people which thou has brought out of the land of Egypt, into the land concerning which I swore to Abraham, Isaac, and Jacob, saying: To thy seed I will give it.", [.«abraham», .«abraham-douay», .«egypt», .«egypt-douay», .«god», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.33.1
+  ⟨"And the Lord spoke to Moses, saying: Go, get thee up from this place, thou and thy people which thou hast brought out of the land of Egypt, into the land concerning which I swore to Abraham, Isaac, and Jacob, saying: To thy seed I will give it.", [.«abraham», .«abraham-douay», .«egypt», .«egypt-douay», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.33.1
   ⟨"And I will send an angel before thee, that I may cast out the Chanaanite, and the Amorrhite, and the Hethite, and the Pherezite, and the Hevite, and the Jebusite.", [.«amorites», .«amorrhite», .«canaan», .«chanaanite», .«girgashite», .«heth», .«hethite», .«hevite», .«hivites», .«jebusites», .«perizzites», .«pherezite»], []⟩, -- Exo.33.2
   ⟨"That thou mayst enter into the land that floweth with milk and honey. For I will not go up with thee, because thou art a stiffnecked people: lest I destroy thee in the way.", [], []⟩, -- Exo.33.3
   ⟨"And the people hearing these very bad tidings, mourned: and no man put on his ornaments according to custom.", [], []⟩, -- Exo.33.4
-  ⟨"And the Lord said to Moses: Say to the children of Israel: Thou are a stiffnecked people; once I shall come up in the midst of thee, and shall destroy thee. Now presently lay aside thy ornaments, that I may know what to do with thee.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.33.5
+  ⟨"And the Lord said to Moses: Say to the children of Israel: Thou art a stiffnecked people; once I shall come up in the midst of thee, and shall destroy thee. Now presently lay aside thy ornaments, that I may know what to do with thee.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.33.5
   ⟨"So the children of Israel laid aside their ornaments by mount Horeb.", [.«horeb», .«israel», .«israel-douay», .«sinai»], []⟩, -- Exo.33.6
   ⟨"Moses also taking the tabernacle, pitched it without the camp afar off, and called the name thereof, The tabernacle of the covenant. And all the people that had any question, went forth to the tabernacle of the covenant, without the camp.", [.«moses», .«moses-douay»], []⟩, -- Exo.33.7
   ⟨"And when Moses went forth to the tabernacle, all the people rose up, and every one stood in the door of his pavilion, and they beheld the back of Moses, till he went into the tabernacle.", [.«moses», .«moses-douay»], []⟩, -- Exo.33.8
@@ -1058,7 +1058,7 @@ def chapter33 : Chapter := #[
   ⟨"And Moses said to the Lord; Thou commandest me to lead forth this people: and thou dost not let me know whom thou wilt send with me, especially whereas thou hast said: I know thee by name, and thou hast found favour in my sight.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.33.12
   ⟨"If therefore I have found favour in thy sight, show me thy face, that I may know thee, and may find grace before thy eyes: look upon thy people this nation.", [], []⟩, -- Exo.33.13
   ⟨"And the Lord said: My face shall go before thee, and I will give thee rest.", [.«lord», .«lord-douay»], []⟩, -- Exo.33.14
-  ⟨"And Moses said: If thou thyself dost not go before, bring us not out of this place.", [.«moses-douay»], []⟩, -- Exo.33.15
+  ⟨"And Moses said: If thou thyself dost not go before, bring us not out of this place.", [.«moses», .«moses-douay»], []⟩, -- Exo.33.15
   ⟨"For how shall we be able to know, I and thy people, that we have found grace in thy sight, unless thou walk with us, that we may be glorified by all people that dwell upon the earth?", [], []⟩, -- Exo.33.16
   ⟨"And the Lord said to Moses: This word also, which thou hast spoken, will I do: for thou hast found grace before me, and thee I have known by name.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.33.17
   ⟨"And he said: Shew me thy glory.", [], []⟩, -- Exo.33.18
@@ -1074,7 +1074,7 @@ def chapter34 : Chapter := #[
   ⟨"Be ready in the morning, that thou mayst forthwith go up into mount Sinai, and thou shalt stand with me upon the top of the mount.", [.«sinai»], []⟩, -- Exo.34.2
   ⟨"Let no man go up with thee: and let not any man be seen throughout all the mount: neither let the oxen nor the sheep feed over against it.", [], []⟩, -- Exo.34.3
   ⟨"Then he cut out two tables of stone, such as had been before: and rising very early he went up into the mount Sinai, as the Lord had commanded him, carrying with him the tables.", [.«lord», .«lord-douay», .«moses», .«sinai»], []⟩, -- Exo.34.4
-  ⟨"And when the Lord was come down in a cloud, Moses stood with him, calling upon the name of the Lord.", [.«lord», .«lord-douay», .«moses-douay»], []⟩, -- Exo.34.5
+  ⟨"And when the Lord was come down in a cloud, Moses stood with him, calling upon the name of the Lord.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.34.5
   ⟨"And when he passed before him, he said: O the Lord, the Lord God, merciful and gracious, patient and of much compassion, and true,", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.34.6
   ⟨"Who keepest mercy unto thousands: who takest away iniquity, and wickedness, and sin, and no man of himself is innocent before thee. Who renderest the iniquity of the fathers to the children, and to the grandchildren, unto the third and fourth generation.", [], []⟩, -- Exo.34.7
   ⟨"And Moses making haste, bowed down prostrate unto the earth, and adoring,", [.«moses», .«moses-douay»], []⟩, -- Exo.34.8
@@ -1118,7 +1118,7 @@ def chapter35 : Chapter := #[
   ⟨"And oil to maintain lights, and to make ointment, and most sweet incense.", [], []⟩, -- Exo.35.8
   ⟨"Onyx stones, and precious stones, for the adorning of the ephod and the rational.", [], []⟩, -- Exo.35.9
   ⟨"Whosoever of you is wise, let him come, and make that which the Lord hath commanded:", [.«lord», .«lord-douay»], []⟩, -- Exo.35.10
-  ⟨"To wit, the tabernacle and the roof thereof, and the cover, the rings, and the board work with the oars, the pillars, and the sockets:", [], []⟩, -- Exo.35.11
+  ⟨"To wit, the tabernacle and the roof thereof, and the cover, the rings, and the board work with the bars, the pillars, and the sockets:", [], []⟩, -- Exo.35.11
   ⟨"The ark and the staves, the propitiatory, and the veil that is drawn before it:", [], []⟩, -- Exo.35.12
   ⟨"The table with the bars and the vessels, and the loaves of proposition:", [], []⟩, -- Exo.35.13
   ⟨"The candlestick to bear up the lights, the vessels thereof and the lamps, and the oil for the nourishing of fires:", [], []⟩, -- Exo.35.14
@@ -1157,7 +1157,7 @@ def chapter36 : Chapter := #[
   ⟨"The length of one curtain was twenty-eight cubits, and the breadth four: all the curtains were of the same size.", [], []⟩, -- Exo.36.9
   ⟨"And he joined five curtains, one to another, and the other five he coupled one to another.", [], []⟩, -- Exo.36.10
   ⟨"He made also loops of violet in the edge of the curtain on both sides, and in the edge of the other curtain in like manner,", [], []⟩, -- Exo.36.11
-  ⟨"That the loops might meet on against another, and might be joined each with the other.", [], []⟩, -- Exo.36.12
+  ⟨"That the loops might meet one against another, and might be joined each with the other.", [], []⟩, -- Exo.36.12
   ⟨"Whereupon also he cast fifty rings of gold, that might catch the loops of the curtains, and they might be made one tabernacle.", [], []⟩, -- Exo.36.13
   ⟨"He made also eleven curtains of goats’ hair, to cover the roof of the tabernacle:", [], []⟩, -- Exo.36.14
   ⟨"One curtain was thirty cubits long and four cubits broad: all the curtains were of one measure.", [], []⟩, -- Exo.36.15
@@ -1181,7 +1181,7 @@ def chapter36 : Chapter := #[
   ⟨"He made also another bar, that might come by the midst of the boards from corner to corner.", [], []⟩, -- Exo.36.33
   ⟨"And the board works themselves he overlaid with gold, casting for them sockets of silver. And their rings he made of gold, through which the bars might be drawn: and he covered the bars themselves with plates of gold.", [], []⟩, -- Exo.36.34
   ⟨"He made also a veil of violet, and purple, scarlet, and fine twisted linen, varied and distinguished with embroidery:", [], []⟩, -- Exo.36.35
-  ⟨"And four pillars of setim wood, which with their heads be overlaid with gold, casting for them sockets of silver.", [], []⟩, -- Exo.36.36
+  ⟨"And four pillars of setim wood, which with their heads he overlaid with gold, casting for them sockets of silver.", [], []⟩, -- Exo.36.36
   ⟨"He made also a hanging in the entry of the tabernacle of violet, purple, scarlet, and fine twisted linen, with the work of an embroiderer.", [], []⟩, -- Exo.36.37
   ⟨"And five pillars with their heads, which he covered with gold, and their sockets he cast of brass.", [], []⟩ -- Exo.36.38
 ]
@@ -1262,7 +1262,7 @@ def chapter39 : Chapter := #[
   ⟨"And he set them in the sides of the ephod for a memorial of the children of Israel, as the Lord had commanded Moses.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.39.7
   ⟨"He made also a rational with embroidered work, according to the work of the ephod, of gold, violet, purple, and scarlet twice dyed, and fine twisted linen,", [], []⟩, -- Exo.39.8
   ⟨"Foursquare, double, of the measure of a span.", [], []⟩, -- Exo.39.9
-  ⟨"And he set four rows of precious stones in it. In the first row was a sardius, a topaz, and emerald.", [], []⟩, -- Exo.39.10
+  ⟨"And he set four rows of precious stones in it. In the first row was a sardius, a topaz, an emerald.", [], []⟩, -- Exo.39.10
   ⟨"In the second, a carbuncle, a sapphire, and a jasper.", [], []⟩, -- Exo.39.11
   ⟨"In the third, a ligurius, an agate, and an amethyst.", [], []⟩, -- Exo.39.12
   ⟨"In the fourth, a chrysolite, an onyx, and a beryl, set and enclosed in gold by their rows.", [], []⟩, -- Exo.39.13

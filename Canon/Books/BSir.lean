@@ -1111,7 +1111,7 @@ def chapter32 : Chapter := #[
 ]
 
 def chapter33 : Chapter := #[
-  ⟨"No evils shall happen to him that feareth the Lord, but in temptation God will keep him, and deliver him from evils.", [.«god», .«lord», .«lord-douay», .«no»], []⟩, -- Sir.33.1
+  ⟨"No evils shall happen to him that feareth the Lord, but in temptation God will keep him, and deliver him from evils.", [.«god», .«lord», .«lord-douay»], []⟩, -- Sir.33.1
   ⟨"A wise man hateth not the commandments and justices, and he shall not be dashed in pieces as a ship in a storm.", [], [.«Ships & boats», .«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.33.2
   ⟨"A man of understanding is faithful to the law of God, and the law is faithful to him.", [.«god», .«lord»], []⟩, -- Sir.33.3
   ⟨"He that cleareth up a question, shall prepare what to say, and so having prayed he shall be heard, and shall keep discipline, and then he shall answer.", [], []⟩, -- Sir.33.4
@@ -1449,7 +1449,7 @@ def chapter42 : Chapter := #[
   ⟨"Hath not the Lord made the saints to declare all his wonderful works, which the Lord Almighty hath firmly settled to be established for his glory?", [.«almighty», .«lord», .«lord-douay»], []⟩, -- Sir.42.17
   ⟨"He hath searched out the deep, and the heart of men: and considered their crafty devices.", [], [.«Waters of Sirach»]⟩, -- Sir.42.18
   ⟨"For the Lord knoweth all knowledge, and hath beheld the signs of the world, he declareth the things that are past, and the things that are to come, and revealeth the traces of hidden things.", [.«lord», .«lord-douay»], []⟩, -- Sir.42.19
-  ⟨"No thought escapeth him, and no word can hide itself from him.", [.«no»], []⟩, -- Sir.42.20
+  ⟨"No thought escapeth him, and no word can hide itself from him.", [], []⟩, -- Sir.42.20
   ⟨"He hath beautified the glorious works of his wisdom: and he is from eternity to eternity, and to him nothing may be added,", [], []⟩, -- Sir.42.21
   ⟨"Nor can he be diminished, and he hath no need of any counsellor.", [], []⟩, -- Sir.42.22
   ⟨"O how desirable are all his works, and what we can know is but as a spark!", [], []⟩, -- Sir.42.23
@@ -1544,7 +1544,7 @@ def chapter45 : Chapter := #[
   ⟨"Of twisted scarlet the work of an artist, with precious stones cut and set in gold, and graven by the work of a lapidary for a memorial, according to the number of the tribes of Israel.", [.«israel», .«israel-douay»], []⟩, -- Sir.45.13
   ⟨"And a crown of gold upon his mitre wherein was engraved Holiness, an ornament of honour: a work of power, and delightful to the eyes for its beauty.", [], []⟩, -- Sir.45.14
   ⟨"Before him there were none so beautiful, even from the beginning.", [], []⟩, -- Sir.45.15
-  ⟨"No stranger was ever clothed with them, but only his children alone, and his grandchildren for ever.", [.«no»], []⟩, -- Sir.45.16
+  ⟨"No stranger was ever clothed with them, but only his children alone, and his grandchildren for ever.", [], []⟩, -- Sir.45.16
   ⟨"His sacrifices were consumed with fire every day.", [], []⟩, -- Sir.45.17
   ⟨"Moses filled his hands and anointed him with holy oil.", [.«moses», .«moses-douay»], []⟩, -- Sir.45.18
   ⟨"This was made to him for an everlasting testament, and to his seed as the days of heaven, to execute the office of the priesthood, and to have praise, and to glorify his people in his name.", [], []⟩, -- Sir.45.19
@@ -1636,7 +1636,7 @@ def chapter48 : Chapter := #[
   ⟨"Blessed are they that saw thee, and were honoured with thy friendship.", [], []⟩, -- Sir.48.11
   ⟨"For we live only in our life, but after death our name shall not be such.", [], []⟩, -- Sir.48.12
   ⟨"Elias was indeed covered with the whirlwind, and his spirit was filled up in Eliseus: in his days he feared not the prince, and no man was more powerful than he.", [.«elias», .«elijah», .«eliseus», .«elisha»], [.«Floods & storms», .«Waters of Sirach»]⟩, -- Sir.48.13
-  ⟨"No word could overcome him, and after death his body prophesied.", [.«no»], []⟩, -- Sir.48.14
+  ⟨"No word could overcome him, and after death his body prophesied.", [], []⟩, -- Sir.48.14
   ⟨"In his life he did great wonders, and in death he wrought miracles.", [], []⟩, -- Sir.48.15
   ⟨"For all this the people repented not, neither did they depart from their sins till they were cast out of their land, and were scattered through all the earth.", [], []⟩, -- Sir.48.16
   ⟨"And there was left but a small people, and a prince in the house of David.", [.«david», .«david-douay»], []⟩, -- Sir.48.17
@@ -1669,7 +1669,7 @@ def chapter49 : Chapter := #[
   ⟨"How shall we magnify Zorobabel? for he was as a signet on the right hand;", [.«zerubbabel», .«zorobabel»], []⟩, -- Sir.49.13
   ⟨"In like manner Jesus the son of Josedec? who in their days built the house, and set up a holy temple to the Lord, prepared for everlasting glory.", [.«jehozadak», .«jesus-douay», .«josedec», .«joshua-h3091j», .«lord», .«lord-douay»], []⟩, -- Sir.49.14
   ⟨"And let Nehemias be a long time remembered, who raised up for us our walls that were cast down, and set up the gates and the bars, who rebuilt our houses.", [.«nehemiah», .«nehemias»], []⟩, -- Sir.49.15
-  ⟨"No man was born upon earth like Henoch: for he also was taken up from the earth.", [.«enoch», .«henoch», .«no»], []⟩, -- Sir.49.16
+  ⟨"No man was born upon earth like Henoch: for he also was taken up from the earth.", [.«enoch», .«henoch»], []⟩, -- Sir.49.16
   ⟨"Nor as Joseph, who was a man born prince of his brethren, the support of his family, the ruler of his brethren, the stay of the people:", [.«joseph», .«joseph-douay»], []⟩, -- Sir.49.17
   ⟨"And his bones were visited, and after death they prophesied.", [], []⟩, -- Sir.49.18
   ⟨"Seth and Sem obtained glory among men: and above every soul Adam in the beginning.", [.«adam», .«adam-douay», .«sem», .«seth», .«seth-douay», .«shem»], []⟩ -- Sir.49.19

@@ -824,7 +824,7 @@ def chapter13 : Chapter := #[
   ⟨"Because he sent not the money, and the children, therefore is he lost.", [], []⟩, -- 1Ma.13.18
   ⟨"So he sent the children, and the hundred talents: and he lied, and did not let Jonathan go.", [.«jonathan-apphus», .«jonathan-douay»], []⟩, -- 1Ma.13.19
   ⟨"And after this Tryphon entered within the country, to destroy it: and they went about by the way that leadeth to Ador: and Simon and his army marched to every place whithersoever they went.", [.«ador», .«simon-douay», .«simon-thasi», .«tryphon»], []⟩, -- 1Ma.13.20
-  ⟨"And they that were in the castle, sent messengers to Tryphon, that he should make haste to come through the desert, and sent them victuals.", [.«tryphon»], []⟩, -- 1Ma.13.21
+  ⟨"And they that were in the castle, sent messengers to Tryphon, that he should make haste to come through the desert, and send them victuals.", [.«tryphon»], []⟩, -- 1Ma.13.21
   ⟨"And Tryphon made ready all his horsemen to come that night: but there fell a very great snow, and he came not into the country of Galaad.", [.«galaad», .«gilead», .«tryphon»], []⟩, -- 1Ma.13.22
   ⟨"And when he approached to Bascama, he slew Jonathan and his sons there.", [.«bascama», .«jonathan-apphus», .«jonathan-douay»], []⟩, -- 1Ma.13.23
   ⟨"And Tryphon returned, and went into his own country.", [.«tryphon»], []⟩, -- 1Ma.13.24

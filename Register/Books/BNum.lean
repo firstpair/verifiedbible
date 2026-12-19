@@ -49,6 +49,7 @@ import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.MachabeesOpening
 import Bible.MarineAgreements
+import Bible.NamesAtWater
 import Bible.NazariteAgreements
 import Bible.NeighbourAgreements
 import Bible.NumAgreements
@@ -1413,9 +1414,9 @@ def chapter34 : Array Bundle := #[
   ⟨reading% Bible.ShoreBoundaries.boundary, [reading% Bible.Wilderness.borders]⟩,
   ⟨reading% Bible.NumbersInheritance.nineAndHalf, []⟩,
   ⟨reading% Bible.NumbersInheritance.nineAndHalf, []⟩,
-  ⟨reading% Bible.NumbersInheritance.nineAndHalf, []⟩,
-  ⟨reading% Bible.Galilee.boundary, [reading% Bible.LakeNames.bounds]⟩,
-  ⟨reading% Bible.JordanLaw.easternShare, [reading% Bible.ShoreBoundaries.corner]⟩,
+  ⟨reading% Bible.NamesAtWater.eastSide, [reading% Bible.NumbersInheritance.nineAndHalf]⟩,
+  ⟨reading% Bible.Galilee.boundary, [reading% Bible.LakeNames.bounds, reading% Bible.NamesAtWater.eastSide]⟩,
+  ⟨reading% Bible.JordanLaw.easternShare, [reading% Bible.NamesAtWater.eastSide, reading% Bible.ShoreBoundaries.corner]⟩,
   ⟨reading% Bible.NumbersInheritance.nineAndHalf, []⟩,
   ⟨reading% Bible.NumbersInheritance.nineAndHalf, []⟩,
   ⟨reading% Bible.JordanLaw.easternShare, [reading% Bible.NumbersInheritance.nineAndHalf]⟩,

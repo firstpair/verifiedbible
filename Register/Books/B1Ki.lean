@@ -28,6 +28,7 @@ import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.LukePrayer
 import Bible.LukeSynagogue
+import Bible.NamesAtWater
 import Bible.OneKingsAgreements
 import Bible.OneKingsAhab
 import Bible.OneKingsDivided
@@ -321,7 +322,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.OneKingsTemple.pillars, []⟩,
   ⟨reading% Bible.OneKingsTemple.pillars, []⟩,
   ⟨reading% Bible.OneKingsTemple.pillars, []⟩,
-  ⟨reading% Bible.OneKingsTemple.pillars, []⟩,
+  ⟨reading% Bible.NamesAtWater.twoUses, [reading% Bible.OneKingsTemple.pillars]⟩,
   ⟨reading% Bible.OneKingsTemple.pillars, []⟩,
   ⟨reading% Bible.BasinAgreements.cord, [reading% Bible.OneKingsTemple.moltenSea, reading% Bible.TempleSea.records]⟩,
   ⟨reading% Bible.OneKingsTemple.moltenSea, [reading% Bible.TempleSea.records]⟩,

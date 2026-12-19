@@ -62,17 +62,17 @@ def chapter2 : Chapter := #[
   ⟨"And the Lord God having formed out of the ground all the beasts of the earth, and all the fowls of the air, brought them to Adam to see what he would call them: for whatsoever Adam called any living creature the same is its name.", [.«adam», .«adam-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.2.19
   ⟨"And Adam called all the beasts by their names, and all the fowls of the air, and all the cattle of the field: but for Adam there was not found a helper like himself.", [.«adam», .«adam-douay»], []⟩, -- Gen.2.20
   ⟨"Then the Lord God cast a deep sleep upon Adam: and when he was fast asleep, he took one of his ribs, and filled up flesh for it.", [.«adam», .«adam-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.2.21
-  ⟨"And the Lord God built the rib which he took from Adam into a woman: and brought her to Adam.", [.«adam-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.2.22
+  ⟨"And the Lord God built the rib which he took from Adam into a woman: and brought her to Adam.", [.«adam», .«adam-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.2.22
   ⟨"And Adam said: This now is bone of my bones, and flesh of my flesh; she shall be called woman, because she was taken out of man.", [.«adam», .«adam-douay»], []⟩, -- Gen.2.23
   ⟨"Wherefore a man shall leave father and mother, and shall cleave to his wife: and they shall be two in one flesh.", [], []⟩, -- Gen.2.24
-  ⟨"And they were both naked: to wit, Adam and his wife: and were not ashamed.", [.«adam-douay»], []⟩ -- Gen.2.25
+  ⟨"And they were both naked: to wit, Adam and his wife: and were not ashamed.", [.«adam», .«adam-douay»], []⟩ -- Gen.2.25
 ]
 
 def chapter3 : Chapter := #[
   ⟨"Now the serpent was more subtle than any of the beasts of the earth which the Lord God had made. And he said to the woman: Why hath God commanded you, that you should not eat of every tree of paradise?", [.«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.1
   ⟨"And the woman answered him, saying: Of the fruit of the trees that are in paradise we do eat:", [], []⟩, -- Gen.3.2
   ⟨"But of the fruit of the tree which is in the midst of paradise, God hath commanded us that we should not eat; and that we should not touch it, lest perhaps we die.", [.«god», .«lord»], []⟩, -- Gen.3.3
-  ⟨"And the serpent said to the woman: No, you shall not die the death.", [.«no»], []⟩, -- Gen.3.4
+  ⟨"And the serpent said to the woman: No, you shall not die the death.", [], []⟩, -- Gen.3.4
   ⟨"For God doth know that in what day soever you shall eat thereof, your eyes shall be opened: and you shall be as Gods, knowing good and evil.", [.«god», .«lord»], []⟩, -- Gen.3.5
   ⟨"And the woman saw that the tree was good to eat, and fair to the eyes, and delightful to behold: and she took of the fruit thereof, and did eat, and gave to her husband who did eat.", [], []⟩, -- Gen.3.6
   ⟨"And the eyes of them both were opened: and when they perceived themselves to be naked, they sewed together fig leaves, and made themselves aprons.", [], []⟩, -- Gen.3.7
@@ -80,7 +80,7 @@ def chapter3 : Chapter := #[
   ⟨"And the Lord God called Adam, and said to him: Where art thou?", [.«adam», .«adam-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.9
   ⟨"And he said: I heard thy voice in paradise; and I was afraid, because I was naked, and I hid myself.", [], []⟩, -- Gen.3.10
   ⟨"And he said to him: And who hath told thee that thou wast naked, but that thou hast eaten of the tree whereof I commanded thee that thou shouldst not eat?", [], []⟩, -- Gen.3.11
-  ⟨"And Adam said: The woman, whom thou gavest me to be my companion, gave me of the tree, and I did eat.", [.«adam-douay»], []⟩, -- Gen.3.12
+  ⟨"And Adam said: The woman, whom thou gavest me to be my companion, gave me of the tree, and I did eat.", [.«adam», .«adam-douay»], []⟩, -- Gen.3.12
   ⟨"And the Lord God said to the woman: Why hast thou done this? And she answered: The serpent deceived me, and I did eat.", [.«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.13
   ⟨"And the Lord God said to the serpent: Because thou hast done this thing, thou art cursed among all cattle, and beasts of the earth: upon thy breast shalt thou go, and earth shalt thou eat all the days of thy life.", [.«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.14
   ⟨"I will put enmities between thee and the woman, and thy seed and her seed: she shall crush thy head, and thou shalt lie in wait for her heel.", [], []⟩, -- Gen.3.15
@@ -90,9 +90,9 @@ def chapter3 : Chapter := #[
   ⟨"In the sweat of thy face shalt thou eat bread till thou return to the earth, out of which thou wast taken: for dust thou art, and into dust thou shalt return.", [], []⟩, -- Gen.3.19
   ⟨"And Adam called the name of his wife Eve: because she was the mother of all the living.", [.«adam», .«adam-douay», .«eve», .«eve-douay»], []⟩, -- Gen.3.20
   ⟨"And the Lord God made for Adam and his wife, garments of skins, and clothed them.", [.«adam», .«adam-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.21
-  ⟨"And he said: Behold Adam is become as one of us, knowing good and evil: now, therefore, lest perhaps he put forth his hand, and take also of the tree of life, and eat, and live for ever.", [.«adam-douay»], []⟩, -- Gen.3.22
+  ⟨"And he said: Behold Adam is become as one of us, knowing good and evil: now, therefore, lest perhaps he put forth his hand, and take also of the tree of life, and eat, and live for ever.", [.«adam», .«adam-douay»], []⟩, -- Gen.3.22
   ⟨"And the Lord God sent him out of the paradise of pleasure, to till the earth from which he was taken.", [.«eden», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.23
-  ⟨"And he cast out Adam; and placed before the paradise of pleasure Cherubims, and a flaming sword, turning every way, to keep the way of the tree of life.", [.«adam-douay», .«eden»], []⟩ -- Gen.3.24
+  ⟨"And he cast out Adam; and placed before the paradise of pleasure Cherubims, and a flaming sword, turning every way, to keep the way of the tree of life.", [.«adam», .«adam-douay», .«eden»], []⟩ -- Gen.3.24
 ]
 
 def chapter4 : Chapter := #[
@@ -110,7 +110,7 @@ def chapter4 : Chapter := #[
   ⟨"When thou shalt till it, it shall not yield to thee its fruit: a fugitive and a vagabond shalt thou be upon the earth.", [], []⟩, -- Gen.4.12
   ⟨"And Cain said to the Lord: My iniquity is greater than that I may deserve pardon.", [.«cain», .«lord», .«lord-douay»], []⟩, -- Gen.4.13
   ⟨"Behold thou dost cast me out this day from the face of the earth, and I shall be hidden from thy face, and I shall be a vagabond and a fugitive on the earth: every one, therefore, that findeth me, shall kill me.", [], []⟩, -- Gen.4.14
-  ⟨"And the Lord said to him: No, it shall not be so: but whosoever shall kill Cain, shall be punished sevenfold. And the Lord set a mark upon Cain, that whosoever found him should not kill him.", [.«cain», .«lord», .«lord-douay», .«no»], []⟩, -- Gen.4.15
+  ⟨"And the Lord said to him: No, it shall not be so: but whosoever shall kill Cain, shall be punished sevenfold. And the Lord set a mark upon Cain, that whosoever found him should not kill him.", [.«cain», .«lord», .«lord-douay»], []⟩, -- Gen.4.15
   ⟨"And Cain went out from the face of the Lord, and dwelt as a fugitive on the earth, at the east side of Eden.", [.«cain», .«eden», .«lord», .«lord-douay», .«nod»], []⟩, -- Gen.4.16
   ⟨"And Cain knew his wife, and she conceived, and brought forth Henoch: and he built a city, and called the name thereof by the name of his son Henoch.", [.«cain», .«enoch-h2585g», .«henoch»], []⟩, -- Gen.4.17
   ⟨"And Henoch begot Irad, and Irad begot Maviael, and Maviael begot Mathusael, and Mathusael begot Lamech:", [.«enoch-h2585g», .«henoch», .«irad», .«lamech-h3929g», .«mathusael», .«maviael», .«mehujael», .«methushael»], []⟩, -- Gen.4.18
@@ -155,8 +155,8 @@ def chapter5 : Chapter := #[
   ⟨"And Lamech lived a hundred and eighty-two years, and begot a son.", [.«lamech»], []⟩, -- Gen.5.28
   ⟨"And he called his name Noe, saying: This same shall comfort us from the works and labours of our hands on the earth, which the Lord hath cursed.", [.«lord», .«lord-douay», .«noah», .«noe»], []⟩, -- Gen.5.29
   ⟨"And Lamech lived after he begot Noe, five hundred and ninety-five years, and begot sons and daughters.", [.«lamech», .«noah», .«noe»], []⟩, -- Gen.5.30
-  ⟨"And all the days of Lamech came to seven hundred and seventy-seven years, and he died.", [.«ham», .«japheth», .«lamech», .«noah», .«shem»], []⟩, -- Gen.5.31
-  ⟨"And Noe, when he was five hundred years old, begot Sem, Cham, and Japheth.", [.«japheth-douay», .«noe», .«sem»], []⟩ -- Gen.5.32
+  ⟨"And all the days of Lamech came to seven hundred and seventy-seven years, and he died.", [.«lamech»], []⟩, -- Gen.5.31
+  ⟨"And Noe, when he was five hundred years old, begot Sem, Cham, and Japheth.", [.«ham», .«japheth», .«japheth-douay», .«noah», .«noe», .«sem», .«shem»], []⟩ -- Gen.5.32
 ]
 
 def chapter6 : Chapter := #[
@@ -520,7 +520,7 @@ def chapter18 : Chapter := #[
 
 def chapter19 : Chapter := #[
   ⟨"And the two angels came to Sodom in the evening, and Lot was sitting in the gate of the city. And seeing them, he rose up and went to meet them: and worshipped prostrate to the ground,", [.«lot», .«lot-douay», .«sodom»], []⟩, -- Gen.19.1
-  ⟨"And said: I beseech you, my lords, turn in to the house of your servant, and lodge there: wash your feet, and in the morning you shall go on your way. And they said: No, but we will abide in the street.", [.«no»], []⟩, -- Gen.19.2
+  ⟨"And said: I beseech you, my lords, turn in to the house of your servant, and lodge there: wash your feet, and in the morning you shall go on your way. And they said: No, but we will abide in the street.", [], []⟩, -- Gen.19.2
   ⟨"He pressed them very much to turn in unto him: and when they were come into his house, he made them a feast, and baked unleavened bread and they ate:", [], []⟩, -- Gen.19.3
   ⟨"But before they went to bed, the men of the city beset the house both young and old, all the people together.", [.«sodom»], []⟩, -- Gen.19.4
   ⟨"And they called Lot, and said to him: Where are the men that came in to thee at night? bring them out hither that we may know them:", [.«lot», .«lot-douay»], []⟩, -- Gen.19.5
@@ -699,7 +699,7 @@ def chapter24 : Chapter := #[
   ⟨"And Rebecca had a brother named Laban, who went out in haste to the man, to the well.", [.«laban», .«rebekah»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.24.29
   ⟨"And when he had seen the earrings and bracelets in his sister’s hands, and had heard all that she related, saying: Thus and thus the man spoke to me: he came to the man who stood by the camels, and near to the spring of water,", [.«rebekah»], [.«Wells & water», .«Wells of Genesis»]⟩, -- Gen.24.30
   ⟨"And said to him: Come in, thou blessed of the Lord: why standest thou without? I have prepared the house, and a place for the camels.", [.«lord», .«lord-douay»], [.«Wells of Genesis»]⟩, -- Gen.24.31
-  ⟨"And he brought him in into his lodging: and he unharnessed the camels and gave straw and hay, and water to wash his feet, and the feet of the men that were come with him.", [], [.«Wells & water», .«Wells of Genesis»]⟩, -- Gen.24.32
+  ⟨"And he brought him into his lodging: and he unharnessed the camels and gave straw and hay, and water to wash his feet, and the feet of the men that were come with him.", [], [.«Wells & water», .«Wells of Genesis»]⟩, -- Gen.24.32
   ⟨"And bread was set before him. But he said: I will not eat, till I tell my message. He answered him: Speak.", [], [.«Wells of Genesis»]⟩, -- Gen.24.33
   ⟨"And he said: I am the servant of Abraham:", [.«abraham», .«abraham-douay»], []⟩, -- Gen.24.34
   ⟨"And the Lord hath blessed my master wonderfully, and he is become great: and he hath given him sheep and oxen, silver and gold, men servants and women servants, camels and asses.", [.«lord», .«lord-douay»], []⟩, -- Gen.24.35
@@ -757,12 +757,12 @@ def chapter25 : Chapter := #[
   ⟨"And the years of Ismael’s life were a hundred and thirty-seven, and decaying he died, and was gathered unto his people.", [.«ishmael», .«ismael»], []⟩, -- Gen.25.17
   ⟨"And he dwelt from Hevila as far as Sur, which looketh towards Egypt, to them that go towards the Assyrians. He died in the presence of all his brethren.", [.«assyria», .«assyrians», .«egypt», .«egypt-douay», .«havilah-h2341j», .«hevila», .«shur»], []⟩, -- Gen.25.18
   ⟨"These also are the generations of Isaac the son of Abraham: Abraham begot Isaac:", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay»], []⟩, -- Gen.25.19
-  ⟨"Who when he was forty years old, took to wife Rebecca the daughter of Bathuel the Syrian of Mesopotamia, sister to Laban.", [.«bathuel», .«bethuel», .«isaac», .«laban», .«mesopotamia-douay», .«paddan», .«rebekah», .«syrian»], []⟩, -- Gen.25.20
+  ⟨"Who when he was forty years old, took to wife Rebecca the daughter of Bathuel the Syrian of Mesopotamia, sister to Laban.", [.«bathuel», .«bethuel», .«isaac», .«laban», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«rebekah», .«syrian»], []⟩, -- Gen.25.20
   ⟨"And Isaac besought the Lord for his wife, because she was barren; and he heard him, and made Rebecca to conceive.", [.«isaac», .«isaac-douay», .«lord», .«lord-douay», .«rebekah»], []⟩, -- Gen.25.21
   ⟨"But the children struggled in her womb: and she said: If it were to be so with me, what need was there to conceive? And she went to consult the Lord.", [.«lord», .«lord-douay»], []⟩, -- Gen.25.22
   ⟨"And he answering said: Two nations are in thy womb, and two peoples shall be divided out of thy womb, and one people shall overcome the other, and the elder shall serve the younger.", [], []⟩, -- Gen.25.23
   ⟨"And when her time was come to be delivered, behold twins were found in her womb.", [], []⟩, -- Gen.25.24
-  ⟨"He that came forth first was red, and hairy like a skin: and his name was called Esau. Immediately the other coming forth, held his brother’s foot in his hand, and therefore he was called Jacob.", [.«esau», .«esau-douay», .«jacob-douay»], []⟩, -- Gen.25.25
+  ⟨"He that came forth first was red, and hairy like a skin: and his name was called Esau. Immediately the other coming forth, held his brother’s foot in his hand, and therefore he was called Jacob.", [.«esau», .«esau-douay», .«israel», .«jacob-douay»], []⟩, -- Gen.25.25
   ⟨"Isaac was threescore years old when the children were born unto him.", [.«esau», .«isaac», .«isaac-douay», .«israel»], []⟩, -- Gen.25.26
   ⟨"And when they were grown up, Esau became a skillful hunter, and a husbandman, but Jacob a plain man dwelt in tents.", [.«esau», .«esau-douay», .«israel», .«jacob-douay»], []⟩, -- Gen.25.27
   ⟨"Isaac loved Esau, because he ate of his hunting: and Rebecca loved Jacob.", [.«esau», .«esau-douay», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«rebekah»], []⟩, -- Gen.25.28
@@ -863,11 +863,11 @@ def chapter27 : Chapter := #[
 
 def chapter28 : Chapter := #[
   ⟨"And Isaac called Jacob, and blessed him, and charged him, saying: Take not a wife of the stock of Chanaan:", [.«canaan», .«chanaan», .«isaac», .«isaac-douay», .«israel», .«jacob-douay»], []⟩, -- Gen.28.1
-  ⟨"But go, and take a journey to Mesopotamia of Syria, to the house of Bathuel thy mother’s father, and take thee a wife thence of the daughters of Laban thy uncle.", [.«bathuel», .«bethuel», .«laban», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.28.2
+  ⟨"But go, and take a journey to Mesopotamia of Syria, to the house of Bathuel thy mother’s father, and take thee a wife thence of the daughters of Laban thy uncle.", [.«bathuel», .«bethuel», .«laban», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.28.2
   ⟨"And God almighty bless thee, and make thee to increase, and multiply thee: that thou mayst be a multitude of people.", [.«god», .«lord»], []⟩, -- Gen.28.3
   ⟨"And give the blessings of Abraham to thee, and to thy seed after thee: that thou mayst possess the land of thy sojournment, which he promised to thy grandfather.", [.«abraham», .«abraham-douay»], []⟩, -- Gen.28.4
-  ⟨"And when Isaac had sent him away, he took his journey and went to Mesopotamia of Syria to Laban the son of Bathuel the Syrian, brother to Rebecca his mother.", [.«bathuel», .«bethuel», .«esau», .«isaac», .«isaac-douay», .«israel», .«laban», .«mesopotamia-douay», .«paddan», .«rebekah», .«syria-douay», .«syrian»], []⟩, -- Gen.28.5
-  ⟨"And Esau seeing that his father had blessed Jacob, and had sent him into Mesopotamia of Syria, to marry a wife thence; and that after the blessing he had charged him, saying: Thou shalt not take a wife of the daughters of Chanaan:", [.«canaan», .«chanaan», .«esau», .«esau-douay», .«isaac», .«israel», .«jacob-douay», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.28.6
+  ⟨"And when Isaac had sent him away, he took his journey and went to Mesopotamia of Syria to Laban the son of Bathuel the Syrian, brother to Rebecca his mother.", [.«bathuel», .«bethuel», .«esau», .«isaac», .«isaac-douay», .«israel», .«laban», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«rebekah», .«syria-douay», .«syrian»], []⟩, -- Gen.28.5
+  ⟨"And Esau seeing that his father had blessed Jacob, and had sent him into Mesopotamia of Syria, to marry a wife thence; and that after the blessing he had charged him, saying: Thou shalt not take a wife of the daughters of Chanaan:", [.«canaan», .«chanaan», .«esau», .«esau-douay», .«isaac», .«israel», .«jacob-douay», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.28.6
   ⟨"And that Jacob obeying his parents was gone into Syria:", [.«israel», .«jacob-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.28.7
   ⟨"Experiencing also that his father was not well pleased with the daughters of Chanaan:", [.«canaan», .«chanaan», .«esau», .«isaac»], []⟩, -- Gen.28.8
   ⟨"He went to Ismael, and took to wife, besides them he had before, Maheleth the daughter of Ismael, Abraham’s son, the sister of Nabajoth.", [.«abraham», .«abraham-douay», .«esau», .«ishmael», .«ismael», .«mahalath», .«maheleth», .«nabajoth», .«nebaioth»], []⟩, -- Gen.28.9
@@ -893,7 +893,7 @@ def chapter29 : Chapter := #[
   ⟨"And he said to the shepherds: Brethren, whence are you? They answered: Of Haran.", [.«haran», .«israel»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.29.4
   ⟨"And he asked them, saying: Know you Laban the son of Nachor? They said: We know him.", [.«laban», .«nahor»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.29.5
   ⟨"He said: Is he in health? He is in health, say they: and behold Rachel his daughter cometh with his flock.", [.«rachel»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.29.6
-  ⟨"And Jacob said: There is yet much day remaining, neither is it time to bring the flocks into the folds again: first give the sheep drink, and so lead them back to feed.", [.«jacob-douay»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.29.7
+  ⟨"And Jacob said: There is yet much day remaining, neither is it time to bring the flocks into the folds again: first give the sheep drink, and so lead them back to feed.", [.«israel», .«jacob-douay»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.29.7
   ⟨"They answered: We cannot, till all the cattle be gathered together, and we remove the stone from the well’s mouth, that we may water the flocks.", [], [.«Wells & water», .«Wells of Genesis»]⟩, -- Gen.29.8
   ⟨"They were yet speaking, and behold Rachel came with her father’s sheep: for she fed the flock.", [.«rachel»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.29.9
   ⟨"And when Jacob saw her, and knew her to be his cousin-german, and that they were the sheep of Laban, his uncle: he removed the stone wherewith the well was closed.", [.«israel», .«jacob-douay», .«laban», .«rachel»], [.«Wells of Genesis», .«Wells & water»]⟩, -- Gen.29.10
@@ -910,7 +910,7 @@ def chapter29 : Chapter := #[
   ⟨"And he said to Laban: Give me my wife; for now the time is fulfilled, that I may go in unto her.", [.«israel», .«laban»], []⟩, -- Gen.29.21
   ⟨"And he, having invited a great number of his friends to the feast, made the marriage.", [.«laban»], []⟩, -- Gen.29.22
   ⟨"And at night he brought in Lia his daughter to him,", [.«leah», .«lia»], []⟩, -- Gen.29.23
-  ⟨"Giving his daughter a handmaid, named Zelpha. Now when Jacob had gone in to her according to custom when morning was come he saw it was Lia:", [.«jacob-douay», .«laban», .«leah», .«lia», .«zelpha», .«zilpah»], []⟩, -- Gen.29.24
+  ⟨"Giving his daughter a handmaid, named Zelpha. Now when Jacob had gone in to her according to custom when morning was come he saw it was Lia:", [.«israel», .«jacob-douay», .«laban», .«leah», .«lia», .«zelpha», .«zilpah»], []⟩, -- Gen.29.24
   ⟨"And he said to his father in law: What is it that thou didst mean to do? did not I serve thee for Rachel? why hast thou deceived me?", [.«laban», .«leah», .«rachel»], []⟩, -- Gen.29.25
   ⟨"Laban answered: It is not the custom in this place, to give the younger in marriage first.", [.«laban»], []⟩, -- Gen.29.26
   ⟨"Make up the week of days of this match: and I will give thee her also, for the service that thou shalt render me other seven years.", [], []⟩, -- Gen.29.27
@@ -988,7 +988,7 @@ def chapter31 : Chapter := #[
   ⟨"Hath he not counted us as strangers and sold us, and eaten up the price of us?", [], []⟩, -- Gen.31.15
   ⟨"But God hath taken our father’s riches, and delivered them to us, and to our children: wherefore do all that God hath commanded thee.", [.«god», .«lord»], []⟩, -- Gen.31.16
   ⟨"Then Jacob rose up, and having set his children and wives upon camels, went his way.", [.«israel», .«jacob-douay»], []⟩, -- Gen.31.17
-  ⟨"And he took all his substance, and flocks, and whatsoever he had gotten in Mesopotamia, and went forward to Isaac his father to the land of Chanaan.", [.«canaan», .«chanaan», .«isaac», .«isaac-douay», .«mesopotamia-douay», .«paddan»], []⟩, -- Gen.31.18
+  ⟨"And he took all his substance, and flocks, and whatsoever he had gotten in Mesopotamia, and went forward to Isaac his father to the land of Chanaan.", [.«canaan», .«chanaan», .«isaac», .«isaac-douay», .«mesopotamia», .«mesopotamia-douay», .«paddan»], []⟩, -- Gen.31.18
   ⟨"At that time Laban was gone to shear his sheep, and Rachel stole away her father’s idols.", [.«laban», .«rachel», .«teraphim»], []⟩, -- Gen.31.19
   ⟨"And Jacob would not confess to his father in law that he was flying away.", [.«israel», .«jacob-douay», .«laban», .«syria»], []⟩, -- Gen.31.20
   ⟨"And when he was gone, together with all that belonged to him, and having passed the river, was going on towards mount Galaad,", [.«euphrates», .«galaad», .«gilead»], [.«Rivers & crossings», .«Euphrates»]⟩, -- Gen.31.21
@@ -1017,9 +1017,9 @@ def chapter31 : Chapter := #[
   ⟨"Come therefore, let us enter into a league: that it may be for a testimony between me and thee.", [], []⟩, -- Gen.31.44
   ⟨"And Jacob took a stone, and set it up for a title:", [.«israel», .«jacob-douay»], []⟩, -- Gen.31.45
   ⟨"And he said to his brethren: Bring hither stones. And they gathering stones together, made a heap, and they ate upon it.", [.«israel»], []⟩, -- Gen.31.46
-  ⟨"And Laban called it The witness heap: and Jacob, The hillock of testimony: each of them according to the propriety of his language.", [.«israel», .«jacob-douay», .«laban», .«ramoth»], []⟩, -- Gen.31.47
-  ⟨"And Laban said: This heap shall be a witness between me and thee this day, and therefore the name thereof was called Galaad, that is, The witness heap.", [.«galaad», .«laban», .«ramoth»], []⟩, -- Gen.31.48
-  ⟨"The Lord behold and judge between us when we shall be gone one from the other.", [.«lord», .«lord-douay», .«ramoth»], []⟩, -- Gen.31.49
+  ⟨"And Laban called it The witness heap: and Jacob, The hillock of testimony: each of them according to the propriety of his language.", [.«israel», .«jacob-douay», .«laban»], []⟩, -- Gen.31.47
+  ⟨"And Laban said: This heap shall be a witness between me and thee this day, and therefore the name thereof was called Galaad, that is, The witness heap.", [.«galaad», .«gilead», .«laban»], []⟩, -- Gen.31.48
+  ⟨"The Lord behold and judge between us when we shall be gone one from the other.", [.«lord», .«lord-douay»], []⟩, -- Gen.31.49
   ⟨"If thou afflict my daughters, and if thou bring in other wives over them: none is witness of our speech but God, who is present and beholdeth.", [.«god», .«lord»], []⟩, -- Gen.31.50
   ⟨"And he said again to Jacob: Behold, this heap, and the stone which I have set up between me and thee,", [.«israel», .«jacob-douay», .«laban»], []⟩, -- Gen.31.51
   ⟨"Shall be a witness: this heap, I say, and the stone, be they for a testimony, if either I shall pass beyond it going towards thee, or thou shalt pass beyond it, thinking harm to me.", [], []⟩, -- Gen.31.52
@@ -1076,14 +1076,14 @@ def chapter33 : Chapter := #[
   ⟨"And Jacob said: Do not so I beseech thee, but if I have found favour in thy eyes, receive a little present at my hands: for I have seen thy face, as if I should have seen the countenance of God: be gracious to me,", [.«god», .«israel», .«jacob-douay», .«lord»], []⟩, -- Gen.33.10
   ⟨"And take the blessing, which I have brought thee, and which God hath given me, who giveth all things. He took it with much ado at his brother’s earnest pressing him,", [.«god», .«lord»], []⟩, -- Gen.33.11
   ⟨"And said: Let us go on together, and I will accompany thee in thy journey.", [], []⟩, -- Gen.33.12
-  ⟨"And Jacob said: My lord, thou knowest that I have with me tender children, and sheep, and kine with young: which if I should cause to be overdriven, in one day all the flocks will die.", [.«jacob-douay»], []⟩, -- Gen.33.13
+  ⟨"And Jacob said: My lord, thou knowest that I have with me tender children, and sheep, and kine with young: which if I should cause to be overdriven, in one day all the flocks will die.", [.«israel», .«jacob-douay»], []⟩, -- Gen.33.13
   ⟨"May it please my lord to go before his servant: and I will follow softly after him, as I shall see my children to be able, until I come to my lord in Seir.", [.«seir», .«seir-douay»], []⟩, -- Gen.33.14
   ⟨"Esau answered: I beseech thee, that some of the people at least, who are with me, may stay to accompany thee in the way. And he said: There is no necessity: I want nothing else but only to find favour, my lord, in thy sight.", [.«esau», .«esau-douay»], []⟩, -- Gen.33.15
   ⟨"So Esau returned, that day, the way that he came, to Seir.", [.«esau», .«esau-douay», .«seir», .«seir-douay»], []⟩, -- Gen.33.16
   ⟨"And Jacob came to Socoth: where having built a house, and pitched tents, he called the name of the place Socoth, that is, Tents.", [.«israel», .«jacob-douay», .«socoth», .«succoth»], []⟩, -- Gen.33.17
-  ⟨"And he passed over to Salem, a city of the Sichemites, which is in the land of Chanaan, after he returned from Mesopotamia of Syria: and he dwelt by the town:", [.«canaan», .«chanaan», .«israel», .«mesopotamia-douay», .«paddan», .«shechem», .«sichemites», .«syria-douay»], []⟩, -- Gen.33.18
+  ⟨"And he passed over to Salem, a city of the Sichemites, which is in the land of Chanaan, after he returned from Mesopotamia of Syria: and he dwelt by the town:", [.«canaan», .«chanaan», .«israel», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«shechem», .«sichemites», .«syria-douay»], []⟩, -- Gen.33.18
   ⟨"And he bought that part of the field, in which he pitched his tents, of the children of Hemor, the father of Sichem for a hundred lambs.", [.«hamor», .«hemor», .«shechem-h7927h», .«sichem»], []⟩, -- Gen.33.19
-  ⟨"And raising an altar there, he invoked upon it the most mighty God of Israel.", [.«god», .«israel-douay», .«lord»], []⟩ -- Gen.33.20
+  ⟨"And raising an altar there, he invoked upon it the most mighty God of Israel.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩ -- Gen.33.20
 ]
 
 def chapter34 : Chapter := #[
@@ -1129,7 +1129,7 @@ def chapter35 : Chapter := #[
   ⟨"And Jacob came to Luza, which is in the land of Chanaan, surnamed Bethel: he and all the people that were with him.", [.«bethel», .«bethel-douay», .«canaan», .«chanaan», .«israel», .«jacob-douay», .«luza»], []⟩, -- Gen.35.6
   ⟨"And he built there an altar, and called the name of that place, The house of God: for there God appeared to him when he fled from his brother.", [.«bethel», .«god», .«lord»], []⟩, -- Gen.35.7
   ⟨"At the same time Debora the nurse of Rebecca died, and was buried at the foot of Bethel under an oak: and the name of that place was called, The oak of weeping.", [.«allon-bacuth», .«bethel», .«bethel-douay», .«debora», .«deborah-h1683g», .«rebekah»], []⟩, -- Gen.35.8
-  ⟨"And God appeared again to Jacob, after he returned from Mesopotamia of Syria, and he blessed him,", [.«god», .«israel», .«jacob-douay», .«lord», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.35.9
+  ⟨"And God appeared again to Jacob, after he returned from Mesopotamia of Syria, and he blessed him,", [.«god», .«israel», .«jacob-douay», .«lord», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.35.9
   ⟨"Saying: Thou shalt not be called any more Jacob, but Israel shall be thy name. And he called him Israel.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Gen.35.10
   ⟨"And said to him: I am God Almighty, increase thou and be multiplied. Nations and peoples of nations shall be from thee, and kings shall come out of thy loins.", [.«almighty», .«god», .«lord»], []⟩, -- Gen.35.11
   ⟨"And the land which I gave to Abraham and Isaac, I will give to thee, and to thy seed after thee.", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay»], []⟩, -- Gen.35.12
@@ -1146,7 +1146,7 @@ def chapter35 : Chapter := #[
   ⟨"The sons of Lia: Ruben the first born, and Simeon, and Levi, and Juda, and Issachar, and Zabulon.", [.«israel», .«issachar», .«juda», .«judah», .«leah», .«levi», .«levi-douay», .«lia», .«reuben», .«ruben», .«simeon», .«simeon-douay», .«zebulun»], []⟩, -- Gen.35.23
   ⟨"The sons of Rachel: Joseph and Benjamin.", [.«benjamin», .«benjamin-douay», .«joseph», .«joseph-douay», .«rachel»], []⟩, -- Gen.35.24
   ⟨"The sons of Bala, Rachel’s handmaid: Dan and Nephtali.", [.«bala», .«bilhah», .«dan-h1835h», .«naphtali», .«nephtali», .«rachel»], []⟩, -- Gen.35.25
-  ⟨"The sons of Zelpha, Lia’s handmaid: Gad and Aser: these are the sons of Jacob, that were born to him in Mesopotamia of Syria.", [.«asher», .«gad», .«israel», .«jacob-douay», .«leah», .«lia», .«mesopotamia-douay», .«paddan», .«syria-douay», .«zelpha», .«zilpah»], []⟩, -- Gen.35.26
+  ⟨"The sons of Zelpha, Lia’s handmaid: Gad and Aser: these are the sons of Jacob, that were born to him in Mesopotamia of Syria.", [.«asher», .«gad», .«israel», .«jacob-douay», .«leah», .«lia», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«syria-douay», .«zelpha», .«zilpah»], []⟩, -- Gen.35.26
   ⟨"And he came to Isaac his father in Mambre, the city of Arbee, this is Hebron: wherein Abraham and Isaac sojourned.", [.«abraham», .«abraham-douay», .«arbee», .«hebron», .«isaac», .«isaac-douay», .«israel», .«mambre», .«mamre»], []⟩, -- Gen.35.27
   ⟨"And the days of Isaac were a hundred and eighty years.", [.«isaac», .«isaac-douay»], []⟩, -- Gen.35.28
   ⟨"And being spent with age he died, and was gathered to his people, being old and full of days: and his sons Esau and Jacob buried him.", [.«esau», .«esau-douay», .«isaac», .«israel», .«jacob-douay»], []⟩ -- Gen.35.29
@@ -1172,16 +1172,16 @@ def chapter36 : Chapter := #[
   ⟨"And these were the sons of Rahuel, the son of Esau: duke Nahath, duke Zara, duke Samma, duke Meza. And these are the dukes of Rahuel, in the land of Edom: these the sons of Basemath the wife of Esau.", [.«edom», .«esau», .«esau-douay», .«mahalath», .«meza», .«mizzah», .«nahath», .«rahuel», .«reuel», .«samma», .«shammah», .«zerah-h2226g»], []⟩, -- Gen.36.17
   ⟨"And these the sons of Oolibama the wife of Esau: duke Jehus, duke Ihelon, duke Core. These are the dukes of Oolibama, the daughter of Ana, and wife of Esau.", [.«ana», .«anah», .«core», .«esau», .«esau-douay», .«ihelon», .«jalam», .«jehus», .«jeush», .«korah-h7141g», .«oholibamah», .«oolibama»], []⟩, -- Gen.36.18
   ⟨"These are the sons of Esau, and these the dukes of them: the same is Edom.", [.«esau», .«esau-douay»], []⟩, -- Gen.36.19
-  ⟨"These are the sons of Seir the Horrite, the inhabitants of the land: Lotan, and Sobal, and Sebeon, and Ana,", [.«ana», .«anah», .«hori», .«horrite», .«lotan», .«sebeon», .«seir-douay», .«seir-h8165b», .«shobal», .«sobal»], []⟩, -- Gen.36.20
+  ⟨"These are the sons of Seir the Horrite, the inhabitants of the land: Lotan, and Sobal, and Sebeon, and Ana,", [.«ana», .«ana-seir», .«hori», .«horrite», .«lotan», .«sebeon», .«seir-douay», .«seir-h8165b», .«shobal», .«sobal», .«zibeon»], []⟩, -- Gen.36.20
   ⟨"And Dison, and Eser, and Disan. These are dukes of the Horrites, the sons of Seir in the land of Edom.", [.«disan», .«dishan», .«dishon», .«dison», .«esau», .«eser», .«ezer», .«hori», .«horrites», .«seir-douay», .«seir-h8165b»], []⟩, -- Gen.36.21
   ⟨"And Lotan had sons: Hori and Heman. And the sister of Lotan was Thamna.", [.«hemam», .«hori», .«lotan», .«thamna», .«timna»], []⟩, -- Gen.36.22
   ⟨"And these the sons of Sobal: Alvan and Manahat, and Ebal, and Sepho, and Oman.", [.«alvan», .«ebal», .«manahat», .«manahath», .«oman», .«onam-h0208g», .«sepho», .«shepho», .«shobal», .«sobal»], []⟩, -- Gen.36.23
-  ⟨"And these the sons of Sebeon: Aia and Ana. This is Ana that found the hot waters in the wilderness, when he fed the asses of Sebeon his father:", [.«aia», .«aiah-h0345g», .«ana», .«anah», .«sebeon»], [.«Wells & water»]⟩, -- Gen.36.24
+  ⟨"And these the sons of Sebeon: Aia and Ana. This is Ana that found the hot waters in the wilderness, when he fed the asses of Sebeon his father:", [.«aia», .«aiah-h0345g», .«ana», .«anah», .«sebeon», .«zibeon»], [.«Wells & water»]⟩, -- Gen.36.24
   ⟨"And he had a son Dison, and a daughter Oolibama.", [.«anah», .«dishon-h1787h», .«dison», .«oholibamah», .«oolibama»], []⟩, -- Gen.36.25
   ⟨"And these were the sons of Dison: Hamdan, and Eseban, and Jethram, and Charan.", [.«charan», .«cheran», .«dishon», .«dison», .«eseban», .«eshban», .«hamdan», .«hemdan», .«ithran-h3506g», .«jethram»], []⟩, -- Gen.36.26
   ⟨"These also were the sons of Eser: Balaan, and Zavan, and Acan.", [.«acan», .«akan», .«balaan», .«bilhan», .«eser», .«ezer», .«zaavan»], []⟩, -- Gen.36.27
   ⟨"And Disan had sons: Hus, and Aram.", [.«aran», .«disan», .«dishan», .«hus», .«uz-h5780i»], []⟩, -- Gen.36.28
-  ⟨"These were dukes of the Horrites: duke Lotan, duke Sobal, duke Sebeon, duke Ana,", [.«ana», .«anah», .«hori», .«horrites», .«lotan», .«sebeon», .«shobal», .«sobal»], []⟩, -- Gen.36.29
+  ⟨"These were dukes of the Horrites: duke Lotan, duke Sobal, duke Sebeon, duke Ana,", [.«ana», .«hori», .«horrites», .«lotan», .«sebeon», .«shobal», .«sobal», .«zibeon»], []⟩, -- Gen.36.29
   ⟨"Duke Dison, duke Eser, duke Disan: these were dukes of the Horrites that ruled in the land of Seir.", [.«disan», .«dishan», .«dishon», .«dison», .«eser», .«ezer», .«hori», .«horrites», .«seir», .«seir-douay»], []⟩, -- Gen.36.30
   ⟨"And the kings that ruled in the land of Edom, before the children of Israel had a king were these:", [.«edom», .«israel», .«israel-douay»], []⟩, -- Gen.36.31
   ⟨"Bela the son of Beor, and the name of his city Denaba.", [.«bela-h1106g», .«beor-h1160g», .«denaba», .«dinhabah», .«edom»], []⟩, -- Gen.36.32
@@ -1234,7 +1234,7 @@ def chapter37 : Chapter := #[
   ⟨"And the father acknowledging it, said: It is my son’s coat, an evil wild beast hath eaten him, a beast hath devoured Joseph.", [.«joseph», .«joseph-douay»], []⟩, -- Gen.37.33
   ⟨"And tearing his garments, he put on sackcloth, mourning for his son a long time.", [.«israel»], []⟩, -- Gen.37.34
   ⟨"And all his children being gathered together to comfort their father in his sorrow, he would not receive comfort, but said: I will go down to my son into hell, mourning. And whilst he continued weeping,", [.«sheol»], []⟩, -- Gen.37.35
-  ⟨"The Madianites sold Joseph in Egypt to Putiphar, an eunuch of Pharao, captain of the soldiers.", [.«egypt», .«egypt-douay», .«joseph-douay», .«madianites», .«midian», .«pharao», .«pharaoh-h6547h», .«potiphar», .«putiphar»], []⟩ -- Gen.37.36
+  ⟨"The Madianites sold Joseph in Egypt to Putiphar, an eunuch of Pharao, captain of the soldiers.", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay», .«madianites», .«midian», .«pharao», .«pharaoh-h6547h», .«potiphar», .«putiphar»], []⟩ -- Gen.37.36
 ]
 
 def chapter38 : Chapter := #[
@@ -1281,7 +1281,7 @@ def chapter39 : Chapter := #[
   ⟨"But he, in no wise consenting to that wicked act, said to her: Behold, my master hath delivered all things to me, and knoweth not what he hath in his own house:", [], []⟩, -- Gen.39.8
   ⟨"Neither is there any thing which is not in my power, or that he hath not delivered to me, but thee, who art his wife: how then can I do this wicked thing, and sin against my God?", [.«god», .«lord»], []⟩, -- Gen.39.9
   ⟨"With such words as these day by day, both the woman was importunate with the young man, and he refused the adultery.", [.«joseph»], []⟩, -- Gen.39.10
-  ⟨"Now it happened on a certain day, that Joseph went into the house, and was doing some business without any, man with him:", [.«joseph-douay»], []⟩, -- Gen.39.11
+  ⟨"Now it happened on a certain day, that Joseph went into the house, and was doing some business without any, man with him:", [.«joseph», .«joseph-douay»], []⟩, -- Gen.39.11
   ⟨"And she catching the skirt of his garment, said: Lie with me. But he leaving the garment in her hand, fled, and went out.", [], []⟩, -- Gen.39.12
   ⟨"And when the woman saw the garment in her hands, and herself disregarded,", [], []⟩, -- Gen.39.13
   ⟨"She called to her the men of her house, and said to them: See, he hath brought in a Hebrew, to abuse us: he came in to me, to lie with me: and when I cried out,", [.«hebrew-douay», .«hebrews»], []⟩, -- Gen.39.14
@@ -1345,7 +1345,7 @@ def chapter41 : Chapter := #[
   ⟨"And they devoured and consumed the former,", [], [.«Rivers & crossings»]⟩, -- Gen.41.20
   ⟨"And yet gave no mark of their being full: but were as lean and ill favoured as before. I awoke, and then fell asleep again,", [], [.«Rivers & crossings»]⟩, -- Gen.41.21
   ⟨"And dreamed a dream: Seven ears of corn grew upon one stalk, full and very fair.", [], []⟩, -- Gen.41.22
-  ⟨"Other seven also thin and blasted, sprung of the stock:", [], []⟩, -- Gen.41.23
+  ⟨"Other seven also thin and blasted, sprung of the stalk:", [], []⟩, -- Gen.41.23
   ⟨"And they devoured the beauty of the former: I told this dream to the conjecturers, and there is no man that can expound it.", [], []⟩, -- Gen.41.24
   ⟨"Joseph answered: The king’s dream is one: God hath shewn to Pharao what he is about to do.", [.«god», .«joseph», .«joseph-douay», .«lord», .«pharao», .«pharaoh-h6547h»], []⟩, -- Gen.41.25
   ⟨"The seven beautiful kine, and the seven full ears, are seven years of plenty: and both contain the same meaning of the dream.", [], []⟩, -- Gen.41.26
@@ -1425,7 +1425,7 @@ def chapter42 : Chapter := #[
 
 def chapter43 : Chapter := #[
   ⟨"In the mean time the famine was heavy upon all the land.", [], []⟩, -- Gen.43.1
-  ⟨"And when they had eaten up all the corn, which they had brought out of Egypt, Jacob said to his sons: Go again and buy us a little food.", [.«egypt», .«egypt-douay», .«jacob-douay»], []⟩, -- Gen.43.2
+  ⟨"And when they had eaten up all the corn, which they had brought out of Egypt, Jacob said to his sons: Go again and buy us a little food.", [.«egypt», .«egypt-douay», .«israel», .«jacob-douay»], []⟩, -- Gen.43.2
   ⟨"Juda answered: The man declared unto us with the attestation of an oath, saying: You shall not see my face, unless you bring your youngest brother with you.", [.«juda», .«judah»], []⟩, -- Gen.43.3
   ⟨"If therefore thou wilt send him with us, we will set out together, and will buy necessaries for thee.", [], []⟩, -- Gen.43.4
   ⟨"But if thou wilt not, we will not go: for the man, as we have often said, declared unto us, saying: You shall not see my face without your youngest brother.", [], []⟩, -- Gen.43.5
@@ -1443,7 +1443,7 @@ def chapter43 : Chapter := #[
   ⟨"He did as he was commanded, and brought the men into the house.", [.«joseph»], []⟩, -- Gen.43.17
   ⟨"And they being much afraid, said there one to another: Because of the money, which we carried back the first time in our sacks, we are brought in: that he may bring upon us a false accusation, and by violence make slaves of us and our asses.", [.«joseph»], []⟩, -- Gen.43.18
   ⟨"Wherefore going up to the steward of the house, at the door,", [.«joseph»], []⟩, -- Gen.43.19
-  ⟨"They said: Sir, we desire thee to hear us: We came down once before to buy food:", [.«sir»], []⟩, -- Gen.43.20
+  ⟨"They said: Sir, we desire thee to hear us: We came down once before to buy food:", [], []⟩, -- Gen.43.20
   ⟨"And when we had bought, and come to the inn, we opened our sacks, and found our money in the mouths of the sacks: which we have now brought again in the same weight.", [], []⟩, -- Gen.43.21
   ⟨"And we have brought other money besides, to buy what we want: we cannot tell who put it in our bags.", [], []⟩, -- Gen.43.22
   ⟨"But he answered: Peace be with you, fear not: your God, and the God of your father hath given you treasure in your sacks. For the money, which you gave me, I have for good. And he brought Simeon out to them.", [.«god», .«lord», .«simeon», .«simeon-douay»], []⟩, -- Gen.43.23
@@ -1452,16 +1452,16 @@ def chapter43 : Chapter := #[
   ⟨"Then Joseph came into his house, and they offered him the presents holding them in their hands, and they bowed down with their face to the ground.", [.«joseph», .«joseph-douay»], []⟩, -- Gen.43.26
   ⟨"But he, courteously saluting them again, asked them, saying: Is the old man your father in health, of whom you told me? Is he yet living?", [], []⟩, -- Gen.43.27
   ⟨"And they answered: Thy servant our father is in health, he is yet living. And bowing themselves they made obeisance to him.", [], []⟩, -- Gen.43.28
-  ⟨"And Joseph lifting up his eyes, saw Benjamin his brother, by the same mother, and said: Is this your young brother, of whom you told me? And he said: God be gracious to thee, my son.", [.«benjamin», .«benjamin-douay», .«god», .«joseph-douay», .«lord»], []⟩, -- Gen.43.29
+  ⟨"And Joseph lifting up his eyes, saw Benjamin his brother, by the same mother, and said: Is this your young brother, of whom you told me? And he said: God be gracious to thee, my son.", [.«benjamin», .«benjamin-douay», .«god», .«joseph», .«joseph-douay», .«lord»], []⟩, -- Gen.43.29
   ⟨"And he made haste because his heart was moved upon his brother, and tears gushed out: and going into his chamber he wept.", [.«joseph»], []⟩, -- Gen.43.30
   ⟨"And when he had washed his face, coming out again, he refrained himself, and said: Set bread on the table.", [], []⟩, -- Gen.43.31
-  ⟨"And when it was set on, for Joseph apart, and for his brethren apart, for the Egyptians also that ate with him, apart, (for it is unlawful for the Egyptians to eat with the Hebrews, and they think such a feast profane):", [.«egypt», .«egyptians», .«hebrews», .«hebrews-douay», .«joseph-douay»], []⟩, -- Gen.43.32
+  ⟨"And when it was set on, for Joseph apart, and for his brethren apart, for the Egyptians also that ate with him, apart, (for it is unlawful for the Egyptians to eat with the Hebrews, and they think such a feast profane):", [.«egypt», .«egyptians», .«hebrews», .«hebrews-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.43.32
   ⟨"They sat before him, the firstborn according to his birthright, and the youngest according to his age. And they wondered very much:", [], []⟩, -- Gen.43.33
   ⟨"Taking the messes which they received of him: and the greater mess came to Benjamin, so that it exceeded by five parts. And they drank, and were merry with him.", [.«benjamin», .«benjamin-douay»], []⟩ -- Gen.43.34
 ]
 
 def chapter44 : Chapter := #[
-  ⟨"And Joseph commanded the steward of his house, saying: Fill their sacks with corn, as much as they can hold: and put the money of every one in the top of his sack.", [.«joseph-douay»], []⟩, -- Gen.44.1
+  ⟨"And Joseph commanded the steward of his house, saying: Fill their sacks with corn, as much as they can hold: and put the money of every one in the top of his sack.", [.«joseph», .«joseph-douay»], []⟩, -- Gen.44.1
   ⟨"And in the mouth of the younger’s sack put my silver cup, and the price which he gave for the wheat. And it was so done.", [.«joseph»], []⟩, -- Gen.44.2
   ⟨"And when the morning arose, they were sent away with their asses.", [], []⟩, -- Gen.44.3
   ⟨"And when they were now departed out of the city, and had gone forward a little way; Joseph sending for the steward of his house, said: Arise, and pursue after the men: and when thou hast overtaken them, say to them: Why have you returned evil for good?", [.«joseph», .«joseph-douay»], []⟩, -- Gen.44.4
@@ -1477,7 +1477,7 @@ def chapter44 : Chapter := #[
   ⟨"And Juda at the head of his brethren went in to Joseph, (for he was not yet gone out of the place), and they altogether fell down before him on the ground.", [.«joseph», .«joseph-douay», .«juda», .«judah»], []⟩, -- Gen.44.14
   ⟨"And he said to them: Why would you do so? know you not that there is no one like me in the science of divining.", [.«joseph»], []⟩, -- Gen.44.15
   ⟨"And Juda said to him: What shall we answer my lord? or what shall we say, or be able justly to allege? God hath found out the iniquity of thy servants: behold, we are all bondmen to my lord, both we, and he with whom the cup was found.", [.«god», .«juda», .«judah», .«lord»], []⟩, -- Gen.44.16
-  ⟨"Joseph answered: God forbid that I should do so: he that stole the cup, he shall be my bondman: and go you away free to your father.", [.«god», .«joseph-douay», .«lord»], []⟩, -- Gen.44.17
+  ⟨"Joseph answered: God forbid that I should do so: he that stole the cup, he shall be my bondman: and go you away free to your father.", [.«god», .«joseph», .«joseph-douay», .«lord»], []⟩, -- Gen.44.17
   ⟨"Then Juda coming nearer, said boldly: I beseech thee, my lord, let thy servant speak a word in thy ears, and be not angry with thy servant: for after Pharao thou art,", [.«juda», .«judah», .«pharao», .«pharaoh-h6547h»], []⟩, -- Gen.44.18
   ⟨"My lord. Thou didst ask thy servants the first time: Have you a father or a brother?", [], []⟩, -- Gen.44.19
   ⟨"And we answered thee, my lord: We have a father an old man, and a young boy, that was born in his old age; whose brother by the mother is dead: and he alone is left of his mother, and his father loveth him tenderly.", [], []⟩, -- Gen.44.20
@@ -1512,7 +1512,7 @@ def chapter45 : Chapter := #[
   ⟨"Behold, your eyes, and the eyes of my brother Benjamin see that it is my mouth that speaketh to you.", [.«benjamin», .«benjamin-douay»], []⟩, -- Gen.45.12
   ⟨"You shall tell my father of all my glory, and all things that you have seen in Egypt: make haste and bring him to me.", [.«egypt», .«egypt-douay»], []⟩, -- Gen.45.13
   ⟨"And falling upon the neck of his brother Benjamin, he embraced him and wept: and Benjamin in like manner wept also on his neck.", [.«benjamin», .«benjamin-douay»], []⟩, -- Gen.45.14
-  ⟨"And Joseph kissed all his brethren, and wept upon every one of them: after which they were emboldened to speak to him.", [.«joseph-douay»], []⟩, -- Gen.45.15
+  ⟨"And Joseph kissed all his brethren, and wept upon every one of them: after which they were emboldened to speak to him.", [.«joseph», .«joseph-douay»], []⟩, -- Gen.45.15
   ⟨"And it was heard, and the fame was abroad in the king’s court: The brethren of Joseph are come: and Pharao with all his family was glad.", [.«joseph», .«joseph-douay», .«pharao», .«pharaoh-h6547h»], []⟩, -- Gen.45.16
   ⟨"And he spoke to Joseph that he should give orders to his brethren, saying: Load your beasts, and go into the land of Chanaan.", [.«canaan», .«chanaan», .«joseph», .«joseph-douay», .«pharaoh-h6547h»], []⟩, -- Gen.45.17
   ⟨"And bring away from thence your father and kindred, and come to me: and I will give you all the good things of Egypt, that you may eat the marrow of the land.", [.«egypt», .«egypt-douay»], []⟩, -- Gen.45.18
@@ -1523,7 +1523,7 @@ def chapter45 : Chapter := #[
   ⟨"Sending to his father as much money and raiment, adding besides ten he asses to carry off all the riches of Egypt, and as many she asses, carrying wheat and bread for the journey.", [.«egypt», .«egypt-douay»], []⟩, -- Gen.45.23
   ⟨"So he sent away his brethren, and at their departing said to them: Be not angry in the way.", [], []⟩, -- Gen.45.24
   ⟨"And they went up out of Egypt, and came into the land of Chanaan to their father Jacob.", [.«canaan», .«chanaan», .«egypt», .«egypt-douay», .«israel», .«jacob-douay»], []⟩, -- Gen.45.25
-  ⟨"And they told him, saying: Joseph thy son is living: and he is ruler in all the land of Egypt. Which when Jacob heard, he awaked as it were out of a deep sleep, yet did not believe them.", [.«egypt», .«egypt-douay», .«jacob-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.45.26
+  ⟨"And they told him, saying: Joseph thy son is living: and he is ruler in all the land of Egypt. Which when Jacob heard, he awaked as it were out of a deep sleep, yet did not believe them.", [.«egypt», .«egypt-douay», .«israel», .«jacob-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.45.26
   ⟨"They, on the other side, told the whole order of the thing. And when he saw the wagons and all that he had sent his spirit revived,", [.«israel», .«joseph»], []⟩, -- Gen.45.27
   ⟨"And he said: It is enough for me, if Joseph my son be yet living: I will go and see him before I die.", [.«israel», .«joseph», .«joseph-douay»], []⟩ -- Gen.45.28
 ]
@@ -1543,7 +1543,7 @@ def chapter46 : Chapter := #[
   ⟨"The sons of Juda: Her and Onan and Sela and Phares and Zara. And Her and Onan died in the land of Chanaan. And sons were born to Phares: Hesron and Hamul.", [.«canaan», .«chanaan», .«er», .«hamul», .«hesron», .«hezron», .«juda», .«judah», .«onan», .«perez», .«shelah-h7956», .«zerah»], []⟩, -- Gen.46.12
   ⟨"The sons of Issachar: Thola and Phua and Job and Semron.", [.«issachar», .«jashub», .«job-douay», .«phua», .«puah», .«semron», .«shimron», .«thola», .«tola»], []⟩, -- Gen.46.13
   ⟨"The sons of Zabulon: Sared and Elon and Jahelel.", [.«elon-h0356h», .«jahelel», .«jahleel», .«sared», .«sered», .«zebulun»], []⟩, -- Gen.46.14
-  ⟨"These are the sons of Lia, whom she bore in Mesopotamia of Syria, with Dina his daughter. All the souls of her sons and daughters, thirty-three.", [.«dina», .«dinah», .«israel», .«leah», .«lia», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.46.15
+  ⟨"These are the sons of Lia, whom she bore in Mesopotamia of Syria, with Dina his daughter. All the souls of her sons and daughters, thirty-three.", [.«dina», .«dinah», .«israel», .«leah», .«lia», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«syria-douay»], []⟩, -- Gen.46.15
   ⟨"The sons of Gad: Sephian and Haggi and Suni and Esebon and Heri and Arodi and Areli.", [.«areli», .«arod», .«eri», .«esebon», .«ezbon», .«gad», .«haggi», .«heri», .«sephian», .«shuni», .«suni», .«ziphion»], []⟩, -- Gen.46.16
   ⟨"The sons of Aser: Jamne and Jesua and Jessuri and Beria, and Sara their sister. The sons of Beria: Heber and Melchiel.", [.«asher», .«beria», .«beriah», .«heber», .«ishvah», .«ishvi», .«jamne», .«jessuri», .«jesua», .«malchiel», .«melchiel», .«sara», .«serah»], []⟩, -- Gen.46.17
   ⟨"These are the sons of Zelpha, whom Laban gave to Lia his daughter. And these she bore to Jacob, sixteen souls.", [.«israel», .«jacob-douay», .«laban», .«leah», .«lia», .«zelpha», .«zilpah»], []⟩, -- Gen.46.18
@@ -1595,7 +1595,7 @@ def chapter47 : Chapter := #[
   ⟨"So Israel dwelt in Egypt, that is, in the land of Gessen, and possessed it: and grew, and was multiplied exceedingly.", [.«egypt», .«egypt-douay», .«gessen», .«goshen», .«israel», .«israel-douay»], []⟩, -- Gen.47.27
   ⟨"And he lived in it seventeen years: and all the days of his life came to a hundred and forty-seven years.", [.«egypt», .«israel»], []⟩, -- Gen.47.28
   ⟨"And when he saw that the day of his death drew nigh, he called his son Joseph, and said to him: If I have found favour in thy sight, put thy hand under my thigh; and thou shalt shew me this kindness and truth, not to bury me in Egypt:", [.«egypt», .«egypt-douay», .«israel», .«joseph», .«joseph-douay»], []⟩, -- Gen.47.29
-  ⟨"But I will sleep with my fathers, and thou shalt take me away out of this land, and bury me in the burying place of my ancestors. And Joseph answered him: I will do what thou hast commanded.", [.«egypt», .«joseph-douay»], []⟩, -- Gen.47.30
+  ⟨"But I will sleep with my fathers, and thou shalt take me away out of this land, and bury me in the burying place of my ancestors. And Joseph answered him: I will do what thou hast commanded.", [.«egypt», .«joseph», .«joseph-douay»], []⟩, -- Gen.47.30
   ⟨"And he said: Swear then to me. And as he was swearing, Israel adored God, turning to the bed’s head.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩ -- Gen.47.31
 ]
 
@@ -1606,7 +1606,7 @@ def chapter48 : Chapter := #[
   ⟨"And he said: I will cause thee to increase and multiply, and I will make of thee a multitude of people: and I will give this land to thee, and to thy seed after thee for an everlasting possession.", [], []⟩, -- Gen.48.4
   ⟨"So thy two sons who were born to thee in the land of Egypt before I came hither to thee, shall be mine: Ephraim and Manasses shall be reputed to me as Ruben and Simeon.", [.«egypt», .«egypt-douay», .«ephraim», .«ephraim-douay», .«manasseh», .«manasses», .«reuben», .«ruben», .«simeon», .«simeon-douay»], []⟩, -- Gen.48.5
   ⟨"But the rest whom thou shalt have after them, shall be thine, and shall be called by the name of their brethren in their possessions.", [], []⟩, -- Gen.48.6
-  ⟨"For, when I came out of Mesopotamia, Rachel died from me in the land of Chanaan in the very journey, and it was springtime: and I was going to Ephrata, and I buried her near the way of Ephrata, which by another name is called Bethlehem.", [.«bethlehem», .«canaan», .«chanaan», .«ephrata», .«mesopotamia-douay», .«paddan», .«rachel»], []⟩, -- Gen.48.7
+  ⟨"For, when I came out of Mesopotamia, Rachel died from me in the land of Chanaan in the very journey, and it was springtime: and I was going to Ephrata, and I buried her near the way of Ephrata, which by another name is called Bethlehem.", [.«bethlehem», .«canaan», .«chanaan», .«ephrata», .«mesopotamia», .«mesopotamia-douay», .«paddan», .«rachel»], []⟩, -- Gen.48.7
   ⟨"Then seeing his sons, he said to him: Who are these?", [.«israel», .«joseph»], []⟩, -- Gen.48.8
   ⟨"He answered: They are my sons, whom God hath given me in this place. And he said: Bring them to me that I may bless them.", [.«god», .«joseph», .«lord»], []⟩, -- Gen.48.9
   ⟨"For Israel’s eyes were dim by reason of his great age, and he could not see clearly. And when they were brought to him, he kissed and embraced them.", [.«israel», .«israel-douay»], []⟩, -- Gen.48.10
@@ -1614,7 +1614,7 @@ def chapter48 : Chapter := #[
   ⟨"And when Joseph had taken them from his father’s lap, he bowed down with his face to the ground.", [.«joseph», .«joseph-douay»], []⟩, -- Gen.48.12
   ⟨"And he set Ephraim on his right hand, that is, towards the left hand of Israel; but Manasses on his left hand, to wit, towards his father’s right hand, and brought them near to him.", [.«ephraim», .«ephraim-douay», .«israel», .«israel-douay», .«joseph», .«manasseh», .«manasses»], []⟩, -- Gen.48.13
   ⟨"But he stretching forth his right hand, put it upon the head of Ephraim the younger brother; and the left upon the head of Manasses who was the elder, changing his hands.", [.«ephraim», .«ephraim-douay», .«israel», .«manasseh», .«manasses»], []⟩, -- Gen.48.14
-  ⟨"And Jacob blessed the sons of Joseph, and said: God, in whose sight my fathers Abraham and Isaac walked, God that feedeth me from my youth until this day;", [.«abraham», .«abraham-douay», .«god», .«isaac», .«isaac-douay», .«jacob-douay», .«joseph», .«joseph-douay», .«lord»], []⟩, -- Gen.48.15
+  ⟨"And Jacob blessed the sons of Joseph, and said: God, in whose sight my fathers Abraham and Isaac walked, God that feedeth me from my youth until this day;", [.«abraham», .«abraham-douay», .«god», .«isaac», .«isaac-douay», .«israel», .«jacob-douay», .«joseph», .«joseph-douay», .«lord»], []⟩, -- Gen.48.15
   ⟨"The angel that delivereth me from all evils, bless these boys: and let my name be called upon them, and the names of my fathers Abraham, and Isaac, and may they grow into a multitude upon the earth.", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay»], []⟩, -- Gen.48.16
   ⟨"And Joseph seeing that his father had put his right hand upon the head of Ephraim, was much displeased: and taking his father’s hand he tried to lift it from Ephraim’s head, and to remove it to the head of Manasses.", [.«ephraim», .«ephraim-douay», .«joseph», .«joseph-douay», .«manasseh», .«manasses»], []⟩, -- Gen.48.17
   ⟨"And he said to his father: It should not be so, my father: for this is the firstborn, put thy right hand upon his head.", [.«joseph»], []⟩, -- Gen.48.18
@@ -1671,7 +1671,7 @@ def chapter50 : Chapter := #[
   ⟨"He had also in his train chariots and horsemen: and it was a great company.", [], []⟩, -- Gen.50.9
   ⟨"And they came to the threshingfloor of Atad, which is situated beyond the Jordan: where celebrating the exequies with a great and vehement lamentation, they spent full seven days.", [.«atad», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River»]⟩, -- Gen.50.10
   ⟨"And when the inhabitants of Chanaan saw this, they said: This is a great mourning to the Egyptians. And therefore the name of that place was called, The mourning of Egypt.", [.«atad», .«canaan», .«chanaan», .«egypt», .«egypt-douay», .«egyptians», .«jordan»], [.«Jordan River»]⟩, -- Gen.50.11
-  ⟨"So the sons of Jacob did as he had commanded them.", [.«jacob-douay»], []⟩, -- Gen.50.12
+  ⟨"So the sons of Jacob did as he had commanded them.", [.«israel», .«jacob-douay»], []⟩, -- Gen.50.12
   ⟨"And carrying him into the land of Chanaan, they buried him in the double cave which Abraham had bought together with the field for a possession of a buryingplace, of Ephron the Hethite over against Mambre.", [.«abraham», .«abraham-douay», .«canaan», .«chanaan», .«ephron», .«ephron-douay», .«heth», .«hethite», .«machpelah», .«mambre», .«mamre»], []⟩, -- Gen.50.13
   ⟨"And Joseph returned into Egypt with his brethren, and all that were in his company, after he had buried his father.", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.50.14
   ⟨"Now he being dead, his brethren were afraid, and talked one with another: Lest perhaps he should remember the wrong he suffered, and requite us all the evil that we did to him.", [.«joseph»], []⟩, -- Gen.50.15

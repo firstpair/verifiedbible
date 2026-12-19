@@ -159,13 +159,13 @@ theorem habit :
     ∃ changes : Catalog.Entry → Prop, ∃ spots : Prop, ∃ reforms : Catalog.Entry → Prop, ((changes Catalog.cush ∨ spots) → reforms Catalog.jerusalem) ∧ ¬ changes Catalog.cush ∧ ¬ spots ∧ reforms Catalog.jerusalem := by
   exact ⟨fun _ => False,False,fun _ => True,fun _ => trivial,id,id,trivial⟩
 
-/-! Jer.14.1 Jer.14.2 Jer.14.3 Jer.14.4 | jeremiah judah jerusalem | How much water could the servants bring back to Jerusalem by increasing the number of vessels?
-The drought word comes to Jeremias. Juda mourns and the cry of Jerusalem rises as the vessels come back empty and the farmers cover their heads. Summing any list of those empty vessels gives the same result. -/
-theorem emptyPots (announces : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
-    (word : announces Catalog.jeremiah Catalog.judah Catalog.jerusalem)
+/-! Jer.14.1 Jer.14.2 Jer.14.3 Jer.14.4 | jeremiah judah judea jerusalem | How much water could the servants bring back by increasing the number of empty vessels?
+The word about drought comes to Jeremias. Judea mourns and the cry of Jerusalem rises. Using the two place names alongside the heading for Juda, summing any list of empty vessels gives the same result. -/
+theorem emptyPots (announces : Talmud.Person → Talmud.Person → Catalog.Entry → Catalog.Entry → Prop)
+    (word : announces Catalog.jeremiah Catalog.judah Catalog.judea Catalog.jerusalem)
     (loads : List Nat)
     (dry : ∀ v ∈ loads, v = 0) :
-    announces Catalog.jeremiah Catalog.judah Catalog.jerusalem ∧ loads.sum = 0 := by
+    announces Catalog.jeremiah Catalog.judah Catalog.judea Catalog.jerusalem ∧ loads.sum = 0 := by
   refine ⟨word,?_⟩
   induction loads with
   | nil => rfl

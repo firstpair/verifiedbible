@@ -394,7 +394,7 @@ def chapter13 : Chapter := #[
 
 def chapter14 : Chapter := #[
   ⟨"The Word of the Lord that came to Jeremias concerning the words of the drought.", [.«jeremiah», .«jeremias», .«lord», .«lord-douay»], [.«Water in Jeremiah»]⟩, -- Jer.14.1
-  ⟨"Judea hath mourned, and the gates thereof are fallen, and are become obscure on the ground, and the cry of Jerusalem is gone up.", [.«jerusalem», .«jerusalem-douay», .«judah», .«judea-douay»], [.«Water in Jeremiah»]⟩, -- Jer.14.2
+  ⟨"Judea hath mourned, and the gates thereof are fallen, and are become obscure on the ground, and the cry of Jerusalem is gone up.", [.«jerusalem», .«jerusalem-douay», .«judah», .«judea», .«judea-douay»], [.«Water in Jeremiah»]⟩, -- Jer.14.2
   ⟨"The great ones sent their inferiors to the water: they came to draw, they found no water, they carried back their vessels empty: they were confounded and afflicted, and covered their heads.", [], [.«Wells & water», .«Water in Jeremiah»]⟩, -- Jer.14.3
   ⟨"For the destruction of the land, because there came no rain upon the earth, the husbandmen were confounded, they covered their heads.", [], [.«Water in Jeremiah»]⟩, -- Jer.14.4
   ⟨"Yea, the hind also brought forth in the field, and left it, because there was no grass.", [], [.«Water in Jeremiah»]⟩, -- Jer.14.5
@@ -627,7 +627,7 @@ def chapter23 : Chapter := #[
   ⟨"And I have seen the likeness of adulterers, and the way of lying in the prophets of Jerusalem: and they strengthened the hand of the wicked, that no man should return from his evil doings: they are all become unto me as Sodom, and the inhabitants thereof as Gomorrha.", [.«gomorrah», .«jerusalem», .«jerusalem-douay», .«sodom»], []⟩, -- Jer.23.14
   ⟨"Therefore thus saith the Lord of hosts to the prophets: Behold I will feed them with wormwood, and I will give them gall to drink: for from the prophets of Jerusalem corruption has gone forth into all the land.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], [.«Water in Jeremiah»]⟩, -- Jer.23.15
   ⟨"Thus saith the Lord of hosts: Hearken not to the words of the prophets that prophesy to you, and deceive you: they speak a vision of their own heart, and not out of the mouth of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Jer.23.16
-  ⟨"They say to them that blaspheme me: The Lord hath said: You shall have peace: and to every one that walketh in the perverseness of his own heart, they have said: No evil shall come to you.", [.«lord», .«lord-douay», .«no»], []⟩, -- Jer.23.17
+  ⟨"They say to them that blaspheme me: The Lord hath said: You shall have peace: and to every one that walketh in the perverseness of his own heart, they have said: No evil shall come to you.", [.«lord», .«lord-douay»], []⟩, -- Jer.23.17
   ⟨"For who hath stood in the counsel of the Lord, and hath seen and heard his word? Who hath considered his word and heard it?", [.«lord», .«lord-douay»], []⟩, -- Jer.23.18
   ⟨"Behold the whirlwind of the Lord’s indignation shall come forth, and a tempest shall break out and come upon the head of the wicked.", [.«lord», .«lord-douay»], [.«Floods & storms», .«Water in Jeremiah»]⟩, -- Jer.23.19
   ⟨"The wrath of the Lord shall not return till he execute it, and till he accomplish the thought of his heart: in the latter days you shall understand his counsel.", [.«lord», .«lord-douay»], [.«Water in Jeremiah»]⟩, -- Jer.23.20
@@ -1171,7 +1171,7 @@ def chapter42 : Chapter := #[
   ⟨"Fear not because of the king of Babylon, of whom you are greatly afraid: fear him not, saith the Lord: for I am with you, to save you, and to deliver you from his hand.", [.«babylon», .«babylon-douay», .«lord», .«lord-douay»], []⟩, -- Jer.42.11
   ⟨"And I will shew mercies to you, and will take pity on you, and will cause you to dwell in your own land.", [], []⟩, -- Jer.42.12
   ⟨"But if you say: We will not dwell in this land, neither will we hearken to the voice of the Lord our God,", [.«god», .«lord», .«lord-douay»], []⟩, -- Jer.42.13
-  ⟨"Saying: No, but we will go into the land of Egypt: where we shall see no war, nor hear the sound of the trumpet, nor suffer hunger: and there we will dwell.", [.«egypt», .«egypt-douay», .«no»], []⟩, -- Jer.42.14
+  ⟨"Saying: No, but we will go into the land of Egypt: where we shall see no war, nor hear the sound of the trumpet, nor suffer hunger: and there we will dwell.", [.«egypt», .«egypt-douay»], []⟩, -- Jer.42.14
   ⟨"For this now hear the word of the Lord, ye remnant of Juda: Thus saith the Lord of hosts, the God of Israel: If you set your faces to go into Egypt, and enter in to dwell there:", [.«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Jer.42.15
   ⟨"The sword which you fear, shall overtake you there in the land of Egypt: and the famine, whereof you are afraid, shall cleave to you in Egypt, and there you shall die.", [.«egypt», .«egypt-douay»], []⟩, -- Jer.42.16
   ⟨"And all the men that set their faces to go into Egypt, to dwell there, shall die by the sword, and by famine, and by pestilence: none of them shall remain, nor escape from the face of the evil that I will bring upon them.", [.«egypt», .«egypt-douay»], []⟩, -- Jer.42.17

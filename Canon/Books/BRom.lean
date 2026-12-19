@@ -82,7 +82,7 @@ def chapter3 : Chapter := #[
   ⟨"(I speak according to man.) God forbid: otherwise how shall God judge this world?", [.«god», .«lord»], []⟩, -- Rom.3.6
   ⟨"For if the truth of God hath more abounded through my lie, unto his glory, why am I also yet judged as a sinner?", [.«god», .«lord»], []⟩, -- Rom.3.7
   ⟨"And not rather (as we are slandered, and as some affirm that we say) let us do evil, that there may come good? whose damnation is just.", [], []⟩, -- Rom.3.8
-  ⟨"What then? Do we excel them? No, not so. For we have charged both Jews, and Greeks, that they are all under sin.", [.«greeks», .«greeks-nt», .«jews», .«judah», .«no»], []⟩, -- Rom.3.9
+  ⟨"What then? Do we excel them? No, not so. For we have charged both Jews, and Greeks, that they are all under sin.", [.«greeks», .«greeks-nt», .«jews», .«judah»], []⟩, -- Rom.3.9
   ⟨"As it is written: There is not any man just.", [], []⟩, -- Rom.3.10
   ⟨"There is none that understandeth, there is none that seeketh after God.", [.«god», .«lord»], []⟩, -- Rom.3.11
   ⟨"All have turned out of the way; they are become unprofitable together: there is none that doth good, there is not so much as one.", [], []⟩, -- Rom.3.12
@@ -100,7 +100,7 @@ def chapter3 : Chapter := #[
   ⟨"Being justified freely by his grace, through the redemption, that is in Christ Jesus,", [.«jesus», .«jesus-douay»], []⟩, -- Rom.3.24
   ⟨"Whom God hath proposed to be a propitiation, through faith in his blood, to the shewing of his justice, for the remission of former sins,", [.«god», .«lord»], []⟩, -- Rom.3.25
   ⟨"Through the forbearance of God, for the shewing of his justice in this time; that he himself may be just, and the justifier of him, who is of the faith of Jesus Christ.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Rom.3.26
-  ⟨"Where is then thy boasting? It is excluded. By what law? Of works? No, but by the law of faith.", [.«no»], []⟩, -- Rom.3.27
+  ⟨"Where is then thy boasting? It is excluded. By what law? Of works? No, but by the law of faith.", [], []⟩, -- Rom.3.27
   ⟨"For we account a man to be justified by faith, without the works of the law.", [], []⟩, -- Rom.3.28
   ⟨"Is he the God of the Jews only? Is he not also of the Gentiles? Yes, of the Gentiles also.", [.«gentile», .«god», .«jews», .«judah», .«lord»], []⟩, -- Rom.3.29
   ⟨"For it is one God, that justifieth circumcision by faith, and uncircumcision through faith.", [.«god», .«lord»], []⟩, -- Rom.3.30

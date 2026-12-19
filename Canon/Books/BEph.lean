@@ -100,7 +100,7 @@ def chapter4 : Chapter := #[
   ⟨"From whom the whole body, being compacted and fitly joined together, by what every joint supplieth, according to the operation in the measure of every part, maketh increase of the body, unto the edifying of itself in charity.", [], []⟩, -- Eph.4.16
   ⟨"This then I say and testify in the Lord: That henceforward you walk not as also the Gentiles walk in the vanity of their mind,", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Eph.4.17
   ⟨"Having their understanding darkened, being alienated from the life of God through the ignorance that is in them, because of the blindness of their hearts.", [.«god», .«lord»], []⟩, -- Eph.4.18
-  ⟨"Who despairing, have given themselves up to lasciviousness, unto the working of all uncleanness, unto the working of all uncleanness, unto covetousness.", [], []⟩, -- Eph.4.19
+  ⟨"Who despairing, have given themselves up to lasciviousness, unto the working of all uncleanness, unto covetousness.", [], []⟩, -- Eph.4.19
   ⟨"But you have not so learned Christ;", [.«jesus»], []⟩, -- Eph.4.20
   ⟨"If so be that you have heard him, and have been taught in him, as the truth is in Jesus:", [.«jesus», .«jesus-douay»], []⟩, -- Eph.4.21
   ⟨"To put off, according to former conversation, the old man, who is corrupted according to the desire of error.", [], []⟩, -- Eph.4.22

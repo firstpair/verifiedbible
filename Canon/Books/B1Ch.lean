@@ -14,7 +14,7 @@ def chapter1 : Chapter := #[
   ⟨"The sons of Japheth: Gomer, and Magog, and Madai, and Javan, Thubal, Mosoch, Thiras.", [.«gomer», .«japheth», .«japheth-douay», .«javan», .«madai», .«magog-h4031g», .«meshech-h4902g», .«mosoch», .«thiras», .«thubal», .«tiras», .«tubal-h8422g»], []⟩, -- 1Ch.1.5
   ⟨"And the sons of Gomer: Ascenez, and Riphath, and Thogorma.", [.«ascenez», .«ashkenaz», .«gomer», .«riphath», .«thogorma», .«togarmah»], []⟩, -- 1Ch.1.6
   ⟨"And the sons of Javan: Elisa and Tharsis, Cethim and Dodanim.", [.«cethim», .«dodanim», .«elisa», .«elishah», .«javan», .«kittim», .«tarshish-h8659g», .«tharsis»], []⟩, -- 1Ch.1.7
-  ⟨"The sons of Cham: Chus, and Mesrai, and Phut, and Chaanan.", [.«canaan-h3667g», .«chaanan», .«chus», .«cush-h3568g», .«egypt-h4714h», .«ham», .«mesrai», .«put»], []⟩, -- 1Ch.1.8
+  ⟨"The sons of Cham: Chus, and Mesrai, and Phut, and Chanaan.", [.«canaan-h3667g», .«chanaan», .«chus», .«cush-h3568g», .«egypt-h4714h», .«ham», .«mesrai», .«put»], []⟩, -- 1Ch.1.8
   ⟨"And the sons of Chus: Saba, and Hevila, Sabatha, and Regma, and Sabathaca. And the sons of Regma: Saba, and Dadan.", [.«chus», .«cush-h3568g», .«dadan», .«dedan-h1719b», .«havilah-h2341h», .«hevila», .«raamah», .«regma», .«saba», .«sabatha», .«sabathaca», .«sabtah», .«sabteca», .«seba», .«sheba-h7614g»], []⟩, -- 1Ch.1.9
   ⟨"Now Chus begot Nemrod: he began to be mighty upon earth.", [.«chus», .«cush-h3568g», .«nemrod», .«nimrod»], []⟩, -- 1Ch.1.10
   ⟨"But Mesraim begot Ludim, and Anamim, and Laabim, and Nephtuim,", [.«anamim», .«egypt-h4714h», .«laabim», .«lehabim», .«ludim», .«mesraim», .«naphtuhim», .«nephtuim»], []⟩, -- 1Ch.1.11
@@ -44,12 +44,12 @@ def chapter1 : Chapter := #[
   ⟨"The sons of Esau: Eliphaz, Rahuel, Jehus, Ihelom, and Core.", [.«core», .«eliphaz», .«esau», .«esau-douay», .«ihelom», .«jalam», .«jehus», .«jeush», .«korah-h7141g», .«rahuel», .«reuel»], []⟩, -- 1Ch.1.35
   ⟨"The sons of Eliphaz: Theman, Omar, Sephi, Gathan, Cenez, and by Thamna, Amalec.", [.«a-wife-of-eliphaz», .«amalec», .«amalek», .«cenez», .«eliphaz», .«gatam», .«gathan», .«kenaz-h7073g», .«omar», .«sephi», .«teman», .«thamna», .«theman», .«timna», .«zepho»], []⟩, -- 1Ch.1.36
   ⟨"The sons of Rahuel: Nahath, Zara, Samma, Meza.", [.«meza», .«mizzah», .«nahath», .«rahuel», .«reuel», .«samma», .«shammah», .«zerah-h2226g»], []⟩, -- 1Ch.1.37
-  ⟨"The sons of Seir: Lotan. Sobal, Sebeen, Ana, Dison, Eser, Disan.", [.«ana», .«anah», .«disan», .«dishan», .«dishon», .«dison», .«eser», .«ezer», .«lotan», .«sebeen», .«seir-douay», .«seir-h8165b», .«shobal», .«sobal»], []⟩, -- 1Ch.1.38
+  ⟨"The sons of Seir: Lotan. Sobal, Sebeon, Ana, Dison, Eser, Disan.", [.«ana», .«ana-seir», .«disan», .«dishan», .«dishon», .«dison», .«eser», .«ezer», .«lotan», .«sebeon», .«seir-douay», .«seir-h8165b», .«shobal», .«sobal», .«zibeon»], []⟩, -- 1Ch.1.38
   ⟨"The sons of Lotan: Hori, Homam. And the sister of Lotan was Thamna.", [.«hemam», .«hori», .«lotan», .«thamna», .«timna»], []⟩, -- 1Ch.1.39
-  ⟨"The sons of Sobal: Alian, and Manahath, and Ebal, Sephi and Onam. The sons of Sebeon: Aia, and Ana. The son of Ana: Dison.", [.«aia», .«aiah-h0345g», .«alvan», .«ana», .«anah», .«dison», .«ebal», .«manahath», .«onam-h0208g», .«sebeon», .«sephi», .«shepho», .«shobal», .«sobal»], []⟩, -- 1Ch.1.40
-  ⟨"The sons of Dison: Hamram, and Eseban, and Jethran, and Charan.", [.«anah», .«charan», .«cheran», .«dishon», .«dishon-h1787h», .«dison», .«eseban», .«eshban», .«hamram», .«hemdan», .«ithran-h3506g», .«jethran»], []⟩, -- 1Ch.1.41
+  ⟨"The sons of Sobal: Alian, and Manahath, and Ebal, Sephi and Onam. The sons of Sebeon: Aia, and Ana. The son of Ana: Dison.", [.«aia», .«aiah-h0345g», .«alvan», .«ana», .«anah», .«dison», .«ebal», .«manahath», .«onam-h0208g», .«sebeon», .«sephi», .«shepho», .«shobal», .«sobal», .«zibeon»], []⟩, -- 1Ch.1.40
+  ⟨"The sons of Dison: Hamram, and Eseban, and Jethran, and Charan.", [.«charan», .«cheran», .«dishon», .«dishon-h1787h», .«dison», .«eseban», .«eshban», .«hamram», .«hemdan», .«ithran-h3506g», .«jethran»], []⟩, -- 1Ch.1.41
   ⟨"The sons of Eser: Balaan, and Zavan, and Jacan. The sons of Disan: Hus and Aran.", [.«akan», .«aran», .«balaan», .«bilhan», .«disan», .«dishan», .«eser», .«ezer», .«hus», .«uz-h5780i», .«zaavan»], []⟩, -- 1Ch.1.42
-  ⟨"Now these are the kings that reigned in the land of Edom, before there was a king over the children of Israel: Bale the son of Beer: and the name of his city was Denaba.", [.«bale», .«bela-h1106g», .«beor-h1160g», .«denaba», .«dinhabah», .«edom», .«israel», .«israel-douay»], []⟩, -- 1Ch.1.43
+  ⟨"Now these are the kings that reigned in the land of Edom, before there was a king over the children of Israel: Bale the son of Beor: and the name of his city was Denaba.", [.«bale», .«bela-h1106g», .«beor-h1160g», .«denaba», .«dinhabah», .«edom», .«israel», .«israel-douay»], []⟩, -- 1Ch.1.43
   ⟨"And Bale died, and Jobab the son of Zare of Bosra, reigned in his stead.", [.«bale», .«bela-h1106g», .«bosra», .«bozrah», .«jobab», .«zare», .«zerah-h2226h»], []⟩, -- 1Ch.1.44
   ⟨"And when Jobab also was dead, Husam of the land of the Themanites reigned in his stead.", [.«husam», .«husham», .«jobab», .«teman», .«themanites»], []⟩, -- 1Ch.1.45
   ⟨"And Husam also died, and Adad the son of Badad reigned in his stead, and he defeated the Madianites in the land of Moab: and the name of his city was Avith.", [.«adad», .«avith», .«badad», .«bedad», .«hadad-h1908g», .«husam», .«husham», .«madianites», .«midian», .«moab», .«moab-douay»], []⟩, -- 1Ch.1.46
@@ -74,8 +74,8 @@ def chapter2 : Chapter := #[
   ⟨"The sons of Ethan: Azarias,", [.«azariah-h5838i», .«azarias», .«ethan»], []⟩, -- 1Ch.2.8
   ⟨"And the sons of Hesron that were born to him: Jerameel, and Ram, and Calubi.", [.«a-wife-of-hezron», .«caleb-h3612h», .«calubi», .«hesron», .«hezron», .«jerahmeel», .«jerameel», .«ram»], []⟩, -- 1Ch.2.9
   ⟨"And Ram beget Aminadab, and Aminadab beget Nahasson, prince of the children of Juda.", [.«amminadab», .«juda», .«judah», .«nahasson», .«nahshon», .«ram»], []⟩, -- 1Ch.2.10
-  ⟨"And Nahasson beget Salma, the father of Boot.", [.«boaz», .«boot», .«nahasson», .«nahshon», .«salmon»], []⟩, -- 1Ch.2.11
-  ⟨"And Boot beget Obed, and Obed beget Isai.", [.«boaz», .«boot», .«isai», .«jesse», .«obed»], []⟩, -- 1Ch.2.12
+  ⟨"And Nahasson beget Salma, the father of Booz.", [.«boaz», .«nahasson», .«nahshon», .«salmon»], []⟩, -- 1Ch.2.11
+  ⟨"And Booz beget Obed, and Obed beget Isai.", [.«boaz», .«isai», .«jesse», .«obed»], []⟩, -- 1Ch.2.12
   ⟨"And Isai beget Eliab his firstborn, the second Abinadab, the third Simmaa,", [.«abinadab-h0041i», .«eliab», .«isai», .«jesse», .«shimeah», .«simmaa»], []⟩, -- 1Ch.2.13
   ⟨"The fourth, Nathanael, the fifth Raddai,", [.«nethanel-h5417h», .«raddai»], []⟩, -- 1Ch.2.14
   ⟨"The sixth Asom, the seventh David.", [.«asom», .«david», .«david-douay», .«ozem»], []⟩, -- 1Ch.2.15
@@ -127,8 +127,8 @@ def chapter3 : Chapter := #[
   ⟨"The fifth Saphatias of Abital, the sixth Jethrahem of Egla, his wife.", [.«abital», .«egla», .«eglah», .«ithream», .«jethrahem», .«saphatias», .«shephatiah-h8203g»], []⟩, -- 1Ch.3.3
   ⟨"So six sons were born to him in Hebron, where he reigned seven years and six months. And in Jerusalem he reigned three and thirty years.", [.«hebron», .«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ch.3.4
   ⟨"And these sons were born to him in Jerusalem: Simmaa, and Sobab, and Nathan, and Solomon, four of Bethsabee the daughter of Ammiel.", [.«bathsheba», .«bethsabee», .«eliam», .«jerusalem», .«jerusalem-douay», .«nathan-douay», .«nathan-h5416g», .«shammua», .«shobab», .«simmaa», .«sobab», .«solomon», .«solomon-douay»], []⟩, -- 1Ch.3.5
-  ⟨"Jebaar also and Elisama,", [.«elisama», .«elishua», .«elpelet», .«ibhar», .«jebaar»], []⟩, -- 1Ch.3.6
-  ⟨"And Eliphaleeh, and Noge, and Nepheg, and Japhia,", [.«eliphaleeh», .«japhia», .«nepheg», .«nogah», .«noge»], []⟩, -- 1Ch.3.7
+  ⟨"Jebaar also and Elisama,", [.«elisama», .«elishua», .«ibhar», .«jebaar»], []⟩, -- 1Ch.3.6
+  ⟨"And Eliphaleth, and Noge, and Nepheg, and Japhia,", [.«eliphaleth», .«elpelet», .«japhia», .«nepheg», .«nogah», .«noge»], []⟩, -- 1Ch.3.7
   ⟨"And Elisama, and Eliada, and Elipheleth, nine:", [.«eliada», .«eliphelet», .«elipheleth», .«elisama», .«elishama-h0476h»], []⟩, -- 1Ch.3.8
   ⟨"All these the sons of David, beside the sons of the concubines: and they had a sister Thamar.", [.«david», .«david-douay», .«tamar»], []⟩, -- 1Ch.3.9
   ⟨"And Solomon’s son was Roboam: whose son Abia beget Asa. And his son was Josaphat,", [.«abijah», .«asa», .«jehoshaphat», .«rehoboam», .«roboam», .«solomon», .«solomon-douay»], []⟩, -- 1Ch.3.10
@@ -208,7 +208,7 @@ def chapter5 : Chapter := #[
   ⟨"And the children of Gad dwelt over against them in the land of Basan, as far as Selcha:", [.«basan», .«bashan», .«gad», .«salecah», .«selcha»], []⟩, -- 1Ch.5.11
   ⟨"Johel the chief, and Saphan the second: and Janai, and Saphat in Basan.", [.«basan», .«bashan», .«janai», .«joel-h3100k», .«johel», .«saphan», .«saphat», .«shapham», .«shaphat-h8202j»], []⟩, -- 1Ch.5.12
   ⟨"And their brethren according to the houses of their kindreds, were Michael, and Mosollam, and Sebe, and Jorai, and Jacan, and Zie, and Heber, seven.", [.«eber-h5677h», .«jacan», .«jorai», .«meshullam-h4918i», .«michael-h4317h», .«mosollam», .«sebe», .«sheba-h7652g», .«zia», .«zie»], []⟩, -- 1Ch.5.13
-  ⟨"These were the sons of Abihail, the son of Hurl, the son of Jara, the son of Galaad, the son of Michael, the son of Jesisi, the son of Jeddo, the son of But.", [.«abihail-h0032i», .«buz», .«galaad», .«gilead-h1568j», .«huri», .«hurl», .«jahdo», .«jara», .«jaroah», .«jeddo», .«jeshishai», .«jesisi», .«michael-h4317i»], []⟩, -- 1Ch.5.14
+  ⟨"These were the sons of Abihail, the son of Hurl, the son of Jara, the son of Galaad, the son of Michael, the son of Jesisi, the son of Jeddo, the son of Buz.", [.«abihail-h0032i», .«buz», .«galaad», .«gilead-h1568j», .«huri», .«hurl», .«jahdo», .«jara», .«jaroah», .«jeddo», .«jeshishai», .«jesisi», .«michael-h4317i»], []⟩, -- 1Ch.5.14
   ⟨"And their brethren the sons of Abdiel, the son of Guni, chief of the house in their families,", [.«abdiel», .«ahi», .«guni-h1476h»], []⟩, -- 1Ch.5.15
   ⟨"And they dwelt in Galaad, and in Basan and in the towns thereof, and in all the suburbs of Saron, unto the borders.", [.«basan», .«bashan», .«galaad», .«gilead», .«sharon-h8289h»], []⟩, -- 1Ch.5.16
   ⟨"All these were numbered in the days of Joathan king of Juda, and in the days of Jeroboam king of Israel.", [.«israel», .«israel-douay», .«jeroboam-douay», .«jeroboam-h3379h», .«joathan», .«jotham», .«juda», .«judah»], []⟩, -- 1Ch.5.17
@@ -260,7 +260,7 @@ def chapter6 : Chapter := #[
   ⟨"The son of Elcana, the son of Jeroham, the son of Eliel, the son of Thohu,", [.«elcana», .«elihu-h0453g», .«elkanah», .«jeroham», .«thohu», .«tohu»], []⟩, -- 1Ch.6.34
   ⟨"The son of Suph, the son of Elcana, the son of Mahath, the son of Amasai,", [.«ahimoth», .«amasai», .«elcana», .«elkanah-h0511j», .«zuph»], []⟩, -- 1Ch.6.35
   ⟨"The son of Elcana, the son of Johel, the son of Azarias, the son of Sophonias,", [.«azarias», .«elcana», .«elkanah-h0511i», .«johel», .«shaul-h7586j», .«sophonias», .«uriel-h0222g», .«uzziah-h5818h»], []⟩, -- 1Ch.6.36
-  ⟨"The son of Thahath, the son of Asir, the son or Abiasaph, the son of Core,", [.«asir», .«assir», .«core», .«ebiasaph», .«korah», .«tahath», .«thahath»], []⟩, -- 1Ch.6.37
+  ⟨"The son of Thahath, the son of Asir, the son of Abiasaph, the son of Core,", [.«asir», .«assir», .«core», .«ebiasaph», .«korah», .«tahath», .«thahath»], []⟩, -- 1Ch.6.37
   ⟨"The son of Isaar, the son of Caath, the son of Levi, the son of Israel.", [.«caath», .«isaar», .«israel», .«israel-douay», .«izhar», .«kohath», .«levi», .«levi-douay»], []⟩, -- 1Ch.6.38
   ⟨"And his brother Asaph, who stood on his right hand, Asaph the son of Barachias, the son of Samaa.", [.«asaph», .«berechiah», .«samaa», .«shimea-h8092h»], []⟩, -- 1Ch.6.39
   ⟨"The son of Michael, the son of Basaia, the son of Melchia.", [.«baaseiah», .«basaia», .«malchijah-h4441g», .«melchia», .«michael-h4317j»], []⟩, -- 1Ch.6.40
@@ -270,9 +270,9 @@ def chapter6 : Chapter := #[
   ⟨"And the sons of Merari their brethren, on the left hand, Ethan the son of Cusi, the son of Abdi, the son of Meloch,", [.«abdi», .«cusi», .«jeduthun», .«kishi», .«malluch-h4409g», .«meloch», .«merari», .«merari-douay»], []⟩, -- 1Ch.6.44
   ⟨"The son of Hasabia, the son of Amasai, the son of Helcias,", [.«amaziah-h0558i», .«hasabia», .«hashabiah-h2811g», .«helcias», .«hilkiah-h2518i»], []⟩, -- 1Ch.6.45
   ⟨"The son of Amasai, the son of Boni, the son of Somer,", [.«amzi», .«bani-h1137h», .«boni», .«shemer», .«somer»], []⟩, -- 1Ch.6.46
-  ⟨"The son of Moholi, the son of Mud, the son of Merari, the son of Levi.", [.«levi», .«levi-douay», .«mahli-h4249h», .«merari», .«merari-douay», .«moholi», .«mushi»], []⟩, -- 1Ch.6.47
+  ⟨"The son of Moholi, the son of Musi, the son of Merari, the son of Levi.", [.«levi», .«levi-douay», .«mahli-h4249h», .«merari», .«merari-douay», .«moholi», .«mushi», .«musi»], []⟩, -- 1Ch.6.47
   ⟨"Their brethren also the Levites, who were appointed for all the ministry of the tabernacle of the house of the Lord.", [.«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- 1Ch.6.48
-  ⟨"But Aaron and his sons offered burnt offerings upon the altar of holocausts, and upon the altar of incense, for very work of the holy of holies: and to pray for Israel according to all that Moses the servant of God had commanded.", [.«aaron», .«aaron-douay», .«god», .«israel», .«israel-douay», .«lord», .«moses», .«moses-douay», .«most-holy-place»], []⟩, -- 1Ch.6.49
+  ⟨"But Aaron and his sons offered burnt offerings upon the altar of holocausts, and upon the altar of incense, for every work of the holy of holies: and to pray for Israel according to all that Moses the servant of God had commanded.", [.«aaron», .«aaron-douay», .«god», .«israel», .«israel-douay», .«lord», .«moses», .«moses-douay», .«most-holy-place»], []⟩, -- 1Ch.6.49
   ⟨"And these are the sons of Aaron: Eleazar his son, Phinees his son, Abisue his son,", [.«aaron», .«aaron-douay», .«abishua», .«abisue», .«eleazar», .«eleazar-douay», .«phinees», .«phinehas»], []⟩, -- 1Ch.6.50
   ⟨"Bocci his son, Ozi his son, Zarahia his son,", [.«bocci», .«bukki», .«ozi», .«uzzi», .«zarahia», .«zerahiah»], []⟩, -- 1Ch.6.51
   ⟨"Meraioth his son, Amarias his son, Achitob his son,", [.«achitob», .«ahitub-h0285h», .«amariah-h0568g», .«amarias», .«meraioth»], []⟩, -- 1Ch.6.52
@@ -354,15 +354,15 @@ def chapter8 : Chapter := #[
   ⟨"Now Benjamin beget Bale his firstborn, Asbel the second, Ahara the third,", [.«ahara», .«ahiram», .«asbel», .«ashbel», .«bale», .«bela», .«benjamin», .«benjamin-douay»], []⟩, -- 1Ch.8.1
   ⟨"Nohaa the fourth, and Rapha the fifth.", [.«naaman-h5283g», .«nohaa», .«rosh»], []⟩, -- 1Ch.8.2
   ⟨"And the sons of Bale were Addar, and Gera, and Abiud,", [.«abihud», .«addar», .«bale», .«bela», .«gera-h1617i»], []⟩, -- 1Ch.8.3
-  ⟨"And Abisue, and Naamar, and Ahoe,", [.«abishua-h0050h», .«abisue», .«ahoah», .«ahoe», .«naaman-h5283h», .«naamar»], []⟩, -- 1Ch.8.4
+  ⟨"And Abisue, and Naaman, and Ahoe,", [.«abishua-h0050h», .«abisue», .«ahoah», .«ahoe», .«naaman-h5283h»], []⟩, -- 1Ch.8.4
   ⟨"And Gera, and Sephuphan, and Huram.", [.«gera-h1617g», .«huppim», .«muppim», .«sephuphan»], []⟩, -- 1Ch.8.5
-  ⟨"These are the sons of Ahod, heads of families that dwelt in Gabaa, who were removed into Mrtnahsth.", [.«ahod», .«ehud», .«gabaa», .«geba», .«manahath-h4506a», .«mrtnahsth»], []⟩, -- 1Ch.8.6
+  ⟨"These are the sons of Ahod, heads of families that dwelt in Gabaa, who were removed into Manahath.", [.«ahod», .«ehud», .«gabaa», .«geba», .«manahath-h4506a»], []⟩, -- 1Ch.8.6
   ⟨"And Naaman, and Achia, and Gera he removed them, and beget Oza, and Ahiud.", [.«achia», .«ahihud», .«ahijah-h0281k», .«ahiud», .«gera-h1617j», .«naaman-h5283j», .«oza», .«uzza-h5798h»], []⟩, -- 1Ch.8.7
   ⟨"And Saharim begot in the land of Moab, after he sent away Husim and Bara his wives.", [.«baara», .«bara», .«hushim-h2366a», .«husim», .«moab», .«moab-douay», .«saharim», .«shaharaim»], []⟩, -- 1Ch.8.8
   ⟨"And he beget of Hodes his wife Jobab, and Sebia, and Mesa, and Molchom,", [.«hodes», .«hodesh», .«jobab-h3103j», .«malcam», .«mesa», .«mesha-h4331», .«molchom», .«sebia», .«zibia»], []⟩, -- 1Ch.8.9
   ⟨"And Jehus and Sechia, and Marma. These were his sons heads of their families.", [.«jehus», .«jeuz», .«marma», .«mirmah», .«sachia», .«sechia»], []⟩, -- 1Ch.8.10
   ⟨"And Mehusim beget Abitob, and Elphaal.", [.«abitob», .«abitub», .«elpaal», .«elphaal», .«hushim-h2366a», .«mehusim»], []⟩, -- 1Ch.8.11
-  ⟨"And the sons of Elphaal were Heber, and Misaam, and Samad: who built One, and Led, and its daughters.", [.«eber-h5677i», .«elpaal», .«elphaal», .«lod», .«misaam», .«misham», .«ono», .«samad», .«shemed»], []⟩, -- 1Ch.8.12
+  ⟨"And the sons of Elphaal were Heber, and Misaam, and Samad: who built Ono, and Lod, and its daughters.", [.«eber-h5677i», .«elpaal», .«elphaal», .«lod», .«misaam», .«misham», .«ono», .«samad», .«shemed»], []⟩, -- 1Ch.8.12
   ⟨"And Baria, and Sama were heads of their kindreds that dwelt in Aialon: these drove away the inhabitants of Geth.", [.«aialon», .«aijalon», .«baria», .«beriah-h1283i», .«gath», .«geth», .«sama», .«shema-h8087i»], []⟩, -- 1Ch.8.13
   ⟨"And Ahio, and Sesac, and Jerimoth,", [.«ahio-h0283h», .«jeremoth-h3406i», .«sesac», .«shashak»], []⟩, -- 1Ch.8.14
   ⟨"And Zabadia, and Arod, and Heder,", [.«arad-h6166b», .«eder-h5738», .«heder», .«zabadia», .«zebadiah-h2069g»], []⟩, -- 1Ch.8.15
@@ -380,10 +380,10 @@ def chapter8 : Chapter := #[
   ⟨"And Jersia, and Elia, and Zechri, the sons of Jeroham.", [.«elia», .«elijah-h0452h», .«jaareshiah», .«jeroham-h3395h», .«jersia», .«zechri», .«zichri-h2147j»], []⟩, -- 1Ch.8.27
   ⟨"These were the chief fathers, and heads of their families who dwelt in Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ch.8.28
   ⟨"And at Gabaon dwelt Abigabaon, and the name of his wife was Maacha:", [.«abiel», .«abigabaon», .«gabaon», .«gibeon», .«maacah-h4601n», .«maacha»], []⟩, -- 1Ch.8.29
-  ⟨"And his firstborn son Abdon, and Sur, and Cia, and Baal, and Nadab,", [.«abdon-h5658j», .«baal-h1168b», .«cia», .«kish», .«nadab-h5070j», .«zur»], []⟩, -- 1Ch.8.30
+  ⟨"And his firstborn son Abdon, and Sur, and Cis, and Baal, and Nadab,", [.«abdon-h5658j», .«baal-h1168b», .«kish», .«nadab-h5070j», .«zur»], []⟩, -- 1Ch.8.30
   ⟨"And Gedor, and Ahio, and Zacher, and Macelloth:", [.«ahio-h0283i», .«gedor-douay», .«gedor-h1446i», .«macelloth», .«zecher»], []⟩, -- 1Ch.8.31
   ⟨"And Macelloth beget Samaa: and they dwelt over against their brethren in Jerusalem with their brethren.", [.«jerusalem», .«jerusalem-douay», .«macelloth», .«mikloth», .«samaa», .«shimeah-h8039»], []⟩, -- 1Ch.8.32
-  ⟨"And Ner beget Cia, and Cia beget Saul. And Saul begot Jonathan and Melchisua, and Abinadab, and Esbaal.", [.«abiel», .«abinadab», .«cia», .«esbaal», .«ish-bosheth», .«jonathan», .«jonathan-douay», .«kish», .«malchi-shua», .«melchisua», .«saul», .«saul-douay»], []⟩, -- 1Ch.8.33
+  ⟨"And Ner beget Cis, and Cis beget Saul. And Saul begot Jonathan and Melchisua, and Abinadab, and Esbaal.", [.«abiel», .«abinadab», .«esbaal», .«ish-bosheth», .«jonathan», .«jonathan-douay», .«kish», .«malchi-shua», .«melchisua», .«saul», .«saul-douay»], []⟩, -- 1Ch.8.33
   ⟨"And the son of Jonathan was Meribbaal: and Meribbaal begot Micha.", [.«jonathan», .«jonathan-douay», .«mephibosheth», .«meribbaal», .«micah-h4318h», .«micha»], []⟩, -- 1Ch.8.34
   ⟨"And the sons of Micha were Phithon, and Melech, and Tharaa, and Ahaz.", [.«ahaz-h0271h», .«melech», .«micah-h4318h», .«micha», .«phithon», .«pithon», .«tarea», .«tharaa»], []⟩, -- 1Ch.8.35
   ⟨"And Ahaz beget Joada: and Joada beget Alamath, and Azmoth, and Zamri: and Zamri beget Mesa,", [.«ahaz-h0271h», .«alamath», .«alemeth», .«azmaveth», .«azmoth», .«jehoaddah», .«joada», .«mesa», .«moza», .«zamri», .«zimri-h2174h»], []⟩, -- 1Ch.8.36
@@ -400,7 +400,7 @@ def chapter9 : Chapter := #[
   ⟨"Othei the son of Ammiud, the son of Amri, the son of Omrai, the son of Bonni, of the sons of Phares the son of Juda.", [.«ammihud-h5989k», .«ammiud», .«amri», .«bani-h1137i», .«bonni», .«imri», .«juda», .«judah», .«omrai», .«omri-h6018i», .«othei», .«perez», .«uthai»], []⟩, -- 1Ch.9.4
   ⟨"And of Siloni: Asaia the firstborn, and his sons.", [.«asaia», .«asaiah-h6222j», .«shiloh», .«siloni»], []⟩, -- 1Ch.9.5
   ⟨"And of the sons of Zara: Jehuel, and their brethren, six hundred and ninety.", [.«jeuel», .«zerah»], []⟩, -- 1Ch.9.6
-  ⟨"And of the sons of Benjamin: Sale the son of Mosollam, the son of Oduia, the son of Asana:", [.«asana», .«benjamin», .«benjamin-douay», .«hodaviah-h1938i», .«meshullam-h4918k», .«mosollam», .«oduia», .«sallu-h5543d», .«senaah»], []⟩, -- 1Ch.9.7
+  ⟨"And of the sons of Benjamin: Salo the son of Mosollam, the son of Oduia, the son of Asana:", [.«asana», .«benjamin», .«benjamin-douay», .«hodaviah-h1938i», .«meshullam-h4918k», .«mosollam», .«oduia», .«sallu-h5543d», .«salo», .«senaah»], []⟩, -- 1Ch.9.7
   ⟨"And Jobania the son of Jeroham: and Ela the son of Ozi, the son of Mochori: and Mosallam the son of Saphatias, the son of Rahuel, the son of Jebania:", [.«elah-h0425k», .«ibneiah», .«ibnijah», .«jebania», .«jeroham-h3395i», .«jobania», .«meshullam-h4918l», .«michri», .«mochori», .«mosallam», .«ozi», .«rahuel», .«reuel-h7467h», .«saphatias», .«shephatiah-h8203h», .«uzzi-h5813j»], []⟩, -- 1Ch.9.8
   ⟨"And their brethren by their families, nine hundred and fifty-six. All these were heads of their families, by the houses of their fathers.", [], []⟩, -- 1Ch.9.9
   ⟨"And of the priests: Jedaia, Joiarib, and Jachin:", [.«jachin-h3199i», .«jedaia», .«jedaiah», .«joiarib»], []⟩, -- 1Ch.9.10
@@ -415,7 +415,7 @@ def chapter9 : Chapter := #[
   ⟨"But Sellum the son of Core, the son of Abiasaph, the son of Core, with his brethren and his father’s house, the Corites were over the works of the service, keepers of the gates of the tabernacle: and their families in turns were keepers of the entrance of the camp of the Lord.", [.«core», .«corites», .«ebiasaph», .«korah», .«kore», .«lord», .«lord-douay», .«sellum», .«shallum-h7967m»], []⟩, -- 1Ch.9.19
   ⟨"And Phinees the son of Eleazar, was their prince before the Lord,", [.«eleazar», .«eleazar-douay», .«lord», .«lord-douay», .«phinees», .«phinehas»], []⟩, -- 1Ch.9.20
   ⟨"And Zacharias the son of Mosollamia, was porter of the gate of the tabernacle of the testimony:", [.«meshelemiah», .«mosollamia», .«zacharias», .«zechariah-h2148a»], []⟩, -- 1Ch.9.21
-  ⟨"All these that were chosen to be porters at the gates, were two hundred and twelve: and they mere registered in their proper towns: whom David and Samuel the seer appointed in their trust.", [.«david», .«david-douay», .«samuel», .«samuel-douay»], []⟩, -- 1Ch.9.22
+  ⟨"All these that were chosen to be porters at the gates, were two hundred and twelve: and they were registered in their proper towns: whom David and Samuel the seer appointed in their trust.", [.«david», .«david-douay», .«samuel», .«samuel-douay»], []⟩, -- 1Ch.9.22
   ⟨"As well them as their sons, to keep the gates of the house of the Lord, and the tabernacle by their turns.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.9.23
   ⟨"In four quarters were the porters: that is to say, toward the east, and west, and north, and south.", [], []⟩, -- 1Ch.9.24
   ⟨"And their brethren dwelt in villages, and came upon their sabbath days from time to time.", [], []⟩, -- 1Ch.9.25
@@ -425,19 +425,19 @@ def chapter9 : Chapter := #[
   ⟨"Some of them also had the instruments of the sanctuary committed unto them, and the charge of the fine flour, and wine, and oil, and frankincense, and spices.", [], []⟩, -- 1Ch.9.29
   ⟨"And the sons of the priests made the ointments of the spices.", [], []⟩, -- 1Ch.9.30
   ⟨"And Mathathias a Levite, the firstborn of Sellum the Corite, was overseer of such things as were fried in the fryingpan.", [.«corite», .«korah», .«levi», .«mathathias», .«mattithiah-h4993g», .«sellum», .«shallum-h7967m»], []⟩, -- 1Ch.9.31
-  ⟨"And some of the sons of Caath their brethren, were over the leaves of proposition, to prepare always new for every sabbath.", [.«caath», .«kohath», .«sabbath»], []⟩, -- 1Ch.9.32
+  ⟨"And some of the sons of Caath their brethren, were over the loaves of proposition, to prepare always new for every sabbath.", [.«caath», .«kohath», .«sabbath»], []⟩, -- 1Ch.9.32
   ⟨"These are the chief of the singing men of the families of the Levites, who dwelt in the chambers, by the temple, that they might serve continually day and night in their ministry.", [.«levi», .«levites»], []⟩, -- 1Ch.9.33
   ⟨"The heads of the Levites, princes in their families, abode in Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«levi», .«levites»], []⟩, -- 1Ch.9.34
-  ⟨"And in Gabaon dwelt Jehiel the father of Gabaon, and the name of hill wife was Maacha:", [.«abiel», .«gabaon», .«gibeon», .«maacah-h4601n», .«maacha»], []⟩, -- 1Ch.9.35
+  ⟨"And in Gabaon dwelt Jehiel the father of Gabaon, and the name of his wife was Maacha:", [.«abiel», .«gabaon», .«gibeon», .«maacah-h4601n», .«maacha»], []⟩, -- 1Ch.9.35
   ⟨"His firstborn son Abdon, and Sur, and Cis, and Baal, and Ner, and Nadab,", [.«abdon-h5658j», .«baal-h1168b», .«kish», .«nadab-h5070j», .«ner», .«zur»], []⟩, -- 1Ch.9.36
   ⟨"Gedor also, and Ahio, and Zacharias, and Macelloth.", [.«ahio-h0283i», .«gedor-douay», .«gedor-h1446i», .«macelloth», .«mikloth», .«zacharias», .«zecher»], []⟩, -- 1Ch.9.37
   ⟨"And Macelloth beget Samaan: these dwelt over against their brethren in Jerusalem, with their brethren.", [.«jerusalem», .«jerusalem-douay», .«macelloth», .«mikloth», .«samaan», .«shimeah-h8039»], []⟩, -- 1Ch.9.38
-  ⟨"Now Ner beget Cia: and Cis begot Saul: and Saul beget Jonathan and Melchisua, and Abinadab, and Esbaal.", [.«abiel», .«abinadab», .«cia», .«esbaal», .«ish-bosheth», .«jonathan», .«jonathan-douay», .«kish», .«malchi-shua», .«melchisua», .«saul», .«saul-douay»], []⟩, -- 1Ch.9.39
+  ⟨"Now Ner beget Cis: and Cis begot Saul: and Saul beget Jonathan and Melchisua, and Abinadab, and Esbaal.", [.«abiel», .«abinadab», .«esbaal», .«ish-bosheth», .«jonathan», .«jonathan-douay», .«kish», .«malchi-shua», .«melchisua», .«saul», .«saul-douay»], []⟩, -- 1Ch.9.39
   ⟨"And the son of Jonathan, was Meribbaal: and Meribbaal beget Micha.", [.«jonathan», .«jonathan-douay», .«mephibosheth», .«meribbaal», .«micah-h4318h», .«micha»], []⟩, -- 1Ch.9.40
   ⟨"And the sons of Micha, were Phithon, and Melech, and Tharaa, and Ahaz.", [.«melech», .«micah-h4318h», .«micha», .«phithon», .«pithon», .«tarea», .«tharaa»], []⟩, -- 1Ch.9.41
   ⟨"And Ahaz beget Jara, and Jara beget Alamath, and Azmoth, and Zamri. And Zamri beget Mesa.", [.«ahaz-h0271h», .«alamath», .«alemeth», .«azmaveth», .«azmoth», .«jara», .«jehoaddah», .«mesa», .«moza», .«zamri», .«zimri-h2174h»], []⟩, -- 1Ch.9.42
   ⟨"And Mesa beget Banaa: whose son Raphaia beget Elasa: of whom was born Asel.", [.«asel», .«azel», .«banaa», .«binea», .«elasa», .«eleasah», .«mesa», .«moza», .«raphah», .«raphaia»], []⟩, -- 1Ch.9.43
-  ⟨"And heel had six sons whose names are, Ezricam, Bochru, Ismahel, Saria, Obdia, Hanan: these are the sons of Asel.", [.«asel», .«azel», .«azrikam», .«bocheru», .«bochru», .«ezricam», .«hanan», .«ishmael-h3458i», .«ismahel», .«obadiah-h5662j», .«obdia», .«saria», .«sheariah»], []⟩ -- 1Ch.9.44
+  ⟨"And Asel had six sons whose names are, Ezricam, Bochru, Ismahel, Saria, Obdia, Hanan: these are the sons of Asel.", [.«asel», .«azel», .«azrikam», .«bocheru», .«bochru», .«ezricam», .«hanan», .«ishmael-h3458i», .«ismahel», .«obadiah-h5662j», .«obdia», .«saria», .«sheariah»], []⟩ -- 1Ch.9.44
 ]
 
 def chapter10 : Chapter := #[
@@ -451,10 +451,10 @@ def chapter10 : Chapter := #[
   ⟨"And the next day the Philistines taking away the spoils of them that were slain, found Saul and his sons lying on mount Gelboe.", [.«gelboe», .«gilboa-mount», .«philistia», .«philistines», .«saul», .«saul-douay»], []⟩, -- 1Ch.10.8
   ⟨"And when they had stripped him, and cut off his head, and taken away his armour, they sent it into their land, to be carried about, and shewn in the temples of the idols and to the people.", [.«philistia»], []⟩, -- 1Ch.10.9
   ⟨"And his armour they dedicated in the temple of their god, and his head they fastened up in the temple of Dagon.", [.«dagon», .«dagon-douay»], []⟩, -- 1Ch.10.10
-  ⟨"And when the men of Jabes Galaad had heard this, to wit, all that the Philistines had done to Saul,", [.«galaad», .«jabes», .«jabesh», .«philistia», .«philistines», .«saul», .«saul-douay»], []⟩, -- 1Ch.10.11
+  ⟨"And when the men of Jabes Galaad had heard this, to wit, all that the Philistines had done to Saul,", [.«galaad», .«gilead», .«jabes», .«jabesh», .«philistia», .«philistines», .«saul», .«saul-douay»], []⟩, -- 1Ch.10.11
   ⟨"All the valiant men of them arose, and took the bodies of Saul and of his sons, and brought them to Jabes, and buried their bones under the oak that was in Jabes, and they fasted seven days.", [.«jabes», .«jabesh», .«saul», .«saul-douay»], []⟩, -- 1Ch.10.12
   ⟨"So Saul died for his iniquities, because he transgressed the commandment of the Lord, which he had commanded, and kept it not: and moreover consulted also a witch,", [.«lord», .«lord-douay», .«saul», .«saul-douay»], []⟩, -- 1Ch.10.13
-  ⟨"And trusted not is the Lord: therefore he slew him, and transferred his kingdom to David the son of Isai.", [.«david», .«david-douay», .«isai», .«jesse», .«lord», .«lord-douay»], []⟩ -- 1Ch.10.14
+  ⟨"And trusted not in the Lord: therefore he slew him, and transferred his kingdom to David the son of Isai.", [.«david», .«david-douay», .«isai», .«jesse», .«lord», .«lord-douay»], []⟩ -- 1Ch.10.14
 ]
 
 def chapter11 : Chapter := #[
@@ -488,11 +488,11 @@ def chapter11 : Chapter := #[
   ⟨"Ira the son of Acces a Thecuite, Abiezer an Anathothite,", [.«abiezer-h0044g», .«acces», .«anathoth», .«ikkesh», .«ira», .«tekoa», .«thecuite»], []⟩, -- 1Ch.11.28
   ⟨"Sobbochai a Husathite, Ilai an Ahohite,", [.«ahoah», .«husathite», .«hushathites», .«sibbecai», .«sobbochai», .«zalmon»], []⟩, -- 1Ch.11.29
   ⟨"Maharai a Netophathite, Heled the son of Baana a Netophathite,", [.«baanah-h1196h», .«heleb», .«maharai», .«netophah»], []⟩, -- 1Ch.11.30
-  ⟨"Ethai the son of Ribai of Gabaath of the sons of Benjamin, Banal a Pharathonite,", [.«banal», .«benaiah-h1141h», .«benjamin», .«benjamin-douay», .«ethai», .«gabaath», .«gibeah», .«ittai-h0863h», .«pharathonite», .«pirathon», .«ribai»], []⟩, -- 1Ch.11.31
-  ⟨"Hurai of the torrent Gaas, Abiel an Arbathite, Azmoth a Bauramite, Eliaba a Salabonite,", [.«abi-albon», .«azmoth», .«bauramite», .«beth-arabah», .«eliaba», .«gaas», .«gaash», .«hiddai», .«salabonite»], [.«Rivers & crossings», .«Samuel and Chronicles»]⟩, -- 1Ch.11.32
-  ⟨"The sons of Assem a, Gezonite, Jonathan the son of Sage an Ararite,", [.«ararite», .«assem», .«azmaveth-h5820g», .«bahurim», .«eliahba», .«gezonite», .«jonathan-douay», .«sage», .«shaalbim»], []⟩, -- 1Ch.11.33
-  ⟨"Ahiam the son of Sachar an Ararite,", [.«ararite», .«gizonites», .«hararites», .«jashen», .«jonathan-h3083j», .«shammah-h8048i»], []⟩, -- 1Ch.11.34
-  ⟨"Eliphal the son of Ur,", [.«ahiam», .«eliphal», .«hararites», .«sharar», .«ur-h0218a»], []⟩, -- 1Ch.11.35
+  ⟨"Ethai the son of Ribai of Gabaath of the sons of Benjamin, Banai a Pharathonite,", [.«banai», .«benaiah-h1141h», .«benjamin», .«benjamin-douay», .«ethai», .«gabaath», .«gibeah», .«ittai-h0863h», .«pharathonite», .«pirathon», .«ribai»], []⟩, -- 1Ch.11.31
+  ⟨"Hurai of the torrent Gaas, Abiel an Arbathite, Azmoth a Bauramite, Eliaba a Salabonite,", [.«abi-albon», .«azmaveth-h5820g», .«azmoth», .«bahurim», .«bauramite», .«beth-arabah», .«eliaba», .«eliahba», .«gaas», .«gaash», .«hiddai», .«salabonite», .«shaalbim»], [.«Rivers & crossings», .«Samuel and Chronicles»]⟩, -- 1Ch.11.32
+  ⟨"The sons of Assem a, Gezonite, Jonathan the son of Sage an Ararite,", [.«ararite», .«assem», .«gezonite», .«gizonites», .«hararites», .«jashen», .«jonathan-douay», .«jonathan-h3083j», .«sage», .«shammah-h8048i»], []⟩, -- 1Ch.11.33
+  ⟨"Ahiam the son of Sachar an Ararite,", [.«ahiam», .«ararite», .«hararites», .«sharar»], []⟩, -- 1Ch.11.34
+  ⟨"Eliphal the son of Ur,", [.«eliphal», .«ur-h0218a»], []⟩, -- 1Ch.11.35
   ⟨"Hepher a Mecherathite, Ahia a Phelonite,", [.«ahia», .«ahijah-h0281l», .«hepher-h2660h», .«mecherathites», .«pelonites», .«phelonite»], []⟩, -- 1Ch.11.36
   ⟨"Hesro a Carmelite, Naarai the son of Azbai,", [.«azbai», .«carmel», .«ezbai», .«hesro», .«hezro», .«naarai»], []⟩, -- 1Ch.11.37
   ⟨"Joel the brother of Nathan, Mibahar the son of Agarai.", [.«agarai», .«father-of-nathan», .«hagri», .«joel-h3100m», .«mibahar», .«mibhar», .«nathan-douay», .«nathan-h5416i»], []⟩, -- 1Ch.11.38
@@ -502,12 +502,12 @@ def chapter11 : Chapter := #[
   ⟨"Adina the son of Siza a Rubenite the prince of the Rubenites, and thirty with him:", [.«adina», .«reuben», .«rubenite», .«rubenites», .«shiza», .«siza»], []⟩, -- 1Ch.11.42
   ⟨"Hanan the son of Maacha, and Josaphat a Mathanite,", [.«hanan-h2605i», .«joshaphat», .«maacah-h4601o», .«maacha», .«mathanite», .«mithnites»], []⟩, -- 1Ch.11.43
   ⟨"Ozia an Astarothite, Samma, and Jehiel the sons of Hotham an Arorite,", [.«aroer-h6177g», .«arorite», .«ashtaroth», .«astarothite», .«hotham-h2369h», .«jeiel-h3273h», .«ozia», .«samma», .«shama», .«uzzia»], []⟩, -- 1Ch.11.44
-  ⟨"Jedihel the son of Zamri, and Jobs his brother a Thosaite,", [.«jediael-h3043h», .«jedihel», .«jobs», .«joha», .«shimri», .«thosaite», .«tizites», .«zamri»], []⟩, -- 1Ch.11.45
+  ⟨"Jedihel the son of Zamri, and Joha his brother a Thosaite,", [.«jediael-h3043h», .«jedihel», .«joha», .«shimri», .«thosaite», .«tizites», .«zamri»], []⟩, -- 1Ch.11.45
   ⟨"Eliel a Mithumite, and Jeribai, and Josaia the sons of Elnaim, and Jethma a Moabite, Eliel, and Obed, and Jasiel of Masobia.", [.«eliel-h0447j», .«eliel-h0447k», .«elnaam», .«elnaim», .«ithmah», .«jaasiel», .«jeribai», .«jethma», .«josaia», .«joshaviah», .«mahavites», .«masobia», .«mezobaites», .«mithumite», .«moab», .«obed-h5744i»], []⟩ -- 1Ch.11.46
 ]
 
 def chapter12 : Chapter := #[
-  ⟨"Now these are they that came to David to Siceleg, while he yet fled from Saul the son of Cia, and they were most valiant and excellent warriors,", [.«cia», .«david», .«david-douay», .«kish», .«saul», .«saul-douay», .«siceleg», .«ziklag»], []⟩, -- 1Ch.12.1
+  ⟨"Now these are they that came to David to Siceleg, while he yet fled from Saul the son of Cis, and they were most valiant and excellent warriors,", [.«david», .«david-douay», .«kish», .«saul», .«saul-douay», .«siceleg», .«ziklag»], []⟩, -- 1Ch.12.1
   ⟨"Bending the bow, and using either hand in hurling stones with slings, and shooting arrows: of the brethren of Saul of Benjamin.", [.«benjamin», .«benjamin-douay», .«saul», .«saul-douay»], []⟩, -- 1Ch.12.2
   ⟨"The chief was Ahiezer, and Joas, the sons of Samaa of Gabaath, and Jaziel, and Phallet the sons of Azmoth, and Beracha, and Jehu an Anathothite.", [.«ahiezer-h0295h», .«anathoth», .«azmaveth-h5820i», .«azmoth», .«beracah», .«beracha», .«gabaath», .«gibeah», .«jaziel», .«jehu-h3058k», .«jeziel», .«joas», .«joash-h3101l», .«pelet», .«phallet», .«samaa», .«shemaah»], []⟩, -- 1Ch.12.3
   ⟨"And Samaias of Gabaon, the stoutest amongst the thirty and over the thirty; Jeremias, and Jeheziel, and Johanan, and Jezabad of Gaderoth;", [.«gabaon», .«gaderoth», .«gederah», .«gibeon», .«ishmaiah», .«jahaziel-h3166g», .«jeheziel», .«jeremiah-h3414i», .«jeremias», .«jezabad», .«johanan-h3076g», .«jozabad-h3107h», .«samaias»], []⟩, -- 1Ch.12.4
@@ -521,7 +521,7 @@ def chapter12 : Chapter := #[
   ⟨"Johanan the eighth, Elzebad the ninth,", [.«elzabad», .«elzebad», .«johanan-h3076h»], []⟩, -- 1Ch.12.12
   ⟨"Jerenias the tenth, Machbani the eleventh,", [.«jeremiah-h3414k», .«jerenias», .«machbani», .«machbannai»], []⟩, -- 1Ch.12.13
   ⟨"These were of the sons of Gad, captains of the army: the least of them was captain over a hundred soldiers, and the greatest over a thousand.", [], []⟩, -- 1Ch.12.14
-  ⟨"These are they who passed over the Jordan in the first month, when it is used to how over its banks: and they put to flight all that dwelt in the valleys both toward the east and toward the west.", [.«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River»]⟩, -- 1Ch.12.15
+  ⟨"These are they who passed over the Jordan in the first month, when it is used to flow over its banks: and they put to flight all that dwelt in the valleys both toward the east and toward the west.", [.«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River»]⟩, -- 1Ch.12.15
   ⟨"And there came also of the men of Benjamin, and of Juda to the hold, in which David abode.", [.«benjamin», .«benjamin-douay», .«david», .«david-douay», .«juda», .«judah»], []⟩, -- 1Ch.12.16
   ⟨"And David went out to meet them, and said: If you are come peaceably to me to help me, let my heart be joined to you: but if you plot against me for my enemies whereas I have no iniquity in my hands, let the God of our fathers see, and judge.", [.«david», .«david-douay», .«god», .«lord»], []⟩, -- 1Ch.12.17
   ⟨"But the spirit came upon Amasai the chief among thirty, and he said: We are thine, O David, and for thee, O son of Isai: peace, peace be to thee, and peace to thy helpers. For thy God helpeth thee. So David received them, and made them captains of the band.", [.«amasai-h6022h», .«david», .«david-douay», .«god», .«isai», .«jesse», .«lord»], []⟩, -- 1Ch.12.18
@@ -546,7 +546,7 @@ def chapter12 : Chapter := #[
   ⟨"And on the other side of the Jordan of the sons of Ruben, and of Gad, and of the half of the tribe of Manasses a hundred and twenty thousand, furnished with arms for war.", [.«jordan», .«jordan-douay», .«manasseh», .«manasses», .«reuben», .«ruben», .«tribe-manasseh»], [.«Rivers & crossings», .«Jordan River»]⟩, -- 1Ch.12.37
   ⟨"All these men of war well appointed to fight, came with a perfect heart to Hebron, to make David king over all Israel: and all the rest also of Israel, were of one heart to make David king.", [.«david», .«david-douay», .«hebron», .«israel», .«israel-douay»], []⟩, -- 1Ch.12.38
   ⟨"And they were there with David three days eating and drinking: for their brethren had prepared for them.", [.«david», .«david-douay»], []⟩, -- 1Ch.12.39
-  ⟨"Moreover they that were near them even as far as Issachar, and Zabulon, and Nephtali, brought leaves on asses, and on camels, and on mules, and on oxen, to eat: meal, figs, raisins, wine, oil, and oxen, and sheep in abundance, for there was joy in Israel.", [.«israel», .«israel-douay», .«issachar», .«naphtali», .«nephtali», .«zebulun»], []⟩ -- 1Ch.12.40
+  ⟨"Moreover they that were near them even as far as Issachar, and Zabulon, and Nephtali, brought loaves on asses, and on camels, and on mules, and on oxen, to eat: meal, figs, raisins, wine, oil, and oxen, and sheep in abundance, for there was joy in Israel.", [.«israel», .«israel-douay», .«issachar», .«naphtali», .«nephtali», .«zebulun»], []⟩ -- 1Ch.12.40
 ]
 
 def chapter13 : Chapter := #[
@@ -588,7 +588,7 @@ def chapter14 : Chapter := #[
 
 def chapter15 : Chapter := #[
   ⟨"He made also houses for himself in the city of David: and built a place for the ark of God, and pitched a tabernacle for it.", [.«david», .«david-douay», .«god», .«lord»], []⟩, -- 1Ch.15.1
-  ⟨"Then David said: No one ought to carry the ark of God, but the Levites, whom the Lord hath chosen to carry it, and to minister unto himself for ever.", [.«david», .«david-douay», .«god», .«levi», .«levites», .«lord», .«lord-douay», .«no»], []⟩, -- 1Ch.15.2
+  ⟨"Then David said: No one ought to carry the ark of God, but the Levites, whom the Lord hath chosen to carry it, and to minister unto himself for ever.", [.«david», .«david-douay», .«god», .«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- 1Ch.15.2
   ⟨"And he gathered all Israel together into Jerusalem, that the ark of God might be brought into its place, which he had prepared for it.", [.«david», .«god», .«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«lord»], []⟩, -- 1Ch.15.3
   ⟨"And the sons of Aaron also, and the Levites.", [.«aaron», .«aaron-douay», .«david», .«levi», .«levites»], []⟩, -- 1Ch.15.4
   ⟨"Of the children of Caath, Uriel was the chief, and his brethren a hundred and twenty.", [.«caath», .«kohath», .«uriel»], []⟩, -- 1Ch.15.5
@@ -598,7 +598,7 @@ def chapter15 : Chapter := #[
   ⟨"Of the sons of Hebron, Eliel the chief: and his brethren eighty.", [.«eliel», .«hebron-h2275b»], []⟩, -- 1Ch.15.9
   ⟨"Of the sons of Oziel, Aminadab the chief: and his brethren a hundred and twelve.", [.«amminadab-h5992h», .«oziel», .«uzziel»], []⟩, -- 1Ch.15.10
   ⟨"And David called Sadoc, and Abiathar the priests, and the Levites, Uriel, Asaia, Joel, Semeia, Eliel, and Aminadab:", [.«abiathar», .«amminadab-h5992h», .«asaia», .«asaiah-h6222k», .«david», .«david-douay», .«eliel», .«joel-h3100n», .«levi», .«levites», .«semeia», .«shemaiah-h8098g», .«uriel», .«zadok»], []⟩, -- 1Ch.15.11
-  ⟨"And he said to them: You that are the heads of the Levitical families, be sanctified with your brethren, and brine the ark of the Lord the God of Israel to the place, which is prepared for it:", [.«god», .«israel», .«israel-douay», .«levi», .«lord», .«lord-douay»], []⟩, -- 1Ch.15.12
+  ⟨"And he said to them: You that are the heads of the Levitical families, be sanctified with your brethren, and bring the ark of the Lord the God of Israel to the place, which is prepared for it:", [.«god», .«israel», .«israel-douay», .«levi», .«lord», .«lord-douay»], []⟩, -- 1Ch.15.12
   ⟨"Lest as the Lord at first struck us, because you were not present, the same should now also come to pass, by our doing some thing against the law.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.15.13
   ⟨"So the priests and the Levites were sanctified, to carry the ark of the Lord the God of Israel.", [.«god», .«israel», .«israel-douay», .«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- 1Ch.15.14
   ⟨"And the sons of Levi took the ark of God as Moses had commanded, according to the word of the Lord, upon their shoulders, with the staves.", [.«god», .«levi», .«levi-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- 1Ch.15.15
@@ -614,7 +614,7 @@ def chapter15 : Chapter := #[
   ⟨"So David and all the ancients of Israel, and the captains over thousands, went to bring the ark of the covenant of the Lord out of the house of Obededom with joy.", [.«david», .«david-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«obed-edom», .«obededom»], []⟩, -- 1Ch.15.25
   ⟨"And when God had helped the Levites who carried the ark of the covenant of the Lord, they offered in sacrifice seven oxen, and seven rams.", [.«god», .«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- 1Ch.15.26
   ⟨"And David was clothed with a robe of fine linen, and all the Levites that carried the ark, and the singing men, and Chonenias the ruler of the prophecy among the singers: and David also had on him an ephod of linen.", [.«chenaniah», .«chonenias», .«david», .«david-douay», .«levi», .«levites»], []⟩, -- 1Ch.15.27
-  ⟨"And all Israel brought the ark of the covenant of the Lord with joyful shouting, and sounding with the sound of the comet, and with trumpets, and cymbals, and psalteries, and harps.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.15.28
+  ⟨"And all Israel brought the ark of the covenant of the Lord with joyful shouting, and sounding with the sound of the cornet, and with trumpets, and cymbals, and psalteries, and harps.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.15.28
   ⟨"And when the ark of the covenant of the Lord was come to the city of David, Michol the daughter of Saul looking out at a window, saw king David dancing and playing, and she despised him in her heart.", [.«david», .«david-douay», .«lord», .«lord-douay», .«michal», .«michol», .«saul», .«saul-douay»], []⟩ -- 1Ch.15.29
 ]
 
@@ -628,7 +628,7 @@ def chapter16 : Chapter := #[
   ⟨"In that day David made Asaph the chief to give praise to the Lord with his brethren.", [.«asaph», .«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.16.7
   ⟨"Praise ye the Lord, and call upon his name: make known his doings among the nations.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.16.8
   ⟨"Sing to him, yea, sing praises to him: and relate all his wondrous works.", [], []⟩, -- 1Ch.16.9
-  ⟨"Praise ye his holy name: let the heart I of them rejoice, that seek the Lord.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.16.10
+  ⟨"Praise ye his holy name: let the heart of them rejoice, that seek the Lord.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.16.10
   ⟨"Seek ye the Lord, and his power: seek ye his face evermore.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.16.11
   ⟨"Remember his wonderful works, which he hath done: his signs, and the judgments of his mouth.", [], []⟩, -- 1Ch.16.12
   ⟨"O ye seed of Israel his servants, ye children of Jacob his chosen.", [.«israel», .«israel-douay», .«jacob-douay»], []⟩, -- 1Ch.16.13
@@ -681,7 +681,7 @@ def chapter17 : Chapter := #[
   ⟨"But I will settle him in my house, and in my kingdom for ever: and his throne shall be most firm for ever.", [], []⟩, -- 1Ch.17.14
   ⟨"According to all these words, and according to all this vision, so did Nathan speak to David.", [.«david», .«david-douay», .«nathan», .«nathan-douay»], []⟩, -- 1Ch.17.15
   ⟨"And king David came and sat before the Lord, and said: Who am I, O Lord God, and what is my house, that thou shouldst give such things to me?", [.«david», .«david-douay», .«god», .«lord», .«lord-douay»], []⟩, -- 1Ch.17.16
-  ⟨"But even this hath seemed little in thy sight, and therefore thou hast also spoken concerning the house of thy servant for the time to come: and best made me remarkable above all men, O Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- 1Ch.17.17
+  ⟨"But even this hath seemed little in thy sight, and therefore thou hast also spoken concerning the house of thy servant for the time to come: and hast made me remarkable above all men, O Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- 1Ch.17.17
   ⟨"What can David add more, seeing thou hast thus glorified thy servant, and known him?", [.«david», .«david-douay»], []⟩, -- 1Ch.17.18
   ⟨"O Lord, for thy servant’s sake, according to thy own heart, thou hast shewn all this magnificence, and wouldst have all the great things to be known.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.17.19
   ⟨"O Lord there is none like thee: and there is no other God beside thee, of all whom we have heard of with our ears.", [.«god», .«lord», .«lord-douay»], []⟩, -- 1Ch.17.20
@@ -715,7 +715,7 @@ def chapter18 : Chapter := #[
 ]
 
 def chapter19 : Chapter := #[
-  ⟨"Now it came to pass that Naas the king of the children of Ammon died, and his son reigned is his stead.", [.«ammon», .«ammon-douay», .«naas», .«nahash-h5176h»], []⟩, -- 1Ch.19.1
+  ⟨"Now it came to pass that Naas the king of the children of Ammon died, and his son reigned in his stead.", [.«ammon», .«ammon-douay», .«naas», .«nahash-h5176h»], []⟩, -- 1Ch.19.1
   ⟨"And David said: I will shew kindness to Hanon the son of Naas: for his father did a favour to me. And David sent messengers to comfort him upon the death of his father. But when they were come into the land of the children of Ammon, to comfort Hanon,", [.«ammon», .«ammon-douay», .«david», .«david-douay», .«hanon», .«hanun», .«naas», .«nahash-h5176h»], []⟩, -- 1Ch.19.2
   ⟨"The princes of the children of Ammon said to Hanon: Thou thinkest perhaps that David to do honour to thy father hath sent comforters to thee: and thou dost not take notice, that his servants are come to thee to consider, and search, and spy out thy land.", [.«ammon», .«ammon-douay», .«david», .«david-douay», .«hanon», .«hanun»], []⟩, -- 1Ch.19.3
   ⟨"Wherefore Hanon shaved the heads and beards of the servants of David, and cut away their garments from the buttocks to the feet, and sent them away.", [.«david», .«david-douay», .«hanon», .«hanun»], []⟩, -- 1Ch.19.4
@@ -739,11 +739,11 @@ def chapter19 : Chapter := #[
 def chapter20 : Chapter := #[
   ⟨"And it came to pass after the course of a year, at the time that kings go out to battle, Joab gathered together an army and the strength of the troops, and wasted the land of the children of Ammon: and went and besieged Rabba. But David stayed at Jerusalem, when Joab smote Rabba, and destroyed it.", [.«ammon», .«ammon-douay», .«david», .«david-douay», .«jerusalem», .«jerusalem-douay», .«joab», .«rabba»], []⟩, -- 1Ch.20.1
   ⟨"And David took the crown of Melchom from his head, and found in it a talent weight of gold, and most precious stones, and he made himself a diadem of it: he took also the spoils of the city which were very great.", [.«david», .«david-douay», .«melchom»], []⟩, -- 1Ch.20.2
-  ⟨"And the people that were therein he brought out: and made harrows, and sleds, and chariots of iron to go over them, so that they were cut and bruised to pieces: in this manner David dealt with all the cities of the children of Ammon: and he returned with alibis people to Jerusalem.", [.«ammon», .«ammon-douay», .«david», .«david-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ch.20.3
+  ⟨"And the people that were therein he brought out: and made harrows, and sleds, and chariots of iron to go over them, so that they were cut and bruised to pieces: in this manner David dealt with all the cities of the children of Ammon: and he returned with all his people to Jerusalem.", [.«ammon», .«ammon-douay», .«david», .«david-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ch.20.3
   ⟨"After this there arose a war at Gazer against the Philistines: in which Sabachai the Husathite slew Saphai of the race of Raphaim, and humbled them.", [.«gazer», .«gezer», .«husathite», .«hushathites», .«philistia», .«philistines», .«rapha», .«raphaim», .«sabachai», .«saph», .«saphai», .«sibbecai»], []⟩, -- 1Ch.20.4
   ⟨"Another battle also was fought against the Philistines, in which Adeodatus the son of Saltus a Bethlehemite slew the brother of Goliath the Gethite, the staff of whose spear was like a weaver’s beam.", [.«adeodatus», .«elhanan», .«gath», .«gethite», .«goliath», .«goliath-douay», .«jaare-oregim», .«lahmi», .«philistia», .«philistines», .«saltus»], []⟩, -- 1Ch.20.5
   ⟨"There was another battle also in Geth, in which there was a man of great stature, whose fingers and toes were four and twenty, six on each hand and foot: who also was born of the stock of Rapha.", [.«gath», .«geth», .«huge-man», .«rapha»], []⟩, -- 1Ch.20.6
-  ⟨"He reviled Israel: but Jonathan the son of Samaa the brother of David slew him. These were the sons of Rapha in Geth, who fell by the hand of David and his servants.", [.«david», .«david-douay», .«gath», .«geth», .«israel», .«israel-douay», .«jonadab-h3122g», .«jonathan-douay», .«rapha», .«samaa», .«shimeah»], []⟩ -- 1Ch.20.7
+  ⟨"He reviled Israel: but Jonathan the son of Samaa the brother of David slew him. These were the sons of Rapha in Geth, who fell by the hand of David and his servants.", [.«david», .«david-douay», .«gath», .«geth», .«israel», .«israel-douay», .«jonathan-douay», .«jonathan-shimeah», .«rapha», .«samaa», .«shimeah»], []⟩ -- 1Ch.20.7
 ]
 
 def chapter21 : Chapter := #[
@@ -772,9 +772,9 @@ def chapter21 : Chapter := #[
   ⟨"And Ornan said to David: Take it, and let my lord the king do all that pleaseth him: and moreover the oxen also I give for a holocaust, and the drays for wood, and the wheat for the sacrifice: I will give it all willingly.", [.«david», .«david-douay», .«ornan»], []⟩, -- 1Ch.21.23
   ⟨"And king David said to him: It shall not be so, but I will give thee money as much as it is worth: for I must not take it from thee, and so offer to the Lord holocausts free cost.", [.«david», .«david-douay», .«lord», .«lord-douay», .«ornan»], []⟩, -- 1Ch.21.24
   ⟨"So David gave to Ornan for the place, six hundred sicles of gold of just weight.", [.«david», .«david-douay», .«ornan»], []⟩, -- 1Ch.21.25
-  ⟨"And he built there an altar to the Lord: and he offered holocausts, and peace offerings, and he called upon the Lord, and he heard him by sending Are from heaven upon the altar of the holocaust.", [.«david», .«lord», .«lord-douay»], []⟩, -- 1Ch.21.26
+  ⟨"And he built there an altar to the Lord: and he offered holocausts, and peace offerings, and he called upon the Lord, and he heard him by sending fire from heaven upon the altar of the holocaust.", [.«david», .«lord», .«lord-douay»], []⟩, -- 1Ch.21.26
   ⟨"And the Lord commanded the angel: and he put up his sword again into the sheath.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.21.27
-  ⟨"And David seeing that the Lord had heard him in the thrashingfloor of Oman the Jebusite, forthwith offered victims there.", [.«david», .«david-douay», .«jebusites», .«lord», .«lord-douay», .«oman», .«ornan»], []⟩, -- 1Ch.21.28
+  ⟨"And David seeing that the Lord had heard him in the thrashingfloor of Ornan the Jebusite, forthwith offered victims there.", [.«david», .«david-douay», .«jebusites», .«lord», .«lord-douay», .«ornan»], []⟩, -- 1Ch.21.28
   ⟨"But the tabernacle of the Lord, which Moses made in the desert, and the altar of holocausts, was at that time in the high place of Gabaon.", [.«gabaon», .«gibeon», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- 1Ch.21.29
   ⟨"And David could not go to the altar there to pray to God: for he was seized with an exceeding great fear, seeing the sword of the angel of the Lord.", [.«david», .«david-douay», .«god», .«lord», .«lord-douay»], []⟩ -- 1Ch.21.30
 ]
@@ -822,7 +822,7 @@ def chapter23 : Chapter := #[
   ⟨"The sons of Isaar: Salomith the first.", [.«isaar», .«izhar», .«salomith», .«shelomith»], []⟩, -- 1Ch.23.18
   ⟨"The sons of Hebron: Jeriau the first, Amarias the second, Jahaziel the third, Jecmaam the fourth.", [.«amariah-h0568i», .«amarias», .«hebron-h2275b», .«jahaziel», .«jecmaam», .«jekameam», .«jeriah», .«jeriau»], []⟩, -- 1Ch.23.19
   ⟨"The sons of Oziel: Micha the first, Jesia the second.", [.«isshiah», .«jesia», .«micah-h4318j», .«micha», .«oziel», .«uzziel»], []⟩, -- 1Ch.23.20
-  ⟨"The sons of Merari: Moholi, and Musi. The sons of Moholi: Eleazar and Cia.", [.«cia», .«eleazar-douay», .«eleazar-h0499j», .«kish-h7027h», .«mahli», .«merari», .«merari-douay», .«moholi», .«mushi», .«musi»], []⟩, -- 1Ch.23.21
+  ⟨"The sons of Merari: Moholi, and Musi. The sons of Moholi: Eleazar and Cis.", [.«eleazar-douay», .«eleazar-h0499j», .«kish-h7027h», .«mahli», .«merari», .«merari-douay», .«moholi», .«mushi», .«musi»], []⟩, -- 1Ch.23.21
   ⟨"And Eleazar died, and had no sons but daughters: and the sons of Cis their brethren took them.", [.«eleazar-douay», .«eleazar-h0499j», .«kish-h7027h»], []⟩, -- 1Ch.23.22
   ⟨"The sons of Musi: Moholi, and Eder, and Jerimoth, three.", [.«eder», .«jerimoth», .«mahli-h4249h», .«moholi», .«mushi», .«musi»], []⟩, -- 1Ch.23.23
   ⟨"These are the sons of Levi in their kindreds and families, princes by their courses, and the number of every head that did the works of the ministry of the house of the Lord from twenty years old and upward.", [.«levi», .«levi-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.23.24
@@ -830,7 +830,7 @@ def chapter23 : Chapter := #[
   ⟨"And it shall not be the office of the Levites to carry any more the tabernacle, and all the vessels for the service thereof.", [.«levi», .«levites»], []⟩, -- 1Ch.23.26
   ⟨"So according to the last precepts of David, the sons of Levi are to be numbered from twenty years old and upward.", [.«david», .«david-douay», .«levi», .«levi-douay»], []⟩, -- 1Ch.23.27
   ⟨"And they are to be under the hand of the sons of Aaron for the service of the house of the Lord, in the porches, and in the chambers, and in the place of purification, and in the sanctuary, and in all the works of the ministry of the temple of the Lord.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.23.28
-  ⟨"And the priests have the charge of the leaves of proposition, and of the sacrifice of fine flour, and of the unleavened cakes, and of the fryingpan, and of the roasting, and of every weight and measure.", [], []⟩, -- 1Ch.23.29
+  ⟨"And the priests have the charge of the loaves of proposition, and of the sacrifice of fine flour, and of the unleavened cakes, and of the fryingpan, and of the roasting, and of every weight and measure.", [], []⟩, -- 1Ch.23.29
   ⟨"And the Levites are to stand in the morning to give thanks, and to sing praises to the Lord: and in like manner in the evening,", [.«levites», .«lord», .«lord-douay»], []⟩, -- 1Ch.23.30
   ⟨"As well in the oblation of the holocausts of the Lord, as in the sabbaths and in the new moons, and the rest of the solemnities, according to the number and ceremonies prescribed for every thing, continually before the Lord.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- 1Ch.23.31
   ⟨"And let them keep the observances of the tabernacle of the covenant, and the ceremonies of the sanctuary, and the charge of the sons of Aaron their brethren, that they may minister in the house of the Lord.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩ -- 1Ch.23.32
@@ -863,7 +863,7 @@ def chapter24 : Chapter := #[
   ⟨"The son of Oziel, Micha: the son of Micha, Samir.", [.«micah-h4318j», .«micha», .«oziel», .«samir», .«shamir-h8069i», .«uzziel»], []⟩, -- 1Ch.24.24
   ⟨"The brother of Micha, Jesia: and the son of Jesia, Zacharias.", [.«isshiah», .«jesia», .«micah-h4318j», .«micha», .«zacharias», .«zechariah-h2148e»], []⟩, -- 1Ch.24.25
   ⟨"The sons of Merari: Moholi and Musi: the son of Oziau: Benno.", [.«benno», .«beno», .«jaaziah», .«mahli», .«merari», .«merari-douay», .«moholi», .«mushi», .«musi», .«oziau»], []⟩, -- 1Ch.24.26
-  ⟨"The son also of Merari: Oziau, and Seam, and Zacchur, and Hebri.", [.«beno», .«hebri», .«ibri», .«jaaziah», .«merari», .«merari-douay», .«oziau», .«shoham», .«zaccur-h2139i»], []⟩, -- 1Ch.24.27
+  ⟨"The son also of Merari: Oziau, and Soam, and Zacchur, and Hebri.", [.«beno», .«hebri», .«ibri», .«jaaziah», .«merari», .«merari-douay», .«oziau», .«shoham», .«soam», .«zaccur-h2139i»], []⟩, -- 1Ch.24.27
   ⟨"And the son of Moholi: Eleazar, who had no sons.", [.«eleazar-douay», .«eleazar-h0499j», .«mahli», .«moholi»], []⟩, -- 1Ch.24.28
   ⟨"And the son of Cis, Jeramael.", [.«jerahmeel-h3396h», .«jeramael», .«kish-h7027h»], []⟩, -- 1Ch.24.29
   ⟨"The sons of Musi: Moholi, Eder, and Jerimoth. These are the sons of Levi according to the houses of their families.", [.«eder», .«jerimoth», .«levi», .«levi-douay», .«mahli-h4249h», .«moholi», .«mushi», .«musi»], []⟩, -- 1Ch.24.30
@@ -873,7 +873,7 @@ def chapter24 : Chapter := #[
 def chapter25 : Chapter := #[
   ⟨"Moreover David and the chief. officers of the army separated for the ministry the sons of Asaph, and of Heman, and of Idithun: to prophesy with harps, and with psalteries, and with cymbals according to their number serving in their appointed office.", [.«asaph», .«david», .«david-douay», .«heman», .«idithun», .«jeduthun»], []⟩, -- 1Ch.25.1
   ⟨"Of the sons of Asaph: Zacchur, and Joseph, and Nathania, and Asarela, sons of Asaph: under the hand of Asaph prophesying near the king.", [.«asaph», .«asarela», .«asharelah», .«joseph-douay», .«joseph-h3130i», .«nathania», .«nethaniah-h5418h», .«zaccur»], []⟩, -- 1Ch.25.2
-  ⟨"And of Idithun: the sons of Idithun, Godolias, Serf, Jeseias, and Hasabias, and Mathathias, six, under the hand of their father Idithun, who prophesied with a harp to give thanks and to praise the Lord.", [.«gedaliah-h1436i», .«godolias», .«hasabias», .«hashabiah-h2811i», .«idithun», .«jeduthun», .«jeseias», .«jeshaiah», .«lord», .«lord-douay», .«mathathias», .«mattithiah», .«serf», .«zeri»], []⟩, -- 1Ch.25.3
+  ⟨"And of Idithun: the sons of Idithun, Godolias, Sori, Jeseias, and Hasabias, and Mathathias, six, under the hand of their father Idithun, who prophesied with a harp to give thanks and to praise the Lord.", [.«gedaliah-h1436i», .«godolias», .«hasabias», .«hashabiah-h2811i», .«idithun», .«jeduthun», .«jeseias», .«jeshaiah», .«lord», .«lord-douay», .«mathathias», .«mattithiah», .«sori», .«zeri»], []⟩, -- 1Ch.25.3
   ⟨"Of Heman also: the sons of Heman, Bocciau, Mathaniau, Oziel, Subuel, and Jerimoth, Hananias, Hanani, Eliatha, Geddelthi, and Romemthiezer, and Jesbacassa, Mellothi, Othir, Mahazioth:", [.«bocciau», .«bukkiah», .«eliatha», .«eliathah», .«geddelthi», .«giddalti», .«hanani-h2607h», .«hananiah-h2608p», .«hananias», .«heman», .«hothir», .«jerimoth-h3406l», .«jesbacassa», .«joshbekashah», .«mahazioth», .«mallothi», .«mathaniau», .«mattaniah-h4983h», .«mellothi», .«othir», .«oziel», .«romamti-ezer», .«romemthiezer», .«shebuel-h7619h», .«subuel», .«uzziel-h5816j»], []⟩, -- 1Ch.25.4
   ⟨"All these were the sons of Heman the seer of the king in the words of God, to lift up the horn: and God gave to Heman fourteen sons and three daughters.", [.«god», .«heman», .«lord»], []⟩, -- 1Ch.25.5
   ⟨"All these under their father’s hand were distributed to sing in the temple of the Lord, with cymbals, and psalteries and harps, for the service of the house of the Lord near the king: to wit, Asaph, and Idithun, and Heman.", [.«asaph», .«heman», .«idithun», .«jeduthun», .«lord», .«lord-douay»], []⟩, -- 1Ch.25.6
@@ -910,7 +910,7 @@ def chapter26 : Chapter := #[
   ⟨"Elam the fifth, Johanan the sixth, Elioenai the seventh.", [.«elam-h5867h», .«eliehoenai», .«jehohanan»], []⟩, -- 1Ch.26.3
   ⟨"And the sons of Obededom, Semeias the firstborn, Jozabad the second, Joaha the third, Sachar the fourth, Nathanael the fifth,", [.«jehozabad-h3075h», .«joah-h3098i», .«joaha», .«nethanel-h5417k», .«obed-edom», .«obededom», .«sachar», .«semeias», .«shemaiah-h8098i»], []⟩, -- 1Ch.26.4
   ⟨"Ammiel the sixth, Issachar the seventh, Phollathi the eighth: for the Lord had blessed him.", [.«ammiel-h5988i», .«issachar-h3485h», .«lord», .«lord-douay», .«peullethai», .«phollathi»], []⟩, -- 1Ch.26.5
-  ⟨"And to Semei his son were born sons, herds of their families: for they were men of great valour.", [.«shemaiah-h8098i»], []⟩, -- 1Ch.26.6
+  ⟨"And to Semei his son were born sons, heads of their families: for they were men of great valour.", [.«shemaiah-h8098i»], []⟩, -- 1Ch.26.6
   ⟨"The sons then of Semeias were Othni, and Raphael, and Obed, Elizabad, and his brethren most valiant men: and Eliu, and Samachias.", [.«elihu-h0453i», .«eliu», .«elizabad», .«elzabad-h0443h», .«obed-h5744j», .«othni», .«rephael», .«samachias», .«semachiah», .«semeias», .«shemaiah-h8098i»], []⟩, -- 1Ch.26.7
   ⟨"All these of the sons of Obededom: they, and their sons, and their brethren most able men for service, sixty-two of Obededom.", [.«obed-edom», .«obededom»], []⟩, -- 1Ch.26.8
   ⟨"And the sons of Meselemia, and their brethren strong men, were eighteen.", [.«meselemia», .«meshelemiah»], []⟩, -- 1Ch.26.9
@@ -964,14 +964,14 @@ def chapter27 : Chapter := #[
   ⟨"And over Dan, Ezrihel the son of Jeroham: these were the princes of the children of Israel.", [.«azarel-h5832h», .«dan», .«ezrihel», .«israel», .«israel-douay», .«jeroham-h3395l»], []⟩, -- 1Ch.27.22
   ⟨"But David would not number them from twenty years old and under: because the Lord had said that he would multiply Israel like the stars of heaven.", [.«david», .«david-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.27.23
   ⟨"Joab the son of Sarvia began to number, but he finished not: because upon this there fell wrath upon Israel: and therefore the number of them that were numbered, was not registered in the chronicles of king David.", [.«david», .«david-douay», .«israel», .«israel-douay», .«joab», .«sarvia», .«zeruiah»], []⟩, -- 1Ch.27.24
-  ⟨"And over the king’s treasures was Azmoth the son of Adiel: and over those stores which were in the cities, and is the villages, and in the castles, was Jonathan the son of Ozias.", [.«adiel-h5717i», .«azmaveth-h5820j», .«azmoth», .«jonathan-douay», .«jonathan-h3083k», .«ozias», .«uzziah-h5818i»], []⟩, -- 1Ch.27.25
+  ⟨"And over the king’s treasures was Azmoth the son of Adiel: and over those stores which were in the cities, and in the villages, and in the castles, was Jonathan the son of Ozias.", [.«adiel-h5717i», .«azmaveth-h5820j», .«azmoth», .«jonathan-douay», .«jonathan-h3083k», .«ozias», .«uzziah-h5818i»], []⟩, -- 1Ch.27.25
   ⟨"And over the tillage, and the husbandmen, who tilled the ground, was Ezri the son of Chelub:", [.«chelub», .«ezri»], []⟩, -- 1Ch.27.26
   ⟨"And over the dressers of the vineyards, was Semeias a Romathite: and over the wine cellars, Zabdias an Aphonite.", [.«aphonite», .«ramathites», .«romathite», .«semeias», .«shimei-h8096o», .«shiphmites», .«zabdi-h2067i», .«zabdias»], []⟩, -- 1Ch.27.27
   ⟨"And over the oliveyards and the fig groves, which were in the plains, was Balanam a Gederite: and over the oil cellars, Joas.", [.«baal-hanan-h1177h», .«balanam», .«gederah», .«joas», .«joash-h3135h», .«shephelah»], []⟩, -- 1Ch.27.28
   ⟨"And over the herds that fed in Saron, was Setrai a Saronite: and over the. oxen in the valleys, Saphat the son of Adli:", [.«adlai», .«adli», .«saphat», .«saronite», .«setrai», .«shaphat-h8202k», .«sharon», .«shitrai»], []⟩, -- 1Ch.27.29
   ⟨"And over the camels, Ubil an Ishmahelite: and over the asses, Jadias a Meronathite:", [.«ishmael», .«ishmahelite», .«jadias», .«jehdeiah-h3165h», .«meronathite», .«meronothite», .«obil», .«ubil»], []⟩, -- 1Ch.27.30
-  ⟨"And over the sheep Jazia an Agarene. All these were the rulers of the substance of king David.", [.«agarene», .«david», .«david-douay», .«hagrites», .«jazia», .«jaziz»], []⟩, -- 1Ch.27.31
-  ⟨"And Jonathan David’s uncle, a counsellor, a wise and learned man: he and Jahiel the son of Hachamoni were with the king’s sons.", [.«david», .«david-douay», .«hachamoni», .«hachmoni», .«jahiel», .«jehiel-h3171i», .«jonadab-h3122g», .«jonathan-douay»], []⟩, -- 1Ch.27.32
+  ⟨"And over the sheep Jaziz an Agarene. All these were the rulers of the substance of king David.", [.«agarene», .«david», .«david-douay», .«hagrites», .«jaziz»], []⟩, -- 1Ch.27.31
+  ⟨"And Jonathan David’s uncle, a counsellor, a wise and learned man: he and Jahiel the son of Hachamoni were with the king’s sons.", [.«david», .«david-douay», .«hachamoni», .«hachmoni», .«jahiel», .«jehiel-h3171i», .«jonathan-counsellor», .«jonathan-douay»], []⟩, -- 1Ch.27.32
   ⟨"And Achitophel was the king’s counsellor, and Chusai the Arachite, the king’s friend.", [.«achitophel», .«ahithophel», .«arachite», .«archites», .«chusai», .«hushai»], []⟩, -- 1Ch.27.33
   ⟨"And after Achitophel was Joiada the son of Banaias, and Abiathar. And the general of the king’s army was Joab.", [.«abiathar», .«achitophel», .«ahithophel», .«banaias», .«benaiah-h1141k», .«jehoiada-h3077i», .«joab»], []⟩ -- 1Ch.27.34
 ]

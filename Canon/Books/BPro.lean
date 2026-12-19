@@ -432,7 +432,7 @@ def chapter14 : Chapter := #[
   ⟨"There is a way which seemeth just to a man: but the ends thereof lead to death.", [], []⟩, -- Pro.14.12
   ⟨"Laughter shall be mingled with sorrow, and mourning taketh hold of the end of joy.", [], []⟩, -- Pro.14.13
   ⟨"A fool shall be filled with his own ways, and the good man shall be above him.", [], []⟩, -- Pro.14.14
-  ⟨"The innocent believeth every word: the discreet man considereth his steps. No good shall come to the deceitful son: but the wise servant shall prosper in his dealings, and his way shall be made straight.", [.«no»], []⟩, -- Pro.14.15
+  ⟨"The innocent believeth every word: the discreet man considereth his steps. No good shall come to the deceitful son: but the wise servant shall prosper in his dealings, and his way shall be made straight.", [], []⟩, -- Pro.14.15
   ⟨"A wise man feareth and declineth from evil: the fool leapeth over and is confident.", [], []⟩, -- Pro.14.16
   ⟨"The impatient man shall work folly: and the crafty man is hateful.", [], []⟩, -- Pro.14.17
   ⟨"The childish shall possess folly, and the prudent, shall look for knowledge.", [], []⟩, -- Pro.14.18

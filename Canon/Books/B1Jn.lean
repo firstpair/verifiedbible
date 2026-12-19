@@ -90,7 +90,7 @@ def chapter4 : Chapter := #[
   ⟨"By this hath the charity of God appeared towards us, because God hath sent his only begotten Son into the world, that we may live by him.", [.«god», .«lord»], []⟩, -- 1Jn.4.9
   ⟨"In this is charity: not as though we had loved God, but because he hath first loved us, and sent his Son to be a propitiation for our sins.", [.«god», .«lord»], []⟩, -- 1Jn.4.10
   ⟨"My dearest, if God hath so loved us; we also ought to love one another.", [.«god», .«lord»], []⟩, -- 1Jn.4.11
-  ⟨"No man hath seen God at any time. If we love one another, God abideth in us, and his charity is perfected in us.", [.«god», .«lord», .«no»], []⟩, -- 1Jn.4.12
+  ⟨"No man hath seen God at any time. If we love one another, God abideth in us, and his charity is perfected in us.", [.«god», .«lord»], []⟩, -- 1Jn.4.12
   ⟨"In this we know that we abide in him, and he in us: because he hath given us of his spirit.", [], []⟩, -- 1Jn.4.13
   ⟨"And we have seen, and do testify, that the Father hath sent his Son to be the Saviour of the world.", [], []⟩, -- 1Jn.4.14
   ⟨"Whosoever shall confess that Jesus is the Son of God, God abideth in him, and he in God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- 1Jn.4.15

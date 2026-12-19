@@ -149,7 +149,7 @@ def chapter5 : Chapter := #[
   ⟨"Mildness, faith, modesty, continency, chastity. Against such there is no law.", [], []⟩, -- Gal.5.23
   ⟨"And they that are Christ’s, have crucified their flesh, with the vices and concupiscences.", [.«jesus»], []⟩, -- Gal.5.24
   ⟨"If we live in the Spirit, let us also walk in the Spirit.", [], []⟩, -- Gal.5.25
-  ⟨"Let us not be made desirous of vain glory, provoking one another, envying on another.", [], []⟩ -- Gal.5.26
+  ⟨"Let us not be made desirous of vain glory, provoking one another, envying one another.", [], []⟩ -- Gal.5.26
 ]
 
 def chapter6 : Chapter := #[

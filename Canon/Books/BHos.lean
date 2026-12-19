@@ -104,7 +104,7 @@ def chapter6 : Chapter := #[
   ⟨"For I desired mercy, and not sacrifice: and the knowledge of God more than holocausts.", [.«god», .«lord»], []⟩, -- Hos.6.6
   ⟨"But they, like Adam, have transgressed the covenant, there have they dealt treacherously against me.", [.«adam», .«adam-douay»], []⟩, -- Hos.6.7
   ⟨"Galaad is a city of workers of idols, supplanted with blood.", [.«galaad», .«gilead»], []⟩, -- Hos.6.8
-  ⟨"And like the jaws of highway robbers, they conspire with the priests who murder in the way those that pass out Sichem: for they have wrought wickedness.", [.«shechem», .«sichem»], []⟩, -- Hos.6.9
+  ⟨"And like the jaws of highway robbers, they conspire with the priests who murder in the way those that pass out of Sichem: for they have wrought wickedness.", [.«shechem», .«sichem»], []⟩, -- Hos.6.9
   ⟨"I have seen a horrible thing in the house of Israel: the fornications of Ephraim there: Israel is defiled.", [.«ephraim», .«ephraim-douay», .«israel», .«israel-douay»], []⟩, -- Hos.6.10
   ⟨"And thou also, O Juda, set thee a harvest, when I shall bring back captivity of my people.", [.«juda», .«judah»], []⟩ -- Hos.6.11
 ]
@@ -184,7 +184,7 @@ def chapter10 : Chapter := #[
 ]
 
 def chapter11 : Chapter := #[
-  ⟨"As the morning passeth, so hath the king of Israel Israel was a child, and I loved him: and I called my son out of Egypt.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay»], []⟩, -- Hos.11.1
+  ⟨"As the morning passeth, so hath the king of Israel passed away. Because Israel was a child, and I loved him: and I called my son out of Egypt.", [.«egypt», .«egypt-douay», .«israel», .«israel-douay»], []⟩, -- Hos.11.1
   ⟨"As they called them, they went away from before their face: they offered victims to Baalim, and sacrificed to idols.", [.«baal», .«baalim»], []⟩, -- Hos.11.2
   ⟨"And I was like a foster father to Ephraim, I carried them in my arms: and they knew not that I healed them.", [.«ephraim», .«ephraim-douay»], []⟩, -- Hos.11.3
   ⟨"I will draw them with the cords of Adam, with the bands of love: and I will be to them as one that taketh off the yoke on their jaws: and I put his meat to him that he might eat.", [.«adam-douay»], []⟩, -- Hos.11.4

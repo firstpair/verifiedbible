@@ -346,14 +346,17 @@ theorem eveningAndMorning (evening morning lastMurmur : Nat)
     (continuesTo : morning ≤ lastMurmur) : evening < lastMurmur ∧ ¬ lastMurmur < morning := by
   omega
 
-/-! Psa.59.1 Psa.59.2 Psa.59.3 Psa.59.4 Psa.59.5 | david aram-naharaim aram-zobah joab edom salt-valley | What does the figure of twelve thousand in the heading count?
-David’s heading names Mesopotamia of Syria and Sobal. The return of Joab and the death of twelve thousand of Edom belong to the vale of saltpits. The lament about upheaval follows. The number belongs to the valley report, with no separate total assigned to the two regions. -/
-theorem salt (campaign : Talmud.Person → Catalog.Entry → Prop)
+/-! Psa.59.1 Psa.59.2 Psa.59.3 Psa.59.4 Psa.59.5 | david aram-naharaim aram-zobah mesopotamia syria joab edom salt-valley | What does the figure of twelve thousand in the heading count?
+The heading gives Mesopotamia of Syria and Sobal as the two campaign regions. Joab’s return and the loss of twelve thousand of Edom belong to the report from the vale of saltpits. Expanding the first region into its two name components changes neither the region count nor the valley figure. -/
+theorem salt (expands : Catalog.Entry → List Catalog.Entry)
+    (campaign : Talmud.Person → List Catalog.Entry)
     (losses : Talmud.Person → Catalog.Entry → Catalog.Entry → Nat)
-    (regions : campaign Catalog.david Catalog.«aram-naharaim» ∧ campaign Catalog.david Catalog.«aram-zobah»)
+    (regions : campaign Catalog.david = [Catalog.«aram-naharaim»,Catalog.«aram-zobah»])
+    (first : expands Catalog.«aram-naharaim» = [Catalog.mesopotamia,Catalog.syria])
     (valley : losses Catalog.joab Catalog.edom Catalog.«salt-valley» = 12000) :
-    ∃ leader commander, leader ≠ commander ∧ (campaign leader Catalog.«aram-naharaim» ∧ campaign leader Catalog.«aram-zobah») ∧ losses commander Catalog.edom Catalog.«salt-valley» = 12 * 1000 := by
-  exact ⟨Catalog.david,Catalog.joab,by decide,regions,valley⟩
+    (campaign Catalog.david).length = 2 ∧ (campaign Catalog.david).head?.map expands = some [Catalog.mesopotamia,Catalog.syria] ∧ losses Catalog.joab Catalog.edom Catalog.«salt-valley» = 12 * 1000 := by
+  rw [regions,valley]
+  simp [first]
 
 /-! Psa.59.5 Psa.59.6 Psa.59.7 Psa.59.8 Psa.59.9 | shechem succoth gilead manasseh ephraim judah | How do the territorial verbs change after the plea for help?
 After the wine of sorrow and the signal of deliverance, the oracle divides Sichem and measures the valley indexed as Succoth. Galaad and Manasses are claimed, Ephraim is strength and Juda is king. The paired regions and the ancestral headings occupy separate roles. -/

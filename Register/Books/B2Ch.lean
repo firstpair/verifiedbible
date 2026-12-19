@@ -24,6 +24,7 @@ import Bible.KingsWaters
 import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.MatthewQuestions
+import Bible.NamesAtWater
 import Bible.Readings
 import Bible.RomansAgreements
 import Bible.SeaCrossings
@@ -103,7 +104,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.TwoChroniclesSolomon.wings, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.pillars, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.pillars, []⟩,
-  ⟨reading% Bible.TwoChroniclesSolomon.pillars, []⟩
+  ⟨reading% Bible.NamesAtWater.twoUses, [reading% Bible.TwoChroniclesSolomon.pillars]⟩
 ]
 
 def chapter4 : Array Bundle := #[

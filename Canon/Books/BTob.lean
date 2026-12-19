@@ -11,8 +11,8 @@ def chapter1 : Chapter := #[
   ⟨"When he was made captive in the days of Salmanasar king of the Assyrians, even in his captivity, forsook not the way of truth,", [.«assyrians», .«salmanasar», .«shalmaneser»], []⟩, -- Tob.1.2
   ⟨"But every day gave all he could get to his brethren his fellow captives, that were of his kindred.", [], []⟩, -- Tob.1.3
   ⟨"And when he was younger than any of the tribe of Nephtali, yet did he no childish thing in his work.", [.«nephtali», .«tribe-naphtali»], []⟩, -- Tob.1.4
-  ⟨"Moreover when all went to the golden calves which Jeroboam king of Israel had made, he alone fled the company of all,", [.«israel-douay», .«jeroboam», .«jeroboam-douay»], []⟩, -- Tob.1.5
-  ⟨"And went to Jerusalem to the temple of the Lord, and there adored the Lord God of Israel, offering faithfully all his firstfruits, and his tithes,", [.«god», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Tob.1.6
+  ⟨"Moreover when all went to the golden calves which Jeroboam king of Israel had made, he alone fled the company of all,", [.«israel», .«israel-douay», .«jeroboam», .«jeroboam-douay»], []⟩, -- Tob.1.5
+  ⟨"And went to Jerusalem to the temple of the Lord, and there adored the Lord God of Israel, offering faithfully all his firstfruits, and his tithes,", [.«god», .«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Tob.1.6
   ⟨"So that in the third year he gave all his tithes to the proselytes, and strangers.", [], []⟩, -- Tob.1.7
   ⟨"These and such like things did he observe when but a boy according to the law of God.", [.«god», .«lord»], []⟩, -- Tob.1.8
   ⟨"But when he was a man, he took to wife Anna of his own tribe, and had a son by her, whom he called after his own name,", [.«anna-douay», .«anna-tobias»], []⟩, -- Tob.1.9
@@ -24,10 +24,10 @@ def chapter1 : Chapter := #[
   ⟨"He therefore went to all that were in captivity, and gave them wholesome admonitions.", [], []⟩, -- Tob.1.15
   ⟨"And when he was come to Rages a city of the Medes, and had ten talents of silver of that with which he had been honoured by the king:", [.«medes», .«rages», .«rages-media»], []⟩, -- Tob.1.16
   ⟨"And when amongst a great multitude of his kindred, he saw Gabelus in want, who was one of his tribe, taking a note of his hand he gave him the aforesaid sum of money.", [.«gabelus», .«gabelus-tob»], []⟩, -- Tob.1.17
-  ⟨"But after a long time, Salmanasar the king being dead, when Sennacherib his son, who reigned in his place, had a hatred for the children of Israel:", [.«israel-douay», .«salmanasar», .«sennacherib», .«sennacherib-douay», .«shalmaneser»], []⟩, -- Tob.1.18
+  ⟨"But after a long time, Salmanasar the king being dead, when Sennacherib his son, who reigned in his place, had a hatred for the children of Israel:", [.«israel», .«israel-douay», .«salmanasar», .«sennacherib», .«sennacherib-douay», .«shalmaneser»], []⟩, -- Tob.1.18
   ⟨"Tobias daily went among all his kindred, and comforted them, and distributed to every one as he was able, out of his goods:", [.«tobias», .«tobias-elder»], []⟩, -- Tob.1.19
   ⟨"He fed the hungry, and gave clothes to the naked, and was careful to bury the dead, and they that were slain.", [], []⟩, -- Tob.1.20
-  ⟨"And when king Sennacherib was come back, fleeing from Judea by reason of the slaughter that God had made about him for his blasphemy, and being angry slew many of the children of Israel, Tobias buried their bodies.", [.«god», .«israel-douay», .«judea», .«judea-douay», .«lord», .«sennacherib», .«sennacherib-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.1.21
+  ⟨"And when king Sennacherib was come back, fleeing from Judea by reason of the slaughter that God had made about him for his blasphemy, and being angry slew many of the children of Israel, Tobias buried their bodies.", [.«god», .«israel», .«israel-douay», .«judea», .«judea-douay», .«lord», .«sennacherib», .«sennacherib-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.1.21
   ⟨"But when it was told the king, he commanded him to be slain, and took away all his substance.", [], []⟩, -- Tob.1.22
   ⟨"But Tobias fleeing naked away with his son and with his wife, lay concealed, for many loved him.", [.«tobias», .«tobias-elder»], []⟩, -- Tob.1.23
   ⟨"But after forty-five days, the king was killed by his own sons.", [], []⟩, -- Tob.1.24
@@ -37,7 +37,7 @@ def chapter1 : Chapter := #[
 def chapter2 : Chapter := #[
   ⟨"But after this, when there was a festival of the Lord, and a good dinner was prepared in Tobias’s house,", [.«lord», .«lord-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.2.1
   ⟨"He said to his son: Go, and bring some of our tribe that fear God, to feast with us.", [.«god», .«lord»], []⟩, -- Tob.2.2
-  ⟨"And when he had gone, returning he told him, that one of the children of Israel lay slain in the street. And he forthwith leaped up from his place at the table, and left his dinner, and came fasting to the body:", [.«israel-douay»], []⟩, -- Tob.2.3
+  ⟨"And when he had gone, returning he told him, that one of the children of Israel lay slain in the street. And he forthwith leaped up from his place at the table, and left his dinner, and came fasting to the body:", [.«israel», .«israel-douay»], []⟩, -- Tob.2.3
   ⟨"And taking it up carried it privately to his house, that after the sun was down, he might bury him cautiously.", [], []⟩, -- Tob.2.4
   ⟨"And when he had hid the body, he ate bread with mourning and fear,", [], []⟩, -- Tob.2.5
   ⟨"Remembering the word which the Lord spoke by Amos the prophet: Your festival days shall be turned into lamentation and mourning.", [.«amos», .«amos-douay», .«lord», .«lord-douay»], []⟩, -- Tob.2.6
@@ -83,7 +83,7 @@ def chapter3 : Chapter := #[
   ⟨"For thy counsel is not in man’s power.", [], []⟩, -- Tob.3.20
   ⟨"But this every one is sure of that worshippeth thee, that his life, if it be under trial, shall be crowned: and if it be under tribulation, it shall be delivered: and if it be under correction, it shall be allowed to come to thy mercy.", [], []⟩, -- Tob.3.21
   ⟨"For thou art not delighted in our being lost: because after a storm thou makest a calm, and after tears and weeping thou pourest in joyfulness.", [], [.«Floods & storms»]⟩, -- Tob.3.22
-  ⟨"Be thy name, O God of Israel, blessed for ever.", [.«god», .«israel-douay», .«lord»], []⟩, -- Tob.3.23
+  ⟨"Be thy name, O God of Israel, blessed for ever.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Tob.3.23
   ⟨"At that time the prayers of them both were heard in the sight of the glory of the most high God:", [.«god», .«lord»], []⟩, -- Tob.3.24
   ⟨"And the holy angel of the Lord, Raphael was sent to heal them both, whose prayers at one time were rehearsed in the sight of the Lord.", [.«lord», .«lord-douay», .«raphael»], []⟩ -- Tob.3.25
 ]
@@ -121,7 +121,7 @@ def chapter5 : Chapter := #[
   ⟨"But go now, and seek thee out some faithful man, to go with thee for his hire: that thou mayst receive it, while I yet live.", [], []⟩, -- Tob.5.4
   ⟨"Then Tobias going forth, found a beautiful young man, standing girded, and as it were ready to walk.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.5.5
   ⟨"And not knowing that he was an angel of God, he saluted him, and said: From whence art thou, good young man?", [.«god», .«lord»], []⟩, -- Tob.5.6
-  ⟨"But he answered: Of the children of Israel. And Tobias said to him: Knowest thou the way that leadeth to the country of the Medes?", [.«israel-douay», .«medes», .«tobias», .«tobias-younger»], []⟩, -- Tob.5.7
+  ⟨"But he answered: Of the children of Israel. And Tobias said to him: Knowest thou the way that leadeth to the country of the Medes?", [.«israel», .«israel-douay», .«medes», .«tobias», .«tobias-younger»], []⟩, -- Tob.5.7
   ⟨"And he answered: I know it: and I have often walked through all the ways thereof, and I have abode with Gabelus our brother, who dwelleth at Rages a city of the Medes, which is situate in the mount of Ecbatana.", [.«ecbatana-douay», .«gabelus», .«gabelus-tob», .«medes», .«rages», .«rages-media»], []⟩, -- Tob.5.8
   ⟨"And Tobias said to him: Stay for me, I beseech thee, till I tell these same things to my father.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.5.9
   ⟨"Then Tobias going in told all these things to his father. Upon which his father being in admiration, desired that he would come in unto him.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.5.10
@@ -148,10 +148,10 @@ def chapter5 : Chapter := #[
 def chapter6 : Chapter := #[
   ⟨"And Tobias went forward, and the dog followed him, and he lodged the first night by the river of Tigris.", [.«tigris», .«tigris-douay», .«tobias», .«tobias-younger»], [.«Rivers & crossings», .«Water in Tobit and Judith», .«Fish & fishing», .«Tigris», .«Story passages»]⟩, -- Tob.6.1
   ⟨"And he went out to wash his feet, and behold a monstrous fish came up to devour him.", [], [.«Fish & fishing», .«Water in Tobit and Judith», .«Story passages»]⟩, -- Tob.6.2
-  ⟨"And Tobias being afraid of him, cried out with a loud voice, saying: Sir, he cometh upon me.", [.«sir», .«tobias», .«tobias-younger»], [.«Water in Tobit and Judith», .«Fish & fishing», .«Story passages»]⟩, -- Tob.6.3
+  ⟨"And Tobias being afraid of him, cried out with a loud voice, saying: Sir, he cometh upon me.", [.«tobias», .«tobias-younger»], [.«Water in Tobit and Judith», .«Fish & fishing», .«Story passages»]⟩, -- Tob.6.3
   ⟨"And the angel said to him: Take him by the gill, and draw him to thee. And when he had done so, he drew him out upon the land, and he began to pant before his feet.", [], [.«Water in Tobit and Judith», .«Fish & fishing», .«Story passages»]⟩, -- Tob.6.4
   ⟨"Then the angel said to him: Take out the entrails of the fish, and lay up his heart, and his gall, and his liver for thee: for these are necessary for useful medicines.", [], [.«Fish & fishing», .«Water in Tobit and Judith», .«Story passages»]⟩, -- Tob.6.5
-  ⟨"And when he had done so, he roasted the flesh thereof, and they took it with them in the way: the rest they salted as much as might serve them, till they came to Rages the city of the Medes.", [.«medes», .«rages», .«rages-media»], [.«Water in Tobit and Judith», .«Fish & fishing», .«Story passages»]⟩, -- Tob.6.6
+  ⟨"And when he had done so, he roasted the flesh thereof, and they took it with them in the way: the rest they salted as much as might serve them, till they came to Rages the city of the Medes.", [.«medes», .«media», .«rages», .«rages-media»], [.«Water in Tobit and Judith», .«Fish & fishing», .«Story passages»]⟩, -- Tob.6.6
   ⟨"Then Tobias asked the angel, and said to him: I beseech thee, brother Azarias, tell me what remedies are these things good for, which thou hast bid me keep of the fish?", [.«azarias», .«raphael», .«tobias», .«tobias-younger»], [.«Fish & fishing», .«Water in Tobit and Judith», .«Story passages»]⟩, -- Tob.6.7
   ⟨"And the angel, answering, said to him: If thou put a little piece of its heart upon coals, the smoke thereof driveth away all kind of devils, either from man or from woman, so that they come no more to them.", [], [.«Water in Tobit and Judith», .«Fish & fishing», .«Story passages»]⟩, -- Tob.6.8
   ⟨"And the gall is good for anointing the eyes, in which there is a white speck, and they shall be cured.", [], [.«Water in Tobit and Judith», .«Fish & fishing», .«Story passages»]⟩, -- Tob.6.9
@@ -174,7 +174,7 @@ def chapter7 : Chapter := #[
   ⟨"And they went in to Raguel, and Raguel received them with joy.", [.«raguel», .«raguel-tob»], []⟩, -- Tob.7.1
   ⟨"And Raguel looking upon Tobias, said to Anna his wife: How like is this young man to my cousin?", [.«anna-douay», .«anna-raguel», .«raguel», .«raguel-tob», .«tobias», .«tobias-younger»], []⟩, -- Tob.7.2
   ⟨"And when he had spoken these words, he said: Whence are ye young men our brethren?", [], []⟩, -- Tob.7.3
-  ⟨"But they said: We are of the tribe of Nephtali, of the captiveof Ninive.", [.«nephtali», .«nineveh», .«ninive», .«tribe-naphtali»], []⟩, -- Tob.7.4
+  ⟨"But they said: We are of the tribe of Nephtali, of the captivity of Ninive.", [.«nephtali», .«nineveh», .«ninive», .«tribe-naphtali»], []⟩, -- Tob.7.4
   ⟨"And Raguel said to them: Do you know Tobias my brother? And they said: We know him.", [.«raguel», .«raguel-tob», .«tobias», .«tobias-elder»], []⟩, -- Tob.7.5
   ⟨"And when he was speaking many good things of him, the angel said to Raguel: Tobias concerning whom thou inquirest is this young man’s father.", [.«raguel», .«raguel-tob», .«tobias», .«tobias-elder»], []⟩, -- Tob.7.6
   ⟨"And Raguel went to him, and kissed him with tears, and weeping upon his neck, said: A blessing be upon thee, my son, because thou art the son of a good and most virtuous man.", [.«raguel», .«raguel-tob»], []⟩, -- Tob.7.7
@@ -210,7 +210,7 @@ def chapter8 : Chapter := #[
   ⟨"Send one of thy maids, and let her see if he be dead, that I may bury him before it be day.", [], []⟩, -- Tob.8.14
   ⟨"So she sent one of her maidservants, who went into the chamber, and found them safe and sound, sleeping both together.", [], []⟩, -- Tob.8.15
   ⟨"And returning she brought the good news: and Raguel and Anna his wife blessed the Lord,", [.«anna-douay», .«anna-raguel», .«lord», .«lord-douay», .«raguel», .«raguel-tob»], []⟩, -- Tob.8.16
-  ⟨"And said: We bless thee, O Lord God of Israel, because it hath not happened as we suspected.", [.«god», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Tob.8.17
+  ⟨"And said: We bless thee, O Lord God of Israel, because it hath not happened as we suspected.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Tob.8.17
   ⟨"For thou hast shewn thy mercy to us, and hast shut out from us the enemy that persecuted us.", [], []⟩, -- Tob.8.18
   ⟨"And thou hast taken pity upon two only children. Make them, O Lord, bless thee more fully: and to offer up to thee a sacrifice of thy praise, and of their health, that all nations may know, that thou alone art God in all the earth.", [.«god», .«lord», .«lord-douay»], []⟩, -- Tob.8.19
   ⟨"And immediately Raguel commanded his servants, to fill up the pit they had made, before it was day.", [.«raguel», .«raguel-tob»], []⟩, -- Tob.8.20
@@ -229,9 +229,9 @@ def chapter9 : Chapter := #[
   ⟨"Then Raphael took four of Raguel’s servants, and two camels, and went to Rages the city of the Medes: and finding Gabelus, gave him his note of hand, and received of him all the money.", [.«gabelus», .«gabelus-tob», .«medes», .«rages», .«rages-media», .«raguel», .«raguel-tob», .«raphael»], []⟩, -- Tob.9.6
   ⟨"And he told him concerning Tobias the son of Tobias, all that had been done: and made him come with him to the wedding.", [.«tobias», .«tobias-elder», .«tobias-younger»], []⟩, -- Tob.9.7
   ⟨"And when he was come into Raguel’s house he found Tobias sitting at the table: and he leaped up, and they kissed each other: and Gabelus wept, and blessed God,", [.«gabelus», .«gabelus-tob», .«god», .«lord», .«raguel», .«raguel-tob», .«tobias», .«tobias-younger»], []⟩, -- Tob.9.8
-  ⟨"And said: The God of Israel bless thee, because thou art the son of a very good and just man, and that feareth God, and doth almsdeeds:", [.«god», .«israel-douay», .«lord»], []⟩, -- Tob.9.9
+  ⟨"And said: The God of Israel bless thee, because thou art the son of a very good and just man, and that feareth God, and doth almsdeeds:", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Tob.9.9
   ⟨"And may a blessing come upon thy wife and upon your parents.", [], []⟩, -- Tob.9.10
-  ⟨"And may you see your children, and your children’s children, unto the third and fourth generation: and may your seed be blessed by the God of Israel, who reigneth for ever and ever.", [.«god», .«israel-douay», .«lord»], []⟩, -- Tob.9.11
+  ⟨"And may you see your children, and your children’s children, unto the third and fourth generation: and may your seed be blessed by the God of Israel, who reigneth for ever and ever.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Tob.9.11
   ⟨"And when all had said, Amen, they went to the feast: but the marriage feast they celebrated also with the fear of the Lord.", [.«lord», .«lord-douay»], []⟩ -- Tob.9.12
 ]
 
@@ -268,7 +268,7 @@ def chapter11 : Chapter := #[
   ⟨"And he stayed about half an hour: and a white skin began to come out of his eyes, like the skin of an egg.", [], []⟩, -- Tob.11.14
   ⟨"And Tobias took hold of it, and drew it from his eyes, and immediately he recovered his sight.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.11.15
   ⟨"And they glorified God, both he and his wife and all that knew them.", [.«god», .«lord»], []⟩, -- Tob.11.16
-  ⟨"And Tobias said: I bless thee, O Lord God of Israel, because thou hast chastised me, and thou hast saved me: and behold I see Tobias my son.", [.«god», .«israel-douay», .«lord», .«lord-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.11.17
+  ⟨"And Tobias said: I bless thee, O Lord God of Israel, because thou hast chastised me, and thou hast saved me: and behold I see Tobias my son.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.11.17
   ⟨"And after seven days Sara his son’s wife, and all the family arrived safe, and the cattle, and the camels, and an abundance of money of his wife’s: and that money also which he had received of Gabelus:", [.«gabelus», .«gabelus-tob», .«sara», .«sara-raguel»], []⟩, -- Tob.11.18
   ⟨"And he told his parents all the benefits of God, which he had done to him by the man that conducted him.", [.«god», .«lord»], []⟩, -- Tob.11.19
   ⟨"And Achior and Nabath the kinsmen of Tobias came, rejoicing for Tobias, and congratulating with him for all the good things that God had done for him.", [.«achior», .«achior-tob», .«god», .«lord», .«nabath», .«nabath-tob», .«tobias», .«tobias-elder»], []⟩, -- Tob.11.20
@@ -303,7 +303,7 @@ def chapter12 : Chapter := #[
 def chapter13 : Chapter := #[
   ⟨"And Tobias the elder opening his mouth, blessed the Lord, and said: Thou art great, O Lord, for ever, and thy kingdom is unto all ages:", [.«lord», .«lord-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.13.1
   ⟨"For thou scourgest, and thou savest: thou leadest down to hell, and bringest up again: and there is none that can escape thy hand.", [], []⟩, -- Tob.13.2
-  ⟨"Give glory to the Lord, ye children of Israel, and praise him in the sight of the Gentiles:", [.«israel-douay», .«lord», .«lord-douay»], []⟩, -- Tob.13.3
+  ⟨"Give glory to the Lord, ye children of Israel, and praise him in the sight of the Gentiles:", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Tob.13.3
   ⟨"Because he hath therefore scattered you among the Gentiles, who know not him, that you may declare his wonderful works, and make them know that there is no other almighty God besides him.", [.«god», .«lord»], []⟩, -- Tob.13.4
   ⟨"He hath chastised us for our iniquities: and he will save us for his own mercy.", [], []⟩, -- Tob.13.5
   ⟨"See then what he hath done with us, and with fear and trembling give ye glory to him: and extol the eternal King of worlds in your works.", [], []⟩, -- Tob.13.6
@@ -332,10 +332,10 @@ def chapter14 : Chapter := #[
   ⟨"For he was six and fifty years old when he lost the sight of his eyes, and sixty when he recovered it again.", [], []⟩, -- Tob.14.3
   ⟨"And the rest of his life was in joy, and with great increase of the fear of God he departed in peace.", [.«god», .«lord»], []⟩, -- Tob.14.4
   ⟨"And at the hour of his death he called unto him his son Tobias and his children, seven young men, his grandsons, and said to them:", [.«tobias», .«tobias-younger»], []⟩, -- Tob.14.5
-  ⟨"The destruction of Ninive is at hand: for the word of the Lord must be fulfilled: and our brethren, that are scattered abroad from the land of Israel, shall return to it.", [.«israel-douay», .«lord», .«lord-douay», .«nineveh», .«ninive»], []⟩, -- Tob.14.6
+  ⟨"The destruction of Ninive is at hand: for the word of the Lord must be fulfilled: and our brethren, that are scattered abroad from the land of Israel, shall return to it.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«nineveh», .«ninive»], []⟩, -- Tob.14.6
   ⟨"And all the land thereof that is desert shall be filled with people, and the house of God which is burnt in it, shall again be rebuilt: and all that fear God shall return thither.", [.«god», .«lord»], []⟩, -- Tob.14.7
   ⟨"And the Gentiles shall leave their idols, and shall come into Jerusalem, and shall dwell in it.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Tob.14.8
-  ⟨"And all the kings of the earth shall rejoice in it, adoring the King of Israel.", [.«israel-douay»], []⟩, -- Tob.14.9
+  ⟨"And all the kings of the earth shall rejoice in it, adoring the King of Israel.", [.«israel», .«israel-douay»], []⟩, -- Tob.14.9
   ⟨"Hearken therefore, my children, to your father: serve the Lord in truth, and seek to do the things that please him:", [.«lord», .«lord-douay»], []⟩, -- Tob.14.10
   ⟨"And command your children that they do justice and almsdeeds, and that they be mindful of God, and bless him at all times in truth, and with all their power.", [.«god», .«lord»], []⟩, -- Tob.14.11
   ⟨"And now, children, hear me, and do not stay here: but as soon as you shall bury your mother by me in one sepulchre, without delay direct your steps to depart hence:", [], []⟩, -- Tob.14.12

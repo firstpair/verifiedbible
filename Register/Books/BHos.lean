@@ -12,6 +12,7 @@ import Bible.HoseaAgreements
 import Bible.HoseaReadings
 import Bible.HoseaSigns
 import Bible.MarineAgreements
+import Bible.NamesAtWater
 import Bible.PropheticWaters
 import Bible.Readings
 import Bible.RomansRemnant
@@ -203,10 +204,10 @@ def chapter10 : Array Bundle := #[
 ]
 
 def chapter11 : Array Bundle := #[
-  ⟨reading% Bible.Readings.care, []⟩,
+  ⟨reading% Bible.NamesAtWater.child, [reading% Bible.Readings.care]⟩,
   ⟨reading% Bible.HoseaSigns.yoke, []⟩,
-  ⟨reading% Bible.Readings.care, []⟩,
-  ⟨reading% Bible.HoseaAgreements.cords, [reading% Bible.Readings.care]⟩,
+  ⟨reading% Bible.NamesAtWater.child, [reading% Bible.Readings.care]⟩,
+  ⟨reading% Bible.HoseaAgreements.cords, [reading% Bible.NamesAtWater.child, reading% Bible.Readings.care]⟩,
   ⟨reading% Bible.HoseaReadings.king, []⟩,
   ⟨reading% Bible.HoseaSigns.yoke, []⟩,
   ⟨reading% Bible.HoseaSigns.yoke, []⟩,
