@@ -195,6 +195,14 @@ def check():
     both = [title for title, refs in items if 'Act.27.27' in refs]
     assert len(both) == 2 and 'Episodes · ' + ', '.join(both) in demo.splitlines()
     assert demo.startswith('Act.27.27  ') and 'Arguments · Bible.' in demo
+    # The same passage has both general arguments and arguments that
+    # actually use the selected key in the elaborated claim.
+    hits = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
+                                    'Lookup.lean', 'proofs', 'jonah', 'Ships & boats'],
+                                   text=True).splitlines()
+    assert hits[0] == f'{len(hits) - 1} direct proof links for jonah'
+    assert 'Jon.1.3  Bible.ShipNames.destination' in hits
+    assert 'Jon.1.3  Bible.Fleets.fare' not in hits
     print('Checked concordance', locations['counts'])
 
 

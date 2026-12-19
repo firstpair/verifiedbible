@@ -11,7 +11,7 @@ def chapter1 : Chapter := #[
   ⟨"Grace be unto you, and peace from God our Father, and from the Lord Jesus Christ.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Php.1.2
   ⟨"I give thanks to my God in every remembrance of you,", [.«god», .«lord»], []⟩, -- Php.1.3
   ⟨"Always in all my prayers making supplication for you all, with joy;", [], []⟩, -- Php.1.4
-  ⟨"For your communication in the gospel of Christ from the first day until now.", [], []⟩, -- Php.1.5
+  ⟨"For your communication in the gospel of Christ from the first day until now.", [.«jesus»], []⟩, -- Php.1.5
   ⟨"Being confident of this very thing, that he, who hath begun a good work in you, will perfect it unto the day of Christ Jesus.", [.«jesus», .«jesus-douay»], []⟩, -- Php.1.6
   ⟨"As it is meet for me to think this for you all, for that I have you in my heart; and that in my bands, and in the defence and confirmation of the gospel, you all are partakers of my joy.", [], []⟩, -- Php.1.7
   ⟨"For God is my witness, how I long after you all in the bowels of Jesus Christ.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Php.1.8

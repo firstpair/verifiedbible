@@ -759,11 +759,11 @@ def chapter25 : Chapter := #[
   ⟨"And they shall be always in the rings, neither shall they at any time be drawn out of them.", [], []⟩, -- Exo.25.15
   ⟨"And thou shalt put in the ark the testimony which I will give thee.", [], []⟩, -- Exo.25.16
   ⟨"Thou shalt make also a propitiatory of the purest gold: the length thereof shall be two cubits and a half, and the breadth a cubit and a half.", [], []⟩, -- Exo.25.17
-  ⟨"Thou shalt make also two cherubims of beaten gold, on the two sides of the oracle.", [], []⟩, -- Exo.25.18
-  ⟨"Let one cherub be on the one side, and the other on the other.", [], []⟩, -- Exo.25.19
+  ⟨"Thou shalt make also two cherubims of beaten gold, on the two sides of the oracle.", [.«cherubim»], []⟩, -- Exo.25.18
+  ⟨"Let one cherub be on the one side, and the other on the other.", [.«cherubim»], []⟩, -- Exo.25.19
   ⟨"Let them cover both sides of the propitiatory, spreading their wings, and covering the oracle, and let them look one towards the other, their faces being turned towards the propitiatory wherewith the ark is to be covered.", [], []⟩, -- Exo.25.20
   ⟨"In which thou shalt put the testimony that I will give thee.", [], []⟩, -- Exo.25.21
-  ⟨"Thence will I give orders, and will speak to thee over the propitiatory, and from the midst of the two cherubims, which shall be upon the ark of the testimony, all things which I will command the children of Israel by thee.", [.«israel», .«israel-douay»], []⟩, -- Exo.25.22
+  ⟨"Thence will I give orders, and will speak to thee over the propitiatory, and from the midst of the two cherubims, which shall be upon the ark of the testimony, all things which I will command the children of Israel by thee.", [.«cherubim», .«israel», .«israel-douay»], []⟩, -- Exo.25.22
   ⟨"Thou shalt make a table also of setim wood, of two cubits in length, and a cubit in breadth, and a cubit and half in height.", [], []⟩, -- Exo.25.23
   ⟨"And thou shalt overlay it with the purest gold: and thou shalt make to it a golden ledge round about.", [], []⟩, -- Exo.25.24
   ⟨"And to the ledge itself a polished crown, four inches high: and over the same another little golden crown.", [], []⟩, -- Exo.25.25
@@ -1193,8 +1193,8 @@ def chapter37 : Chapter := #[
   ⟨"And he made bars of setim wood, which he overlaid with gold,", [], []⟩, -- Exo.37.4
   ⟨"And he put them into the rings that were at the sides of the ark to carry it.", [], []⟩, -- Exo.37.5
   ⟨"He made also the propitiatory, that is, the oracle, of the purest gold, two cubits and a half in length, and a cubit and a half in breadth.", [], []⟩, -- Exo.37.6
-  ⟨"Two cherubims also of beaten gold, which he set on the two sides of the propitiatory:", [], []⟩, -- Exo.37.7
-  ⟨"One cherub in the top of one side, and the other cherub in the top of the other side: two cherubims at the two ends of the propitiatory,", [], []⟩, -- Exo.37.8
+  ⟨"Two cherubims also of beaten gold, which he set on the two sides of the propitiatory:", [.«cherubim»], []⟩, -- Exo.37.7
+  ⟨"One cherub in the top of one side, and the other cherub in the top of the other side: two cherubims at the two ends of the propitiatory,", [.«cherubim»], []⟩, -- Exo.37.8
   ⟨"Spreading their wings, and covering the propitiatory, and looking one towards the other, and towards it.", [], []⟩, -- Exo.37.9
   ⟨"He made also the table of setim wood, in length two cubits, and in breadth one cubit, and in height it was a cubit and a half.", [], []⟩, -- Exo.37.10
   ⟨"And he overlaid it with the finest gold, and he made to it a golden ledge round about.", [], []⟩, -- Exo.37.11

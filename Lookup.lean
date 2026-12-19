@@ -7,6 +7,8 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean verse Act.27.27",
   "lean --run Lookup.lean name Jonas",
   "lean --run Lookup.lean key jonah",
+  "lean --run Lookup.lean proofs jonah",
+  "lean --run Lookup.lean proofs jonah \"Ships & boats\"",
   "lean --run Lookup.lean talmud king-david",
   "lean --run Lookup.lean water \"Ships & boats\" jonah",
   "lean --run Lookup.lean story \"Four anchors in the dark\"",
@@ -54,6 +56,18 @@ private def displayProfiles (pp : List Profile) : IO Unit := do
   if pp.isEmpty then throw (IO.userError "No matching name")
   for p in pp do displayName p
 
+private def selectProofs (id : String) (label : Option String) : IO Unit := do
+  let some p := directory.find? (fun entry => entry.key.id == id)
+    | throw (IO.userError ("Unknown key " ++ id))
+  let hits ← match label with
+    | none => pure (directNamed p.key)
+    | some value => do
+      let some topic := Topic.all.find? (fun t => t.label == value)
+        | throw (IO.userError ("Unknown water topic " ++ value))
+      pure (directAtWater p.key topic)
+  IO.println s!"{hits.length} direct proof links for {p.key.id}"
+  for (r, item) in hits do IO.println s!"{r.code}  {item.name}"
+
 private def selectWater (label : String) (id : Option String) : IO Unit := do
   let some topic := Topic.all.find? (fun t => t.label == label)
     | throw (IO.userError ("Unknown water topic " ++ label))
@@ -74,6 +88,8 @@ def main (args : List String) : IO Unit := do
   | ["name", term] => displayProfiles (matching directory term)
   | ["key", id] => displayProfiles (directory.filter (fun p => p.key.id == id))
   | ["talmud", slug] => displayProfiles (byIdentity directory ⟨slug⟩)
+  | ["proofs", id] => selectProofs id none
+  | ["proofs", id, label] => selectProofs id (some label)
   | ["water", label] => selectWater label none
   | ["water", label, id] => selectWater label (some id)
   | ["stories"] =>

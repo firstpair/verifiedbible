@@ -14,6 +14,7 @@ import Bible.FirstCorinthOpening
 import Bible.Fishing
 import Bible.GateAndGiftAgreements
 import Bible.HebrewsHope
+import Bible.HebrewsPriesthood
 import Bible.HolinessAgreements
 import Bible.HoseaAgreements
 import Bible.JeremiahBabylon
@@ -929,10 +930,10 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.JeremiahDeed.sourGrape, []⟩,
   ⟨reading% Bible.JeremiahDeed.sourGrape, []⟩,
   ⟨reading% Bible.JeremiahDeed.sourGrape, []⟩,
-  ⟨reading% Bible.HebrewsHope.second, [reading% Bible.JeremiahDeed.writing]⟩,
-  ⟨reading% Bible.HebrewsHope.second, [reading% Bible.JeremiahDeed.writing]⟩,
-  ⟨reading% Bible.JeremiahDeed.writing, [reading% Bible.SecondCorinthVeil.heart]⟩,
-  ⟨reading% Bible.HebrewsHope.second, [reading% Bible.JeremiahDeed.writing]⟩,
+  ⟨reading% Bible.HebrewsHope.second, [reading% Bible.HebrewsPriesthood.twoHouses, reading% Bible.JeremiahDeed.writing]⟩,
+  ⟨reading% Bible.HebrewsHope.second, [reading% Bible.HebrewsPriesthood.twoHouses, reading% Bible.JeremiahDeed.writing]⟩,
+  ⟨reading% Bible.HebrewsPriesthood.twoHouses, [reading% Bible.JeremiahDeed.writing, reading% Bible.SecondCorinthVeil.heart]⟩,
+  ⟨reading% Bible.HebrewsHope.second, [reading% Bible.HebrewsPriesthood.twoHouses, reading% Bible.JeremiahDeed.writing]⟩,
   ⟨reading% Bible.Conditions.ordinances, [reading% Bible.JeremiahDeed.ordinances]⟩,
   ⟨reading% Bible.Conditions.ordinances, [reading% Bible.JeremiahDeed.ordinances]⟩,
   ⟨reading% Bible.JeremiahDeed.ordinances, []⟩,

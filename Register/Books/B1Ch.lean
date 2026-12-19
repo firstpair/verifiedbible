@@ -7,6 +7,7 @@ import Bible.Chronicles
 import Bible.ChroniclesAgreements
 import Bible.Conditions
 import Bible.CrossingAgreements
+import Bible.EpisodeWitnesses
 import Bible.Euphrates
 import Bible.ExodusLawAgreements
 import Bible.FourRivers
@@ -502,11 +503,11 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesArk.jesbaam, []⟩,
   ⟨reading% Bible.OneChroniclesArk.jesbaam, []⟩,
   ⟨reading% Bible.OneChroniclesArk.jesbaam, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.pouredOut, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.pouredOut, []⟩,
-  ⟨reading% Bible.Bethlehem.order, [reading% Bible.OneChroniclesArk.pouredOut, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal]⟩,
-  ⟨reading% Bible.Bethlehem.order, [reading% Bible.OneChroniclesArk.pouredOut, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal]⟩,
-  ⟨reading% Bible.Bethlehem.order, [reading% Bible.OneChroniclesArk.pouredOut, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.cistern, [reading% Bible.OneChroniclesArk.pouredOut]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.cistern, [reading% Bible.OneChroniclesArk.pouredOut]⟩,
+  ⟨reading% Bible.Bethlehem.order, [reading% Bible.EpisodeWitnesses.cistern, reading% Bible.OneChroniclesArk.pouredOut, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal]⟩,
+  ⟨reading% Bible.Bethlehem.order, [reading% Bible.EpisodeWitnesses.cistern, reading% Bible.OneChroniclesArk.pouredOut, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal]⟩,
+  ⟨reading% Bible.Bethlehem.order, [reading% Bible.EpisodeWitnesses.cistern, reading% Bible.OneChroniclesArk.pouredOut, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal]⟩,
   ⟨reading% Bible.OneChroniclesArk.banaias, []⟩,
   ⟨reading% Bible.OneChroniclesArk.banaias, []⟩,
   ⟨reading% Bible.OneChroniclesArk.banaias, []⟩,

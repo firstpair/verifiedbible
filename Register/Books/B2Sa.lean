@@ -9,6 +9,7 @@ import Bible.BirthrightAgreements
 import Bible.BrookCrossings
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.EpisodeWitnesses
 import Bible.Euphrates
 import Bible.HorebAgreements
 import Bible.JordanHistory
@@ -753,11 +754,11 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelMighty.eightHundred, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.lentils, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.lentils, []⟩,
-  ⟨reading% Bible.TwoSamuelMighty.pouredOut, []⟩,
-  ⟨reading% Bible.TwoSamuelMighty.pouredOut, []⟩,
-  ⟨reading% Bible.Bethlehem.order, [reading% Bible.KingdomAgreements.concealed, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal, reading% Bible.TwoSamuelMighty.pouredOut]⟩,
-  ⟨reading% Bible.Bethlehem.order, [reading% Bible.KingdomAgreements.concealed, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal, reading% Bible.TwoSamuelMighty.pouredOut]⟩,
-  ⟨reading% Bible.Bethlehem.order, [reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal, reading% Bible.TwoSamuelMighty.pouredOut]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.cistern, [reading% Bible.TwoSamuelMighty.pouredOut]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.cistern, [reading% Bible.TwoSamuelMighty.pouredOut]⟩,
+  ⟨reading% Bible.Bethlehem.order, [reading% Bible.EpisodeWitnesses.cistern, reading% Bible.KingdomAgreements.concealed, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal, reading% Bible.TwoSamuelMighty.pouredOut]⟩,
+  ⟨reading% Bible.Bethlehem.order, [reading% Bible.EpisodeWitnesses.cistern, reading% Bible.KingdomAgreements.concealed, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal, reading% Bible.TwoSamuelMighty.pouredOut]⟩,
+  ⟨reading% Bible.Bethlehem.order, [reading% Bible.EpisodeWitnesses.cistern, reading% Bible.RoyalAgreements.three, reading% Bible.SamuelWaters.refusal, reading% Bible.TwoSamuelMighty.pouredOut]⟩,
   ⟨reading% Bible.TwoSamuelMighty.abisai, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.abisai, []⟩,
   ⟨reading% Bible.PreacherAgreements.living, [reading% Bible.TwoSamuelMighty.lions]⟩,

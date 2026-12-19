@@ -81,4 +81,100 @@ theorem fare_on_board :
   rw [namedAtWater, mem_onPassages]
   exact ⟨embarkation, List.mem_cons_self⟩
 
+/-- Require both a verse tag and a use of that catalog constant in the claim.
+This excludes names that occur only in commentary or on another verse. -/
+def directAt (key : Key) (r : Ref) : List Reading :=
+  match lookup library r with
+  | none => []
+  | some v => if key ∈ v.names then (arguments r).filter (fun x => decide (key ∈ x.keys)) else []
+
+def directNamed (key : Key) : List (Ref × Reading) :=
+  (named key).filter fun hit => decide (key ∈ hit.2.keys)
+
+def directAtWater (key : Key) (topic : Topic) : List (Ref × Reading) :=
+  (namedAtWater key topic).filter fun hit => decide (key ∈ hit.2.keys)
+
+theorem directNamed_iff (key : Key) (r : Ref) (item : Reading) :
+    (r, item) ∈ directNamed key ↔
+    r ∈ byName library key ∧ item ∈ arguments r ∧ key ∈ item.keys := by
+  simp only [directNamed, List.mem_filter, decide_eq_true_eq, named_iff, and_assoc]
+
+theorem directAt_iff (key : Key) (r : Ref) (item : Reading) :
+    item ∈ directAt key r ↔ (r, item) ∈ directNamed key := by
+  rw [directNamed_iff, mem_byName]
+  cases h : lookup library r with
+  | none => simp [directAt, h]
+  | some v =>
+    by_cases hkey : key ∈ v.names <;> simp [directAt, h, hkey]
+
+theorem same_direct_argument (key : Key) (topic : Topic) (r : Ref) (item : Reading) :
+    (r, item) ∈ directAtWater key topic ↔
+    (r, item) ∈ directNamed key ∧ (r, item) ∈ maritime topic := by
+  simp only [directAtWater, directNamed, List.mem_filter, decide_eq_true_eq, same_argument]
+  exact ⟨fun ⟨⟨n, t⟩, d⟩ => ⟨⟨n, d⟩, t⟩, fun ⟨⟨n, d⟩, t⟩ => ⟨⟨n, t⟩, d⟩⟩
+
+/-- At the same address the destination proof uses Jonah's constant.
+The fare argument quantifies over propositions about the circumstances. -/
+theorem destination_on_board :
+    (⟨.Jon, 1, 3⟩, reading% Bible.ShipNames.destination) ∈
+      directAtWater .jonah .«Ships & boats» ∧
+    (⟨.Jon, 1, 3⟩, reading% Bible.Fleets.fare) ∉
+      directAtWater .jonah .«Ships & boats» := by
+  constructor
+  · rw [directAtWater, List.mem_filter, decide_eq_true_eq, namedAtWater, mem_onPassages]
+    refine ⟨⟨embarkation, ?_⟩, by decide⟩
+    exact List.mem_cons_of_mem _ (List.mem_cons_of_mem _
+      (List.mem_cons_of_mem _ List.mem_cons_self))
+  · intro h
+    have k := (directNamed_iff ..).mp ((same_direct_argument ..).mp h).1
+    exact (by decide : Key.jonah ∉ (reading% Bible.Fleets.fare).keys) k.2.2
+
+
+/-- Keys representing individuals, peoples and places, as distinct from
+spelling headings and miscellaneous entries. -/
+def geographicOrPersonal : Key → Bool
+  | .person .. => true
+  | .entry e => match e.kind with
+    | .place | .people => true
+    | _ => false
+
+def namedProofsAt (r : Ref) : Bool :=
+  match lookup library r with
+  | none => false
+  | some v => v.names.all fun key =>
+    !geographicOrPersonal key || (arguments r).any (fun item => decide (key ∈ item.keys))
+
+theorem direct_at_indexed (r : Ref) (h : namedProofsAt r = true)
+    {key : Key} (hk : geographicOrPersonal key = true) (hn : r ∈ byName library key) :
+    ∃ item, item ∈ directAt key r ∧ item.claim := by
+  obtain ⟨v, hv, member⟩ := (mem_byName ..).mp hn
+  rw [namedProofsAt, hv] at h
+  have ha := List.all_eq_true.mp h key member
+  simp only [hk, Bool.not_true, Bool.false_or, List.any_eq_true, decide_eq_true_eq] at ha
+  obtain ⟨item, hi, used⟩ := ha
+  exact ⟨item, (directAt_iff ..).mpr ((directNamed_iff ..).mpr ⟨hn, hi, used⟩), item.proof⟩
+
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 16000000 in
+theorem episodes_have_named_proofs :
+    episodes.all (fun passage => passage.all namedProofsAt) = true := by
+  decide
+
+/-- For every indexed individual, people or place in an episode, each tagged
+verse has a proof using that very key. The use may be in a premise. -/
+theorem episode_named_coverage {key : Key} (hk : geographicOrPersonal key = true)
+    {passage : List Ref} (hp : passage ∈ episodes) {r : Ref} (hr : r ∈ passage) :
+    r ∈ byName library key ↔
+    ∃ item, (r, item) ∈ directAtWater key .«Story passages» ∧ item.claim := by
+  constructor
+  · intro hn
+    have cov := List.all_eq_true.mp (List.all_eq_true.mp episodes_have_named_proofs passage hp) r hr
+    obtain ⟨item, hi, hc⟩ := direct_at_indexed r cov hk hn
+    have hd := (directAt_iff ..).mp hi
+    have hm := (maritime_iff .«Story passages» r item).mpr
+      ⟨(episode_tag passage hp).2 r hr, ((directNamed_iff ..).mp hd).2.1⟩
+    exact ⟨item, (same_direct_argument ..).mpr ⟨hd, hm⟩, hc⟩
+  · rintro ⟨item, h, _⟩
+    exact ((directNamed_iff ..).mp ((same_direct_argument ..).mp h).1).1
+
 end Bible.Register

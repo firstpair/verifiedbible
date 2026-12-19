@@ -77,7 +77,7 @@ def chapter3 : Chapter := #[
   ⟨"Because the eyes of the Lord are upon the just, and his ears unto their prayers: but the countenance of the Lord upon them that do evil things.", [.«lord», .«lord-douay»], []⟩, -- 1Pe.3.12
   ⟨"And who is he that can hurt you, if you be zealous of good?", [], []⟩, -- 1Pe.3.13
   ⟨"But if also you suffer any thing for justice’ sake, blessed are ye. And be not afraid of their fear, and be not troubled.", [], []⟩, -- 1Pe.3.14
-  ⟨"But sanctify the Lord Christ in your hearts, being ready always to satisfy every one that asketh you a reason of that hope which is in you.", [.«lord», .«lord-douay»], []⟩, -- 1Pe.3.15
+  ⟨"But sanctify the Lord Christ in your hearts, being ready always to satisfy every one that asketh you a reason of that hope which is in you.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- 1Pe.3.15
   ⟨"But with modesty and fear, having a good conscience: that whereas they speak evil of you, they may be ashamed who falsely accuse your good conversation in Christ.", [.«jesus»], []⟩, -- 1Pe.3.16
   ⟨"For it is better doing well (if such be the will of God) to suffer, than doing ill.", [.«god», .«lord»], []⟩, -- 1Pe.3.17
   ⟨"Because Christ also died once for our sins, the just for the unjust: that he might offer us to God, being put to death indeed in the flesh, but enlivened in the spirit,", [.«god», .«jesus», .«lord»], []⟩, -- 1Pe.3.18
@@ -103,7 +103,7 @@ def chapter4 : Chapter := #[
   ⟨"But if you partake of the sufferings of Christ, rejoice that when his glory shall be revealed, you may also be glad with exceeding joy.", [.«jesus»], []⟩, -- 1Pe.4.13
   ⟨"If you be reproached for the name of Christ, you shall be blessed: for that which is of the honour, glory, and power of God, and that which is his Spirit, resteth upon you.", [.«god», .«jesus», .«lord»], []⟩, -- 1Pe.4.14
   ⟨"But let none of you suffer as a murderer, or a thief, or a railer, or a coveter of other men’s things.", [], []⟩, -- 1Pe.4.15
-  ⟨"But if as a Christian, let him not be ashamed, but let him glorify God in that name.", [.«christians-nt», .«god», .«jesus», .«lord»], []⟩, -- 1Pe.4.16
+  ⟨"But if as a Christian, let him not be ashamed, but let him glorify God in that name.", [.«christians-nt», .«god», .«lord»], []⟩, -- 1Pe.4.16
   ⟨"For the time is, that judgment should begin at the house of God. And if first at us, what shall be the end of them that believe not the gospel of God?", [.«god», .«lord»], []⟩, -- 1Pe.4.17
   ⟨"And if the just man shall scarcely be saved, where shall the ungodly and the sinner appear?", [], []⟩, -- 1Pe.4.18
   ⟨"Wherefore let them also that suffer according to the will of God, commend their souls in good deeds to the faithful Creator.", [.«god», .«lord»], []⟩ -- 1Pe.4.19

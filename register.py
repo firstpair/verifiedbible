@@ -1,8 +1,9 @@
 """Build the proof-valued index of checked arguments for the English canon.
 
 Run after verify.py and canon.py. With --generate, write the per-book tables
-from statements.json. The table contains theorem identifiers only. The Lean
-elaborator checks both the actual proof and the shape of every book.
+from statements.json. The table contains theorem identifiers only. Lean
+checks each proof and chapter shape. The audit compares the declaration
+and its direct Bible catalog constants at every address.
 """
 import argparse
 from collections import defaultdict
@@ -130,6 +131,7 @@ def check_axioms():
 
 
 def check(data):
+    compile_lean('Register/Keys')
     compile_lean('Register/Index')
     with ThreadPoolExecutor(max_workers=int(os.environ.get('BIBLE_JOBS', '2'))) as pool:
         for i, _ in enumerate(pool.map(compile_lean, ['Register/Books/B' + b for b in BOOKS]), 1):
@@ -138,14 +140,17 @@ def check(data):
     compile_lean('Register/Library')
     compile_lean('Register')
     check_axioms()
-    refs = [f'{book}.{c}.{v}\t' + ','.join(names)
+    entries = json.loads((ROOT / 'statements.json').read_text())
+    signatures = {e['theorem']: e['theorem'] + '=' + '+'.join(sorted(e['direct'])) for e in entries}
+    refs = [f'{book}.{c}.{v}\t' + ','.join(signatures[name] for name in names)
             for book, chapters in data.items() for c, chapter in enumerate(chapters, 1)
             for v, names in enumerate(chapter, 1)]
     actual = subprocess.check_output(['lean','--run','RegisterAudit.lean'], text=True).splitlines()
     if refs != actual:
         diff = next(((a,b) for a,b in zip(refs,actual) if a != b), (len(refs),len(actual)))
         raise ValueError(f'Lean readings differ from exported register: {diff}')
-    print('Checked', len(refs), 'verses with', sum(1+r.count(',') for r in refs), 'proof links')
+    print('Checked', len(refs), 'verses with', sum(1+r.count(',') for r in refs), 'proof links,',
+          sum(len(e['direct']) for e in entries), 'catalog constants across', len(entries), 'theorems')
 
 
 if __name__ == '__main__':

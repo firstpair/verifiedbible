@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.CordOfTwins
 import VerifiedTalmud.InfantsBeneathTheField
 import VerifiedTalmud.WillowOfTheBrookNotOfTheMountains
@@ -31,8 +32,8 @@ theorem willow (mountain : Bool) : WillowOfTheBrookNotOfTheMountains.fitWillow t
 
 /-! Ezk.28.2 | tyre hiram ezekiel | Whom does the discussion associate with the boast from the heart of the sea?
 Ezekiel addresses the prince of Tyre. In the Talmud’s list of responses to greatness, excluding the other four proud speakers singles out Hiram. This identifies the speaker in that interpretation. -/
-theorem tyre (person : Person) : person = Catalog.«hiram» ↔
-    person ∈ ResponsesToGreatness.proud ∧ person ∉ [Catalog.«nimrod»,Catalog.«pharaoh»,Catalog.«sennacherib»,Catalog.«nebuchadnezzar»] :=
+theorem tyre (person : Person) : person = Catalog.hiram ↔
+    person ∈ ResponsesToGreatness.proud ∧ person ∉ [Talmud.Catalog.«nimrod»,Talmud.Catalog.«pharaoh»,Talmud.Catalog.«sennacherib»,Talmud.Catalog.«nebuchadnezzar»] :=
   (ResponsesToGreatness.lastKing person).symm
 
 /-! Ezk.32.14 | ezekiel | In the reading of the quiet river, which outcome counts as a sign?

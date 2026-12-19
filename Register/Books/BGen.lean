@@ -14,12 +14,15 @@ import Bible.ArkAgreements
 import Bible.ArkAndShore
 import Bible.BalaamAgreements
 import Bible.Birthright
+import Bible.CatholicLetters
 import Bible.Comparisons
 import Bible.Covenant
 import Bible.CrossingAgreements
 import Bible.DoveAgreements
 import Bible.EarlyPsalmAgreements
+import Bible.EphesianWitnesses
 import Bible.Ephesians
+import Bible.EpisodeWells
 import Bible.Euphrates
 import Bible.ExodusAgreements
 import Bible.ExodusCovenantAgreements
@@ -38,6 +41,7 @@ import Bible.Fishing
 import Bible.Fleets
 import Bible.FloodAndSign
 import Bible.FourRivers
+import Bible.GalatianWitnesses
 import Bible.Galatians
 import Bible.GenesisAbram
 import Bible.GenesisBeginningsAgreements
@@ -52,14 +56,18 @@ import Bible.GenesisPromise
 import Bible.GenesisReturn
 import Bible.GenesisWells
 import Bible.HallelAgreements
+import Bible.HebrewsFaith
 import Bible.HebrewsHope
+import Bible.HebrewsPriesthood
 import Bible.HebrewsRest
 import Bible.HorebAgreements
 import Bible.HoseaAgreements
 import Bible.InquiryAgreements
 import Bible.IsaiahTalmudOne
 import Bible.James
+import Bible.JamesExamples
 import Bible.JobDefence
+import Bible.JohnJudeLetters
 import Bible.JohnWitness
 import Bible.JohnWitnessAgreements
 import Bible.JordanAgreements
@@ -184,7 +192,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.FirstCorinthAssembly.origin, [reading% Bible.GenesisBeginningsAgreements.difference]⟩,
   ⟨reading% Bible.FirstCorinthAssembly.origin, [reading% Bible.GenesisCreation.boneOfMyBones]⟩,
   ⟨reading% Bible.FirstCorinthAssembly.origin, [reading% Bible.GenesisCreation.boneOfMyBones]⟩,
-  ⟨reading% Bible.Ephesians.oneFlesh, [reading% Bible.FirstCorinthAgreements.oneFlesh, reading% Bible.FirstCorinthAgreements.cleaving, reading% Bible.FirstCorinthBody.union, reading% Bible.GenesisBeginningsAgreements.leave, reading% Bible.GenesisBeginningsAgreements.exclusions, reading% Bible.GenesisBeginningsAgreements.rejoinder, reading% Bible.MarkAgreements.cleave, reading% Bible.MarkRoad.union, reading% Bible.MatthewAgreements.counts]⟩,
+  ⟨reading% Bible.EphesianWitnesses.oneFlesh, [reading% Bible.Ephesians.oneFlesh, reading% Bible.FirstCorinthAgreements.oneFlesh, reading% Bible.FirstCorinthAgreements.cleaving, reading% Bible.FirstCorinthBody.union, reading% Bible.GenesisBeginningsAgreements.leave, reading% Bible.GenesisBeginningsAgreements.exclusions, reading% Bible.GenesisBeginningsAgreements.rejoinder, reading% Bible.MarkAgreements.cleave, reading% Bible.MarkRoad.union, reading% Bible.MatthewAgreements.counts]⟩,
   ⟨reading% Bible.GenesisCreation.notAshamed, []⟩
 ]
 
@@ -223,7 +231,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.FirstJohn.hostility, []⟩,
   ⟨reading% Bible.GenesisCreation.voiceOfBlood, []⟩,
   ⟨reading% Bible.GenesisCreation.voiceOfBlood, []⟩,
-  ⟨reading% Bible.GenesisCreation.voiceOfBlood, [reading% Bible.WisdomAndMemory.firstFamily]⟩,
+  ⟨reading% Bible.CatholicLetters.passed, [reading% Bible.GenesisCreation.voiceOfBlood, reading% Bible.WisdomAndMemory.firstFamily]⟩,
   ⟨reading% Bible.GenesisCreation.voiceOfBlood, []⟩,
   ⟨reading% Bible.GenesisCreation.voiceOfBlood, []⟩,
   ⟨reading% Bible.WildernessAgreements.mouth, []⟩,
@@ -232,7 +240,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.GenesisCreation.sevenfold, []⟩,
   ⟨reading% Bible.GenesisCreation.sevenfold, []⟩,
   ⟨reading% Bible.GenesisCreation.sevenfold, []⟩,
-  ⟨reading% Bible.GenesisCreation.cainsLine, []⟩,
+  ⟨reading% Bible.GenesisCreation.cainsLine, [reading% Bible.JohnJudeLetters.seventh]⟩,
   ⟨reading% Bible.GenesisCreation.cainsLine, []⟩,
   ⟨reading% Bible.GenesisCreation.cainsLine, []⟩,
   ⟨reading% Bible.GenesisCreation.cainsLine, []⟩,
@@ -247,28 +255,28 @@ def chapter4 : Array Bundle := #[
 def chapter5 : Array Bundle := #[
   ⟨reading% Bible.GenesisCreation.adamTotal, []⟩,
   ⟨reading% Bible.FirstCorinthAgreements.creation, [reading% Bible.GenesisBeginningsAgreements.planned, reading% Bible.GenesisBeginningsAgreements.thought]⟩,
+  ⟨reading% Bible.GenesisCreation.adamTotal, [reading% Bible.JohnJudeLetters.seventh]⟩,
   ⟨reading% Bible.GenesisCreation.adamTotal, []⟩,
   ⟨reading% Bible.GenesisCreation.adamTotal, []⟩,
-  ⟨reading% Bible.GenesisCreation.adamTotal, []⟩,
+  ⟨reading% Bible.GenesisCreation.yearsAddUp, [reading% Bible.JohnJudeLetters.seventh]⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
+  ⟨reading% Bible.GenesisCreation.yearsAddUp, [reading% Bible.JohnJudeLetters.seventh]⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
+  ⟨reading% Bible.GenesisCreation.yearsAddUp, [reading% Bible.JohnJudeLetters.seventh]⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
+  ⟨reading% Bible.GenesisCreation.yearsAddUp, [reading% Bible.JohnJudeLetters.seventh]⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
-  ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
-  ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
-  ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
-  ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
-  ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
+  ⟨reading% Bible.GenesisCreation.yearsAddUp, [reading% Bible.JohnJudeLetters.seventh]⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
   ⟨reading% Bible.GenesisCreation.yearsAddUp, []⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
-  ⟨reading% Bible.HebrewsHope.enoch, []⟩,
+  ⟨reading% Bible.HebrewsFaith.taken, [reading% Bible.HebrewsHope.enoch]⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
   ⟨reading% Bible.GenesisCreation.shortestLongest, []⟩,
@@ -459,10 +467,10 @@ def chapter11 : Array Bundle := #[
 ]
 
 def chapter12 : Array Bundle := #[
-  ⟨reading% Bible.GenesisBeginningsAgreements.tearing, []⟩,
-  ⟨reading% Bible.GenesisBeginningsAgreements.threeClauses, []⟩,
-  ⟨reading% Bible.ActsAgreements.kindreds, [reading% Bible.Galatians.blessing, reading% Bible.GenesisBeginningsAgreements.shoots]⟩,
-  ⟨reading% Bible.GenesisAbram.leftHaran, []⟩,
+  ⟨reading% Bible.GenesisBeginningsAgreements.tearing, [reading% Bible.HebrewsFaith.coheirs]⟩,
+  ⟨reading% Bible.GenesisBeginningsAgreements.threeClauses, [reading% Bible.HebrewsFaith.coheirs]⟩,
+  ⟨reading% Bible.ActsAgreements.kindreds, [reading% Bible.GalatianWitnesses.reportedBlessing, reading% Bible.Galatians.blessing, reading% Bible.GenesisBeginningsAgreements.shoots, reading% Bible.HebrewsFaith.coheirs]⟩,
+  ⟨reading% Bible.GenesisAbram.leftHaran, [reading% Bible.HebrewsFaith.coheirs]⟩,
   ⟨reading% Bible.SongOfMosesAgreements.similes, []⟩,
   ⟨reading% Bible.GenesisAbram.leftHaran, []⟩,
   ⟨reading% Bible.GenesisAbram.leftHaran, []⟩,
@@ -520,9 +528,9 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.GenesisAbram.threeHundredEighteen, []⟩,
   ⟨reading% Bible.GenesisAbram.threeHundredEighteen, []⟩,
   ⟨reading% Bible.GenesisAbram.tithe, []⟩,
-  ⟨reading% Bible.GenesisAbram.tithe, []⟩,
-  ⟨reading% Bible.GenesisAbram.tithe, []⟩,
-  ⟨reading% Bible.GenesisAbram.tithe, []⟩,
+  ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.HebrewsPriesthood.salem]⟩,
+  ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.HebrewsPriesthood.salem]⟩,
+  ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.HebrewsPriesthood.salem]⟩,
   ⟨reading% Bible.GenesisAbram.keptNothing, []⟩,
   ⟨reading% Bible.GenesisAbram.keptNothing, []⟩,
   ⟨reading% Bible.FirstFruitsAgreements.thread, [reading% Bible.FirstFruitsAgreements.rewards]⟩,
@@ -535,7 +543,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.GenesisAbram.notTheSteward, []⟩,
   ⟨reading% Bible.GenesisAbram.notTheSteward, []⟩,
   ⟨reading% Bible.GenesisAbram.notTheSteward, [reading% Bible.RomansAbraham.hope]⟩,
-  ⟨reading% Bible.Galatians.blessing, [reading% Bible.James.abraham, reading% Bible.RomansAbraham.twoNames, reading% Bible.RomansAbraham.sequence]⟩,
+  ⟨reading% Bible.GalatianWitnesses.reportedBlessing, [reading% Bible.Galatians.blessing, reading% Bible.James.abraham, reading% Bible.JamesExamples.altar, reading% Bible.RomansAbraham.twoNames, reading% Bible.RomansAbraham.sequence]⟩,
   ⟨reading% Bible.GenesisAbram.divided, []⟩,
   ⟨reading% Bible.GenesisAbram.divided, []⟩,
   ⟨reading% Bible.GenesisAbram.divided, []⟩,
@@ -568,7 +576,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.GenesisWells.landmarks, []⟩,
   ⟨reading% Bible.GenesisWells.landmarks, []⟩,
   ⟨reading% Bible.GenesisWells.landmarks, []⟩,
-  ⟨reading% Bible.GenesisAbram.ishmaelBorn, []⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.GalatianWitnesses.twoCities, reading% Bible.GenesisAbram.ishmaelBorn]⟩,
   ⟨reading% Bible.GenesisAbram.ishmaelBorn, []⟩
 ]
 
@@ -701,27 +709,27 @@ def chapter20 : Array Bundle := #[
 ]
 
 def chapter21 : Array Bundle := #[
-  ⟨reading% Bible.FestivalAgreements.visited, [reading% Bible.GenesisPatriarchsAgreements.prayer, reading% Bible.GenesisPatriarchsAgreements.akedah]⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.appointment, [reading% Bible.RomansPromise.son]⟩,
-  ⟨reading% Bible.GenesisPromise.eighthDay, [reading% Bible.RomansPromise.son]⟩,
+  ⟨reading% Bible.FestivalAgreements.visited, [reading% Bible.GenesisPatriarchsAgreements.prayer, reading% Bible.GenesisPatriarchsAgreements.akedah, reading% Bible.HebrewsFaith.coheirs]⟩,
+  ⟨reading% Bible.GalatianWitnesses.twoCities, [reading% Bible.GenesisPatriarchsAgreements.appointment, reading% Bible.HebrewsFaith.coheirs, reading% Bible.RomansPromise.son]⟩,
+  ⟨reading% Bible.GalatianWitnesses.twoCities, [reading% Bible.GenesisPromise.eighthDay, reading% Bible.HebrewsFaith.coheirs, reading% Bible.RomansPromise.son]⟩,
   ⟨reading% Bible.ActsAgreements.eighth, [reading% Bible.GenesisPromise.eighthDay]⟩,
   ⟨reading% Bible.GenesisPatriarchsAgreements.ages, []⟩,
   ⟨reading% Bible.GenesisPromise.eighthDay, []⟩,
   ⟨reading% Bible.GenesisPatriarchsAgreements.suckled, []⟩,
   ⟨reading% Bible.GenesisPatriarchsAgreements.suckled, []⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.GenesisPromise.oneHeir]⟩,
   ⟨reading% Bible.GenesisPromise.oneHeir, []⟩,
   ⟨reading% Bible.GenesisPromise.oneHeir, []⟩,
-  ⟨reading% Bible.GenesisPromise.oneHeir, []⟩,
-  ⟨reading% Bible.GenesisBeginningsAgreements.keturah, [reading% Bible.GenesisPromise.oneHeir, reading% Bible.RomansAgreements.isaac, reading% Bible.RomansPromise.descent]⟩,
-  ⟨reading% Bible.GenesisPromise.oneHeir, []⟩,
-  ⟨reading% Bible.SpringAgreements.early, [reading% Bible.Springs.bottle]⟩,
-  ⟨reading% Bible.Springs.bottle, [reading% Bible.Waters.refill]⟩,
-  ⟨reading% Bible.Springs.bottle, [reading% Bible.Springs.promise]⟩,
-  ⟨reading% Bible.Springs.bottle, [reading% Bible.Springs.promise]⟩,
-  ⟨reading% Bible.Springs.bottle, [reading% Bible.Springs.promise]⟩,
-  ⟨reading% Bible.Springs.bottle, [reading% Bible.Springs.promise, reading% Bible.Waters.refill]⟩,
-  ⟨reading% Bible.Springs.promise, []⟩,
-  ⟨reading% Bible.Springs.promise, []⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.GenesisBeginningsAgreements.keturah, reading% Bible.GenesisPromise.oneHeir, reading% Bible.HebrewsFaith.promisedLine, reading% Bible.RomansAgreements.isaac, reading% Bible.RomansPromise.descent]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.GenesisPromise.oneHeir]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.SpringAgreements.early, reading% Bible.Springs.bottle]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.Springs.bottle, reading% Bible.Waters.refill]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.Springs.bottle, reading% Bible.Springs.promise]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.Springs.bottle, reading% Bible.Springs.promise]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.Springs.bottle, reading% Bible.Springs.promise]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.Springs.bottle, reading% Bible.Springs.promise, reading% Bible.Waters.refill]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.Springs.promise]⟩,
+  ⟨reading% Bible.EpisodeWells.hagar, [reading% Bible.Springs.promise]⟩,
   ⟨reading% Bible.GenesisPromise.oath, []⟩,
   ⟨reading% Bible.GenesisPromise.oath, []⟩,
   ⟨reading% Bible.GenesisPromise.oath, []⟩,
@@ -746,16 +754,16 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.GenesisPromise.whereIsTheVictim, []⟩,
   ⟨reading% Bible.GenesisPromise.whereIsTheVictim, []⟩,
   ⟨reading% Bible.GenesisPatriarchsAgreements.merit, [reading% Bible.GenesisPatriarchsAgreements.relents]⟩,
-  ⟨reading% Bible.James.abraham, [reading% Bible.WisdomAndMemory.theSon]⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.knife, [reading% Bible.GenesisPatriarchsAgreements.malePriests, reading% Bible.GenesisPatriarchsAgreements.seating, reading% Bible.WisdomAndMemory.theSon]⟩,
-  ⟨reading% Bible.GenesisPromise.instead, [reading% Bible.WisdomAndMemory.theSon]⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.praise, [reading% Bible.GenesisPatriarchsAgreements.halfPeruta, reading% Bible.WisdomAndMemory.theSon]⟩,
-  ⟨reading% Bible.GenesisPromise.instead, []⟩,
+  ⟨reading% Bible.HebrewsFaith.promisedLine, [reading% Bible.James.abraham, reading% Bible.JamesExamples.altar, reading% Bible.WisdomAndMemory.theSon]⟩,
+  ⟨reading% Bible.GenesisPatriarchsAgreements.knife, [reading% Bible.GenesisPatriarchsAgreements.malePriests, reading% Bible.GenesisPatriarchsAgreements.seating, reading% Bible.HebrewsFaith.promisedLine, reading% Bible.WisdomAndMemory.theSon]⟩,
+  ⟨reading% Bible.GenesisPromise.instead, [reading% Bible.HebrewsFaith.promisedLine, reading% Bible.WisdomAndMemory.theSon]⟩,
+  ⟨reading% Bible.GenesisPatriarchsAgreements.praise, [reading% Bible.GenesisPatriarchsAgreements.halfPeruta, reading% Bible.HebrewsFaith.promisedLine, reading% Bible.WisdomAndMemory.theSon]⟩,
+  ⟨reading% Bible.GenesisPromise.instead, [reading% Bible.HebrewsFaith.promisedLine]⟩,
   ⟨reading% Bible.WellAgreements.dayWord, []⟩,
   ⟨reading% Bible.GenesisPromise.becauseObeyed, []⟩,
-  ⟨reading% Bible.HebrewsRest.witness, []⟩,
-  ⟨reading% Bible.HebrewsRest.witness, [reading% Bible.LetterWaters.shore]⟩,
-  ⟨reading% Bible.ActsAgreements.kindreds, [reading% Bible.ActsGate.first, reading% Bible.GenesisPromise.becauseObeyed]⟩,
+  ⟨reading% Bible.HebrewsPriesthood.oathAndAnchor, [reading% Bible.HebrewsRest.witness]⟩,
+  ⟨reading% Bible.HebrewsPriesthood.oathAndAnchor, [reading% Bible.HebrewsRest.witness, reading% Bible.LetterWaters.shore]⟩,
+  ⟨reading% Bible.ActsAgreements.kindreds, [reading% Bible.ActsGate.first, reading% Bible.GenesisPromise.becauseObeyed, reading% Bible.HebrewsPriesthood.oathAndAnchor]⟩,
   ⟨reading% Bible.GenesisPromise.becauseObeyed, []⟩,
   ⟨reading% Bible.GenesisPromise.nachorTwelve, []⟩,
   ⟨reading% Bible.GenesisPromise.nachorTwelve, []⟩,
@@ -797,24 +805,24 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.GenesisPromise.clearOfOath, []⟩,
   ⟨reading% Bible.GenesisPromise.clearOfOath, []⟩,
   ⟨reading% Bible.GenesisPromise.clearOfOath, []⟩,
-  ⟨reading% Bible.GenesisWells.test, []⟩,
-  ⟨reading% Bible.GenesisWells.test, []⟩,
-  ⟨reading% Bible.GenesisWells.test, []⟩,
-  ⟨reading% Bible.GenesisWells.test, []⟩,
-  ⟨reading% Bible.GenesisWells.test, [reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
-  ⟨reading% Bible.GenesisWells.drawing, [reading% Bible.Springs.sign]⟩,
-  ⟨reading% Bible.GenesisWells.drawing, [reading% Bible.Springs.sign]⟩,
-  ⟨reading% Bible.GenesisWells.drawing, [reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
-  ⟨reading% Bible.GenesisWells.drawing, [reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
-  ⟨reading% Bible.GenesisWells.drawing, [reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
-  ⟨reading% Bible.GenesisWells.drawing, [reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
-  ⟨reading% Bible.GenesisWells.drawing, [reading% Bible.Springs.sign]⟩,
-  ⟨reading% Bible.GenesisWells.lodging, []⟩,
-  ⟨reading% Bible.GenesisWells.lodging, []⟩,
-  ⟨reading% Bible.GenesisWells.lodging, []⟩,
-  ⟨reading% Bible.GenesisWells.lodging, []⟩,
-  ⟨reading% Bible.GenesisWells.lodging, []⟩,
-  ⟨reading% Bible.GenesisWells.lodging, []⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.test]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.test]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.test]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.test]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.test, reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.drawing, reading% Bible.Springs.sign]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.drawing, reading% Bible.Springs.sign]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.drawing, reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.drawing, reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.drawing, reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.drawing, reading% Bible.Springs.sign, reading% Bible.Waters.at_the_well]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.drawing, reading% Bible.Springs.sign]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.lodging]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.lodging]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.lodging]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.lodging]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.lodging]⟩,
+  ⟨reading% Bible.EpisodeWells.pitcher, [reading% Bible.GenesisWells.lodging]⟩,
   ⟨reading% Bible.GenesisWells.meal, []⟩,
   ⟨reading% Bible.GenesisWells.meal, []⟩,
   ⟨reading% Bible.GenesisWells.meal, []⟩,
@@ -886,12 +894,12 @@ def chapter25 : Array Bundle := #[
   ⟨reading% Bible.GenesisJacob.twinsFifteen, [reading% Bible.RomansPromise.twins, reading% Bible.SirachAncestors.threeGenerations]⟩,
   ⟨reading% Bible.GenesisJacob.twinsFifteen, []⟩,
   ⟨reading% Bible.GenesisJacob.twinsFifteen, []⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.lifetime, [reading% Bible.GenesisPatriarchsAgreements.ripened, reading% Bible.GenesisPatriarchsAgreements.boiled, reading% Bible.NeighbourAgreements.field]⟩,
-  ⟨reading% Bible.GenesisJacob.birthright, []⟩,
-  ⟨reading% Bible.GenesisJacob.birthright, []⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.walking, [reading% Bible.NeighbourAgreements.field]⟩,
-  ⟨reading% Bible.HebrewsHope.esau, []⟩,
-  ⟨reading% Bible.HebrewsHope.esau, [reading% Bible.NeighbourAgreements.field]⟩
+  ⟨reading% Bible.GenesisPatriarchsAgreements.lifetime, [reading% Bible.GenesisPatriarchsAgreements.ripened, reading% Bible.GenesisPatriarchsAgreements.boiled, reading% Bible.HebrewsFaith.mealAndBlessing, reading% Bible.NeighbourAgreements.field]⟩,
+  ⟨reading% Bible.GenesisJacob.birthright, [reading% Bible.HebrewsFaith.mealAndBlessing]⟩,
+  ⟨reading% Bible.GenesisJacob.birthright, [reading% Bible.HebrewsFaith.mealAndBlessing]⟩,
+  ⟨reading% Bible.GenesisPatriarchsAgreements.walking, [reading% Bible.HebrewsFaith.mealAndBlessing, reading% Bible.NeighbourAgreements.field]⟩,
+  ⟨reading% Bible.HebrewsFaith.mealAndBlessing, [reading% Bible.HebrewsHope.esau]⟩,
+  ⟨reading% Bible.HebrewsFaith.mealAndBlessing, [reading% Bible.HebrewsHope.esau, reading% Bible.NeighbourAgreements.field]⟩
 ]
 
 def chapter26 : Array Bundle := #[
@@ -909,14 +917,14 @@ def chapter26 : Array Bundle := #[
   ⟨reading% Bible.GenesisJacob.hundredfold, []⟩,
   ⟨reading% Bible.GenesisJacob.hundredfold, []⟩,
   ⟨reading% Bible.GenesisJacob.hundredfold, []⟩,
-  ⟨reading% Bible.GenesisWells.restored, []⟩,
-  ⟨reading% Bible.GenesisWells.restored, []⟩,
-  ⟨reading% Bible.GenesisWells.restored, []⟩,
-  ⟨reading% Bible.GenesisWells.restored, [reading% Bible.SpringAgreements.living]⟩,
-  ⟨reading% Bible.GenesisWells.room, [reading% Bible.SpringAgreements.living]⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.isaac, [reading% Bible.GenesisWells.room, reading% Bible.Waters.third_well]⟩,
-  ⟨reading% Bible.GenesisWells.room, [reading% Bible.Waters.third_well]⟩,
-  ⟨reading% Bible.GenesisWells.room, [reading% Bible.Waters.third_well]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisWells.restored]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisWells.restored]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisWells.restored]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisWells.restored, reading% Bible.SpringAgreements.living]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisWells.room, reading% Bible.SpringAgreements.living]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisPatriarchsAgreements.isaac, reading% Bible.GenesisWells.room, reading% Bible.Waters.third_well]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisWells.room, reading% Bible.Waters.third_well]⟩,
+  ⟨reading% Bible.EpisodeWells.room, [reading% Bible.GenesisWells.room, reading% Bible.Waters.third_well]⟩,
   ⟨reading% Bible.GenesisWells.camp, []⟩,
   ⟨reading% Bible.GenesisWells.camp, []⟩,
   ⟨reading% Bible.GenesisWells.camp, []⟩,
@@ -966,11 +974,11 @@ def chapter27 : Array Bundle := #[
   ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
   ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
   ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
-  ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
-  ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
-  ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
-  ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
-  ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
+  ⟨reading% Bible.GenesisJacob.secondBlessing, [reading% Bible.HebrewsFaith.mealAndBlessing]⟩,
+  ⟨reading% Bible.GenesisJacob.secondBlessing, [reading% Bible.HebrewsFaith.mealAndBlessing]⟩,
+  ⟨reading% Bible.GenesisJacob.secondBlessing, [reading% Bible.HebrewsFaith.mealAndBlessing]⟩,
+  ⟨reading% Bible.GenesisJacob.secondBlessing, [reading% Bible.HebrewsFaith.mealAndBlessing]⟩,
+  ⟨reading% Bible.GenesisJacob.secondBlessing, [reading% Bible.HebrewsFaith.mealAndBlessing]⟩,
   ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
   ⟨reading% Bible.GenesisJacob.secondBlessing, []⟩,
   ⟨reading% Bible.GenesisJacob.sentAway, [reading% Bible.WisdomAndMemory.journeyHome]⟩,
@@ -1157,10 +1165,10 @@ def chapter32 : Array Bundle := #[
   ⟨reading% Bible.GenesisReturn.fourHundredMen, []⟩,
   ⟨reading% Bible.GenesisPatriarchsAgreements.crossings, [reading% Bible.JordanLaw.companies, reading% Bible.WaterRoad.camps]⟩,
   ⟨reading% Bible.JordanLaw.companies, [reading% Bible.WaterRoad.camps]⟩,
-  ⟨reading% Bible.WaterRoad.camps, []⟩,
-  ⟨reading% Bible.JordanAgreements.jacob, [reading% Bible.JordanLaw.companies, reading% Bible.WaterRoad.camps]⟩,
-  ⟨reading% Bible.WaterRoad.camps, []⟩,
-  ⟨reading% Bible.WaterRoad.camps, []⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.WaterRoad.camps]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.JordanAgreements.jacob, reading% Bible.JordanLaw.companies, reading% Bible.WaterRoad.camps]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.WaterRoad.camps]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.WaterRoad.camps]⟩,
   ⟨reading% Bible.GenesisReturn.presentTotal, []⟩,
   ⟨reading% Bible.GenesisReturn.presentTotal, []⟩,
   ⟨reading% Bible.GenesisReturn.presentTotal, []⟩,
@@ -1170,16 +1178,16 @@ def chapter32 : Array Bundle := #[
   ⟨reading% Bible.GenesisReturn.droveByDrove, []⟩,
   ⟨reading% Bible.GenesisReturn.droveByDrove, []⟩,
   ⟨reading% Bible.GenesisReturn.droveByDrove, []⟩,
-  ⟨reading% Bible.WaterRoad.ford, [reading% Bible.Waters.ford]⟩,
-  ⟨reading% Bible.WaterRoad.ford, [reading% Bible.Waters.ford]⟩,
-  ⟨reading% Bible.Parallels.ford, [reading% Bible.WaterRoad.ford, reading% Bible.Waters.ford, reading% Bible.WisdomAndMemory.journeyHome]⟩,
-  ⟨reading% Bible.Springs.ford, [reading% Bible.WaterRoad.ford, reading% Bible.WisdomAndMemory.journeyHome]⟩,
-  ⟨reading% Bible.Agreements.jacob_at_ford, [reading% Bible.HoseaAgreements.angel, reading% Bible.Springs.ford, reading% Bible.WaterRoad.ford, reading% Bible.WisdomAndMemory.journeyHome]⟩,
-  ⟨reading% Bible.Springs.ford, [reading% Bible.Springs.names, reading% Bible.WisdomAndMemory.journeyHome]⟩,
-  ⟨reading% Bible.Agreements.jacob_at_ford, [reading% Bible.Comparisons.jacob, reading% Bible.HoseaAgreements.angel, reading% Bible.Springs.ford, reading% Bible.Springs.names, reading% Bible.WisdomAndMemory.journeyHome]⟩,
-  ⟨reading% Bible.Springs.ford, [reading% Bible.Springs.names]⟩,
-  ⟨reading% Bible.Springs.ford, []⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.departs, [reading% Bible.GenesisPatriarchsAgreements.forHim, reading% Bible.Springs.ford]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.WaterRoad.ford, reading% Bible.Waters.ford]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.WaterRoad.ford, reading% Bible.Waters.ford]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.Parallels.ford, reading% Bible.WaterRoad.ford, reading% Bible.Waters.ford, reading% Bible.WisdomAndMemory.journeyHome]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.Springs.ford, reading% Bible.WaterRoad.ford, reading% Bible.WisdomAndMemory.journeyHome]⟩,
+  ⟨reading% Bible.Agreements.jacob_at_ford, [reading% Bible.EpisodeWells.ford, reading% Bible.HoseaAgreements.angel, reading% Bible.Springs.ford, reading% Bible.WaterRoad.ford, reading% Bible.WisdomAndMemory.journeyHome]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.Springs.ford, reading% Bible.Springs.names, reading% Bible.WisdomAndMemory.journeyHome]⟩,
+  ⟨reading% Bible.Agreements.jacob_at_ford, [reading% Bible.Comparisons.jacob, reading% Bible.EpisodeWells.ford, reading% Bible.HoseaAgreements.angel, reading% Bible.Springs.ford, reading% Bible.Springs.names, reading% Bible.WisdomAndMemory.journeyHome]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.Springs.ford, reading% Bible.Springs.names]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.Springs.ford]⟩,
+  ⟨reading% Bible.EpisodeWells.ford, [reading% Bible.GenesisPatriarchsAgreements.departs, reading% Bible.GenesisPatriarchsAgreements.forHim, reading% Bible.Springs.ford]⟩,
   ⟨reading% Bible.GenesisJosephAgreements.sinew, []⟩
 ]
 
@@ -1727,19 +1735,19 @@ def chapter48 : Array Bundle := #[
   ⟨reading% Bible.Birthright.reuben, []⟩,
   ⟨reading% Bible.GenesisEgypt.asRubenSimeon, []⟩,
   ⟨reading% Bible.GenesisEgypt.asRubenSimeon, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.WildernessAgreements.elders, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.GenesisEgypt.crossed, []⟩,
-  ⟨reading% Bible.GenesisJosephAgreements.rightHand, [reading% Bible.GenesisJosephAgreements.tefillin]⟩,
-  ⟨reading% Bible.GenesisEgypt.ephraimFirst, []⟩,
-  ⟨reading% Bible.GenesisJosephAgreements.yashar, [reading% Bible.GenesisJosephAgreements.sunStood]⟩,
-  ⟨reading% Bible.GenesisEgypt.ephraimFirst, []⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.HebrewsFaith.grandsons, [reading% Bible.WildernessAgreements.elders]⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.crossed, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisJosephAgreements.rightHand, [reading% Bible.GenesisJosephAgreements.tefillin, reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.ephraimFirst, [reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisJosephAgreements.yashar, [reading% Bible.GenesisJosephAgreements.sunStood, reading% Bible.HebrewsFaith.grandsons]⟩,
+  ⟨reading% Bible.GenesisEgypt.ephraimFirst, [reading% Bible.HebrewsFaith.grandsons]⟩,
   ⟨reading% Bible.GenesisEgypt.ephraimFirst, []⟩,
   ⟨reading% Bible.GenesisEgypt.ephraimFirst, []⟩
 ]
@@ -1802,9 +1810,9 @@ def chapter50 : Array Bundle := #[
   ⟨reading% Bible.GenesisEgypt.turnedToGood, []⟩,
   ⟨reading% Bible.GenesisJosephAgreements.comforted, []⟩,
   ⟨reading% Bible.GenesisEgypt.josephTotal, []⟩,
-  ⟨reading% Bible.RedSea.oath, []⟩,
-  ⟨reading% Bible.RedSea.oath, []⟩,
-  ⟨reading% Bible.GenesisEgypt.josephTotal, []⟩
+  ⟨reading% Bible.HebrewsFaith.grandsons, [reading% Bible.RedSea.oath]⟩,
+  ⟨reading% Bible.HebrewsFaith.grandsons, [reading% Bible.RedSea.oath]⟩,
+  ⟨reading% Bible.GenesisEgypt.josephTotal, [reading% Bible.HebrewsFaith.grandsons]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

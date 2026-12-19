@@ -16,7 +16,7 @@ def chapter1 : Chapter := #[
   ⟨"In whom we have redemption through his blood, the remission of sins, according to the riches of his grace,", [], []⟩, -- Eph.1.7
   ⟨"Which hath superabounded in us in all wisdom and prudence,", [], []⟩, -- Eph.1.8
   ⟨"That he might make known unto us the mystery of his will, according to his good pleasure, which he hath purposed in him,", [], []⟩, -- Eph.1.9
-  ⟨"In the dispensation of the fulness of times, to re-establish all things in Christ, that are in heaven and on earth, in him.", [], []⟩, -- Eph.1.10
+  ⟨"In the dispensation of the fulness of times, to re-establish all things in Christ, that are in heaven and on earth, in him.", [.«jesus»], []⟩, -- Eph.1.10
   ⟨"In whom we also are called by lot, being predestinated according to the purpose of him who worketh all things according to the counsel of his will.", [], []⟩, -- Eph.1.11
   ⟨"That we may be unto the praise of his glory, we who before hoped Christ:", [.«jesus»], []⟩, -- Eph.1.12
   ⟨"In whom you also, after you had heard the word of truth, (the gospel of your salvation;) in whom also believing, you were signed with the holy Spirit of promise,", [], []⟩, -- Eph.1.13
@@ -71,7 +71,7 @@ def chapter3 : Chapter := #[
   ⟨"According to the eternal purpose, which he made, in Christ Jesus our Lord:", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Eph.3.11
   ⟨"In whom we have boldness and access with confidence by the faith of him.", [], []⟩, -- Eph.3.12
   ⟨"Wherefore I pray you not to faint at my tribulations for you, which is your glory.", [], []⟩, -- Eph.3.13
-  ⟨"For this cause I bow my knees to the Father of our Lord Jesus Christ,", [.«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Eph.3.14
+  ⟨"For this cause I bow my knees to the Father of our Lord Jesus Christ,", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Eph.3.14
   ⟨"Of whom all paternity in heaven and earth is named,", [], []⟩, -- Eph.3.15
   ⟨"That he would grant you, according to the riches of his glory, to be strengthened by his Spirit with might unto the inward man,", [], []⟩, -- Eph.3.16
   ⟨"That Christ may dwell by faith in your hearts; that being rooted and founded in charity,", [.«jesus»], []⟩, -- Eph.3.17
@@ -145,7 +145,7 @@ def chapter5 : Chapter := #[
   ⟨"That he might sanctify it, cleansing it by the laver of water in the word of life:", [], [.«Wells & water», .«Water in the letters»]⟩, -- Eph.5.26
   ⟨"That he might present it to himself a glorious church, not having spot or wrinkle, or any; such thing; but that it should be holy, and without blemish.", [], [.«Water in the letters»]⟩, -- Eph.5.27
   ⟨"So also ought men to love their wives as their own bodies. He that loveth his wife, loveth himself.", [], []⟩, -- Eph.5.28
-  ⟨"For no man ever hated his own flesh; but nourisheth and cherisheth it, as also Christ doth the church:", [], []⟩, -- Eph.5.29
+  ⟨"For no man ever hated his own flesh; but nourisheth and cherisheth it, as also Christ doth the church:", [.«jesus»], []⟩, -- Eph.5.29
   ⟨"Because we are members of his body, of his flesh, and of his bones.", [], []⟩, -- Eph.5.30
   ⟨"For this cause shall a man leave his father and mother, and shall cleave to his wife, and they shall be two in one flesh.", [], []⟩, -- Eph.5.31
   ⟨"This is a great sacrament; but I speak in Christ and in the church.", [.«jesus»], []⟩, -- Eph.5.32

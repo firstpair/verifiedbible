@@ -2,8 +2,10 @@
 import Register.Index
 import Canon.Books.B1Pe
 import Bible.ActsAntioch
+import Bible.CatholicLetters
 import Bible.FirstPeter
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
 import Bible.PeterThessalonians
@@ -91,7 +93,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.FirstPeter.endurance, [reading% Bible.PeterThessalonians.ready]⟩,
   ⟨reading% Bible.FirstPeter.endurance, [reading% Bible.PeterThessalonians.eight]⟩,
   ⟨reading% Bible.PeterThessalonians.eight, []⟩,
-  ⟨reading% Bible.FirstPeter.baptism, [reading% Bible.LetterWaters.figure, reading% Bible.Letters.household, reading% Bible.PeterThessalonians.eight, reading% Bible.ShipAccounts.eight, reading% Bible.ShortLetters.eighth]⟩,
+  ⟨reading% Bible.CatholicLetters.eighth, [reading% Bible.FirstPeter.baptism, reading% Bible.LetterReadings.ark, reading% Bible.LetterWaters.figure, reading% Bible.Letters.household, reading% Bible.PeterThessalonians.eight, reading% Bible.ShipAccounts.eight, reading% Bible.ShortLetters.eighth]⟩,
   ⟨reading% Bible.FirstPeter.baptism, [reading% Bible.LetterWaters.figure, reading% Bible.PeterThessalonians.eight]⟩,
   ⟨reading% Bible.PeterThessalonians.eight, []⟩
 ]

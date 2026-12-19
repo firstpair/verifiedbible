@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.B1Th
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.PeterThessalonians
 import Bible.Thessalonica
@@ -31,7 +32,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.PeterThessalonians.gentle, []⟩,
   ⟨reading% Bible.PeterThessalonians.gentle, []⟩,
   ⟨reading% Bible.PeterThessalonians.gentle, []⟩,
-  ⟨reading% Bible.PeterThessalonians.gentle, [reading% Bible.Thessalonica.support]⟩,
+  ⟨reading% Bible.LetterReadings.nurse, [reading% Bible.PeterThessalonians.gentle, reading% Bible.Thessalonica.support]⟩,
   ⟨reading% Bible.GospelReadings.labor, [reading% Bible.PeterThessalonians.gentle]⟩,
   ⟨reading% Bible.GospelReadings.labor, [reading% Bible.PeterThessalonians.notChargeable]⟩,
   ⟨reading% Bible.PeterThessalonians.notChargeable, []⟩,
@@ -78,7 +79,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.PeterThessalonians.order, [reading% Bible.Thessalonica.gathering]⟩,
   ⟨reading% Bible.PeterThessalonians.order, [reading% Bible.Thessalonica.gathering]⟩,
   ⟨reading% Bible.Letters.first_to_rise, [reading% Bible.PeterThessalonians.order, reading% Bible.Thessalonica.gathering]⟩,
-  ⟨reading% Bible.Letters.first_to_rise, [reading% Bible.PeterThessalonians.order, reading% Bible.Thessalonica.gathering]⟩,
+  ⟨reading% Bible.LetterReadings.numbering, [reading% Bible.Letters.first_to_rise, reading% Bible.PeterThessalonians.order, reading% Bible.Thessalonica.gathering]⟩,
   ⟨reading% Bible.Letters.first_to_rise, [reading% Bible.PeterThessalonians.order, reading% Bible.Thessalonica.gathering]⟩,
   ⟨reading% Bible.PeterThessalonians.order, [reading% Bible.Thessalonica.gathering]⟩
 ]

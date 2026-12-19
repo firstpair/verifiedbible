@@ -75,11 +75,11 @@ def chapter3 : Chapter := #[
   ⟨"But now put you also all away: anger, indignation, malice, blasphemy, filthy speech out of your mouth.", [], []⟩, -- Col.3.8
   ⟨"Lie not one to another: stripping yourselves of the old man with his deeds,", [], []⟩, -- Col.3.9
   ⟨"And putting on the new, him who is renewed unto knowledge, according to the image of him that created him.", [], []⟩, -- Col.3.10
-  ⟨"Where there is neither Gentile nor Jew, circumcision nor uncircumcision, Barbarian nor Scythian, bond nor free. But Christ is all, and in all.", [.«javan», .«jesus», .«jew», .«judah», .«scythians»], []⟩, -- Col.3.11
+  ⟨"Where there is neither Gentile nor Jew, circumcision nor uncircumcision, Barbarian nor Scythian, bond nor free. But Christ is all, and in all.", [.«gentile», .«jesus», .«jew», .«judah», .«scythians»], []⟩, -- Col.3.11
   ⟨"Put ye on therefore, as the elect of God, holy, and beloved, the bowels of mercy, benignity, humility, modesty, patience:", [.«god», .«lord»], []⟩, -- Col.3.12
   ⟨"Bearing with one another, and forgiving one another, if any have a complaint against another: even as the Lord hath forgiven you, so do you also.", [.«lord», .«lord-douay»], []⟩, -- Col.3.13
   ⟨"But above all these things have charity, which is the bond of perfection:", [], []⟩, -- Col.3.14
-  ⟨"And let the peace of Christ rejoice in your hearts, wherein also you are called in one body: and be ye thankful.", [], []⟩, -- Col.3.15
+  ⟨"And let the peace of Christ rejoice in your hearts, wherein also you are called in one body: and be ye thankful.", [.«jesus»], []⟩, -- Col.3.15
   ⟨"Let the word of Christ dwell in you abundantly, in all wisdom: teaching and admonishing one another in psalms, hymns, and spiritual canticles, singing in grace in your hearts to God.", [.«god», .«jesus», .«lord»], []⟩, -- Col.3.16
   ⟨"All whatsoever you do in word or in work, do all in the name of the Lord Jesus Christ, giving thanks to God and the Father by him.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Col.3.17
   ⟨"Wives, be subject to your husbands, as it behoveth in the Lord.", [.«lord», .«lord-douay»], []⟩, -- Col.3.18

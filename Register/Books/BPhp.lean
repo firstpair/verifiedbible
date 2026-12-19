@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BPhp
 import Bible.ColossiansPhilippians
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.PrisonLetters
 
@@ -12,7 +13,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.ColossiansPhilippians.perfect, []⟩,
+  ⟨reading% Bible.ColossiansPhilippians.perfect, [reading% Bible.ColossiansPhilippians.mercy, reading% Bible.ColossiansPhilippians.seven, reading% Bible.ColossiansPhilippians.press]⟩,
   ⟨reading% Bible.ColossiansPhilippians.perfect, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.perfect, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.perfect, []⟩,
@@ -27,8 +28,8 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ColossiansPhilippians.furthered, [reading% Bible.PrisonLetters.proclamation]⟩,
   ⟨reading% Bible.ColossiansPhilippians.furthered, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.furthered, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.furthered, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.furthered, []⟩,
+  ⟨reading% Bible.ColossiansPhilippians.furthered, [reading% Bible.LetterReadings.order]⟩,
+  ⟨reading% Bible.ColossiansPhilippians.furthered, [reading% Bible.LetterReadings.order]⟩,
   ⟨reading% Bible.ColossiansPhilippians.furthered, [reading% Bible.PrisonLetters.proclamation]⟩,
   ⟨reading% Bible.ColossiansPhilippians.straitened, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.straitened, [reading% Bible.PrisonLetters.hope]⟩,

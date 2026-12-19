@@ -18,7 +18,7 @@ def chapter1 : Chapter := #[
   ⟨"I had written perhaps to the church: but Diotrephes, who loveth to have the pre-eminence among them, doth not receive us.", [.«diotrephes»], []⟩, -- 3Jn.1.9
   ⟨"For this cause, if I come, I will advertise his works which he doth, with malicious words prating against us. And as if these things were not enough for him, neither doth he himself receive the brethren, and them that do receive them he forbiddeth, and casteth out of the church.", [], []⟩, -- 3Jn.1.10
   ⟨"Dearly beloved, follow not that which is evil, but that which is good. He that doth good, is of God: he that doth evil, hath not seen God.", [.«god», .«lord»], []⟩, -- 3Jn.1.11
-  ⟨"To Demetrius testimony is given by all, and by the truth itself, yea and we also give testimony: and thou knowest that our testimony is true.", [.«demetrius», .«demetrius-douay»], []⟩, -- 3Jn.1.12
+  ⟨"To Demetrius testimony is given by all, and by the truth itself, yea and we also give testimony: and thou knowest that our testimony is true.", [.«demetrius-douay», .«demetrius-john»], []⟩, -- 3Jn.1.12
   ⟨"I had many things to write unto thee: but I would not by ink and pen write to thee.", [], []⟩, -- 3Jn.1.13
   ⟨"But I hope speedily to see thee, and we will speak mouth to mouth. Peace be to thee. Our friends salute thee. Salute the friends by name.", [], []⟩ -- 3Jn.1.14
 ]

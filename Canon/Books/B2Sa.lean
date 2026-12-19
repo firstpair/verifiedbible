@@ -158,7 +158,7 @@ def chapter5 : Chapter := #[
 
 def chapter6 : Chapter := #[
   ⟨"And David again gathered together all the chosen men of Israel, thirty thousand.", [.«david», .«david-douay», .«israel», .«israel-douay»], []⟩, -- 2Sa.6.1
-  ⟨"And David arose and went, with all the people that were with him of the men of Juda to fetch the ark of God, upon which the name of the Lord of hosts is invoked, who sitteth over it upon the cherubims.", [.«david», .«david-douay», .«god», .«juda», .«kiriath-jearim», .«lord», .«lord-douay»], []⟩, -- 2Sa.6.2
+  ⟨"And David arose and went, with all the people that were with him of the men of Juda to fetch the ark of God, upon which the name of the Lord of hosts is invoked, who sitteth over it upon the cherubims.", [.«cherubim», .«david», .«david-douay», .«god», .«juda», .«kiriath-jearim», .«lord», .«lord-douay»], []⟩, -- 2Sa.6.2
   ⟨"And they laid the ark of God upon a new cart: and took it out of the house of Abinadab, who was in Gabaa: and Oza, and Ahio, the sons of Abinadab, drove the new cart.", [.«abinadab-h0041g», .«ahio», .«gabaa», .«god», .«lord», .«oza», .«uzzah»], []⟩, -- 2Sa.6.3
   ⟨"And when they had taken it out of the house of Abinadab, who was in Gabaa, Ahio having care of the ark of God went before the ark.", [.«abinadab-h0041g», .«ahio», .«gabaa», .«god», .«lord»], []⟩, -- 2Sa.6.4
   ⟨"But David and all Israel played before the Lord on all manner of instruments made of wood, on harps and lutes and timbrels and cornets and cymbals.", [.«david», .«david-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- 2Sa.6.5
@@ -660,7 +660,7 @@ def chapter22 : Chapter := #[
   ⟨"The earth shook and trembled, the foundations of the mountains were moved, and shaken, because he was angry with them.", [], []⟩, -- 2Sa.22.8
   ⟨"A smoke went up from his nostrils, and a devouring fire out of his mouth: coals were kindled by it.", [], []⟩, -- 2Sa.22.9
   ⟨"He bowed the heavens, and came down: and darkness was under his feet.", [], []⟩, -- 2Sa.22.10
-  ⟨"And he rode upon the cherubims, and flew: and slid upon the wings of the wind.", [], []⟩, -- 2Sa.22.11
+  ⟨"And he rode upon the cherubims, and flew: and slid upon the wings of the wind.", [.«cherubim»], []⟩, -- 2Sa.22.11
   ⟨"He made darkness a covering round about him: dropping waters out of the clouds of the heavens.", [], [.«Wells & water»]⟩, -- 2Sa.22.12
   ⟨"By the brightness before him, the coals of fire were kindled.", [], []⟩, -- 2Sa.22.13
   ⟨"The Lord shall thunder from heaven: and the most high shall give forth his voice.", [.«lord», .«lord-douay»], []⟩, -- 2Sa.22.14

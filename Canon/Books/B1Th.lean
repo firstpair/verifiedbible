@@ -25,8 +25,8 @@ def chapter2 : Chapter := #[
   ⟨"For our exhortation was not of error, nor of uncleanness, nor in deceit:", [], []⟩, -- 1Th.2.3
   ⟨"But as we were approved by God that the gospel should be committed to us: even so we speak, not as pleasing men, but God, who proveth our hearts.", [.«god», .«lord»], []⟩, -- 1Th.2.4
   ⟨"For neither have we used, at any time, the speech of flattery, as you know; nor taken an occasion of covetousness, God is witness:", [.«god», .«lord»], []⟩, -- 1Th.2.5
-  ⟨"Nor sought we glory of men, neither of you, nor of others.", [.«jesus»], []⟩, -- 1Th.2.6
-  ⟨"Whereas we might have been burdensome to you, as the apostles of Christ: but we became little ones in the midst of you, as if a nurse should cherish her children:", [], []⟩, -- 1Th.2.7
+  ⟨"Nor sought we glory of men, neither of you, nor of others.", [], []⟩, -- 1Th.2.6
+  ⟨"Whereas we might have been burdensome to you, as the apostles of Christ: but we became little ones in the midst of you, as if a nurse should cherish her children:", [.«jesus»], []⟩, -- 1Th.2.7
   ⟨"So desirous of you, we would gladly impart unto you not only the gospel of God, but also our own souls: because you were become most dear unto us.", [.«god», .«lord»], []⟩, -- 1Th.2.8
   ⟨"For you remember, brethren, our labour and toil: working night and day, lest we should be chargeable to any of you, we preached among you the gospel of God.", [.«god», .«lord»], []⟩, -- 1Th.2.9
   ⟨"You are witnesses, and God also, how holily, and justly, and without blame, we have been to you that have believed:", [.«god», .«lord»], []⟩, -- 1Th.2.10
@@ -71,9 +71,9 @@ def chapter4 : Chapter := #[
   ⟨"For indeed you do it towards all the brethren in all Macedonia. But we entreat you, brethren, that you abound more:", [.«macedonia»], []⟩, -- 1Th.4.10
   ⟨"And that you use your endeavour to be quiet, and that you do your own business, and work with your own hands, as we commanded you: and that you walk honestly towards them that are without; and that you want nothing of any man’s.", [], []⟩, -- 1Th.4.11
   ⟨"And we will not have you ignorant, brethren, concerning them that are asleep, that you be not sorrowful, even as others who have no hope.", [], []⟩, -- 1Th.4.12
-  ⟨"For if we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him.", [.«god», .«jesus-douay», .«lord»], []⟩, -- 1Th.4.13
-  ⟨"For this we say unto you in the word of the Lord, that we who are alive, who remain unto the coming of the Lord, shall not prevent them who have slept.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- 1Th.4.14
-  ⟨"For the Lord himself shall come down from heaven with commandment, and with the voice of an archangel, and with the trumpet of God: and the dead who are in Christ, shall rise first.", [.«god», .«lord», .«lord-douay»], []⟩, -- 1Th.4.15
+  ⟨"For if we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- 1Th.4.13
+  ⟨"For this we say unto you in the word of the Lord, that we who are alive, who remain unto the coming of the Lord, shall not prevent them who have slept.", [.«lord», .«lord-douay»], []⟩, -- 1Th.4.14
+  ⟨"For the Lord himself shall come down from heaven with commandment, and with the voice of an archangel, and with the trumpet of God: and the dead who are in Christ, shall rise first.", [.«god», .«jesus», .«lord», .«lord-douay»], []⟩, -- 1Th.4.15
   ⟨"Then we who are alive, who are left, shall be taken up together with them in the clouds to meet Christ, into the air, and so shall we be always with the Lord.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- 1Th.4.16
   ⟨"Wherefore, comfort ye one another with these words.", [], []⟩ -- 1Th.4.17
 ]

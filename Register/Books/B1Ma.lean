@@ -11,6 +11,7 @@ import Bible.Galilee
 import Bible.JordanPoetry
 import Bible.LakeNames
 import Bible.LawAndHistory
+import Bible.LetterReadings
 import Bible.MachabeesCampaigns
 import Bible.MachabeesEnvoys
 import Bible.MachabeesOpening
@@ -440,7 +441,7 @@ def chapter6 : Array Bundle := #[
 ]
 
 def chapter7 : Array Bundle := #[
-  ⟨reading% Bible.CoastalLetters.harbour, [reading% Bible.CoastalLetters.demetrius, reading% Bible.MachabeesCampaigns.coastalCity]⟩,
+  ⟨reading% Bible.CoastalLetters.harbour, [reading% Bible.CoastalLetters.demetrius, reading% Bible.LetterReadings.commended, reading% Bible.MachabeesCampaigns.coastalCity]⟩,
   ⟨reading% Bible.CoastalLetters.harbour, [reading% Bible.MachabeesCampaigns.coastalCity]⟩,
   ⟨reading% Bible.CoastalLetters.harbour, [reading% Bible.MachabeesCampaigns.coastalCity]⟩,
   ⟨reading% Bible.CoastalLetters.harbour, [reading% Bible.MachabeesCampaigns.coastalCity]⟩,
@@ -670,7 +671,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.MachabeesEnvoys.proclamation, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.proclamation, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.proclamation, []⟩,
-  ⟨reading% Bible.CoastalLetters.demetrius, [reading% Bible.MachabeesEnvoys.fromCrete]⟩,
+  ⟨reading% Bible.CoastalLetters.demetrius, [reading% Bible.LetterReadings.commended, reading% Bible.MachabeesEnvoys.fromCrete]⟩,
   ⟨reading% Bible.CoastalLetters.demetrius, [reading% Bible.MachabeesEnvoys.fromCrete]⟩,
   ⟨reading% Bible.CoastalLetters.demetrius, [reading% Bible.MachabeesEnvoys.fromCrete]⟩,
   ⟨reading% Bible.MachabeesEnvoys.fromCrete, []⟩,

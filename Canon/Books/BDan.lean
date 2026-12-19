@@ -137,7 +137,7 @@ def chapter3 : Chapter := #[
   ⟨"Blessed art thou, O Lord the God of our fathers: and worthy to be praised, and glorified, and exalted above all for ever: and blessed is the holy name of thy glory: and worthy to be praised, and exalted above all in all ages.", [.«god», .«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.52
   ⟨"Blessed art thou in the holy temple of thy glory: and exceedingly to be praised, and exceeding glorious for ever.", [], [.«Song of the Three»]⟩, -- Dan.3.53
   ⟨"Blessed art thou on the throne of thy kingdom, and exceedingly to be praised, and exalted above all for ever.", [], [.«Song of the Three»]⟩, -- Dan.3.54
-  ⟨"Blessed art thou, that beholdest the depths, and sittest upon the cherubims: and worthy to be praised and exalted above all for ever.", [], [.«Song of the Three»]⟩, -- Dan.3.55
+  ⟨"Blessed art thou, that beholdest the depths, and sittest upon the cherubims: and worthy to be praised and exalted above all for ever.", [.«cherubim»], [.«Song of the Three»]⟩, -- Dan.3.55
   ⟨"Blessed art thou in the firmament of heaven: and worthy of praise, and glorious for ever.", [], [.«Song of the Three»]⟩, -- Dan.3.56
   ⟨"All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.57
   ⟨"O ye angels of the Lord, bless the Lord: praise and exalt him above all for ever.", [.«lord», .«lord-douay»], [.«Song of the Three»]⟩, -- Dan.3.58

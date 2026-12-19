@@ -634,3 +634,12 @@ import Bible.NamesAtWater
 import Bible.TobiasRoutes
 import Bible.JudithMarch
 import Bible.ReturnRolls
+import Bible.EpisodeWells
+import Bible.JordanEpisodes
+import Bible.EpisodeWitnesses
+import Bible.GalatianWitnesses
+import Bible.JamesExamples
+import Bible.EphesianWitnesses
+import Bible.HebrewsPriesthood
+import Bible.HebrewsFaith
+import Bible.LetterReadings

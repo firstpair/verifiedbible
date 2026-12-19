@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.UnfitMarriagePlowAndSalt
 import VerifiedTalmud.DriverBehindHisAnimal
 import VerifiedTalmud.LearnedFromIdolatryOrFromTheWordAleha
@@ -134,8 +135,9 @@ theorem vessels (service : Bool) :
 /-! Exo.36.6 Num.5.14 | moses | Which of the two Hebrew verbs is the proclamation in the camp?
 Rabbi Meir juxtaposes the private episode in Numbers with the public announcement by Moses in Exodus. Select the second verb from that comparison. The selected string is the form in the proclamation. -/
 theorem proclamation (word : String) :
-    (PrivateAndProclaimed.comparison Catalog.«rabbi-meir» Catalog.moses)[1]? = some word ↔
+    (PrivateAndProclaimed.comparison Talmud.Catalog.«rabbi-meir» Catalog.moses)[1]? = some word ↔
       word = "ויעבירו" := by
+  unfold Catalog.moses
   rw [PrivateAndProclaimed.verbs.1]
   simp [eq_comm]
 

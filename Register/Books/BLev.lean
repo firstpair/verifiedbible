@@ -29,6 +29,7 @@ import Bible.GateAndGiftAgreements
 import Bible.GenesisJosephAgreements
 import Bible.GenesisPatriarchsAgreements
 import Bible.HallelAgreements
+import Bible.HebrewsFaith
 import Bible.HolinessAgreements
 import Bible.InaugurationAgreements
 import Bible.InspectionAgreements
@@ -614,7 +615,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.AtonementAgreements.washing, [reading% Bible.AtonementAgreements.cutoff, reading% Bible.AtonementDay.rams, reading% Bible.AtonementDay.vesting, reading% Bible.AtonementDay.returnToCamp, reading% Bible.Leviticus.vestments]⟩,
   ⟨reading% Bible.AtonementAgreements.cutoff, [reading% Bible.AtonementDay.returnToCamp]⟩,
   ⟨reading% Bible.AtonementDay.returnToCamp, [reading% Bible.LevAgreements.threshold, reading% Bible.Leviticus.returnToCamp]⟩,
-  ⟨reading% Bible.AtonementAgreements.entry, [reading% Bible.AtonementAgreements.cutoff, reading% Bible.AtonementAgreements.camp, reading% Bible.AtonementDay.returnToCamp, reading% Bible.ErrorAgreements.camps, reading% Bible.Restitution.inside]⟩,
+  ⟨reading% Bible.AtonementAgreements.entry, [reading% Bible.AtonementAgreements.cutoff, reading% Bible.AtonementAgreements.camp, reading% Bible.AtonementDay.returnToCamp, reading% Bible.ErrorAgreements.camps, reading% Bible.HebrewsFaith.outside, reading% Bible.Restitution.inside]⟩,
   ⟨reading% Bible.AtonementAgreements.camp, [reading% Bible.AtonementDay.returnToCamp, reading% Bible.Leviticus.returnToCamp]⟩,
   ⟨reading% Bible.AtonementDay.calendar, [reading% Bible.AtonementDay.rest, reading% Bible.LeviticusChoices.rest]⟩,
   ⟨reading% Bible.AtonementAgreements.confession, [reading% Bible.AtonementAgreements.immediate, reading% Bible.AtonementAgreements.doubt, reading% Bible.AtonementDay.calendar, reading% Bible.BirthrightAgreements.scope]⟩,

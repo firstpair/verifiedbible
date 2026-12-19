@@ -12,6 +12,7 @@ import Bible.BorderStreams
 import Bible.BrookCrossings
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.EpisodeWitnesses
 import Bible.Euphrates
 import Bible.Fishing
 import Bible.FishingAccounts
@@ -21,6 +22,7 @@ import Bible.Galilee
 import Bible.HoseaAgreements
 import Bible.JamesSpeech
 import Bible.JordanAgreements
+import Bible.JordanEpisodes
 import Bible.JordanHistory
 import Bible.KingdomAgreements
 import Bible.KingsWaters
@@ -716,12 +718,12 @@ def chapter16 : Array Bundle := #[
 
 def chapter17 : Array Bundle := #[
   ⟨reading% Bible.JamesSpeech.drought, [reading% Bible.OneKingsAgreements.dew, reading% Bible.OneKingsElijah.ravens, reading% Bible.Parallels.drought]⟩,
-  ⟨reading% Bible.OneKingsElijah.ravens, [reading% Bible.Springs.brook]⟩,
-  ⟨reading% Bible.JordanHistory.brook, [reading% Bible.OneKingsElijah.ravens, reading% Bible.Springs.brook]⟩,
-  ⟨reading% Bible.OneKingsElijah.ravens, [reading% Bible.Springs.brook, reading% Bible.Waters.dry_brook]⟩,
-  ⟨reading% Bible.JordanHistory.brook, [reading% Bible.OneKingsElijah.ravens, reading% Bible.Springs.brook]⟩,
-  ⟨reading% Bible.OneKingsElijah.ravens, [reading% Bible.Springs.brook, reading% Bible.TwoKingsAgreements.ravens, reading% Bible.Waters.dry_brook]⟩,
-  ⟨reading% Bible.OneKingsElijah.ravens, [reading% Bible.Parallels.drought, reading% Bible.Springs.brook, reading% Bible.Waters.dry_brook]⟩,
+  ⟨reading% Bible.JordanEpisodes.carith, [reading% Bible.OneKingsElijah.ravens, reading% Bible.Springs.brook]⟩,
+  ⟨reading% Bible.JordanEpisodes.carith, [reading% Bible.JordanHistory.brook, reading% Bible.OneKingsElijah.ravens, reading% Bible.Springs.brook]⟩,
+  ⟨reading% Bible.JordanEpisodes.carith, [reading% Bible.OneKingsElijah.ravens, reading% Bible.Springs.brook, reading% Bible.Waters.dry_brook]⟩,
+  ⟨reading% Bible.JordanEpisodes.carith, [reading% Bible.JordanHistory.brook, reading% Bible.OneKingsElijah.ravens, reading% Bible.Springs.brook]⟩,
+  ⟨reading% Bible.JordanEpisodes.carith, [reading% Bible.OneKingsElijah.ravens, reading% Bible.Springs.brook, reading% Bible.TwoKingsAgreements.ravens, reading% Bible.Waters.dry_brook]⟩,
+  ⟨reading% Bible.JordanEpisodes.carith, [reading% Bible.OneKingsElijah.ravens, reading% Bible.Parallels.drought, reading% Bible.Springs.brook, reading% Bible.Waters.dry_brook]⟩,
   ⟨reading% Bible.LukeSynagogue.widow, [reading% Bible.OneKingsElijah.handful]⟩,
   ⟨reading% Bible.LukeSynagogue.widow, [reading% Bible.OneKingsElijah.handful]⟩,
   ⟨reading% Bible.KingsWaters.requests, [reading% Bible.LukeSynagogue.widow, reading% Bible.OneKingsElijah.handful]⟩,
@@ -782,12 +784,12 @@ def chapter18 : Array Bundle := #[
   ⟨reading% Bible.KingdomAgreements.trench, [reading% Bible.OneKingsElijah.consumed, reading% Bible.RoyalAgreements.trench]⟩,
   ⟨reading% Bible.OneKingsElijah.consumed, []⟩,
   ⟨reading% Bible.BrookCrossings.different, [reading% Bible.OneKingsElijah.consumed]⟩,
-  ⟨reading% Bible.OneKingsElijah.seventh, []⟩,
-  ⟨reading% Bible.JamesSpeech.drought, [reading% Bible.OneKingsElijah.seventh]⟩,
-  ⟨reading% Bible.KingsWaters.lookout, [reading% Bible.OneKingsElijah.seventh, reading% Bible.ShoreBoundaries.cloud]⟩,
-  ⟨reading% Bible.KingsWaters.lookout, [reading% Bible.OneKingsElijah.seventh, reading% Bible.ShoreBoundaries.cloud]⟩,
-  ⟨reading% Bible.JamesSpeech.drought, [reading% Bible.KingsWaters.lookout, reading% Bible.OneKingsElijah.seventh]⟩,
-  ⟨reading% Bible.OneKingsElijah.seventh, []⟩
+  ⟨reading% Bible.EpisodeWitnesses.lookout, [reading% Bible.OneKingsElijah.seventh]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lookout, [reading% Bible.JamesSpeech.drought, reading% Bible.OneKingsElijah.seventh]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lookout, [reading% Bible.KingsWaters.lookout, reading% Bible.OneKingsElijah.seventh, reading% Bible.ShoreBoundaries.cloud]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lookout, [reading% Bible.KingsWaters.lookout, reading% Bible.OneKingsElijah.seventh, reading% Bible.ShoreBoundaries.cloud]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lookout, [reading% Bible.JamesSpeech.drought, reading% Bible.KingsWaters.lookout, reading% Bible.OneKingsElijah.seventh]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lookout, [reading% Bible.OneKingsElijah.seventh]⟩
 ]
 
 def chapter19 : Array Bundle := #[

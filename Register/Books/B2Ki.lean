@@ -15,6 +15,7 @@ import Bible.HoseaAgreements
 import Bible.IsaiahPools
 import Bible.IsaiahRoad
 import Bible.JordanAgreements
+import Bible.JordanEpisodes
 import Bible.JordanHistory
 import Bible.JudgesAgreements
 import Bible.KingdomAgreements
@@ -75,14 +76,14 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsElisha.notLeave, []⟩,
   ⟨reading% Bible.TwoKingsElisha.notLeave, []⟩,
   ⟨reading% Bible.JordanHistory.mantle, [reading% Bible.TwoKingsElisha.notLeave]⟩,
-  ⟨reading% Bible.JordanHistory.mantle, [reading% Bible.TwoKingsElisha.doublePortion]⟩,
-  ⟨reading% Bible.TwoKingsElisha.doublePortion, [reading% Bible.Waters.mantle]⟩,
-  ⟨reading% Bible.KingdomAgreements.portion, [reading% Bible.TwoKingsElisha.doublePortion, reading% Bible.Waters.mantle]⟩,
-  ⟨reading% Bible.TwoKingsElisha.doublePortion, [reading% Bible.Waters.mantle]⟩,
-  ⟨reading% Bible.JordanHistory.mantle, [reading% Bible.StormWisdom.succession, reading% Bible.StormWitnesses.whirlwind, reading% Bible.TwoKingsElisha.mantle]⟩,
-  ⟨reading% Bible.JordanHistory.mantle, [reading% Bible.Parallels.pieces, reading% Bible.Parallels.teacher, reading% Bible.TwoKingsElisha.mantle, reading% Bible.Waters.mantle]⟩,
-  ⟨reading% Bible.JordanHistory.mantle, [reading% Bible.TwoKingsElisha.mantle]⟩,
-  ⟨reading% Bible.JordanHistory.mantle, [reading% Bible.TwoKingsElisha.mantle, reading% Bible.Waters.mantle]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.JordanHistory.mantle, reading% Bible.TwoKingsElisha.doublePortion]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.TwoKingsElisha.doublePortion, reading% Bible.Waters.mantle]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.KingdomAgreements.portion, reading% Bible.TwoKingsElisha.doublePortion, reading% Bible.Waters.mantle]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.TwoKingsElisha.doublePortion, reading% Bible.Waters.mantle]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.JordanHistory.mantle, reading% Bible.StormWisdom.succession, reading% Bible.StormWitnesses.whirlwind, reading% Bible.TwoKingsElisha.mantle]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.JordanHistory.mantle, reading% Bible.Parallels.pieces, reading% Bible.Parallels.teacher, reading% Bible.TwoKingsElisha.mantle, reading% Bible.Waters.mantle]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.JordanHistory.mantle, reading% Bible.TwoKingsElisha.mantle]⟩,
+  ⟨reading% Bible.JordanEpisodes.mantle, [reading% Bible.JordanHistory.mantle, reading% Bible.TwoKingsElisha.mantle, reading% Bible.Waters.mantle]⟩,
   ⟨reading% Bible.JordanHistory.mantle, [reading% Bible.TwoKingsElisha.mantle]⟩,
   ⟨reading% Bible.TwoKingsElisha.notFound, []⟩,
   ⟨reading% Bible.TwoKingsElisha.notFound, []⟩,
@@ -182,12 +183,12 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsElisha.amIGod, []⟩,
   ⟨reading% Bible.TwoKingsElisha.amIGod, []⟩,
   ⟨reading% Bible.TwoKingsElisha.sevenWashings, []⟩,
-  ⟨reading% Bible.JordanHistory.seven, [reading% Bible.TwoKingsElisha.sevenWashings]⟩,
-  ⟨reading% Bible.JordanHistory.seven, [reading% Bible.LukeSynagogue.river, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
-  ⟨reading% Bible.JordanHistory.seven, [reading% Bible.TwoKingsElisha.sevenWashings]⟩,
-  ⟨reading% Bible.JordanHistory.seven, [reading% Bible.TwoKingsElisha.sevenWashings]⟩,
-  ⟨reading% Bible.JordanHistory.seven, [reading% Bible.LawAndHistory.naaman, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
-  ⟨reading% Bible.JordanHistory.seven, [reading% Bible.LawAndHistory.naaman, reading% Bible.LukeSynagogue.river, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
+  ⟨reading% Bible.JordanEpisodes.naaman, [reading% Bible.JordanHistory.seven, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
+  ⟨reading% Bible.JordanEpisodes.naaman, [reading% Bible.JordanHistory.seven, reading% Bible.LukeSynagogue.river, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
+  ⟨reading% Bible.JordanEpisodes.naaman, [reading% Bible.JordanHistory.seven, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
+  ⟨reading% Bible.JordanEpisodes.naaman, [reading% Bible.JordanHistory.seven, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
+  ⟨reading% Bible.JordanEpisodes.naaman, [reading% Bible.JordanHistory.seven, reading% Bible.LawAndHistory.naaman, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
+  ⟨reading% Bible.JordanEpisodes.naaman, [reading% Bible.JordanHistory.seven, reading% Bible.LawAndHistory.naaman, reading% Bible.LukeSynagogue.river, reading% Bible.TwoKingsElisha.sevenWashings]⟩,
   ⟨reading% Bible.Agreements.payment, [reading% Bible.TwoKingsElisha.earth]⟩,
   ⟨reading% Bible.Agreements.payment, [reading% Bible.TwoKingsElisha.earth]⟩,
   ⟨reading% Bible.TwoKingsElisha.earth, []⟩,
@@ -204,13 +205,13 @@ def chapter5 : Array Bundle := #[
 ]
 
 def chapter6 : Array Bundle := #[
-  ⟨reading% Bible.JordanAgreements.school, [reading% Bible.JordanHistory.building, reading% Bible.TwoKingsElisha.swam]⟩,
-  ⟨reading% Bible.JordanAgreements.school, [reading% Bible.JordanHistory.building, reading% Bible.TwoKingsElisha.swam]⟩,
-  ⟨reading% Bible.JordanHistory.building, [reading% Bible.TwoKingsElisha.swam]⟩,
-  ⟨reading% Bible.JordanHistory.building, [reading% Bible.TwoKingsElisha.swam]⟩,
-  ⟨reading% Bible.Parallels.floating, [reading% Bible.TwoKingsElisha.swam, reading% Bible.Waters.recovered]⟩,
-  ⟨reading% Bible.Parallels.floating, [reading% Bible.TwoKingsElisha.swam, reading% Bible.Waters.recovered]⟩,
-  ⟨reading% Bible.TwoKingsElisha.swam, [reading% Bible.Waters.recovered]⟩,
+  ⟨reading% Bible.JordanAgreements.school, [reading% Bible.JordanEpisodes.iron, reading% Bible.JordanHistory.building, reading% Bible.TwoKingsElisha.swam]⟩,
+  ⟨reading% Bible.JordanAgreements.school, [reading% Bible.JordanEpisodes.iron, reading% Bible.JordanHistory.building, reading% Bible.TwoKingsElisha.swam]⟩,
+  ⟨reading% Bible.JordanEpisodes.iron, [reading% Bible.JordanHistory.building, reading% Bible.TwoKingsElisha.swam]⟩,
+  ⟨reading% Bible.JordanEpisodes.iron, [reading% Bible.JordanHistory.building, reading% Bible.TwoKingsElisha.swam]⟩,
+  ⟨reading% Bible.JordanEpisodes.iron, [reading% Bible.Parallels.floating, reading% Bible.TwoKingsElisha.swam, reading% Bible.Waters.recovered]⟩,
+  ⟨reading% Bible.JordanEpisodes.iron, [reading% Bible.Parallels.floating, reading% Bible.TwoKingsElisha.swam, reading% Bible.Waters.recovered]⟩,
+  ⟨reading% Bible.JordanEpisodes.iron, [reading% Bible.TwoKingsElisha.swam, reading% Bible.Waters.recovered]⟩,
   ⟨reading% Bible.TwoKingsElisha.privyChamber, []⟩,
   ⟨reading% Bible.TwoKingsElisha.privyChamber, []⟩,
   ⟨reading% Bible.TwoKingsElisha.privyChamber, []⟩,

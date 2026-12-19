@@ -63,7 +63,7 @@ def chapter3 : Chapter := #[
   ⟨"For they that have ministered well, shall purchase to themselves a good degree, and much confidence in the faith which is in Christ Jesus.", [.«jesus», .«jesus-douay»], []⟩, -- 1Ti.3.13
   ⟨"These things I write to thee, hoping that I shall come to thee shortly.", [], []⟩, -- 1Ti.3.14
   ⟨"But if I tarry long, that thou mayest know how thou oughtest to behave thyself in the house of God, which is the church of the living God, the pillar and ground of the truth.", [.«god», .«lord»], []⟩, -- 1Ti.3.15
-  ⟨"And evidently great is the mystery of godliness, which was manifested in the flesh, was justified in the spirit, appeared unto angels, hath been preached unto the Gentiles, is believed in the world, is taken up in glory.", [], []⟩ -- 1Ti.3.16
+  ⟨"And evidently great is the mystery of godliness, which was manifested in the flesh, was justified in the spirit, appeared unto angels, hath been preached unto the Gentiles, is believed in the world, is taken up in glory.", [.«gentile»], []⟩ -- 1Ti.3.16
 ]
 
 def chapter4 : Chapter := #[

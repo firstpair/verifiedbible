@@ -22,6 +22,7 @@ import Bible.Conclusions
 import Bible.CrossingAgreements
 import Bible.DeuWaters
 import Bible.DoveAgreements
+import Bible.EpisodeWells
 import Bible.Euphrates
 import Bible.ExodusAgreements
 import Bible.ExodusBondage
@@ -49,7 +50,9 @@ import Bible.GenesisBeginningsAgreements
 import Bible.GenesisJosephAgreements
 import Bible.GenesisPatriarchsAgreements
 import Bible.HallelAgreements
+import Bible.HebrewsFaith
 import Bible.HebrewsHope
+import Bible.HebrewsPriesthood
 import Bible.HolinessAgreements
 import Bible.HoseaAgreements
 import Bible.IsaiahTalmudOne
@@ -138,16 +141,16 @@ def chapter1 : Array Bundle := #[
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.Springs.twoMothers, []⟩,
-  ⟨reading% Bible.HebrewsHope.months, [reading% Bible.Springs.twoMothers]⟩,
-  ⟨reading% Bible.ShipNames.basket, [reading% Bible.Voyages.nurse, reading% Bible.WaterRoad.watch, reading% Bible.WisdomAtTheSea.childInWater, reading% Bible.WisdomVoyage.child]⟩,
-  ⟨reading% Bible.Voyages.nurse, [reading% Bible.WaterRoad.watch]⟩,
-  ⟨reading% Bible.ActsStephen.exposed, [reading% Bible.ArkAndShore.basket, reading% Bible.GenesisPatriarchsAgreements.walking, reading% Bible.ShipNames.basket, reading% Bible.WaterRoad.watch, reading% Bible.WisdomAtTheSea.childInWater, reading% Bible.WisdomVoyage.child]⟩,
-  ⟨reading% Bible.ArkAndShore.basket, [reading% Bible.ShipNames.basket, reading% Bible.WaterRoad.watch, reading% Bible.WisdomAtTheSea.childInWater]⟩,
-  ⟨reading% Bible.Voyages.nurse, [reading% Bible.WisdomAtTheSea.childInWater]⟩,
-  ⟨reading% Bible.Voyages.nurse, [reading% Bible.WisdomAtTheSea.childInWater]⟩,
-  ⟨reading% Bible.ShipNames.basket, [reading% Bible.Springs.twoMothers, reading% Bible.WisdomAtTheSea.childInWater]⟩,
-  ⟨reading% Bible.ActsStephen.exposed, [reading% Bible.ShipNames.basket, reading% Bible.SpringAgreements.water, reading% Bible.Springs.twoMothers, reading% Bible.WisdomAtTheSea.childInWater, reading% Bible.WisdomVoyage.child]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.HebrewsFaith.threeMonths, reading% Bible.Springs.twoMothers]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.HebrewsFaith.threeMonths, reading% Bible.HebrewsHope.months, reading% Bible.Springs.twoMothers]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.HebrewsFaith.threeMonths, reading% Bible.ShipNames.basket, reading% Bible.Voyages.nurse, reading% Bible.WaterRoad.watch, reading% Bible.WisdomAtTheSea.childInWater, reading% Bible.WisdomVoyage.child]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.HebrewsFaith.threeMonths, reading% Bible.Voyages.nurse, reading% Bible.WaterRoad.watch]⟩,
+  ⟨reading% Bible.ActsStephen.exposed, [reading% Bible.ArkAndShore.basket, reading% Bible.EpisodeWells.nurse, reading% Bible.GenesisPatriarchsAgreements.walking, reading% Bible.HebrewsFaith.threeMonths, reading% Bible.ShipNames.basket, reading% Bible.WaterRoad.watch, reading% Bible.WisdomAtTheSea.childInWater, reading% Bible.WisdomVoyage.child]⟩,
+  ⟨reading% Bible.ArkAndShore.basket, [reading% Bible.EpisodeWells.nurse, reading% Bible.HebrewsFaith.threeMonths, reading% Bible.ShipNames.basket, reading% Bible.WaterRoad.watch, reading% Bible.WisdomAtTheSea.childInWater]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.HebrewsFaith.threeMonths, reading% Bible.Voyages.nurse, reading% Bible.WisdomAtTheSea.childInWater]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.HebrewsFaith.threeMonths, reading% Bible.Voyages.nurse, reading% Bible.WisdomAtTheSea.childInWater]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.HebrewsFaith.threeMonths, reading% Bible.ShipNames.basket, reading% Bible.Springs.twoMothers, reading% Bible.WisdomAtTheSea.childInWater]⟩,
+  ⟨reading% Bible.ActsStephen.exposed, [reading% Bible.EpisodeWells.nurse, reading% Bible.HebrewsFaith.threeMonths, reading% Bible.ShipNames.basket, reading% Bible.SpringAgreements.water, reading% Bible.Springs.twoMothers, reading% Bible.WisdomAtTheSea.childInWater, reading% Bible.WisdomVoyage.child]⟩,
   ⟨reading% Bible.ExodusBondage.known, []⟩,
   ⟨reading% Bible.ExodusBondage.known, []⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.raisedHand, [reading% Bible.ExodusEgyptAgreements.slap]⟩,
@@ -270,7 +273,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.ExodusBondage.grandsons, []⟩,
   ⟨reading% Bible.ExodusBondage.threeLives, [reading% Bible.ExodusBondage.grandsons]⟩,
   ⟨reading% Bible.ExodusBondage.grandsons, []⟩,
-  ⟨reading% Bible.ExodusBondage.threeLives, [reading% Bible.ExodusEgyptAgreements.aunt, reading% Bible.Springs.twoMothers]⟩,
+  ⟨reading% Bible.EpisodeWells.nurse, [reading% Bible.ExodusBondage.threeLives, reading% Bible.ExodusEgyptAgreements.aunt, reading% Bible.Springs.twoMothers]⟩,
   ⟨reading% Bible.ExodusBondage.grandsons, []⟩,
   ⟨reading% Bible.ExodusBondage.grandsons, []⟩,
   ⟨reading% Bible.ExodusBondage.toPhinees, []⟩,
@@ -298,13 +301,13 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.ExodusEgyptAgreements.staff, [reading% Bible.ExodusEgyptAgreements.twoMiracles]⟩,
   ⟨reading% Bible.ExodusBondage.copied, []⟩,
   ⟨reading% Bible.ExodusBondage.copied, []⟩,
-  ⟨reading% Bible.ExodusWaters.river, [reading% Bible.NileAgreements.address]⟩,
-  ⟨reading% Bible.NileAgreements.address, []⟩,
-  ⟨reading% Bible.Nile.drink, []⟩,
-  ⟨reading% Bible.Fishing.river, [reading% Bible.FishingAccounts.river, reading% Bible.Nile.drink]⟩,
-  ⟨reading% Bible.Nile.drink, []⟩,
-  ⟨reading% Bible.Nile.drink, [reading% Bible.Nile.imitation, reading% Bible.Nile.staff]⟩,
-  ⟨reading% Bible.Fishing.river, [reading% Bible.FishingAccounts.river, reading% Bible.Nile.drink, reading% Bible.Nile.imitation]⟩,
+  ⟨reading% Bible.EpisodeWells.river, [reading% Bible.ExodusWaters.river, reading% Bible.NileAgreements.address]⟩,
+  ⟨reading% Bible.EpisodeWells.river, [reading% Bible.NileAgreements.address]⟩,
+  ⟨reading% Bible.EpisodeWells.river, [reading% Bible.Nile.drink]⟩,
+  ⟨reading% Bible.EpisodeWells.river, [reading% Bible.Fishing.river, reading% Bible.FishingAccounts.river, reading% Bible.Nile.drink]⟩,
+  ⟨reading% Bible.EpisodeWells.river, [reading% Bible.Nile.drink]⟩,
+  ⟨reading% Bible.EpisodeWells.river, [reading% Bible.Nile.drink, reading% Bible.Nile.imitation, reading% Bible.Nile.staff]⟩,
+  ⟨reading% Bible.EpisodeWells.river, [reading% Bible.Fishing.river, reading% Bible.FishingAccounts.river, reading% Bible.Nile.drink, reading% Bible.Nile.imitation]⟩,
   ⟨reading% Bible.Nile.imitation, []⟩,
   ⟨reading% Bible.Nile.imitation, []⟩,
   ⟨reading% Bible.Nile.drink, [reading% Bible.Nile.imitation]⟩,
@@ -564,12 +567,12 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.SeaCrossings.reprise, [reading% Bible.StormWitnesses.song, reading% Bible.Waters.two_paths]⟩,
   ⟨reading% Bible.Parallels.miriam, [reading% Bible.SeaCrossings.timbrel, reading% Bible.Waters.two_paths]⟩,
   ⟨reading% Bible.SeaCrossings.timbrel, [reading% Bible.Waters.two_paths]⟩,
-  ⟨reading% Bible.GateAgreements.interval, [reading% Bible.Parallels.gap, reading% Bible.RedSea.itinerary, reading% Bible.SeaCrossings.thirst, reading% Bible.WaterRoad.marah]⟩,
-  ⟨reading% Bible.Gates.springs, [reading% Bible.SirachWaters.marah, reading% Bible.SirachWork.wood, reading% Bible.Springs.bitter, reading% Bible.WaterRoad.marah]⟩,
-  ⟨reading% Bible.SirachWork.wood, [reading% Bible.Springs.bitter, reading% Bible.WaterRoad.marah]⟩,
-  ⟨reading% Bible.Agreements.at_marah, [reading% Bible.Gates.springs, reading% Bible.SirachWaters.marah, reading% Bible.SirachWork.wood, reading% Bible.Springs.bitter, reading% Bible.WaterRoad.marah]⟩,
-  ⟨reading% Bible.SpringAgreements.healer, [reading% Bible.Springs.promiseAtMara, reading% Bible.WaterRoad.elim]⟩,
-  ⟨reading% Bible.WaterRoad.elim, [reading% Bible.Waters.elim]⟩
+  ⟨reading% Bible.EpisodeWells.elim, [reading% Bible.GateAgreements.interval, reading% Bible.Parallels.gap, reading% Bible.RedSea.itinerary, reading% Bible.SeaCrossings.thirst, reading% Bible.WaterRoad.marah]⟩,
+  ⟨reading% Bible.EpisodeWells.elim, [reading% Bible.Gates.springs, reading% Bible.SirachWaters.marah, reading% Bible.SirachWork.wood, reading% Bible.Springs.bitter, reading% Bible.WaterRoad.marah]⟩,
+  ⟨reading% Bible.EpisodeWells.elim, [reading% Bible.SirachWork.wood, reading% Bible.Springs.bitter, reading% Bible.WaterRoad.marah]⟩,
+  ⟨reading% Bible.Agreements.at_marah, [reading% Bible.EpisodeWells.elim, reading% Bible.Gates.springs, reading% Bible.SirachWaters.marah, reading% Bible.SirachWork.wood, reading% Bible.Springs.bitter, reading% Bible.WaterRoad.marah]⟩,
+  ⟨reading% Bible.EpisodeWells.elim, [reading% Bible.SpringAgreements.healer, reading% Bible.Springs.promiseAtMara, reading% Bible.WaterRoad.elim]⟩,
+  ⟨reading% Bible.EpisodeWells.elim, [reading% Bible.WaterRoad.elim, reading% Bible.Waters.elim]⟩
 ]
 
 def chapter16 : Array Bundle := #[
@@ -832,9 +835,9 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.ExodusSinai.halfBlood, []⟩,
   ⟨reading% Bible.ExodusSinai.halfBlood, []⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.cameAlone, [reading% Bible.ExodusCovenantAgreements.beforeSinai, reading% Bible.ExodusCovenantAgreements.calves, reading% Bible.ExodusCovenantAgreements.immersed, reading% Bible.ExodusCovenantAgreements.rites, reading% Bible.ExodusCovenantAgreements.lasting, reading% Bible.ExodusCovenantAgreements.appearanceOffering]⟩,
-  ⟨reading% Bible.ExodusCovenantAgreements.immersed, [reading% Bible.ExodusSinai.halfBlood]⟩,
-  ⟨reading% Bible.ExodusSinai.halfBlood, []⟩,
-  ⟨reading% Bible.ExodusCovenantAgreements.immersed, []⟩,
+  ⟨reading% Bible.ExodusCovenantAgreements.immersed, [reading% Bible.ExodusSinai.halfBlood, reading% Bible.HebrewsPriesthood.sprinkled]⟩,
+  ⟨reading% Bible.ExodusSinai.halfBlood, [reading% Bible.HebrewsPriesthood.sprinkled]⟩,
+  ⟨reading% Bible.ExodusCovenantAgreements.immersed, [reading% Bible.HebrewsPriesthood.sprinkled]⟩,
   ⟨reading% Bible.ExodusSinai.fortyDays, []⟩,
   ⟨reading% Bible.ApocalypseAgreements.likeness, [reading% Bible.ExodusCovenantAgreements.skyBlue, reading% Bible.ExodusCovenantAgreements.claySeal]⟩,
   ⟨reading% Bible.HallelAgreements.radiance, []⟩,
@@ -864,12 +867,12 @@ def chapter25 : Array Bundle := #[
   ⟨reading% Bible.ExodusTabernacle.arkRings, []⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.staves, [reading% Bible.ExodusCovenantAgreements.fixed]⟩,
   ⟨reading% Bible.ExodusTabernacle.arkRings, [reading% Bible.OneKingsAgreements.twoHandbreadths]⟩,
-  ⟨reading% Bible.ExodusCovenantAgreements.cover, []⟩,
-  ⟨reading% Bible.ExodusTabernacle.between, []⟩,
-  ⟨reading% Bible.ExodusTabernacle.between, []⟩,
-  ⟨reading% Bible.ExodusCovenantAgreements.cherubim, []⟩,
-  ⟨reading% Bible.ExodusTabernacle.between, []⟩,
-  ⟨reading% Bible.ExodusTabernacle.between, []⟩,
+  ⟨reading% Bible.ExodusCovenantAgreements.cover, [reading% Bible.HebrewsPriesthood.overTheArk]⟩,
+  ⟨reading% Bible.ExodusTabernacle.between, [reading% Bible.HebrewsPriesthood.overTheArk]⟩,
+  ⟨reading% Bible.ExodusTabernacle.between, [reading% Bible.HebrewsPriesthood.overTheArk]⟩,
+  ⟨reading% Bible.ExodusCovenantAgreements.cherubim, [reading% Bible.HebrewsPriesthood.overTheArk]⟩,
+  ⟨reading% Bible.ExodusTabernacle.between, [reading% Bible.HebrewsPriesthood.overTheArk]⟩,
+  ⟨reading% Bible.ExodusTabernacle.between, [reading% Bible.HebrewsPriesthood.overTheArk]⟩,
   ⟨reading% Bible.ExodusTabernacle.tableAndArk, []⟩,
   ⟨reading% Bible.ExodusTabernacle.tableAndArk, []⟩,
   ⟨reading% Bible.ExodusTabernacle.tableAndArk, []⟩,
@@ -887,7 +890,7 @@ def chapter25 : Array Bundle := #[
   ⟨reading% Bible.ExodusTabernacle.lamps, []⟩,
   ⟨reading% Bible.ExodusTabernacle.lamps, []⟩,
   ⟨reading% Bible.ExodusTabernacle.lamps, []⟩,
-  ⟨reading% Bible.ExodusTabernacle.lamps, []⟩
+  ⟨reading% Bible.ExodusTabernacle.lamps, [reading% Bible.HebrewsPriesthood.pattern]⟩
 ]
 
 def chapter26 : Array Bundle := #[
@@ -923,8 +926,8 @@ def chapter26 : Array Bundle := #[
   ⟨reading% Bible.ExodusTabernacle.bars, []⟩,
   ⟨reading% Bible.ExodusSanctuaryAgreements.threads, []⟩,
   ⟨reading% Bible.ExodusBuilding.hundredSockets, [reading% Bible.ExodusTabernacle.placement]⟩,
-  ⟨reading% Bible.ExodusTabernacle.placement, []⟩,
-  ⟨reading% Bible.ExodusTabernacle.placement, []⟩,
+  ⟨reading% Bible.ExodusTabernacle.placement, [reading% Bible.HebrewsPriesthood.secondVeil]⟩,
+  ⟨reading% Bible.ExodusTabernacle.placement, [reading% Bible.HebrewsPriesthood.secondVeil]⟩,
   ⟨reading% Bible.ExodusTabernacle.placement, []⟩,
   ⟨reading% Bible.ExodusTabernacle.pillars, []⟩,
   ⟨reading% Bible.ExodusTabernacle.pillars, []⟩

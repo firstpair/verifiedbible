@@ -11,6 +11,7 @@ import Bible.BrookCrossings
 import Bible.Chronicles
 import Bible.Comparisons
 import Bible.Conclusions
+import Bible.EpisodeWitnesses
 import Bible.Euphrates
 import Bible.ExodusCovenantAgreements
 import Bible.Fishing
@@ -821,10 +822,10 @@ def chapter31 : Array Bundle := #[
 ]
 
 def chapter32 : Array Bundle := #[
-  ⟨reading% Bible.TwoChroniclesCaptivity.springs, []⟩,
-  ⟨reading% Bible.TwoChroniclesCaptivity.springs, []⟩,
-  ⟨reading% Bible.KingsWaters.scope, [reading% Bible.TwoChroniclesCaptivity.springs]⟩,
-  ⟨reading% Bible.KingsWaters.scope, [reading% Bible.TwoChroniclesCaptivity.springs]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.springHeads, [reading% Bible.TwoChroniclesCaptivity.springs]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.springHeads, [reading% Bible.TwoChroniclesCaptivity.springs]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.springHeads, [reading% Bible.KingsWaters.scope, reading% Bible.TwoChroniclesCaptivity.springs]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.springHeads, [reading% Bible.KingsWaters.scope, reading% Bible.TwoChroniclesCaptivity.springs]⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.springs, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.armOfFlesh, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.armOfFlesh, []⟩,

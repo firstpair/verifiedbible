@@ -45,6 +45,7 @@ import Bible.GenesisBeginningsAgreements
 import Bible.GenesisJosephAgreements
 import Bible.HallelAgreements
 import Bible.HarvestAndRain
+import Bible.HebrewsPriesthood
 import Bible.HolinessAgreements
 import Bible.HorebAgreements
 import Bible.HoseaAgreements
@@ -647,7 +648,7 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyStatutes.noBlemish, []⟩,
   ⟨reading% Bible.Inquiry.report, []⟩,
   ⟨reading% Bible.ReleaseAgreements.town, [reading% Bible.ReleaseAgreements.cityCourts, reading% Bible.ReleaseAgreements.repetition, reading% Bible.ReleaseAgreements.tribe]⟩,
-  ⟨reading% Bible.OpenHand.singleWitness, []⟩,
+  ⟨reading% Bible.HebrewsPriesthood.witnesses, [reading% Bible.OpenHand.singleWitness]⟩,
   ⟨reading% Bible.HolinessAgreements.authorities, [reading% Bible.JohnWitnessAgreements.firstHand, reading% Bible.ReleaseAgreements.witnesses]⟩,
   ⟨reading% Bible.ErrorAgreements.matter, [reading% Bible.ReleaseAgreements.distinction, reading% Bible.ReleaseAgreements.referral]⟩,
   ⟨reading% Bible.ReleaseAgreements.offices, [reading% Bible.ReleaseAgreements.measuring]⟩,

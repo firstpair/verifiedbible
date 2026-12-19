@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.ContinuityInTheThreeVerses
 import VerifiedTalmud.MeribBaalAndMephibosheth
 import VerifiedTalmud.DoubledGreetingForSagesAsKings
@@ -69,7 +70,8 @@ theorem adviser (p : Talmud.Person) :
 /-! 1Ch.23.13 | aaron moses | Who is singled out for sanctity in this comparison?
 Among the brothers Moses and Aaron the verse sets Aaron apart. Check both choices in the imported predicate. -/
 theorem priest (chooseAaron : Bool) :
-    PriestFirstInSanctity.setApart (if chooseAaron then Talmud.Catalog.«aaron» else Talmud.Catalog.«moses») = true ↔ chooseAaron = true := by
+    PriestFirstInSanctity.setApart (if chooseAaron then Catalog.aaron else Catalog.moses) = true ↔ chooseAaron = true := by
+  unfold Catalog.aaron Catalog.moses
   obtain ⟨yes,no⟩ := PriestFirstInSanctity.textualCase.2
   cases chooseAaron <;> simp only [Bool.false_eq_true, ite_false, ite_true, yes, no]
 
@@ -83,7 +85,8 @@ theorem plan (extra : Bool) :
 /-! 1Ch.29.23 | solomon | Why is Solomon treated separately in the list of kings?
 The discussion assigns Solomon the first reason for omission, a distinction involving the higher and lower realms. Compare the reason code with any proposed index. -/
 theorem kings (reason : Nat) :
-    KingsLeftOffTheList.excludedFor Talmud.Catalog.«king-solomon» = reason ↔ reason = 1 := by
+    KingsLeftOffTheList.excludedFor Catalog.solomon = reason ↔ reason = 1 := by
+  unfold Catalog.solomon
   rw [KingsLeftOffTheList.textualCase.2.1]
   exact eq_comm
 

@@ -15,6 +15,7 @@ import Bible.GenesisBeginningsAgreements
 import Bible.GenesisPatriarchsAgreements
 import Bible.HallelAgreements
 import Bible.HoseaAgreements
+import Bible.JamesExamples
 import Bible.JamesSpeech
 import Bible.JobAgreements
 import Bible.JobCreatures
@@ -71,9 +72,9 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JobTalmudAgreements.afterMoses, [reading% Bible.JobTrials.reports, reading% Bible.StormWisdom.messengers]⟩,
   ⟨reading% Bible.JobTrials.reports, [reading% Bible.JobTrials.promisedFuture, reading% Bible.StormWisdom.messengers]⟩,
   ⟨reading% Bible.JobTrials.reports, [reading% Bible.JobTrials.promisedFuture, reading% Bible.StormWisdom.messengers]⟩,
-  ⟨reading% Bible.JobTrials.twoResponses, [reading% Bible.TwoSamuelAgreements.standing]⟩,
-  ⟨reading% Bible.JobTrials.twoResponses, []⟩,
-  ⟨reading% Bible.JobTrials.twoResponses, []⟩
+  ⟨reading% Bible.JamesExamples.patience, [reading% Bible.JobTrials.twoResponses, reading% Bible.TwoSamuelAgreements.standing]⟩,
+  ⟨reading% Bible.JamesExamples.patience, [reading% Bible.JobTrials.twoResponses]⟩,
+  ⟨reading% Bible.JamesExamples.patience, [reading% Bible.JobTrials.twoResponses]⟩
 ]
 
 def chapter2 : Array Bundle := #[
@@ -1238,7 +1239,7 @@ def chapter42 : Array Bundle := #[
   ⟨reading% Bible.JobHousehold.visitors, [reading% Bible.JobHousehold.offering, reading% Bible.JobSpeeches.accusation, reading% Bible.JobWhirlwind.returnOfFriends]⟩,
   ⟨reading% Bible.JobHousehold.offering, [reading% Bible.JobWhirlwind.returnOfFriends]⟩,
   ⟨reading% Bible.JobHousehold.visitors, [reading% Bible.JobHousehold.offering, reading% Bible.JobWhirlwind.returnOfFriends]⟩,
-  ⟨reading% Bible.GenesisPatriarchsAgreements.prayer, [reading% Bible.JamesSpeech.patience, reading% Bible.JobHousehold.offering, reading% Bible.JobHousehold.doubled, reading% Bible.JobHousehold.children, reading% Bible.JobWhirlwind.returnOfFriends, reading% Bible.JobWhirlwind.giftsAndStock, reading% Bible.JobWhirlwind.countsAndYears]⟩,
+  ⟨reading% Bible.GenesisPatriarchsAgreements.prayer, [reading% Bible.JamesExamples.patience, reading% Bible.JamesSpeech.patience, reading% Bible.JobHousehold.offering, reading% Bible.JobHousehold.doubled, reading% Bible.JobHousehold.children, reading% Bible.JobWhirlwind.returnOfFriends, reading% Bible.JobWhirlwind.giftsAndStock, reading% Bible.JobWhirlwind.countsAndYears]⟩,
   ⟨reading% Bible.JobWhirlwind.giftsAndStock, [reading% Bible.JobWhirlwind.countsAndYears]⟩,
   ⟨reading% Bible.JobHousehold.doubled, [reading% Bible.JobHousehold.children, reading% Bible.JobWhirlwind.giftsAndStock, reading% Bible.JobWhirlwind.countsAndYears]⟩,
   ⟨reading% Bible.JobHousehold.children, [reading% Bible.JobHousehold.named, reading% Bible.JobWhirlwind.countsAndYears, reading% Bible.JobWhirlwind.daughtersInherit]⟩,

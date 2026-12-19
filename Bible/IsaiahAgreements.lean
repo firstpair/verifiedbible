@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.ImportantPersonAndForgivenDebt
 import VerifiedTalmud.WidowsDwellingByLocalWording
 import VerifiedTalmud.VainOathFromHimAndTheWorld
@@ -68,7 +69,7 @@ theorem names (descriptions : Bool) : SevenNamesOfGehenna.countNames description
 /-! Isa.32.20 | isaiah | Which occurrences of the speaker’s name accompany the repeated wording?
 The discussion cites the sending forth in Isaiah. Rav Yehuda is named three times. Removing the initial mention leaves exactly the two positions of the repeated attribution. Positions count words from zero. -/
 theorem release (positions : List Nat) :
-    (BirdReleaseMethods.witness Catalog.«rav-yehudah-b-yechezkel»).drop 1 = positions ↔
+    (BirdReleaseMethods.witness Talmud.Catalog.«rav-yehudah-b-yechezkel»).drop 1 = positions ↔
     BirdReleaseMethods.atWords ["רב","יהודה","אמר","באגפיה"] = positions := by
   rw [BirdReleaseMethods.premise.1,BirdReleaseMethods.analysis.2.2.2]; rfl
 
@@ -80,8 +81,8 @@ theorem measure (water : Bool) : SowSixAndReleaseTheSeventh.purifies false water
 /-! Isa.40.24 | isaiah | Are the two attributions in the discussion of the passing wind interchangeable?
 The verse is quoted in a discussion with several attributed explanations. In the first pair the two reports use different words. A proposed pair matches the recorded attribution exactly in the given order. -/
 theorem reports (first second : String) :
-    (HowTheCampWasStruck.meansOf Catalog.«rabbi-eliezer-b-hyrcanus» = some first ∧
-     HowTheCampWasStruck.meansOf Catalog.«rabbi-yehoshua-b-hananyah» = some second) ↔
+    (HowTheCampWasStruck.meansOf Talmud.Catalog.«rabbi-eliezer-b-hyrcanus» = some first ∧
+     HowTheCampWasStruck.meansOf Talmud.Catalog.«rabbi-yehoshua-b-hananyah» = some second) ↔
     first = "יד" ∧ second = "אצבע" := by
   rw [HowTheCampWasStruck.textualCase.2.1,HowTheCampWasStruck.textualCase.2.2]; simp [eq_comm]
 
@@ -135,7 +136,8 @@ theorem phrase (left right : Bool) : SharedPhraseAndInstruction.sharedPhrase lef
 
 /-! Isa.7.19 | haman mordecai | Who replaces the thorn in the Purim interpretation?
 The discussion uses the thorn of Isaiah 7 alongside the cypress in Isaiah 55. On the reading that identifies the thorn with Haman, the replacement is Mordecai. -/
-theorem thorn (person : Person) : ThornReplacedByCypress.replacedBy Catalog.«haman» = some person ↔ person = Catalog.«mordekhai» := by
+theorem thorn (person : Person) : ThornReplacedByCypress.replacedBy Catalog.haman = some person ↔ person = Catalog.mordecai := by
+  unfold Catalog.haman Catalog.mordecai
   rw [ThornReplacedByCypress.textualCase.2]; simp [eq_comm]
 
 /-! Isa.8.6 | shelah-h7975a rezin pekah remaliah | Does rejecting the gentle water alone complete the comparison?

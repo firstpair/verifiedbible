@@ -54,14 +54,14 @@ def chapter3 : Chapter := #[
   ⟨"And the porch in the front, which was extended in length according to the measure of the breadth of the house, twenty cubits: and the height was a hundred and twenty cubits: and he overlaid it within with pure gold.", [], []⟩, -- 2Ch.3.4
   ⟨"And the greater house he ceiled with deal boards, and overlaid them with plates of fine gold throughout: and he graved in them palm trees, and like little chains interlaced with one another.", [], []⟩, -- 2Ch.3.5
   ⟨"He paved also the floor of the temple with most precious marble, of great beauty.", [.«parvaim»], []⟩, -- 2Ch.3.6
-  ⟨"And the gold of the plates with which he overlaid the house, and the beams thereof, and the posts, and the walls, and the doors was of the finest: and he graved cherubims on the walls.", [], []⟩, -- 2Ch.3.7
+  ⟨"And the gold of the plates with which he overlaid the house, and the beams thereof, and the posts, and the walls, and the doors was of the finest: and he graved cherubims on the walls.", [.«cherubim»], []⟩, -- 2Ch.3.7
   ⟨"He made also the house of the holy of holies: the length of it according to the breadth of the temple, twenty cubits, and the breadth of it in like manner twenty cubits: and he overlaid it with plates of gold, amounting to about six hundred talents.", [.«most-holy-place»], []⟩, -- 2Ch.3.8
   ⟨"He made also nails of gold, and the weight of every nail was fifty sicles: the upper chambers also he overlaid with gold.", [], []⟩, -- 2Ch.3.9
-  ⟨"He made also in the house of the holy of holies two cherubims of image work: and he overlaid them with gold.", [.«most-holy-place»], []⟩, -- 2Ch.3.10
-  ⟨"The wings of the cherubims were extended twenty cubits, so that one wing was five cubits long, and reached to the wall of the house: and the other was also five cubits long, and reached to the wing of the other cherub.", [], []⟩, -- 2Ch.3.11
-  ⟨"In like manner the wing of the other cherub, was five cubits long, and reached to the wall: and his other wing was five cubits long, and touched the wing of the other cherub.", [], []⟩, -- 2Ch.3.12
-  ⟨"So the wings of the two cherubims were spread forth, and were extended twenty cubits: and they stood upright on their feet, and their faces were turned toward the house without.", [], []⟩, -- 2Ch.3.13
-  ⟨"He made also a veil of violet, purple, scarlet, and silk: and wrought in it cherubims.", [], []⟩, -- 2Ch.3.14
+  ⟨"He made also in the house of the holy of holies two cherubims of image work: and he overlaid them with gold.", [.«cherubim», .«most-holy-place»], []⟩, -- 2Ch.3.10
+  ⟨"The wings of the cherubims were extended twenty cubits, so that one wing was five cubits long, and reached to the wall of the house: and the other was also five cubits long, and reached to the wing of the other cherub.", [.«cherubim»], []⟩, -- 2Ch.3.11
+  ⟨"In like manner the wing of the other cherub, was five cubits long, and reached to the wall: and his other wing was five cubits long, and touched the wing of the other cherub.", [.«cherubim»], []⟩, -- 2Ch.3.12
+  ⟨"So the wings of the two cherubims were spread forth, and were extended twenty cubits: and they stood upright on their feet, and their faces were turned toward the house without.", [.«cherubim»], []⟩, -- 2Ch.3.13
+  ⟨"He made also a veil of violet, purple, scarlet, and silk: and wrought in it cherubims.", [.«cherubim»], []⟩, -- 2Ch.3.14
   ⟨"He made also before the doors of the temple two pillars, which were five and thirty cubits high: and their chapiters were five cubits.", [], []⟩, -- 2Ch.3.15
   ⟨"He made also as it were little chains in the oracle, and he put them on the heads of the pillars: and a hundred pomegranates, which he put between the little chains.", [], []⟩, -- 2Ch.3.16
   ⟨"These pillars he put at the entrance of the temple, one on the right hand, and the other on the left: that which was on the right hand, he called Jachin: and that on the left hand, Booz.", [.«boaz-h1162h», .«jachin-h3199h»], []⟩ -- 2Ch.3.17
@@ -99,8 +99,8 @@ def chapter5 : Chapter := #[
   ⟨"And when all the ancients of Israel were come, the Levites took up the ark,", [.«israel», .«israel-douay», .«levi», .«levites»], []⟩, -- 2Ch.5.4
   ⟨"And brought it in, together with all the furniture of the tabernacle. And the priests with the Levites carried the vessels of the sanctuary, which were in the tabernacle.", [.«levi», .«levites»], []⟩, -- 2Ch.5.5
   ⟨"And king Solomon and all the assembly of Israel, and all that were gathered together before the ark, sacrificed rams, and oxen without number: so great was the multitude of the victims.", [.«israel», .«israel-douay», .«solomon», .«solomon-douay»], []⟩, -- 2Ch.5.6
-  ⟨"And the priests brought in the ark of the covenant of the Lord into its place, that is, to the oracle of the temple, into the holy of holies under the wings of the cherubims:", [.«lord», .«lord-douay», .«most-holy-place»], []⟩, -- 2Ch.5.7
-  ⟨"So that the cherubims spread their wings over the place, in which the ark was set, and covered the ark itself and its staves.", [], []⟩, -- 2Ch.5.8
+  ⟨"And the priests brought in the ark of the covenant of the Lord into its place, that is, to the oracle of the temple, into the holy of holies under the wings of the cherubims:", [.«cherubim», .«lord», .«lord-douay», .«most-holy-place»], []⟩, -- 2Ch.5.7
+  ⟨"So that the cherubims spread their wings over the place, in which the ark was set, and covered the ark itself and its staves.", [.«cherubim»], []⟩, -- 2Ch.5.8
   ⟨"Now the ends of the staves wherewith the ark was carried, because they were some thing longer, were seen before the oracle: but if a man were a little outward, he could not see them. So the ark has been there unto this day.", [], []⟩, -- 2Ch.5.9
   ⟨"And there was nothing else in the ark but the two tables which Moses put there at Horeb when the Lord gave the law to the children of Israel, at their coming out of Egypt.", [.«egypt», .«egypt-douay», .«horeb», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai»], []⟩, -- 2Ch.5.10
   ⟨"Now when the priests were come out of the sanctuary, (for all the priests that could be found there, were sanctified: and as yet at that time the courses and orders of the ministries were not divided among them,)", [.«holy-place»], []⟩, -- 2Ch.5.11

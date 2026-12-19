@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.B1Ti
 import Bible.FirstTimothy
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
 import Bible.Measures
@@ -17,8 +18,8 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.TimothyCharges.endOfCommandment, []⟩,
-  ⟨reading% Bible.TimothyCharges.endOfCommandment, []⟩,
+  ⟨reading% Bible.TimothyCharges.endOfCommandment, [reading% Bible.TimothyCharges.chief]⟩,
+  ⟨reading% Bible.TimothyCharges.endOfCommandment, [reading% Bible.TimothyCharges.example_, reading% Bible.TimothyCharges.littleWine]⟩,
   ⟨reading% Bible.FirstTimothy.charge, [reading% Bible.TimothyCharges.endOfCommandment]⟩,
   ⟨reading% Bible.FirstTimothy.charge, [reading% Bible.TimothyCharges.endOfCommandment]⟩,
   ⟨reading% Bible.FirstTimothy.charge, [reading% Bible.TimothyCharges.endOfCommandment]⟩,
@@ -35,8 +36,8 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.FirstTimothy.patience, [reading% Bible.TimothyCharges.chief]⟩,
   ⟨reading% Bible.TimothyCharges.chief, []⟩,
   ⟨reading% Bible.FirstTimothy.shipwreck, [reading% Bible.TimothyCharges.shipwreck]⟩,
-  ⟨reading% Bible.FirstTimothy.shipwreck, [reading% Bible.SeaPassages.conscience, reading% Bible.TimothyCharges.shipwreck]⟩,
-  ⟨reading% Bible.FirstTimothy.shipwreck, [reading% Bible.TimothyCharges.shipwreck]⟩
+  ⟨reading% Bible.FirstTimothy.shipwreck, [reading% Bible.LetterReadings.shipwreck, reading% Bible.SeaPassages.conscience, reading% Bible.TimothyCharges.shipwreck]⟩,
+  ⟨reading% Bible.FirstTimothy.shipwreck, [reading% Bible.LetterReadings.alexanders, reading% Bible.TimothyCharges.shipwreck]⟩
 ]
 
 def chapter2 : Array Bundle := #[

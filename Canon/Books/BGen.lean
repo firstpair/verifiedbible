@@ -92,7 +92,7 @@ def chapter3 : Chapter := #[
   ⟨"And the Lord God made for Adam and his wife, garments of skins, and clothed them.", [.«adam», .«adam-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.21
   ⟨"And he said: Behold Adam is become as one of us, knowing good and evil: now, therefore, lest perhaps he put forth his hand, and take also of the tree of life, and eat, and live for ever.", [.«adam», .«adam-douay»], []⟩, -- Gen.3.22
   ⟨"And the Lord God sent him out of the paradise of pleasure, to till the earth from which he was taken.", [.«eden», .«god», .«lord», .«lord-douay»], []⟩, -- Gen.3.23
-  ⟨"And he cast out Adam; and placed before the paradise of pleasure Cherubims, and a flaming sword, turning every way, to keep the way of the tree of life.", [.«adam», .«adam-douay», .«eden»], []⟩ -- Gen.3.24
+  ⟨"And he cast out Adam; and placed before the paradise of pleasure Cherubims, and a flaming sword, turning every way, to keep the way of the tree of life.", [.«adam», .«adam-douay», .«cherubim», .«eden»], []⟩ -- Gen.3.24
 ]
 
 def chapter4 : Chapter := #[

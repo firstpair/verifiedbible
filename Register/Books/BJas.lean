@@ -4,7 +4,9 @@ import Canon.Books.BJas
 import Bible.Conditions
 import Bible.James
 import Bible.JamesAgreements
+import Bible.JamesExamples
 import Bible.JamesSpeech
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.LukeSynagogue
 import Bible.Neighbour
@@ -17,10 +19,10 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.James.endurance, []⟩,
-  ⟨reading% Bible.James.endurance, []⟩,
-  ⟨reading% Bible.James.endurance, []⟩,
-  ⟨reading% Bible.James.endurance, []⟩,
+  ⟨reading% Bible.James.endurance, [reading% Bible.JamesExamples.scattered]⟩,
+  ⟨reading% Bible.James.endurance, [reading% Bible.JamesExamples.scattered]⟩,
+  ⟨reading% Bible.James.endurance, [reading% Bible.JamesExamples.scattered]⟩,
+  ⟨reading% Bible.James.endurance, [reading% Bible.JamesExamples.scattered]⟩,
   ⟨reading% Bible.James.wave, []⟩,
   ⟨reading% Bible.James.wave, []⟩,
   ⟨reading% Bible.James.wave, []⟩,
@@ -47,11 +49,11 @@ def chapter1 : Array Bundle := #[
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.James.seating, [reading% Bible.Neighbour.impartial]⟩,
-  ⟨reading% Bible.James.seating, []⟩,
-  ⟨reading% Bible.James.seating, []⟩,
-  ⟨reading% Bible.James.seating, []⟩,
-  ⟨reading% Bible.James.poorHeir, []⟩,
+  ⟨reading% Bible.James.seating, [reading% Bible.JamesExamples.scattered, reading% Bible.Neighbour.impartial]⟩,
+  ⟨reading% Bible.James.seating, [reading% Bible.JamesExamples.scattered]⟩,
+  ⟨reading% Bible.James.seating, [reading% Bible.JamesExamples.scattered]⟩,
+  ⟨reading% Bible.James.seating, [reading% Bible.JamesExamples.scattered]⟩,
+  ⟨reading% Bible.James.poorHeir, [reading% Bible.JamesExamples.scattered]⟩,
   ⟨reading% Bible.James.poorHeir, []⟩,
   ⟨reading% Bible.James.poorHeir, []⟩,
   ⟨reading% Bible.Conditions.partiality, [reading% Bible.James.oneBreach, reading% Bible.Neighbour.impartial]⟩,
@@ -67,19 +69,19 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.James.assent, []⟩,
   ⟨reading% Bible.James.assent, []⟩,
   ⟨reading% Bible.James.assent, []⟩,
-  ⟨reading% Bible.James.abraham, []⟩,
-  ⟨reading% Bible.James.abraham, []⟩,
-  ⟨reading% Bible.James.abraham, []⟩,
-  ⟨reading% Bible.James.abraham, []⟩,
-  ⟨reading% Bible.James.rahab, []⟩,
-  ⟨reading% Bible.James.rahab, [reading% Bible.Letters.works]⟩
+  ⟨reading% Bible.James.abraham, [reading% Bible.JamesExamples.altar]⟩,
+  ⟨reading% Bible.James.abraham, [reading% Bible.JamesExamples.altar]⟩,
+  ⟨reading% Bible.James.abraham, [reading% Bible.JamesExamples.altar]⟩,
+  ⟨reading% Bible.James.abraham, [reading% Bible.JamesExamples.altar]⟩,
+  ⟨reading% Bible.James.rahab, [reading% Bible.JamesExamples.otherWay]⟩,
+  ⟨reading% Bible.James.rahab, [reading% Bible.JamesExamples.otherWay, reading% Bible.Letters.works]⟩
 ]
 
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JamesSpeech.teachers, []⟩,
   ⟨reading% Bible.JamesSpeech.teachers, [reading% Bible.JamesSpeech.helm]⟩,
   ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.WaterWitnesses.rudder]⟩,
-  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder]⟩,
+  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.LetterReadings.winds, reading% Bible.LetterReadings.helm, reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder]⟩,
   ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder]⟩,
   ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.WaterWitnesses.rudder]⟩,
   ⟨reading% Bible.JamesSpeech.taming, []⟩,
@@ -126,8 +128,8 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.JamesSpeech.farmer, []⟩,
   ⟨reading% Bible.JamesSpeech.farmer, []⟩,
   ⟨reading% Bible.JamesSpeech.patience, []⟩,
-  ⟨reading% Bible.JamesSpeech.patience, []⟩,
-  ⟨reading% Bible.JamesSpeech.patience, []⟩,
+  ⟨reading% Bible.JamesExamples.patience, [reading% Bible.JamesSpeech.patience]⟩,
+  ⟨reading% Bible.JamesExamples.patience, [reading% Bible.JamesSpeech.patience]⟩,
   ⟨reading% Bible.JamesSpeech.plainAnswer, []⟩,
   ⟨reading% Bible.JamesSpeech.prayer, []⟩,
   ⟨reading% Bible.JamesSpeech.prayer, []⟩,

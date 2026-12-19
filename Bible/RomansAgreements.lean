@@ -130,12 +130,22 @@ theorem nation (second : Bool) :
     (TwoReadingsOfTheFoolishNation.target Talmud.Catalog.«rav» second ≠ 3 ∧ TwoReadingsOfTheFoolishNation.target Talmud.Catalog.«rabbi-eliezer-b-hyrcanus» second ≠ 3) ↔ second = true := by
   exact (TwoReadingsOfTheFoolishNation.textualCase second).2
 
-/-! Rom.11.2 Rom.11.3 Rom.11.4 Rom.11.5 1Ki.19.18 1Ki.18.3 2Ch.18.1 2Ch.18.2 | jehoshaphat elijah israel obadiah jezebel ahab | Why does the existence of seven thousand leave a question about the king’s meal?
-Romans uses the reply to Elijah to establish a remnant. Chullin considers those seven thousand as possible slaughterers and raises their concealment from Jezebel. Its account of what Jehoshaphat ate identifies Obadiah. The model distinguishes supplying the king from a single man supplying a feast in abundance. The Talmud’s Obadiah key here belongs to its discussion of the steward. -/
+/-- Chullin 4b reads the steward as the prophet. The directory keeps the
+two records distinct outside this reading. -/
+def chullinReading (p : Person) : Person :=
+  if p = Catalog.obadiah then Catalog.«obadiah-h5662r» else p
+
+/-! Rom.11.2 Rom.11.3 Rom.11.4 Rom.11.5 1Ki.19.18 1Ki.18.3 2Ch.18.1 2Ch.18.2 | jehoshaphat elijah israel obadiah obadiah-h5662r jezebel ahab | Why does the existence of seven thousand leave a question about the king’s meal?
+Romans uses the reply to Elijah to establish a remnant. Chullin considers those seven thousand as possible slaughterers and raises their concealment from Jezebel. Its account of what Jehoshaphat ate identifies Obadiah. The model distinguishes supplying the king from a single man supplying a feast in abundance. In this reading alone the steward’s name maps to the prophet’s key, following the identification in the imported model. -/
 theorem sevenThousand (plentiful : Bool) :
-    WhoSlaughteredForJehoshaphat.ateFrom Catalog.jehoshaphat = Talmud.Catalog.«obadiah» ∧ WhoSlaughteredForJehoshaphat.manages Talmud.Catalog.«obadiah» plentiful = true ↔ plentiful = false := by
-  have meal : WhoSlaughteredForJehoshaphat.ateFrom Catalog.jehoshaphat = Talmud.Catalog.«obadiah» := WhoSlaughteredForJehoshaphat.consequence.2
-  rw [meal,(WhoSlaughteredForJehoshaphat.textualCase plentiful).2]
+    WhoSlaughteredForJehoshaphat.ateFrom Catalog.jehoshaphat = chullinReading Catalog.obadiah ∧
+    WhoSlaughteredForJehoshaphat.manages Catalog.«obadiah-h5662r» plentiful = true ↔
+    plentiful = false := by
+  have meal : WhoSlaughteredForJehoshaphat.ateFrom Catalog.jehoshaphat =
+      chullinReading Catalog.obadiah := WhoSlaughteredForJehoshaphat.consequence.2
+  have limit : WhoSlaughteredForJehoshaphat.manages Catalog.«obadiah-h5662r» plentiful =
+      !plentiful := (WhoSlaughteredForJehoshaphat.textualCase plentiful).2
+  rw [meal, limit]
   cases plentiful <;> decide
 
 /-! Rom.11.9 Rom.11.10 Psa.68.23 Psa.68.24 Est.5.4 | david esther haman | When does a table become a trap in the banquet reading?

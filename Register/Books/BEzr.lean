@@ -8,6 +8,7 @@ import Bible.EasternAgreements
 import Bible.EzraReturn
 import Bible.EzraScribe
 import Bible.Gates
+import Bible.HebrewsPriesthood
 import Bible.LawAndHistory
 import Bible.Parallels
 import Bible.Readings
@@ -93,7 +94,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.fewLevites, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.fewLevites, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.fewLevites, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
+  ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.HebrewsPriesthood.overTheArk, reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.assembly]⟩,

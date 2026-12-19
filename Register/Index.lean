@@ -1,5 +1,6 @@
 import Canon.Index
 import Lean.Elab.Term
+import Register.Keys
 
 /-!
 An argument attached to a passage carries the checked proposition and its proof.
@@ -8,16 +9,31 @@ The reference to the passage is an editorial choice. Every bundle is nonempty.
 namespace Bible.Register
 open Canon
 
+/-- Direct keys are the catalog constants in the elaborated proposition.
+They exclude constants found only in a proof, another declaration or a comment. -/
 structure Reading where
   name : Lean.Name
+  keys : List Key
   claim : Prop
   proof : claim
 
-def evidence (name : Lean.Name) {P : Prop} (p : P) : Reading := ⟨name, P, p⟩
+def evidence (name : Lean.Name) (keys : List Key) {P : Prop} (p : P) : Reading :=
+  ⟨name, keys, P, p⟩
 
-/-- Name and proof are taken from the same qualified identifier. -/
-macro "reading% " decl:ident : term =>
-  `(evidence $(Lean.quote decl.getId) (@$decl))
+open Lean Elab Term in
+elab "reading% " decl:ident : term => do
+  let name ← resolveGlobalConstNoOverload decl
+  let env ← getEnv
+  let some (.thmInfo thm) := env.find? name | throwErrorAt decl "Expected a theorem"
+  let mut keys : Array Term := #[]
+  for (k, person) in catalogUses env thm.type do
+    let .str _ slug := k | throwErrorAt decl "Invalid key {k}"
+    let c := mkIdent k
+    if person then
+      keys := keys.push (← `(Key.person $(quote slug) $c))
+    else
+      keys := keys.push (← `(Key.entry $c))
+  elabTerm (← `(evidence $(quote name) [$keys,*] (@$decl))) none
 
 structure Bundle where
   first : Reading

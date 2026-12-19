@@ -29,15 +29,15 @@ def chapter2 : Chapter := #[
   ⟨"Remember you not, that when I was yet with you, I told you these things?", [], []⟩, -- 2Th.2.5
   ⟨"And now you know what withholdeth, that he may be revealed in his time.", [], []⟩, -- 2Th.2.6
   ⟨"For the mystery of iniquity already worketh; only that he who now holdeth, do hold, until he be taken out of the way.", [], []⟩, -- 2Th.2.7
-  ⟨"And then that wicked one shall be revealed whom the Lord Jesus shall kill with the spirit of his mouth; and shall destroy with the brightness of his coming, him,", [.«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 2Th.2.8
+  ⟨"And then that wicked one shall be revealed whom the Lord Jesus shall kill with the spirit of his mouth; and shall destroy with the brightness of his coming, him,", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 2Th.2.8
   ⟨"Whose coming is according to the working of Satan, in all power, and signs, and lying wonders,", [.«satan»], []⟩, -- 2Th.2.9
   ⟨"And in all seduction of iniquity to them that perish; because they receive not the love of the truth, that they might be saved. Therefore God shall send them the operation of error, to believe lying:", [.«god», .«lord»], []⟩, -- 2Th.2.10
   ⟨"That all may be judged who have not believed the truth, but have consented to iniquity.", [], []⟩, -- 2Th.2.11
   ⟨"But we ought to give thanks to God always for you, brethren, beloved of God, for that God hath chosen you firstfruits unto salvation, in sanctification of the spirit, and faith of the truth:", [.«god», .«lord»], []⟩, -- 2Th.2.12
-  ⟨"Whereunto also he hath called you by our gospel, unto the purchasing of the glory of our Lord Jesus Christ.", [.«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 2Th.2.13
-  ⟨"Therefore, brethren, stand fast; and hold the traditions which you have learned, whether by word, or by our epistle.", [.«jesus»], []⟩, -- 2Th.2.14
-  ⟨"Now our Lord Jesus Christ himself, and God and our Father, who hath loved us, and hath given us everlasting consolation, and good hope in grace,", [.«god», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 2Th.2.15
-  ⟨"Exhort your hearts, and confirm you in every good work and word.", [.«jesus»], []⟩ -- 2Th.2.16
+  ⟨"Whereunto also he hath called you by our gospel, unto the purchasing of the glory of our Lord Jesus Christ.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 2Th.2.13
+  ⟨"Therefore, brethren, stand fast; and hold the traditions which you have learned, whether by word, or by our epistle.", [], []⟩, -- 2Th.2.14
+  ⟨"Now our Lord Jesus Christ himself, and God and our Father, who hath loved us, and hath given us everlasting consolation, and good hope in grace,", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- 2Th.2.15
+  ⟨"Exhort your hearts, and confirm you in every good work and word.", [], []⟩ -- 2Th.2.16
 ]
 
 def chapter3 : Chapter := #[

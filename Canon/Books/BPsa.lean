@@ -255,7 +255,7 @@ def chapter17 : Chapter := #[
   ⟨"The earth shook and trembled: the foundations of the mountains were troubled and were moved, because he was angry with them.", [], []⟩, -- Psa.17.8
   ⟨"There went up a smoke in his wrath: and a fire flamed from his face: coals were kindled by it.", [], []⟩, -- Psa.17.9
   ⟨"He bowed the heavens, and came down: and darkness was under his feet.", [], []⟩, -- Psa.17.10
-  ⟨"And he ascended upon the cherubim, and he flew; he flew upon the wings of the winds.", [], []⟩, -- Psa.17.11
+  ⟨"And he ascended upon the cherubim, and he flew; he flew upon the wings of the winds.", [.«cherubim»], []⟩, -- Psa.17.11
   ⟨"And he made darkness his covert, his pavilion round about him: dark waters in the clouds of the air.", [], [.«Wells & water», .«Water in the Psalms»]⟩, -- Psa.17.12
   ⟨"At the brightness that was before him the clouds passed, hail and coals of fire.", [], [.«Water in the Psalms»]⟩, -- Psa.17.13
   ⟨"And the Lord thundered from heaven, and the highest gave his voice: hail and coals of fire.", [.«lord», .«lord-douay»], [.«Water in the Psalms»]⟩, -- Psa.17.14
@@ -1556,7 +1556,7 @@ def chapter78 : Chapter := #[
 
 def chapter79 : Chapter := #[
   ⟨"Unto the end, for them that shall be changed, a testimony for Asaph, a psalm.", [.«asaph»], []⟩, -- Psa.79.1
-  ⟨"Give ear, O thou that rulest Israel: thou that leadest Joseph like a sheep. Thou that sittest upon the cherubims, shine forth", [.«israel», .«israel-douay», .«joseph», .«joseph-douay»], []⟩, -- Psa.79.2
+  ⟨"Give ear, O thou that rulest Israel: thou that leadest Joseph like a sheep. Thou that sittest upon the cherubims, shine forth", [.«cherubim», .«israel», .«israel-douay», .«joseph», .«joseph-douay»], []⟩, -- Psa.79.2
   ⟨"Before Ephraim, Benjamin, and Manasses. Stir up thy might, and come to save us.", [.«benjamin», .«benjamin-douay», .«ephraim», .«ephraim-douay», .«manasseh», .«manasses»], []⟩, -- Psa.79.3
   ⟨"Convert us, O God: and shew us thy face, and we shall be saved.", [.«god», .«lord»], []⟩, -- Psa.79.4
   ⟨"O Lord God of hosts, how long wilt thou be angry against the prayer of thy servant?", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.79.5
@@ -1921,7 +1921,7 @@ def chapter97 : Chapter := #[
 ]
 
 def chapter98 : Chapter := #[
-  ⟨"A psalm for David himself. The Lord hath reigned, let the people be angry: he that sitteth on the cherubims: let the earth be moved.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.98.1
+  ⟨"A psalm for David himself. The Lord hath reigned, let the people be angry: he that sitteth on the cherubims: let the earth be moved.", [.«cherubim», .«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Psa.98.1
   ⟨"The Lord is great in Sion, and high above all people.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Psa.98.2
   ⟨"Let them give praise to thy great name: for it is terrible and holy:", [], []⟩, -- Psa.98.3
   ⟨"And the king’s honour loveth judgment. Thou hast prepared directions: thou hast done judgment and justice in Jacob.", [.«israel», .«jacob-douay»], []⟩, -- Psa.98.4

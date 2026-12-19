@@ -42,6 +42,7 @@ def directory : List Profile := [
   Pages.A9,
   Pages.A10,
   Pages.A11,
+  Pages.A12,
   Pages.B0,
   Pages.B1,
   Pages.B2,

@@ -85,19 +85,19 @@ def chapter4 : Chapter := #[
   ⟨"For I am even now ready to be sacrificed: and the time of my dissolution is at hand.", [], []⟩, -- 2Ti.4.6
   ⟨"I have fought a good fight, I have finished my course, I have kept the faith.", [], []⟩, -- 2Ti.4.7
   ⟨"As to the rest, there is laid up for me a crown of justice, which the Lord the just judge will render to me in that day: and not only to me, but to them also that love his coming. Make haste to come to me quickly.", [.«lord», .«lord-douay»], []⟩, -- 2Ti.4.8
-  ⟨"For Demas hath left me, loving this world, and is gone to Thessalonica:", [], []⟩, -- 2Ti.4.9
-  ⟨"Crescens into Galatia, Titus into Dalmatia.", [.«crescens», .«dalmatia», .«demas», .«galatia», .«galatia-douay», .«thessalonica», .«titus», .«titus-douay»], []⟩, -- 2Ti.4.10
+  ⟨"For Demas hath left me, loving this world, and is gone to Thessalonica:", [.«demas», .«thessalonica»], []⟩, -- 2Ti.4.9
+  ⟨"Crescens into Galatia, Titus into Dalmatia.", [.«crescens», .«dalmatia», .«galatia», .«galatia-douay», .«titus», .«titus-douay»], []⟩, -- 2Ti.4.10
   ⟨"Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry.", [.«luke», .«mark»], []⟩, -- 2Ti.4.11
   ⟨"But Tychicus I have sent to Ephesus.", [.«ephesus», .«tychicus»], []⟩, -- 2Ti.4.12
   ⟨"The cloak that I left at Troas, with Carpus, when thou comest, bring with thee, and the books, especially the parchments.", [.«carpus», .«troas»], []⟩, -- 2Ti.4.13
-  ⟨"Alexander the coppersmith hath done me much evil: the Lord will reward him according to his works:", [.«alexander», .«alexander-douay», .«lord», .«lord-douay»], []⟩, -- 2Ti.4.14
+  ⟨"Alexander the coppersmith hath done me much evil: the Lord will reward him according to his works:", [.«alexander-douay», .«alexander-smith», .«lord», .«lord-douay»], []⟩, -- 2Ti.4.14
   ⟨"Whom do thou also avoid, for he hath greatly withstood our words.", [], []⟩, -- 2Ti.4.15
   ⟨"At my first answer no man stood with me, but all forsook me: may it not be laid to their charge.", [], []⟩, -- 2Ti.4.16
   ⟨"But the Lord stood by me, and strengthened me, that by me the preaching may be accomplished, and that all the Gentiles may hear: and I was delivered out of the mouth of the lion.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- 2Ti.4.17
   ⟨"The Lord hath delivered me from every evil work: and will preserve me unto his heavenly kingdom, to whom be glory for ever and ever. Amen.", [.«lord», .«lord-douay»], []⟩, -- 2Ti.4.18
   ⟨"Salute Prisca and Aquila, and the household of Onesiphorus.", [.«aquila», .«onesiphorus», .«priscilla»], []⟩, -- 2Ti.4.19
   ⟨"Erastus remained at Corinth. And Trophimus I left sick at Miletus.", [.«corinth», .«erastus», .«miletus», .«trophimus»], []⟩, -- 2Ti.4.20
-  ⟨"Make haste to come before winter Eubulus and Pudens, and Linus and Claudia, and all the brethren, salute thee.", [.«claudia», .«eubulus», .«linus», .«pudens»], []⟩, -- 2Ti.4.21
+  ⟨"Make haste to come before winter. Eubulus and Pudens, and Linus and Claudia, and all the brethren, salute thee.", [.«claudia», .«eubulus», .«linus», .«pudens»], []⟩, -- 2Ti.4.21
   ⟨"The Lord Jesus Christ be with thy spirit. Grace be with you. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- 2Ti.4.22
 ]
 

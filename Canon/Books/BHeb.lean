@@ -177,7 +177,7 @@ def chapter9 : Chapter := #[
   ⟨"For there was a tabernacle made the first, wherein were the candlesticks, and the table, and the setting forth of loaves, which is called the holy.", [.«holy-place»], []⟩, -- Heb.9.2
   ⟨"And after the second veil, the tabernacle, which is called the holy of holies:", [.«most-holy-place»], []⟩, -- Heb.9.3
   ⟨"Having a golden censer, and the ark of the testament covered about on every part with gold, in which was a golden pot that had manna, and the rod of Aaron, that had blossomed, and the tables of the testament.", [.«aaron», .«aaron-douay»], []⟩, -- Heb.9.4
-  ⟨"And over it were the cherubims of glory overshadowing the propitiatory: of which it is not needful to speak now particularly.", [.«cherub»], []⟩, -- Heb.9.5
+  ⟨"And over it were the cherubims of glory overshadowing the propitiatory: of which it is not needful to speak now particularly.", [.«cherubim»], []⟩, -- Heb.9.5
   ⟨"Now these things being thus ordered, into the first tabernacle the priests indeed always entered, accomplishing the offices of sacrifices.", [], []⟩, -- Heb.9.6
   ⟨"But into the second, the high priest alone, once a year: not without blood, which he offereth for his own, and the people’s ignorance:", [], []⟩, -- Heb.9.7
   ⟨"The Holy Ghost signifying this, that the way into the holies was not yet made manifest, whilst the former tabernacle was yet standing.", [.«holy-place»], []⟩, -- Heb.9.8

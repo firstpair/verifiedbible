@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BTit
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.PastoralCharges
 import Bible.RainAndWashing
@@ -16,7 +17,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.PastoralCharges.lieth, []⟩,
   ⟨reading% Bible.PastoralCharges.lieth, []⟩,
   ⟨reading% Bible.PastoralCharges.lieth, []⟩,
-  ⟨reading% Bible.PastoralCharges.lieth, []⟩,
+  ⟨reading% Bible.PastoralCharges.lieth, [reading% Bible.PastoralCharges.bishop, reading% Bible.PastoralCharges.example_]⟩,
   ⟨reading% Bible.PastoralCharges.bishop, [reading% Bible.ShortLetters.cities]⟩,
   ⟨reading% Bible.PastoralCharges.bishop, [reading% Bible.ShortLetters.cities]⟩,
   ⟨reading% Bible.PastoralCharges.bishop, [reading% Bible.ShortLetters.cities]⟩,
@@ -57,11 +58,11 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.Letters.ground, [reading% Bible.PastoralCharges.mercy, reading% Bible.RainAndWashing.renewal]⟩,
   ⟨reading% Bible.PastoralCharges.mercy, [reading% Bible.RainAndWashing.renewal]⟩,
   ⟨reading% Bible.PastoralCharges.mercy, [reading% Bible.RainAndWashing.renewal]⟩,
+  ⟨reading% Bible.PastoralCharges.mercy, [reading% Bible.PastoralCharges.twoAdmonitions]⟩,
   ⟨reading% Bible.PastoralCharges.twoAdmonitions, []⟩,
   ⟨reading% Bible.PastoralCharges.twoAdmonitions, []⟩,
   ⟨reading% Bible.PastoralCharges.twoAdmonitions, []⟩,
-  ⟨reading% Bible.PastoralCharges.twoAdmonitions, []⟩,
-  ⟨reading% Bible.PastoralCharges.nicopolis, []⟩,
+  ⟨reading% Bible.LetterReadings.winter, [reading% Bible.PastoralCharges.nicopolis]⟩,
   ⟨reading% Bible.GospelReadings.travel, [reading% Bible.PastoralCharges.nicopolis]⟩,
   ⟨reading% Bible.GospelReadings.travel, [reading% Bible.PastoralCharges.nicopolis]⟩,
   ⟨reading% Bible.PastoralCharges.nicopolis, []⟩

@@ -6,6 +6,7 @@ import Bible.BrookAgreements
 import Bible.BrookCrossings
 import Bible.Conclusions
 import Bible.DoveAgreements
+import Bible.EpisodeWitnesses
 import Bible.Fields
 import Bible.FirstFruitsAgreements
 import Bible.Fleets
@@ -240,11 +241,11 @@ def chapter6 : Array Bundle := #[
 def chapter7 : Array Bundle := #[
   ⟨reading% Bible.Fields.departures, []⟩,
   ⟨reading% Bible.JudgesDeliverers.reduced, []⟩,
-  ⟨reading% Bible.Fields.departures, [reading% Bible.LawAndHistory.at_the_water]⟩,
-  ⟨reading% Bible.Fields.departures, []⟩,
-  ⟨reading% Bible.Fields.departures, []⟩,
-  ⟨reading% Bible.Fields.departures, [reading% Bible.Fields.sand, reading% Bible.LawAndHistory.at_the_water]⟩,
-  ⟨reading% Bible.Fields.departures, []⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lapping, [reading% Bible.Fields.departures, reading% Bible.LawAndHistory.at_the_water]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lapping, [reading% Bible.Fields.departures]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lapping, [reading% Bible.Fields.departures]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lapping, [reading% Bible.Fields.departures, reading% Bible.Fields.sand, reading% Bible.LawAndHistory.at_the_water]⟩,
+  ⟨reading% Bible.EpisodeWitnesses.lapping, [reading% Bible.Fields.departures]⟩,
   ⟨reading% Bible.Fields.departures, []⟩,
   ⟨reading% Bible.JudgesDeliverers.barleyCake, []⟩,
   ⟨reading% Bible.JudgesDeliverers.barleyCake, []⟩,

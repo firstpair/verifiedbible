@@ -4,6 +4,7 @@ import Canon.Books.B1Jn
 import Bible.CatholicLetters
 import Bible.FirstJohn
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
 
@@ -38,8 +39,8 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.CatholicLetters.lightOrDark, []⟩,
   ⟨reading% Bible.CatholicLetters.lightOrDark, [reading% Bible.FirstJohn.direction]⟩,
   ⟨reading% Bible.CatholicLetters.threeAges, [reading% Bible.FirstJohn.audiences]⟩,
-  ⟨reading% Bible.CatholicLetters.threeAges, [reading% Bible.FirstJohn.audiences]⟩,
-  ⟨reading% Bible.CatholicLetters.threeAges, [reading% Bible.FirstJohn.audiences]⟩,
+  ⟨reading% Bible.CatholicLetters.threeAges, [reading% Bible.FirstJohn.audiences, reading% Bible.LetterReadings.children]⟩,
+  ⟨reading% Bible.CatholicLetters.threeAges, [reading% Bible.FirstJohn.audiences, reading% Bible.LetterReadings.children]⟩,
   ⟨reading% Bible.CatholicLetters.three, [reading% Bible.FirstJohn.world]⟩,
   ⟨reading% Bible.CatholicLetters.three, []⟩,
   ⟨reading% Bible.CatholicLetters.three, []⟩,
@@ -113,8 +114,8 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.CatholicLetters.victory, []⟩,
   ⟨reading% Bible.CatholicLetters.victory, []⟩,
   ⟨reading% Bible.CatholicLetters.victory, [reading% Bible.FirstJohn.overcome]⟩,
-  ⟨reading% Bible.CatholicLetters.victory, [reading% Bible.FirstJohn.overcome]⟩,
-  ⟨reading% Bible.CatholicLetters.witnesses, [reading% Bible.LetterWaters.testimony]⟩,
+  ⟨reading% Bible.CatholicLetters.victory, [reading% Bible.CatholicLetters.idols, reading% Bible.FirstJohn.overcome]⟩,
+  ⟨reading% Bible.CatholicLetters.witnesses, [reading% Bible.CatholicLetters.idols, reading% Bible.LetterWaters.testimony]⟩,
   ⟨reading% Bible.CatholicLetters.witnesses, [reading% Bible.LetterWaters.testimony]⟩,
   ⟨reading% Bible.CatholicLetters.witnesses, [reading% Bible.LetterWaters.testimony, reading% Bible.LetterWaters.greater]⟩,
   ⟨reading% Bible.CatholicLetters.hasLife, [reading% Bible.LetterWaters.greater]⟩,

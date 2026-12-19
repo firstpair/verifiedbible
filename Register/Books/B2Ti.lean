@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.B2Ti
 import Bible.ActsPhilippi
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.ShortLetters
 import Bible.TimothyCharges
@@ -13,7 +14,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.TimothyCharges.lineage, []⟩,
+  ⟨reading% Bible.TimothyCharges.lineage, [reading% Bible.TimothyCharges.done]⟩,
   ⟨reading% Bible.ActsPhilippi.family, [reading% Bible.TimothyCharges.lineage]⟩,
   ⟨reading% Bible.TimothyCharges.lineage, []⟩,
   ⟨reading% Bible.TimothyCharges.lineage, []⟩,
@@ -90,13 +91,13 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.TimothyCharges.seasons, []⟩,
   ⟨reading% Bible.TimothyCharges.done, []⟩,
   ⟨reading% Bible.TimothyCharges.done, []⟩,
-  ⟨reading% Bible.TimothyCharges.done, []⟩,
-  ⟨reading% Bible.TimothyCharges.onlyLuke, []⟩,
-  ⟨reading% Bible.TimothyCharges.onlyLuke, []⟩,
+  ⟨reading% Bible.LetterReadings.hurry, [reading% Bible.TimothyCharges.done, reading% Bible.TimothyCharges.onlyLuke]⟩,
+  ⟨reading% Bible.LetterReadings.hurry, [reading% Bible.TimothyCharges.onlyLuke]⟩,
+  ⟨reading% Bible.LetterReadings.company, [reading% Bible.TimothyCharges.onlyLuke]⟩,
+  ⟨reading% Bible.GospelReadings.bring, [reading% Bible.LetterReadings.company, reading% Bible.TimothyCharges.onlyLuke]⟩,
+  ⟨reading% Bible.LetterReadings.tychicus, [reading% Bible.TimothyCharges.onlyLuke]⟩,
   ⟨reading% Bible.GospelReadings.bring, [reading% Bible.TimothyCharges.onlyLuke]⟩,
-  ⟨reading% Bible.TimothyCharges.onlyLuke, []⟩,
-  ⟨reading% Bible.GospelReadings.bring, [reading% Bible.TimothyCharges.onlyLuke]⟩,
-  ⟨reading% Bible.TimothyCharges.onlyLuke, []⟩,
+  ⟨reading% Bible.LetterReadings.alexanders, [reading% Bible.TimothyCharges.onlyLuke]⟩,
   ⟨reading% Bible.TimothyCharges.onlyLuke, []⟩,
   ⟨reading% Bible.TimothyCharges.stoodBy, []⟩,
   ⟨reading% Bible.TimothyCharges.stoodBy, []⟩,

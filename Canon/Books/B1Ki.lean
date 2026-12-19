@@ -223,19 +223,19 @@ def chapter6 : Chapter := #[
   ⟨"Now the oracle was twenty cubits in length, and twenty cubits in breadth, and twenty cubits in height. And he covered and overlaid it with most pure gold. And the altar also he covered with cedar.", [], []⟩, -- 1Ki.6.20
   ⟨"And the house before the oracle he overlaid with most pure gold, and fastened on the plates with nails of gold.", [.«solomon»], []⟩, -- 1Ki.6.21
   ⟨"And there was nothing in the temple that was not covered with gold: the whole altar of the oracle he covered also with gold.", [], []⟩, -- 1Ki.6.22
-  ⟨"And he made in the oracle two cherubims of olive tree, of ten cubits in height.", [], []⟩, -- 1Ki.6.23
-  ⟨"One wing of the cherub was five cubits, and the other wing of the cherub was five cubits: that is, in all ten cubits, from the extremity of one wing to the extremity of the other wing.", [], []⟩, -- 1Ki.6.24
-  ⟨"The second cherub also was ten cubits: and the measure, and the work was the same in both the cherubims:", [], []⟩, -- 1Ki.6.25
-  ⟨"That is to say, one cherub was ten cubits high, and in like manner the other cherub.", [], []⟩, -- 1Ki.6.26
-  ⟨"And he set the cherubims in the midst of the inner temple: and the cherubims stretched forth their wings, and the wing of the one touched one wall, and the wing of the other cherub touched the other wall: and the other wings in the midst of the temple touched one another.", [], []⟩, -- 1Ki.6.27
-  ⟨"And he overlaid the cherubims with gold.", [], []⟩, -- 1Ki.6.28
-  ⟨"And all the walls of the temple round about he carved with divers figures and carvings: and he made in them cherubims and palm trees, and divers representations, as it were standing out, and coming forth from the wall.", [], []⟩, -- 1Ki.6.29
+  ⟨"And he made in the oracle two cherubims of olive tree, of ten cubits in height.", [.«cherubim»], []⟩, -- 1Ki.6.23
+  ⟨"One wing of the cherub was five cubits, and the other wing of the cherub was five cubits: that is, in all ten cubits, from the extremity of one wing to the extremity of the other wing.", [.«cherubim»], []⟩, -- 1Ki.6.24
+  ⟨"The second cherub also was ten cubits: and the measure, and the work was the same in both the cherubims:", [.«cherubim»], []⟩, -- 1Ki.6.25
+  ⟨"That is to say, one cherub was ten cubits high, and in like manner the other cherub.", [.«cherubim»], []⟩, -- 1Ki.6.26
+  ⟨"And he set the cherubims in the midst of the inner temple: and the cherubims stretched forth their wings, and the wing of the one touched one wall, and the wing of the other cherub touched the other wall: and the other wings in the midst of the temple touched one another.", [.«cherubim»], []⟩, -- 1Ki.6.27
+  ⟨"And he overlaid the cherubims with gold.", [.«cherubim»], []⟩, -- 1Ki.6.28
+  ⟨"And all the walls of the temple round about he carved with divers figures and carvings: and he made in them cherubims and palm trees, and divers representations, as it were standing out, and coming forth from the wall.", [.«cherubim»], []⟩, -- 1Ki.6.29
   ⟨"And the floor of the house he also overlaid with gold within and without.", [], []⟩, -- 1Ki.6.30
   ⟨"And in the entrance of the oracle he made little doors of olive tree, and posts of five corners,", [], []⟩, -- 1Ki.6.31
-  ⟨"And two doors of olive tree: and he carved upon them figures of cherubims, and figures of palm trees, and carvings very much projecting: and he overlaid them with gold: and he covered both the cherubims and the palm trees, and the other things with gold.", [], []⟩, -- 1Ki.6.32
+  ⟨"And two doors of olive tree: and he carved upon them figures of cherubims, and figures of palm trees, and carvings very much projecting: and he overlaid them with gold: and he covered both the cherubims and the palm trees, and the other things with gold.", [.«cherubim»], []⟩, -- 1Ki.6.32
   ⟨"And he made in the entrance of the temple posts of olive tree foursquare:", [], []⟩, -- 1Ki.6.33
   ⟨"And two doors of fir tree, one of each side: and each door was double, and so opened with folding leaves.", [], []⟩, -- 1Ki.6.34
-  ⟨"And he carved cherubims, and palm trees, and carved work standing very much out: and he overlaid all with golden plates in square work by rule.", [], []⟩, -- 1Ki.6.35
+  ⟨"And he carved cherubims, and palm trees, and carved work standing very much out: and he overlaid all with golden plates in square work by rule.", [.«cherubim»], []⟩, -- 1Ki.6.35
   ⟨"And he built the inner court with three rows of polished stones, and one row of beams of cedar.", [], []⟩, -- 1Ki.6.36
   ⟨"In the fourth year was the house of the Lord founded in the month Zio:", [.«lord», .«lord-douay», .«zio», .«ziv»], []⟩, -- 1Ki.6.37
   ⟨"And in the eleventh year in the month Bul (which is the eighth month) the house was finished in all the works thereof, and in all the appurtenances thereof: and he was seven years in building it.", [.«bul»], []⟩ -- 1Ki.6.38
@@ -270,14 +270,14 @@ def chapter7 : Chapter := #[
   ⟨"And the laver was a handbreadth thick: and the brim thereof was like the brim of a cup, or the leaf of a crisped lily: it contained two thousand bates.", [.«molten-sea»], [.«Solomon’s Sea»]⟩, -- 1Ki.7.26
   ⟨"And he made ten bases of brass, every base was four cubits in length, and four cubits in breadth, and three cubits high.", [], []⟩, -- 1Ki.7.27
   ⟨"And the work itself of the bases, was intergraven: and there were gravings between the joinings.", [], []⟩, -- 1Ki.7.28
-  ⟨"And between the little crowns and the ledges were lions, and oxen, and cherubims: and in the joinings likewise above: and under the lions and oxen, as it were bands of brass hanging down.", [], []⟩, -- 1Ki.7.29
+  ⟨"And between the little crowns and the ledges were lions, and oxen, and cherubims: and in the joinings likewise above: and under the lions and oxen, as it were bands of brass hanging down.", [.«cherubim»], []⟩, -- 1Ki.7.29
   ⟨"And every base had four wheels, and axletrees of brass: and at the four sides were undersetters under the laver molten, looking one against another.", [], []⟩, -- 1Ki.7.30
   ⟨"The mouth also of the laver within, was in the top of the chapiter: and that which appeared without, was of one cubit all round, and together it was one cubit and a half: and in the corners of the pillars were divers engravings: and the spaces between the pillars were square, not round.", [], []⟩, -- 1Ki.7.31
   ⟨"And the four wheels, which were at the four corners of the base, were joined one to another under the base: the height of a wheel was a cubit and a half.", [], []⟩, -- 1Ki.7.32
   ⟨"And they were such wheels as are used to be made in a chariot: and their axletrees, and spokes, and strakes, and naves, were all cast.", [], []⟩, -- 1Ki.7.33
   ⟨"And the four undersetters that were at every corner of each base, were of the base itself cast and joined together.", [], []⟩, -- 1Ki.7.34
   ⟨"And in the top of the base there was a round compass of half a cubit, so wrought that the laver might be set thereon, having its gravings, and divers sculptures of itself.", [], []⟩, -- 1Ki.7.35
-  ⟨"He engraved also in those plates, which were of brass. and in the corners, cherubims, and lions, and palm trees, in likeness of a man standing, so that they seemed not to be engraven, but added round about.", [], []⟩, -- 1Ki.7.36
+  ⟨"He engraved also in those plates, which were of brass. and in the corners, cherubims, and lions, and palm trees, in likeness of a man standing, so that they seemed not to be engraven, but added round about.", [.«cherubim»], []⟩, -- 1Ki.7.36
   ⟨"After this manner he made ten bases, of one casting and measure, and the like graving.", [], []⟩, -- 1Ki.7.37
   ⟨"He made also ten lavers of brass: one laver contained four bates, and was of four cubits: and upon every base, in all ten, he put as many lavers.", [.«temple-lavers»], [.«Solomon’s Sea»]⟩, -- 1Ki.7.38
   ⟨"And he set the ten bases, five on the right side of the temple, and five on the left: and the sea he put on the right side of the temple over against the east southward.", [.«molten-sea»], [.«Solomon’s Sea»]⟩, -- 1Ki.7.39
@@ -301,8 +301,8 @@ def chapter8 : Chapter := #[
   ⟨"And all the ancients of Israel came, and the priests took up the ark,", [.«israel», .«israel-douay»], []⟩, -- 1Ki.8.3
   ⟨"And carried the ark of the Lord, and the tabernacle of the covenant, and all the vessels of the sanctuary, that were in the tabernacle: and the priests and the Levites carried them.", [.«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- 1Ki.8.4
   ⟨"And king Solomon, and all the multitude of Israel, that were assembled unto him went with him before the ark, and they sacrificed sheep and oxen that could not be counted or numbered.", [.«israel», .«israel-douay», .«solomon», .«solomon-douay»], []⟩, -- 1Ki.8.5
-  ⟨"And the priests brought in the ark of the covenant of the Lord into its place, into the oracle of the temple, into the holy of holies under the wings of the cherubims.", [.«lord», .«lord-douay», .«most-holy-place»], []⟩, -- 1Ki.8.6
-  ⟨"For the cherubims spread forth their wings over the place of the ark, and covered the ark, and the staves thereof above.", [], []⟩, -- 1Ki.8.7
+  ⟨"And the priests brought in the ark of the covenant of the Lord into its place, into the oracle of the temple, into the holy of holies under the wings of the cherubims.", [.«cherubim», .«lord», .«lord-douay», .«most-holy-place»], []⟩, -- 1Ki.8.6
+  ⟨"For the cherubims spread forth their wings over the place of the ark, and covered the ark, and the staves thereof above.", [.«cherubim»], []⟩, -- 1Ki.8.7
   ⟨"And whereas the staves stood out, the ends of them were seen without in the sanctuary before the oracle, but were not seen farther out, and there they have been unto this day.", [.«holy-place»], []⟩, -- 1Ki.8.8
   ⟨"Now in the ark there was nothing else but the two tables of stone, which Moses put there at Horeb, when the Lord made a covenant with the children of Israel, when they came out of the land of Egypt.", [.«egypt», .«egypt-douay», .«horeb», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai»], []⟩, -- 1Ki.8.9
   ⟨"And it came to pass, when the priests were come out of the sanctuary, that a cloud filled the house of the Lord,", [.«holy-place», .«lord», .«lord-douay»], []⟩, -- 1Ki.8.10

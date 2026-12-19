@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.B3Jn
 import Bible.JohnJudeLetters
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.RomansReadings
 import Bible.ShortLetters
@@ -12,7 +13,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.JohnJudeLetters.noGreater, [reading% Bible.RomansReadings.host]⟩,
+  ⟨reading% Bible.JohnJudeLetters.noGreater, [reading% Bible.JohnJudeLetters.fellowHelpers, reading% Bible.RomansReadings.host]⟩,
   ⟨reading% Bible.JohnJudeLetters.noGreater, []⟩,
   ⟨reading% Bible.JohnJudeLetters.noGreater, []⟩,
   ⟨reading% Bible.JohnJudeLetters.noGreater, []⟩,
@@ -23,7 +24,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JohnJudeLetters.diotrephes, [reading% Bible.ShortLetters.hosts]⟩,
   ⟨reading% Bible.JohnJudeLetters.diotrephes, [reading% Bible.ShortLetters.hosts, reading% Bible.ShortLetters.visit]⟩,
   ⟨reading% Bible.JohnJudeLetters.ofGod, []⟩,
-  ⟨reading% Bible.JohnJudeLetters.ofGod, []⟩,
+  ⟨reading% Bible.JohnJudeLetters.ofGod, [reading% Bible.LetterReadings.commended]⟩,
   ⟨reading% Bible.JohnJudeLetters.mouthToMouth, []⟩,
   ⟨reading% Bible.JohnJudeLetters.mouthToMouth, []⟩
 ]

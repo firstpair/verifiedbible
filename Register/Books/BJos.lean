@@ -13,10 +13,13 @@ import Bible.FestivalAgreements
 import Bible.Galilee
 import Bible.GenesisBeginningsAgreements
 import Bible.GenesisJosephAgreements
+import Bible.HebrewsFaith
 import Bible.JacobsWell
 import Bible.James
+import Bible.JamesExamples
 import Bible.JordanAgreements
 import Bible.JordanCrossing
+import Bible.JordanEpisodes
 import Bible.JordanHistory
 import Bible.JordanLaw
 import Bible.JoshuaAgreements
@@ -63,7 +66,7 @@ def chapter1 : Array Bundle := #[
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.James.rahab, []⟩,
+  ⟨reading% Bible.James.rahab, [reading% Bible.JamesExamples.otherWay]⟩,
   ⟨reading% Bible.JoshuaJericho.hidden, []⟩,
   ⟨reading% Bible.JoshuaJericho.hidden, []⟩,
   ⟨reading% Bible.JoshuaJericho.hidden, []⟩,
@@ -77,8 +80,8 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.JoshuaJericho.mercyForMercy, []⟩,
   ⟨reading% Bible.JoshuaJericho.mercyForMercy, []⟩,
   ⟨reading% Bible.JoshuaJericho.mercyForMercy, []⟩,
-  ⟨reading% Bible.James.rahab, []⟩,
-  ⟨reading% Bible.James.rahab, []⟩,
+  ⟨reading% Bible.James.rahab, [reading% Bible.JamesExamples.otherWay]⟩,
+  ⟨reading% Bible.James.rahab, [reading% Bible.JamesExamples.otherWay]⟩,
   ⟨reading% Bible.JoshuaJericho.threeDays, []⟩,
   ⟨reading% Bible.JoshuaAgreements.ancestry, [reading% Bible.Readings.cord]⟩,
   ⟨reading% Bible.Readings.cord, []⟩,
@@ -100,25 +103,25 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JordanCrossing.priests, []⟩,
   ⟨reading% Bible.JordanCrossing.sign, []⟩,
   ⟨reading% Bible.JordanCrossing.sign, []⟩,
-  ⟨reading% Bible.Agreements.three_carryings, []⟩,
-  ⟨reading% Bible.JordanCrossing.twoMemorials, []⟩,
-  ⟨reading% Bible.Agreements.three_carryings, [reading% Bible.JordanCrossing.sign]⟩,
-  ⟨reading% Bible.JordanCrossing.priests, []⟩,
-  ⟨reading% Bible.JordanCrossing.priests, [reading% Bible.JordanHistory.season]⟩,
-  ⟨reading% Bible.Agreements.height_gap, [reading% Bible.ShoreBoundaries.stopped]⟩,
-  ⟨reading% Bible.JordanCrossing.priests, []⟩
+  ⟨reading% Bible.Agreements.three_carryings, [reading% Bible.JordanEpisodes.waters]⟩,
+  ⟨reading% Bible.JordanCrossing.twoMemorials, [reading% Bible.JordanEpisodes.waters]⟩,
+  ⟨reading% Bible.Agreements.three_carryings, [reading% Bible.JordanCrossing.sign, reading% Bible.JordanEpisodes.waters]⟩,
+  ⟨reading% Bible.JordanCrossing.priests, [reading% Bible.JordanEpisodes.waters]⟩,
+  ⟨reading% Bible.JordanCrossing.priests, [reading% Bible.JordanEpisodes.waters, reading% Bible.JordanHistory.season]⟩,
+  ⟨reading% Bible.Agreements.height_gap, [reading% Bible.JordanEpisodes.waters, reading% Bible.ShoreBoundaries.stopped]⟩,
+  ⟨reading% Bible.JordanCrossing.priests, [reading% Bible.JordanEpisodes.waters]⟩
 ]
 
 def chapter4 : Array Bundle := #[
-  ⟨reading% Bible.JordanCrossing.twoMemorials, []⟩,
-  ⟨reading% Bible.Voyages.stones, []⟩,
-  ⟨reading% Bible.Agreements.lodging, [reading% Bible.Voyages.stones]⟩,
-  ⟨reading% Bible.JordanCrossing.twoMemorials, []⟩,
-  ⟨reading% Bible.JordanCrossing.twoMemorials, []⟩,
-  ⟨reading% Bible.JordanCrossing.questions, []⟩,
-  ⟨reading% Bible.JordanCrossing.questions, []⟩,
-  ⟨reading% Bible.Agreements.lodging, [reading% Bible.JordanCrossing.twoMemorials, reading% Bible.Voyages.stones]⟩,
-  ⟨reading% Bible.JordanCrossing.twoMemorials, []⟩,
+  ⟨reading% Bible.JordanCrossing.twoMemorials, [reading% Bible.JordanEpisodes.stones]⟩,
+  ⟨reading% Bible.JordanEpisodes.stones, [reading% Bible.Voyages.stones]⟩,
+  ⟨reading% Bible.Agreements.lodging, [reading% Bible.JordanEpisodes.stones, reading% Bible.Voyages.stones]⟩,
+  ⟨reading% Bible.JordanCrossing.twoMemorials, [reading% Bible.JordanEpisodes.stones]⟩,
+  ⟨reading% Bible.JordanCrossing.twoMemorials, [reading% Bible.JordanEpisodes.stones]⟩,
+  ⟨reading% Bible.JordanCrossing.questions, [reading% Bible.JordanEpisodes.stones]⟩,
+  ⟨reading% Bible.JordanCrossing.questions, [reading% Bible.JordanEpisodes.stones]⟩,
+  ⟨reading% Bible.Agreements.lodging, [reading% Bible.JordanCrossing.twoMemorials, reading% Bible.JordanEpisodes.stones, reading% Bible.Voyages.stones]⟩,
+  ⟨reading% Bible.JordanCrossing.twoMemorials, [reading% Bible.JordanEpisodes.stones]⟩,
   ⟨reading% Bible.JordanCrossing.priests, []⟩,
   ⟨reading% Bible.JordanCrossing.priests, []⟩,
   ⟨reading% Bible.JordanCrossing.pledge, [reading% Bible.JordanHistory.groups]⟩,
@@ -159,9 +162,9 @@ def chapter5 : Array Bundle := #[
 def chapter6 : Array Bundle := #[
   ⟨reading% Bible.JoshuaJericho.thirteen, []⟩,
   ⟨reading% Bible.JoshuaJericho.thirteen, []⟩,
-  ⟨reading% Bible.JoshuaJericho.thirteen, []⟩,
-  ⟨reading% Bible.JoshuaJericho.thirteen, []⟩,
-  ⟨reading% Bible.JoshuaJericho.thirteen, []⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.thirteen]⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.thirteen]⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.thirteen]⟩,
   ⟨reading% Bible.JoshuaJericho.order, []⟩,
   ⟨reading% Bible.JoshuaJericho.order, []⟩,
   ⟨reading% Bible.JoshuaJericho.order, []⟩,
@@ -170,18 +173,18 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.JoshuaJericho.order, []⟩,
   ⟨reading% Bible.Agreements.three_carryings, []⟩,
   ⟨reading% Bible.JoshuaJericho.seventhOfSeventh, []⟩,
-  ⟨reading% Bible.JoshuaJericho.seventhOfSeventh, []⟩,
-  ⟨reading% Bible.JoshuaJericho.seventhOfSeventh, []⟩,
-  ⟨reading% Bible.JoshuaJericho.seventhOfSeventh, []⟩,
-  ⟨reading% Bible.JoshuaAgreements.trees, []⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.seventhOfSeventh]⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.seventhOfSeventh]⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.seventhOfSeventh]⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaAgreements.trees]⟩,
   ⟨reading% Bible.JoshuaJericho.consecrated, []⟩,
   ⟨reading% Bible.JoshuaJericho.consecrated, []⟩,
   ⟨reading% Bible.JoshuaJericho.consecrated, []⟩,
   ⟨reading% Bible.JoshuaJericho.consecrated, []⟩,
   ⟨reading% Bible.JoshuaJericho.oathKept, []⟩,
   ⟨reading% Bible.JoshuaJericho.oathKept, []⟩,
-  ⟨reading% Bible.JoshuaJericho.oathKept, []⟩,
-  ⟨reading% Bible.JoshuaJericho.oathKept, []⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.oathKept]⟩,
+  ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.oathKept]⟩,
   ⟨reading% Bible.JoshuaJericho.firstAndLast, []⟩,
   ⟨reading% Bible.JoshuaJericho.firstAndLast, []⟩
 ]

@@ -40,6 +40,7 @@ import Bible.BeyondTheRiver
 import Bible.Conditions
 import Bible.GospelReadings
 import Bible.HarbourRoutes
+import Bible.LetterReadings
 import Bible.PaulJourneys
 import Bible.RedSea
 import Bible.RomansGreetings
@@ -799,7 +800,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.ActsEphesus.plans, [reading% Bible.ActsLysias.alsoRome]⟩,
   ⟨reading% Bible.ActsEphesus.plans, []⟩,
   ⟨reading% Bible.ActsEphesus.craft, []⟩,
-  ⟨reading% Bible.ActsEphesus.craft, []⟩,
+  ⟨reading% Bible.ActsEphesus.craft, [reading% Bible.LetterReadings.commended]⟩,
   ⟨reading% Bible.ActsEphesus.craft, []⟩,
   ⟨reading% Bible.ActsEphesus.craft, []⟩,
   ⟨reading% Bible.ActsEphesus.craft, []⟩,

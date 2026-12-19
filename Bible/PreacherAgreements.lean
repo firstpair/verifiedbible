@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.DemonsAndTheRingOfSolomon
 import VerifiedTalmud.TheSuccessionFromAkivaToAshi
 import VerifiedTalmud.YohananAndTheSunsOfEliAndSamuel
@@ -48,8 +49,8 @@ theorem ring (given : Bool) :
 /-! Ecc.1.5 1Sa.3.3 | eli samuel | Who stands between Rabbi and Rava in the succession reading?
 The discussion reads sunrise before sunset alongside Samuel’s call before the lamp goes out. In the named succession that illustrates the same idea, exactly one teacher links Rabbi to Rava in two steps. -/
 theorem succession (p : Person) :
-    (TheSuccessionFromAkivaToAshi.succession Catalog.«rabi» p ∧ TheSuccessionFromAkivaToAshi.succession p Catalog.«rava») ↔
-    p = Catalog.«rav-yehudah-b-yechezkel» := by
+    (TheSuccessionFromAkivaToAshi.succession Talmud.Catalog.«rabi» p ∧ TheSuccessionFromAkivaToAshi.succession p Talmud.Catalog.«rava») ↔
+    p = Talmud.Catalog.«rav-yehudah-b-yechezkel» := by
   exact (TheSuccessionFromAkivaToAshi.textualCase p).2
 
 /-! Ecc.1.5 1Sa.3.2 1Sa.3.3 1Sa.3.4 | eli samuel | What distinguishes Samuel’s sunrise before Eli’s sunset from the two meeting at one instant?
@@ -74,7 +75,7 @@ theorem north (enclosed night : Bool) :
 /-! Ecc.1.8 |  | What does a single yes or no obscure about speech?
 The two opinions distinguish a positive duty from a prohibition. For idle speech the classifications differ even when both readings find an obligation. -/
 theorem speech (idle : Bool) :
-    TwoKindsOfSpeechObligation.classification Catalog.«rava» idle ≠ TwoKindsOfSpeechObligation.classification Catalog.«rav-aha-b-yaakov» idle ↔ idle = true := by
+    TwoKindsOfSpeechObligation.classification Talmud.Catalog.«rava» idle ≠ TwoKindsOfSpeechObligation.classification Talmud.Catalog.«rav-aha-b-yaakov» idle ↔ idle = true := by
   exact (TwoKindsOfSpeechObligation.textualCase idle).2
 
 /-! Ecc.1.12 Ecc.2.10 | solomon | What do the two readings of Solomon’s portion have in common?
@@ -108,7 +109,8 @@ theorem pause (drank : Bool) :
 /-! Ecc.2.26 Est.8.1 Est.8.2 | esther haman mordecai | How does the Esther reading distinguish the gatherer from the beneficiary?
 The discussion assigns the gathering to Haman. Esther puts Mordecai over Haman’s house. The proof identifies the recipient in that interpretation of Ecclesiastes. -/
 theorem house (p : Person) :
-    p = WisdomToMordecaiGatheringToHaman.receives Catalog.«haman» ↔ p = Catalog.«mordekhai» := by
+    p = WisdomToMordecaiGatheringToHaman.receives Catalog.haman ↔ p = Catalog.mordecai := by
+  unfold Catalog.haman Catalog.mordecai
   rw [WisdomToMordecaiGatheringToHaman.textualCase.2.1]
 
 /-! Ecc.3.7 Lev.10.3 | aaron | When can silence and speech each be praised?

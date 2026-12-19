@@ -34,13 +34,38 @@ def register(source):
             and name in re.findall(r'^theorem (\w+)',(dependency/'VerifiedTalmud'/(module+'.lean')).read_text(),re.M)))
         if links or source.stem in {'ApocalypseAgreements','SecondCorinthAgreements','FirstCorinthAgreements','RomansAgreements','ActsAgreements','JohnWitnessAgreements','LukeAgreements','MarkAgreements','MatthewAgreements','ProverbsInstructionAgreements','ProverbsSpeechAgreements','ProverbsJudgmentAgreements','IsaiahTalmudOne','IsaiahTalmudTwo','EzekielTalmudAgreements','JeremiahTalmudAgreements','JobTalmudAgreements','OneKingsAgreements','TwoKingsAgreements','OneSamuelAgreements','TwoSamuelAgreements','JudgesAgreements','GenesisBeginningsAgreements','GenesisPatriarchsAgreements','GenesisJosephAgreements','ExodusEgyptAgreements','ExodusLawAgreements','ExodusCovenantAgreements','ExodusSanctuaryAgreements','NazariteAgreements','WildernessAgreements','BalaamAgreements','RefugeAgreements','FestivalAgreements','RedemptionAgreements','PriestlyAgreements','AltarAndKinship','InspectionAgreements','InaugurationAgreements','OfferingAgreements','SongOfMosesAgreements','FirstFruitsAgreements','PledgeAgreements','WitnessAgreements','ReleaseAgreements','RainAndTitheAgreements','HorebAgreements','FinalPsalmAgreements','HallelAgreements','RainPsalmAgreements','DoveAgreements','SongPsalmAgreements','DawnAgreements','EarlyPsalmAgreements','HoseaAgreements','SongAgreements','LamentAgreements','AmosAgreements','ReturnAgreements','TempleAgreements','ChroniclesAgreements','ZechariahAgreements','CoastAgreements','ShoreAgreements','MicahAgreements','GateAndGiftAgreements','PreacherAgreements','KoheletAgreements','InquiryAgreements','MeasureAgreements','CampAgreements','BirthrightAgreements','PeaceAgreements','RestitutionAgreements','NeighbourAgreements','AtonementAgreements','JubileeAgreements','ErrorAgreements','SacredFood','Offerings','HolinessAgreements','ExodusJudgments','AdventAgreements','AlternativeAgreements','LeviticusChoices','VowAgreements','RoyalAgreements','GateAgreements','Agreements','Parallels','ReadingAgreements','ShipAgreements','ArkAgreements','CrossingAgreements','FloodAndSign','JordanAgreements','LakesideAgreement','SpringAgreements','MarineAgreements','StormAgreements','EasternAgreements','NileAgreements','BrookAgreements','EstherAgreements','FurnaceAgreements','DanielAgreements','WellAgreements','JamesAgreements','JohnAgreements','PsalmAgreements','IsaiahAgreements','EzekielAgreements','BasinAgreements','JobAgreements','NumAgreements','LevAgreements','JoshuaAgreements','SirachAgreements','ExodusAgreements','DeuAgreements','TorahAgreements','KingdomAgreements','WaterReadings'}:
             assert '↔' in statement and links,(thm,links)
-        direct=[p for p in people.split() if re.search(r'Catalog\.(?:«'+re.escape(p)+'»|'+re.escape(p)+r'\b)',statement)]
         line=text.count('\n',0,m.start(5))+1
         entries.append(dict(theorem=thm,people=people.split(),refs=refs.split(),title=title,note=note,
-            proof='theorem '+decl+' '+body,type=statement,direct=direct,links=links,
+            proof='theorem '+decl+' '+body,type=statement,direct=[],links=links,
             url=f'https://github.com/firstpair/verifiedbible/blob/main/Bible/{source.name}#L{line}'))
     assert len(entries)==len(re.findall(r'^theorem ',text,re.M))>0,source
     return entries
+
+def direct_check(entries):
+    """Read the constants of the compiled proposition, separately from its proof."""
+    return """
+open Lean in
+set_option maxHeartbeats 0 in
+run_cmd do
+  let env ← getEnv
+  let report (name : Name) : Elab.Command.CommandElabM Unit := do
+    let some (.thmInfo thm) := env.find? name | throwError "Unknown theorem {name}"
+    let mut keys := #[]
+    for (k, _) in Bible.Register.catalogUses env thm.type do
+      let .str _ id := k | throwError "Invalid key {k}"
+      keys := keys.push id
+    IO.println ("direct:" ++ name.toString ++ ":" ++ String.intercalate "," keys.toList)
+""" + ''.join("  report ``" + entry['theorem'] + '\n' for entry in entries)
+
+def attach_direct(entries, output):
+    records = re.findall(r'^direct:([^:]+):([a-z0-9,-]*)$', output, re.M)
+    assert len(records) == len(entries)
+    for entry, (name, slugs) in zip(entries, records):
+        assert entry['theorem'] == name
+        keys = set(slugs.split(',')) if slugs else set()
+        missing = keys - set(entry['people'])
+        assert not missing, (name, 'Undocumented catalog constants', sorted(missing))
+        entry['direct'] = [p for p in entry['people'] if p in keys]
 
 def dependency_check(entries):
     # Check the proof term itself. Mentioning a theorem in a comment or
@@ -107,7 +132,7 @@ def check(source, compiled=False):
         run(['lean', '-j2', '-o', str(obj), str(source)], stdout=subprocess.PIPE)
     audit=''.join('#print axioms '+entry['theorem']+'\n' for entry in entries)
     dependencies=dependency_check(entries)
-    code=('import Lean\n' if dependencies else '') + f'import Bible.{source.stem}\n'
+    code=('import Lean\n' if dependencies else '') + f'import Register.Keys\nimport Bible.{source.stem}\n'
     if source.stem == "JubileeCycle":
         code += """
 #eval IO.println ("harvests:" ++ String.intercalate "," ((List.range 50).map
@@ -153,7 +178,8 @@ def check(source, compiled=False):
 #eval IO.println ("ship:" ++ String.intercalate "," ([false,true].map fun b =>
   toString (Talmud.WhatIsSoldWithAShip.soldItems 4 3 b)))
 """
-    result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies+truth_tables(entries),stdout=subprocess.PIPE)
+    result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies+direct_check(entries)+truth_tables(entries),stdout=subprocess.PIPE)
+    attach_direct(entries,result.stdout)
     attach_tables(entries,result.stdout)
     if source.stem == "Ruth":
         [family] = re.findall(r'^family:([a-z,]+)$',result.stdout,re.M)
@@ -199,7 +225,7 @@ def check(source, compiled=False):
         assert remaining == [sum(y % 7 != 0 for y in range(n+1,50)) for n in range(50)]
         [step] = [e for e in entries if e["theorem"] == "Bible.JubileeCycle.step"]
         step["remainingHarvests"] = remaining
-    if 'warning:' in result.stdout: print(result.stdout,file=sys.stderr)
+    if re.search(r'(^|\s)warning:', result.stdout): print(result.stdout,file=sys.stderr)
     for entry in entries:
         match=re.search("'"+re.escape(entry['theorem'])+r"' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])",result.stdout)
         assert match,entry['theorem']
@@ -228,6 +254,9 @@ def verify():
     assert needed <= imports.keys(), needed - imports.keys()
     out = ROOT/'.lake/audit/Bible'
     out.mkdir(exist_ok=True)
+    keys_obj = out.parent / 'Register/Keys.olean'
+    keys_obj.parent.mkdir(exist_ok=True)
+    run(['lean', '-j2', '-DwarningAsError=true', '-o', str(keys_obj), 'Register/Keys.lean'])
     for name in TopologicalSorter(imports).static_order():
         if name in needed:
             run(['lean','-j2','-o',str(out/(name+'.olean')),f'Bible/{name}.lean'])

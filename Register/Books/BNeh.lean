@@ -7,6 +7,7 @@ import Bible.FishingAccounts
 import Bible.GateAgreements
 import Bible.Gates
 import Bible.HarbourRoutes
+import Bible.HebrewsPriesthood
 import Bible.JordanHistory
 import Bible.LawAndHistory
 import Bible.NamesAtWater
@@ -229,7 +230,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly, reading% Bible.VowAgreements.places]⟩,
+  ⟨reading% Bible.HebrewsPriesthood.overTheArk, [reading% Bible.NehemiahWall.others, reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly, reading% Bible.VowAgreements.places]⟩,
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.assembly]⟩,

@@ -14,8 +14,10 @@ import Bible.BreadAndBasin
 import Bible.BrookAgreements
 import Bible.Camp
 import Bible.CampAgreements
+import Bible.CatholicLetters
 import Bible.CrossingAgreements
 import Bible.DeuWaters
+import Bible.EpisodeWells
 import Bible.ErrorAgreements
 import Bible.Euphrates
 import Bible.ExodusCovenantAgreements
@@ -33,6 +35,7 @@ import Bible.GateAndGiftAgreements
 import Bible.GenesisJosephAgreements
 import Bible.GenesisPatriarchsAgreements
 import Bible.HallelAgreements
+import Bible.HebrewsPriesthood
 import Bible.HorebAgreements
 import Bible.InaugurationAgreements
 import Bible.InspectionAgreements
@@ -788,7 +791,7 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.NumbersRebellion.oneRod, []⟩,
   ⟨reading% Bible.NumbersRebellion.oneRod, []⟩,
   ⟨reading% Bible.NumbersRebellion.oneRod, []⟩,
-  ⟨reading% Bible.NumbersRebellion.oneRod, []⟩,
+  ⟨reading% Bible.HebrewsPriesthood.overTheArk, [reading% Bible.NumbersRebellion.oneRod]⟩,
   ⟨reading% Bible.NumbersRebellion.oneRod, []⟩,
   ⟨reading% Bible.NumbersRebellion.oneRod, []⟩,
   ⟨reading% Bible.NumbersRebellion.oneRod, []⟩,
@@ -863,13 +866,13 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.Wilderness.shortage, []⟩,
   ⟨reading% Bible.Wilderness.shortage, []⟩,
   ⟨reading% Bible.Wilderness.shortage, []⟩,
-  ⟨reading% Bible.Springs.rock, [reading% Bible.Wilderness.shortage]⟩,
-  ⟨reading% Bible.NumAgreements.kernels, [reading% Bible.Springs.rock, reading% Bible.Waters.supply, reading% Bible.Wilderness.shortage]⟩,
-  ⟨reading% Bible.Springs.rock, []⟩,
-  ⟨reading% Bible.Springs.rock, []⟩,
-  ⟨reading% Bible.Springs.rock, [reading% Bible.Waters.supply, reading% Bible.Wilderness.shortage, reading% Bible.Wilderness.judgment]⟩,
-  ⟨reading% Bible.Parallels.meribah, [reading% Bible.Parallels.suspicion, reading% Bible.Springs.rock, reading% Bible.Waters.supply, reading% Bible.Wilderness.judgment]⟩,
-  ⟨reading% Bible.SpringAgreements.quarrel, [reading% Bible.SpringAgreements.water, reading% Bible.SpringAgreements.interpretation, reading% Bible.Springs.rock, reading% Bible.Wilderness.judgment, reading% Bible.WildernessAgreements.astrologers]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Springs.rock, reading% Bible.Wilderness.shortage]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.NumAgreements.kernels, reading% Bible.Springs.rock, reading% Bible.Waters.supply, reading% Bible.Wilderness.shortage]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Springs.rock]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Springs.rock]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Springs.rock, reading% Bible.Waters.supply, reading% Bible.Wilderness.shortage, reading% Bible.Wilderness.judgment]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Parallels.meribah, reading% Bible.Parallels.suspicion, reading% Bible.Springs.rock, reading% Bible.Waters.supply, reading% Bible.Wilderness.judgment]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.SpringAgreements.quarrel, reading% Bible.SpringAgreements.water, reading% Bible.SpringAgreements.interpretation, reading% Bible.Springs.rock, reading% Bible.Wilderness.judgment, reading% Bible.WildernessAgreements.astrologers]⟩,
   ⟨reading% Bible.NumbersInheritance.goAround, []⟩,
   ⟨reading% Bible.NumbersInheritance.goAround, []⟩,
   ⟨reading% Bible.NumbersInheritance.goAround, []⟩,
@@ -932,7 +935,7 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
-  ⟨reading% Bible.Euphrates.messengers, []⟩,
+  ⟨reading% Bible.CatholicLetters.dumbBeast, [reading% Bible.Euphrates.messengers]⟩,
   ⟨reading% Bible.Euphrates.messengers, []⟩,
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
@@ -955,9 +958,9 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
   ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
   ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
-  ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
-  ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
-  ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
+  ⟨reading% Bible.CatholicLetters.dumbBeast, [reading% Bible.NumbersInheritance.threeStrikes]⟩,
+  ⟨reading% Bible.CatholicLetters.dumbBeast, [reading% Bible.NumbersInheritance.threeStrikes]⟩,
+  ⟨reading% Bible.CatholicLetters.dumbBeast, [reading% Bible.NumbersInheritance.threeStrikes]⟩,
   ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
   ⟨reading% Bible.Agreements.turning, [reading% Bible.Unless.rider]⟩,
   ⟨reading% Bible.Agreements.turning, [reading% Bible.Unless.rider]⟩,

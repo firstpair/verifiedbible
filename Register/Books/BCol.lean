@@ -3,7 +3,9 @@ import Register.Index
 import Canon.Books.BCol
 import Bible.ColossiansPhilippians
 import Bible.Conditions
+import Bible.EphesianWitnesses
 import Bible.GospelReadings
+import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
 import Bible.PrisonLetters
@@ -14,8 +16,8 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.ColossiansPhilippians.epaphras, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.epaphras, []⟩,
+  ⟨reading% Bible.ColossiansPhilippians.epaphras, [reading% Bible.ColossiansPhilippians.helpers]⟩,
+  ⟨reading% Bible.ColossiansPhilippians.epaphras, [reading% Bible.ColossiansPhilippians.exchange, reading% Bible.EphesianWitnesses.messenger]⟩,
   ⟨reading% Bible.ColossiansPhilippians.epaphras, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.epaphras, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.epaphras, []⟩,
@@ -82,7 +84,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.ColossiansPhilippians.noDistinction, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.noDistinction, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.noDistinction, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.noDistinction, []⟩,
+  ⟨reading% Bible.ColossiansPhilippians.noDistinction, [reading% Bible.LetterReadings.pairs]⟩,
   ⟨reading% Bible.ColossiansPhilippians.bond, [reading% Bible.PrisonLetters.complaint]⟩,
   ⟨reading% Bible.ColossiansPhilippians.bond, [reading% Bible.PrisonLetters.complaint]⟩,
   ⟨reading% Bible.ColossiansPhilippians.bond, []⟩,
@@ -100,21 +102,21 @@ def chapter3 : Array Bundle := #[
 ]
 
 def chapter4 : Array Bundle := #[
+  ⟨reading% Bible.ColossiansPhilippians.six, [reading% Bible.ColossiansPhilippians.salt]⟩,
   ⟨reading% Bible.ColossiansPhilippians.salt, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.salt, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.salt, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.salt, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.salt, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.salt, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.GospelReadings.messengers]⟩,
-  ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.GospelReadings.messengers]⟩,
-  ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.GospelReadings.messengers]⟩,
+  ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.EphesianWitnesses.messenger, reading% Bible.GospelReadings.messengers]⟩,
+  ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.EphesianWitnesses.messenger, reading% Bible.GospelReadings.messengers]⟩,
+  ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.EphesianWitnesses.messenger, reading% Bible.GospelReadings.messengers]⟩,
   ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.PrisonLetters.mark]⟩,
-  ⟨reading% Bible.ColossiansPhilippians.helpers, []⟩,
+  ⟨reading% Bible.ColossiansPhilippians.helpers, [reading% Bible.LetterReadings.threeNames]⟩,
   ⟨reading% Bible.ColossiansPhilippians.exchange, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.exchange, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.exchange, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.exchange, []⟩,
+  ⟨reading% Bible.ColossiansPhilippians.exchange, [reading% Bible.LetterReadings.household]⟩,
   ⟨reading% Bible.ColossiansPhilippians.exchange, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.exchange, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.exchange, []⟩

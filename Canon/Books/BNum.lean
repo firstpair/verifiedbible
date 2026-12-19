@@ -359,7 +359,7 @@ def chapter7 : Chapter := #[
   ⟨"Twelve little mortars of gold full of incense, weighing ten sicles apiece, by the weight of the sanctuary: that is, in all a hundred and twenty sicles of gold.", [], []⟩, -- Num.7.86
   ⟨"Twelve oxen out of the herd for a holocaust, twelve rams, twelve lambs of a year old, and their libations: twelve buck goats for sin.", [], []⟩, -- Num.7.87
   ⟨"And for sacrifices of peace offerings, oxen twenty-four, rams sixty, buck goats sixty, lambs of a year old sixty. These things were offered in the dedication of the altar, when it was anointed.", [], []⟩, -- Num.7.88
-  ⟨"And when Moses entered into the tabernacle of the covenant, to consult the oracle, he heard the voice of one speaking to him from the propitiatory, that was over the ark between the two cherubims, and from this place he spoke to him.", [.«moses», .«moses-douay»], []⟩ -- Num.7.89
+  ⟨"And when Moses entered into the tabernacle of the covenant, to consult the oracle, he heard the voice of one speaking to him from the propitiatory, that was over the ark between the two cherubims, and from this place he spoke to him.", [.«cherubim», .«moses», .«moses-douay»], []⟩ -- Num.7.89
 ]
 
 def chapter8 : Chapter := #[

@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.ScriptNeverChanged
 import VerifiedTalmud.BoilingWatersOfTheFlood
 import VerifiedTalmud.DryLandAndTheBoilingFlood
@@ -21,7 +22,7 @@ open Talmud
 
 /-! Est.8.9 | mordecai | Where does the attribution for the reading about script stop?
 The verse distinguishes language from script. This checks the chain of attribution in the associated discussion. The final named authority has no further source recorded in that chain. -/
-theorem source (p : Talmud.Person) : ScriptNeverChanged.source Catalog.«rabbi-elazar-b-parta» = some p ↔ p = Catalog.«rabbi-elazar-hamodai» := by
+theorem source (p : Talmud.Person) : ScriptNeverChanged.source Talmud.Catalog.«rabbi-elazar-b-parta» = some p ↔ p = Talmud.Catalog.«rabbi-elazar-hamodai» := by
   rw [ScriptNeverChanged.textualCase.2]; simp [eq_comm]
 
 /-! Est.7.10 | haman | Why does the same quotation about the king’s anger occur in two flood discussions?
@@ -64,7 +65,7 @@ theorem month (tevet shevat : Nat) (ht : tevet = 10) : shevat = 11 ↔ shevat = 
 
 /-! Est.2.21 Est.2.22 Est.2.23 Est.12.1 Est.12.2 Est.12.3 Est.12.4 | esther mordecai bigthan teresh | Who receives credit when Esther reports the plot?
 In the court account Esther names Mordecai. The Talmud uses the report as an example of attribution. The addition also records Mordecai’s discovery. Distinguish source from reporter. -/
-theorem credit (named : Bool) : AgraOnFowlAndCheese.creditedTo named = some Catalog.mordekhai ↔ named = true := by
+theorem credit (named : Bool) : AgraOnFowlAndCheese.creditedTo named = some Catalog.mordecai ↔ named = true := by
   cases named
   · decide
   · exact ⟨fun _ => rfl, fun _ => AgraOnFowlAndCheese.textualCase.2.2⟩

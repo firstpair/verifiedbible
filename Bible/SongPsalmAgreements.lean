@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.RewardForVisitingTheSick
 import VerifiedTalmud.AwakenersAndStrikersAbolished
 import VerifiedTalmud.WeaponsInTheMessianicAge
@@ -82,7 +83,7 @@ theorem repeated (n : Nat) : n = RavaAndTheRepetitionOfTheGodOfAbraham.hits.leng
 /-! Psa.47.3 Gen.50.5 |  | Do reports of two words require visits to two places?
 The discussion uses expressions heard abroad to interpret biblical wording. Its record for Resh Lakish gives two expressions but only one place, so the two counts need not match. -/
 theorem words (p w : Nat) :
-    (p = WordsHeardAbroad.placesVisited Catalog.«rabbi-shimon-b-lakish» ∧ w = WordsHeardAbroad.wordsReported Catalog.«rabbi-shimon-b-lakish») ↔
+    (p = WordsHeardAbroad.placesVisited Talmud.Catalog.«rabbi-shimon-b-lakish» ∧ w = WordsHeardAbroad.wordsReported Talmud.Catalog.«rabbi-shimon-b-lakish») ↔
     p = 1 ∧ w = 2 := by
   rw [WordsHeardAbroad.consequence.2.2.2,WordsHeardAbroad.consequence.2.2.1]
 
@@ -149,8 +150,9 @@ theorem alternatives (a b n : Nat) (first : a = 1) (second : b = 1) :
 /-! Psa.50.12 Deu.10.16 | moses david | Where do Moses and David occur in the list of names for the inclination?
 The homily assigns an order to its speakers. The two passages about the heart are linked to the second and third positions respectively. -/
 theorem namers (m d : Option Nat) :
-    (m = SevenNamesOfInclination.namer Catalog.«moses» ∧ d = SevenNamesOfInclination.namer Catalog.«king-david») ↔
+    (m = SevenNamesOfInclination.namer Catalog.moses ∧ d = SevenNamesOfInclination.namer Catalog.david) ↔
     m = some 2 ∧ d = some 3 := by
+  unfold Catalog.moses Catalog.david
   rw [SevenNamesOfInclination.textualCase.2.1,SevenNamesOfInclination.textualCase.2.2]
 
 /-! Psa.51.8 |  | How can fear and laughter occur in the same account?
@@ -191,7 +193,7 @@ theorem successor (studentView : Bool) :
 The account about David’s lyre also sets out an order of consultation. The first and last entries of the imported list identify Benaiah and Joab. -/
 theorem advisers (first last : Option Person) :
     (first = BenaiahThenJoabAndTheLyre.counsel.head? ∧ last = BenaiahThenJoabAndTheLyre.counsel.getLast?) ↔
-    first = some Catalog.«beniyahu» ∧ last = some Catalog.«yoav» := by
+    first = some Talmud.Catalog.«beniyahu» ∧ last = some Talmud.Catalog.«yoav» := by
   rw [BenaiahThenJoabAndTheLyre.textualCase.2.1,BenaiahThenJoabAndTheLyre.textualCase.2.2]
 
 /-! Psa.57.9 |  | What distinction does the discussion make about the creature in its reading?
@@ -210,7 +212,7 @@ theorem stories (a b c d : Bool) :
 The discussion numbers the phrases from zero. Its opening identifications are Ahab and Manasseh. These belong to the interpretation of the place names. -/
 theorem signs (a b : Option Person) :
     (a = InterpretersOfSigns.reading 0 ∧ b = InterpretersOfSigns.reading 1) ↔
-    a = some Catalog.«ahab» ∧ b = some Catalog.«menasseh-(king-of-judah)» := by
+    a = some Talmud.Catalog.«ahab» ∧ b = some Talmud.Catalog.«menasseh-(king-of-judah)» := by
   rw [InterpretersOfSigns.textualCase.2,InterpretersOfSigns.consequence.2.1]
 
 end Bible.SongPsalmAgreements

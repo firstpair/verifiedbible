@@ -30,7 +30,7 @@ def chapter1 : Chapter := #[
   ⟨"Keep yourselves in the love of God, waiting for the mercy of our Lord Jesus Christ, unto life everlasting.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Jud.1.21
   ⟨"And some indeed reprove, being judged:", [], []⟩, -- Jud.1.22
   ⟨"But others save, pulling them out of the fire. And on others have mercy, in fear, hating also the spotted garment which is carnal.", [], []⟩, -- Jud.1.23
-  ⟨"Now to him who is able to preserve you without sin, and to present you spotless before the presence of his glory with exceeding joy, in the coming of our Lord Jesus Christ,", [.«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Jud.1.24
+  ⟨"Now to him who is able to preserve you without sin, and to present you spotless before the presence of his glory with exceeding joy, in the coming of our Lord Jesus Christ,", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Jud.1.24
   ⟨"To the only God our Saviour through Jesus Christ our Lord, be glory and magnificence, empire and power, before all ages, and now, and for all ages of ages. Amen.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- Jud.1.25
 ]
 

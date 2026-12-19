@@ -36,6 +36,16 @@ theorem argumentsFor_iff (term : String) (p : Profile) (r : Ref) :
     obtain ⟨item, link, hc⟩ := (named_coverage p.key r).mpr hr
     exact ⟨item, (mem_argumentsFor ..).mpr ⟨hp, ht, (named_iff ..).mp link⟩, hc⟩
 
+/-- Keep a profile only for a reading that uses its own key in the claim. -/
+def directArgumentsFor (term : String) : List (Profile × Ref × Reading) :=
+  (argumentsFor term).filter fun hit => decide (hit.1.key ∈ hit.2.2.keys)
+
+theorem mem_directArgumentsFor (term : String) (p : Profile) (r : Ref) (item : Reading) :
+    (p, r, item) ∈ directArgumentsFor term ↔
+      p ∈ directory ∧ term ∈ p.terms ∧ item ∈ directAt p.key r := by
+  simp only [directArgumentsFor, List.mem_filter, decide_eq_true_eq, mem_argumentsFor,
+    directAt_iff, directNamed_iff, and_assoc]
+
 theorem story_iff (episode : Episode) (r : Ref) :
     episode ∈ atAddress stories r ↔ episode ∈ stories ∧ episode.refs ∈ episodesAt r := by
   rw [mem_atAddress, mem_episodesAt, ← passages]

@@ -5,6 +5,7 @@ import Bible.Conclusions
 import Bible.Conditions
 import Bible.GospelReadings
 import Bible.HarbourRoutes
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.PaulJourneys
 import Bible.RainAndWashing
@@ -277,7 +278,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.SecondCorinthBoasting.ancestry, []⟩,
   ⟨reading% Bible.SecondCorinthBoasting.ancestry, [reading% Bible.SecondCorinthBoasting.stripes]⟩,
   ⟨reading% Bible.SecondCorinthAgreements.forty, [reading% Bible.SecondCorinthAgreements.falseWitness, reading% Bible.SecondCorinthBoasting.stripes, reading% Bible.SecondCorinthReadings.stripes]⟩,
-  ⟨reading% Bible.PaulJourneys.perils, [reading% Bible.RainAndWashing.reports, reading% Bible.SeaPassages.wrecks, reading% Bible.SecondCorinthBoasting.stripes, reading% Bible.SecondCorinthReadings.wrecks, reading% Bible.SecondCorinthShipwrecks.interval, reading% Bible.SecondCorinthShipwrecks.unnamed, reading% Bible.SecondCorinthShipwrecks.perilsListed, reading% Bible.SecondCorinthShipwrecks.cityDanger, reading% Bible.SecondCorinthShipwrecks.dailyCare, reading% Bible.ShipAccounts.wrecks]⟩,
+  ⟨reading% Bible.LetterReadings.shipwreck, [reading% Bible.PaulJourneys.perils, reading% Bible.RainAndWashing.reports, reading% Bible.SeaPassages.wrecks, reading% Bible.SecondCorinthBoasting.stripes, reading% Bible.SecondCorinthReadings.wrecks, reading% Bible.SecondCorinthShipwrecks.interval, reading% Bible.SecondCorinthShipwrecks.unnamed, reading% Bible.SecondCorinthShipwrecks.perilsListed, reading% Bible.SecondCorinthShipwrecks.cityDanger, reading% Bible.SecondCorinthShipwrecks.dailyCare, reading% Bible.ShipAccounts.wrecks]⟩,
   ⟨reading% Bible.HarbourRoutes.danger, [reading% Bible.PaulJourneys.perils, reading% Bible.RainAndWashing.reports, reading% Bible.SecondCorinthReadings.rivers, reading% Bible.SecondCorinthShipwrecks.perilsListed, reading% Bible.SecondCorinthShipwrecks.cityDanger, reading% Bible.SecondCorinthShipwrecks.dailyCare]⟩,
   ⟨reading% Bible.RainAndWashing.reports, [reading% Bible.SecondCorinthReadings.thirst, reading% Bible.SecondCorinthShipwrecks.cityDanger, reading% Bible.SecondCorinthShipwrecks.dailyCare]⟩,
   ⟨reading% Bible.SecondCorinthShipwrecks.dailyCare, [reading% Bible.SecondCorinthShipwrecks.solidarity]⟩,

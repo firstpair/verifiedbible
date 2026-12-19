@@ -1663,7 +1663,7 @@ def chapter49 : Chapter := #[
   ⟨"So they gave their kingdom to others, and their glory to a strange nation.", [], []⟩, -- Sir.49.7
   ⟨"They burnt the chosen city of holiness, and made the streets thereof desolate according to the prediction of Jeremias.", [.«jeremiah», .«jeremias»], []⟩, -- Sir.49.8
   ⟨"For they treated him evil, who was consecrated a prophet from his mother’s womb, to overthrow, and pluck up, and destroy, and to build again, and renew.", [], []⟩, -- Sir.49.9
-  ⟨"It was Ezechiel that saw the glorious vision, which was shewn him upon the chariot of cherubims.", [.«ezechiel», .«ezekiel»], []⟩, -- Sir.49.10
+  ⟨"It was Ezechiel that saw the glorious vision, which was shewn him upon the chariot of cherubims.", [.«cherubim», .«ezechiel», .«ezekiel»], []⟩, -- Sir.49.10
   ⟨"For he made mention of the enemies under the figure of rain, and of doing good to them that shewed right ways.", [], [.«Waters of Sirach»]⟩, -- Sir.49.11
   ⟨"And may the bones of the twelve prophets spring up out of their place: for they strengthened Jacob, and redeemed themselves by strong faith.", [.«israel», .«jacob-douay»], []⟩, -- Sir.49.12
   ⟨"How shall we magnify Zorobabel? for he was as a signet on the right hand;", [.«zerubbabel», .«zorobabel»], []⟩, -- Sir.49.13

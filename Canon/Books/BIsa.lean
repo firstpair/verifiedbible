@@ -828,7 +828,7 @@ def chapter37 : Chapter := #[
   ⟨"Where is the king of Emath, and the king of Arphad, and the king of the city of Sepharvaim, of Ana, and of Ava?", [.«ana», .«arpad», .«emath», .«hamath», .«hena», .«ivvah», .«sepharvaim»], []⟩, -- Isa.37.13
   ⟨"And Ezechias took the letter from the hand of the messengers, and read it, and went up to the house of the Lord, and Ezechias spread it before the Lord.", [.«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩, -- Isa.37.14
   ⟨"And Ezechias prayed to the Lord, saying:", [.«ezechias», .«hezekiah», .«lord», .«lord-douay»], []⟩, -- Isa.37.15
-  ⟨"O Lord of hosts, God of Israel, who sittest upon the cherubims, thou alone art the God of all the kingdoms of the earth, thou hast made heaven and earth.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.37.16
+  ⟨"O Lord of hosts, God of Israel, who sittest upon the cherubims, thou alone art the God of all the kingdoms of the earth, thou hast made heaven and earth.", [.«cherubim», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Isa.37.16
   ⟨"Incline, O Lord, thy ear, and hear: open, O Lord, thy eyes, and see, and hear all the words of Sennacherib, which he hath sent to blaspheme the living God.", [.«god», .«lord», .«lord-douay», .«sennacherib», .«sennacherib-douay»], []⟩, -- Isa.37.17
   ⟨"For of a truth, O Lord, the kings of the Assyrians have laid waste lands, and their countries.", [.«assyria», .«assyrians», .«lord», .«lord-douay»], []⟩, -- Isa.37.18
   ⟨"And they have cast their gods into the fire, for they were not gods, but the works of men’s hands, of wood and stone: and they broke them in pieces.", [], []⟩, -- Isa.37.19

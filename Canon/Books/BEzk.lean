@@ -190,7 +190,7 @@ def chapter8 : Chapter := #[
 def chapter9 : Chapter := #[
   ⟨"And he cried in my ears with a loud voice, saying: The visitations of the city are at hand, and every one hath a destroying weapon in his hand.", [], []⟩, -- Ezk.9.1
   ⟨"And behold six men came from the way of the upper gate, which looketh to the north: and each one had his weapon of destruction in his hand: and there was one man in the midst of them clothed with linen, with a writer’s inkhorn at his reins: and they went in, and stood by the brazen altar.", [], []⟩, -- Ezk.9.2
-  ⟨"And the glory of the Lord of Israel went up from the cherub, upon which he was, to the threshold of the house: and he called to the man that was clothed with linen, and had a writer’s inkhorn at his loins.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.9.3
+  ⟨"And the glory of the Lord of Israel went up from the cherub, upon which he was, to the threshold of the house: and he called to the man that was clothed with linen, and had a writer’s inkhorn at his loins.", [.«cherubim», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.9.3
   ⟨"And the Lord said to him: Go through the midst of the city, through the midst of Jerusalem: and mark Thau upon the foreheads of the men that sigh, and mourn for all the abominations that are committed in the midst thereof.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«thau», .«thau-mark»], []⟩, -- Ezk.9.4
   ⟨"And to the others he said in my hearing: Go ye after him through the city, and strike: let not your eyes spare, nor be ye moved with pity.", [], []⟩, -- Ezk.9.5
   ⟨"Utterly destroy old and young, maidens, children and women: but upon whomsoever you shall see Thau, kill him not, and begin ye at my sanctuary. So they began at the ancient men who were before the house.", [.«thau», .«thau-mark»], []⟩, -- Ezk.9.6
@@ -202,26 +202,26 @@ def chapter9 : Chapter := #[
 ]
 
 def chapter10 : Chapter := #[
-  ⟨"And I saw and behold in the firmament that was over the heads of the cherubims, there appeared over them as it were the sapphire stone, as the appearance of the likeness of a throne.", [], []⟩, -- Ezk.10.1
-  ⟨"And he spoke to the man, that was clothed with linen, and said: Go in between the wheels that are under the cherubims and fill thy hand with the coals of fire that are between the cherubims, and pour them out upon the city. And he went in, in my sight:", [], []⟩, -- Ezk.10.2
-  ⟨"And the cherubims stood on the right side of the house, when the man went in, and a cloud filled the inner court.", [], []⟩, -- Ezk.10.3
-  ⟨"And the glory of the Lord was lifted up from above the cherub to the threshold of the house: and the house was filled with the cloud, and the court was filled with the brightness of the glory of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.10.4
-  ⟨"And the sound of the wings of the cherubims was heard even to the outward court as the voice of God Almighty speaking.", [.«almighty», .«god», .«lord»], []⟩, -- Ezk.10.5
-  ⟨"And when he had commanded the man that was clothed with linen, saying: Take fire from the midst of the wheels that are between the cherubims: he went in and stood beside the wheel,", [], []⟩, -- Ezk.10.6
-  ⟨"And one cherub stretched out his arm from the midst of the cherubims to the fire that was between the cherubims: and he took, and put it into the hands of him that was clothed with linen: who took it and went forth.", [], []⟩, -- Ezk.10.7
-  ⟨"And there appeared in the cherubims the likeness of a man’s hand under their wings.", [], []⟩, -- Ezk.10.8
-  ⟨"And I saw, and behold there were four wheels by the cherubims: one wheel by one cherub, and another wheel by another cherub: and the appearance of the wheels was to the sight like the chrysolite stone:", [], []⟩, -- Ezk.10.9
+  ⟨"And I saw and behold in the firmament that was over the heads of the cherubims, there appeared over them as it were the sapphire stone, as the appearance of the likeness of a throne.", [.«cherubim»], []⟩, -- Ezk.10.1
+  ⟨"And he spoke to the man, that was clothed with linen, and said: Go in between the wheels that are under the cherubims and fill thy hand with the coals of fire that are between the cherubims, and pour them out upon the city. And he went in, in my sight:", [.«cherubim»], []⟩, -- Ezk.10.2
+  ⟨"And the cherubims stood on the right side of the house, when the man went in, and a cloud filled the inner court.", [.«cherubim»], []⟩, -- Ezk.10.3
+  ⟨"And the glory of the Lord was lifted up from above the cherub to the threshold of the house: and the house was filled with the cloud, and the court was filled with the brightness of the glory of the Lord.", [.«cherubim», .«lord», .«lord-douay»], []⟩, -- Ezk.10.4
+  ⟨"And the sound of the wings of the cherubims was heard even to the outward court as the voice of God Almighty speaking.", [.«almighty», .«cherubim», .«god», .«lord»], []⟩, -- Ezk.10.5
+  ⟨"And when he had commanded the man that was clothed with linen, saying: Take fire from the midst of the wheels that are between the cherubims: he went in and stood beside the wheel,", [.«cherubim»], []⟩, -- Ezk.10.6
+  ⟨"And one cherub stretched out his arm from the midst of the cherubims to the fire that was between the cherubims: and he took, and put it into the hands of him that was clothed with linen: who took it and went forth.", [.«cherubim»], []⟩, -- Ezk.10.7
+  ⟨"And there appeared in the cherubims the likeness of a man’s hand under their wings.", [.«cherubim»], []⟩, -- Ezk.10.8
+  ⟨"And I saw, and behold there were four wheels by the cherubims: one wheel by one cherub, and another wheel by another cherub: and the appearance of the wheels was to the sight like the chrysolite stone:", [.«cherubim»], []⟩, -- Ezk.10.9
   ⟨"And as to their appearance, all four were alike: as if a wheel were in the midst of a wheel.", [], []⟩, -- Ezk.10.10
   ⟨"And when they went, they went by four ways: and they turned not when they went: but to the place whither they first turned, the rest also followed, and did not turn back.", [], []⟩, -- Ezk.10.11
   ⟨"And their whole body, and their necks, and their hands, and their wings, and the circles were full of eyes, round about the four wheels.", [], []⟩, -- Ezk.10.12
   ⟨"And these wheels he called voluble, in my hearing.", [], []⟩, -- Ezk.10.13
-  ⟨"And every one had four faces: one face was the face of a cherub, and the second face, the face of a man: and in the third was the face of a lion: and in the fourth the face of an eagle.", [], []⟩, -- Ezk.10.14
-  ⟨"And the cherubims were lifted up: this is the living creature that I had seen by the river Chobar.", [.«chebar», .«chobar»], [.«Rivers & crossings», .«Water in Ezekiel», .«Chebar»]⟩, -- Ezk.10.15
-  ⟨"And when the cherubims went, the wheels also went by them: and when the cherubims lifted up their wings, to mount up from the earth, the wheels stayed not behind, but were by them.", [], []⟩, -- Ezk.10.16
+  ⟨"And every one had four faces: one face was the face of a cherub, and the second face, the face of a man: and in the third was the face of a lion: and in the fourth the face of an eagle.", [.«cherubim»], []⟩, -- Ezk.10.14
+  ⟨"And the cherubims were lifted up: this is the living creature that I had seen by the river Chobar.", [.«chebar», .«cherubim», .«chobar»], [.«Rivers & crossings», .«Water in Ezekiel», .«Chebar»]⟩, -- Ezk.10.15
+  ⟨"And when the cherubims went, the wheels also went by them: and when the cherubims lifted up their wings, to mount up from the earth, the wheels stayed not behind, but were by them.", [.«cherubim»], []⟩, -- Ezk.10.16
   ⟨"When they stood, these stood: and when they were lifted up, these were lifted up: for the spirit of life was in them.", [], []⟩, -- Ezk.10.17
-  ⟨"And the glory of the Lord went forth from the threshold of the temple: and stood over the cherubims.", [.«lord», .«lord-douay»], []⟩, -- Ezk.10.18
-  ⟨"And the cherubims lifting up their wings, were raised from the earth before me: and as they went out, the wheels also followed: and it stood in the entry of the east gate of the house of the Lord: and the glory of the God of Israel was over them.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.10.19
-  ⟨"This is the living creature, which I saw under the God of Israel by the river Chobar: and I understood that they were cherubims.", [.«chebar», .«chobar», .«god», .«israel», .«israel-douay», .«lord»], [.«Rivers & crossings», .«Water in Ezekiel», .«Chebar»]⟩, -- Ezk.10.20
+  ⟨"And the glory of the Lord went forth from the threshold of the temple: and stood over the cherubims.", [.«cherubim», .«lord», .«lord-douay»], []⟩, -- Ezk.10.18
+  ⟨"And the cherubims lifting up their wings, were raised from the earth before me: and as they went out, the wheels also followed: and it stood in the entry of the east gate of the house of the Lord: and the glory of the God of Israel was over them.", [.«cherubim», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.10.19
+  ⟨"This is the living creature, which I saw under the God of Israel by the river Chobar: and I understood that they were cherubims.", [.«chebar», .«cherubim», .«chobar», .«god», .«israel», .«israel-douay», .«lord»], [.«Rivers & crossings», .«Water in Ezekiel», .«Chebar»]⟩, -- Ezk.10.20
   ⟨"Each one had four faces, and each one had four wings: and the likeness of a man’s hand was under their wings.", [], []⟩, -- Ezk.10.21
   ⟨"And as to the likeness of their faces, they were the same faces which I had seen by the river Chobar, and their looks, and the impulse of every one to go straight forward.", [.«chebar», .«chobar»], [.«Rivers & crossings», .«Water in Ezekiel», .«Chebar»]⟩ -- Ezk.10.22
 ]
@@ -248,7 +248,7 @@ def chapter11 : Chapter := #[
   ⟨"And I will give them one heart, and will put a new spirit in their bowels: and I will take away the stony heart out of their flesh, and will give them a heart of flesh:", [], []⟩, -- Ezk.11.19
   ⟨"That they may walk in my commandments, and keep my judgments, and do them: and that they may be my people, and I may be their God.", [.«god», .«lord»], []⟩, -- Ezk.11.20
   ⟨"But as for them whose heart walketh after their scandals and abominations, I will lay their way upon their head, saith the Lord God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.11.21
-  ⟨"And the cherubims lifted up their wings, and the wheels with them: and the glory of the God of Israel was over them.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Ezk.11.22
+  ⟨"And the cherubims lifted up their wings, and the wheels with them: and the glory of the God of Israel was over them.", [.«cherubim», .«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Ezk.11.22
   ⟨"And the glory of the Lord went up from the midst of the city, and stood over the mount that is on the east side of the city.", [.«lord», .«lord-douay»], []⟩, -- Ezk.11.23
   ⟨"And the spirit lifted me up, and brought me into Chaldea, to them of the captivity, in vision, by the spirit of God: and the vision which I had seen was taken up from me.", [.«chaldea», .«god», .«lord»], []⟩, -- Ezk.11.24
   ⟨"And I spoke to them of the captivity all the words of the Lord, which he had shewn me.", [.«lord», .«lord-douay»], []⟩ -- Ezk.11.25
@@ -793,9 +793,9 @@ def chapter28 : Chapter := #[
   ⟨"And the word of the Lord came to me, saying: Son of man, take up a lamentation upon the king of Tyre:", [.«lord», .«lord-douay», .«tyre», .«tyre-douay»], []⟩, -- Ezk.28.11
   ⟨"And say to him: Thus saith the Lord God: Thou wast the seal of resemblance, full of wisdom, and perfect in beauty.", [.«god», .«lord», .«lord-douay», .«tyre»], []⟩, -- Ezk.28.12
   ⟨"Thou wast in the pleasures of the paradise of God: every precious stone was thy covering: the sardius, the topaz, and the jasper, the chrysolite, and the onyx, and the beryl, the sapphire, and the carbuncle, and the emerald: gold the work of thy beauty: and thy pipes were prepared in the day that thou wast created.", [.«eden», .«god», .«lord»], []⟩, -- Ezk.28.13
-  ⟨"Thou a cherub stretched out, and protecting, and I set thee in the holy mountain of God, thou hast walked in the midst of the stones of fire.", [.«god», .«lord»], []⟩, -- Ezk.28.14
+  ⟨"Thou a cherub stretched out, and protecting, and I set thee in the holy mountain of God, thou hast walked in the midst of the stones of fire.", [.«cherubim», .«god», .«lord»], []⟩, -- Ezk.28.14
   ⟨"Thou wast perfect in thy ways from the day of thy creation, until iniquity was found in thee.", [], []⟩, -- Ezk.28.15
-  ⟨"By the multitude of thy merchandise, thy inner parts were filled with iniquity, and thou hast sinned: and I cast thee out from the mountain of God, and destroyed thee, O covering cherub, out of the midst of the stones of fire.", [.«god», .«lord»], []⟩, -- Ezk.28.16
+  ⟨"By the multitude of thy merchandise, thy inner parts were filled with iniquity, and thou hast sinned: and I cast thee out from the mountain of God, and destroyed thee, O covering cherub, out of the midst of the stones of fire.", [.«cherubim», .«god», .«lord»], []⟩, -- Ezk.28.16
   ⟨"And thy heart was lifted up with thy beauty: thou hast lost thy wisdom in thy beauty, I have cast thee to the ground: I have set thee before the face of kings, that they might behold thee.", [], []⟩, -- Ezk.28.17
   ⟨"Thou hast defiled thy sanctuaries by the multitude of thy iniquities, and by the iniquity of thy traffic: therefore I will bring forth a fire from the midst of thee, to devour thee, and I will make thee as ashes upon the earth in the sight of all that see thee.", [], []⟩, -- Ezk.28.18
   ⟨"All that shall see thee among the nations, shall be astonished at thee: thou art brought to nothing, and thou shalt never be any more.", [], []⟩, -- Ezk.28.19
@@ -1205,14 +1205,14 @@ def chapter41 : Chapter := #[
   ⟨"And he measured the length of the building over against it, which was separated at the back of it: and the galleries on both sides a hundred cubits: and the inner temple, and the porches of the court.", [], []⟩, -- Ezk.41.15
   ⟨"The thresholds, and the oblique windows, and the galleries round about on three sides, over against the threshold of every one, and floored with wood all round about: and the ground was up to the windows, and the windows were shut over the doors.", [], []⟩, -- Ezk.41.16
   ⟨"And even to the inner house, and without all the wall round about within and without, by measure.", [], []⟩, -- Ezk.41.17
-  ⟨"And there were cherubims and palm trees wrought, so that a palm tree was between a cherub and a cherub, and every cherub had two faces.", [], []⟩, -- Ezk.41.18
+  ⟨"And there were cherubims and palm trees wrought, so that a palm tree was between a cherub and a cherub, and every cherub had two faces.", [.«cherubim»], []⟩, -- Ezk.41.18
   ⟨"The face of a man was toward the palm tree on one side, and the face of a lion was toward the palm tree on the other side: set forth through all the house round about.", [], []⟩, -- Ezk.41.19
-  ⟨"From the ground even to the upper parts of the gate, were cherubims and palm trees wrought in the wall of the temple.", [], []⟩, -- Ezk.41.20
+  ⟨"From the ground even to the upper parts of the gate, were cherubims and palm trees wrought in the wall of the temple.", [.«cherubim»], []⟩, -- Ezk.41.20
   ⟨"The threshold was foursquare, and the face of the sanctuary, sight to sight.", [.«holy-place»], []⟩, -- Ezk.41.21
   ⟨"The altar of wood was three cubits high: and the length thereof was two cubits: and the corners thereof, and the length thereof, and the walls thereof were of wood. And he said to me: This is the table before the Lord.", [.«lord», .«lord-douay»], []⟩, -- Ezk.41.22
   ⟨"And there were two doors in the temple, and in the sanctuary.", [.«holy-place»], []⟩, -- Ezk.41.23
   ⟨"And in the two doors on both sides were two little doors, which were folded within each other: for there were two wickets on both sides of the doors.", [], []⟩, -- Ezk.41.24
-  ⟨"And there were cherubims also wrought in the doors of the temple, and the figures of palm trees, like as were made on the walls: for which cause also the planks were thicker in the front of the porch without.", [], []⟩, -- Ezk.41.25
+  ⟨"And there were cherubims also wrought in the doors of the temple, and the figures of palm trees, like as were made on the walls: for which cause also the planks were thicker in the front of the porch without.", [.«cherubim»], []⟩, -- Ezk.41.25
   ⟨"Upon which were the oblique windows, and the representation of palm trees on this side, and on that side in the sides of the porch, according to the sides of the house, and the breadth of the walls.", [], []⟩ -- Ezk.41.26
 ]
 

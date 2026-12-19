@@ -32,6 +32,7 @@ import Bible.Fishing
 import Bible.Fleets
 import Bible.GateAndGiftAgreements
 import Bible.HallelAgreements
+import Bible.HebrewsPriesthood
 import Bible.HolinessAgreements
 import Bible.HoseaAgreements
 import Bible.JohnAgreements
@@ -1966,8 +1967,8 @@ def chapter94 : Array Bundle := #[
   ⟨reading% Bible.PsalmsThrone.landAndSea, []⟩,
   ⟨reading% Bible.PsalmAgreements.hands, [reading% Bible.PsalmsThrone.landAndSea]⟩,
   ⟨reading% Bible.PsalmsThrone.landAndSea, []⟩,
-  ⟨reading% Bible.PsalmsThrone.landAndSea, [reading% Bible.PsalmsThrone.today]⟩,
-  ⟨reading% Bible.PsalmsThrone.today, []⟩,
+  ⟨reading% Bible.HebrewsPriesthood.twoBearers, [reading% Bible.PsalmsThrone.landAndSea, reading% Bible.PsalmsThrone.today]⟩,
+  ⟨reading% Bible.HebrewsPriesthood.twoBearers, [reading% Bible.PsalmsThrone.today]⟩,
   ⟨reading% Bible.PsalmsThrone.today, []⟩,
   ⟨reading% Bible.PsalmsThrone.today, []⟩,
   ⟨reading% Bible.PsalmsThrone.today, []⟩
@@ -2342,7 +2343,7 @@ def chapter109 : Array Bundle := #[
   ⟨reading% Bible.ActsLanguages.rightHand, [reading% Bible.FirstCorinthFirstfruits.lastEnemy, reading% Bible.LukeQuestions.david, reading% Bible.MarkTemple.address, reading% Bible.MatthewQuestions.twoDirections, reading% Bible.PsalmsPraise.office]⟩,
   ⟨reading% Bible.PsalmsPraise.office, []⟩,
   ⟨reading% Bible.PsalmsPraise.office, []⟩,
-  ⟨reading% Bible.PsalmsPraise.office, [reading% Bible.PsalmsPraise.torrent]⟩,
+  ⟨reading% Bible.HebrewsPriesthood.namedOrder, [reading% Bible.HebrewsPriesthood.oathAndSurety, reading% Bible.PsalmsPraise.office, reading% Bible.PsalmsPraise.torrent]⟩,
   ⟨reading% Bible.PsalmsPraise.torrent, []⟩,
   ⟨reading% Bible.PsalmsPraise.torrent, []⟩,
   ⟨reading% Bible.PsalmAgreements.heads, [reading% Bible.PsalmsPraise.torrent]⟩

@@ -52,7 +52,7 @@ def chapter2 : Chapter := #[
   ⟨"But knowing that man is not justified by the works of the law, but by the faith of Jesus Christ; we also believe in Christ Jesus, that we may be justified by the faith of Christ, and not by the works of the law: because by the works of the law no flesh shall be justified.", [.«jesus», .«jesus-douay»], []⟩, -- Gal.2.16
   ⟨"But if while we seek to be justified in Christ, we ourselves also are found sinners; is Christ then the minister of sin? God forbid.", [.«god», .«jesus», .«lord»], []⟩, -- Gal.2.17
   ⟨"For if I build up again the things which I have destroyed, I make myself a prevaricator.", [], []⟩, -- Gal.2.18
-  ⟨"For I, through the law, am dead to the law, that I may live to God: with Christ I am nailed to the cross.", [.«god», .«lord»], []⟩, -- Gal.2.19
+  ⟨"For I, through the law, am dead to the law, that I may live to God: with Christ I am nailed to the cross.", [.«god», .«jesus», .«lord»], []⟩, -- Gal.2.19
   ⟨"And I live, now not I; but Christ liveth in me. And that I live now in the flesh: I live in the faith of the Son of God, who loved me, and delivered himself for me.", [.«god», .«jesus», .«lord»], []⟩, -- Gal.2.20
   ⟨"I cast not away the grace of God. For if justice be by the law, then Christ died in vain.", [.«god», .«jesus», .«lord»], []⟩ -- Gal.2.21
 ]
@@ -65,7 +65,7 @@ def chapter3 : Chapter := #[
   ⟨"He therefore who giveth to you the Spirit, and worketh miracles among you; doth he do it by the works of the law, or by the hearing of the faith?", [], []⟩, -- Gal.3.5
   ⟨"As it is written: Abraham believed God, and it was reputed to him unto justice.", [.«abraham», .«abraham-douay», .«god», .«lord»], []⟩, -- Gal.3.6
   ⟨"Know ye therefore, that they who are of faith, the same are the children of Abraham.", [.«abraham», .«abraham-douay»], []⟩, -- Gal.3.7
-  ⟨"And the scripture, foreseeing, that God justifieth the Gentiles by faith, told unto Abraham before: In thee shall all nations be blessed.", [.«abraham», .«abraham-douay», .«god», .«lord»], []⟩, -- Gal.3.8
+  ⟨"And the scripture, foreseeing, that God justifieth the Gentiles by faith, told unto Abraham before: In thee shall all nations be blessed.", [.«abraham», .«abraham-douay», .«gentile», .«god», .«lord»], []⟩, -- Gal.3.8
   ⟨"Therefore they that are of faith, shall be blessed with faithful Abraham.", [.«abraham», .«abraham-douay»], []⟩, -- Gal.3.9
   ⟨"For as many as are of the works of the law, are under a curse. For it is written: Cursed is every one, that abideth not in all things, which are written in the book of the law to do them.", [], []⟩, -- Gal.3.10
   ⟨"But that in the law no man is justified with God, it is manifest: because the just man liveth by faith.", [.«god», .«lord»], []⟩, -- Gal.3.11
@@ -85,7 +85,7 @@ def chapter3 : Chapter := #[
   ⟨"But after the faith is come, we are no longer under a pedagogue.", [], []⟩, -- Gal.3.25
   ⟨"For you are all the children of God by faith, in Christ Jesus.", [.«god», .«jesus», .«jesus-douay», .«lord»], [.«Water in the letters»]⟩, -- Gal.3.26
   ⟨"For as many of you as have been baptized in Christ, have put on Christ.", [.«jesus»], [.«Wells & water», .«Water in the letters»]⟩, -- Gal.3.27
-  ⟨"There is neither Jew nor Greek: there is neither bond nor free: there is neither male nor female. For you are all one in Christ Jesus.", [.«jesus», .«jesus-douay», .«jew», .«judah»], [.«Water in the letters»]⟩, -- Gal.3.28
+  ⟨"There is neither Jew nor Greek: there is neither bond nor free: there is neither male nor female. For you are all one in Christ Jesus.", [.«greeks-nt», .«jesus», .«jesus-douay», .«jew», .«judah»], [.«Water in the letters»]⟩, -- Gal.3.28
   ⟨"And if you be Christ’s, then are you the seed of Abraham, heirs according to the promise.", [.«abraham», .«abraham-douay», .«jesus»], [.«Water in the letters»]⟩ -- Gal.3.29
 ]
 
@@ -120,11 +120,11 @@ def chapter4 : Chapter := #[
   ⟨"Now we, brethren, as Isaac was, are the children of promise.", [.«isaac», .«isaac-douay»], []⟩, -- Gal.4.28
   ⟨"But as then he, that was born according to the flesh, persecuted him that was after the spirit; so also it is now.", [], []⟩, -- Gal.4.29
   ⟨"But what saith the scripture? Cast out the bondwoman and her son; for the son of the bondwoman shall not be heir with the son of the free woman.", [], []⟩, -- Gal.4.30
-  ⟨"So then, brethren, we are not the children of the bondwoman, but of the free: by the freedom wherewith Christ has made us free.", [], []⟩ -- Gal.4.31
+  ⟨"So then, brethren, we are not the children of the bondwoman, but of the free: by the freedom wherewith Christ has made us free.", [.«jesus»], []⟩ -- Gal.4.31
 ]
 
 def chapter5 : Chapter := #[
-  ⟨"Stand fast, and be not held again under the yoke of bondage.", [.«jesus»], []⟩, -- Gal.5.1
+  ⟨"Stand fast, and be not held again under the yoke of bondage.", [], []⟩, -- Gal.5.1
   ⟨"Behold, I Paul tell you, that if you be circumcised, Christ shall profit you nothing.", [.«jesus», .«paul»], []⟩, -- Gal.5.2
   ⟨"And I testify again to every man circumcising himself, that he is a debtor to the whole law.", [], []⟩, -- Gal.5.3
   ⟨"You are made void of Christ, you who are justified in the law: you are fallen from grace.", [.«jesus»], []⟩, -- Gal.5.4
@@ -167,7 +167,7 @@ def chapter6 : Chapter := #[
   ⟨"For as many as desire to please in the flesh, they constrain you to be circumcised, only that they may not suffer the persecution of the cross of Christ.", [.«jesus»], []⟩, -- Gal.6.12
   ⟨"For neither they themselves who are circumcised, keep the law; but they will have you to be circumcised, that they may glory in your flesh.", [], []⟩, -- Gal.6.13
   ⟨"But God forbid that I should glory, save in the cross of our Lord Jesus Christ; by whom the world is crucified to me, and I to the world.", [.«god», .«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Gal.6.14
-  ⟨"For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature.", [.«jesus-douay»], []⟩, -- Gal.6.15
+  ⟨"For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature.", [.«jesus», .«jesus-douay»], []⟩, -- Gal.6.15
   ⟨"And whosoever shall follow this rule, peace on them, and mercy, and upon the Israel of God.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Gal.6.16
   ⟨"From henceforth let no man be troublesome to me; for I bear the marks of the Lord Jesus in my body.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Gal.6.17
   ⟨"The grace of our Lord Jesus Christ be with your spirit, brethren. Amen.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩ -- Gal.6.18

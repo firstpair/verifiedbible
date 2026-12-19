@@ -241,8 +241,8 @@ def «noran» : Profile := ⟨.«noran», "Noran", "", "", "", [], "Spelling", "
 def «numenius» : Profile := ⟨.«numenius», "Numenius", "", "", "", [], "Spelling", "", "Douay–Rheims spelling. Occurrences may refer to different people or places.", "", [("Bearers", [.«numenius-envoy»])]⟩
 def «numenius-envoy» : Profile := ⟨.«numenius-envoy», "Numenius", "", "", "", [], "Douay", "", "Envoy to Rome and Sparta, later sent with a gold shield.", "", [("Parents", [.«antiochus-numenius»]), ("Same spelling", [.«numenius»])]⟩
 def «nun» : Profile := ⟨.«nun», "Nun", "נוּן", "", "H5126", ["Nave"], "Male", "Egypt and Wilderness", "Father of Joshua", "Nun was the father of Joshua, Moses' assistant and successor as leader of Israel.", [("Children", [.«joshua»]), ("Parents", [.«elishama»]), ("Same spelling", [.«nave»])]⟩
-def «nympha» : Profile := ⟨.«nympha», "Nympha", "", "Νυμφᾶς", "G3564", [], "Female", "the New Testament", "Hosted a church in her house", "Nympha was a woman who hosted a church in her house in Laodicea.", []⟩
-def «nymphas» : Profile := ⟨.«nymphas», "Nymphas", "", "", "", [], "Spelling", "", "Douay–Rheims spelling. Occurrences may refer to different people or places.", "", []⟩
+def «nympha» : Profile := ⟨.«nympha», "Nympha", "", "Νυμφᾶς", "G3564", ["Nymphas"], "Female", "the New Testament", "Host of a house church in the closing greetings to the Colossians.", "The Douay has Nymphas and “his house” in Colossians 4:15. The directory also retains the form Nympha.", [("Same spelling", [.«nymphas»])]⟩
+def «nymphas» : Profile := ⟨.«nymphas», "Nymphas", "", "", "", [], "Spelling", "", "Douay–Rheims spelling. Occurrences may refer to different people or places.", "", [("Bearers", [.«nympha»])]⟩
 
 end Bible.Concordance.Profiles
 

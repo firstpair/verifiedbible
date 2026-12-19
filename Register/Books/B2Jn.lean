@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.B2Jn
 import Bible.GospelReadings
 import Bible.JohnJudeLetters
+import Bible.LetterReadings
 import Bible.Letters
 
 namespace Bible.Register.B2Jn
@@ -11,7 +12,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.JohnJudeLetters.elect, []⟩,
+  ⟨reading% Bible.JohnJudeLetters.elect, [reading% Bible.LetterReadings.lady]⟩,
   ⟨reading% Bible.JohnJudeLetters.elect, []⟩,
   ⟨reading% Bible.JohnJudeLetters.elect, []⟩,
   ⟨reading% Bible.JohnJudeLetters.notNew, []⟩,

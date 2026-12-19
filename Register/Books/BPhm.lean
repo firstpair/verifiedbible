@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BPhm
 import Bible.Comparisons
 import Bible.JohnJudeLetters
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.ShortLetters
 
@@ -12,7 +13,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.JohnJudeLetters.addressees, []⟩,
+  ⟨reading% Bible.JohnJudeLetters.addressees, [reading% Bible.JohnJudeLetters.refreshed, reading% Bible.JohnJudeLetters.beseech, reading% Bible.JohnJudeLetters.brother, reading% Bible.JohnJudeLetters.account]⟩,
   ⟨reading% Bible.JohnJudeLetters.addressees, []⟩,
   ⟨reading% Bible.JohnJudeLetters.addressees, []⟩,
   ⟨reading% Bible.JohnJudeLetters.refreshed, []⟩,
@@ -20,10 +21,10 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JohnJudeLetters.refreshed, []⟩,
   ⟨reading% Bible.JohnJudeLetters.refreshed, [reading% Bible.ShortLetters.appeal]⟩,
   ⟨reading% Bible.JohnJudeLetters.beseech, [reading% Bible.ShortLetters.appeal]⟩,
-  ⟨reading% Bible.JohnJudeLetters.beseech, [reading% Bible.ShortLetters.appeal]⟩,
-  ⟨reading% Bible.JohnJudeLetters.beseech, [reading% Bible.ShortLetters.welcome]⟩,
-  ⟨reading% Bible.JohnJudeLetters.beseech, []⟩,
-  ⟨reading% Bible.JohnJudeLetters.beseech, []⟩,
+  ⟨reading% Bible.JohnJudeLetters.beseech, [reading% Bible.JohnJudeLetters.brother, reading% Bible.ShortLetters.appeal]⟩,
+  ⟨reading% Bible.JohnJudeLetters.beseech, [reading% Bible.JohnJudeLetters.brother, reading% Bible.JohnJudeLetters.account, reading% Bible.LetterReadings.captive, reading% Bible.ShortLetters.welcome]⟩,
+  ⟨reading% Bible.JohnJudeLetters.beseech, [reading% Bible.JohnJudeLetters.brother]⟩,
+  ⟨reading% Bible.JohnJudeLetters.beseech, [reading% Bible.JohnJudeLetters.brother]⟩,
   ⟨reading% Bible.JohnJudeLetters.brother, []⟩,
   ⟨reading% Bible.JohnJudeLetters.brother, [reading% Bible.ShortLetters.appeal]⟩,
   ⟨reading% Bible.Comparisons.grounds, [reading% Bible.JohnJudeLetters.brother]⟩,

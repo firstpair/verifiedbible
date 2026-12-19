@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BJud
 import Bible.GospelReadings
 import Bible.JohnJudeLetters
+import Bible.LetterReadings
 import Bible.Letters
 import Bible.ShortLetters
 import Bible.StormReadings
@@ -25,7 +26,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JohnJudeLetters.michael, []⟩,
   ⟨reading% Bible.JohnJudeLetters.threeWays, []⟩,
   ⟨reading% Bible.JohnJudeLetters.threeWays, [reading% Bible.StormReadings.promises]⟩,
-  ⟨reading% Bible.JohnJudeLetters.threeWays, [reading% Bible.StormReadings.promises]⟩,
+  ⟨reading% Bible.JohnJudeLetters.threeWays, [reading% Bible.LetterReadings.waves, reading% Bible.StormReadings.promises]⟩,
   ⟨reading% Bible.JohnJudeLetters.seventh, []⟩,
   ⟨reading% Bible.JohnJudeLetters.seventh, []⟩,
   ⟨reading% Bible.JohnJudeLetters.seventh, []⟩,
