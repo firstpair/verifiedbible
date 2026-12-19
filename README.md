@@ -11,11 +11,12 @@ lake update
 python3 verify.py
 python3 quotations.py
 python3 canon.py
+python3 register.py
 ```
 
-With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to all three scripts. They check the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` to control the number of workers. Both checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
+With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The fourth uses the compiled Bible and Canon modules. They check the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
 
-The default Lake targets cover the arguments and the text with its indexes. The quotation module is a separate target because it imports thousands of modules. The Python checks also validate the exported registers.
+The default Lake targets cover the arguments, the text with its indexes, and lookup of proofs by verse. The quotation module is a separate target because it imports thousands of modules. The Python checks also validate the exported registers.
 
 ## The text in Lean
 
@@ -36,6 +37,28 @@ open Bible.Canon
 `python3 canon.py` compiles the declarations and checks the computed rows against `Canon/manifest.json`. It checks canonical order, chapter lengths, nonempty text, every directory key, each episode and its water links, and the axioms used by the lookup proofs. It re-renders each generated Lean source from the evaluated data. To compare the records byte for byte against an existing reader snapshot use `python3 canon.py --site /path/to/public`. To regenerate from a reviewed snapshot, add `--generate`. Set `BIBLE_JOBS` to control parallelism.
 
 The English basis is the public-domain [1899 Douay–Rheims](https://ebible.org/engDRA/copyright.htm) via [Catholic-Bible at 080adc5](https://github.com/jesuslovestyler/Catholic-Bible/tree/080adc55a71f3e8a3700fcff7fc20943c530f5be), with the reader’s transcription corrections and chapter numbering. Name and reference data are adapted from [STEPBible.org](https://www.stepbible.org/) at Tyndale House Cambridge, [TIPNR and TVTMS](https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The adaptations consolidate keys, map references to Douay numbering, distinguish spelling headings and supplement the index with Catholic books and editorial identifications.
+
+## Proofs by verse
+
+`import Register` loads the canon and the arguments attached to each verse. Each entry carries the theorem name, its proposition and a proof of that proposition. A chapter is an array of nonempty bundles. Lean checks equality of the full lists of chapter lengths for each book. `argument_iff` proves that a bundle with a checked reading exists exactly at valid verse addresses.
+
+```lean
+import Register
+open Bible.Canon Bible.Register
+
+#eval (arguments ⟨.Jon, 1, 3⟩).map Reading.name
+#eval (arguments ⟨.Rev, 22, 22⟩).map Reading.name
+#eval (episodesAt ⟨.Act, 27, 28⟩).map List.head?
+#eval (episodesFor .«mariners-babylon»).map (fun ep => ep.map Ref.code)
+#check argument_iff
+#check named_coverage
+#check same_argument
+#check episode_coverage
+```
+
+The first query includes the fare at Joppe. The second is out of range and returns the empty list. Acts 27:27–28 belongs to two episodes, both retained in reading order. `episode_coverage` shows that an episode returned for a key contains a verse with that key, the story tag and a proof. An argument attached to the passage may concern another detail in it. The editorial choice of premises and the connection between the proposition and the words still need human review.
+
+Run `python3 register.py --generate` after changing the checked statements or references. The verifier rejects missing and duplicate citations and addresses outside the canon. It compares the theorem names read back from Lean for every verse with the checked statement register. With the files already generated, `python3 register.py` performs the checks without rewriting sources.
 
 ## Arguments
 

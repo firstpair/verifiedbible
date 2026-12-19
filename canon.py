@@ -275,10 +275,10 @@ def check(dependency):
         for i, _ in enumerate(pool.map(compile_lean, ['Canon/Books/B' + b for b in BOOKS]), 1):
             if i % 10 == 0 or i == len(BOOKS):
                 print(f'Compiled book {i}/{len(BOOKS)}', flush=True)
-    for name in ['Canon/Episodes', 'Canon/Subscriptions', 'Canon/Library', 'Canon']:
+    for name in ['Canon/Episodes', 'Canon/Subscriptions', 'Canon/Library', 'Canon/Maritime', 'Canon']:
         compile_lean(name)
     checks = []
-    for file in ['Canon/Index.lean', 'Canon.lean']:
+    for file in ['Canon/Index.lean', 'Canon/Maritime.lean', 'Canon.lean']:
         checks.extend(re.findall(r'^theorem (\w+)', Path(file).read_text(), re.M))
     assert checks
     audit = 'import Canon\n' + ''.join(f'#print axioms {NS}.{decl}\n' for decl in checks)

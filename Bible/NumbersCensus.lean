@@ -80,7 +80,7 @@ Each day brings a silver dish of 130 sicles, a bowl of 70 and a gold mortar of 1
 theorem dedication :
     12 * (130 + 70) = 2400 ∧ 12 * 10 = 120 ∧ 12 * 1 = 12 ∧ 12 * 2 = 24 ∧ 12 * 5 = 60 := by decide
 
-/-! Num.26.1 Num.26.2 Num.26.4 Num.26.5 Num.26.6 Num.26.7 Num.26.8 Num.26.9 Num.26.10 Num.26.12 Num.26.13 Num.26.14 Num.26.15 Num.26.16 Num.26.17 Num.26.18 Num.26.19 Num.26.20 Num.26.21 Num.26.22 Num.26.23 Num.26.24 Num.26.25 Num.26.26 Num.26.27 Num.26.28 Num.26.29 Num.26.30 Num.26.31 Num.26.32 Num.26.33 Num.26.34 Num.26.35 Num.26.36 Num.26.37 Num.26.38 Num.26.39 Num.26.40 Num.26.41 Num.26.42 Num.26.43 Num.26.44 Num.26.45 Num.26.46 Num.26.47 Num.26.48 Num.26.49 Num.26.50 Num.26.51 Num.26.52 Num.26.53 Num.26.55 Num.26.56 Num.26.57 Num.26.58 Num.26.59 Num.26.60 Num.26.61 Num.26.62 Num.26.51 | moses eleazar | Do the tribes of the second census add up?
+/-! Num.26.1 Num.26.2 Num.26.4 Num.26.5 Num.26.6 Num.26.7 Num.26.8 Num.26.9 Num.26.10 Num.26.12 Num.26.13 Num.26.14 Num.26.15 Num.26.16 Num.26.17 Num.26.18 Num.26.19 Num.26.20 Num.26.21 Num.26.22 Num.26.23 Num.26.24 Num.26.25 Num.26.26 Num.26.27 Num.26.28 Num.26.29 Num.26.30 Num.26.31 Num.26.32 Num.26.33 Num.26.34 Num.26.35 Num.26.36 Num.26.37 Num.26.38 Num.26.39 Num.26.40 Num.26.41 Num.26.42 Num.26.43 Num.26.44 Num.26.45 Num.26.46 Num.26.47 Num.26.48 Num.26.49 Num.26.50 Num.26.51 Num.26.52 Num.26.53 Num.26.55 Num.26.56 Num.26.57 Num.26.58 Num.26.59 Num.26.60 Num.26.61 Num.26.62 Num.1.46 | moses eleazar | Do the tribes of the second census add up?
 In the plains of Moab the twelve counts add up to the stated sum of 601,730. That is 1,820 fewer than the census at Sinai. -/
 theorem secondCensus : (moab.map (·.2)).sum = 601730 ∧ 603550 - 601730 = 1820 := by decide
 

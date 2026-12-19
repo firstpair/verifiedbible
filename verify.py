@@ -27,6 +27,7 @@ def register(source):
     for m in re.finditer(r'^/-! ([^|]+) \| ([^|]*) \| (.+?)\n(.+?) -/\ntheorem (\w+) (.*?)(?=\n\n|\Z)',text,re.S|re.M):
         refs,people,title,note,decl,body=m.groups()
         thm=namespace+'.'+decl
+        assert len(refs.split()) == len(set(refs.split())), (thm, 'Repeated citation')
         statement=body.partition(':= by')[0].partition(':=\n')[0].strip()
         links=sorted(set('Talmud.'+module+'.'+name for module,name in
             re.findall(r'\b([A-Z]\w*)\.(\w+)',body) if 'import VerifiedTalmud.'+module+'\n' in text
@@ -98,11 +99,15 @@ def attach_tables(entries,output):
             entry['truthRows'] = values
     assert next(pairs,None) is None
 
-def check(source):
+def check(source, compiled=False):
     entries=register(source)
+    # Audit the same compiled constants later used by the verse register.
+    if not compiled:
+        obj = ROOT / '.lake/audit' / source.with_suffix('.olean')
+        run(['lean', '-j2', '-o', str(obj), str(source)], stdout=subprocess.PIPE)
     audit=''.join('#print axioms '+entry['theorem']+'\n' for entry in entries)
     dependencies=dependency_check(entries)
-    code=('import Lean\n' if dependencies else '') + source.read_text()
+    code=('import Lean\n' if dependencies else '') + f'import Bible.{source.stem}\n'
     if source.stem == "JubileeCycle":
         code += """
 #eval IO.println ("harvests:" ++ String.intercalate "," ((List.range 50).map
@@ -312,7 +317,7 @@ def verify():
     entries=[]
     # Consume results in source order so parallel checking preserves the register.
     with ThreadPoolExecutor(max_workers=int(os.environ.get('BIBLE_JOBS','1'))) as pool:
-        for i,rows in enumerate(pool.map(check,modules),1):
+        for i,rows in enumerate(pool.map(check, modules, (m.stem in needed for m in modules)),1):
             if i == 1 or i % 10 == 0 or i == len(modules):
                 print(f'Checked argument module {i}/{len(modules)}: {modules[i-1].stem}',flush=True)
             entries.extend(rows)
@@ -334,6 +339,8 @@ def verify():
             assert any(ref.startswith('Mat.1.') for ref in row['refs']),row['theorem']
     print(len(keys),'catalog keys checked,',len(shared),'shared with Talmud')
     assert len(set(e['theorem'] for e in entries))==len(entries)
+    import register as address_index
+    address_index.index(entries)
     return entries
 
 if __name__=='__main__':
