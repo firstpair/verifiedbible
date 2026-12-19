@@ -184,7 +184,7 @@ def chapter9 : Chapter := #[
   ⟨"And they had hair as the hair of women; and their teeth were as lions:", [], []⟩, -- Rev.9.8
   ⟨"And they had breastplates as breastplates of iron, and the noise of their wings was as the noise of chariots and many horses running to battle.", [], []⟩, -- Rev.9.9
   ⟨"And they had tails like to scorpions, and there were stings in their tails; and their power was to hurt men five months. And they had over them", [], []⟩, -- Rev.9.10
-  ⟨"A king, the angel of the bottomless pit; whose name in Hebrew is Abaddon, and in Greek Apollyon; in Latin Exterminans,", [.«abaddon», .«aramaic», .«exterminans», .«greek», .«hebrew-douay»], []⟩, -- Rev.9.11
+  ⟨"A king, the angel of the bottomless pit; whose name in Hebrew is Abaddon, and in Greek Apollyon; in Latin Exterminans,", [.«abaddon», .«exterminans», .«greek», .«hebrew», .«hebrew-douay»], []⟩, -- Rev.9.11
   ⟨"One woe is past, and behold there come yet two woes more hereafter.", [], []⟩, -- Rev.9.12
   ⟨"And the sixth angel sounded the trumpet: and I heard a voice from the four horns of the great altar, which is before the eyes of God,", [.«god», .«lord»], []⟩, -- Rev.9.13
   ⟨"Saying to the sixth angel, who had the trumpet: Loose the four angels, who are bound in the great river Euphrates.", [.«euphrates», .«euphrates-douay»], [.«Rivers & crossings», .«Waters of Revelation», .«Euphrates»]⟩, -- Rev.9.14
@@ -325,7 +325,7 @@ def chapter16 : Chapter := #[
   ⟨"And I saw from the mouth of the dragon, and from the mouth of the beast, and from the mouth of the false prophet, three unclean spirits like frogs.", [.«satan»], []⟩, -- Rev.16.13
   ⟨"For they are the spirits of devils working signs, and they go forth unto the kings of the whole earth, to gather them to battle against the great day of the Almighty God.", [.«almighty», .«god», .«lord»], []⟩, -- Rev.16.14
   ⟨"Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame.", [], []⟩, -- Rev.16.15
-  ⟨"And he shall gather them together into a place, which in Hebrew is called Armagedon.", [.«aramaic», .«armagedon», .«hebrew-douay», .«megiddo»], []⟩, -- Rev.16.16
+  ⟨"And he shall gather them together into a place, which in Hebrew is called Armagedon.", [.«armagedon», .«hebrew», .«hebrew-douay», .«megiddo»], []⟩, -- Rev.16.16
   ⟨"And the seventh angel poured out his vial upon the air, and there came a great voice out of the temple from the throne, saying: It is done.", [], []⟩, -- Rev.16.17
   ⟨"And there were lightnings, and voices, and thunders, and there was a great earthquake, such an one as never had been since men were upon the earth, such an earthquake, so great.", [], []⟩, -- Rev.16.18
   ⟨"And the great city was divided into three parts; and the cities of the Gentiles fell. And great Babylon came in remembrance before God, to give her the cup of the wine of the indignation of his wrath.", [.«babylon», .«babylon-douay», .«god», .«lord»], []⟩, -- Rev.16.19

@@ -844,12 +844,12 @@ def chapter21 : Chapter := #[
   ⟨"And as Paul was about to be brought into the castle, he saith to the tribune: May speak something to thee? Who said: Canst thou speak Greek?", [.«greek», .«paul»], []⟩, -- Act.21.37
   ⟨"Art not thou that Egyptian who before these days didst raise a tumult, and didst lead forth into the desert four thousand men that were murderers?", [.«egypt»], []⟩, -- Act.21.38
   ⟨"But Paul said to him: I am a Jew of Tarsus in Cilicia, a citizen of no mean city. And I beseech thee, suffer me to speak to the people.", [.«cilicia», .«cilicia-douay», .«jew», .«judah», .«paul», .«tarsus»], []⟩, -- Act.21.39
-  ⟨"And when he had given him leave, Paul standing on the stairs, beckoned with his hand to the people. And a great silence being made, he spoke unto them in the Hebrew tongue, saying:", [.«aramaic», .«hebrew-douay», .«paul»], []⟩ -- Act.21.40
+  ⟨"And when he had given him leave, Paul standing on the stairs, beckoned with his hand to the people. And a great silence being made, he spoke unto them in the Hebrew tongue, saying:", [.«hebrew», .«hebrew-douay», .«paul»], []⟩ -- Act.21.40
 ]
 
 def chapter22 : Chapter := #[
   ⟨"Men, brethren, and fathers, hear ye the account which I now give unto you.", [], []⟩, -- Act.22.1
-  ⟨"(And when they heard that he spoke to them in the Hebrew tongue, they kept the more silence.)", [.«aramaic», .«hebrew-douay»], []⟩, -- Act.22.2
+  ⟨"(And when they heard that he spoke to them in the Hebrew tongue, they kept the more silence.)", [.«hebrew», .«hebrew-douay»], []⟩, -- Act.22.2
   ⟨"And he saith: I am a Jew, born at Tarsus in Cilicia, but brought up in this city, at the feet of Gamaliel, taught according to the truth of the law of the fathers, zealous for the law, as also all you are this day:", [.«cilicia», .«cilicia-douay», .«gamaliel-g1059», .«jew», .«judah», .«tarsus»], []⟩, -- Act.22.3
   ⟨"Who persecuted this way unto death, binding and delivering into prisons both men and women.", [], []⟩, -- Act.22.4
   ⟨"As the high priest doth bear me witness, and all the ancients: from whom also receiving letters to the brethren, I went to Damascus, that I might bring them bound from thence to Jerusalem to be punished.", [.«damascus», .«damascus-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Act.22.5
@@ -992,7 +992,7 @@ def chapter26 : Chapter := #[
   ⟨"And oftentimes punishing them, in every synagogue, I compelled them to blaspheme: and being yet more mad against them, I persecuted them even unto foreign cities.", [], []⟩, -- Act.26.11
   ⟨"Whereupon when I was going to Damascus with authority and permission of the chief priest,", [.«damascus», .«damascus-douay»], []⟩, -- Act.26.12
   ⟨"At midday, O king, I saw in the way a light from heaven above the brightness of the sun, shining round about me, and them that were in company with me.", [], []⟩, -- Act.26.13
-  ⟨"And when we were all fallen down on the ground, I heard a voice speaking to me in the Hebrew tongue: Saul, Saul, why persecutest thou me? It is hard for thee to kick against the goad.", [.«aramaic», .«hebrew-douay», .«paul», .«saul-douay»], []⟩, -- Act.26.14
+  ⟨"And when we were all fallen down on the ground, I heard a voice speaking to me in the Hebrew tongue: Saul, Saul, why persecutest thou me? It is hard for thee to kick against the goad.", [.«hebrew», .«hebrew-douay», .«paul», .«saul-douay»], []⟩, -- Act.26.14
   ⟨"And I said: Who art thou, Lord? And the Lord answered: I am Jesus whom thou persecutest.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Act.26.15
   ⟨"But rise up, and stand upon thy feet: for to this end have I appeared to thee, that I may make thee a minister, and a witness of those things which thou hast seen, and of those things wherein I will appear to thee,", [], []⟩, -- Act.26.16
   ⟨"Delivering thee from the people, and from the nations, unto which now I send thee:", [.«gentile»], []⟩, -- Act.26.17

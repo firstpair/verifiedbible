@@ -17,7 +17,7 @@ def chapter1 : Chapter := #[
   ⟨"And it came to pass, when he executed the priestly function in the order of his course before God,", [.«god», .«lord»], []⟩, -- Luk.1.8
   ⟨"According to the custom of the priestly office, it was his lot to offer incense, going into the temple of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Luk.1.9
   ⟨"And all the multitude of the people was praying without, at the hour of incense.", [], []⟩, -- Luk.1.10
-  ⟨"And there appeared to him an angel of the Lord, standing on the right side of the alter of incense.", [.«lord», .«lord-douay»], []⟩, -- Luk.1.11
+  ⟨"And there appeared to him an angel of the Lord, standing on the right side of the altar of incense.", [.«lord», .«lord-douay»], []⟩, -- Luk.1.11
   ⟨"And Zachary seeing him, was troubled, and fear fell upon him.", [.«zachary», .«zechariah»], []⟩, -- Luk.1.12
   ⟨"But the angel said to him: Fear not, Zachary, for thy prayer is heard; and thy wife Elizabeth shall bear thee a son, and thou shalt call his name John:", [.«elizabeth», .«john», .«john-douay», .«zachary», .«zechariah»], []⟩, -- Luk.1.13
   ⟨"And thou shalt have joy and gladness, and many shall rejoice in his nativity.", [], []⟩, -- Luk.1.14
@@ -38,14 +38,14 @@ def chapter1 : Chapter := #[
   ⟨"Who having heard, was troubled at his saying, and thought with herself what manner of salutation this should be.", [], []⟩, -- Luk.1.29
   ⟨"And the angel said to her: Fear not, Mary, for thou hast found grace with God.", [.«god», .«lord», .«mary»], []⟩, -- Luk.1.30
   ⟨"Behold thou shalt conceive in thy womb, and shalt bring forth a son; and thou shalt call his name Jesus.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.1.31
-  ⟨"He shall be great, and shall be called the Son of the most High; and the Lord God shall give unto him the throne of David his father; and he shall reign in the house of Jacob for ever.", [.«david», .«david-douay», .«god», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Luk.1.32
-  ⟨"And of his kingdom there shall be no end.", [.«israel»], []⟩, -- Luk.1.33
+  ⟨"He shall be great, and shall be called the Son of the most High; and the Lord God shall give unto him the throne of David his father; and he shall reign in the house of Jacob for ever.", [.«david», .«david-douay», .«god», .«israel», .«jacob-douay», .«lord», .«lord-douay»], []⟩, -- Luk.1.32
+  ⟨"And of his kingdom there shall be no end.", [], []⟩, -- Luk.1.33
   ⟨"And Mary said to the angel: How shall this be done, because I know not man?", [.«mary»], []⟩, -- Luk.1.34
   ⟨"And the angel answering, said to her: The Holy Ghost shall come upon thee, and the power of the most High shall overshadow thee. And therefore also the Holy which shall be born of thee shall be called the Son of God.", [.«god», .«lord»], []⟩, -- Luk.1.35
   ⟨"And behold thy cousin Elizabeth, she also hath conceived a son in her old age; and this is the sixth month with her that is called barren:", [.«elizabeth»], []⟩, -- Luk.1.36
   ⟨"Because no word shall be impossible with God.", [.«god», .«lord»], []⟩, -- Luk.1.37
   ⟨"And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word. And the angel departed from her.", [.«lord», .«lord-douay», .«mary»], []⟩, -- Luk.1.38
-  ⟨"And Mary rising up in those days, went into the hill country with haste into a city of Juda.", [.«juda», .«judah», .«mary»], []⟩, -- Luk.1.39
+  ⟨"And Mary rising up in those days, went into the hill country with haste into a city of Juda.", [.«juda», .«judea», .«mary»], []⟩, -- Luk.1.39
   ⟨"And she entered into the house of Zachary, and saluted Elizabeth.", [.«elizabeth», .«zachary», .«zechariah»], []⟩, -- Luk.1.40
   ⟨"And it came to pass, that when Elizabeth heard the salutation of Mary, the infant leaped in her womb. And Elizabeth was filled with the Holy Ghost:", [.«elizabeth», .«mary»], []⟩, -- Luk.1.41
   ⟨"And she cried out with a loud voice, and said: Blessed art thou among women, and blessed is the fruit of thy womb.", [], []⟩, -- Luk.1.42
@@ -97,78 +97,78 @@ def chapter2 : Chapter := #[
   ⟨"To be enrolled with Mary his espoused wife, who was with child.", [.«mary»], []⟩, -- Luk.2.5
   ⟨"And it came to pass, that when they were there, her days were accomplished, that she should be delivered.", [], []⟩, -- Luk.2.6
   ⟨"And she brought forth her firstborn son, and wrapped him up in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.", [], []⟩, -- Luk.2.7
-  ⟨"And there were in the same country shepherds watching, and keeping the night watches over their flock.", [], []⟩, -- Luk.2.8
-  ⟨"And behold an angel of the Lord stood by them, and the brightness of God shone round about them; and they feared with a great fear.", [.«god», .«lord», .«lord-douay»], []⟩, -- Luk.2.9
-  ⟨"And the angel said to them: Fear not; for, behold, I bring you good tidings of great joy, that shall be to all the people:", [], []⟩, -- Luk.2.10
-  ⟨"For, this day, is born to you a Saviour, who is Christ the Lord, in the city of David.", [.«david», .«david-douay», .«jesus», .«lord», .«lord-douay»], []⟩, -- Luk.2.11
-  ⟨"And this shall be a sign unto you. You shall find the infant wrapped in swaddling clothes, and laid in a manger.", [], []⟩, -- Luk.2.12
+  ⟨"And there were in the same country shepherds watching, and keeping the night watches over their flock.", [.«shepherds-bethlehem»], []⟩, -- Luk.2.8
+  ⟨"And behold an angel of the Lord stood by them, and the brightness of God shone round about them; and they feared with a great fear.", [.«god», .«lord», .«lord-douay», .«shepherds-bethlehem»], []⟩, -- Luk.2.9
+  ⟨"And the angel said to them: Fear not; for, behold, I bring you good tidings of great joy, that shall be to all the people:", [.«shepherds-bethlehem»], []⟩, -- Luk.2.10
+  ⟨"For, this day, is born to you a Saviour, who is Christ the Lord, in the city of David.", [.«david», .«david-douay», .«jesus», .«lord», .«lord-douay», .«shepherds-bethlehem»], []⟩, -- Luk.2.11
+  ⟨"And this shall be a sign unto you. You shall find the infant wrapped in swaddling clothes, and laid in a manger.", [.«shepherds-bethlehem»], []⟩, -- Luk.2.12
   ⟨"And suddenly there was with the angel a multitude of the heavenly army, praising God, and saying:", [.«god», .«lord»], []⟩, -- Luk.2.13
   ⟨"Glory to God in the highest; and on earth peace to men of good will.", [.«god», .«lord»], []⟩, -- Luk.2.14
-  ⟨"And it came to pass, after the angels departed from them into heaven, the shepherds said one to another: Let us go over to Bethlehem, and let us see this word that is come to pass, which the Lord hath shewed to us.", [.«bethlehem», .«lord», .«lord-douay»], []⟩, -- Luk.2.15
-  ⟨"And they came with haste; and they found Mary and Joseph, and the infant lying in the manger.", [.«joseph-douay», .«joseph-g2501g», .«mary»], []⟩, -- Luk.2.16
-  ⟨"And seeing, they understood of the word that had been spoken to them concerning this child.", [], []⟩, -- Luk.2.17
-  ⟨"And all that heard, wondered; and at those things that were told them by the shepherds.", [], []⟩, -- Luk.2.18
+  ⟨"And it came to pass, after the angels departed from them into heaven, the shepherds said one to another: Let us go over to Bethlehem, and let us see this word that is come to pass, which the Lord hath shewed to us.", [.«bethlehem», .«lord», .«lord-douay», .«shepherds-bethlehem»], []⟩, -- Luk.2.15
+  ⟨"And they came with haste; and they found Mary and Joseph, and the infant lying in the manger.", [.«joseph-douay», .«joseph-g2501g», .«mary», .«shepherds-bethlehem»], []⟩, -- Luk.2.16
+  ⟨"And seeing, they understood of the word that had been spoken to them concerning this child.", [.«shepherds-bethlehem»], []⟩, -- Luk.2.17
+  ⟨"And all that heard, wondered; and at those things that were told them by the shepherds.", [.«shepherds-bethlehem»], []⟩, -- Luk.2.18
   ⟨"But Mary kept all these words, pondering them in her heart.", [.«mary»], []⟩, -- Luk.2.19
-  ⟨"And the shepherds returned, glorifying and praising God, for all the things they had heard and seen, as it was told unto them.", [.«god», .«lord»], []⟩, -- Luk.2.20
+  ⟨"And the shepherds returned, glorifying and praising God, for all the things they had heard and seen, as it was told unto them.", [.«god», .«lord», .«shepherds-bethlehem»], []⟩, -- Luk.2.20
   ⟨"And after eight days were accomplished, that the child should be circumcised, his name was called JESUS, which was called by the angel, before he was conceived in the womb.", [.«jesus»], []⟩, -- Luk.2.21
   ⟨"And after the days of her purification, according to the law of Moses, were accomplished, they carried him to Jerusalem, to present him to the Lord:", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Luk.2.22
   ⟨"As it is written in the law of the Lord: Every male opening the womb shall be called holy to the Lord:", [.«lord», .«lord-douay»], []⟩, -- Luk.2.23
   ⟨"And to offer a sacrifice, according as it is written in the law of the Lord, a pair of turtledoves, or two young pigeons:", [.«lord», .«lord-douay»], []⟩, -- Luk.2.24
   ⟨"And behold there was a man in Jerusalem named Simeon, and this man was just and devout, waiting for the consolation of Israel; and the Holy Ghost was in him.", [.«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«simeon-douay», .«simeon-g4826g»], []⟩, -- Luk.2.25
   ⟨"And he had received an answer from the Holy Ghost, that he should not see death, before he had seen the Christ of the Lord.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- Luk.2.26
-  ⟨"And he came by the Spirit into the temple. And when his parents brought in the child Jesus, to do for him according to the custom of the law,", [.«jesus», .«jesus-douay»], []⟩, -- Luk.2.27
-  ⟨"He also took him into his arms, and blessed God, and said:", [.«god», .«lord»], []⟩, -- Luk.2.28
-  ⟨"Now thou dost dismiss thy servant, O Lord, according to thy word in peace;", [.«lord», .«lord-douay»], []⟩, -- Luk.2.29
-  ⟨"Because my eyes have seen thy salvation,", [], []⟩, -- Luk.2.30
-  ⟨"Which thou hast prepared before the face of all peoples:", [], []⟩, -- Luk.2.31
-  ⟨"A light to the revelation of the Gentiles, and the glory of thy people Israel.", [.«gentile», .«israel», .«israel-douay»], []⟩, -- Luk.2.32
-  ⟨"And his father and mother were wondering at those things which were spoken concerning him.", [.«joseph-g2501g»], []⟩, -- Luk.2.33
+  ⟨"And he came by the Spirit into the temple. And when his parents brought in the child Jesus, to do for him according to the custom of the law,", [.«jesus», .«jesus-douay», .«simeon-g4826g»], []⟩, -- Luk.2.27
+  ⟨"He also took him into his arms, and blessed God, and said:", [.«god», .«lord», .«simeon-g4826g»], []⟩, -- Luk.2.28
+  ⟨"Now thou dost dismiss thy servant, O Lord, according to thy word in peace;", [.«lord», .«lord-douay», .«simeon-g4826g»], []⟩, -- Luk.2.29
+  ⟨"Because my eyes have seen thy salvation,", [.«simeon-g4826g»], []⟩, -- Luk.2.30
+  ⟨"Which thou hast prepared before the face of all peoples:", [.«simeon-g4826g»], []⟩, -- Luk.2.31
+  ⟨"A light to the revelation of the Gentiles, and the glory of thy people Israel.", [.«gentile», .«israel», .«israel-douay», .«simeon-g4826g»], []⟩, -- Luk.2.32
+  ⟨"And his father and mother were wondering at those things which were spoken concerning him.", [.«joseph-g2501g», .«mary»], []⟩, -- Luk.2.33
   ⟨"And Simeon blessed them, and said to Mary his mother: Behold this child is set for the fall, and for the resurrection of many in Israel, and for a sign which shall be contradicted;", [.«israel», .«israel-douay», .«mary», .«simeon-douay», .«simeon-g4826g»], []⟩, -- Luk.2.34
-  ⟨"And thy own soul a sword shall pierce, that, out of many hearts, thoughts may be revealed.", [], []⟩, -- Luk.2.35
+  ⟨"And thy own soul a sword shall pierce, that, out of many hearts, thoughts may be revealed.", [.«simeon-g4826g»], []⟩, -- Luk.2.35
   ⟨"And there was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Aser; she was far advanced in years, and had lived with her husband seven years from her virginity.", [.«anna», .«anna-douay», .«asher», .«phanuel», .«tribe-asher»], []⟩, -- Luk.2.36
-  ⟨"And she was a widow until fourscore and four years; who departed not from the temple, by fastings and prayers serving night and day.", [], []⟩, -- Luk.2.37
-  ⟨"Now she, at the same hour, coming in, confessed to the Lord; and spoke of him to all that looked for the redemption of Israel.", [.«israel-douay», .«jerusalem», .«lord», .«lord-douay»], []⟩, -- Luk.2.38
+  ⟨"And she was a widow until fourscore and four years; who departed not from the temple, by fastings and prayers serving night and day.", [.«anna»], []⟩, -- Luk.2.37
+  ⟨"Now she, at the same hour, coming in, confessed to the Lord; and spoke of him to all that looked for the redemption of Israel.", [.«anna», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Luk.2.38
   ⟨"And after they had performed all things according to the law of the Lord, they returned into Galilee, to their city Nazareth.", [.«galilee», .«galilee-douay», .«lord», .«lord-douay», .«nazareth»], []⟩, -- Luk.2.39
   ⟨"And the child grew, and waxed strong, full of wisdom; and the grace of God was in him.", [.«god», .«lord»], []⟩, -- Luk.2.40
   ⟨"And his parents went every year to Jerusalem, at the solemn day of the pasch,", [.«jerusalem», .«jerusalem-douay», .«passover»], []⟩, -- Luk.2.41
-  ⟨"And when he was twelve years old, they going up into Jerusalem, according to the custom of the feast,", [.«jerusalem-douay»], []⟩, -- Luk.2.42
-  ⟨"And having fulfilled the days, when they returned, the child Jesus remained in Jerusalem; and his parents knew it not.", [.«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay», .«joseph-g2501g»], []⟩, -- Luk.2.43
+  ⟨"And when he was twelve years old, they going up into Jerusalem, according to the custom of the feast,", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.2.42
+  ⟨"And having fulfilled the days, when they returned, the child Jesus remained in Jerusalem; and his parents knew it not.", [.«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay», .«joseph-g2501g», .«mary»], []⟩, -- Luk.2.43
   ⟨"And thinking that he was in the company, they came a day’s journey, and sought him among their kinsfolks and acquaintance.", [], []⟩, -- Luk.2.44
   ⟨"And not finding him, they returned into Jerusalem, seeking him.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.2.45
   ⟨"And it came to pass, that, after three days, they found him in the temple, sitting in the midst of the doctors, hearing them, and asking them questions.", [], []⟩, -- Luk.2.46
   ⟨"And all that heard him were astonished at his wisdom and his answers.", [], []⟩, -- Luk.2.47
-  ⟨"And seeing him, they wondered. And his mother said to him: Son, why hast thou done so to us? behold thy father and I have sought thee sorrowing.", [], []⟩, -- Luk.2.48
+  ⟨"And seeing him, they wondered. And his mother said to him: Son, why hast thou done so to us? behold thy father and I have sought thee sorrowing.", [.«mary»], []⟩, -- Luk.2.48
   ⟨"And he said to them: How is it that you sought me? did you not know, that I must be about my father’s business?", [], []⟩, -- Luk.2.49
   ⟨"And they understood not the word that he spoke unto them.", [], []⟩, -- Luk.2.50
-  ⟨"And he went down with them, and came to Nazareth, and was subject to them. And his mother kept all these words in her heart.", [.«nazareth»], []⟩, -- Luk.2.51
+  ⟨"And he went down with them, and came to Nazareth, and was subject to them. And his mother kept all these words in her heart.", [.«mary», .«nazareth»], []⟩, -- Luk.2.51
   ⟨"And Jesus advanced in wisdom, and age, and grace with God and men.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩ -- Luk.2.52
 ]
 
 def chapter3 : Chapter := #[
   ⟨"Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea, and the country of Trachonitis, and Lysanias tetrarch of Abilina;", [.«abilene», .«abilina», .«caesar», .«galilee», .«galilee-douay», .«herod», .«jetur-h3195h», .«judea», .«judea-douay», .«lysanias», .«philip-douay», .«philip-g5376i», .«pilate», .«tiberius», .«trachonitis»], []⟩, -- Luk.3.1
   ⟨"Under the high priests Annas and Caiphas; the word of the Lord was made unto John, the son of Zachary, in the desert.", [.«annas», .«caiaphas», .«caiphas», .«john», .«john-douay», .«lord», .«lord-douay», .«zachary», .«zechariah»], [.«Jordan River»]⟩, -- Luk.3.2
-  ⟨"And he came into all the country about the Jordan, preaching the baptism of penance for the remission of sins;", [.«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Wells & water», .«Jordan River»]⟩, -- Luk.3.3
+  ⟨"And he came into all the country about the Jordan, preaching the baptism of penance for the remission of sins;", [.«john», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Wells & water», .«Jordan River»]⟩, -- Luk.3.3
   ⟨"As it was written in the book of the sayings of Isaias the prophet: A voice of one crying in the wilderness: Prepare ye the way of the Lord, make straight his paths.", [.«isaiah», .«isaias», .«lord», .«lord-douay»], [.«Jordan River»]⟩, -- Luk.3.4
-  ⟨"Every valley shall be filled; and every mountain and hill shall be brought low; and the crooked shall be made straight; and the rough ways plain;", [], []⟩, -- Luk.3.5
-  ⟨"And all flesh shall see the salvation of God.", [.«god», .«lord»], []⟩, -- Luk.3.6
-  ⟨"He said therefore to the multitudes that went forth to be baptized by him: Ye offspring of vipers, who hath shewed you to flee from the wrath to come?", [], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.3.7
-  ⟨"Bring forth therefore fruits worthy of penance; and do not begin to say, We have Abraham for our father. For I say unto you, that God is able of these stones to raise up children to Abraham.", [.«abraham», .«abraham-douay», .«god», .«lord»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.8
-  ⟨"For now the axe is laid to the root of the trees. Every tree therefore that bringeth not forth good fruit, shall be cut down and cast into the fire.", [], []⟩, -- Luk.3.9
-  ⟨"And the people asked him, saying: What then shall we do?", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.10
-  ⟨"And he answering, said to them: He that hath two coats, let him give to him that hath none; and he that hath meat, let him do in like manner.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.11
-  ⟨"And the publicans also came to be baptized, and said to him: Master, what shall we do?", [], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.3.12
-  ⟨"But he said to them: Do nothing more than that which is appointed you.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.13
-  ⟨"And the soldiers also asked him, saying: And what shall we do? And he said to them: Do violence to no man; neither calumniate any man; and be content with your pay.", [], []⟩, -- Luk.3.14
+  ⟨"Every valley shall be filled; and every mountain and hill shall be brought low; and the crooked shall be made straight; and the rough ways plain;", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.5
+  ⟨"And all flesh shall see the salvation of God.", [.«god», .«lord»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.6
+  ⟨"He said therefore to the multitudes that went forth to be baptized by him: Ye offspring of vipers, who hath shewed you to flee from the wrath to come?", [.«john»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.3.7
+  ⟨"Bring forth therefore fruits worthy of penance; and do not begin to say, We have Abraham for our father. For I say unto you, that God is able of these stones to raise up children to Abraham.", [.«abraham», .«abraham-douay», .«god», .«john», .«lord»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.8
+  ⟨"For now the axe is laid to the root of the trees. Every tree therefore that bringeth not forth good fruit, shall be cut down and cast into the fire.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.9
+  ⟨"And the people asked him, saying: What then shall we do?", [.«john»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.10
+  ⟨"And he answering, said to them: He that hath two coats, let him give to him that hath none; and he that hath meat, let him do in like manner.", [.«john»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.11
+  ⟨"And the publicans also came to be baptized, and said to him: Master, what shall we do?", [.«john»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.3.12
+  ⟨"But he said to them: Do nothing more than that which is appointed you.", [.«john»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.13
+  ⟨"And the soldiers also asked him, saying: And what shall we do? And he said to them: Do violence to no man; neither calumniate any man; and be content with your pay.", [.«john»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.14
   ⟨"And as the people were of opinion, and all were thinking in their hearts of John, that perhaps he might be the Christ;", [.«jesus», .«john», .«john-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.15
-  ⟨"John answered, saying unto all: I indeed baptize you with water; but there shall come one mightier that I, the latchet of whose shoes I am not worthy to loose: he shall baptize you with the Holy Ghost, and with fire:", [.«john», .«john-douay»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.3.16
-  ⟨"Whose fan is in his hand, and he will purge his floor, and will gather the wheat into his barn; but the chaff he will burn with unquenchable fire.", [], []⟩, -- Luk.3.17
-  ⟨"And many other things exhorting, did he preach to the people.", [], []⟩, -- Luk.3.18
-  ⟨"But Herod the tetrarch, when he was reproved by him for Herodias, his brother’s wife, and for all the evils which Herod had done;", [.«herod», .«herodias», .«philip-g5376h»], []⟩, -- Luk.3.19
+  ⟨"John answered, saying unto all: I indeed baptize you with water; but there shall come one mightier than I, the latchet of whose shoes I am not worthy to loose: he shall baptize you with the Holy Ghost, and with fire:", [.«john», .«john-douay»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.3.16
+  ⟨"Whose fan is in his hand, and he will purge his floor, and will gather the wheat into his barn; but the chaff he will burn with unquenchable fire.", [.«john»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.17
+  ⟨"And many other things exhorting, did he preach to the people.", [.«john»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.3.18
+  ⟨"But Herod the tetrarch, when he was reproved by him for Herodias, his brother’s wife, and for all the evils which Herod had done;", [.«herod», .«herodias», .«john», .«philip-g5376h»], []⟩, -- Luk.3.19
   ⟨"He added this also above all, and shut up John in prison.", [.«john», .«john-douay»], []⟩, -- Luk.3.20
   ⟨"Now it came to pass, when all the people were baptized, that Jesus also being baptized and praying, heaven was opened;", [.«jesus», .«jesus-douay»], [.«Wells & water», .«Jordan River»]⟩, -- Luk.3.21
   ⟨"And the Holy Ghost descended in a bodily shape, as a dove upon him; and a voice came from heaven: Thou art my beloved Son; in thee I am well pleased.", [], [.«Jordan River»]⟩, -- Luk.3.22
-  ⟨"And Jesus himself was beginning about the age of thirty years; being (as it was supposed) the son of Joseph, who was of Heli, who was of Mathat,", [.«heli», .«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501g», .«mathat»], []⟩, -- Luk.3.23
-  ⟨"Who was of Levi, who was of Melchi, who was of Janne, who was of Joseph,", [.«jannai», .«janne», .«joseph-douay», .«joseph-g2501j», .«levi-douay», .«levi-g3017g», .«matthat», .«melchi»], []⟩, -- Luk.3.24
+  ⟨"And Jesus himself was beginning about the age of thirty years; being (as it was supposed) the son of Joseph, who was of Heli, who was of Mathat,", [.«heli», .«jesus», .«jesus-douay», .«joseph-douay», .«joseph-g2501g», .«mathat», .«matthat»], []⟩, -- Luk.3.23
+  ⟨"Who was of Levi, who was of Melchi, who was of Janne, who was of Joseph,", [.«jannai», .«janne», .«joseph-douay», .«joseph-g2501j», .«levi-douay», .«levi-g3017g», .«melchi»], []⟩, -- Luk.3.24
   ⟨"Who was of Mathathias, who was of Amos, who was of Nahum, who was of Hesli, who was of Nagge,", [.«amos-douay», .«amos-g0301g», .«esli», .«hesli», .«mathathias», .«mattathias», .«naggai», .«nahum»], []⟩, -- Luk.3.25
   ⟨"Who was of Mahath, who was of Mathathias, who was of Semei, who was of Joseph, who was of Juda,", [.«joda», .«josech», .«joseph-douay», .«juda», .«maath», .«mathathias», .«mattathias-g3161h», .«semein»], []⟩, -- Luk.3.26
   ⟨"Who was of Joanna, who was of Reza, who was of Zorobabel, who was of Salathiel, who was of Neri,", [.«joanan», .«neri», .«reza», .«rhesa», .«salathiel», .«shealtiel-g4528g», .«zerubbabel-g2216g», .«zorobabel»], []⟩, -- Luk.3.27
@@ -210,9 +210,9 @@ def chapter4 : Chapter := #[
   ⟨"And all gave testimony to him: and they wondered at the words of grace that proceeded from his mouth, and they said: Is not this the son of Joseph?", [.«joseph-douay», .«joseph-g2501g»], []⟩, -- Luk.4.22
   ⟨"And he said to them: Doubtless you will say to me this similitude: Physician, heal thyself: as great things as we have heard done in Capharnaum, do also here in thy own country.", [.«capernaum», .«capharnaum»], []⟩, -- Luk.4.23
   ⟨"And he said: Amen I say to you, that no prophet is accepted in his own country.", [], []⟩, -- Luk.4.24
-  ⟨"In truth I say to you, there were many widows in the days of Elias in Israel, when heaven was shut up three years and six months, when there was a great famine throughout all the earth.", [.«elias», .«elijah», .«israel», .«israel-douay»], []⟩, -- Luk.4.25
-  ⟨"And to none of them was Elias sent, but to Sarepta of Sidon, to a widow woman.", [.«elias», .«elijah», .«sidon», .«sidon-douay», .«zarephath»], []⟩, -- Luk.4.26
-  ⟨"And there were many lepers in Israel in the time of Eliseus the prophet: and none of them was cleansed but Naaman the Syrian.", [.«eliseus», .«elisha», .«israel», .«israel-douay», .«naaman», .«syria», .«syrian»], []⟩, -- Luk.4.27
+  ⟨"In truth I say to you, there were many widows in the days of Elias in Israel, when heaven was shut up three years and six months, when there was a great famine throughout all the earth.", [.«elias», .«elijah», .«israel», .«israel-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.4.25
+  ⟨"And to none of them was Elias sent, but to Sarepta of Sidon, to a widow woman.", [.«elias», .«elijah», .«sidon», .«sidon-douay», .«zarephath»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.4.26
+  ⟨"And there were many lepers in Israel in the time of Eliseus the prophet: and none of them was cleansed but Naaman the Syrian.", [.«eliseus», .«elisha», .«israel», .«israel-douay», .«naaman», .«syria», .«syrian»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.4.27
   ⟨"And all they in the synagogue, hearing these things, were filled with anger.", [], []⟩, -- Luk.4.28
   ⟨"And they rose up and thrust him out of the city; and they brought him to the brow of the hill, whereon their city was built, that they might cast him down headlong.", [], []⟩, -- Luk.4.29
   ⟨"But he passing through the midst of them, went his way.", [], []⟩, -- Luk.4.30
@@ -223,27 +223,27 @@ def chapter4 : Chapter := #[
   ⟨"And Jesus rebuked him, saying: Hold thy peace, and go out of him. And when the devil had thrown him into the midst, he went out of him, and hurt him not at all.", [.«jesus», .«jesus-douay», .«man-in-synagogue»], []⟩, -- Luk.4.35
   ⟨"And there came fear upon all, and they talked among themselves, saying: What word is this, for with authority and power he commandeth the unclean spirits, and they go out?", [], []⟩, -- Luk.4.36
   ⟨"And the fame of him was published into every place of the country.", [], []⟩, -- Luk.4.37
-  ⟨"And Jesus rising up out of the synagogue, went into Simon’s house. And Simon’s wife’s mother was taken with a great fever, and they besought him for her.", [.«jesus-douay», .«motherinlaw-of-peter», .«peter», .«simon-douay»], []⟩, -- Luk.4.38
+  ⟨"And Jesus rising up out of the synagogue, went into Simon’s house. And Simon’s wife’s mother was taken with a great fever, and they besought him for her.", [.«jesus», .«jesus-douay», .«motherinlaw-of-peter», .«peter», .«simon-douay»], []⟩, -- Luk.4.38
   ⟨"And standing over her, he commanded the fever, and it left her. And immediately rising, she ministered to them.", [], []⟩, -- Luk.4.39
   ⟨"And when the sun was down, all they that had any sick with divers diseases, brought them to him. But he laying his hands on every one of them, healed them.", [], []⟩, -- Luk.4.40
   ⟨"And devils went out from many, crying out and saying: Thou art the Son of God. And rebuking them he suffered them not to speak, for they knew that he was Christ.", [.«god», .«jesus», .«lord»], []⟩, -- Luk.4.41
   ⟨"And when it was day, going out he went into a desert place, and the multitudes sought him, and came unto him: and they stayed him that he should not depart from them.", [], []⟩, -- Luk.4.42
   ⟨"To whom he said: To other cities also I must preach the kingdom of God: for therefore am I sent.", [.«god», .«lord»], []⟩, -- Luk.4.43
-  ⟨"And he was preaching in the synagogues of Galilee.", [.«galilee», .«galilee-douay», .«judea»], []⟩ -- Luk.4.44
+  ⟨"And he was preaching in the synagogues of Galilee.", [.«galilee», .«galilee-douay»], []⟩ -- Luk.4.44
 ]
 
 def chapter5 : Chapter := #[
-  ⟨"And it came to pass, that when the multitudes pressed upon him to hear the word of God, he stood by the lake of Genesareth,", [.«chinnereth», .«genesareth», .«god», .«lord»], [.«Rivers & crossings», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.1
+  ⟨"And it came to pass, that when the multitudes pressed upon him to hear the word of God, he stood by the lake of Genesareth,", [.«chinnereth», .«genesareth», .«god», .«jesus», .«lord»], [.«Rivers & crossings», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.1
   ⟨"And saw two ships standing by the lake: but the fishermen were gone out of them, and were washing their nets.", [], [.«Ships & boats», .«Rivers & crossings», .«Fish & fishing», .«Sea of Galilee», .«Story passages»]⟩, -- Luk.5.2
-  ⟨"And going into one of the ships that was Simon’s, he desired him to draw back a little from the land. And sitting he taught the multitudes out of the ship.", [.«peter», .«simon-douay»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Luk.5.3
-  ⟨"Now when he had ceased to speak, he said to Simon: Launch out into the deep, and let down your nets for a draught.", [.«peter», .«simon-douay»], [.«Voyages & harbours», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.4
-  ⟨"And Simon answering said to him: Master, we have labored all the night, and have taken nothing: but at thy word I will let down the net.", [.«peter», .«simon-douay»], [.«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.5
-  ⟨"And when they had done this, they enclosed a very great multitude of fishes, and their net broke.", [], [.«Fish & fishing», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.6
-  ⟨"And they beckoned to their partners that were in the other ship, that they should come and help them. And they came, and filled both the ships, so that they were almost sinking.", [], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Luk.5.7
+  ⟨"And going into one of the ships that was Simon’s, he desired him to draw back a little from the land. And sitting he taught the multitudes out of the ship.", [.«jesus», .«peter», .«simon-douay»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Luk.5.3
+  ⟨"Now when he had ceased to speak, he said to Simon: Launch out into the deep, and let down your nets for a draught.", [.«jesus», .«peter», .«simon-douay»], [.«Voyages & harbours», .«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.4
+  ⟨"And Simon answering said to him: Master, we have labored all the night, and have taken nothing: but at thy word I will let down the net.", [.«jesus», .«peter», .«simon-douay»], [.«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.5
+  ⟨"And when they had done this, they enclosed a very great multitude of fishes, and their net broke.", [.«peter»], [.«Fish & fishing», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.6
+  ⟨"And they beckoned to their partners that were in the other ship, that they should come and help them. And they came, and filled both the ships, so that they were almost sinking.", [.«james», .«john-g2491h», .«peter»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Luk.5.7
   ⟨"Which when Simon Peter saw, he fell down at Jesus’ knees, saying: Depart from me, for I am a sinful man, O Lord.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«peter», .«simon-douay»], [.«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.8
-  ⟨"For he was wholly astonished, and all that were with him, at the draught of the fishes which they had taken.", [], [.«Fish & fishing», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.9
+  ⟨"For he was wholly astonished, and all that were with him, at the draught of the fishes which they had taken.", [.«peter»], [.«Fish & fishing», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.9
   ⟨"And so were also James and John the sons of Zebedee, who were Simon’s partners. And Jesus saith to Simon: Fear not: from henceforth thou shalt catch men.", [.«james», .«jesus», .«jesus-douay», .«john-douay», .«john-g2491h», .«peter», .«simon-douay», .«zebedee»], [.«Sea of Galilee», .«Fish & fishing», .«Ships & boats», .«Story passages»]⟩, -- Luk.5.10
-  ⟨"And having brought their ships to land, leaving all things, they followed him.", [], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Luk.5.11
+  ⟨"And having brought their ships to land, leaving all things, they followed him.", [.«james», .«jesus», .«john-g2491h», .«peter»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing», .«Story passages»]⟩, -- Luk.5.11
   ⟨"And it came to pass, when he was in a certain city, behold a man full of leprosy, who seeing Jesus, and falling on his face, besought him, saying: Lord, if thou wilt, thou canst make me clean.", [.«jesus», .«jesus-douay», .«leper-cleansed», .«lord», .«lord-douay»], []⟩, -- Luk.5.12
   ⟨"And stretching forth his hand, he touched him, saying: I will. Be thou cleansed. And immediately the leprosy departed from him.", [.«leper-cleansed»], []⟩, -- Luk.5.13
   ⟨"And he charged him that he should tell no man, but, Go, shew thyself to the priest, and offer for thy cleansing according as Moses commanded, for a testimony to them.", [.«leper-cleansed», .«moses», .«moses-douay»], []⟩, -- Luk.5.14
@@ -269,7 +269,7 @@ def chapter5 : Chapter := #[
   ⟨"To whom he said: Can you make the children of the bridegroom fast, whilst the bridegroom is with them?", [], []⟩, -- Luk.5.34
   ⟨"But the days will come, when the bridegroom shall be taken away from them, then shall they fast in those days.", [], []⟩, -- Luk.5.35
   ⟨"And he spoke also a similitude to them: That no man putteth a piece from a new garment upon an old garment; otherwise he both rendeth the new, and the piece taken from the new agreeth not with the old.", [], []⟩, -- Luk.5.36
-  ⟨"And no man putteth new wine into old bottle: otherwise the new wine will break the bottles, and it will be spilled, and the bottles will be lost.", [], []⟩, -- Luk.5.37
+  ⟨"And no man putteth new wine into old bottles: otherwise the new wine will break the bottles, and it will be spilled, and the bottles will be lost.", [], []⟩, -- Luk.5.37
   ⟨"But new wine must be put into new bottles; and both are preserved.", [], []⟩, -- Luk.5.38
   ⟨"And no man drinking old, hath presently a mind to new: for he saith, The old is better.", [], []⟩ -- Luk.5.39
 ]
@@ -289,7 +289,7 @@ def chapter6 : Chapter := #[
   ⟨"And it came to pass in those days, that he went out into a mountain to pray, and he passed the whole night in the prayer of God.", [.«god», .«lord»], []⟩, -- Luk.6.12
   ⟨"And when day was come, he called unto him his disciples; and he chose twelve of them (whom also he named apostles).", [], []⟩, -- Luk.6.13
   ⟨"Simon, whom he surnamed Peter, and Andrew his brother, James and John, Philip and Bartholomew,", [.«andrew», .«bartholomew», .«james», .«john-douay», .«john-g2491h», .«peter», .«philip-douay», .«philip-g5376g», .«simon-douay»], []⟩, -- Luk.6.14
-  ⟨"Matthew and Thomas, James the son of Alpheus, and Simon who is called Zelotes,", [.«alphaeus», .«james-g2385h», .«matthew», .«simon-douay», .«simon-g4613g», .«thomas», .«zelotes»], []⟩, -- Luk.6.15
+  ⟨"Matthew and Thomas, James the son of Alpheus, and Simon who is called Zelotes,", [.«alphaeus», .«james-g2385h», .«matthew», .«simon-douay», .«simon-g4613g», .«thomas», .«zealot», .«zelotes»], []⟩, -- Luk.6.15
   ⟨"And Jude, the brother of James, and Judas Iscariot, who was the traitor.", [.«james-g2385j», .«judas», .«judas-douay», .«judas-g2455g»], []⟩, -- Luk.6.16
   ⟨"And coming down with them, he stood in a plain place, and the company of his disciples, and a very great multitude of people from all Judea and Jerusalem, and the sea coast both of Tyre and Sidon,", [.«jerusalem», .«jerusalem-douay», .«judea», .«judea-douay», .«sidon», .«sidon-douay», .«tyre», .«tyre-douay»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Luk.6.17
   ⟨"Who were come to hear him, and to be healed of their diseases. And they that were troubled with unclean spirits, were cured.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.6.18
@@ -337,11 +337,11 @@ def chapter7 : Chapter := #[
   ⟨"For I also am a man subject to authority, having under me soldiers: and I say to one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doth it.", [.«centurion-capernaum»], []⟩, -- Luk.7.8
   ⟨"Which Jesus hearing, marvelled: and turning about to the multitude that followed him, he said: Amen I say to you, I have not found so great faith, not even in Israel.", [.«centurion-capernaum», .«israel», .«israel-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.7.9
   ⟨"And they who were sent, being returned to the house, found the servant whole who had been sick.", [.«centurion-capernaum», .«servant-capernaum»], []⟩, -- Luk.7.10
-  ⟨"And it came to pass afterwards, that he went into a city that is called Naim; and there went with him his disciples, and a great multitude.", [.«naim», .«nain»], []⟩, -- Luk.7.11
-  ⟨"And when he came nigh to the gate of the city, behold a dead man was carried out, the only son of his mother; and she was a widow: and a great multitude of the city was with her.", [], []⟩, -- Luk.7.12
-  ⟨"Whom when the Lord had seen, being moved with mercy towards her, he said to her: Weep not.", [.«lord», .«lord-douay»], []⟩, -- Luk.7.13
-  ⟨"And he came near and touched the bier. And they that carried it, stood still. And he said: Young man, I say to thee, arise.", [], []⟩, -- Luk.7.14
-  ⟨"And he that was dead, sat up, and began to speak. And he gave him to his mother.", [], []⟩, -- Luk.7.15
+  ⟨"And it came to pass afterwards, that he went into a city that is called Naim; and there went with him his disciples, and a great multitude.", [.«jesus», .«naim», .«nain»], []⟩, -- Luk.7.11
+  ⟨"And when he came nigh to the gate of the city, behold a dead man was carried out, the only son of his mother; and she was a widow: and a great multitude of the city was with her.", [.«son-naim», .«widow-naim»], []⟩, -- Luk.7.12
+  ⟨"Whom when the Lord had seen, being moved with mercy towards her, he said to her: Weep not.", [.«jesus», .«lord», .«lord-douay», .«widow-naim»], []⟩, -- Luk.7.13
+  ⟨"And he came near and touched the bier. And they that carried it, stood still. And he said: Young man, I say to thee, arise.", [.«jesus», .«son-naim»], []⟩, -- Luk.7.14
+  ⟨"And he that was dead, sat up, and began to speak. And he gave him to his mother.", [.«jesus», .«son-naim», .«widow-naim»], []⟩, -- Luk.7.15
   ⟨"And there came a fear on them all: and they glorified God, saying: A great prophet is risen up among us: and, God hath visited his people.", [.«god», .«lord»], []⟩, -- Luk.7.16
   ⟨"And this rumour of him went forth throughout all Judea, and throughout all the country round about.", [.«judea», .«judea-douay»], []⟩, -- Luk.7.17
   ⟨"And John’s disciples told him of all these things.", [.«john», .«john-douay»], []⟩, -- Luk.7.18
@@ -354,7 +354,7 @@ def chapter7 : Chapter := #[
   ⟨"But what went you out to see? a man clothed in soft garments? Behold they that are in costly apparel and live delicately, are in the houses of kings.", [], []⟩, -- Luk.7.25
   ⟨"But what went you out to see? a prophet? Yea, I say to you, and more than a prophet.", [], []⟩, -- Luk.7.26
   ⟨"This is he of whom it is written: Behold I send my angel before thy face, who shall prepare thy way before thee.", [], []⟩, -- Luk.7.27
-  ⟨"For I say to you: Amongst those that are born of women, there is not a greater prophet that John the Baptist. But he that is the lesser in the kingdom of God, is greater than he.", [.«baptist», .«god», .«john», .«john-douay», .«lord»], []⟩, -- Luk.7.28
+  ⟨"For I say to you: Amongst those that are born of women, there is not a greater prophet than John the Baptist. But he that is the lesser in the kingdom of God, is greater than he.", [.«baptist», .«god», .«john», .«john-douay», .«lord»], []⟩, -- Luk.7.28
   ⟨"And all the people hearing, and the publicans, justified God, being baptized with John’s baptism.", [.«god», .«john», .«john-douay», .«lord»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.7.29
   ⟨"But the Pharisees and the lawyers despised the counsel of God against themselves, being not baptized by him.", [.«god», .«lord», .«pharisee», .«pharisees»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.7.30
   ⟨"And the Lord said: Whereunto then shall I liken the men of this generation? and to what are they like?", [.«lord», .«lord-douay»], []⟩, -- Luk.7.31
@@ -370,9 +370,9 @@ def chapter7 : Chapter := #[
   ⟨"A certain creditor had two debtors, the one who owed five hundred pence, and the other fifty.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.41
   ⟨"And whereas they had not wherewith to pay, he forgave them both. Which therefore of the two loveth him most?", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.42
   ⟨"Simon answering, said: I suppose that he to whom he forgave most. And he said to him: Thou hast judged rightly.", [.«simon-douay», .«simon-pharisee»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.43
-  ⟨"And turning to the woman, he said unto Simon: Dost thou see this woman? I entered into thy house, thou gavest me no water for my feet; but she with tears hath washed my feet, and with her hairs hath wiped them.", [.«simon-douay», .«simon-pharisee», .«woman-at-simons-table»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.7.44
-  ⟨"Thou gavest me no kiss; but she, since she came in, hath not ceased to kiss my feet.", [.«woman-at-simons-table»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.45
-  ⟨"My head with oil thou didst not anoint; but she with ointment hath anointed my feet.", [.«woman-at-simons-table»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.46
+  ⟨"And turning to the woman, he said unto Simon: Dost thou see this woman? I entered into thy house, thou gavest me no water for my feet; but she with tears hath washed my feet, and with her hairs hath wiped them.", [.«jesus», .«simon-douay», .«simon-pharisee», .«woman-at-simons-table»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.7.44
+  ⟨"Thou gavest me no kiss; but she, since she came in, hath not ceased to kiss my feet.", [.«jesus», .«woman-at-simons-table»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.45
+  ⟨"My head with oil thou didst not anoint; but she with ointment hath anointed my feet.", [.«jesus», .«woman-at-simons-table»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.46
   ⟨"Wherefore I say to thee: Many sins are forgiven her, because she hath loved much. But to whom less is forgiven, he loveth less.", [.«woman-at-simons-table»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.7.47
   ⟨"And he said to her: Thy sins are forgiven thee.", [.«woman-at-simons-table»], []⟩, -- Luk.7.48
   ⟨"And they that sat at meat with him began to say within themselves: Who is this that forgiveth sins also?", [.«woman-at-simons-table»], []⟩, -- Luk.7.49
@@ -401,22 +401,22 @@ def chapter8 : Chapter := #[
   ⟨"And his mother and brethren came unto him; and they could not come at him for the crowd.", [], []⟩, -- Luk.8.19
   ⟨"And it was told him: Thy mother and thy brethren stand without, desiring to see thee.", [], []⟩, -- Luk.8.20
   ⟨"Who answering, said to them: My mother and my brethren are they who hear the word of God, and do it.", [.«god», .«lord»], []⟩, -- Luk.8.21
-  ⟨"And it came to pass on a certain day that he went into a little ship with his disciples, and he said to them: Let us go over to the other side of the lake. And they launched forth.", [], [.«Ships & boats», .«Voyages & harbours», .«Rivers & crossings», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.22
-  ⟨"And when they were sailing, he slept; and there came down a storm of wind upon the lake, and they were filled, and were in danger.", [], [.«Voyages & harbours», .«Rivers & crossings», .«Floods & storms», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Luk.8.23
-  ⟨"And they came and awaked him, saying: Master, we perish. But he arising, rebuked the wind and the rage of the water; and it ceased, and there was a calm.", [], [.«Wells & water», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.24
-  ⟨"And he said to them: Where is your faith? Who being afraid, wondered, saying one to another: Who is this, (think you), that he commandeth both the winds and the sea, and they obey him?", [], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.25
-  ⟨"And they sailed to the country of the Gerasens, which is over against Galilee.", [.«galilee», .«galilee-douay», .«gerasa», .«gerasens»], [.«Voyages & harbours», .«Sea of Galilee», .«Ships & boats»]⟩, -- Luk.8.26
-  ⟨"And when he was come forth to the land, there met him a certain man who had a devil now a very long time, and he wore no clothes, neither did he abide in a house, but in the sepulchres.", [.«man-gerasa»], []⟩, -- Luk.8.27
-  ⟨"And when he saw Jesus, he fell down before him; and crying out with a loud voice, he said: What have I to do with thee, Jesus, Son of the most high God? I beseech thee, do not torment me.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-gerasa»], []⟩, -- Luk.8.28
-  ⟨"For he commanded the unclean spirit to go out of the man. For many times it seized him, and he was bound with chains, and kept in fetters; and breaking the bonds, he was driven by the devil into the deserts.", [.«man-gerasa»], []⟩, -- Luk.8.29
-  ⟨"And Jesus asked him, saying: What is thy name? But he said: Legion; because many devils were entered into him.", [.«jesus», .«jesus-douay», .«legion», .«man-gerasa»], []⟩, -- Luk.8.30
+  ⟨"And it came to pass on a certain day that he went into a little ship with his disciples, and he said to them: Let us go over to the other side of the lake. And they launched forth.", [.«chinnereth», .«jesus»], [.«Ships & boats», .«Voyages & harbours», .«Rivers & crossings», .«Sea of Galilee», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.22
+  ⟨"And when they were sailing, he slept; and there came down a storm of wind upon the lake, and they were filled, and were in danger.", [.«chinnereth», .«jesus»], [.«Voyages & harbours», .«Rivers & crossings», .«Floods & storms», .«Sea of Galilee», .«Ships & boats», .«Story passages»]⟩, -- Luk.8.23
+  ⟨"And they came and awaked him, saying: Master, we perish. But he arising, rebuked the wind and the rage of the water; and it ceased, and there was a calm.", [.«jesus»], [.«Wells & water», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.24
+  ⟨"And he said to them: Where is your faith? Who being afraid, wondered, saying one to another: Who is this, (think you), that he commandeth both the winds and the sea, and they obey him?", [.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»]⟩, -- Luk.8.25
+  ⟨"And they sailed to the country of the Gerasens, which is over against Galilee.", [.«chinnereth», .«galilee», .«galilee-douay», .«gerasa», .«gerasens», .«jesus»], [.«Voyages & harbours», .«Sea of Galilee», .«Ships & boats»]⟩, -- Luk.8.26
+  ⟨"And when he was come forth to the land, there met him a certain man who had a devil now a very long time, and he wore no clothes, neither did he abide in a house, but in the sepulchres.", [.«jesus», .«man-gerasa»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.8.27
+  ⟨"And when he saw Jesus, he fell down before him; and crying out with a loud voice, he said: What have I to do with thee, Jesus, Son of the most high God? I beseech thee, do not torment me.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-gerasa»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.8.28
+  ⟨"For he commanded the unclean spirit to go out of the man. For many times it seized him, and he was bound with chains, and kept in fetters; and breaking the bonds, he was driven by the devil into the deserts.", [.«jesus», .«man-gerasa»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.8.29
+  ⟨"And Jesus asked him, saying: What is thy name? But he said: Legion; because many devils were entered into him.", [.«jesus», .«jesus-douay», .«legion», .«man-gerasa»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.8.30
   ⟨"And they besought him that he would not command them to go into the abyss.", [], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Luk.8.31
-  ⟨"And there was there a herd of many swine feeding on the mountain; and they besought him that he would suffer them to enter into them. And he suffered them.", [], [.«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Luk.8.32
-  ⟨"The devils therefore went out of the man, and entered into the swine; and the herd ran violently down a steep place into the lake, and were stifled.", [.«man-gerasa»], [.«Rivers & crossings», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Luk.8.33
+  ⟨"And there was there a herd of many swine feeding on the mountain; and they besought him that he would suffer them to enter into them. And he suffered them.", [.«jesus»], [.«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Luk.8.32
+  ⟨"The devils therefore went out of the man, and entered into the swine; and the herd ran violently down a steep place into the lake, and were stifled.", [.«chinnereth», .«legion», .«man-gerasa»], [.«Rivers & crossings», .«Water in the Synoptic Gospels», .«Sea of Galilee»]⟩, -- Luk.8.33
   ⟨"Which when they that fed them saw done, they fled away, and told it in the city and in the villages.", [.«herdsmen-gerasa»], [.«Sea of Galilee»]⟩, -- Luk.8.34
   ⟨"And they went out to see what was done; and they came to Jesus, and found the man, out of whom the devils were departed, sitting at his feet, clothed, and in his right mind; and they were afraid.", [.«jesus», .«jesus-douay», .«man-gerasa»], [.«Sea of Galilee»]⟩, -- Luk.8.35
   ⟨"And they also that had seen, told them how he had been healed from the legion.", [.«legion», .«man-gerasa»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.36
-  ⟨"And all the multitude of the country of the Gerasens besought him to depart from them; for they were taken with great fear. And he, going up into the ship, returned back again.", [.«gerasa», .«gerasens»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.37
+  ⟨"And all the multitude of the country of the Gerasens besought him to depart from them; for they were taken with great fear. And he, going up into the ship, returned back again.", [.«gerasa», .«gerasens», .«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.37
   ⟨"Now the man, out of whom the devils were departed, besought him that he might be with him. But Jesus sent him away, saying:", [.«jesus», .«jesus-douay», .«man-gerasa»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.38
   ⟨"Return to thy house, and tell how great things God hath done to thee. And he went through the whole city, publishing how great things Jesus had done to him.", [.«god», .«jesus», .«jesus-douay», .«lord», .«man-gerasa»], [.«Sea of Galilee», .«Story passages»]⟩, -- Luk.8.39
   ⟨"And it came to pass, that when Jesus was returned, the multitude received him: for they were all waiting for him.", [.«jesus», .«jesus-douay»], [.«Sea of Galilee»]⟩, -- Luk.8.40
@@ -445,16 +445,16 @@ def chapter9 : Chapter := #[
   ⟨"And whatsoever house you shall enter into, abide there, and depart not from thence.", [], []⟩, -- Luk.9.4
   ⟨"And whosoever will not receive you, when ye go out of that city, shake off even the dust of your feet, for a testimony against them.", [], []⟩, -- Luk.9.5
   ⟨"And going out, they went about through the towns, preaching the gospel, and healing every where.", [], []⟩, -- Luk.9.6
-  ⟨"Now Herod, the tetrarch, heard of all things that were done by him; and he was in a doubt, because it was said", [.«herod», .«john»], []⟩, -- Luk.9.7
-  ⟨"By some, that John was risen from the dead: but by other some, that Elias had appeared; and by others, that one of the old prophets was risen again.", [.«elias», .«elijah», .«john-douay»], []⟩, -- Luk.9.8
+  ⟨"Now Herod, the tetrarch, heard of all things that were done by him; and he was in a doubt, because it was said", [.«herod»], []⟩, -- Luk.9.7
+  ⟨"By some, that John was risen from the dead: but by other some, that Elias had appeared; and by others, that one of the old prophets was risen again.", [.«elias», .«elijah», .«john», .«john-douay»], []⟩, -- Luk.9.8
   ⟨"And Herod said: John I have beheaded; but who is this of whom I hear such things? And he sought to see him.", [.«herod», .«john», .«john-douay»], []⟩, -- Luk.9.9
-  ⟨"And the apostles, when they were returned, told him all they had done. And taking them, he went aside into a desert place, apart, which belongeth to Bethsaida.", [.«bethsaida»], []⟩, -- Luk.9.10
-  ⟨"Which when the people knew, they followed him; and he received them, and spoke to them of the kingdom of God, and healed them who had need of healing.", [.«god», .«lord»], []⟩, -- Luk.9.11
-  ⟨"Now the day began to decline. And the twelve came and said to him: Send away the multitude, that going into the towns and villages round about, they may lodge and get victuals; for we are here in a desert place.", [], [.«Fish & fishing»]⟩, -- Luk.9.12
-  ⟨"But he said to them: Give you them to eat. And they said: We have no more than five loaves and two fishes; unless perhaps we should go and buy food for all this multitude.", [], [.«Fish & fishing»]⟩, -- Luk.9.13
-  ⟨"Now there were about five thousand men. And he said to his disciples: Make them sit down by fifties in a company.", [], [.«Fish & fishing»]⟩, -- Luk.9.14
+  ⟨"And the apostles, when they were returned, told him all they had done. And taking them, he went aside into a desert place, apart, which belongeth to Bethsaida.", [.«bethsaida», .«jesus»], []⟩, -- Luk.9.10
+  ⟨"Which when the people knew, they followed him; and he received them, and spoke to them of the kingdom of God, and healed them who had need of healing.", [.«god», .«jesus», .«lord»], []⟩, -- Luk.9.11
+  ⟨"Now the day began to decline. And the twelve came and said to him: Send away the multitude, that going into the towns and villages round about, they may lodge and get victuals; for we are here in a desert place.", [.«bethsaida», .«jesus»], [.«Fish & fishing»]⟩, -- Luk.9.12
+  ⟨"But he said to them: Give you them to eat. And they said: We have no more than five loaves and two fishes; unless perhaps we should go and buy food for all this multitude.", [.«jesus»], [.«Fish & fishing»]⟩, -- Luk.9.13
+  ⟨"Now there were about five thousand men. And he said to his disciples: Make them sit down by fifties in a company.", [.«jesus»], [.«Fish & fishing»]⟩, -- Luk.9.14
   ⟨"And they did so; and made them all sit down.", [], [.«Fish & fishing»]⟩, -- Luk.9.15
-  ⟨"And taking the five loaves and the two fishes, he looked up to heaven, and blessed them; and he broke, and distributed to his disciples, to set before the multitude.", [], [.«Fish & fishing»]⟩, -- Luk.9.16
+  ⟨"And taking the five loaves and the two fishes, he looked up to heaven, and blessed them; and he broke, and distributed to his disciples, to set before the multitude.", [.«bethsaida», .«jesus»], [.«Fish & fishing»]⟩, -- Luk.9.16
   ⟨"And they did all eat, and were filled. And there were taken up of fragments that remained to them, twelve baskets.", [], [.«Fish & fishing»]⟩, -- Luk.9.17
   ⟨"And it came to pass, as he was alone praying, his disciples also were with him: and he asked them, saying: Whom do the people say that I am?", [], []⟩, -- Luk.9.18
   ⟨"But they answered, and said: John the Baptist; but some say Elias; and others say that one of the former prophets is risen again.", [.«baptist», .«elias», .«elijah», .«john», .«john-douay»], []⟩, -- Luk.9.19
@@ -482,7 +482,7 @@ def chapter9 : Chapter := #[
   ⟨"And Jesus answering, said: O faithless and perverse generation, how long shall I be with you, and suffer you? Bring hither thy son.", [.«boy-after-descent», .«father-after-descent», .«jesus», .«jesus-douay»], []⟩, -- Luk.9.41
   ⟨"And as he was coming to him, the devil threw him down, and tore him.", [.«boy-after-descent», .«jesus»], []⟩, -- Luk.9.42
   ⟨"And Jesus rebuked the unclean spirit, and cured the boy, and restored him to his father.", [.«boy-after-descent», .«father-after-descent», .«jesus», .«jesus-douay»], []⟩, -- Luk.9.43
-  ⟨"And all were astonished at the mighty power of God. But while all wondered at all the things he did, he said to his disciples: Lay you up in your hearts these words, for it shall come to pass, that the Son of man shall be delivered into the hands of men.", [.«god», .«lord»], []⟩, -- Luk.9.44
+  ⟨"And all were astonished at the mighty power of God. But while all wondered at all the things he did, he said to his disciples: Lay you up in your hearts these words, for it shall come to pass, that the Son of man shall be delivered into the hands of men.", [.«god», .«jesus», .«lord»], []⟩, -- Luk.9.44
   ⟨"But they understood not this word; and it was hid from them, so that they perceived it not. And they were afraid to ask him concerning this word.", [], []⟩, -- Luk.9.45
   ⟨"And there entered a thought into them, which of them should be greater.", [], []⟩, -- Luk.9.46
   ⟨"But Jesus seeing the thoughts of their heart, took a child and set him by him,", [.«jesus», .«jesus-douay»], []⟩, -- Luk.9.47
@@ -492,10 +492,10 @@ def chapter9 : Chapter := #[
   ⟨"And it came to pass, when the days of his assumption were accomplishing, that he steadfastly set his face to go to Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.9.51
   ⟨"And he sent messengers before his face; and going, they entered into a city of the Samaritans, to prepare for him.", [.«samaria», .«samaritans»], []⟩, -- Luk.9.52
   ⟨"And they received him not, because his face was of one going to Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.9.53
-  ⟨"And when his disciples James and John had seen this, they said: Lord, wilt thou that we command fire to come down from heaven, and consume them?", [.«elijah», .«james», .«john-douay», .«john-g2491h», .«lord», .«lord-douay»], []⟩, -- Luk.9.54
+  ⟨"And when his disciples James and John had seen this, they said: Lord, wilt thou that we command fire to come down from heaven, and consume them?", [.«james», .«john-douay», .«john-g2491h», .«lord», .«lord-douay»], []⟩, -- Luk.9.54
   ⟨"And turning, he rebuked them, saying: You know not of what spirit you are.", [], []⟩, -- Luk.9.55
   ⟨"The Son of man came not to destroy souls, but to save. And they went into another town.", [], []⟩, -- Luk.9.56
-  ⟨"And it came to pass, as they walked in the way, that a certain man said to him: I will follow thee withersoever thou goest.", [], []⟩, -- Luk.9.57
+  ⟨"And it came to pass, as they walked in the way, that a certain man said to him: I will follow thee whithersoever thou goest.", [], []⟩, -- Luk.9.57
   ⟨"Jesus said to him: The foxes have holes, and the birds of the air nests; but the Son of man hath not where to lay his head.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.9.58
   ⟨"But he said to another: Follow me. And he said: Lord, suffer me first to go, and to bury my father.", [.«lord», .«lord-douay»], []⟩, -- Luk.9.59
   ⟨"And Jesus said to him: Let the dead bury their dead: but go thou, and preach the kingdom of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Luk.9.60
@@ -521,26 +521,26 @@ def chapter10 : Chapter := #[
   ⟨"And thou, Capharnaum, which art exalted unto heaven, thou shalt be thrust down to hell.", [.«capernaum», .«capharnaum», .«sheol»], []⟩, -- Luk.10.15
   ⟨"He that heareth you, heareth me; and he that despiseth you, despiseth me; and he that despiseth me, despiseth him that sent me.", [], []⟩, -- Luk.10.16
   ⟨"And the seventy-two returned with joy, saying: Lord, the devils also are subject to us in thy name.", [.«lord», .«lord-douay»], []⟩, -- Luk.10.17
-  ⟨"And he said to them: I saw Satan like lightening falling from heaven.", [.«satan»], []⟩, -- Luk.10.18
+  ⟨"And he said to them: I saw Satan like lightning falling from heaven.", [.«satan»], []⟩, -- Luk.10.18
   ⟨"Behold, I have given you power to tread upon serpents and scorpions, and upon all the power of the enemy: and nothing shall hurt you.", [], []⟩, -- Luk.10.19
   ⟨"But yet rejoice not in this, that spirits are subject unto you; but rejoice in this, that your names are written in heaven.", [], []⟩, -- Luk.10.20
   ⟨"In that same hour, he rejoiced in the Holy Ghost, and said: I confess to thee, O Father, Lord of heaven and earth, because thou hast hidden these things from the wise and prudent, and hast revealed them to little ones. Yea, Father, for so it hath seemed good in thy sight.", [.«jesus», .«lord», .«lord-douay»], []⟩, -- Luk.10.21
   ⟨"All things are delivered to me by my Father; and no one knoweth who the Son is, but the Father; and who the Father is, but the Son, and to whom the Son will reveal him.", [], []⟩, -- Luk.10.22
   ⟨"And turning to his disciples, he said: Blessed are the eyes that see the things which you see.", [], []⟩, -- Luk.10.23
   ⟨"For I say to you, that many prophets and kings have desired to see the things that you see, and have not seen them; and to hear the things that you hear, and have not heard them.", [], []⟩, -- Luk.10.24
-  ⟨"And behold a certain lawyer stood up, tempting him, and saying, Master, what must I do to possess eternal life?", [], []⟩, -- Luk.10.25
-  ⟨"But he said to him: What is written in the law? how readest thou?", [], []⟩, -- Luk.10.26
-  ⟨"He answering, said: Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with all thy strength, and with all thy mind: and thy neighbour as thyself.", [.«god», .«lord», .«lord-douay»], []⟩, -- Luk.10.27
-  ⟨"And he said to him: Thou hast answered right: this do, and thou shalt live.", [], []⟩, -- Luk.10.28
-  ⟨"But he willing to justify himself, said to Jesus: And who is my neighbour?", [.«jesus», .«jesus-douay»], []⟩, -- Luk.10.29
-  ⟨"And Jesus answering, said: A certain man went down from Jerusalem to Jericho, and fell among robbers, who also stripped him, and having wounded him went away, leaving him half dead.", [.«jericho», .«jericho-douay», .«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.10.30
-  ⟨"And it chanced, that a certain priest went down the same way: and seeing him, passed by.", [], []⟩, -- Luk.10.31
-  ⟨"In like manner also a Levite, when he was near the place and saw him, passed by.", [.«levi»], []⟩, -- Luk.10.32
-  ⟨"But a certain Samaritan being on his journey, came near him; and seeing him, was moved with compassion.", [.«samaria»], []⟩, -- Luk.10.33
-  ⟨"And going up to him, bound up his wounds, pouring in oil and wine: and setting him upon his own beast, brought him to an inn, and took care of him.", [], []⟩, -- Luk.10.34
-  ⟨"And the next day he took out two pence, and gave to the host, and said: Take care of him; and whatsoever thou shalt spend over and above, I, at my return, will repay thee.", [], []⟩, -- Luk.10.35
-  ⟨"Which of these three, in thy opinion, was neighbour to him that fell among the robbers?", [], []⟩, -- Luk.10.36
-  ⟨"But he said: He that shewed mercy to him. And Jesus said to him: Go, and do thou in like manner.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.10.37
+  ⟨"And behold a certain lawyer stood up, tempting him, and saying, Master, what must I do to possess eternal life?", [.«lawyer-neighbour»], []⟩, -- Luk.10.25
+  ⟨"But he said to him: What is written in the law? how readest thou?", [.«lawyer-neighbour»], []⟩, -- Luk.10.26
+  ⟨"He answering, said: Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with all thy strength, and with all thy mind: and thy neighbour as thyself.", [.«god», .«lawyer-neighbour», .«lord», .«lord-douay»], []⟩, -- Luk.10.27
+  ⟨"And he said to him: Thou hast answered right: this do, and thou shalt live.", [.«lawyer-neighbour»], []⟩, -- Luk.10.28
+  ⟨"But he willing to justify himself, said to Jesus: And who is my neighbour?", [.«jesus», .«jesus-douay», .«lawyer-neighbour»], []⟩, -- Luk.10.29
+  ⟨"And Jesus answering, said: A certain man went down from Jerusalem to Jericho, and fell among robbers, who also stripped him, and having wounded him went away, leaving him half dead.", [.«jericho», .«jericho-douay», .«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay», .«traveller-jericho»], []⟩, -- Luk.10.30
+  ⟨"And it chanced, that a certain priest went down the same way: and seeing him, passed by.", [.«priest-jericho», .«traveller-jericho»], []⟩, -- Luk.10.31
+  ⟨"In like manner also a Levite, when he was near the place and saw him, passed by.", [.«levite-jericho», .«traveller-jericho»], []⟩, -- Luk.10.32
+  ⟨"But a certain Samaritan being on his journey, came near him; and seeing him, was moved with compassion.", [.«good-samaritan», .«samaria», .«traveller-jericho»], []⟩, -- Luk.10.33
+  ⟨"And going up to him, bound up his wounds, pouring in oil and wine: and setting him upon his own beast, brought him to an inn, and took care of him.", [.«good-samaritan», .«traveller-jericho»], []⟩, -- Luk.10.34
+  ⟨"And the next day he took out two pence, and gave to the host, and said: Take care of him; and whatsoever thou shalt spend over and above, I, at my return, will repay thee.", [.«good-samaritan», .«innkeeper-jericho», .«traveller-jericho»], []⟩, -- Luk.10.35
+  ⟨"Which of these three, in thy opinion, was neighbour to him that fell among the robbers?", [.«good-samaritan», .«lawyer-neighbour», .«traveller-jericho»], []⟩, -- Luk.10.36
+  ⟨"But he said: He that shewed mercy to him. And Jesus said to him: Go, and do thou in like manner.", [.«good-samaritan», .«jesus», .«jesus-douay», .«lawyer-neighbour»], []⟩, -- Luk.10.37
   ⟨"Now it came to pass as they went, that he entered into a certain town: and a certain woman named Martha, received him into her house.", [.«martha»], []⟩, -- Luk.10.38
   ⟨"And she had a sister called Mary, who sitting also at the Lord’s feet, heard his word.", [.«father-of-lazarus», .«jesus», .«lord», .«lord-douay», .«mary-g3137j»], []⟩, -- Luk.10.39
   ⟨"But Martha was busy about much serving. Who stood and said: Lord, hast thou no care that my sister hath left me alone to serve? speak to her therefore, that she help me.", [.«lord», .«lord-douay», .«martha»], []⟩, -- Luk.10.40
@@ -585,21 +585,21 @@ def chapter11 : Chapter := #[
   ⟨"The light of thy body is thy eye. If thy eye be single, thy whole body will be lightsome: but if it be evil, thy body also will be darksome.", [], []⟩, -- Luk.11.34
   ⟨"Take heed therefore, that the light which is in thee, be not darkness.", [], []⟩, -- Luk.11.35
   ⟨"If then thy whole body be lightsome, having no part of darkness; the whole shall be lightsome; and as a bright lamp, shall enlighten thee.", [], []⟩, -- Luk.11.36
-  ⟨"And as he was speaking, a certain Pharisee prayed him, that he would dine with him. And he going in, sat down to eat.", [.«pharisee»], []⟩, -- Luk.11.37
-  ⟨"And the Pharisee began to say, thinking within himself, why he was not washed before dinner.", [.«pharisee»], []⟩, -- Luk.11.38
-  ⟨"And the Lord said to him: Now you Pharisees make clean the outside of the cup and of the platter; but your inside is full of rapine and iniquity.", [.«lord», .«lord-douay», .«pharisee», .«pharisees»], []⟩, -- Luk.11.39
-  ⟨"Ye fools, did not he that made that which is without, make also that which is within?", [], []⟩, -- Luk.11.40
-  ⟨"But yet that which remaineth, give alms; and behold, all things are clean unto you.", [], []⟩, -- Luk.11.41
+  ⟨"And as he was speaking, a certain Pharisee prayed him, that he would dine with him. And he going in, sat down to eat.", [.«pharisee»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.11.37
+  ⟨"And the Pharisee began to say, thinking within himself, why he was not washed before dinner.", [.«pharisee»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.11.38
+  ⟨"And the Lord said to him: Now you Pharisees make clean the outside of the cup and of the platter; but your inside is full of rapine and iniquity.", [.«lord», .«lord-douay», .«pharisee», .«pharisees»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.11.39
+  ⟨"Ye fools, did not he that made that which is without, make also that which is within?", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.11.40
+  ⟨"But yet that which remaineth, give alms; and behold, all things are clean unto you.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.11.41
   ⟨"But woe to you, Pharisees, because you tithe mint and rue and every herb; and pass over judgment, and the charity of God. Now these things you ought to have done, and not to leave the other undone.", [.«god», .«lord», .«pharisee», .«pharisees»], []⟩, -- Luk.11.42
   ⟨"Woe to you, Pharisees, because you love the uppermost seats in the synagogues, and salutations in the marketplace.", [.«pharisee», .«pharisees»], []⟩, -- Luk.11.43
-  ⟨"Woe to you, because you are as sepulchres that appear not, and men that walk over are not aware.", [.«pharisee»], []⟩, -- Luk.11.44
+  ⟨"Woe to you, because you are as sepulchres that appear not, and men that walk over are not aware.", [], []⟩, -- Luk.11.44
   ⟨"And one of the lawyers answering, saith to him: Master, in saying these things, thou reproachest us also.", [], []⟩, -- Luk.11.45
   ⟨"But he said: Woe to you lawyers also, because you load men with burdens which they cannot bear, and you yourselves touch not the packs with one of your fingers.", [], []⟩, -- Luk.11.46
   ⟨"Woe to you who build the monuments of the prophets: and your fathers killed them.", [], []⟩, -- Luk.11.47
   ⟨"Truly you bear witness that you consent to the doings of your fathers: for they indeed killed them, and you build their sepulchres.", [], []⟩, -- Luk.11.48
   ⟨"For this cause also the wisdom of God said: I will send to them prophets and apostles; and some of them they will kill and persecute.", [.«god», .«lord»], []⟩, -- Luk.11.49
   ⟨"That the blood of all the prophets which was shed from the foundation of the world, may be required of this generation,", [], []⟩, -- Luk.11.50
-  ⟨"From the blood of Abel unto the blood of Zacharias, who was slain between the alter and the temple: Yea I say to you, It shall be required of this generation.", [.«abel», .«zacharias», .«zechariah-h2148w»], []⟩, -- Luk.11.51
+  ⟨"From the blood of Abel unto the blood of Zacharias, who was slain between the altar and the temple: Yea I say to you, It shall be required of this generation.", [.«abel», .«zacharias», .«zacharias-luke»], []⟩, -- Luk.11.51
   ⟨"Woe to you lawyers, for you have taken away the key of knowledge: you yourselves have not entered in, and those that were entering in, you have hindered.", [], []⟩, -- Luk.11.52
   ⟨"And as he was saying these things to them, the Pharisees and the lawyers began violently to urge him, and to oppress his mouth about many things,", [.«pharisee», .«pharisees»], []⟩, -- Luk.11.53
   ⟨"Lying in wait for him, and seeking to catch something from his mouth, that they might accuse him.", [], []⟩ -- Luk.11.54
@@ -621,11 +621,11 @@ def chapter12 : Chapter := #[
   ⟨"And one of the multitude said to him: Master, speak to my brother that he divide the inheritance with me.", [], []⟩, -- Luk.12.13
   ⟨"But he said to him: Man, who hath appointed me judge, or divider, over you?", [], []⟩, -- Luk.12.14
   ⟨"And he said to them: Take heed and beware of all covetousness; for a man’s life doth not consist in the abundance of things which he possesseth.", [], []⟩, -- Luk.12.15
-  ⟨"And he spoke a similitude to them, saying: The land of a certain rich man brought forth plenty of fruits.", [], []⟩, -- Luk.12.16
-  ⟨"And he thought within himself, saying: What shall I do, because I have no room where to bestow my fruits?", [], []⟩, -- Luk.12.17
-  ⟨"And he said: This will I do: I will pull down my barns, and will build greater; and into them will I gather all things that are grown to me, and my goods.", [], []⟩, -- Luk.12.18
-  ⟨"And I will say to my soul: Soul, thou hast much goods laid up for many years take thy rest; eat, drink, make good cheer.", [], []⟩, -- Luk.12.19
-  ⟨"But God said to him: Thou fool, this night do they require thy soul of thee: and whose shall those things be which thou hast provided?", [.«god», .«lord»], []⟩, -- Luk.12.20
+  ⟨"And he spoke a similitude to them, saying: The land of a certain rich man brought forth plenty of fruits.", [.«rich-man-barns»], []⟩, -- Luk.12.16
+  ⟨"And he thought within himself, saying: What shall I do, because I have no room where to bestow my fruits?", [.«rich-man-barns»], []⟩, -- Luk.12.17
+  ⟨"And he said: This will I do: I will pull down my barns, and will build greater; and into them will I gather all things that are grown to me, and my goods.", [.«rich-man-barns»], []⟩, -- Luk.12.18
+  ⟨"And I will say to my soul: Soul, thou hast much goods laid up for many years take thy rest; eat, drink, make good cheer.", [.«rich-man-barns»], []⟩, -- Luk.12.19
+  ⟨"But God said to him: Thou fool, this night do they require thy soul of thee: and whose shall those things be which thou hast provided?", [.«god», .«lord», .«rich-man-barns»], []⟩, -- Luk.12.20
   ⟨"So is he that layeth up treasure for himself, and is not rich towards God.", [.«god», .«lord»], []⟩, -- Luk.12.21
   ⟨"And he said to his disciples: Therefore I say to you, be not solicitous for your life, what you shall eat; nor for your body, what you shall put on.", [], []⟩, -- Luk.12.22
   ⟨"The life is more than the meat, and the body is more than the raiment.", [], []⟩, -- Luk.12.23
@@ -659,9 +659,9 @@ def chapter12 : Chapter := #[
   ⟨"Think ye, that I am come to give peace on earth? I tell you, no; but separation.", [], []⟩, -- Luk.12.51
   ⟨"For there shall be from henceforth five in one house divided: three against two, and two against three.", [], []⟩, -- Luk.12.52
   ⟨"The father shall be divided against the son, and the son against his father, the mother against the daughter, and the daughter against the mother, the mother in law against her daughter in law, and the daughter in law against her mother in law.", [], []⟩, -- Luk.12.53
-  ⟨"And he said also to the multitudes: When you see a cloud rising from the west, presently you say: A shower is coming: and so it happeneth:", [], []⟩, -- Luk.12.54
-  ⟨"And when ye see the south wind blow, you say: There will be heat: and it cometh to pass.", [], []⟩, -- Luk.12.55
-  ⟨"You hypocrites, you know how to discern the face of the heaven and of the earth: but how is it that you do not discern this time?", [], []⟩, -- Luk.12.56
+  ⟨"And he said also to the multitudes: When you see a cloud rising from the west, presently you say: A shower is coming: and so it happeneth:", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.12.54
+  ⟨"And when ye see the south wind blow, you say: There will be heat: and it cometh to pass.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.12.55
+  ⟨"You hypocrites, you know how to discern the face of the heaven and of the earth: but how is it that you do not discern this time?", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.12.56
   ⟨"And why even of yourselves, do you not judge that which is just?", [], []⟩, -- Luk.12.57
   ⟨"And when thou goest with thy adversary to the prince, whilst thou art in the way, endeavour to be delivered from him: lest perhaps he draw thee to the judge, and the judge deliver thee to the exacter, and the exacter cast thee into prison.", [], []⟩, -- Luk.12.58
   ⟨"I say to thee, thou shalt not go out thence, until thou pay the very last mite.", [], []⟩ -- Luk.12.59
@@ -674,7 +674,7 @@ def chapter13 : Chapter := #[
   ⟨"Or those eighteen upon whom the tower fell in Siloe, and slew them: think you, that they also were debtors above all the men that dwelt in Jerusalem?", [.«jerusalem», .«jerusalem-douay», .«shelah-h7975a», .«siloe»], []⟩, -- Luk.13.4
   ⟨"No, I say to you; but except you do penance, you shall all likewise perish.", [.«no»], []⟩, -- Luk.13.5
   ⟨"He spoke also this parable: A certain man had a fig tree planted in his vineyard, and he came seeking fruit on it, and found none.", [], []⟩, -- Luk.13.6
-  ⟨"And he said to the dresser of the vineyard: Behold, for these three years I come seeking fruit on this fig tree, and I find none. Cut it done therefore: why cumbereth it the ground?", [], []⟩, -- Luk.13.7
+  ⟨"And he said to the dresser of the vineyard: Behold, for these three years I come seeking fruit on this fig tree, and I find none. Cut it down therefore: why cumbereth it the ground?", [], []⟩, -- Luk.13.7
   ⟨"But he answering, said to him: Lord, let it alone this year also, until I dig about it, and dung it.", [.«lord», .«lord-douay»], []⟩, -- Luk.13.8
   ⟨"And if happily it bear fruit: but if not, then after that thou shalt cut it down.", [], []⟩, -- Luk.13.9
   ⟨"And he was teaching in their synagogue on their sabbath.", [.«sabbath»], []⟩, -- Luk.13.10
@@ -706,10 +706,10 @@ def chapter13 : Chapter := #[
 ]
 
 def chapter14 : Chapter := #[
-  ⟨"And it came to pass, when Jesus went into the house of one of the chief of the Pharisees, on the sabbath day, to eat bread, that they watched him.", [.«jesus-douay», .«pharisee», .«pharisees», .«sabbath»], []⟩, -- Luk.14.1
-  ⟨"And behold, there was a certain man before him that had the dropsy.", [], []⟩, -- Luk.14.2
+  ⟨"And it came to pass, when Jesus went into the house of one of the chief of the Pharisees, on the sabbath day, to eat bread, that they watched him.", [.«jesus», .«jesus-douay», .«pharisee», .«pharisees», .«sabbath»], []⟩, -- Luk.14.1
+  ⟨"And behold, there was a certain man before him that had the dropsy.", [.«man-dropsy»], []⟩, -- Luk.14.2
   ⟨"And Jesus answering, spoke to the lawyers and Pharisees, saying: Is it lawful to heal on the sabbath day?", [.«jesus», .«jesus-douay», .«pharisee», .«pharisees», .«sabbath»], []⟩, -- Luk.14.3
-  ⟨"But they held their peace. But he taking him, healed him, and sent him away.", [], []⟩, -- Luk.14.4
+  ⟨"But they held their peace. But he taking him, healed him, and sent him away.", [.«man-dropsy»], []⟩, -- Luk.14.4
   ⟨"And answering them, he said: Which of you shall have an ass or an ox fall into a pit, and will not immediately draw him out, on the sabbath day?", [.«sabbath»], []⟩, -- Luk.14.5
   ⟨"And they could not answer him to these things.", [], []⟩, -- Luk.14.6
   ⟨"And he spoke a parable also to them that were invited, marking how they chose the first seats at the table, saying to them:", [], []⟩, -- Luk.14.7
@@ -754,39 +754,39 @@ def chapter15 : Chapter := #[
   ⟨"Or what woman having ten groats; if she lose one groat, doth not light a candle, and sweep the house, and seek diligently until she find it?", [], []⟩, -- Luk.15.8
   ⟨"And when she hath found it, call together her friends and neighbours, saying: Rejoice with me, because I have found the groat which I had lost.", [], []⟩, -- Luk.15.9
   ⟨"So I say to you, there shall be joy before the angels of God upon one sinner doing penance.", [.«god», .«lord»], []⟩, -- Luk.15.10
-  ⟨"And he said: A certain man had two sons:", [], []⟩, -- Luk.15.11
-  ⟨"And the younger of them said to his father: Father, give me the portion of substance that falleth to me. And he divided unto them his substance.", [], []⟩, -- Luk.15.12
-  ⟨"And not many days after, the younger son, gathering all together, went abroad into a far country: and there wasted his substance, living riotously.", [], []⟩, -- Luk.15.13
-  ⟨"And after he had spent all, there came a mighty famine in that country; and he began to be in want.", [], []⟩, -- Luk.15.14
-  ⟨"And he went and cleaved to one of the citizens of that country. And he sent him into his farm to feed swine.", [], []⟩, -- Luk.15.15
-  ⟨"And he would fain have filled his belly with the husks the swine did eat; and no man gave unto him.", [], []⟩, -- Luk.15.16
-  ⟨"And returning to himself, he said: How many hired servants in my father’s house abound with bread, and I here perish with hunger?", [], []⟩, -- Luk.15.17
-  ⟨"I will arise, and will go to my father, and say to him: Father, I have sinned against heaven, and before thee:", [], []⟩, -- Luk.15.18
-  ⟨"I am not worthy to be called thy son: make me as one of thy hired servants.", [], []⟩, -- Luk.15.19
-  ⟨"And rising up he came to his father. And when he was yet a great way off, his father saw him, and was moved with compassion, and running to him fell upon his neck, and kissed him.", [], []⟩, -- Luk.15.20
-  ⟨"And the son said to him: Father, I have sinned against heaven, and before thee, I am not now worthy to be called thy son.", [], []⟩, -- Luk.15.21
-  ⟨"And the father said to his servants: Bring forth quickly the first robe, and put it on him, and put a ring on his hand, and shoes on his feet:", [], []⟩, -- Luk.15.22
-  ⟨"And bring hither the fatted calf, and kill it, and let us eat and make merry:", [], []⟩, -- Luk.15.23
-  ⟨"Because this my son was dead, and is come to life again: was lost, and is found. And they began to be merry.", [], []⟩, -- Luk.15.24
-  ⟨"Now his elder son was in the field, and when he came and drew nigh to the house, he heard music and dancing:", [], []⟩, -- Luk.15.25
-  ⟨"And he called one of the servants, and asked what these things meant.", [], []⟩, -- Luk.15.26
-  ⟨"And he said to him: Thy brother is come, and thy father hath killed the fatted calf, because he hath received him safe.", [], []⟩, -- Luk.15.27
-  ⟨"And he was angry, and would not go in. His father therefore coming out began to entreat him.", [], []⟩, -- Luk.15.28
-  ⟨"And he answering, said to his father: Behold, for so many years do I serve thee, and I have never transgressed thy commandment, and yet thou hast never given me a kid to make merry with my friends:", [], []⟩, -- Luk.15.29
-  ⟨"But as soon as this thy son is come, who hath devoured his substance with harlots, thou hast killed for him the fatted calf.", [], []⟩, -- Luk.15.30
-  ⟨"But he said to him: Son, thou art always with me, and all I have is thine.", [], []⟩, -- Luk.15.31
-  ⟨"But it was fit that we should make merry and be glad, for this thy brother was dead and is come to life again; he was lost, and is found.", [], []⟩ -- Luk.15.32
+  ⟨"And he said: A certain man had two sons:", [.«father-two-sons»], []⟩, -- Luk.15.11
+  ⟨"And the younger of them said to his father: Father, give me the portion of substance that falleth to me. And he divided unto them his substance.", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.12
+  ⟨"And not many days after, the younger son, gathering all together, went abroad into a far country: and there wasted his substance, living riotously.", [.«younger-son»], []⟩, -- Luk.15.13
+  ⟨"And after he had spent all, there came a mighty famine in that country; and he began to be in want.", [.«younger-son»], []⟩, -- Luk.15.14
+  ⟨"And he went and cleaved to one of the citizens of that country. And he sent him into his farm to feed swine.", [.«younger-son»], []⟩, -- Luk.15.15
+  ⟨"And he would fain have filled his belly with the husks the swine did eat; and no man gave unto him.", [.«younger-son»], []⟩, -- Luk.15.16
+  ⟨"And returning to himself, he said: How many hired servants in my father’s house abound with bread, and I here perish with hunger?", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.17
+  ⟨"I will arise, and will go to my father, and say to him: Father, I have sinned against heaven, and before thee:", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.18
+  ⟨"I am not worthy to be called thy son: make me as one of thy hired servants.", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.19
+  ⟨"And rising up he came to his father. And when he was yet a great way off, his father saw him, and was moved with compassion, and running to him fell upon his neck, and kissed him.", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.20
+  ⟨"And the son said to him: Father, I have sinned against heaven, and before thee, I am not now worthy to be called thy son.", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.21
+  ⟨"And the father said to his servants: Bring forth quickly the first robe, and put it on him, and put a ring on his hand, and shoes on his feet:", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.22
+  ⟨"And bring hither the fatted calf, and kill it, and let us eat and make merry:", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.23
+  ⟨"Because this my son was dead, and is come to life again: was lost, and is found. And they began to be merry.", [.«father-two-sons», .«younger-son»], []⟩, -- Luk.15.24
+  ⟨"Now his elder son was in the field, and when he came and drew nigh to the house, he heard music and dancing:", [.«elder-son»], []⟩, -- Luk.15.25
+  ⟨"And he called one of the servants, and asked what these things meant.", [.«elder-son»], []⟩, -- Luk.15.26
+  ⟨"And he said to him: Thy brother is come, and thy father hath killed the fatted calf, because he hath received him safe.", [.«elder-son», .«father-two-sons», .«younger-son»], []⟩, -- Luk.15.27
+  ⟨"And he was angry, and would not go in. His father therefore coming out began to entreat him.", [.«elder-son», .«father-two-sons»], []⟩, -- Luk.15.28
+  ⟨"And he answering, said to his father: Behold, for so many years do I serve thee, and I have never transgressed thy commandment, and yet thou hast never given me a kid to make merry with my friends:", [.«elder-son», .«father-two-sons»], []⟩, -- Luk.15.29
+  ⟨"But as soon as this thy son is come, who hath devoured his substance with harlots, thou hast killed for him the fatted calf.", [.«elder-son», .«father-two-sons», .«younger-son»], []⟩, -- Luk.15.30
+  ⟨"But he said to him: Son, thou art always with me, and all I have is thine.", [.«elder-son», .«father-two-sons»], []⟩, -- Luk.15.31
+  ⟨"But it was fit that we should make merry and be glad, for this thy brother was dead and is come to life again; he was lost, and is found.", [.«father-two-sons», .«younger-son»], []⟩ -- Luk.15.32
 ]
 
 def chapter16 : Chapter := #[
-  ⟨"And he said also to his disciples: There was a certain rich man who had a steward: and the same was accused unto him, that he had wasted his goods.", [], []⟩, -- Luk.16.1
-  ⟨"And he called him, and said to him: How is it that I hear this of thee? give an account of thy stewardship: for now thou canst be steward no longer.", [], []⟩, -- Luk.16.2
-  ⟨"And the steward said within himself: What shall I do, because my lord taketh away from me the stewardship? To dig I am not able; to beg I am ashamed.", [], []⟩, -- Luk.16.3
-  ⟨"I know what I will do, that when I shall be removed from the stewardship, they may receive me into their houses.", [], []⟩, -- Luk.16.4
-  ⟨"Therefore calling together every one of his lord’s debtors, he said to the first: How much dost thou owe my lord?", [], []⟩, -- Luk.16.5
-  ⟨"But he said: An hundred barrels of oil. And he said to him: Take thy bill and sit down quickly, and write fifty.", [], []⟩, -- Luk.16.6
-  ⟨"Then he said to another: And how much dost thou owe? Who said: An hundred quarters of wheat. He said to him: Take thy bill, and write eighty.", [], []⟩, -- Luk.16.7
-  ⟨"And the lord commended the unjust steward, forasmuch as he had done wisely: for the children of this world are wiser in their generation than the children of light.", [], []⟩, -- Luk.16.8
+  ⟨"And he said also to his disciples: There was a certain rich man who had a steward: and the same was accused unto him, that he had wasted his goods.", [.«unjust-steward»], []⟩, -- Luk.16.1
+  ⟨"And he called him, and said to him: How is it that I hear this of thee? give an account of thy stewardship: for now thou canst be steward no longer.", [.«unjust-steward»], []⟩, -- Luk.16.2
+  ⟨"And the steward said within himself: What shall I do, because my lord taketh away from me the stewardship? To dig I am not able; to beg I am ashamed.", [.«unjust-steward»], []⟩, -- Luk.16.3
+  ⟨"I know what I will do, that when I shall be removed from the stewardship, they may receive me into their houses.", [.«unjust-steward»], []⟩, -- Luk.16.4
+  ⟨"Therefore calling together every one of his lord’s debtors, he said to the first: How much dost thou owe my lord?", [.«unjust-steward»], []⟩, -- Luk.16.5
+  ⟨"But he said: An hundred barrels of oil. And he said to him: Take thy bill and sit down quickly, and write fifty.", [.«unjust-steward»], []⟩, -- Luk.16.6
+  ⟨"Then he said to another: And how much dost thou owe? Who said: An hundred quarters of wheat. He said to him: Take thy bill, and write eighty.", [.«unjust-steward»], []⟩, -- Luk.16.7
+  ⟨"And the lord commended the unjust steward, forasmuch as he had done wisely: for the children of this world are wiser in their generation than the children of light.", [.«unjust-steward»], []⟩, -- Luk.16.8
   ⟨"And I say to you: Make unto you friends of the mammon of iniquity; that when you shall fail, they may receive you into everlasting dwellings.", [], []⟩, -- Luk.16.9
   ⟨"He that is faithful in that which is least, is faithful also in that which is greater: and he that is unjust in that which is little, is unjust also in that which is greater.", [], []⟩, -- Luk.16.10
   ⟨"If then you have not been faithful in the unjust mammon; who will trust you with that which is the true?", [], []⟩, -- Luk.16.11
@@ -803,7 +803,7 @@ def chapter16 : Chapter := #[
   ⟨"And it came to pass, that the beggar died, and was carried by the angels into Abraham’s bosom. And the rich man also died: and he was buried in hell.", [.«abraham», .«abraham-douay», .«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.22
   ⟨"And lifting up his eyes when he was in torments, he saw Abraham afar off, and Lazarus in his bosom:", [.«abraham», .«abraham-douay», .«lazarus-g2976g», .«rich-man-lazarus», .«sheol»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.23
   ⟨"And he cried, and said: Father Abraham, have mercy on me, and send Lazarus, that he may dip the tip of his finger in water, to cool my tongue: for I am tormented in this flame.", [.«abraham», .«abraham-douay», .«lazarus-g2976g», .«rich-man-lazarus»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.16.24
-  ⟨"And Abraham said to him: Son, remember that thou didst receive good things in thy lifetime, and likewise Lazareth evil things, but now he is comforted; and thou art tormented.", [.«abraham», .«abraham-douay», .«lazareth», .«lazarus-g2976g», .«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.25
+  ⟨"And Abraham said to him: Son, remember that thou didst receive good things in thy lifetime, and likewise Lazarus evil things, but now he is comforted; and thou art tormented.", [.«abraham», .«abraham-douay», .«lazarus-g2976g», .«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.25
   ⟨"And besides all this, between us and you, there is fixed a great chaos: so that they who would pass from hence to you, cannot, nor from thence come hither.", [.«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.26
   ⟨"And he said: Then, father, I beseech thee, that thou wouldst send him to my father’s house, for I have five brethren,", [.«rich-man-lazarus»], []⟩, -- Luk.16.27
   ⟨"That he may testify unto them, lest they also come into this place of torments.", [.«rich-man-lazarus»], []⟩, -- Luk.16.28
@@ -824,19 +824,19 @@ def chapter17 : Chapter := #[
   ⟨"Doth he thank that servant, for doing the things which he commanded him?", [], []⟩, -- Luk.17.9
   ⟨"I think not. So you also, when you shall have done all these things that are commanded you, say: We are unprofitable servants; we have done that which we ought to do.", [], []⟩, -- Luk.17.10
   ⟨"And it came to pass, as he was going to Jerusalem, he passed through the midst of Samaria and Galilee.", [.«galilee», .«galilee-douay», .«jerusalem», .«jerusalem-douay», .«samaria», .«samaria-douay»], []⟩, -- Luk.17.11
-  ⟨"And as he entered into a certain town, there met him ten men that were lepers, who stood afar off;", [], []⟩, -- Luk.17.12
-  ⟨"And lifted up their voice, saying: Jesus, master, have mercy on us.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.17.13
-  ⟨"Whom when he saw, he said: Go, shew yourselves to the priests. And it came to pass, as they went, they were made clean.", [], []⟩, -- Luk.17.14
-  ⟨"And one of them, when he saw that he was made clean, went back, with a loud voice glorifying God.", [.«god», .«lord»], []⟩, -- Luk.17.15
-  ⟨"And he fell on his face before his feet, giving thanks: and this was a Samaritan.", [.«samaria»], []⟩, -- Luk.17.16
-  ⟨"And Jesus answering, said, Were not ten made clean? and where are the nine?", [.«jesus», .«jesus-douay»], []⟩, -- Luk.17.17
-  ⟨"There is no one found to return and give glory to God, but this stranger.", [.«god», .«lord»], []⟩, -- Luk.17.18
-  ⟨"And he said to him: Arise, go thy way; for thy faith hath made thee whole.", [], []⟩, -- Luk.17.19
+  ⟨"And as he entered into a certain town, there met him ten men that were lepers, who stood afar off;", [.«ten-lepers»], []⟩, -- Luk.17.12
+  ⟨"And lifted up their voice, saying: Jesus, master, have mercy on us.", [.«jesus», .«jesus-douay», .«ten-lepers»], []⟩, -- Luk.17.13
+  ⟨"Whom when he saw, he said: Go, shew yourselves to the priests. And it came to pass, as they went, they were made clean.", [.«ten-lepers»], []⟩, -- Luk.17.14
+  ⟨"And one of them, when he saw that he was made clean, went back, with a loud voice glorifying God.", [.«god», .«lord», .«samaritan-thanks»], []⟩, -- Luk.17.15
+  ⟨"And he fell on his face before his feet, giving thanks: and this was a Samaritan.", [.«samaria», .«samaritan-thanks»], []⟩, -- Luk.17.16
+  ⟨"And Jesus answering, said, Were not ten made clean? and where are the nine?", [.«jesus», .«jesus-douay», .«ten-lepers»], []⟩, -- Luk.17.17
+  ⟨"There is no one found to return and give glory to God, but this stranger.", [.«god», .«lord», .«samaritan-thanks»], []⟩, -- Luk.17.18
+  ⟨"And he said to him: Arise, go thy way; for thy faith hath made thee whole.", [.«samaritan-thanks»], []⟩, -- Luk.17.19
   ⟨"And being asked by the Pharisees, when the kingdom of God should come? he answered them, and said: The kingdom of God cometh not with observation:", [.«god», .«lord», .«pharisee», .«pharisees»], []⟩, -- Luk.17.20
   ⟨"Neither shall they say: Behold here, or behold there. For lo, the kingdom of God is within you.", [.«god», .«lord»], []⟩, -- Luk.17.21
   ⟨"And he said to his disciples: The days will come, when you shall desire to see one day of the Son of man; and you shall not see it.", [], []⟩, -- Luk.17.22
   ⟨"And they will say to you: See here, and see there. Go ye not after, nor follow them:", [], []⟩, -- Luk.17.23
-  ⟨"For as the lightening that lighteneth from under heaven, shineth unto the parts that are under heaven, so shall the Son of man be in his day.", [], []⟩, -- Luk.17.24
+  ⟨"For as the lightning that lighteneth from under heaven, shineth unto the parts that are under heaven, so shall the Son of man be in his day.", [], []⟩, -- Luk.17.24
   ⟨"But first he must suffer many things, and be rejected by this generation.", [], []⟩, -- Luk.17.25
   ⟨"And as it came to pass in the days of Noe, so shall it be also in the days of the Son of man.", [.«noah», .«noe»], [.«Noah’s Ark»]⟩, -- Luk.17.26
   ⟨"They did eat and drink, they married wives, and were given in marriage, until the day that Noe entered into the ark: and the flood came and destroyed them all.", [.«noah», .«noe»], [.«Ships & boats», .«Floods & storms», .«Noah’s Ark»]⟩, -- Luk.17.27
@@ -844,21 +844,21 @@ def chapter17 : Chapter := #[
   ⟨"And in the day that Lot went out of Sodom, it rained fire and brimstone from heaven, and destroyed them all.", [.«lot», .«lot-douay», .«sodom»], []⟩, -- Luk.17.29
   ⟨"Even thus shall it be in the day when the Son of man shall be revealed.", [], []⟩, -- Luk.17.30
   ⟨"In that hour, he that shall be on the housetop, and his goods in the house, let him not go down to take them away: and he that shall be in the field, in like manner, let him not return back.", [], []⟩, -- Luk.17.31
-  ⟨"Remember Lot’s wife.", [.«lot», .«lot-douay»], []⟩, -- Luk.17.32
+  ⟨"Remember Lot’s wife.", [.«a-wife-of-lot», .«lot», .«lot-douay»], []⟩, -- Luk.17.32
   ⟨"Whosoever shall seek to save his life, shall lose it: and whosoever shall lose it, shall preserve it.", [], []⟩, -- Luk.17.33
   ⟨"I say to you: in that night there shall be two men in one bed; the one shall be taken, and the other shall be left.", [], []⟩, -- Luk.17.34
-  ⟨"Two women shall be grinding together: the one shall be taken, and the other shall be left: two men shall be in the field; the one shall be taken, and the other shall be keft.", [], []⟩, -- Luk.17.35
+  ⟨"Two women shall be grinding together: the one shall be taken, and the other shall be left: two men shall be in the field; the one shall be taken, and the other shall be left.", [], []⟩, -- Luk.17.35
   ⟨"They answering, say to him: Where, Lord?", [.«lord», .«lord-douay»], []⟩, -- Luk.17.36
   ⟨"Who said to them: Wheresoever the body shall be, thither will the eagles also be gathered together.", [], []⟩ -- Luk.17.37
 ]
 
 def chapter18 : Chapter := #[
   ⟨"And he spoke also a parable to them, that we ought always to pray, and not to faint,", [], []⟩, -- Luk.18.1
-  ⟨"Saying: There was a judge in a certain city, who feared not God, nor regarded man.", [.«god», .«lord»], []⟩, -- Luk.18.2
-  ⟨"And there was a certain widow in that city, and she came to him, saying: Avenge me of my adversary.", [], []⟩, -- Luk.18.3
-  ⟨"And he would not for a long time. But afterwards he said within himself: Although I fear not God, nor regard man,", [.«god», .«lord»], []⟩, -- Luk.18.4
-  ⟨"Yet because this widow is troublesome to me, I will avenge her, lest continually coming she weary me.", [], []⟩, -- Luk.18.5
-  ⟨"And the Lord said: Hear what the unjust judge saith.", [.«lord», .«lord-douay»], []⟩, -- Luk.18.6
+  ⟨"Saying: There was a judge in a certain city, who feared not God, nor regarded man.", [.«god», .«judge-unjust», .«lord»], []⟩, -- Luk.18.2
+  ⟨"And there was a certain widow in that city, and she came to him, saying: Avenge me of my adversary.", [.«judge-unjust», .«widow-persistent»], []⟩, -- Luk.18.3
+  ⟨"And he would not for a long time. But afterwards he said within himself: Although I fear not God, nor regard man,", [.«god», .«judge-unjust», .«lord», .«widow-persistent»], []⟩, -- Luk.18.4
+  ⟨"Yet because this widow is troublesome to me, I will avenge her, lest continually coming she weary me.", [.«judge-unjust», .«widow-persistent»], []⟩, -- Luk.18.5
+  ⟨"And the Lord said: Hear what the unjust judge saith.", [.«judge-unjust», .«lord», .«lord-douay»], []⟩, -- Luk.18.6
   ⟨"And will not God revenge his elect who cry to him day and night: and will he have patience in their regard?", [.«god», .«lord»], []⟩, -- Luk.18.7
   ⟨"I say to you, that he will quickly revenge them. But yet the Son of man, when he cometh, shall he find, think you, faith on earth?", [], []⟩, -- Luk.18.8
   ⟨"And to some who trusted in themselves as just, and despised others, he spoke also this parable:", [], []⟩, -- Luk.18.9
@@ -866,7 +866,7 @@ def chapter18 : Chapter := #[
   ⟨"The Pharisee standing, prayed thus with himself: O God, I give thee thanks that I am not as the rest of men, extortioners, unjust, adulterers, as also is this publican.", [.«god», .«lord», .«pharisee»], []⟩, -- Luk.18.11
   ⟨"I fast twice in a week: I give tithes of all that I possess.", [.«sabbath»], []⟩, -- Luk.18.12
   ⟨"And the publican, standing afar off, would not so much as lift up his eyes towards heaven; but struck his breast, saying: O god, be merciful to me a sinner.", [], []⟩, -- Luk.18.13
-  ⟨"I say to you, this man went down into his house justified rather that the other: because every one that exalteth himself, shall be humbled: and he that humbleth himself, shall be exalted.", [], []⟩, -- Luk.18.14
+  ⟨"I say to you, this man went down into his house justified rather than the other: because every one that exalteth himself, shall be humbled: and he that humbleth himself, shall be exalted.", [], []⟩, -- Luk.18.14
   ⟨"And they brought unto him also infants, that he might touch them. Which when the disciples saw, they rebuked them.", [], []⟩, -- Luk.18.15
   ⟨"But Jesus, calling them together, said: Suffer children to come to me, and forbid them not: for of such is the kingdom of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Luk.18.16
   ⟨"Amen, I say to you: Whosoever shall not receive the kingdom of God as a child, shall not enter into it.", [.«god», .«lord»], []⟩, -- Luk.18.17
@@ -883,31 +883,31 @@ def chapter18 : Chapter := #[
   ⟨"Then Peter said: Behold, we have left all things, and have followed thee.", [.«peter»], []⟩, -- Luk.18.28
   ⟨"Who said to them: Amen, I say to you, there is no man that hath left house, or parents, or brethren, or wife, or children, for the kingdom of God’s sake,", [.«god», .«lord»], []⟩, -- Luk.18.29
   ⟨"Who shall not receive much more in this present time, and in the world to come life everlasting.", [], []⟩, -- Luk.18.30
-  ⟨"Then Jesus took unto him the twelve, and said to them: Behold, we go up to Jerusalem, and all things shall be accomplished which were written by the prophets concerning the Son of man.", [.«jerusalem», .«jerusalem-douay», .«jesus-douay»], []⟩, -- Luk.18.31
+  ⟨"Then Jesus took unto him the twelve, and said to them: Behold, we go up to Jerusalem, and all things shall be accomplished which were written by the prophets concerning the Son of man.", [.«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.18.31
   ⟨"For he shall be delivered to the Gentiles, and shall be mocked, and scourged, and spit upon:", [.«gentile»], []⟩, -- Luk.18.32
   ⟨"And after they have scourged him, they will put him to death; and the third day he shall rise again.", [], []⟩, -- Luk.18.33
   ⟨"And they understood none of these things, and this word was hid from them, and they understood not the things that were said.", [], []⟩, -- Luk.18.34
-  ⟨"Now it came to pass, when he drew nigh to Jericho, that a certain blind man sat by the way side, begging.", [.«jericho», .«jericho-douay»], []⟩, -- Luk.18.35
-  ⟨"And when he heard the multitude passing by, he asked what this meant.", [], []⟩, -- Luk.18.36
-  ⟨"And they told him, that Jesus of Nazareth was passing by.", [.«jesus», .«jesus-douay», .«nazareth»], []⟩, -- Luk.18.37
-  ⟨"And he cried out, saying: Jesus, son of David, have mercy on me.", [.«david», .«david-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.18.38
-  ⟨"And they that went before, rebuked him, that he should hold his peace: but he cried out much more: Son of David, have mercy on me.", [.«david», .«david-douay»], []⟩, -- Luk.18.39
-  ⟨"And Jesus standing, commanded him to be brought unto him. And when he was come near, he asked him,", [.«jesus», .«jesus-douay»], []⟩, -- Luk.18.40
-  ⟨"Saying: What wilt thou that I do to thee? But he said: Lord, that I may see.", [.«lord», .«lord-douay»], []⟩, -- Luk.18.41
-  ⟨"And Jesus said to him: Receive thy sight: thy faith hath made thee whole.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.18.42
-  ⟨"And immediately he saw, and followed him, glorifying God. And all the people, when they saw it, gave praise to God.", [.«god», .«lord»], []⟩ -- Luk.18.43
+  ⟨"Now it came to pass, when he drew nigh to Jericho, that a certain blind man sat by the way side, begging.", [.«blind-near-jericho», .«jericho», .«jericho-douay»], []⟩, -- Luk.18.35
+  ⟨"And when he heard the multitude passing by, he asked what this meant.", [.«blind-near-jericho»], []⟩, -- Luk.18.36
+  ⟨"And they told him, that Jesus of Nazareth was passing by.", [.«blind-near-jericho», .«jesus», .«jesus-douay», .«nazareth»], []⟩, -- Luk.18.37
+  ⟨"And he cried out, saying: Jesus, son of David, have mercy on me.", [.«blind-near-jericho», .«david», .«david-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.18.38
+  ⟨"And they that went before, rebuked him, that he should hold his peace: but he cried out much more: Son of David, have mercy on me.", [.«blind-near-jericho», .«david», .«david-douay»], []⟩, -- Luk.18.39
+  ⟨"And Jesus standing, commanded him to be brought unto him. And when he was come near, he asked him,", [.«blind-near-jericho», .«jesus», .«jesus-douay»], []⟩, -- Luk.18.40
+  ⟨"Saying: What wilt thou that I do to thee? But he said: Lord, that I may see.", [.«blind-near-jericho», .«lord», .«lord-douay»], []⟩, -- Luk.18.41
+  ⟨"And Jesus said to him: Receive thy sight: thy faith hath made thee whole.", [.«blind-near-jericho», .«jesus», .«jesus-douay»], []⟩, -- Luk.18.42
+  ⟨"And immediately he saw, and followed him, glorifying God. And all the people, when they saw it, gave praise to God.", [.«blind-near-jericho», .«god», .«lord»], []⟩ -- Luk.18.43
 ]
 
 def chapter19 : Chapter := #[
   ⟨"And entering in, he walked through Jericho.", [.«jericho», .«jericho-douay»], []⟩, -- Luk.19.1
   ⟨"And behold, there was a man named Zacheus, who was the chief of the publicans, and he was rich.", [.«zacchaeus», .«zacheus»], []⟩, -- Luk.19.2
-  ⟨"And he sought to see Jesus who he was, and he could not for the crowd, because he was low of stature.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.19.3
-  ⟨"And running before, he climbed up into a sycamore tree, that he might see him; for he was to pass that way.", [], []⟩, -- Luk.19.4
+  ⟨"And he sought to see Jesus who he was, and he could not for the crowd, because he was low of stature.", [.«jesus», .«jesus-douay», .«zacchaeus»], []⟩, -- Luk.19.3
+  ⟨"And running before, he climbed up into a sycamore tree, that he might see him; for he was to pass that way.", [.«zacchaeus»], []⟩, -- Luk.19.4
   ⟨"And when Jesus was come to the place, looking up, he saw him, and said to him: Zacheus, make haste and come down; for this day I must abide in thy house.", [.«jesus», .«jesus-douay», .«zacchaeus», .«zacheus»], []⟩, -- Luk.19.5
-  ⟨"And he made haste and came down; and received him with joy.", [], []⟩, -- Luk.19.6
-  ⟨"And when all saw it, they murmured, saying, that he was gone to be a guest with a man that was a sinner.", [], []⟩, -- Luk.19.7
+  ⟨"And he made haste and came down; and received him with joy.", [.«zacchaeus»], []⟩, -- Luk.19.6
+  ⟨"And when all saw it, they murmured, saying, that he was gone to be a guest with a man that was a sinner.", [.«zacchaeus»], []⟩, -- Luk.19.7
   ⟨"But Zacheus standing, said to the Lord: Behold, Lord, the half of my goods I give to the poor; and if I have wronged any man of any thing, I restore him fourfold.", [.«lord», .«lord-douay», .«zacchaeus», .«zacheus»], []⟩, -- Luk.19.8
-  ⟨"Jesus said to him: This day is salvation come to this house, because he also is a son of Abraham.", [.«abraham», .«abraham-douay», .«jesus», .«jesus-douay»], []⟩, -- Luk.19.9
+  ⟨"Jesus said to him: This day is salvation come to this house, because he also is a son of Abraham.", [.«abraham», .«abraham-douay», .«jesus», .«jesus-douay», .«zacchaeus»], []⟩, -- Luk.19.9
   ⟨"For the Son of man is come to seek and to save that which was lost.", [], []⟩, -- Luk.19.10
   ⟨"As they were hearing these things, he added and spoke a parable, because he was nigh to Jerusalem, and because they thought that the kingdom of God should immediately be manifested.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord»], []⟩, -- Luk.19.11
   ⟨"He said therefore: A certain nobleman went into a far country, to receive for himself a kingdom, and to return.", [], []⟩, -- Luk.19.12
@@ -939,10 +939,10 @@ def chapter19 : Chapter := #[
   ⟨"Saying: Blessed be the king who cometh in the name of the Lord, peace in heaven, and glory on high!", [.«lord», .«lord-douay»], []⟩, -- Luk.19.38
   ⟨"And some of the Pharisees, from amongst the multitude, said to him: Master, rebuke thy disciples.", [.«pharisee», .«pharisees»], []⟩, -- Luk.19.39
   ⟨"To whom he said: I say to you, that if these shall hold their peace, the stones will cry out.", [], []⟩, -- Luk.19.40
-  ⟨"And when he drew near, seeing the city, he wept over it, saying:", [], []⟩, -- Luk.19.41
-  ⟨"If thou also hadst known, and that in this thy day, the things that are to thy peace; but now they are hidden from thy eyes.", [], []⟩, -- Luk.19.42
-  ⟨"For the days shall come upon thee, and thy enemies shall cast a trench about thee, and compass thee round, and straiten thee on every side,", [], []⟩, -- Luk.19.43
-  ⟨"And beat thee flat to the ground, and thy children who are in thee: and they shall not leave in thee a stone upon a stone: because thou hast not known the time of thy visitation.", [], []⟩, -- Luk.19.44
+  ⟨"And when he drew near, seeing the city, he wept over it, saying:", [.«jerusalem», .«jesus»], []⟩, -- Luk.19.41
+  ⟨"If thou also hadst known, and that in this thy day, the things that are to thy peace; but now they are hidden from thy eyes.", [.«jerusalem», .«jesus»], []⟩, -- Luk.19.42
+  ⟨"For the days shall come upon thee, and thy enemies shall cast a trench about thee, and compass thee round, and straiten thee on every side,", [.«jerusalem», .«jesus»], []⟩, -- Luk.19.43
+  ⟨"And beat thee flat to the ground, and thy children who are in thee: and they shall not leave in thee a stone upon a stone: because thou hast not known the time of thy visitation.", [.«jerusalem», .«jesus»], []⟩, -- Luk.19.44
   ⟨"And entering into the temple, he began to cast out them that sold therein, and them that bought.", [], []⟩, -- Luk.19.45
   ⟨"Saying to them: It is written: My house is the house of prayer. But you have made it a den of thieves.", [], []⟩, -- Luk.19.46
   ⟨"And he was teaching daily in the temple. And the chief priests and the scribes and the rulers of the people sought to destroy him:", [], []⟩, -- Luk.19.47
@@ -950,10 +950,10 @@ def chapter19 : Chapter := #[
 ]
 
 def chapter20 : Chapter := #[
-  ⟨"And it came to pass, that on one of the days, as he was teaching the people in the temple, and preaching the gospel, the chief priests and the scribes, with the ancients, met together,", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.1
-  ⟨"And spoke to him, saying: Tell us, by what authority dost thou these things? or, Who is he that hath given thee this authority?", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.2
-  ⟨"And Jesus answering, said to them: I will also ask you one thing. Answer me:", [.«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.3
-  ⟨"The baptism of John, was it from heaven, or of men?", [.«john», .«john-douay»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.20.4
+  ⟨"And it came to pass, that on one of the days, as he was teaching the people in the temple, and preaching the gospel, the chief priests and the scribes, with the ancients, met together,", [.«jesus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.1
+  ⟨"And spoke to him, saying: Tell us, by what authority dost thou these things? or, Who is he that hath given thee this authority?", [.«jesus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.2
+  ⟨"And Jesus answering, said to them: I will also ask you one thing. Answer me:", [.«jesus», .«jesus-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.3
+  ⟨"The baptism of John, was it from heaven, or of men?", [.«jesus», .«john», .«john-douay»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.20.4
   ⟨"But they thought within themselves, saying: If we shall say, From heaven: he will say: Why then did you not believe him?", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.5
   ⟨"But if we say, Of men, the whole people will stone us: for they are persuaded that John was a prophet.", [.«john», .«john-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.6
   ⟨"And they answered, that they knew not whence it was.", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.20.7
@@ -1000,7 +1000,7 @@ def chapter20 : Chapter := #[
 ]
 
 def chapter21 : Chapter := #[
-  ⟨"And looking on, he saw the rich men cast their gifts into the treasury.", [], []⟩, -- Luk.21.1
+  ⟨"And looking on, he saw the rich men cast their gifts into the treasury.", [.«corban»], []⟩, -- Luk.21.1
   ⟨"And he saw also a certain poor widow casting in two brass mites.", [.«widow-treasury»], []⟩, -- Luk.21.2
   ⟨"And he said: Verily I say to you, that this poor widow hath cast in more than they all:", [.«widow-treasury»], []⟩, -- Luk.21.3
   ⟨"For all these have of their abundance cast into the offerings of God: but she of her want, hath cast in all the living that she had.", [.«god», .«lord», .«widow-treasury»], []⟩, -- Luk.21.4
@@ -1042,18 +1042,18 @@ def chapter21 : Chapter := #[
 
 def chapter22 : Chapter := #[
   ⟨"Now the feast of unleavened bread, which is called the pasch, was at hand.", [.«passover»], []⟩, -- Luk.22.1
-  ⟨"And the chief priests and the scribes sought how they might put Jesus to death: but they feared the people.", [.«jesus-douay»], []⟩, -- Luk.22.2
+  ⟨"And the chief priests and the scribes sought how they might put Jesus to death: but they feared the people.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.22.2
   ⟨"And Satan entered into Judas, who was surnamed Iscariot, one of the twelve.", [.«judas», .«judas-douay», .«satan»], []⟩, -- Luk.22.3
   ⟨"And he went, and discoursed with the chief priests and the magistrates, how he might betray him to them.", [], []⟩, -- Luk.22.4
   ⟨"And they were glad, and covenanted to give him money.", [], []⟩, -- Luk.22.5
   ⟨"And he promised. And he sought opportunity to betray him in the absence of the multitude.", [], []⟩, -- Luk.22.6
   ⟨"And the day of the unleavened bread came, on which it was necessary that the pasch should be killed.", [.«passover»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.7
-  ⟨"And he sent Peter and John, saying: Go, and prepare for us the pasch, that we may eat.", [.«john-douay», .«john-g2491h», .«passover», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.8
-  ⟨"But they said: Where wilt thou that we prepare?", [], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.9
-  ⟨"And he said to them: Behold, as you go into the city, there shall meet you a man carrying a pitcher of water: follow him into the house where he entereth in.", [.«pitcher-bearer»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.22.10
-  ⟨"And you shall say to the goodman of the house: The master saith to thee, Where is the guest chamber, where I may eat the pasch with my disciples?", [.«passover», .«passover-host»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.11
-  ⟨"And he will shew you a large dining room, furnished; and there prepare.", [.«passover-host»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.12
-  ⟨"And they going, found as he had said to them, and made ready the pasch.", [.«passover»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.13
+  ⟨"And he sent Peter and John, saying: Go, and prepare for us the pasch, that we may eat.", [.«jesus», .«john-douay», .«john-g2491h», .«passover», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.8
+  ⟨"But they said: Where wilt thou that we prepare?", [.«john-g2491h», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.9
+  ⟨"And he said to them: Behold, as you go into the city, there shall meet you a man carrying a pitcher of water: follow him into the house where he entereth in.", [.«jesus», .«john-g2491h», .«peter», .«pitcher-bearer»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.22.10
+  ⟨"And you shall say to the goodman of the house: The master saith to thee, Where is the guest chamber, where I may eat the pasch with my disciples?", [.«jesus», .«john-g2491h», .«passover», .«passover-host», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.11
+  ⟨"And he will shew you a large dining room, furnished; and there prepare.", [.«john-g2491h», .«passover-host», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.12
+  ⟨"And they going, found as he had said to them, and made ready the pasch.", [.«john-g2491h», .«passover», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.13
   ⟨"And when the hour was come, he sat down, and the twelve apostles with him.", [], []⟩, -- Luk.22.14
   ⟨"And he said to them: With desire I have desired to eat this pasch with you, before I suffer.", [.«passover»], []⟩, -- Luk.22.15
   ⟨"For I say to you, that from this time I will not eat it, till it be fulfilled in the kingdom of God.", [.«god», .«lord»], []⟩, -- Luk.22.16
@@ -1084,7 +1084,7 @@ def chapter22 : Chapter := #[
   ⟨"And he was withdrawn away from them a stone’s cast; and kneeling down, he prayed,", [], []⟩, -- Luk.22.41
   ⟨"Saying: Father, if thou wilt, remove this chalice from me: but yet not my will, but thine be done.", [], []⟩, -- Luk.22.42
   ⟨"And there appeared to him an angel from heaven, strengthening him. And being in an agony, he prayed the longer.", [], []⟩, -- Luk.22.43
-  ⟨"And his sweat became as drops of blood, trickling down upon the ground.", [], []⟩, -- Luk.22.44
+  ⟨"And his sweat became as drops of blood, trickling down upon the ground.", [.«jesus»], []⟩, -- Luk.22.44
   ⟨"And when he rose up from prayer, and was come to his disciples, he found them sleeping for sorrow.", [], []⟩, -- Luk.22.45
   ⟨"And he said to them: Why sleep you? arise, pray, lest you enter into temptation.", [], []⟩, -- Luk.22.46
   ⟨"As he was yet speaking, behold a multitude; and he that was called Judas, one of the twelve, went before them, and drew near to Jesus, for to kiss him.", [.«jesus», .«jesus-douay», .«judas», .«judas-douay»], []⟩, -- Luk.22.47
@@ -1101,12 +1101,12 @@ def chapter22 : Chapter := #[
   ⟨"And after a little while, another seeing him, said: Thou also art one of them. But Peter said: O man, I am not.", [.«peter»], []⟩, -- Luk.22.58
   ⟨"And after the space, as it were of one hour, another certain man affirmed, saying: Of a truth, this man was also with him; for he is also a Galilean.", [.«galilee»], []⟩, -- Luk.22.59
   ⟨"And Peter said: Man, I know not what thou sayest. And immediately, as he was yet speaking, the cock crew.", [.«peter»], []⟩, -- Luk.22.60
-  ⟨"And the Lord turning looked on Peter. And Peter remembered the word of the Lord, as he had said: Before the cock crow, thou shalt deny me thrice.", [.«lord», .«lord-douay», .«peter»], []⟩, -- Luk.22.61
+  ⟨"And the Lord turning looked on Peter. And Peter remembered the word of the Lord, as he had said: Before the cock crow, thou shalt deny me thrice.", [.«jesus», .«lord», .«lord-douay», .«peter»], []⟩, -- Luk.22.61
   ⟨"And Peter going out, wept bitterly.", [.«peter»], []⟩, -- Luk.22.62
   ⟨"And the men that held him, mocked him, and struck him.", [], []⟩, -- Luk.22.63
   ⟨"And they blindfolded him, and smote his face. And they asked him, saying: Prophesy, who is it that struck thee?", [], []⟩, -- Luk.22.64
   ⟨"And blaspheming, many other things they said against him.", [], []⟩, -- Luk.22.65
-  ⟨"And as soon as it was day, the ancients of the people, and the chief priests and scribes, came together; and they brought him into their council, saying: If thou be the Christ, tell us.", [], []⟩, -- Luk.22.66
+  ⟨"And as soon as it was day, the ancients of the people, and the chief priests and scribes, came together; and they brought him into their council, saying: If thou be the Christ, tell us.", [.«jesus»], []⟩, -- Luk.22.66
   ⟨"And he saith to them: If I shall tell you, you will not believe me.", [.«jesus»], []⟩, -- Luk.22.67
   ⟨"And if I shall also ask you, you will not answer me, nor let me go.", [], []⟩, -- Luk.22.68
   ⟨"But hereafter the Son of man shall be sitting on the right hand of the power of God.", [.«god», .«lord»], []⟩, -- Luk.22.69
@@ -1152,12 +1152,12 @@ def chapter23 : Chapter := #[
   ⟨"And the people stood beholding, and the rulers with them derided him, saying: He saved others; let him save himself, if he be Christ, the elect of God.", [.«god», .«jesus», .«lord»], []⟩, -- Luk.23.35
   ⟨"And the soldiers also mocked him, coming to him, and offering him vinegar,", [], []⟩, -- Luk.23.36
   ⟨"And saying: If thou be the king of the Jews, save thyself.", [.«jews», .«judah»], []⟩, -- Luk.23.37
-  ⟨"And there was also a superscription written over him in letters of Greek, and Latin, and Hebrew: THIS IS THE KING OF THE JEWS.", [.«aramaic», .«greek», .«hebrew-douay», .«hebrews», .«judah», .«latin»], []⟩, -- Luk.23.38
+  ⟨"And there was also a superscription written over him in letters of Greek, and Latin, and Hebrew: THIS IS THE KING OF THE JEWS.", [.«greek», .«hebrew», .«hebrew-douay», .«judah», .«latin»], []⟩, -- Luk.23.38
   ⟨"And one of those robbers who were hanged, blasphemed him, saying: If thou be Christ, save thyself and us.", [.«jesus»], []⟩, -- Luk.23.39
-  ⟨"But the other answering, rebuked him, saying: Neither dost thou fear God, seeing thou art condemned under the same condemnation?", [.«god», .«lord»], []⟩, -- Luk.23.40
-  ⟨"And we indeed justly, for we receive the due reward of our deeds; but this man hath done no evil.", [], []⟩, -- Luk.23.41
-  ⟨"And he said to Jesus: Lord, remember me when thou shalt come into thy kingdom.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay»], []⟩, -- Luk.23.42
-  ⟨"And Jesus said to him: Amen I say to thee, this day thou shalt be with me in paradise.", [.«jesus-douay»], []⟩, -- Luk.23.43
+  ⟨"But the other answering, rebuked him, saying: Neither dost thou fear God, seeing thou art condemned under the same condemnation?", [.«god», .«lord», .«robber-paradise»], []⟩, -- Luk.23.40
+  ⟨"And we indeed justly, for we receive the due reward of our deeds; but this man hath done no evil.", [.«robber-paradise»], []⟩, -- Luk.23.41
+  ⟨"And he said to Jesus: Lord, remember me when thou shalt come into thy kingdom.", [.«jesus», .«jesus-douay», .«lord», .«lord-douay», .«robber-paradise»], []⟩, -- Luk.23.42
+  ⟨"And Jesus said to him: Amen I say to thee, this day thou shalt be with me in paradise.", [.«jesus», .«jesus-douay», .«robber-paradise»], []⟩, -- Luk.23.43
   ⟨"And it was almost the sixth hour; and there was darkness over all the earth until the ninth hour.", [], []⟩, -- Luk.23.44
   ⟨"And the sun was darkened, and the veil of the temple was rent in the midst.", [], []⟩, -- Luk.23.45
   ⟨"And Jesus crying out with a loud voice, said: Father, into thy hands I commend my spirit. And saying this, he gave up the ghost.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.23.46
@@ -1165,7 +1165,7 @@ def chapter23 : Chapter := #[
   ⟨"And all the multitude of them that were come together to that sight, and saw the things that were done, returned striking their breasts.", [], []⟩, -- Luk.23.48
   ⟨"And all his acquaintance, and the women that had followed him from Galilee, stood afar off, beholding these things.", [.«galilee», .«galilee-douay»], []⟩, -- Luk.23.49
   ⟨"And behold there was a man named Joseph, who was a counsellor, a good and just man,", [.«joseph-douay», .«joseph-g2501i»], []⟩, -- Luk.23.50
-  ⟨"(The same had not consented to their counsel and doings;) of Arimathea, a city of Judea; who also himself looked for the kingdom of God.", [.«arimathea», .«god», .«joseph-g2501i», .«judah», .«judea-douay», .«lord»], []⟩, -- Luk.23.51
+  ⟨"(The same had not consented to their counsel and doings;) of Arimathea, a city of Judea; who also himself looked for the kingdom of God.", [.«arimathea», .«god», .«joseph-g2501i», .«judea», .«judea-douay», .«lord»], []⟩, -- Luk.23.51
   ⟨"This man went to Pilate, and begged the body of Jesus.", [.«jesus», .«jesus-douay», .«pilate»], []⟩, -- Luk.23.52
   ⟨"And taking him down, he wrapped him in fine linen, and laid him in a sepulchre that was hewed in stone, wherein never yet any man had been laid.", [], []⟩, -- Luk.23.53
   ⟨"And it was the day of the Parasceve, and the sabbath drew on.", [.«preparation-festival», .«sabbath»], []⟩, -- Luk.23.54
@@ -1186,43 +1186,43 @@ def chapter24 : Chapter := #[
   ⟨"And it was Mary Magdalen, and Joanna, and Mary of James, and the other women that were with them, who told these things to the apostles.", [.«james-g2385h», .«joanna», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Luk.24.10
   ⟨"And these words seemed to them as idle tales; and they did not believe them.", [], []⟩, -- Luk.24.11
   ⟨"But Peter rising up, ran to the sepulchre, and stooping down, he saw the linen cloths laid by themselves; and went away wondering in himself at that which was come to pass.", [.«peter»], []⟩, -- Luk.24.12
-  ⟨"And behold, two of them went, the same day, to a town which was sixty furlongs from Jerusalem, named Emmaus.", [.«emmaus», .«emmaus-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.13
-  ⟨"And they talked together of all these things which had happened.", [], []⟩, -- Luk.24.14
-  ⟨"And it came to pass, that while they talked and reasoned with themselves, Jesus himself also drawing near, went with them.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.24.15
-  ⟨"But their eyes were held, that they should not know him.", [], []⟩, -- Luk.24.16
-  ⟨"And he said to them: What are these discourses that you hold one with another as you walk, and are sad?", [], []⟩, -- Luk.24.17
-  ⟨"And the one of them, whose name was Cleophas, answering, said to him: Art thou only a stranger to Jerusalem, and hast not known the things that have been done there in these days?", [.«alphaeus», .«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.18
-  ⟨"To whom he said: What things? And they said: Concerning Jesus of Nazareth, who was a prophet, mighty in work and word before God and all the people;", [.«god», .«jesus», .«jesus-douay», .«lord», .«nazareth»], []⟩, -- Luk.24.19
-  ⟨"And how our chief priests and princes delivered him to be condemned to death, and crucified him.", [], []⟩, -- Luk.24.20
-  ⟨"But we hoped, that it was he that should have redeemed Israel: and now besides all this, today is the third day since these things were done.", [.«israel», .«israel-douay»], []⟩, -- Luk.24.21
-  ⟨"Yea and certain women also of our company affrighted us, who before it was light, were at the sepulchre,", [], []⟩, -- Luk.24.22
-  ⟨"And not finding his body, came, saying, that they had also seen a vision of angels, who say that he is alive.", [], []⟩, -- Luk.24.23
-  ⟨"And some of our people went to the sepulchre, and found it so as the women had said, but him they found not.", [], []⟩, -- Luk.24.24
-  ⟨"Then he said to them: O foolish, and slow of heart to believe in all things which the prophets have spoken.", [], []⟩, -- Luk.24.25
+  ⟨"And behold, two of them went, the same day, to a town which was sixty furlongs from Jerusalem, named Emmaus.", [.«cleopas», .«companion-emmaus», .«emmaus», .«emmaus-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.13
+  ⟨"And they talked together of all these things which had happened.", [.«cleopas», .«companion-emmaus»], []⟩, -- Luk.24.14
+  ⟨"And it came to pass, that while they talked and reasoned with themselves, Jesus himself also drawing near, went with them.", [.«cleopas», .«companion-emmaus», .«jesus», .«jesus-douay»], []⟩, -- Luk.24.15
+  ⟨"But their eyes were held, that they should not know him.", [.«cleopas», .«companion-emmaus», .«jesus»], []⟩, -- Luk.24.16
+  ⟨"And he said to them: What are these discourses that you hold one with another as you walk, and are sad?", [.«cleopas», .«companion-emmaus», .«jesus»], []⟩, -- Luk.24.17
+  ⟨"And the one of them, whose name was Cleophas, answering, said to him: Art thou only a stranger to Jerusalem, and hast not known the things that have been done there in these days?", [.«cleopas», .«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.18
+  ⟨"To whom he said: What things? And they said: Concerning Jesus of Nazareth, who was a prophet, mighty in work and word before God and all the people;", [.«cleopas», .«companion-emmaus», .«god», .«jesus», .«jesus-douay», .«lord», .«nazareth»], []⟩, -- Luk.24.19
+  ⟨"And how our chief priests and princes delivered him to be condemned to death, and crucified him.", [.«cleopas», .«companion-emmaus»], []⟩, -- Luk.24.20
+  ⟨"But we hoped, that it was he that should have redeemed Israel: and now besides all this, today is the third day since these things were done.", [.«cleopas», .«companion-emmaus», .«israel», .«israel-douay»], []⟩, -- Luk.24.21
+  ⟨"Yea and certain women also of our company affrighted us, who before it was light, were at the sepulchre,", [.«cleopas», .«companion-emmaus»], []⟩, -- Luk.24.22
+  ⟨"And not finding his body, came, saying, that they had also seen a vision of angels, who say that he is alive.", [.«cleopas», .«companion-emmaus»], []⟩, -- Luk.24.23
+  ⟨"And some of our people went to the sepulchre, and found it so as the women had said, but him they found not.", [.«cleopas», .«companion-emmaus»], []⟩, -- Luk.24.24
+  ⟨"Then he said to them: O foolish, and slow of heart to believe in all things which the prophets have spoken.", [.«jesus»], []⟩, -- Luk.24.25
   ⟨"Ought not Christ to have suffered these things, and so to enter into his glory?", [.«jesus»], []⟩, -- Luk.24.26
-  ⟨"And beginning at Moses and all the prophets, he expounded to them in all the scriptures, the things that were concerning him.", [.«moses», .«moses-douay»], []⟩, -- Luk.24.27
-  ⟨"And they drew night to the town, whither they were going: and he made as though he would go farther.", [], []⟩, -- Luk.24.28
-  ⟨"But they constrained him; saying: Stay with us, because it is towards evening, and the day is now far spent. And he went in with them.", [], []⟩, -- Luk.24.29
-  ⟨"And it came to pass, whilst he was at table with them, he took bread, and blessed, and brake, and gave to them.", [], []⟩, -- Luk.24.30
-  ⟨"And their eyes were opened, and they knew him: and he vanished out of their sight.", [], []⟩, -- Luk.24.31
-  ⟨"And they said one to the other: Was not our heart burning within us, whilst he spoke in this way, and opened to us the scriptures?", [], []⟩, -- Luk.24.32
-  ⟨"And rising up, the same hour, they went back to Jerusalem: and they found the eleven gathered together, and those that were staying with them,", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.33
-  ⟨"Saying: The Lord is risen indeed, and hath appeared to Simon.", [.«lord», .«lord-douay», .«peter», .«simon-douay»], []⟩, -- Luk.24.34
-  ⟨"And they told what things were done in the way; and how they knew him in the breaking of the bread.", [], []⟩, -- Luk.24.35
+  ⟨"And beginning at Moses and all the prophets, he expounded to them in all the scriptures, the things that were concerning him.", [.«jesus», .«moses», .«moses-douay»], []⟩, -- Luk.24.27
+  ⟨"And they drew nigh to the town, whither they were going: and he made as though he would go farther.", [.«cleopas», .«companion-emmaus», .«jesus»], []⟩, -- Luk.24.28
+  ⟨"But they constrained him; saying: Stay with us, because it is towards evening, and the day is now far spent. And he went in with them.", [.«cleopas», .«companion-emmaus», .«jesus»], []⟩, -- Luk.24.29
+  ⟨"And it came to pass, whilst he was at table with them, he took bread, and blessed, and brake, and gave to them.", [.«cleopas», .«companion-emmaus», .«jesus»], []⟩, -- Luk.24.30
+  ⟨"And their eyes were opened, and they knew him: and he vanished out of their sight.", [.«cleopas», .«companion-emmaus», .«jesus»], []⟩, -- Luk.24.31
+  ⟨"And they said one to the other: Was not our heart burning within us, whilst he spoke in this way, and opened to us the scriptures?", [.«cleopas», .«companion-emmaus», .«jesus»], []⟩, -- Luk.24.32
+  ⟨"And rising up, the same hour, they went back to Jerusalem: and they found the eleven gathered together, and those that were staying with them,", [.«cleopas», .«companion-emmaus», .«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.33
+  ⟨"Saying: The Lord is risen indeed, and hath appeared to Simon.", [.«cleopas», .«companion-emmaus», .«lord», .«lord-douay», .«peter», .«simon-douay»], []⟩, -- Luk.24.34
+  ⟨"And they told what things were done in the way; and how they knew him in the breaking of the bread.", [.«cleopas», .«companion-emmaus»], []⟩, -- Luk.24.35
   ⟨"Now whilst they were speaking these things, Jesus stood in the midst of them, and saith to them: Peace be to you; it is I, fear not.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.24.36
   ⟨"But they being troubled and frightened, supposed that they saw a spirit.", [], []⟩, -- Luk.24.37
   ⟨"And he said to them: Why are you troubled, and why do thoughts arise in your hearts?", [], []⟩, -- Luk.24.38
   ⟨"See my hands and feet, that it is I myself; handle, and see: for a spirit hath not flesh and bones, as you see me to have.", [], []⟩, -- Luk.24.39
   ⟨"And when he had said this, he shewed them his hands and feet.", [], []⟩, -- Luk.24.40
-  ⟨"But while they yet believed not, and wondered for joy, he said: Have you any thing to eat?", [], [.«Fish & fishing»]⟩, -- Luk.24.41
-  ⟨"And they offered him a piece of a broiled fish, and a honeycomb.", [], [.«Fish & fishing»]⟩, -- Luk.24.42
-  ⟨"And when he had eaten before them, taking the remains, he gave to them.", [], [.«Fish & fishing»]⟩, -- Luk.24.43
+  ⟨"But while they yet believed not, and wondered for joy, he said: Have you any thing to eat?", [.«jesus»], [.«Fish & fishing»]⟩, -- Luk.24.41
+  ⟨"And they offered him a piece of a broiled fish, and a honeycomb.", [.«jesus»], [.«Fish & fishing»]⟩, -- Luk.24.42
+  ⟨"And when he had eaten before them, taking the remains, he gave to them.", [.«jesus»], [.«Fish & fishing»]⟩, -- Luk.24.43
   ⟨"And he said to them: These are the words which I spoke to you, while I was yet with you, that all things must needs be fulfilled, which are written in the law of Moses, and in the prophets, and in the psalms, concerning me.", [.«moses», .«moses-douay»], []⟩, -- Luk.24.44
   ⟨"Then he opened their understanding, that they might understand the scriptures.", [], []⟩, -- Luk.24.45
   ⟨"And he said to them: Thus it is written, and thus it behoved Christ to suffer, and to rise again from the dead, the third day:", [.«jesus»], []⟩, -- Luk.24.46
   ⟨"And that penance and remission of sins should be preached in his name, unto all nations, beginning at Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.47
   ⟨"And you are witnesses of these things.", [], []⟩, -- Luk.24.48
-  ⟨"And I send the promise of my Father upon you: but stay you in the city till you be endued with power from on high.", [.«jerusalem»], []⟩, -- Luk.24.49
+  ⟨"And I send the promise of my Father upon you: but stay you in the city till you be endued with power from on high.", [], []⟩, -- Luk.24.49
   ⟨"And he led them out as far as Bethania: and lifting up his hands, he blessed them.", [.«bethania», .«bethany»], []⟩, -- Luk.24.50
   ⟨"And it came to pass, whilst he blessed them, he departed from them, and was carried up to heaven.", [], []⟩, -- Luk.24.51
   ⟨"And they adoring went back into Jerusalem with great joy.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Luk.24.52

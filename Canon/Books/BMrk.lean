@@ -537,9 +537,9 @@ def chapter12 : Chapter := #[
   ⟨"And he said to them in his doctrine: Beware of the scribes, who love to walk in long robes, and to be saluted in the marketplace,", [], []⟩, -- Mrk.12.38
   ⟨"And to sit in the first chairs, in the synagogues, and to have the highest places at suppers:", [], []⟩, -- Mrk.12.39
   ⟨"Who devour the houses of widows under the pretence of long prayer: these shall receive greater judgment.", [], []⟩, -- Mrk.12.40
-  ⟨"And Jesus sitting over against the treasury, beheld how the people cast money into the treasury, and many that were rich cast in much.", [.«jesus», .«jesus-douay»], []⟩, -- Mrk.12.41
+  ⟨"And Jesus sitting over against the treasury, beheld how the people cast money into the treasury, and many that were rich cast in much.", [.«corban», .«jesus», .«jesus-douay»], []⟩, -- Mrk.12.41
   ⟨"And there came a certain poor widow, and she cast in two mites, which make a farthing.", [.«widow-treasury»], []⟩, -- Mrk.12.42
-  ⟨"And calling his disciples together, he saith to them: Amen I say to you, this poor widow hath cast in more than all they who have cast into the treasury.", [.«widow-treasury»], []⟩, -- Mrk.12.43
+  ⟨"And calling his disciples together, he saith to them: Amen I say to you, this poor widow hath cast in more than all they who have cast into the treasury.", [.«corban», .«widow-treasury»], []⟩, -- Mrk.12.43
   ⟨"For all they did cast in of their abundance; but she of her want cast in all she had, even her whole living.", [.«widow-treasury»], []⟩ -- Mrk.12.44
 ]
 

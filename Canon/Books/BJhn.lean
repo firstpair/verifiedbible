@@ -186,7 +186,7 @@ def chapter4 : Chapter := #[
 
 def chapter5 : Chapter := #[
   ⟨"After these things was a festival day of the Jews, and Jesus went up to Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«jesus», .«jesus-douay», .«jews», .«judah»], [.«Water in John», .«Wells & water»]⟩, -- Jhn.5.1
-  ⟨"Now there is at Jerusalem a pond, called Probatica, which in Hebrew is named Bethsaida, having five porches.", [.«aramaic», .«bethesda», .«hebrew-douay», .«jerusalem», .«jerusalem-douay», .«probatica», .«sheep-gate»], [.«Rivers & crossings», .«Water in John», .«Wells & water»]⟩, -- Jhn.5.2
+  ⟨"Now there is at Jerusalem a pond, called Probatica, which in Hebrew is named Bethsaida, having five porches.", [.«bethesda», .«hebrew», .«hebrew-douay», .«jerusalem», .«jerusalem-douay», .«probatica», .«sheep-gate»], [.«Rivers & crossings», .«Water in John», .«Wells & water»]⟩, -- Jhn.5.2
   ⟨"In these lay a great multitude of sick, of blind, of lame, of withered; waiting for the moving of the water.", [], [.«Wells & water», .«Water in John»]⟩, -- Jhn.5.3
   ⟨"And an angel of the Lord descended at certain times into the pond; and the water was moved. And he that went down first into the pond after the motion of the water, was made whole, of whatsoever infirmity he lay under.", [.«lord», .«lord-douay»], [.«Rivers & crossings», .«Wells & water», .«Water in John»]⟩, -- Jhn.5.4
   ⟨"And there was a certain man there, that had been eight and thirty years under his infirmity.", [], [.«Water in John», .«Wells & water»]⟩, -- Jhn.5.5
@@ -385,7 +385,7 @@ def chapter8 : Chapter := #[
   ⟨"And in your law it is written, that the testimony of two men is true.", [], []⟩, -- Jhn.8.17
   ⟨"I am one that give testimony of myself: and the Father that sent me giveth testimony of me.", [], []⟩, -- Jhn.8.18
   ⟨"They said therefore to him: Where is thy Father? Jesus answered: Neither me do you know, nor my Father: if you did know me, perhaps you would know my Father also.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.8.19
-  ⟨"These words Jesus spoke in the treasury, teaching in the temple: and no man laid hands on him, because his hour was not yet come.", [.«jesus-douay»], []⟩, -- Jhn.8.20
+  ⟨"These words Jesus spoke in the treasury, teaching in the temple: and no man laid hands on him, because his hour was not yet come.", [.«corban», .«jesus-douay»], []⟩, -- Jhn.8.20
   ⟨"Again therefore Jesus said to them: I go, and you shall seek me, and you shall die in your sin. Whither I go, you cannot come.", [.«jesus-douay»], []⟩, -- Jhn.8.21
   ⟨"The Jews therefore said: Will he kill himself, because he said: Whither I go, you cannot come?", [.«jews», .«judah»], []⟩, -- Jhn.8.22
   ⟨"And he said to them: You are from beneath, I am from above. You are of this world, I am not of this world.", [], []⟩, -- Jhn.8.23
@@ -855,19 +855,19 @@ def chapter19 : Chapter := #[
   ⟨"Pilate therefore saith to him: Speakest thou not to me? knowest thou not that I have power to crucify thee, and I have power to release thee?", [.«pilate»], []⟩, -- Jhn.19.10
   ⟨"Jesus answered: Thou shouldst not have any power against me, unless it were given thee from above. Therefore, he that hath delivered me to thee, hath the greater sin.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.19.11
   ⟨"And from henceforth Pilate sought to release him. But the Jews cried out, saying: If thou release this man, thou art not Caesar’s friend. For whosoever maketh himself a king, speaketh against Caesar.", [.«caesar», .«jews», .«judah», .«pilate», .«tiberius»], []⟩, -- Jhn.19.12
-  ⟨"Now when Pilate had heard these words, he brought Jesus forth, and sat down in the judgment seat, in the place that is called Lithostrotos, and in Hebrew Gabbatha.", [.«aramaic», .«gabbatha», .«hebrew-douay», .«jesus», .«jesus-douay», .«lithostrotos», .«pilate»], []⟩, -- Jhn.19.13
+  ⟨"Now when Pilate had heard these words, he brought Jesus forth, and sat down in the judgment seat, in the place that is called Lithostrotos, and in Hebrew Gabbatha.", [.«gabbatha», .«hebrew», .«hebrew-douay», .«jesus», .«jesus-douay», .«lithostrotos», .«pilate»], []⟩, -- Jhn.19.13
   ⟨"And it was the parasceve of the pasch, about the sixth hour, and he saith to the Jews: Behold your king.", [.«jews», .«judah», .«passover», .«preparation-festival»], []⟩, -- Jhn.19.14
   ⟨"But they cried out: Away with him; away with him; crucify him. Pilate saith to them: Shall I crucify your king? The chief priests answered: We have no king but Caesar.", [.«caesar», .«pilate», .«tiberius»], []⟩, -- Jhn.19.15
   ⟨"Then therefore he delivered him to them to be crucified. And they took Jesus, and led him forth.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.19.16
-  ⟨"And bearing his own cross, he went forth to that place which is called Calvary, but in Hebrew Golgotha.", [.«aramaic», .«golgotha», .«hebrew-douay»], []⟩, -- Jhn.19.17
+  ⟨"And bearing his own cross, he went forth to that place which is called Calvary, but in Hebrew Golgotha.", [.«golgotha», .«hebrew», .«hebrew-douay»], []⟩, -- Jhn.19.17
   ⟨"Where they crucified him, and with him two others, one on each side, and Jesus in the midst.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.19.18
   ⟨"And Pilate wrote a title also, and he put it upon the cross. And the writing was: JESUS OF NAZARETH, THE KING OF THE JEWS.", [.«jesus», .«judah», .«nazareth», .«pilate»], []⟩, -- Jhn.19.19
-  ⟨"This title therefore many of the Jews did read: because the place where Jesus was crucified was nigh to the city: and it was written in Hebrew, in Greek, and in Latin.", [.«aramaic», .«greek», .«hebrew-douay», .«jesus», .«jesus-douay», .«jews», .«judah», .«latin»], []⟩, -- Jhn.19.20
+  ⟨"This title therefore many of the Jews did read: because the place where Jesus was crucified was nigh to the city: and it was written in Hebrew, in Greek, and in Latin.", [.«greek», .«hebrew», .«hebrew-douay», .«jesus», .«jesus-douay», .«jews», .«judah», .«latin»], []⟩, -- Jhn.19.20
   ⟨"Then the chief priests of the Jews said to Pilate: Write not, The King of the Jews; but that he said, I am the King of the Jews.", [.«jews», .«judah», .«pilate»], []⟩, -- Jhn.19.21
   ⟨"Pilate answered: What I have written, I have written.", [.«pilate»], []⟩, -- Jhn.19.22
   ⟨"The soldiers therefore, when they had crucified him, took his garments, (and they made four parts, to every soldier a part,) and also his coat. Now the coat was without seam, woven from the top throughout.", [.«jesus»], []⟩, -- Jhn.19.23
   ⟨"They said then one to another: Let us not cut it, but let us cast lots for it, whose it shall be; that the scripture might be fulfilled, saying: They have parted my garments among them, and upon my vesture they have cast lot. And the soldiers indeed did these things.", [], []⟩, -- Jhn.19.24
-  ⟨"Now there stood by the cross of Jesus, his mother, and his mother’s sister, Mary of Cleophas, and Mary Magdalen.", [.«alphaeus», .«jesus», .«jesus-douay», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Jhn.19.25
+  ⟨"Now there stood by the cross of Jesus, his mother, and his mother’s sister, Mary of Cleophas, and Mary Magdalen.", [.«clopas», .«jesus», .«jesus-douay», .«magdalen», .«mary-g3137k», .«mary-magdalene»], []⟩, -- Jhn.19.25
   ⟨"When Jesus therefore had seen his mother and the disciple standing whom he loved, he saith to his mother: Woman, behold thy son.", [.«jesus», .«jesus-douay»], []⟩, -- Jhn.19.26
   ⟨"After that, he saith to the disciple: Behold thy mother. And from that hour, the disciple took her to his own.", [], []⟩, -- Jhn.19.27
   ⟨"Afterwards, Jesus knowing that all things were now accomplished, that the scripture might be fulfilled, said: I thirst.", [.«jesus», .«jesus-douay»], [.«Water in John»]⟩, -- Jhn.19.28
