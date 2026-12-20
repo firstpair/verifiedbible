@@ -13,6 +13,7 @@ import Bible.Parallels
 import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.StormWitnesses
+import Bible.TwoWarnings
 import Bible.Voyages
 
 namespace Bible.Register.BJon
@@ -22,8 +23,8 @@ set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Jonah.direction, [reading% Bible.StormWitnesses.charge]⟩,
-  ⟨reading% Bible.Jonah.direction, [reading% Bible.StormWitnesses.charge]⟩,
-  ⟨reading% Bible.Fleets.fare, [reading% Bible.Jonah.direction, reading% Bible.ShipAccounts.lot, reading% Bible.ShipNames.destination, reading% Bible.StormWitnesses.charge]⟩,
+  ⟨reading% Bible.Jonah.direction, [reading% Bible.StormWitnesses.charge, reading% Bible.TwoWarnings.turn]⟩,
+  ⟨reading% Bible.Fleets.fare, [reading% Bible.Jonah.direction, reading% Bible.ShipAccounts.lot, reading% Bible.ShipNames.destination, reading% Bible.StormWitnesses.charge, reading% Bible.TwoWarnings.turn]⟩,
   ⟨reading% Bible.Fleets.fare, []⟩,
   ⟨reading% Bible.Fleets.fare, [reading% Bible.ShipAccounts.lot]⟩,
   ⟨reading% Bible.Fleets.fare, []⟩,
@@ -54,30 +55,30 @@ def chapter2 : Array Bundle := #[
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.Agreements.third_call, [reading% Bible.Jonah.direction]⟩,
-  ⟨reading% Bible.Jonah.direction, []⟩,
-  ⟨reading% Bible.Jonah.direction, [reading% Bible.Jonah.intervals]⟩,
+  ⟨reading% Bible.Agreements.third_call, [reading% Bible.Jonah.direction, reading% Bible.TwoWarnings.turn]⟩,
+  ⟨reading% Bible.Jonah.direction, [reading% Bible.TwoWarnings.turn]⟩,
+  ⟨reading% Bible.Jonah.direction, [reading% Bible.Jonah.intervals, reading% Bible.TwoWarnings.turn]⟩,
   ⟨reading% Bible.Jonah.intervals, [reading% Bible.Jonah.warning, reading% Bible.LukePrayer.witnesses]⟩,
   ⟨reading% Bible.Jonah.response, [reading% Bible.LukePrayer.witnesses]⟩,
-  ⟨reading% Bible.Jonah.response, []⟩,
-  ⟨reading% Bible.Jonah.response, []⟩,
-  ⟨reading% Bible.Jonah.response, [reading% Bible.Jonah.warning]⟩,
-  ⟨reading% Bible.Jonah.response, [reading% Bible.Jonah.warning]⟩,
-  ⟨reading% Bible.Jonah.response, [reading% Bible.Jonah.warning, reading% Bible.Nahum.nineveh, reading% Bible.Parallels.deeds, reading% Bible.Parallels.nineveh, reading% Bible.Parallels.changeOfPlace]⟩
+  ⟨reading% Bible.Jonah.response, [reading% Bible.TwoWarnings.thirst]⟩,
+  ⟨reading% Bible.Jonah.response, [reading% Bible.TwoWarnings.thirst]⟩,
+  ⟨reading% Bible.Jonah.response, [reading% Bible.Jonah.warning, reading% Bible.TwoWarnings.thirst]⟩,
+  ⟨reading% Bible.Jonah.response, [reading% Bible.Jonah.warning, reading% Bible.TwoWarnings.thirst]⟩,
+  ⟨reading% Bible.Jonah.response, [reading% Bible.Jonah.warning, reading% Bible.Nahum.nineveh, reading% Bible.Parallels.deeds, reading% Bible.Parallels.nineveh, reading% Bible.Parallels.changeOfPlace, reading% Bible.TwoWarnings.thirst, reading% Bible.TwoWarnings.reprieve]⟩
 ]
 
 def chapter4 : Array Bundle := #[
-  ⟨reading% Bible.Jonah.warning, [reading% Bible.Jonah.anger]⟩,
-  ⟨reading% Bible.Jonah.warning, [reading% Bible.Jonah.anger]⟩,
+  ⟨reading% Bible.Jonah.warning, [reading% Bible.Jonah.anger, reading% Bible.TwoWarnings.turn]⟩,
+  ⟨reading% Bible.Jonah.warning, [reading% Bible.Jonah.anger, reading% Bible.TwoWarnings.turn]⟩,
   ⟨reading% Bible.Jonah.anger, []⟩,
   ⟨reading% Bible.Jonah.anger, []⟩,
-  ⟨reading% Bible.Jonah.shade, []⟩,
-  ⟨reading% Bible.Jonah.shade, []⟩,
-  ⟨reading% Bible.Jonah.shade, []⟩,
-  ⟨reading% Bible.Agreements.no_other_wind, [reading% Bible.Jonah.shade]⟩,
-  ⟨reading% Bible.Jonah.anger, [reading% Bible.Jonah.ivy]⟩,
-  ⟨reading% Bible.Jonah.ivy, []⟩,
-  ⟨reading% Bible.Jonah.ivy, [reading% Bible.Nahum.nineveh]⟩
+  ⟨reading% Bible.Jonah.shade, [reading% Bible.TwoWarnings.shelter]⟩,
+  ⟨reading% Bible.Jonah.shade, [reading% Bible.TwoWarnings.shelter]⟩,
+  ⟨reading% Bible.Jonah.shade, [reading% Bible.TwoWarnings.shelter]⟩,
+  ⟨reading% Bible.Agreements.no_other_wind, [reading% Bible.Jonah.shade, reading% Bible.TwoWarnings.shelter]⟩,
+  ⟨reading% Bible.Jonah.anger, [reading% Bible.Jonah.ivy, reading% Bible.TwoWarnings.shelter]⟩,
+  ⟨reading% Bible.Jonah.ivy, [reading% Bible.TwoWarnings.shelter]⟩,
+  ⟨reading% Bible.Jonah.ivy, [reading% Bible.Nahum.nineveh, reading% Bible.TwoWarnings.thirst, reading% Bible.TwoWarnings.shelter]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

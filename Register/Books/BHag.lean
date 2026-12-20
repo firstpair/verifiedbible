@@ -4,6 +4,7 @@ import Canon.Books.BHag
 import Bible.Haggai
 import Bible.PropheticWaters
 import Bible.ShoreAgreements
+import Bible.TempleSpeakers
 import Bible.Wisdom
 
 namespace Bible.Register.BHag
@@ -12,9 +13,9 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Haggai.priority, [reading% Bible.Haggai.dates]⟩,
+  ⟨reading% Bible.Haggai.priority, [reading% Bible.Haggai.dates, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.calendar, reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.Haggai.priority, []⟩,
-  ⟨reading% Bible.Haggai.priority, []⟩,
+  ⟨reading% Bible.Haggai.priority, [reading% Bible.TempleSpeakers.leaders]⟩,
   ⟨reading% Bible.Haggai.priority, []⟩,
   ⟨reading% Bible.Haggai.purse, []⟩,
   ⟨reading% Bible.Haggai.purse, [reading% Bible.Wisdom.harvest]⟩,
@@ -23,36 +24,36 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Haggai.drought, []⟩,
   ⟨reading% Bible.Haggai.drought, []⟩,
   ⟨reading% Bible.Haggai.drought, []⟩,
-  ⟨reading% Bible.Haggai.response, []⟩,
-  ⟨reading% Bible.Haggai.response, []⟩,
-  ⟨reading% Bible.Haggai.response, []⟩
+  ⟨reading% Bible.Haggai.response, [reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.Haggai.response, [reading% Bible.TempleSpeakers.leaders]⟩,
+  ⟨reading% Bible.Haggai.response, [reading% Bible.TempleSpeakers.leaders]⟩
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.Haggai.dates, []⟩,
-  ⟨reading% Bible.Haggai.dates, []⟩,
-  ⟨reading% Bible.Haggai.dates, []⟩,
-  ⟨reading% Bible.Haggai.dates, [reading% Bible.Haggai.courage]⟩,
-  ⟨reading% Bible.Haggai.courage, []⟩,
-  ⟨reading% Bible.Haggai.courage, []⟩,
+  ⟨reading% Bible.Haggai.dates, [reading% Bible.TempleSpeakers.calendar]⟩,
+  ⟨reading% Bible.Haggai.dates, [reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.calendar]⟩,
+  ⟨reading% Bible.Haggai.dates, [reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.Haggai.dates, [reading% Bible.Haggai.courage, reading% Bible.TempleSpeakers.leaders]⟩,
+  ⟨reading% Bible.Haggai.courage, [reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.signet]⟩,
+  ⟨reading% Bible.Haggai.courage, [reading% Bible.TempleSpeakers.signet]⟩,
   ⟨reading% Bible.Haggai.glory, [reading% Bible.PropheticWaters.shaking]⟩,
   ⟨reading% Bible.Haggai.glory, [reading% Bible.PropheticWaters.shaking]⟩,
   ⟨reading% Bible.Haggai.glory, [reading% Bible.Haggai.shortfall, reading% Bible.ShoreAgreements.boast, reading% Bible.ShoreAgreements.trade, reading% Bible.ShoreAgreements.effort, reading% Bible.ShoreAgreements.comparison]⟩,
   ⟨reading% Bible.Haggai.glory, [reading% Bible.Haggai.shortfall, reading% Bible.ShoreAgreements.partition]⟩,
+  ⟨reading% Bible.Haggai.contact, [reading% Bible.TempleSpeakers.calendar]⟩,
   ⟨reading% Bible.Haggai.contact, []⟩,
   ⟨reading% Bible.Haggai.contact, []⟩,
-  ⟨reading% Bible.Haggai.contact, []⟩,
-  ⟨reading% Bible.Haggai.contact, []⟩,
-  ⟨reading% Bible.Haggai.contact, [reading% Bible.ShoreAgreements.deeds]⟩,
+  ⟨reading% Bible.Haggai.contact, [reading% Bible.TempleSpeakers.calendar]⟩,
+  ⟨reading% Bible.Haggai.contact, [reading% Bible.ShoreAgreements.deeds, reading% Bible.TempleSpeakers.calendar]⟩,
   ⟨reading% Bible.Haggai.yieldLoss, []⟩,
   ⟨reading% Bible.Haggai.yieldLoss, [reading% Bible.Haggai.shortfall]⟩,
   ⟨reading% Bible.Haggai.yieldLoss, []⟩,
   ⟨reading% Bible.Haggai.seed, []⟩,
   ⟨reading% Bible.Haggai.seed, [reading% Bible.Haggai.shortfall]⟩,
-  ⟨reading% Bible.Haggai.signet, []⟩,
-  ⟨reading% Bible.Haggai.signet, []⟩,
-  ⟨reading% Bible.Haggai.signet, []⟩,
-  ⟨reading% Bible.Haggai.signet, []⟩
+  ⟨reading% Bible.Haggai.signet, [reading% Bible.TempleSpeakers.calendar, reading% Bible.TempleSpeakers.signet]⟩,
+  ⟨reading% Bible.Haggai.signet, [reading% Bible.TempleSpeakers.signet]⟩,
+  ⟨reading% Bible.Haggai.signet, [reading% Bible.TempleSpeakers.signet]⟩,
+  ⟨reading% Bible.Haggai.signet, [reading% Bible.TempleSpeakers.signet, reading% Bible.TempleSpeakers.descent]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

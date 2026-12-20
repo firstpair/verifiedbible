@@ -4,8 +4,10 @@ import Canon.Books.BAmo
 import Bible.ActsAgreements
 import Bible.ActsLetter
 import Bible.Amos
+import Bible.AmosAddresses
 import Bible.AmosAgreements
 import Bible.AmosVisions
+import Bible.AmosVisionsNamed
 import Bible.BorderStreams
 import Bible.Nile
 import Bible.PropheticWaters
@@ -13,6 +15,7 @@ import Bible.Readings
 import Bible.StormProphets
 import Bible.WaterReadings
 import Bible.Wisdom
+import Bible.ZechariahWaters
 
 namespace Bible.Register.BAmo
 
@@ -20,36 +23,36 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.AmosVisions.dating, []⟩,
-  ⟨reading% Bible.AmosVisions.summit, []⟩,
-  ⟨reading% Bible.Amos.refrain, []⟩,
-  ⟨reading% Bible.AmosVisions.fires, []⟩,
-  ⟨reading% Bible.AmosVisions.fires, []⟩,
-  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.covenant]⟩,
-  ⟨reading% Bible.AmosVisions.fires, [reading% Bible.AmosVisions.cities]⟩,
-  ⟨reading% Bible.AmosVisions.fires, [reading% Bible.AmosVisions.cities]⟩,
-  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.covenant]⟩,
-  ⟨reading% Bible.AmosVisions.fires, []⟩,
-  ⟨reading% Bible.Amos.refrain, []⟩,
-  ⟨reading% Bible.AmosVisions.fires, []⟩,
-  ⟨reading% Bible.Amos.refrain, []⟩,
+  ⟨reading% Bible.AmosAddresses.date, [reading% Bible.AmosVisions.dating, reading% Bible.ZechariahWaters.quake]⟩,
+  ⟨reading% Bible.AmosAddresses.date, [reading% Bible.AmosVisions.summit]⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.AmosAddresses.gilead]⟩,
+  ⟨reading% Bible.AmosAddresses.gilead, [reading% Bible.AmosVisions.fires]⟩,
+  ⟨reading% Bible.AmosAddresses.gilead, [reading% Bible.AmosVisions.fires, reading% Bible.AmosVisionsNamed.journeys]⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.covenant, reading% Bible.AmosAddresses.edom]⟩,
+  ⟨reading% Bible.AmosAddresses.edom, [reading% Bible.AmosVisions.fires, reading% Bible.AmosVisions.cities]⟩,
+  ⟨reading% Bible.AmosAddresses.edom, [reading% Bible.AmosVisions.fires, reading% Bible.AmosVisions.cities, reading% Bible.ZechariahWaters.coastal]⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.covenant, reading% Bible.AmosAddresses.edom]⟩,
+  ⟨reading% Bible.AmosAddresses.edom, [reading% Bible.AmosVisions.fires]⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.AmosAddresses.edom]⟩,
+  ⟨reading% Bible.AmosAddresses.edom, [reading% Bible.AmosVisions.fires]⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.AmosAddresses.gilead]⟩,
   ⟨reading% Bible.AmosVisions.fires, [reading% Bible.StormProphets.day]⟩,
   ⟨reading% Bible.AmosVisions.fires, []⟩
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.Amos.refrain, []⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.AmosAddresses.edom]⟩,
+  ⟨reading% Bible.AmosAddresses.edom, [reading% Bible.AmosVisions.fires]⟩,
   ⟨reading% Bible.AmosVisions.fires, []⟩,
-  ⟨reading% Bible.AmosVisions.fires, []⟩,
-  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.grounds]⟩,
-  ⟨reading% Bible.AmosVisions.fires, []⟩,
-  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.grounds]⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.grounds, reading% Bible.AmosAddresses.wilderness]⟩,
+  ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosVisions.fires]⟩,
+  ⟨reading% Bible.Amos.refrain, [reading% Bible.Amos.grounds, reading% Bible.AmosAddresses.wilderness]⟩,
   ⟨reading% Bible.AmosVisions.escape, []⟩,
   ⟨reading% Bible.AmosVisions.escape, []⟩,
-  ⟨reading% Bible.AmosAgreements.stature, []⟩,
-  ⟨reading% Bible.AmosVisions.desert, []⟩,
-  ⟨reading% Bible.AmosVisions.desert, []⟩,
-  ⟨reading% Bible.AmosVisions.desert, []⟩,
+  ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosAgreements.stature]⟩,
+  ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosVisions.desert]⟩,
+  ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosVisions.desert]⟩,
+  ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosVisions.desert]⟩,
   ⟨reading% Bible.AmosVisions.escape, []⟩,
   ⟨reading% Bible.AmosVisions.escape, []⟩,
   ⟨reading% Bible.AmosVisions.escape, []⟩,
@@ -57,7 +60,7 @@ def chapter2 : Array Bundle := #[
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.AmosVisions.disclosure, []⟩,
+  ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosVisions.disclosure]⟩,
   ⟨reading% Bible.AmosAgreements.praise, []⟩,
   ⟨reading% Bible.Wisdom.together, []⟩,
   ⟨reading% Bible.Amos.signs, []⟩,
@@ -68,35 +71,35 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.AmosVisions.witnesses, []⟩,
   ⟨reading% Bible.Amos.fragment, []⟩,
   ⟨reading% Bible.Amos.fragment, []⟩,
-  ⟨reading% Bible.Amos.fragment, []⟩,
-  ⟨reading% Bible.AmosVisions.witnesses, []⟩,
-  ⟨reading% Bible.AmosVisions.witnesses, []⟩,
+  ⟨reading% Bible.Amos.fragment, [reading% Bible.AmosAddresses.couch]⟩,
+  ⟨reading% Bible.AmosAddresses.couch, [reading% Bible.AmosVisions.witnesses]⟩,
+  ⟨reading% Bible.AmosAddresses.couch, [reading% Bible.AmosVisions.witnesses]⟩,
   ⟨reading% Bible.AmosVisions.witnesses, []⟩
 ]
 
 def chapter4 : Array Bundle := #[
-  ⟨reading% Bible.AmosAgreements.oppression, []⟩,
-  ⟨reading% Bible.AmosVisions.refrain, []⟩,
-  ⟨reading% Bible.AmosVisions.refrain, []⟩,
-  ⟨reading% Bible.AmosVisions.refrain, []⟩,
-  ⟨reading% Bible.AmosVisions.refrain, []⟩,
+  ⟨reading% Bible.AmosAddresses.couch, [reading% Bible.AmosAgreements.oppression]⟩,
+  ⟨reading% Bible.AmosAddresses.couch, [reading% Bible.AmosVisions.refrain]⟩,
+  ⟨reading% Bible.AmosAddresses.couch, [reading% Bible.AmosVisions.refrain]⟩,
+  ⟨reading% Bible.AmosAddresses.couch, [reading% Bible.AmosAddresses.pilgrimage, reading% Bible.AmosVisions.refrain]⟩,
+  ⟨reading% Bible.AmosAddresses.couch, [reading% Bible.AmosAddresses.pilgrimage, reading% Bible.AmosVisions.refrain]⟩,
   ⟨reading% Bible.AmosVisions.refrain, []⟩,
   ⟨reading% Bible.PropheticWaters.rain, []⟩,
   ⟨reading% Bible.AmosVisions.refrain, [reading% Bible.PropheticWaters.rain]⟩,
   ⟨reading% Bible.AmosAgreements.chain, [reading% Bible.AmosVisions.refrain]⟩,
-  ⟨reading% Bible.AmosVisions.refrain, []⟩,
-  ⟨reading% Bible.AmosVisions.refrain, []⟩,
-  ⟨reading% Bible.AmosAgreements.attire, []⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAddresses.remnant, reading% Bible.AmosVisions.refrain]⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAddresses.remnant, reading% Bible.AmosVisions.refrain]⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAddresses.remnant, reading% Bible.AmosAgreements.attire]⟩,
   ⟨reading% Bible.AmosAgreements.verbs, [reading% Bible.AmosAgreements.waters, reading% Bible.AmosAgreements.speech]⟩
 ]
 
 def chapter5 : Array Bundle := #[
-  ⟨reading% Bible.AmosVisions.tenth, []⟩,
-  ⟨reading% Bible.AmosAgreements.alphabet, [reading% Bible.AmosVisions.tenth]⟩,
-  ⟨reading% Bible.AmosVisions.tenth, []⟩,
-  ⟨reading% Bible.AmosVisions.seek, []⟩,
-  ⟨reading% Bible.AmosVisions.seek, []⟩,
-  ⟨reading% Bible.Amos.seek, []⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAddresses.remnant, reading% Bible.AmosVisions.tenth]⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAddresses.remnant, reading% Bible.AmosAgreements.alphabet, reading% Bible.AmosVisions.tenth]⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAddresses.remnant, reading% Bible.AmosVisions.tenth]⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAddresses.remnant, reading% Bible.AmosVisions.seek]⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosVisions.seek]⟩,
+  ⟨reading% Bible.Amos.seek, [reading% Bible.AmosAddresses.pilgrimage]⟩,
   ⟨reading% Bible.AmosVisions.wormwood, []⟩,
   ⟨reading% Bible.PropheticWaters.refrain, []⟩,
   ⟨reading% Bible.AmosVisions.wormwood, []⟩,
@@ -105,7 +108,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.Amos.silence, []⟩,
   ⟨reading% Bible.Amos.silence, []⟩,
   ⟨reading% Bible.Amos.seek, []⟩,
-  ⟨reading% Bible.AmosAgreements.perhaps, []⟩,
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosAgreements.perhaps]⟩,
   ⟨reading% Bible.Amos.lament, []⟩,
   ⟨reading% Bible.Amos.lament, []⟩,
   ⟨reading% Bible.AmosAgreements.daylight, []⟩,
@@ -115,81 +118,81 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.Amos.offering, []⟩,
   ⟨reading% Bible.Amos.offering, [reading% Bible.PropheticWaters.song]⟩,
   ⟨reading% Bible.Amos.offering, [reading% Bible.PropheticWaters.song]⟩,
-  ⟨reading% Bible.AmosVisions.desert, [reading% Bible.AmosVisions.beyond]⟩,
+  ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosVisions.desert, reading% Bible.AmosVisions.beyond]⟩,
   ⟨reading% Bible.AmosVisions.beyond, []⟩,
   ⟨reading% Bible.AmosVisions.beyond, []⟩
 ]
 
 def chapter6 : Array Bundle := #[
+  ⟨reading% Bible.AmosAddresses.fare, [reading% Bible.AmosVisions.feast]⟩,
+  ⟨reading% Bible.Amos.borders, [reading% Bible.AmosAddresses.fare]⟩,
   ⟨reading% Bible.AmosVisions.feast, []⟩,
-  ⟨reading% Bible.Amos.borders, []⟩,
   ⟨reading% Bible.AmosVisions.feast, []⟩,
-  ⟨reading% Bible.AmosVisions.feast, []⟩,
-  ⟨reading% Bible.AmosVisions.feast, []⟩,
-  ⟨reading% Bible.AmosAgreements.oils, [reading% Bible.AmosVisions.feast]⟩,
-  ⟨reading% Bible.AmosAgreements.exile, [reading% Bible.AmosAgreements.seat]⟩,
-  ⟨reading% Bible.AmosVisions.houses, []⟩,
+  ⟨reading% Bible.AmosAddresses.fare, [reading% Bible.AmosVisions.feast]⟩,
+  ⟨reading% Bible.AmosAddresses.fare, [reading% Bible.AmosAgreements.oils, reading% Bible.AmosVisions.feast]⟩,
+  ⟨reading% Bible.AmosAddresses.fare, [reading% Bible.AmosAgreements.exile, reading% Bible.AmosAgreements.seat]⟩,
+  ⟨reading% Bible.AmosAddresses.fare, [reading% Bible.AmosVisions.houses]⟩,
   ⟨reading% Bible.Amos.house, [reading% Bible.AmosVisions.houses]⟩,
   ⟨reading% Bible.AmosVisions.houses, []⟩,
   ⟨reading% Bible.AmosVisions.houses, []⟩,
   ⟨reading% Bible.AmosVisions.houses, []⟩,
   ⟨reading% Bible.AmosVisions.wormwood, []⟩,
-  ⟨reading% Bible.AmosVisions.wormwood, []⟩,
-  ⟨reading% Bible.BorderStreams.terms, []⟩
+  ⟨reading% Bible.AmosAddresses.ravine, [reading% Bible.AmosVisions.wormwood]⟩,
+  ⟨reading% Bible.AmosAddresses.ravine, [reading% Bible.BorderStreams.terms]⟩
 ]
 
 def chapter7 : Array Bundle := #[
   ⟨reading% Bible.AmosVisions.reprieve, []⟩,
-  ⟨reading% Bible.AmosVisions.reprieve, []⟩,
+  ⟨reading% Bible.AmosVisions.reprieve, [reading% Bible.AmosVisionsNamed.sword]⟩,
   ⟨reading% Bible.AmosVisions.reprieve, []⟩,
   ⟨reading% Bible.AmosVisions.reprieve, [reading% Bible.PropheticWaters.fire]⟩,
-  ⟨reading% Bible.AmosVisions.reprieve, [reading% Bible.PropheticWaters.fire]⟩,
+  ⟨reading% Bible.AmosVisions.reprieve, [reading% Bible.AmosVisionsNamed.sword, reading% Bible.PropheticWaters.fire]⟩,
   ⟨reading% Bible.AmosVisions.reprieve, [reading% Bible.PropheticWaters.fire]⟩,
   ⟨reading% Bible.AmosVisions.report, [reading% Bible.AmosVisions.answers]⟩,
-  ⟨reading% Bible.AmosVisions.report, [reading% Bible.AmosVisions.answers]⟩,
-  ⟨reading% Bible.AmosVisions.report, []⟩,
-  ⟨reading% Bible.AmosVisions.report, []⟩,
-  ⟨reading% Bible.AmosVisions.report, []⟩,
-  ⟨reading% Bible.AmosVisions.report, []⟩,
-  ⟨reading% Bible.Amos.orders, []⟩,
-  ⟨reading% Bible.Amos.orders, [reading% Bible.Readings.herdsman]⟩,
-  ⟨reading% Bible.Amos.orders, [reading% Bible.Readings.herdsman]⟩,
-  ⟨reading% Bible.Amos.orders, []⟩,
-  ⟨reading% Bible.Amos.orders, []⟩
+  ⟨reading% Bible.AmosVisions.report, [reading% Bible.AmosVisions.answers, reading% Bible.AmosVisionsNamed.sword]⟩,
+  ⟨reading% Bible.AmosVisions.report, [reading% Bible.AmosVisionsNamed.sword, reading% Bible.AmosVisionsNamed.audience]⟩,
+  ⟨reading% Bible.AmosVisions.report, [reading% Bible.AmosVisionsNamed.sword]⟩,
+  ⟨reading% Bible.AmosVisions.report, [reading% Bible.AmosVisionsNamed.sword]⟩,
+  ⟨reading% Bible.AmosVisions.report, [reading% Bible.AmosVisionsNamed.audience]⟩,
+  ⟨reading% Bible.Amos.orders, [reading% Bible.AmosVisionsNamed.audience]⟩,
+  ⟨reading% Bible.Amos.orders, [reading% Bible.AmosVisionsNamed.audience, reading% Bible.Readings.herdsman]⟩,
+  ⟨reading% Bible.Amos.orders, [reading% Bible.AmosVisionsNamed.audience, reading% Bible.Readings.herdsman]⟩,
+  ⟨reading% Bible.Amos.orders, [reading% Bible.AmosVisionsNamed.audience]⟩,
+  ⟨reading% Bible.Amos.orders, [reading% Bible.AmosVisionsNamed.audience]⟩
 ]
 
 def chapter8 : Array Bundle := #[
   ⟨reading% Bible.AmosVisions.answers, []⟩,
+  ⟨reading% Bible.AmosVisions.answers, [reading% Bible.AmosVisionsNamed.sword]⟩,
   ⟨reading% Bible.AmosVisions.answers, []⟩,
-  ⟨reading% Bible.AmosVisions.answers, []⟩,
   ⟨reading% Bible.AmosVisions.scales, []⟩,
   ⟨reading% Bible.AmosVisions.scales, []⟩,
   ⟨reading% Bible.AmosVisions.scales, []⟩,
-  ⟨reading% Bible.AmosVisions.scales, []⟩,
-  ⟨reading% Bible.Nile.motion, []⟩,
+  ⟨reading% Bible.AmosVisions.scales, [reading% Bible.AmosVisionsNamed.sword]⟩,
+  ⟨reading% Bible.AmosVisionsNamed.river, [reading% Bible.Nile.motion]⟩,
   ⟨reading% Bible.AmosVisions.fall, []⟩,
   ⟨reading% Bible.AmosAgreements.endpoints, [reading% Bible.AmosAgreements.festival]⟩,
   ⟨reading% Bible.WaterReadings.famine, []⟩,
   ⟨reading% Bible.WaterReadings.famine, []⟩,
   ⟨reading% Bible.AmosVisions.fall, []⟩,
-  ⟨reading% Bible.AmosVisions.fall, []⟩
+  ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosVisions.fall]⟩
 ]
 
 def chapter9 : Array Bundle := #[
   ⟨reading% Bible.AmosVisions.height, []⟩,
   ⟨reading% Bible.AmosVisions.height, []⟩,
-  ⟨reading% Bible.Amos.remnant, [reading% Bible.PropheticWaters.refuges]⟩,
+  ⟨reading% Bible.Amos.remnant, [reading% Bible.AmosVisionsNamed.river, reading% Bible.PropheticWaters.refuges]⟩,
   ⟨reading% Bible.Amos.remnant, []⟩,
-  ⟨reading% Bible.Nile.motion, []⟩,
+  ⟨reading% Bible.AmosVisionsNamed.river, [reading% Bible.Nile.motion]⟩,
   ⟨reading% Bible.PropheticWaters.refrain, []⟩,
-  ⟨reading% Bible.AmosVisions.origins, []⟩,
-  ⟨reading% Bible.Amos.remnant, []⟩,
+  ⟨reading% Bible.AmosVisions.origins, [reading% Bible.AmosVisionsNamed.journeys]⟩,
+  ⟨reading% Bible.Amos.remnant, [reading% Bible.AmosVisionsNamed.journeys, reading% Bible.AmosVisionsNamed.sieve]⟩,
+  ⟨reading% Bible.AmosVisions.sieve, [reading% Bible.AmosVisionsNamed.journeys, reading% Bible.AmosVisionsNamed.sieve]⟩,
   ⟨reading% Bible.AmosVisions.sieve, []⟩,
-  ⟨reading% Bible.AmosVisions.sieve, []⟩,
-  ⟨reading% Bible.ActsAgreements.fallenBooth, [reading% Bible.ActsLetter.testimony, reading% Bible.Amos.restoration, reading% Bible.AmosAgreements.booth]⟩,
-  ⟨reading% Bible.ActsAgreements.fallenBooth, [reading% Bible.ActsLetter.testimony, reading% Bible.Amos.restoration]⟩,
-  ⟨reading% Bible.AmosVisions.planting, []⟩,
-  ⟨reading% Bible.AmosVisions.planting, []⟩,
+  ⟨reading% Bible.ActsAgreements.fallenBooth, [reading% Bible.ActsLetter.testimony, reading% Bible.Amos.restoration, reading% Bible.AmosAgreements.booth, reading% Bible.AmosVisionsNamed.sieve]⟩,
+  ⟨reading% Bible.ActsAgreements.fallenBooth, [reading% Bible.ActsLetter.testimony, reading% Bible.Amos.restoration, reading% Bible.AmosVisionsNamed.sieve]⟩,
+  ⟨reading% Bible.AmosVisions.planting, [reading% Bible.AmosVisionsNamed.sieve]⟩,
+  ⟨reading% Bible.AmosVisions.planting, [reading% Bible.AmosVisionsNamed.sieve]⟩,
   ⟨reading% Bible.AmosVisions.planting, []⟩
 ]
 

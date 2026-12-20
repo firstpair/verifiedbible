@@ -59,9 +59,15 @@ theorem empty (empty : Talmud.Person → Prop)
     ¬ (∀ p, empty p → ∀ q, ¬ withOn q p Catalog.moab Catalog.bethlehem) := by
   exact fun alone => alone _ words _ companion
 
+/-! Rut.2.1 Rut.2.2 Rut.2.3 Rut.2.4 Rut.2.5 Rut.2.6 Rut.2.7 | boaz elimelech ruth naomi | Who knows the identity of the field’s owner?
+The narrator introduces Boaz and tells the reader whose field Ruth entered. The later conversation supplies her identity to Boaz. Knowledge by the reader and knowledge by a character are separate claims. -/
+theorem knowledge (reader character : Bool) :
+    (reader = true ∧ character = false) ↔ ¬(reader = true → character = true) := by
+  cases reader <;> cases character <;> decide
+
 /-! Rut.2.1 Rut.2.2 Rut.2.3 Rut.2.4 Rut.2.5 Rut.2.6 Rut.2.7 | boaz ruth elimelech bethlehem naomi moab | Which two descriptions converge in the same field?
 The narrator identifies the owner as a relative of Elimelech. The overseer describes the woman who came from Moab with Naomi. Substitution brings their two descriptions together without attributing the reader’s knowledge to either character. -/
-theorem knowledge (owner worker : Talmud.Person)
+theorem fieldReport (owner worker : Talmud.Person)
     (kin : Talmud.Person → Talmud.Person → Prop)
     (came : Talmud.Person → Catalog.Entry → Prop)
     (withOn : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
@@ -118,9 +124,15 @@ theorem instructions (Task : Type)
   rintro ⟨t,h,no⟩
   exact no (report t h)
 
+/-! Rut.3.7 Rut.3.8 Rut.3.9 Rut.3.10 Rut.3.11 Rut.3.12 | ruth boaz | Is being a close relative the same as being the closest?
+Ruth identifies herself and appeals to kinship. Boaz affirms the relationship and identifies someone nearer. With a nearer relative present, being kin alone cannot establish priority. -/
+theorem priority (kin nearer : Bool) :
+    (kin = true ∧ (kin && !nearer) = false) ↔ kin = true ∧ nearer = true := by
+  cases kin <;> cases nearer <;> decide
+
 /-! Rut.3.7 Rut.3.8 Rut.3.9 Rut.3.10 Rut.3.11 Rut.3.12 | boaz ruth | Does the relationship acknowledged by Boaz establish his priority?
 Ruth appeals to Boaz as a near relative. He agrees and says another man is nearer. Rank the relatives by smaller numbers for nearer kin. The other man then defeats any claim that Boaz has the lowest rank. -/
-theorem priority (kin : Talmud.Person → Talmud.Person → Prop)
+theorem nearerClaim (kin : Talmud.Person → Talmud.Person → Prop)
     (rank : Talmud.Person → Talmud.Person → Nat)
     (other : Talmud.Person)
     (related : kin Catalog.boaz Catalog.ruth)
@@ -129,9 +141,15 @@ theorem priority (kin : Talmud.Person → Talmud.Person → Prop)
     kin Catalog.boaz Catalog.ruth ∧ ¬ ∀ p, kin p Catalog.ruth → rank Catalog.boaz Catalog.ruth ≤ rank p Catalog.ruth := by
   exact ⟨related, fun best => Nat.not_le_of_lt nearer (best other first)⟩
 
+/-! Rut.3.12 Rut.3.13 Rut.4.4 Rut.4.5 Rut.4.6 | boaz ruth | When does the promise of Boaz become the applicable branch?
+Boaz undertakes to act if the nearer relative declines. At the gate an initial willingness to take the field is followed by refusal of the combined obligation. The decision about the whole obligation determines which branch applies. -/
+theorem redeemer (field acceptsMarriage : Bool) :
+    (field && acceptsMarriage) = false ↔ field = false ∨ acceptsMarriage = false := by
+  cases field <;> cases acceptsMarriage <;> decide
+
 /-! Rut.3.12 Rut.3.13 Rut.4.4 Rut.4.5 Rut.4.6 | naomi ruth moab boaz | Which answer at the gate brings the promise of Boaz into effect?
 Boaz promises to act if the nearer man declines. The man first agrees to the field but yields his right when the duty toward Ruth the Moabitess is stated. The original agreement is insufficient to keep the promise from taking effect. -/
-theorem redeemer (takes : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
+theorem combinedOffer (takes : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
     (accepts : Talmud.Person → Talmud.Person → Prop)
     (near : Talmud.Person)
     (first : accepts near Catalog.naomi)
@@ -161,9 +179,15 @@ theorem gate (announced : Talmud.Person → Talmud.Person → Catalog.Entry → 
     ¬ (announced Catalog.boaz Catalog.naomi Catalog.moab ∧ purchase near Catalog.elimelech ∧ marriage near Catalog.ruth) ↔ ¬ marriage near Catalog.ruth := by
   simp [notice,yes]
 
+/-! Rut.4.7 Rut.4.8 Rut.4.9 Rut.4.10 Rut.4.11 | boaz ruth mahlon | What does the public declaration cover after the sandal changes hands?
+The custom confirms a transfer. Boaz names both the property and the marriage when he calls for witnesses. A record of the field alone would leave the second part of that declaration unconfirmed. -/
+theorem witnesses (field marriage : Bool) :
+    (field = true ∧ (field && marriage) = false) ↔ field = true ∧ marriage = false := by
+  cases field <;> cases marriage <;> decide
+
 /-! Rut.4.7 Rut.4.8 Rut.4.9 Rut.4.10 Rut.4.11 | israel boaz elimelech chilion mahlon naomi ruth moab | What would a record of the property alone omit from the declaration?
 After the sandal changes hands according to the custom in Israel, Boaz names three former owners and also his marriage to Ruth the Moabitess. A witness who can confirm the three purchases needs the marriage to complete the record. -/
-theorem witnesses (cession : Talmud.Person → Talmud.Person → Prop)
+theorem publicTransfer (cession : Talmud.Person → Talmud.Person → Prop)
     (buys : Talmud.Person → Talmud.Person → Talmud.Person → Prop)
     (takes : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
     (custom : cession Catalog.israel Catalog.boaz)

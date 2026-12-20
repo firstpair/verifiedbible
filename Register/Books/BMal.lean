@@ -4,6 +4,7 @@ import Canon.Books.BMal
 import Bible.GateAndGiftAgreements
 import Bible.LukeMessengers
 import Bible.Malachi
+import Bible.MalachiNames
 import Bible.Parallels
 import Bible.ReadingAgreements
 import Bible.RomansPromise
@@ -18,49 +19,49 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Malachi.brothers, []⟩,
-  ⟨reading% Bible.Malachi.brothers, [reading% Bible.RomansPromise.twins]⟩,
-  ⟨reading% Bible.Malachi.brothers, [reading% Bible.Malachi.rebuilding, reading% Bible.RomansPromise.twins]⟩,
-  ⟨reading% Bible.Malachi.rebuilding, []⟩,
-  ⟨reading% Bible.Malachi.rebuilding, []⟩,
+  ⟨reading% Bible.Malachi.brothers, [reading% Bible.MalachiNames.borders]⟩,
+  ⟨reading% Bible.Malachi.brothers, [reading% Bible.MalachiNames.borders, reading% Bible.RomansPromise.twins]⟩,
+  ⟨reading% Bible.Malachi.brothers, [reading% Bible.Malachi.rebuilding, reading% Bible.MalachiNames.borders, reading% Bible.RomansPromise.twins]⟩,
+  ⟨reading% Bible.Malachi.rebuilding, [reading% Bible.MalachiNames.borders]⟩,
+  ⟨reading% Bible.Malachi.rebuilding, [reading% Bible.MalachiNames.borders]⟩,
   ⟨reading% Bible.Malachi.governor, [reading% Bible.Parallels.honor, reading% Bible.Wisdom.respect]⟩,
   ⟨reading% Bible.Malachi.governor, []⟩,
   ⟨reading% Bible.GateAndGiftAgreements.grain, [reading% Bible.GateAndGiftAgreements.preparation, reading% Bible.GateAndGiftAgreements.altar, reading% Bible.GateAndGiftAgreements.wine, reading% Bible.GateAndGiftAgreements.vessels, reading% Bible.Malachi.governor]⟩,
   ⟨reading% Bible.Malachi.governor, []⟩,
   ⟨reading% Bible.Malachi.governor, []⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.title, [reading% Bible.Malachi.substitute]⟩,
-  ⟨reading% Bible.Malachi.substitute, []⟩,
-  ⟨reading% Bible.Malachi.substitute, []⟩,
-  ⟨reading% Bible.Malachi.substitute, []⟩
+  ⟨reading% Bible.GateAndGiftAgreements.title, [reading% Bible.Malachi.substitute, reading% Bible.MalachiNames.vow]⟩,
+  ⟨reading% Bible.Malachi.substitute, [reading% Bible.MalachiNames.vow]⟩,
+  ⟨reading% Bible.Malachi.substitute, [reading% Bible.MalachiNames.vow]⟩,
+  ⟨reading% Bible.Malachi.substitute, [reading% Bible.MalachiNames.vow]⟩
 ]
 
 def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Malachi.warning, []⟩,
   ⟨reading% Bible.Malachi.warning, []⟩,
   ⟨reading% Bible.GateAndGiftAgreements.images, [reading% Bible.Malachi.warning]⟩,
-  ⟨reading% Bible.Malachi.warning, [reading% Bible.Malachi.priest]⟩,
-  ⟨reading% Bible.Malachi.priest, []⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.compromise, [reading% Bible.Malachi.priest]⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.teacher, [reading% Bible.Malachi.priest]⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.wages, [reading% Bible.Malachi.priest]⟩,
+  ⟨reading% Bible.Malachi.warning, [reading% Bible.Malachi.priest, reading% Bible.MalachiNames.refiner]⟩,
+  ⟨reading% Bible.Malachi.priest, [reading% Bible.MalachiNames.refiner]⟩,
+  ⟨reading% Bible.GateAndGiftAgreements.compromise, [reading% Bible.Malachi.priest, reading% Bible.MalachiNames.refiner]⟩,
+  ⟨reading% Bible.GateAndGiftAgreements.teacher, [reading% Bible.Malachi.priest, reading% Bible.MalachiNames.refiner]⟩,
+  ⟨reading% Bible.GateAndGiftAgreements.wages, [reading% Bible.Malachi.priest, reading% Bible.MalachiNames.refiner]⟩,
   ⟨reading% Bible.GateAndGiftAgreements.blessings, [reading% Bible.Malachi.priest]⟩,
   ⟨reading% Bible.Malachi.covenant, []⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.clauses, [reading% Bible.Malachi.covenant]⟩,
-  ⟨reading% Bible.Malachi.covenant, []⟩,
+  ⟨reading% Bible.GateAndGiftAgreements.clauses, [reading% Bible.Malachi.covenant, reading% Bible.MalachiNames.refiner]⟩,
+  ⟨reading% Bible.Malachi.covenant, [reading% Bible.MalachiNames.refiner]⟩,
   ⟨reading% Bible.Malachi.tears, []⟩,
   ⟨reading% Bible.Malachi.tears, []⟩,
   ⟨reading% Bible.Malachi.tears, []⟩,
-  ⟨reading% Bible.Malachi.tears, []⟩,
+  ⟨reading% Bible.Malachi.tears, [reading% Bible.MalachiNames.refiner]⟩,
   ⟨reading% Bible.Malachi.refining, []⟩
 ]
 
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.LukeMessengers.herald, [reading% Bible.Malachi.refining, reading% Bible.Malachi.messenger]⟩,
   ⟨reading% Bible.Malachi.refining, []⟩,
-  ⟨reading% Bible.Malachi.refining, []⟩,
-  ⟨reading% Bible.Malachi.refining, []⟩,
+  ⟨reading% Bible.Malachi.refining, [reading% Bible.MalachiNames.refiner]⟩,
+  ⟨reading% Bible.Malachi.refining, [reading% Bible.MalachiNames.refiner]⟩,
   ⟨reading% Bible.Malachi.constancy, []⟩,
-  ⟨reading% Bible.Malachi.constancy, []⟩,
+  ⟨reading% Bible.Malachi.constancy, [reading% Bible.MalachiNames.refiner]⟩,
   ⟨reading% Bible.GateAndGiftAgreements.returnCall, [reading% Bible.Malachi.constancy, reading% Bible.Malachi.tithe]⟩,
   ⟨reading% Bible.GateAndGiftAgreements.inquiry, [reading% Bible.Malachi.tithe]⟩,
   ⟨reading% Bible.GateAndGiftAgreements.water, [reading% Bible.Malachi.tithe]⟩,
@@ -79,9 +80,9 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.Malachi.day, []⟩,
   ⟨reading% Bible.GateAndGiftAgreements.sun, [reading% Bible.Malachi.day]⟩,
   ⟨reading% Bible.Malachi.day, []⟩,
-  ⟨reading% Bible.Malachi.hearts, []⟩,
-  ⟨reading% Bible.Malachi.hearts, []⟩,
-  ⟨reading% Bible.Malachi.hearts, []⟩
+  ⟨reading% Bible.Malachi.hearts, [reading% Bible.MalachiNames.last]⟩,
+  ⟨reading% Bible.Malachi.hearts, [reading% Bible.MalachiNames.last]⟩,
+  ⟨reading% Bible.Malachi.hearts, [reading% Bible.MalachiNames.last]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

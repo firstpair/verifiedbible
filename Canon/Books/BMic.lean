@@ -122,7 +122,7 @@ def chapter7 : Chapter := #[
   ⟨"The day shall come, that thy walls may be built up: in that day shall the law be far removed.", [], []⟩, -- Mic.7.11
   ⟨"In that day they shall come even from Assyria to thee, and to the fortified cities: and from the fortified cities even to the river, and from sea to sea, and from mountain to mountain.", [.«assyria», .«egypt», .«euphrates»], [.«Seas & shores», .«Rivers & crossings», .«Waters of the Twelve», .«Euphrates»]⟩, -- Mic.7.12
   ⟨"And the land shall be made desolate, because of the inhabitants thereof, and for the fruit of their devices.", [], []⟩, -- Mic.7.13
-  ⟨"Feed thy people with thy rod, the flock of thy inheritance, them that dwell alone in the forest, in the midst of Carmel: they shall feed in Basan and Galaad according to the days of old.", [.«basan», .«bashan», .«galaad», .«gilead»], []⟩, -- Mic.7.14
+  ⟨"Feed thy people with thy rod, the flock of thy inheritance, them that dwell alone in the forest, in the midst of Carmel: they shall feed in Basan and Galaad according to the days of old.", [.«basan», .«bashan», .«carmel-mount», .«galaad», .«gilead»], []⟩, -- Mic.7.14
   ⟨"According to the days of thy coming out of the land of Egypt I will shew him wonders.", [.«egypt», .«egypt-douay»], []⟩, -- Mic.7.15
   ⟨"The nations shall see, and shall be confounded at all their strength: they shall put the hand upon the mouth, their ears shall be deaf.", [], []⟩, -- Mic.7.16
   ⟨"They shall lick the dust like serpents, as the creeping things of the earth, they shall be disturbed in their houses: they shall dread the Lord our God, and shall fear thee.", [.«god», .«lord», .«lord-douay»], []⟩, -- Mic.7.17

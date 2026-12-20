@@ -8,14 +8,18 @@ import Bible.JohnPavement
 import Bible.JordanPoetry
 import Bible.MarkPassover
 import Bible.MatthewTomb
+import Bible.MegiddoLament
 import Bible.NightVisions
 import Bible.Nile
 import Bible.PropheticWaters
 import Bible.Readings
 import Bible.StormProphets
+import Bible.TempleSpeakers
 import Bible.Wisdom
 import Bible.Zechariah
 import Bible.ZechariahAgreements
+import Bible.ZechariahTemple
+import Bible.ZechariahWaters
 
 namespace Bible.Register.BZec
 
@@ -23,55 +27,55 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.NightVisions.words, [reading% Bible.NightVisions.months]⟩,
+  ⟨reading% Bible.NightVisions.words, [reading% Bible.NightVisions.months, reading% Bible.ZechariahTemple.visionDates]⟩,
   ⟨reading% Bible.NightVisions.words, []⟩,
   ⟨reading% Bible.NightVisions.words, []⟩,
   ⟨reading% Bible.NightVisions.words, []⟩,
   ⟨reading% Bible.NightVisions.words, []⟩,
   ⟨reading% Bible.NightVisions.words, []⟩,
-  ⟨reading% Bible.NightVisions.months, [reading% Bible.NightVisions.riders, reading% Bible.ZechariahAgreements.calendar]⟩,
+  ⟨reading% Bible.NightVisions.months, [reading% Bible.NightVisions.riders, reading% Bible.ZechariahAgreements.calendar, reading% Bible.ZechariahTemple.visionDates]⟩,
   ⟨reading% Bible.NightVisions.riders, [reading% Bible.ZechariahAgreements.riders]⟩,
   ⟨reading% Bible.NightVisions.riders, []⟩,
   ⟨reading% Bible.NightVisions.riders, []⟩,
   ⟨reading% Bible.NightVisions.riders, []⟩,
-  ⟨reading% Bible.NightVisions.riders, []⟩,
+  ⟨reading% Bible.NightVisions.riders, [reading% Bible.ZechariahTemple.line]⟩,
   ⟨reading% Bible.NightVisions.excess, []⟩,
+  ⟨reading% Bible.NightVisions.excess, [reading% Bible.ZechariahTemple.line]⟩,
   ⟨reading% Bible.NightVisions.excess, []⟩,
-  ⟨reading% Bible.NightVisions.excess, []⟩,
-  ⟨reading% Bible.NightVisions.excess, []⟩,
-  ⟨reading% Bible.NightVisions.excess, []⟩,
+  ⟨reading% Bible.NightVisions.excess, [reading% Bible.ZechariahTemple.line]⟩,
+  ⟨reading% Bible.NightVisions.excess, [reading% Bible.ZechariahTemple.line]⟩,
   ⟨reading% Bible.NightVisions.smiths, []⟩,
+  ⟨reading% Bible.NightVisions.smiths, [reading% Bible.ZechariahTemple.line]⟩,
   ⟨reading% Bible.NightVisions.smiths, []⟩,
-  ⟨reading% Bible.NightVisions.smiths, []⟩,
-  ⟨reading% Bible.NightVisions.smiths, []⟩
+  ⟨reading% Bible.NightVisions.smiths, [reading% Bible.ZechariahTemple.line]⟩
 ]
 
 def chapter2 : Array Bundle := #[
   ⟨reading% Bible.NightVisions.line, []⟩,
+  ⟨reading% Bible.NightVisions.line, [reading% Bible.ZechariahTemple.line]⟩,
   ⟨reading% Bible.NightVisions.line, []⟩,
-  ⟨reading% Bible.NightVisions.line, []⟩,
-  ⟨reading% Bible.NightVisions.line, []⟩,
+  ⟨reading% Bible.NightVisions.line, [reading% Bible.ZechariahTemple.line]⟩,
   ⟨reading% Bible.NightVisions.line, []⟩,
   ⟨reading% Bible.NightVisions.reversal, [reading% Bible.ZechariahAgreements.winds]⟩,
-  ⟨reading% Bible.NightVisions.reversal, [reading% Bible.ZechariahAgreements.babylon]⟩,
+  ⟨reading% Bible.NightVisions.reversal, [reading% Bible.ZechariahAgreements.babylon, reading% Bible.ZechariahTemple.houses]⟩,
   ⟨reading% Bible.NightVisions.reversal, []⟩,
   ⟨reading% Bible.NightVisions.reversal, []⟩,
+  ⟨reading% Bible.NightVisions.join, [reading% Bible.ZechariahTemple.houses]⟩,
   ⟨reading% Bible.NightVisions.join, []⟩,
-  ⟨reading% Bible.NightVisions.join, []⟩,
-  ⟨reading% Bible.NightVisions.join, []⟩,
+  ⟨reading% Bible.NightVisions.join, [reading% Bible.ZechariahTemple.houses]⟩,
   ⟨reading% Bible.NightVisions.join, []⟩
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.NightVisions.garments, [reading% Bible.ZechariahAgreements.brand]⟩,
-  ⟨reading% Bible.NightVisions.garments, [reading% Bible.ZechariahAgreements.brand]⟩,
+  ⟨reading% Bible.NightVisions.garments, [reading% Bible.ZechariahAgreements.brand, reading% Bible.ZechariahTemple.priest]⟩,
+  ⟨reading% Bible.NightVisions.garments, [reading% Bible.ZechariahAgreements.brand, reading% Bible.ZechariahTemple.priest]⟩,
+  ⟨reading% Bible.NightVisions.garments, [reading% Bible.ZechariahTemple.priest]⟩,
   ⟨reading% Bible.NightVisions.garments, []⟩,
   ⟨reading% Bible.NightVisions.garments, []⟩,
-  ⟨reading% Bible.NightVisions.garments, []⟩,
-  ⟨reading% Bible.NightVisions.charge, []⟩,
-  ⟨reading% Bible.NightVisions.charge, []⟩,
-  ⟨reading% Bible.NightVisions.oneDay, []⟩,
-  ⟨reading% Bible.NightVisions.oneDay, []⟩,
+  ⟨reading% Bible.NightVisions.charge, [reading% Bible.ZechariahTemple.priest]⟩,
+  ⟨reading% Bible.NightVisions.charge, [reading% Bible.ZechariahTemple.priest]⟩,
+  ⟨reading% Bible.NightVisions.oneDay, [reading% Bible.ZechariahTemple.priest]⟩,
+  ⟨reading% Bible.NightVisions.oneDay, [reading% Bible.ZechariahTemple.priest, reading% Bible.ZechariahTemple.stone]⟩,
   ⟨reading% Bible.NightVisions.oneDay, []⟩
 ]
 
@@ -81,11 +85,11 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.NightVisions.lamp, []⟩,
   ⟨reading% Bible.NightVisions.lamp, []⟩,
   ⟨reading% Bible.NightVisions.lamp, []⟩,
-  ⟨reading% Bible.NightVisions.lamp, []⟩,
-  ⟨reading% Bible.NightVisions.stone, []⟩,
-  ⟨reading% Bible.NightVisions.stone, []⟩,
-  ⟨reading% Bible.NightVisions.stone, [reading% Bible.Readings.foundation]⟩,
-  ⟨reading% Bible.NightVisions.stone, [reading% Bible.Readings.foundation]⟩,
+  ⟨reading% Bible.NightVisions.lamp, [reading% Bible.ZechariahTemple.stone]⟩,
+  ⟨reading% Bible.NightVisions.stone, [reading% Bible.ZechariahTemple.stone]⟩,
+  ⟨reading% Bible.NightVisions.stone, [reading% Bible.ZechariahTemple.stone]⟩,
+  ⟨reading% Bible.NightVisions.stone, [reading% Bible.Readings.foundation, reading% Bible.ZechariahTemple.stone]⟩,
+  ⟨reading% Bible.NightVisions.stone, [reading% Bible.Readings.foundation, reading% Bible.ZechariahTemple.stone]⟩,
   ⟨reading% Bible.NightVisions.branches, []⟩,
   ⟨reading% Bible.NightVisions.branches, []⟩,
   ⟨reading% Bible.NightVisions.branches, []⟩,
@@ -103,7 +107,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.NightVisions.vessel, [reading% Bible.ZechariahAgreements.fast, reading% Bible.ZechariahAgreements.cry]⟩,
   ⟨reading% Bible.NightVisions.vessel, []⟩,
   ⟨reading% Bible.NightVisions.vessel, []⟩,
-  ⟨reading% Bible.NightVisions.vessel, []⟩
+  ⟨reading% Bible.NightVisions.vessel, [reading% Bible.ZechariahTemple.houses]⟩
 ]
 
 def chapter6 : Array Bundle := #[
@@ -116,23 +120,23 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.NightVisions.directions, []⟩,
   ⟨reading% Bible.NightVisions.directions, []⟩,
   ⟨reading% Bible.NightVisions.memorial, []⟩,
-  ⟨reading% Bible.NightVisions.memorial, []⟩,
-  ⟨reading% Bible.NightVisions.memorial, []⟩,
-  ⟨reading% Bible.NightVisions.memorial, []⟩,
-  ⟨reading% Bible.NightVisions.memorial, []⟩,
-  ⟨reading% Bible.NightVisions.memorial, []⟩,
+  ⟨reading% Bible.NightVisions.memorial, [reading% Bible.ZechariahTemple.houses, reading% Bible.ZechariahTemple.memorial]⟩,
+  ⟨reading% Bible.NightVisions.memorial, [reading% Bible.TempleSpeakers.leaders, reading% Bible.ZechariahTemple.priest, reading% Bible.ZechariahTemple.memorial]⟩,
+  ⟨reading% Bible.NightVisions.memorial, [reading% Bible.ZechariahTemple.memorial]⟩,
+  ⟨reading% Bible.NightVisions.memorial, [reading% Bible.ZechariahTemple.memorial]⟩,
+  ⟨reading% Bible.NightVisions.memorial, [reading% Bible.ZechariahTemple.memorial]⟩,
   ⟨reading% Bible.NightVisions.builders, []⟩
 ]
 
 def chapter7 : Array Bundle := #[
-  ⟨reading% Bible.Zechariah.fast, []⟩,
-  ⟨reading% Bible.Zechariah.fast, []⟩,
-  ⟨reading% Bible.Zechariah.fast, []⟩,
+  ⟨reading% Bible.Zechariah.fast, [reading% Bible.ZechariahTemple.visionDates, reading% Bible.ZechariahTemple.fast]⟩,
+  ⟨reading% Bible.Zechariah.fast, [reading% Bible.ZechariahTemple.fast]⟩,
+  ⟨reading% Bible.Zechariah.fast, [reading% Bible.ZechariahTemple.fast]⟩,
   ⟨reading% Bible.Zechariah.fast, []⟩,
   ⟨reading% Bible.Wisdom.motive, [reading% Bible.Zechariah.fast]⟩,
   ⟨reading% Bible.Wisdom.motive, [reading% Bible.Zechariah.fast]⟩,
-  ⟨reading% Bible.Zechariah.fast, []⟩,
-  ⟨reading% Bible.Zechariah.stranger, []⟩,
+  ⟨reading% Bible.Zechariah.fast, [reading% Bible.ZechariahTemple.fast]⟩,
+  ⟨reading% Bible.Zechariah.stranger, [reading% Bible.ZechariahTemple.visionDates, reading% Bible.ZechariahTemple.fast]⟩,
   ⟨reading% Bible.Zechariah.stranger, []⟩,
   ⟨reading% Bible.Zechariah.stranger, []⟩,
   ⟨reading% Bible.Zechariah.refusal, []⟩,
@@ -143,44 +147,44 @@ def chapter7 : Array Bundle := #[
 
 def chapter8 : Array Bundle := #[
   ⟨reading% Bible.Zechariah.difficulty, []⟩,
-  ⟨reading% Bible.Zechariah.difficulty, []⟩,
-  ⟨reading% Bible.Zechariah.difficulty, []⟩,
-  ⟨reading% Bible.Zechariah.difficulty, []⟩,
+  ⟨reading% Bible.Zechariah.difficulty, [reading% Bible.ZechariahTemple.languages]⟩,
+  ⟨reading% Bible.Zechariah.difficulty, [reading% Bible.ZechariahTemple.languages]⟩,
+  ⟨reading% Bible.Zechariah.difficulty, [reading% Bible.ZechariahTemple.languages]⟩,
   ⟨reading% Bible.Zechariah.difficulty, []⟩,
   ⟨reading% Bible.Zechariah.difficulty, []⟩,
   ⟨reading% Bible.Zechariah.peace, []⟩,
-  ⟨reading% Bible.Zechariah.peace, []⟩,
+  ⟨reading% Bible.Zechariah.peace, [reading% Bible.ZechariahTemple.languages]⟩,
   ⟨reading% Bible.Zechariah.peace, []⟩,
   ⟨reading% Bible.Zechariah.peace, [reading% Bible.ZechariahAgreements.signs, reading% Bible.ZechariahAgreements.studies]⟩,
   ⟨reading% Bible.Zechariah.peace, []⟩,
   ⟨reading% Bible.Zechariah.peace, []⟩,
-  ⟨reading% Bible.Zechariah.peace, []⟩,
+  ⟨reading% Bible.Zechariah.peace, [reading% Bible.ZechariahTemple.languages]⟩,
   ⟨reading% Bible.Zechariah.gates, []⟩,
-  ⟨reading% Bible.Zechariah.gates, []⟩,
+  ⟨reading% Bible.Zechariah.gates, [reading% Bible.ZechariahTemple.languages]⟩,
   ⟨reading% Bible.Zechariah.gates, [reading% Bible.ZechariahAgreements.mediation]⟩,
   ⟨reading% Bible.Zechariah.gates, []⟩,
   ⟨reading% Bible.Zechariah.fasts, []⟩,
-  ⟨reading% Bible.Zechariah.fasts, []⟩,
+  ⟨reading% Bible.Zechariah.fasts, [reading% Bible.ZechariahTemple.fast, reading% Bible.ZechariahTemple.languages]⟩,
   ⟨reading% Bible.Zechariah.languages, []⟩,
   ⟨reading% Bible.Zechariah.languages, []⟩,
-  ⟨reading% Bible.Zechariah.languages, []⟩,
-  ⟨reading% Bible.Zechariah.languages, []⟩
+  ⟨reading% Bible.Zechariah.languages, [reading% Bible.ZechariahTemple.languages]⟩,
+  ⟨reading% Bible.Zechariah.languages, [reading% Bible.ZechariahTemple.languages]⟩
 ]
 
 def chapter9 : Array Bundle := #[
-  ⟨reading% Bible.Zechariah.tyre, []⟩,
-  ⟨reading% Bible.Zechariah.tyre, []⟩,
-  ⟨reading% Bible.PropheticWaters.fortress, [reading% Bible.Zechariah.tyre]⟩,
-  ⟨reading% Bible.PropheticWaters.fortress, [reading% Bible.Zechariah.tyre]⟩,
-  ⟨reading% Bible.Zechariah.remnant, []⟩,
-  ⟨reading% Bible.Zechariah.remnant, []⟩,
-  ⟨reading% Bible.Zechariah.remnant, []⟩,
+  ⟨reading% Bible.Zechariah.tyre, [reading% Bible.ZechariahWaters.coastal]⟩,
+  ⟨reading% Bible.Zechariah.tyre, [reading% Bible.ZechariahWaters.coastal]⟩,
+  ⟨reading% Bible.PropheticWaters.fortress, [reading% Bible.Zechariah.tyre, reading% Bible.ZechariahWaters.coastal]⟩,
+  ⟨reading% Bible.PropheticWaters.fortress, [reading% Bible.Zechariah.tyre, reading% Bible.ZechariahWaters.coastal]⟩,
+  ⟨reading% Bible.Zechariah.remnant, [reading% Bible.ZechariahWaters.coastal]⟩,
+  ⟨reading% Bible.Zechariah.remnant, [reading% Bible.ZechariahWaters.coastal]⟩,
+  ⟨reading% Bible.Zechariah.remnant, [reading% Bible.ZechariahWaters.coastal]⟩,
   ⟨reading% Bible.Zechariah.remnant, []⟩,
   ⟨reading% Bible.JohnPalms.colt, [reading% Bible.Zechariah.seas]⟩,
-  ⟨reading% Bible.Euphrates.extent, [reading% Bible.Zechariah.seas]⟩,
+  ⟨reading% Bible.Euphrates.extent, [reading% Bible.Zechariah.seas, reading% Bible.ZechariahWaters.bow]⟩,
   ⟨reading% Bible.PropheticWaters.doubleGift, [reading% Bible.Zechariah.pit]⟩,
   ⟨reading% Bible.PropheticWaters.doubleGift, [reading% Bible.Zechariah.pit]⟩,
-  ⟨reading% Bible.Zechariah.images, []⟩,
+  ⟨reading% Bible.Zechariah.images, [reading% Bible.ZechariahWaters.bow]⟩,
   ⟨reading% Bible.StormProphets.simile, [reading% Bible.Zechariah.images]⟩,
   ⟨reading% Bible.Zechariah.images, [reading% Bible.ZechariahAgreements.temple]⟩,
   ⟨reading% Bible.Zechariah.images, [reading% Bible.ZechariahAgreements.stones]⟩,
@@ -190,22 +194,22 @@ def chapter9 : Array Bundle := #[
 def chapter10 : Array Bundle := #[
   ⟨reading% Bible.Zechariah.rain, []⟩,
   ⟨reading% Bible.Zechariah.rain, []⟩,
-  ⟨reading% Bible.Zechariah.shepherds, []⟩,
+  ⟨reading% Bible.Zechariah.shepherds, [reading% Bible.ZechariahWaters.staff]⟩,
   ⟨reading% Bible.Zechariah.shepherds, [reading% Bible.ZechariahAgreements.city]⟩,
   ⟨reading% Bible.Zechariah.shepherds, []⟩,
-  ⟨reading% Bible.Zechariah.shepherds, []⟩,
-  ⟨reading% Bible.Zechariah.shepherds, []⟩,
+  ⟨reading% Bible.Zechariah.shepherds, [reading% Bible.ZechariahWaters.staff]⟩,
+  ⟨reading% Bible.Zechariah.shepherds, [reading% Bible.ZechariahWaters.staff]⟩,
   ⟨reading% Bible.Zechariah.crossing, []⟩,
   ⟨reading% Bible.Zechariah.crossing, []⟩,
-  ⟨reading% Bible.Nile.passage, [reading% Bible.Zechariah.crossing]⟩,
-  ⟨reading% Bible.Nile.passage, [reading% Bible.Zechariah.crossing]⟩,
+  ⟨reading% Bible.Nile.passage, [reading% Bible.Zechariah.crossing, reading% Bible.ZechariahWaters.cedars]⟩,
+  ⟨reading% Bible.Nile.passage, [reading% Bible.Zechariah.crossing, reading% Bible.ZechariahWaters.cedars]⟩,
   ⟨reading% Bible.Nile.passage, [reading% Bible.Zechariah.crossing]⟩
 ]
 
 def chapter11 : Array Bundle := #[
-  ⟨reading% Bible.Zechariah.cedar, [reading% Bible.ZechariahAgreements.doors]⟩,
-  ⟨reading% Bible.Zechariah.cedar, []⟩,
-  ⟨reading% Bible.JordanPoetry.lament, [reading% Bible.Zechariah.cedar]⟩,
+  ⟨reading% Bible.Zechariah.cedar, [reading% Bible.ZechariahAgreements.doors, reading% Bible.ZechariahWaters.cedars]⟩,
+  ⟨reading% Bible.Zechariah.cedar, [reading% Bible.ZechariahWaters.cedars]⟩,
+  ⟨reading% Bible.JordanPoetry.lament, [reading% Bible.Zechariah.cedar, reading% Bible.ZechariahWaters.cedars]⟩,
   ⟨reading% Bible.Zechariah.profit, []⟩,
   ⟨reading% Bible.Zechariah.profit, []⟩,
   ⟨reading% Bible.Zechariah.profit, []⟩,
@@ -216,35 +220,35 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.Zechariah.wages, []⟩,
   ⟨reading% Bible.MatthewTomb.field, [reading% Bible.Zechariah.wages]⟩,
   ⟨reading% Bible.MatthewTomb.field, [reading% Bible.Zechariah.wages]⟩,
-  ⟨reading% Bible.Zechariah.wages, []⟩,
+  ⟨reading% Bible.Zechariah.wages, [reading% Bible.ZechariahWaters.staff]⟩,
   ⟨reading% Bible.Zechariah.neglect, []⟩,
   ⟨reading% Bible.Zechariah.neglect, []⟩,
   ⟨reading% Bible.Zechariah.neglect, []⟩
 ]
 
 def chapter12 : Array Bundle := #[
-  ⟨reading% Bible.Zechariah.burden, []⟩,
-  ⟨reading% Bible.Zechariah.burden, []⟩,
-  ⟨reading% Bible.Zechariah.burden, []⟩,
-  ⟨reading% Bible.Zechariah.tents, []⟩,
-  ⟨reading% Bible.Zechariah.tents, []⟩,
-  ⟨reading% Bible.Zechariah.tents, []⟩,
-  ⟨reading% Bible.Zechariah.tents, []⟩,
-  ⟨reading% Bible.Zechariah.tents, []⟩,
-  ⟨reading% Bible.Zechariah.tents, [reading% Bible.ZechariahAgreements.records]⟩,
-  ⟨reading% Bible.BreadAndBasin.scriptures, [reading% Bible.JohnPavement.twoTexts, reading% Bible.Zechariah.families]⟩,
-  ⟨reading% Bible.Zechariah.families, [reading% Bible.ZechariahAgreements.mournings]⟩,
-  ⟨reading% Bible.Zechariah.families, [reading% Bible.ZechariahAgreements.greater]⟩,
-  ⟨reading% Bible.Zechariah.families, [reading% Bible.ZechariahAgreements.greater]⟩,
+  ⟨reading% Bible.Zechariah.burden, [reading% Bible.ZechariahWaters.staff, reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.burden, [reading% Bible.ZechariahWaters.staff, reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.burden, [reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.tents, [reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.tents, [reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.tents, [reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.tents, [reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.tents, [reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.Zechariah.tents, [reading% Bible.ZechariahAgreements.records, reading% Bible.ZechariahWaters.fountain]⟩,
+  ⟨reading% Bible.BreadAndBasin.scriptures, [reading% Bible.JohnPavement.twoTexts, reading% Bible.Zechariah.families, reading% Bible.ZechariahWaters.fountain, reading% Bible.ZechariahWaters.family]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.Zechariah.families, reading% Bible.ZechariahAgreements.mournings, reading% Bible.ZechariahWaters.family]⟩,
+  ⟨reading% Bible.Zechariah.families, [reading% Bible.ZechariahAgreements.greater, reading% Bible.ZechariahWaters.family]⟩,
+  ⟨reading% Bible.Zechariah.families, [reading% Bible.ZechariahAgreements.greater, reading% Bible.ZechariahWaters.family]⟩,
   ⟨reading% Bible.Zechariah.families, [reading% Bible.ZechariahAgreements.greater]⟩
 ]
 
 def chapter13 : Array Bundle := #[
-  ⟨reading% Bible.PropheticWaters.fountain, [reading% Bible.Zechariah.fountain]⟩,
+  ⟨reading% Bible.PropheticWaters.fountain, [reading% Bible.Zechariah.fountain, reading% Bible.ZechariahWaters.fountain]⟩,
   ⟨reading% Bible.Zechariah.fountain, []⟩,
   ⟨reading% Bible.Zechariah.fountain, []⟩,
   ⟨reading% Bible.Zechariah.denial, []⟩,
-  ⟨reading% Bible.Zechariah.denial, []⟩,
+  ⟨reading% Bible.Zechariah.denial, [reading% Bible.ZechariahWaters.farmer]⟩,
   ⟨reading% Bible.Zechariah.denial, []⟩,
   ⟨reading% Bible.MarkPassover.scattered, [reading% Bible.Zechariah.third]⟩,
   ⟨reading% Bible.Zechariah.third, []⟩,
@@ -253,26 +257,26 @@ def chapter13 : Array Bundle := #[
 
 def chapter14 : Array Bundle := #[
   ⟨reading% Bible.Zechariah.halfCity, [reading% Bible.ZechariahAgreements.festival]⟩,
-  ⟨reading% Bible.Zechariah.halfCity, []⟩,
+  ⟨reading% Bible.Zechariah.halfCity, [reading% Bible.ZechariahWaters.quake]⟩,
   ⟨reading% Bible.Zechariah.valley, []⟩,
-  ⟨reading% Bible.Zechariah.valley, [reading% Bible.ZechariahAgreements.boundary]⟩,
-  ⟨reading% Bible.Zechariah.valley, []⟩,
+  ⟨reading% Bible.Zechariah.valley, [reading% Bible.ZechariahAgreements.boundary, reading% Bible.ZechariahWaters.quake]⟩,
+  ⟨reading% Bible.Zechariah.valley, [reading% Bible.ZechariahWaters.quake]⟩,
   ⟨reading% Bible.Zechariah.evening, []⟩,
   ⟨reading% Bible.Zechariah.evening, []⟩,
-  ⟨reading% Bible.PropheticWaters.halves, [reading% Bible.Zechariah.seasons]⟩,
+  ⟨reading% Bible.PropheticWaters.halves, [reading% Bible.Zechariah.seasons, reading% Bible.ZechariahWaters.equal]⟩,
   ⟨reading% Bible.Zechariah.reign, []⟩,
-  ⟨reading% Bible.Zechariah.reign, [reading% Bible.ZechariahAgreements.cloud]⟩,
-  ⟨reading% Bible.Zechariah.reign, []⟩,
+  ⟨reading% Bible.Zechariah.reign, [reading% Bible.ZechariahAgreements.cloud, reading% Bible.ZechariahWaters.gates]⟩,
+  ⟨reading% Bible.Zechariah.reign, [reading% Bible.ZechariahWaters.gates]⟩,
+  ⟨reading% Bible.Zechariah.scope, [reading% Bible.ZechariahWaters.egypt]⟩,
   ⟨reading% Bible.Zechariah.scope, []⟩,
+  ⟨reading% Bible.Zechariah.scope, [reading% Bible.ZechariahWaters.egypt]⟩,
   ⟨reading% Bible.Zechariah.scope, []⟩,
-  ⟨reading% Bible.Zechariah.scope, []⟩,
-  ⟨reading% Bible.Zechariah.scope, []⟩,
-  ⟨reading% Bible.Zechariah.rainWarning, []⟩,
-  ⟨reading% Bible.Zechariah.rainWarning, []⟩,
-  ⟨reading% Bible.Zechariah.rainWarning, []⟩,
-  ⟨reading% Bible.Zechariah.rainWarning, []⟩,
+  ⟨reading% Bible.Zechariah.rainWarning, [reading% Bible.ZechariahWaters.egypt]⟩,
+  ⟨reading% Bible.Zechariah.rainWarning, [reading% Bible.ZechariahWaters.egypt]⟩,
+  ⟨reading% Bible.Zechariah.rainWarning, [reading% Bible.ZechariahWaters.egypt]⟩,
+  ⟨reading% Bible.Zechariah.rainWarning, [reading% Bible.ZechariahWaters.egypt]⟩,
   ⟨reading% Bible.Zechariah.vessels, []⟩,
-  ⟨reading% Bible.Zechariah.vessels, [reading% Bible.ZechariahAgreements.merchant]⟩
+  ⟨reading% Bible.Zechariah.vessels, [reading% Bible.ZechariahAgreements.merchant, reading% Bible.ZechariahWaters.egypt]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

@@ -179,7 +179,7 @@ def chapter10 : Chapter := #[
   ⟨"Ephraim is a heifer taught to love to tread out corn, but I passed over upon the beauty of her neck: I will ride upon Ephraim, Juda shall plough, Jacob shall break the furrows for himself.", [.«ephraim», .«ephraim-douay», .«israel», .«jacob-douay», .«juda», .«judah»], []⟩, -- Hos.10.11
   ⟨"Sow for yourselves in justice, and reap in the mouth of mercy, break up your fallow ground: but the time to seek the Lord is, when he shall come that shall teach you justice.", [.«lord», .«lord-douay»], []⟩, -- Hos.10.12
   ⟨"You have ploughed wickedness, you have reaped iniquity, you have eaten the fruit of lying: because thou hast trusted in thy ways, in the multitude of thy strong ones.", [], []⟩, -- Hos.10.13
-  ⟨"A tumult shall arise among thy people: and all thy fortresses shall be destroyed as Salmana was destroyed, by the house of him that judged Baal in the day of battle, the mother being dashed in pieces upon her children.", [.«beth-arbel», .«salmana», .«shalmaneser»], []⟩, -- Hos.10.14
+  ⟨"A tumult shall arise among thy people: and all thy fortresses shall be destroyed as Salmana was destroyed, by the house of him that judged Baal in the day of battle, the mother being dashed in pieces upon her children.", [.«baal», .«beth-arbel», .«salmana», .«salmana-hosea», .«shalmaneser»], []⟩, -- Hos.10.14
   ⟨"So hath Bethel done to you, because of the evil of your iniquities.", [.«bethel», .«bethel-douay», .«israel»], []⟩ -- Hos.10.15
 ]
 
@@ -205,7 +205,7 @@ def chapter12 : Chapter := #[
   ⟨"And he prevailed over the angel, and was strengthened: he wept, and made supplication to him: he found him in Bethel, and there he spoke with us.", [.«bethel», .«bethel-douay»], []⟩, -- Hos.12.4
   ⟨"Even the Lord the God of hosts, the Lord is his memorial.", [.«god», .«lord», .«lord-douay»], []⟩, -- Hos.12.5
   ⟨"Therefore turn thou to thy God: keep mercy and judgment, and hope in thy God always.", [.«god», .«lord»], []⟩, -- Hos.12.6
-  ⟨"He is like Chanaan, there is a deceitful balance in his hand, he hath loved oppression.", [.«chanaan»], []⟩, -- Hos.12.7
+  ⟨"He is like Chanaan, there is a deceitful balance in his hand, he hath loved oppression.", [.«canaan», .«chanaan»], []⟩, -- Hos.12.7
   ⟨"And Ephraim said: But yet I am become rich, I have found me an idol: all my labours shall not find me the iniquity that I have committed.", [.«ephraim», .«ephraim-douay»], []⟩, -- Hos.12.8
   ⟨"And I that am the Lord thy God from the land of Egypt, will yet cause thee to dwell in tabernacles, as in the days of the feast.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Hos.12.9
   ⟨"And I have spoken by the prophets, and I have multiplied visions, and I have used similitudes by the ministry of the prophets.", [], []⟩, -- Hos.12.10
@@ -222,7 +222,7 @@ def chapter13 : Chapter := #[
   ⟨"But I am the Lord thy God from the land of Egypt: and thou shalt know no God but me, and there is no saviour beside me.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Hos.13.4
   ⟨"I knew thee in the desert, in the land of the wilderness.", [], []⟩, -- Hos.13.5
   ⟨"According to their pastures they were filled, and were made full: and they lifted up their heart, and have forgotten me.", [], []⟩, -- Hos.13.6
-  ⟨"And I will be to them as a lioness, as a leopard in the way of the Assyrians.", [.«assyrians»], []⟩, -- Hos.13.7
+  ⟨"And I will be to them as a lioness, as a leopard in the way of the Assyrians.", [.«assyria», .«assyrians»], []⟩, -- Hos.13.7
   ⟨"I will meet them as a bear that is robbed of her whelps, and I will rend the inner parts of their liver: and I will devour them there as a lion, the beast of the field shall tear them.", [], []⟩, -- Hos.13.8
   ⟨"Destruction is thy own, O Israel: thy help is only in me.", [.«israel», .«israel-douay»], []⟩, -- Hos.13.9
   ⟨"Where is thy king? now especially let him save thee in all thy cities: and thy judges, of whom thou saidst: Give me kings and princes.", [], []⟩, -- Hos.13.10

@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BHos
 import Bible.AlternativeAgreements
+import Bible.AmosAddresses
 import Bible.ApocalypseAgreements
 import Bible.Conclusions
 import Bible.Conditions
@@ -9,6 +10,7 @@ import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthChange
 import Bible.FirstCorinthReadings
 import Bible.HoseaAgreements
+import Bible.HoseaHouses
 import Bible.HoseaReadings
 import Bible.HoseaSigns
 import Bible.MarineAgreements
@@ -27,17 +29,17 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.HoseaSigns.reigns, []⟩,
-  ⟨reading% Bible.HoseaSigns.jezrahel, []⟩,
-  ⟨reading% Bible.HoseaSigns.jezrahel, []⟩,
-  ⟨reading% Bible.HoseaSigns.jezrahel, []⟩,
-  ⟨reading% Bible.HoseaSigns.jezrahel, []⟩,
-  ⟨reading% Bible.HoseaSigns.reversal, []⟩,
-  ⟨reading% Bible.HoseaSigns.reversal, []⟩,
-  ⟨reading% Bible.HoseaSigns.reversal, []⟩,
-  ⟨reading% Bible.HoseaSigns.reversal, [reading% Bible.PropheticWaters.address]⟩,
-  ⟨reading% Bible.PropheticWaters.address, [reading% Bible.RomansRemnant.reversal]⟩,
-  ⟨reading% Bible.HoseaAgreements.day, []⟩
+  ⟨reading% Bible.AmosAddresses.date, [reading% Bible.HoseaHouses.parents, reading% Bible.HoseaSigns.reigns]⟩,
+  ⟨reading% Bible.HoseaHouses.parents, [reading% Bible.HoseaSigns.jezrahel]⟩,
+  ⟨reading% Bible.HoseaHouses.parents, [reading% Bible.HoseaSigns.jezrahel]⟩,
+  ⟨reading% Bible.HoseaHouses.children, [reading% Bible.HoseaSigns.jezrahel]⟩,
+  ⟨reading% Bible.HoseaHouses.children, [reading% Bible.HoseaSigns.jezrahel]⟩,
+  ⟨reading% Bible.HoseaHouses.children, [reading% Bible.HoseaSigns.reversal]⟩,
+  ⟨reading% Bible.HoseaHouses.children, [reading% Bible.HoseaSigns.reversal]⟩,
+  ⟨reading% Bible.HoseaHouses.children, [reading% Bible.HoseaSigns.reversal]⟩,
+  ⟨reading% Bible.HoseaHouses.children, [reading% Bible.HoseaSigns.reversal, reading% Bible.PropheticWaters.address]⟩,
+  ⟨reading% Bible.HoseaHouses.children, [reading% Bible.PropheticWaters.address, reading% Bible.RomansRemnant.reversal]⟩,
+  ⟨reading% Bible.HoseaAgreements.day, [reading% Bible.HoseaHouses.children]⟩
 ]
 
 def chapter2 : Array Bundle := #[
@@ -55,7 +57,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.HoseaSigns.rewards, []⟩,
   ⟨reading% Bible.HoseaSigns.rewards, []⟩,
   ⟨reading% Bible.HoseaReadings.wilderness, []⟩,
-  ⟨reading% Bible.HoseaReadings.wilderness, []⟩,
+  ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaReadings.wilderness]⟩,
   ⟨reading% Bible.SongAgreements.bride, []⟩,
   ⟨reading% Bible.HoseaSigns.rewards, []⟩,
   ⟨reading% Bible.HoseaSigns.pledges, []⟩,
@@ -68,15 +70,15 @@ def chapter2 : Array Bundle := #[
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.HoseaSigns.waiting, []⟩,
+  ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaSigns.waiting]⟩,
   ⟨reading% Bible.HoseaAgreements.fifteen, [reading% Bible.HoseaSigns.waiting]⟩,
   ⟨reading% Bible.HoseaSigns.waiting, []⟩,
-  ⟨reading% Bible.HoseaSigns.waiting, []⟩,
-  ⟨reading% Bible.HoseaSigns.waiting, []⟩
+  ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaSigns.waiting]⟩,
+  ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaSigns.waiting]⟩
 ]
 
 def chapter4 : Array Bundle := #[
-  ⟨reading% Bible.HoseaSigns.reckoning, []⟩,
+  ⟨reading% Bible.HoseaHouses.alarm, [reading% Bible.HoseaSigns.reckoning]⟩,
   ⟨reading% Bible.MarineAgreements.reach, []⟩,
   ⟨reading% Bible.MarineAgreements.reach, []⟩,
   ⟨reading% Bible.HoseaSigns.reckoning, []⟩,
@@ -90,28 +92,28 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.HoseaSigns.knowledge, []⟩,
   ⟨reading% Bible.HoseaReadings.shade, []⟩,
   ⟨reading% Bible.HoseaAgreements.bitter, []⟩,
-  ⟨reading% Bible.HoseaReadings.judah, []⟩,
-  ⟨reading% Bible.HoseaSigns.knowledge, []⟩,
+  ⟨reading% Bible.HoseaHouses.alarm, [reading% Bible.HoseaReadings.judah]⟩,
+  ⟨reading% Bible.HoseaHouses.alarm, [reading% Bible.HoseaSigns.knowledge]⟩,
   ⟨reading% Bible.HoseaSigns.knowledge, [reading% Bible.HoseaSigns.idols]⟩,
   ⟨reading% Bible.HoseaSigns.knowledge, []⟩,
   ⟨reading% Bible.HoseaReadings.shade, []⟩
 ]
 
 def chapter5 : Array Bundle := #[
-  ⟨reading% Bible.HoseaReadings.guardians, []⟩,
+  ⟨reading% Bible.HoseaHouses.alarm, [reading% Bible.HoseaReadings.guardians]⟩,
   ⟨reading% Bible.HoseaAgreements.appointed, []⟩,
+  ⟨reading% Bible.HoseaHouses.alarm, [reading% Bible.HoseaSigns.knowledge]⟩,
   ⟨reading% Bible.HoseaSigns.knowledge, []⟩,
-  ⟨reading% Bible.HoseaSigns.knowledge, []⟩,
+  ⟨reading% Bible.HoseaHouses.alarm, [reading% Bible.HoseaHouses.moth, reading% Bible.HoseaSigns.alarm]⟩,
   ⟨reading% Bible.HoseaSigns.alarm, []⟩,
   ⟨reading% Bible.HoseaSigns.alarm, []⟩,
-  ⟨reading% Bible.HoseaSigns.alarm, []⟩,
-  ⟨reading% Bible.HoseaSigns.alarm, []⟩,
-  ⟨reading% Bible.HoseaSigns.alarm, []⟩,
-  ⟨reading% Bible.PropheticWaters.images, []⟩,
-  ⟨reading% Bible.HoseaReadings.ways, []⟩,
-  ⟨reading% Bible.HoseaSigns.revival, []⟩,
-  ⟨reading% Bible.HoseaAgreements.knowledge, [reading% Bible.HoseaSigns.revival]⟩,
-  ⟨reading% Bible.HoseaSigns.revival, []⟩,
+  ⟨reading% Bible.HoseaHouses.alarm, [reading% Bible.HoseaSigns.alarm]⟩,
+  ⟨reading% Bible.HoseaHouses.moth, [reading% Bible.HoseaSigns.alarm]⟩,
+  ⟨reading% Bible.HoseaHouses.moth, [reading% Bible.PropheticWaters.images]⟩,
+  ⟨reading% Bible.HoseaHouses.moth, [reading% Bible.HoseaReadings.ways]⟩,
+  ⟨reading% Bible.HoseaHouses.moth, [reading% Bible.HoseaSigns.revival]⟩,
+  ⟨reading% Bible.HoseaAgreements.knowledge, [reading% Bible.HoseaHouses.moth, reading% Bible.HoseaHouses.embassy, reading% Bible.HoseaSigns.revival]⟩,
+  ⟨reading% Bible.HoseaHouses.moth, [reading% Bible.HoseaSigns.revival]⟩,
   ⟨reading% Bible.HoseaSigns.revival, []⟩
 ]
 
@@ -119,28 +121,28 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.HoseaSigns.revival, []⟩,
   ⟨reading% Bible.HoseaSigns.revival, []⟩,
   ⟨reading% Bible.HoseaSigns.revival, []⟩,
-  ⟨reading% Bible.Conclusions.dew, []⟩,
+  ⟨reading% Bible.Conclusions.dew, [reading% Bible.HoseaHouses.moth]⟩,
   ⟨reading% Bible.Conclusions.dew, []⟩,
   ⟨reading% Bible.Conclusions.dew, [reading% Bible.Wisdom.preference]⟩,
-  ⟨reading% Bible.HoseaAgreements.adam, []⟩,
-  ⟨reading% Bible.HoseaAgreements.refuge, []⟩,
-  ⟨reading% Bible.HoseaAgreements.refuge, []⟩,
-  ⟨reading% Bible.HoseaSigns.cake, []⟩,
-  ⟨reading% Bible.HoseaAgreements.jubilee, []⟩
+  ⟨reading% Bible.HoseaAgreements.adam, [reading% Bible.HoseaHouses.accusation]⟩,
+  ⟨reading% Bible.HoseaAgreements.refuge, [reading% Bible.HoseaHouses.accusation, reading% Bible.HoseaHouses.refuge]⟩,
+  ⟨reading% Bible.HoseaAgreements.refuge, [reading% Bible.HoseaHouses.accusation, reading% Bible.HoseaHouses.refuge]⟩,
+  ⟨reading% Bible.HoseaHouses.accusation, [reading% Bible.HoseaSigns.cake]⟩,
+  ⟨reading% Bible.HoseaAgreements.jubilee, [reading% Bible.HoseaHouses.accusation]⟩
 ]
 
 def chapter7 : Array Bundle := #[
-  ⟨reading% Bible.HoseaSigns.cake, []⟩,
+  ⟨reading% Bible.HoseaHouses.accusation, [reading% Bible.HoseaSigns.cake]⟩,
   ⟨reading% Bible.HoseaReadings.deeds, [reading% Bible.HoseaSigns.cake]⟩,
   ⟨reading% Bible.HoseaSigns.cake, []⟩,
   ⟨reading% Bible.HoseaSigns.cake, []⟩,
   ⟨reading% Bible.HoseaAgreements.scoffers, []⟩,
   ⟨reading% Bible.HoseaReadings.oven, []⟩,
   ⟨reading% Bible.HoseaReadings.oven, []⟩,
-  ⟨reading% Bible.HoseaSigns.cake, []⟩,
-  ⟨reading% Bible.HoseaSigns.cake, []⟩,
-  ⟨reading% Bible.HoseaSigns.cake, []⟩,
-  ⟨reading% Bible.HoseaSigns.dove, []⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.cake]⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.cake]⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.cake]⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.dove]⟩,
   ⟨reading% Bible.HoseaSigns.dove, []⟩,
   ⟨reading% Bible.HoseaAgreements.response, []⟩,
   ⟨reading% Bible.HoseaSigns.dove, []⟩,
@@ -150,57 +152,57 @@ def chapter7 : Array Bundle := #[
 
 def chapter8 : Array Bundle := #[
   ⟨reading% Bible.HoseaReadings.claim, []⟩,
-  ⟨reading% Bible.HoseaReadings.claim, []⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaReadings.claim]⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.calf]⟩,
   ⟨reading% Bible.HoseaSigns.calf, []⟩,
-  ⟨reading% Bible.HoseaSigns.calf, []⟩,
-  ⟨reading% Bible.HoseaSigns.calf, []⟩,
-  ⟨reading% Bible.HoseaSigns.calf, []⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaSigns.calf]⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaSigns.calf]⟩,
   ⟨reading% Bible.StormProphets.harvest, []⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.allies]⟩,
+  ⟨reading% Bible.HoseaHouses.embassy, [reading% Bible.HoseaHouses.dove, reading% Bible.HoseaSigns.allies]⟩,
   ⟨reading% Bible.HoseaSigns.allies, []⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaReadings.altars]⟩,
   ⟨reading% Bible.HoseaSigns.allies, []⟩,
-  ⟨reading% Bible.HoseaSigns.allies, []⟩,
-  ⟨reading% Bible.HoseaReadings.altars, []⟩,
-  ⟨reading% Bible.HoseaSigns.allies, []⟩,
-  ⟨reading% Bible.HoseaSigns.allies, []⟩,
-  ⟨reading% Bible.HoseaSigns.allies, []⟩
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.allies]⟩,
+  ⟨reading% Bible.HoseaHouses.dove, [reading% Bible.HoseaSigns.allies]⟩
 ]
 
 def chapter9 : Array Bundle := #[
-  ⟨reading% Bible.HoseaAgreements.song, []⟩,
+  ⟨reading% Bible.HoseaAgreements.song, [reading% Bible.HoseaHouses.returns]⟩,
+  ⟨reading% Bible.HoseaSigns.feast, []⟩,
+  ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaSigns.feast]⟩,
   ⟨reading% Bible.HoseaSigns.feast, []⟩,
   ⟨reading% Bible.HoseaSigns.feast, []⟩,
-  ⟨reading% Bible.HoseaSigns.feast, []⟩,
-  ⟨reading% Bible.HoseaSigns.feast, []⟩,
-  ⟨reading% Bible.HoseaReadings.wandering, []⟩,
+  ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaReadings.wandering]⟩,
+  ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaSigns.gabaa]⟩,
+  ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaSigns.gabaa]⟩,
   ⟨reading% Bible.HoseaSigns.gabaa, []⟩,
-  ⟨reading% Bible.HoseaSigns.gabaa, []⟩,
-  ⟨reading% Bible.HoseaSigns.gabaa, []⟩,
-  ⟨reading% Bible.HoseaAgreements.linen, []⟩,
-  ⟨reading% Bible.HoseaSigns.loss, []⟩,
-  ⟨reading% Bible.HoseaSigns.loss, []⟩,
-  ⟨reading% Bible.HoseaSigns.loss, []⟩,
-  ⟨reading% Bible.HoseaSigns.loss, []⟩,
-  ⟨reading% Bible.HoseaSigns.loss, []⟩,
-  ⟨reading% Bible.HoseaReadings.root, []⟩,
+  ⟨reading% Bible.HoseaAgreements.linen, [reading% Bible.HoseaHouses.fruit]⟩,
+  ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
+  ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
+  ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
+  ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
+  ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
+  ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaReadings.root]⟩,
   ⟨reading% Bible.HoseaReadings.wandering, []⟩
 ]
 
 def chapter10 : Array Bundle := #[
-  ⟨reading% Bible.HoseaSigns.vine, []⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaHouses.fruit, reading% Bible.HoseaSigns.vine]⟩,
   ⟨reading% Bible.HoseaSigns.vine, []⟩,
   ⟨reading% Bible.HoseaReadings.king, []⟩,
   ⟨reading% Bible.HoseaSigns.vine, []⟩,
-  ⟨reading% Bible.HoseaReadings.glory, []⟩,
-  ⟨reading% Bible.HoseaSigns.vine, []⟩,
-  ⟨reading% Bible.PropheticWaters.images, []⟩,
-  ⟨reading% Bible.HoseaSigns.vine, []⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaReadings.glory]⟩,
+  ⟨reading% Bible.HoseaHouses.embassy, [reading% Bible.HoseaHouses.calf, reading% Bible.HoseaSigns.vine]⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.PropheticWaters.images]⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaSigns.vine]⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaSigns.gabaa]⟩,
   ⟨reading% Bible.HoseaSigns.gabaa, []⟩,
-  ⟨reading% Bible.HoseaSigns.gabaa, []⟩,
-  ⟨reading% Bible.HoseaSigns.yoke, []⟩,
+  ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.yoke]⟩,
   ⟨reading% Bible.ApocalypseAgreements.thirst, [reading% Bible.HoseaAgreements.sow]⟩,
   ⟨reading% Bible.HoseaReadings.ways, []⟩,
-  ⟨reading% Bible.HoseaSigns.yoke, []⟩,
-  ⟨reading% Bible.HoseaReadings.ways, []⟩
+  ⟨reading% Bible.HoseaHouses.battle, [reading% Bible.HoseaSigns.yoke]⟩,
+  ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaReadings.ways]⟩
 ]
 
 def chapter11 : Array Bundle := #[
@@ -208,61 +210,61 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.HoseaSigns.yoke, []⟩,
   ⟨reading% Bible.NamesAtWater.child, [reading% Bible.Readings.care]⟩,
   ⟨reading% Bible.HoseaAgreements.cords, [reading% Bible.NamesAtWater.child, reading% Bible.Readings.care]⟩,
-  ⟨reading% Bible.HoseaReadings.king, []⟩,
+  ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaReadings.king]⟩,
   ⟨reading% Bible.HoseaSigns.yoke, []⟩,
   ⟨reading% Bible.HoseaSigns.yoke, []⟩,
-  ⟨reading% Bible.HoseaSigns.cities, []⟩,
-  ⟨reading% Bible.HoseaAgreements.cities, [reading% Bible.HoseaSigns.cities]⟩,
-  ⟨reading% Bible.PropheticWaters.returnHome, []⟩,
-  ⟨reading% Bible.PropheticWaters.returnHome, []⟩,
-  ⟨reading% Bible.HoseaSigns.gain, []⟩
+  ⟨reading% Bible.HoseaHouses.limits, [reading% Bible.HoseaSigns.cities]⟩,
+  ⟨reading% Bible.HoseaAgreements.cities, [reading% Bible.HoseaHouses.limits, reading% Bible.HoseaSigns.cities]⟩,
+  ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.PropheticWaters.returnHome]⟩,
+  ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.PropheticWaters.returnHome]⟩,
+  ⟨reading% Bible.HoseaHouses.limits, [reading% Bible.HoseaSigns.gain]⟩
 ]
 
 def chapter12 : Array Bundle := #[
-  ⟨reading% Bible.HoseaSigns.gain, []⟩,
+  ⟨reading% Bible.HoseaHouses.limits, [reading% Bible.HoseaSigns.gain]⟩,
+  ⟨reading% Bible.HoseaHouses.limits, [reading% Bible.HoseaHouses.memory, reading% Bible.HoseaReadings.returnCall]⟩,
+  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.journeys]⟩,
+  ⟨reading% Bible.HoseaAgreements.angel, [reading% Bible.HoseaHouses.memory, reading% Bible.HoseaSigns.journeys]⟩,
+  ⟨reading% Bible.HoseaSigns.journeys, []⟩,
   ⟨reading% Bible.HoseaReadings.returnCall, []⟩,
-  ⟨reading% Bible.HoseaSigns.journeys, []⟩,
-  ⟨reading% Bible.HoseaAgreements.angel, [reading% Bible.HoseaSigns.journeys]⟩,
-  ⟨reading% Bible.HoseaSigns.journeys, []⟩,
-  ⟨reading% Bible.HoseaReadings.returnCall, []⟩,
-  ⟨reading% Bible.HoseaAgreements.merchant, [reading% Bible.SongAgreements.feast]⟩,
+  ⟨reading% Bible.HoseaAgreements.merchant, [reading% Bible.HoseaHouses.memory, reading% Bible.SongAgreements.feast]⟩,
+  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.gain]⟩,
+  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.gain]⟩,
   ⟨reading% Bible.HoseaSigns.gain, []⟩,
-  ⟨reading% Bible.HoseaSigns.gain, []⟩,
-  ⟨reading% Bible.HoseaSigns.gain, []⟩,
-  ⟨reading% Bible.AlternativeAgreements.weight, [reading% Bible.Conditions.offering]⟩,
-  ⟨reading% Bible.HoseaSigns.journeys, []⟩,
-  ⟨reading% Bible.HoseaSigns.journeys, []⟩,
-  ⟨reading% Bible.HoseaSigns.journeys, []⟩
+  ⟨reading% Bible.AlternativeAgreements.weight, [reading% Bible.Conditions.offering, reading% Bible.HoseaHouses.memory]⟩,
+  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.journeys]⟩,
+  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.journeys]⟩,
+  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.journeys]⟩
 ]
 
 def chapter13 : Array Bundle := #[
-  ⟨reading% Bible.HoseaSigns.calf, []⟩,
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.calf]⟩,
   ⟨reading% Bible.HoseaSigns.calf, []⟩,
   ⟨reading% Bible.StormProphets.dispersal, []⟩,
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.pasture]⟩,
   ⟨reading% Bible.HoseaSigns.pasture, []⟩,
   ⟨reading% Bible.HoseaSigns.pasture, []⟩,
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.pasture]⟩,
   ⟨reading% Bible.HoseaSigns.pasture, []⟩,
-  ⟨reading% Bible.HoseaSigns.pasture, []⟩,
-  ⟨reading% Bible.HoseaSigns.pasture, []⟩,
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.rescue]⟩,
   ⟨reading% Bible.HoseaSigns.rescue, []⟩,
   ⟨reading% Bible.HoseaSigns.rescue, []⟩,
-  ⟨reading% Bible.HoseaSigns.rescue, []⟩,
-  ⟨reading% Bible.HoseaSigns.rescue, []⟩,
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.rescue]⟩,
   ⟨reading% Bible.HoseaSigns.rescue, []⟩,
   ⟨reading% Bible.FirstCorinthAgreements.redemption, [reading% Bible.FirstCorinthChange.victory, reading% Bible.FirstCorinthReadings.victory, reading% Bible.HoseaAgreements.family, reading% Bible.HoseaAgreements.home]⟩,
   ⟨reading% Bible.PropheticWaters.channels, []⟩
 ]
 
 def chapter14 : Array Bundle := #[
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaReadings.healing]⟩,
+  ⟨reading% Bible.HoseaAgreements.motives, [reading% Bible.HoseaHouses.help, reading% Bible.HoseaReadings.healing]⟩,
+  ⟨reading% Bible.HoseaAgreements.words, [reading% Bible.HoseaHouses.help]⟩,
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.rescue]⟩,
   ⟨reading% Bible.HoseaReadings.healing, []⟩,
-  ⟨reading% Bible.HoseaAgreements.motives, [reading% Bible.HoseaReadings.healing]⟩,
-  ⟨reading% Bible.HoseaAgreements.words, []⟩,
-  ⟨reading% Bible.HoseaSigns.rescue, []⟩,
-  ⟨reading% Bible.HoseaReadings.healing, []⟩,
-  ⟨reading% Bible.HoseaSigns.idols, []⟩,
-  ⟨reading% Bible.HoseaSigns.idols, []⟩,
-  ⟨reading% Bible.HoseaSigns.idols, []⟩,
-  ⟨reading% Bible.HoseaSigns.idols, []⟩,
+  ⟨reading% Bible.HoseaHouses.cedars, [reading% Bible.HoseaSigns.idols]⟩,
+  ⟨reading% Bible.HoseaHouses.cedars, [reading% Bible.HoseaSigns.idols]⟩,
+  ⟨reading% Bible.HoseaHouses.cedars, [reading% Bible.HoseaSigns.idols]⟩,
+  ⟨reading% Bible.HoseaHouses.cedars, [reading% Bible.HoseaSigns.idols]⟩,
   ⟨reading% Bible.HoseaAgreements.path, []⟩
 ]
 

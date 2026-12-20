@@ -24,6 +24,7 @@ import Bible.KoheletAgreements
 import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.LukeSynagogue
+import Bible.MegiddoLament
 import Bible.Parallels
 import Bible.Readings
 import Bible.RoyalAgreements
@@ -775,8 +776,8 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.likeNone, []⟩,
   ⟨reading% Bible.TwoKingsExile.likeNone, []⟩,
   ⟨reading% Bible.TwoKingsExile.mageddo, []⟩,
-  ⟨reading% Bible.Euphrates.place, [reading% Bible.TwoKingsExile.mageddo]⟩,
-  ⟨reading% Bible.TwoKingsExile.mageddo, []⟩,
+  ⟨reading% Bible.Euphrates.place, [reading% Bible.MegiddoLament.twoKings, reading% Bible.MegiddoLament.journeys, reading% Bible.TwoKingsExile.mageddo]⟩,
+  ⟨reading% Bible.MegiddoLament.journeys, [reading% Bible.TwoKingsExile.mageddo]⟩,
   ⟨reading% Bible.TempleAgreements.ages, [reading% Bible.TwoKingsExile.threeMonths]⟩,
   ⟨reading% Bible.TwoKingsExile.threeMonths, []⟩,
   ⟨reading% Bible.TwoKingsExile.threeMonths, []⟩,

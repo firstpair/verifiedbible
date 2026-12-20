@@ -5,6 +5,7 @@ import Bible.ActsLanguages
 import Bible.BrookCrossings
 import Bible.CoastAgreements
 import Bible.Joel
+import Bible.JoelTrumpets
 import Bible.Parallels
 import Bible.PropheticWaters
 import Bible.RomansHearing
@@ -18,7 +19,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Joel.telling, []⟩,
+  ⟨reading% Bible.Joel.telling, [reading% Bible.JoelTrumpets.calls]⟩,
   ⟨reading% Bible.Joel.telling, []⟩,
   ⟨reading% Bible.Joel.telling, []⟩,
   ⟨reading% Bible.CoastAgreements.chain, [reading% Bible.CoastAgreements.season, reading% Bible.Joel.remainder]⟩,
@@ -41,9 +42,9 @@ def chapter1 : Array Bundle := #[
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.Joel.garden, []⟩,
+  ⟨reading% Bible.Joel.garden, [reading% Bible.JoelTrumpets.calls]⟩,
   ⟨reading% Bible.Joel.garden, [reading% Bible.StormProphets.day]⟩,
-  ⟨reading% Bible.Joel.garden, []⟩,
+  ⟨reading% Bible.Joel.garden, [reading% Bible.JoelTrumpets.calls]⟩,
   ⟨reading% Bible.Joel.paths, []⟩,
   ⟨reading% Bible.Joel.paths, []⟩,
   ⟨reading% Bible.Joel.paths, []⟩,
@@ -55,7 +56,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Joel.hearts, [reading% Bible.Wisdom.return_of_heart]⟩,
   ⟨reading% Bible.Joel.hearts, [reading% Bible.Parallels.deeds, reading% Bible.Parallels.nineveh, reading% Bible.Wisdom.return_of_heart]⟩,
   ⟨reading% Bible.Joel.hearts, []⟩,
-  ⟨reading% Bible.Joel.wedding, []⟩,
+  ⟨reading% Bible.Joel.wedding, [reading% Bible.JoelTrumpets.calls]⟩,
   ⟨reading% Bible.Joel.wedding, []⟩,
   ⟨reading% Bible.Joel.wedding, []⟩,
   ⟨reading% Bible.Joel.seas, []⟩,
@@ -63,40 +64,40 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Joel.seas, [reading% Bible.WaterReadings.enemies]⟩,
   ⟨reading% Bible.Joel.years, []⟩,
   ⟨reading% Bible.Joel.years, []⟩,
-  ⟨reading% Bible.CoastAgreements.season, [reading% Bible.Joel.years]⟩,
+  ⟨reading% Bible.CoastAgreements.season, [reading% Bible.Joel.years, reading% Bible.JoelTrumpets.calls]⟩,
   ⟨reading% Bible.Joel.years, []⟩,
   ⟨reading% Bible.Joel.years, []⟩,
   ⟨reading% Bible.Joel.praise, []⟩,
-  ⟨reading% Bible.Joel.praise, []⟩,
+  ⟨reading% Bible.Joel.praise, [reading% Bible.JoelTrumpets.valley]⟩,
   ⟨reading% Bible.ActsLanguages.prophecy, [reading% Bible.Joel.servants]⟩,
   ⟨reading% Bible.ActsLanguages.prophecy, [reading% Bible.Joel.servants]⟩,
   ⟨reading% Bible.ActsLanguages.prophecy, [reading% Bible.Joel.caller]⟩,
   ⟨reading% Bible.ActsLanguages.prophecy, [reading% Bible.Joel.caller]⟩,
-  ⟨reading% Bible.ActsLanguages.prophecy, [reading% Bible.Joel.caller, reading% Bible.RomansHearing.whoever]⟩
+  ⟨reading% Bible.ActsLanguages.prophecy, [reading% Bible.Joel.caller, reading% Bible.JoelTrumpets.valley, reading% Bible.RomansHearing.whoever]⟩
 ]
 
 def chapter3 : Array Bundle := #[
+  ⟨reading% Bible.Joel.valley, [reading% Bible.JoelTrumpets.valley]⟩,
+  ⟨reading% Bible.BrookCrossings.valley, [reading% Bible.Joel.valley, reading% Bible.JoelTrumpets.valley]⟩,
   ⟨reading% Bible.Joel.valley, []⟩,
-  ⟨reading% Bible.BrookCrossings.valley, [reading% Bible.Joel.valley]⟩,
-  ⟨reading% Bible.Joel.valley, []⟩,
-  ⟨reading% Bible.Joel.coast, [reading% Bible.PropheticWaters.coast]⟩,
-  ⟨reading% Bible.Joel.coast, []⟩,
-  ⟨reading% Bible.Joel.coast, []⟩,
-  ⟨reading% Bible.Joel.coast, []⟩,
-  ⟨reading% Bible.Joel.coast, []⟩,
+  ⟨reading% Bible.Joel.coast, [reading% Bible.JoelTrumpets.trade, reading% Bible.PropheticWaters.coast]⟩,
+  ⟨reading% Bible.Joel.coast, [reading% Bible.JoelTrumpets.trade]⟩,
+  ⟨reading% Bible.Joel.coast, [reading% Bible.JoelTrumpets.trade]⟩,
+  ⟨reading% Bible.Joel.coast, [reading% Bible.JoelTrumpets.trade]⟩,
+  ⟨reading% Bible.Joel.coast, [reading% Bible.JoelTrumpets.trade]⟩,
+  ⟨reading% Bible.Joel.ripe, [reading% Bible.JoelTrumpets.valley]⟩,
   ⟨reading% Bible.Joel.ripe, []⟩,
   ⟨reading% Bible.Joel.ripe, []⟩,
-  ⟨reading% Bible.Joel.ripe, []⟩,
-  ⟨reading% Bible.BrookCrossings.valley, [reading% Bible.Joel.ripe]⟩,
+  ⟨reading% Bible.BrookCrossings.valley, [reading% Bible.Joel.ripe, reading% Bible.JoelTrumpets.valley]⟩,
   ⟨reading% Bible.Joel.ripe, []⟩,
   ⟨reading% Bible.Joel.ripe, []⟩,
   ⟨reading% Bible.Joel.refuge, []⟩,
-  ⟨reading% Bible.Joel.refuge, []⟩,
-  ⟨reading% Bible.Joel.refuge, []⟩,
-  ⟨reading% Bible.Joel.spring, [reading% Bible.PropheticWaters.channels]⟩,
-  ⟨reading% Bible.Joel.spring, []⟩,
-  ⟨reading% Bible.Joel.spring, []⟩,
-  ⟨reading% Bible.Joel.spring, []⟩
+  ⟨reading% Bible.Joel.refuge, [reading% Bible.JoelTrumpets.valley]⟩,
+  ⟨reading% Bible.Joel.refuge, [reading% Bible.JoelTrumpets.valley]⟩,
+  ⟨reading% Bible.Joel.spring, [reading% Bible.JoelTrumpets.thorn, reading% Bible.JoelTrumpets.streams, reading% Bible.PropheticWaters.channels]⟩,
+  ⟨reading% Bible.Joel.spring, [reading% Bible.JoelTrumpets.streams]⟩,
+  ⟨reading% Bible.Joel.spring, [reading% Bible.JoelTrumpets.streams]⟩,
+  ⟨reading% Bible.Joel.spring, [reading% Bible.JoelTrumpets.streams]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

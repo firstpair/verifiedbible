@@ -15,6 +15,7 @@ import Bible.Readings
 import Bible.ReturnAgreements
 import Bible.ReturnRolls
 import Bible.ShoreBoundaries
+import Bible.TempleSpeakers
 
 namespace Bible.Register.BEzr
 
@@ -110,7 +111,7 @@ def chapter2 : Array Bundle := #[
 
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
-  ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
+  ⟨reading% Bible.EzraReturn.altarFirst, [reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,

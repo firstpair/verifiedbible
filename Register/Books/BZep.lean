@@ -13,6 +13,7 @@ import Bible.StormAgreements
 import Bible.StormProphets
 import Bible.Wisdom
 import Bible.Zephaniah
+import Bible.ZephaniahPlaces
 
 namespace Bible.Register.BZep
 
@@ -20,18 +21,18 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Zephaniah.fish, []⟩,
+  ⟨reading% Bible.Zephaniah.fish, [reading% Bible.ZephaniahPlaces.line]⟩,
   ⟨reading% Bible.Zephaniah.fish, []⟩,
   ⟨reading% Bible.Fishing.lists, [reading% Bible.Zephaniah.fish]⟩,
-  ⟨reading% Bible.Zephaniah.loyalty, []⟩,
+  ⟨reading% Bible.Zephaniah.loyalty, [reading% Bible.ZephaniahPlaces.search]⟩,
   ⟨reading% Bible.Zephaniah.loyalty, []⟩,
   ⟨reading% Bible.Zephaniah.loyalty, []⟩,
   ⟨reading% Bible.Zephaniah.gate, []⟩,
   ⟨reading% Bible.Zephaniah.gate, []⟩,
   ⟨reading% Bible.Zephaniah.gate, []⟩,
   ⟨reading% Bible.Fishing.gate, [reading% Bible.FishingAccounts.gate, reading% Bible.Zephaniah.gate]⟩,
-  ⟨reading% Bible.Zephaniah.gate, []⟩,
-  ⟨reading% Bible.Zephaniah.lamps, []⟩,
+  ⟨reading% Bible.Zephaniah.gate, [reading% Bible.ZephaniahPlaces.search]⟩,
+  ⟨reading% Bible.Zephaniah.lamps, [reading% Bible.ZephaniahPlaces.search]⟩,
   ⟨reading% Bible.Zephaniah.lamps, []⟩,
   ⟨reading% Bible.Zephaniah.wealth, []⟩,
   ⟨reading% Bible.IsaiahTalmudTwo.threeMeals, [reading% Bible.StormAgreements.wrath, reading% Bible.StormAgreements.successor, reading% Bible.StormProphets.day, reading% Bible.Zephaniah.wealth]⟩,
@@ -44,16 +45,16 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Zephaniah.beforeDay, []⟩,
   ⟨reading% Bible.Zephaniah.beforeDay, []⟩,
   ⟨reading% Bible.AmosAgreements.perhaps, [reading% Bible.Parallels.perhaps, reading% Bible.Wisdom.shelter, reading% Bible.Zephaniah.beforeDay]⟩,
-  ⟨reading% Bible.Zephaniah.coast, []⟩,
-  ⟨reading% Bible.PropheticWaters.shore, [reading% Bible.Zephaniah.coast]⟩,
-  ⟨reading% Bible.PropheticWaters.shore, [reading% Bible.Zephaniah.coast]⟩,
-  ⟨reading% Bible.PropheticWaters.shore, [reading% Bible.Zephaniah.coast]⟩,
+  ⟨reading% Bible.Zephaniah.coast, [reading% Bible.ZephaniahPlaces.shore]⟩,
+  ⟨reading% Bible.PropheticWaters.shore, [reading% Bible.Zephaniah.coast, reading% Bible.ZephaniahPlaces.shore]⟩,
+  ⟨reading% Bible.PropheticWaters.shore, [reading% Bible.Zephaniah.coast, reading% Bible.ZephaniahPlaces.shore]⟩,
+  ⟨reading% Bible.PropheticWaters.shore, [reading% Bible.Zephaniah.coast, reading% Bible.ZephaniahPlaces.shore]⟩,
+  ⟨reading% Bible.Zephaniah.insults, [reading% Bible.ZephaniahPlaces.salt]⟩,
+  ⟨reading% Bible.Zephaniah.insults, [reading% Bible.ZephaniahPlaces.salt]⟩,
   ⟨reading% Bible.Zephaniah.insults, []⟩,
-  ⟨reading% Bible.Zephaniah.insults, []⟩,
-  ⟨reading% Bible.Zephaniah.insults, []⟩,
-  ⟨reading% Bible.PropheticWaters.islands, [reading% Bible.Zephaniah.insults]⟩,
-  ⟨reading% Bible.Zephaniah.nineveh, []⟩,
-  ⟨reading% Bible.Zephaniah.nineveh, []⟩,
+  ⟨reading% Bible.PropheticWaters.islands, [reading% Bible.Zephaniah.insults, reading% Bible.ZephaniahPlaces.beyond]⟩,
+  ⟨reading% Bible.Zephaniah.nineveh, [reading% Bible.ZephaniahPlaces.beyond]⟩,
+  ⟨reading% Bible.Zephaniah.nineveh, [reading% Bible.ZephaniahPlaces.beyond]⟩,
   ⟨reading% Bible.CoastAgreements.song, [reading% Bible.Zephaniah.nineveh]⟩,
   ⟨reading% Bible.Zephaniah.nineveh, []⟩
 ]
@@ -66,15 +67,15 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.Zephaniah.city, []⟩,
   ⟨reading% Bible.CoastAgreements.warning, [reading% Bible.Zephaniah.correction]⟩,
   ⟨reading% Bible.CoastAgreements.warning, [reading% Bible.Zephaniah.correction]⟩,
-  ⟨reading% Bible.Zephaniah.correction, []⟩,
-  ⟨reading% Bible.PropheticWaters.islands, [reading% Bible.Zephaniah.rivers]⟩,
-  ⟨reading% Bible.PropheticWaters.islands, [reading% Bible.Zephaniah.rivers]⟩,
+  ⟨reading% Bible.Zephaniah.correction, [reading% Bible.ZephaniahPlaces.beyond]⟩,
+  ⟨reading% Bible.PropheticWaters.islands, [reading% Bible.Zephaniah.rivers, reading% Bible.ZephaniahPlaces.beyond]⟩,
+  ⟨reading% Bible.PropheticWaters.islands, [reading% Bible.Zephaniah.rivers, reading% Bible.ZephaniahPlaces.beyond]⟩,
   ⟨reading% Bible.Zephaniah.speech, []⟩,
   ⟨reading% Bible.Zephaniah.speech, []⟩,
-  ⟨reading% Bible.CoastAgreements.release, [reading% Bible.CoastAgreements.barley, reading% Bible.Zephaniah.speech]⟩,
-  ⟨reading% Bible.Readings.rejoice, [reading% Bible.Zephaniah.fear]⟩,
-  ⟨reading% Bible.Readings.rejoice, [reading% Bible.Zephaniah.fear]⟩,
-  ⟨reading% Bible.Readings.rejoice, [reading% Bible.Zephaniah.fear]⟩,
+  ⟨reading% Bible.CoastAgreements.release, [reading% Bible.CoastAgreements.barley, reading% Bible.Zephaniah.speech, reading% Bible.ZephaniahPlaces.fear]⟩,
+  ⟨reading% Bible.Readings.rejoice, [reading% Bible.Zephaniah.fear, reading% Bible.ZephaniahPlaces.fear]⟩,
+  ⟨reading% Bible.Readings.rejoice, [reading% Bible.Zephaniah.fear, reading% Bible.ZephaniahPlaces.fear]⟩,
+  ⟨reading% Bible.Readings.rejoice, [reading% Bible.Zephaniah.fear, reading% Bible.ZephaniahPlaces.fear]⟩,
   ⟨reading% Bible.Readings.rejoice, [reading% Bible.Zephaniah.fear]⟩,
   ⟨reading% Bible.CoastAgreements.seventh, [reading% Bible.Zephaniah.gathering]⟩,
   ⟨reading% Bible.Zephaniah.gathering, []⟩,

@@ -31,6 +31,7 @@ import Bible.Readings
 import Bible.RoyalAgreements
 import Bible.SamuelWaters
 import Bible.ShoreBoundaries
+import Bible.TempleSpeakers
 import Bible.TwoSamuelAgreements
 
 namespace Bible.Register.B1Ch
@@ -170,9 +171,9 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesTribes.sixteenKings, []⟩,
   ⟨reading% Bible.OneChroniclesTribes.josiasSons, []⟩,
   ⟨reading% Bible.OneChroniclesTribes.josiasSons, []⟩,
-  ⟨reading% Bible.OneChroniclesTribes.jechonias, []⟩,
-  ⟨reading% Bible.OneChroniclesTribes.jechonias, []⟩,
-  ⟨reading% Bible.OneChroniclesTribes.jechonias, []⟩,
+  ⟨reading% Bible.OneChroniclesTribes.jechonias, [reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.OneChroniclesTribes.jechonias, [reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.OneChroniclesTribes.jechonias, [reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.OneChroniclesTribes.jechonias, []⟩,
   ⟨reading% Bible.OneChroniclesTribes.elioenai, []⟩,
   ⟨reading% Bible.OneChroniclesTribes.elioenai, []⟩,

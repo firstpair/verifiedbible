@@ -7,6 +7,7 @@ import Bible.Euphrates
 import Bible.MarineAgreements
 import Bible.Micah
 import Bible.MicahAgreements
+import Bible.MicahTowns
 import Bible.Parallels
 import Bible.PropheticWaters
 import Bible.Wisdom
@@ -17,21 +18,21 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Micah.audience, []⟩,
+  ⟨reading% Bible.Micah.audience, [reading% Bible.MicahTowns.capitals]⟩,
   ⟨reading% Bible.Micah.audience, []⟩,
   ⟨reading% Bible.Micah.audience, []⟩,
   ⟨reading% Bible.Micah.audience, [reading% Bible.PropheticWaters.slope]⟩,
-  ⟨reading% Bible.Micah.audience, []⟩,
-  ⟨reading% Bible.Micah.wound, []⟩,
+  ⟨reading% Bible.Micah.audience, [reading% Bible.MicahTowns.capitals]⟩,
+  ⟨reading% Bible.Micah.wound, [reading% Bible.MicahTowns.capitals]⟩,
   ⟨reading% Bible.Micah.wound, []⟩,
   ⟨reading% Bible.Micah.wound, [reading% Bible.MicahAgreements.bird]⟩,
-  ⟨reading% Bible.Micah.wound, []⟩,
-  ⟨reading% Bible.Micah.towns, []⟩,
-  ⟨reading% Bible.Micah.towns, []⟩,
-  ⟨reading% Bible.Micah.towns, []⟩,
-  ⟨reading% Bible.Micah.towns, []⟩,
-  ⟨reading% Bible.Micah.heir, [reading% Bible.MicahAgreements.house]⟩,
-  ⟨reading% Bible.Micah.heir, []⟩,
+  ⟨reading% Bible.Micah.wound, [reading% Bible.MicahTowns.capitals]⟩,
+  ⟨reading% Bible.Micah.towns, [reading% Bible.MicahTowns.places]⟩,
+  ⟨reading% Bible.Micah.towns, [reading% Bible.MicahTowns.places]⟩,
+  ⟨reading% Bible.Micah.towns, [reading% Bible.MicahTowns.places]⟩,
+  ⟨reading% Bible.Micah.towns, [reading% Bible.MicahTowns.places, reading% Bible.MicahTowns.hear]⟩,
+  ⟨reading% Bible.Micah.heir, [reading% Bible.MicahAgreements.house, reading% Bible.MicahTowns.places, reading% Bible.MicahTowns.hear]⟩,
+  ⟨reading% Bible.Micah.heir, [reading% Bible.MicahTowns.places, reading% Bible.MicahTowns.hear]⟩,
   ⟨reading% Bible.Micah.heir, []⟩
 ]
 
@@ -42,55 +43,55 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Micah.land, []⟩,
   ⟨reading% Bible.Micah.land, []⟩,
   ⟨reading% Bible.Micah.upright, []⟩,
-  ⟨reading% Bible.Micah.upright, []⟩,
+  ⟨reading% Bible.Micah.upright, [reading% Bible.MicahTowns.hear]⟩,
   ⟨reading% Bible.Micah.upright, []⟩,
   ⟨reading% Bible.Micah.upright, [reading% Bible.MicahAgreements.lodging]⟩,
   ⟨reading% Bible.Micah.upright, []⟩,
   ⟨reading% Bible.Micah.upright, []⟩,
-  ⟨reading% Bible.Micah.gate, []⟩,
+  ⟨reading% Bible.Micah.gate, [reading% Bible.MicahTowns.hear]⟩,
   ⟨reading% Bible.Agreements.messenger_examples, [reading% Bible.Micah.gate]⟩
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.Micah.leaders, []⟩,
+  ⟨reading% Bible.Micah.leaders, [reading% Bible.MicahTowns.hear]⟩,
   ⟨reading% Bible.Micah.leaders, []⟩,
   ⟨reading% Bible.Micah.leaders, [reading% Bible.MicahAgreements.food]⟩,
   ⟨reading% Bible.Micah.leaders, []⟩,
   ⟨reading% Bible.Micah.meal, []⟩,
   ⟨reading% Bible.Micah.meal, []⟩,
   ⟨reading% Bible.Micah.meal, []⟩,
-  ⟨reading% Bible.Micah.meal, []⟩,
-  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees]⟩,
-  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees]⟩,
-  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees]⟩,
-  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees]⟩
+  ⟨reading% Bible.Micah.meal, [reading% Bible.MicahTowns.hear]⟩,
+  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees, reading% Bible.MicahTowns.hear, reading% Bible.MicahTowns.judgments]⟩,
+  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees, reading% Bible.MicahTowns.hear, reading% Bible.MicahTowns.judgments]⟩,
+  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees, reading% Bible.MicahTowns.judgments]⟩,
+  ⟨reading% Bible.Micah.confidence, [reading% Bible.MicahAgreements.decrees, reading% Bible.MicahTowns.judgments]⟩
 ]
 
 def chapter4 : Array Bundle := #[
   ⟨reading% Bible.Micah.vine, []⟩,
-  ⟨reading% Bible.Micah.vine, []⟩,
+  ⟨reading% Bible.Micah.vine, [reading% Bible.MicahTowns.tower]⟩,
   ⟨reading% Bible.Micah.vine, []⟩,
   ⟨reading% Bible.Micah.vine, []⟩,
   ⟨reading% Bible.Micah.remnant, []⟩,
   ⟨reading% Bible.MarineAgreements.four, [reading% Bible.Micah.remnant]⟩,
-  ⟨reading% Bible.Micah.remnant, []⟩,
-  ⟨reading% Bible.Micah.remnant, []⟩,
+  ⟨reading% Bible.Micah.remnant, [reading% Bible.MicahTowns.tower]⟩,
+  ⟨reading% Bible.Micah.remnant, [reading% Bible.MicahTowns.tower]⟩,
   ⟨reading% Bible.Micah.there, []⟩,
-  ⟨reading% Bible.Micah.there, []⟩,
+  ⟨reading% Bible.Micah.there, [reading% Bible.MicahTowns.tower]⟩,
+  ⟨reading% Bible.Micah.gathering, [reading% Bible.MicahTowns.tower]⟩,
   ⟨reading% Bible.Micah.gathering, []⟩,
-  ⟨reading% Bible.Micah.gathering, []⟩,
-  ⟨reading% Bible.Micah.gathering, []⟩
+  ⟨reading% Bible.Micah.gathering, [reading% Bible.MicahTowns.tower]⟩
 ]
 
 def chapter5 : Array Bundle := #[
+  ⟨reading% Bible.Micah.origin, [reading% Bible.MicahTowns.little]⟩,
+  ⟨reading% Bible.Advent.bethlehem, [reading% Bible.Micah.origin, reading% Bible.MicahTowns.little]⟩,
+  ⟨reading% Bible.Micah.origin, [reading% Bible.MicahTowns.little]⟩,
   ⟨reading% Bible.Micah.origin, []⟩,
-  ⟨reading% Bible.Advent.bethlehem, [reading% Bible.Micah.origin]⟩,
-  ⟨reading% Bible.Micah.origin, []⟩,
-  ⟨reading% Bible.Micah.origin, []⟩,
-  ⟨reading% Bible.Micah.shepherds, []⟩,
-  ⟨reading% Bible.Micah.shepherds, []⟩,
-  ⟨reading% Bible.Micah.images, []⟩,
-  ⟨reading% Bible.Micah.images, []⟩,
+  ⟨reading% Bible.Micah.shepherds, [reading% Bible.MicahTowns.dew]⟩,
+  ⟨reading% Bible.Micah.shepherds, [reading% Bible.MicahTowns.dew]⟩,
+  ⟨reading% Bible.Micah.images, [reading% Bible.MicahTowns.dew]⟩,
+  ⟨reading% Bible.Micah.images, [reading% Bible.MicahTowns.dew]⟩,
   ⟨reading% Bible.Micah.images, []⟩,
   ⟨reading% Bible.Micah.removals, []⟩,
   ⟨reading% Bible.Micah.removals, []⟩,
@@ -101,10 +102,10 @@ def chapter5 : Array Bundle := #[
 
 def chapter6 : Array Bundle := #[
   ⟨reading% Bible.Micah.hearing, []⟩,
+  ⟨reading% Bible.Micah.hearing, [reading% Bible.MicahTowns.caseList]⟩,
   ⟨reading% Bible.Micah.hearing, []⟩,
-  ⟨reading% Bible.Micah.hearing, []⟩,
-  ⟨reading% Bible.Micah.hearing, []⟩,
-  ⟨reading% Bible.Micah.hearing, []⟩,
+  ⟨reading% Bible.Micah.hearing, [reading% Bible.MicahTowns.caseList]⟩,
+  ⟨reading% Bible.Micah.hearing, [reading% Bible.MicahTowns.caseList]⟩,
   ⟨reading% Bible.Micah.gifts, []⟩,
   ⟨reading% Bible.Micah.gifts, []⟩,
   ⟨reading% Bible.Micah.gifts, [reading% Bible.Parallels.modesty, reading% Bible.Wisdom.three_duties]⟩,
@@ -115,7 +116,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.Micah.scales, []⟩,
   ⟨reading% Bible.Micah.harvest, []⟩,
   ⟨reading% Bible.Micah.harvest, []⟩,
-  ⟨reading% Bible.Micah.harvest, []⟩
+  ⟨reading% Bible.Micah.harvest, [reading% Bible.MicahTowns.caseList]⟩
 ]
 
 def chapter7 : Array Bundle := #[
@@ -130,15 +131,15 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.Micah.rise, []⟩,
   ⟨reading% Bible.Micah.rise, []⟩,
   ⟨reading% Bible.Micah.settings, []⟩,
-  ⟨reading% Bible.Euphrates.extent, [reading% Bible.Micah.settings]⟩,
+  ⟨reading% Bible.Euphrates.extent, [reading% Bible.Micah.settings, reading% Bible.MicahTowns.river]⟩,
   ⟨reading% Bible.Micah.settings, []⟩,
-  ⟨reading% Bible.Micah.wonders, []⟩,
-  ⟨reading% Bible.Micah.wonders, []⟩,
+  ⟨reading% Bible.Micah.wonders, [reading% Bible.MicahTowns.flock]⟩,
+  ⟨reading% Bible.Micah.wonders, [reading% Bible.MicahTowns.flock]⟩,
   ⟨reading% Bible.Micah.wonders, []⟩,
   ⟨reading% Bible.Micah.wonders, []⟩,
   ⟨reading% Bible.Micah.depths, [reading% Bible.PropheticWaters.pardon]⟩,
   ⟨reading% Bible.Micah.depths, [reading% Bible.PropheticWaters.pardon]⟩,
-  ⟨reading% Bible.Micah.depths, []⟩
+  ⟨reading% Bible.Micah.depths, [reading% Bible.MicahTowns.flock]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

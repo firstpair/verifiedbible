@@ -25,6 +25,7 @@ import Bible.KingsWaters
 import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.MatthewQuestions
+import Bible.MegiddoLament
 import Bible.NamesAtWater
 import Bible.Readings
 import Bible.RomansAgreements
@@ -941,12 +942,12 @@ def chapter35 : Array Bundle := #[
   ⟨reading% Bible.TwoChroniclesCaptivity.roasted, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.noneLike, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.noneLike, []⟩,
-  ⟨reading% Bible.Euphrates.place, [reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
-  ⟨reading% Bible.TempleAgreements.message, [reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
-  ⟨reading% Bible.TempleAgreements.message, [reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
-  ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩,
-  ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩,
-  ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩,
+  ⟨reading% Bible.Euphrates.place, [reading% Bible.MegiddoLament.twoKings, reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
+  ⟨reading% Bible.MegiddoLament.journeys, [reading% Bible.TempleAgreements.message, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TempleAgreements.message, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩
 ]

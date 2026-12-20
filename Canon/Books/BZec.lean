@@ -218,8 +218,8 @@ def chapter12 : Chapter := #[
   ⟨"And it shall come to pass in that day, that I will seek to destroy all the nations that come against Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Zec.12.9
   ⟨"And I will pour out upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace, and of prayers: and they shall look upon me, whom they have pierced: and they shall mourn for him as one mourneth for an only son, and they shall grieve over him, as the manner is to grieve for the death of the firstborn.", [.«david», .«david-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Zec.12.10
   ⟨"In that day there shall be a great lamentation in Jerusalem like the lamentation of Adadremmon in the plain of Mageddon.", [.«adadremmon», .«hadad-rimmon», .«jerusalem», .«jerusalem-douay», .«mageddon», .«megiddo»], []⟩, -- Zec.12.11
-  ⟨"And the land shall mourn: families and families apart: the families of the house of David apart, and their women apart:", [.«david», .«david-douay», .«nathan-h5416g»], []⟩, -- Zec.12.12
-  ⟨"The families of the house of Nathan apart, and their women apart: the families of the house of Levi apart, and their women apart: the families of Semei apart, and their women apart.", [.«levi», .«levi-douay», .«nathan-douay», .«shimei-h8096g»], []⟩, -- Zec.12.13
+  ⟨"And the land shall mourn: families and families apart: the families of the house of David apart, and their women apart:", [.«david», .«david-douay»], []⟩, -- Zec.12.12
+  ⟨"The families of the house of Nathan apart, and their women apart: the families of the house of Levi apart, and their women apart: the families of Semei apart, and their women apart.", [.«levi», .«levi-douay», .«nathan-douay», .«nathan-h5416g», .«shimei-h8096g»], []⟩, -- Zec.12.13
   ⟨"All the rest of the families, families and families apart, and their women apart.", [], []⟩ -- Zec.12.14
 ]
 
@@ -228,7 +228,7 @@ def chapter13 : Chapter := #[
   ⟨"And it shall come to pass in that day, saith the Lord of hosts, that I will destroy the names of idols out of the earth, and they shall be remembered no more: and I will take away the false prophets, and the unclean spirit out of the earth.", [.«lord», .«lord-douay»], []⟩, -- Zec.13.2
   ⟨"And it shall come to pass, that when any man shall prophesy any more, his father and his mother that brought him into the world, shall say to him: Thou shalt not live: because thou hast spoken a lie in the name of the Lord. And his father, and his mother, his parents, shall thrust him through, when he shall prophesy.", [.«lord», .«lord-douay»], []⟩, -- Zec.13.3
   ⟨"And it shall come to pass in that day, that the prophets shall be confounded, every one by his own vision, when he shall prophesy, neither shall they be clad with a garment of sackcloth, to deceive:", [], []⟩, -- Zec.13.4
-  ⟨"But he shall say: I am no prophet, I am a husbandman: for Adam is my example from my youth.", [.«adam-douay»], []⟩, -- Zec.13.5
+  ⟨"But he shall say: I am no prophet, I am a husbandman: for Adam is my example from my youth.", [.«adam», .«adam-douay»], []⟩, -- Zec.13.5
   ⟨"And they shall say to him: What are these wounds in the midst of thy hands? And he shall say: With these I was wounded in the house of them that loved me.", [], []⟩, -- Zec.13.6
   ⟨"Awake, O sword, against my shepherd, and against the man that cleaveth to me, saith the Lord of hosts: strike the shepherd, and the sheep shall be scattered: and I will turn my hand to the little ones.", [.«lord», .«lord-douay»], []⟩, -- Zec.13.7
   ⟨"And there shall be in all the earth, saith the Lord, two parts in it shall be scattered, and shall perish: but the third part shall be left therein.", [.«lord», .«lord-douay»], []⟩, -- Zec.13.8

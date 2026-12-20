@@ -5937,6 +5937,7 @@ def Key.«sallu-h5543d» : Key := .person "sallu-h5543d" Catalog.«sallu-h5543d�
 def Key.«sallu-h5543g» : Key := .person "sallu-h5543g" Catalog.«sallu-h5543g»
 def Key.«salma» : Key := .person "salma" Catalog.«salma»
 def Key.«salmana» : Key := .entry Catalog.«salmana»
+def Key.«salmana-hosea» : Key := .person "salmana-hosea" Catalog.«salmana-hosea»
 def Key.«salmanasar» : Key := .entry Catalog.«salmanasar»
 def Key.«salmias» : Key := .entry Catalog.«salmias»
 def Key.«salmon» : Key := .person "salmon" Catalog.«salmon»

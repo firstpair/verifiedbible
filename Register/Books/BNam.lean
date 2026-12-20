@@ -2,12 +2,14 @@
 import Register.Index
 import Canon.Books.BNam
 import Bible.Nahum
+import Bible.NahumWaters
 import Bible.Nile
 import Bible.PropheticWaters
 import Bible.Readings
 import Bible.ShoreAgreements
 import Bible.StormAgreements
 import Bible.StormProphets
+import Bible.TwoWarnings
 import Bible.Wisdom
 
 namespace Bible.Register.BNam
@@ -16,12 +18,12 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Nahum.delay, [reading% Bible.Nahum.nineveh]⟩,
+  ⟨reading% Bible.Nahum.delay, [reading% Bible.Nahum.nineveh, reading% Bible.TwoWarnings.reprieve]⟩,
   ⟨reading% Bible.Nahum.delay, []⟩,
   ⟨reading% Bible.Nahum.delay, [reading% Bible.StormAgreements.dust, reading% Bible.StormProphets.patience]⟩,
-  ⟨reading% Bible.Nahum.mountains, [reading% Bible.PropheticWaters.rivers]⟩,
-  ⟨reading% Bible.Nahum.mountains, []⟩,
-  ⟨reading% Bible.Nahum.mountains, [reading% Bible.ShoreAgreements.subject]⟩,
+  ⟨reading% Bible.Nahum.mountains, [reading% Bible.NahumWaters.dry, reading% Bible.PropheticWaters.rivers]⟩,
+  ⟨reading% Bible.Nahum.mountains, [reading% Bible.NahumWaters.dry]⟩,
+  ⟨reading% Bible.Nahum.mountains, [reading% Bible.NahumWaters.dry, reading% Bible.ShoreAgreements.subject]⟩,
   ⟨reading% Bible.Nahum.flood, [reading% Bible.Wisdom.refuge]⟩,
   ⟨reading% Bible.Nahum.flood, [reading% Bible.StormProphets.patience]⟩,
   ⟨reading% Bible.Nahum.again, []⟩,
@@ -30,18 +32,18 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Nahum.festivals, []⟩,
   ⟨reading% Bible.Nahum.festivals, []⟩,
   ⟨reading% Bible.Nahum.festivals, []⟩,
-  ⟨reading% Bible.Nahum.festivals, [reading% Bible.Readings.festivals]⟩
+  ⟨reading% Bible.Nahum.festivals, [reading% Bible.NahumWaters.vines, reading% Bible.Readings.festivals]⟩
 ]
 
 def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Nahum.summons, []⟩,
-  ⟨reading% Bible.Nahum.summons, []⟩,
+  ⟨reading% Bible.Nahum.summons, [reading% Bible.NahumWaters.vines]⟩,
   ⟨reading% Bible.Nahum.summons, []⟩,
   ⟨reading% Bible.Nahum.summons, []⟩,
   ⟨reading% Bible.Nahum.summons, []⟩,
   ⟨reading% Bible.Nahum.pool, [reading% Bible.PropheticWaters.calls]⟩,
   ⟨reading% Bible.Nahum.pool, []⟩,
-  ⟨reading% Bible.Nahum.pool, [reading% Bible.PropheticWaters.calls]⟩,
+  ⟨reading% Bible.Nahum.pool, [reading% Bible.PropheticWaters.calls, reading% Bible.TwoWarnings.reprieve]⟩,
   ⟨reading% Bible.Nahum.den, []⟩,
   ⟨reading% Bible.Nahum.den, []⟩,
   ⟨reading% Bible.Nahum.den, []⟩,
@@ -56,18 +58,18 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.Nahum.witnesses, []⟩,
   ⟨reading% Bible.Nahum.witnesses, []⟩,
   ⟨reading% Bible.Nahum.witnesses, []⟩,
-  ⟨reading% Bible.Nahum.witnesses, [reading% Bible.Nahum.nineveh]⟩,
-  ⟨reading% Bible.Nahum.waters, [reading% Bible.Nile.defence]⟩,
-  ⟨reading% Bible.Nahum.waters, [reading% Bible.Nile.defence]⟩,
-  ⟨reading% Bible.Nahum.waters, [reading% Bible.Nile.defence]⟩,
-  ⟨reading% Bible.Nahum.waters, []⟩,
+  ⟨reading% Bible.Nahum.witnesses, [reading% Bible.Nahum.nineveh, reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.TwoWarnings.reprieve]⟩,
+  ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.Nile.defence]⟩,
+  ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.Nile.defence]⟩,
+  ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.Nile.defence]⟩,
+  ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences]⟩,
   ⟨reading% Bible.Nahum.preparation, []⟩,
   ⟨reading% Bible.Nahum.preparation, []⟩,
   ⟨reading% Bible.Nahum.preparation, [reading% Bible.PropheticWaters.provision]⟩,
   ⟨reading% Bible.Nahum.preparation, [reading% Bible.PropheticWaters.provision]⟩,
   ⟨reading% Bible.Nahum.swarm, []⟩,
   ⟨reading% Bible.Nahum.swarm, []⟩,
-  ⟨reading% Bible.Nahum.swarm, []⟩,
+  ⟨reading% Bible.Nahum.swarm, [reading% Bible.TwoWarnings.reprieve]⟩,
   ⟨reading% Bible.Nahum.swarm, [reading% Bible.Nahum.nineveh]⟩
 ]
 

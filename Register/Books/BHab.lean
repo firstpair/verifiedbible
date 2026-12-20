@@ -5,6 +5,7 @@ import Bible.CoastAgreements
 import Bible.Fishing
 import Bible.Galatians
 import Bible.Habakkuk
+import Bible.HabakkukVoices
 import Bible.MarineAgreements
 import Bible.MicahAgreements
 import Bible.PropheticWaters
@@ -17,12 +18,12 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Habakkuk.judgment, []⟩,
+  ⟨reading% Bible.Habakkuk.judgment, [reading% Bible.HabakkukVoices.voices]⟩,
   ⟨reading% Bible.Habakkuk.judgment, []⟩,
   ⟨reading% Bible.Habakkuk.judgment, []⟩,
   ⟨reading% Bible.Habakkuk.judgment, []⟩,
   ⟨reading% Bible.Habakkuk.power, []⟩,
-  ⟨reading% Bible.Habakkuk.power, []⟩,
+  ⟨reading% Bible.Habakkuk.power, [reading% Bible.HabakkukVoices.voices]⟩,
   ⟨reading% Bible.Habakkuk.power, []⟩,
   ⟨reading% Bible.Habakkuk.power, []⟩,
   ⟨reading% Bible.Habakkuk.power, []⟩,
@@ -51,23 +52,23 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Habakkuk.sea, []⟩,
   ⟨reading% Bible.Habakkuk.sea, []⟩,
   ⟨reading% Bible.Habakkuk.sea, [reading% Bible.PropheticWaters.cover]⟩,
-  ⟨reading% Bible.Habakkuk.cup, []⟩,
-  ⟨reading% Bible.Habakkuk.cup, []⟩,
-  ⟨reading% Bible.Habakkuk.cup, []⟩,
+  ⟨reading% Bible.Habakkuk.cup, [reading% Bible.HabakkukVoices.voices]⟩,
+  ⟨reading% Bible.Habakkuk.cup, [reading% Bible.HabakkukVoices.voices]⟩,
+  ⟨reading% Bible.Habakkuk.cup, [reading% Bible.HabakkukVoices.voices]⟩,
   ⟨reading% Bible.Habakkuk.image, []⟩,
   ⟨reading% Bible.Habakkuk.image, []⟩,
   ⟨reading% Bible.Habakkuk.image, []⟩
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.Habakkuk.trembling, []⟩,
-  ⟨reading% Bible.Habakkuk.trembling, []⟩,
-  ⟨reading% Bible.Habakkuk.trembling, []⟩,
+  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.voices, reading% Bible.HabakkukVoices.south]⟩,
+  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.voices, reading% Bible.HabakkukVoices.south]⟩,
+  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.south]⟩,
   ⟨reading% Bible.Habakkuk.trembling, []⟩,
   ⟨reading% Bible.Habakkuk.trembling, []⟩,
   ⟨reading% Bible.CoastAgreements.daily, [reading% Bible.Habakkuk.trembling]⟩,
-  ⟨reading% Bible.Habakkuk.trembling, []⟩,
-  ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose]⟩,
+  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.south]⟩,
+  ⟨reading% Bible.Habakkuk.passage, [reading% Bible.HabakkukVoices.south, reading% Bible.PropheticWaters.purpose]⟩,
   ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose]⟩,
   ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose]⟩,
   ⟨reading% Bible.CoastAgreements.sun, [reading% Bible.Habakkuk.passage]⟩,
