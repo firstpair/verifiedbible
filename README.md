@@ -28,14 +28,14 @@ The default Lake targets cover the arguments, the text with its indexes, lookup 
 
 | Edition | Chapters | Verses | Links to Douay | Distinct Douay verses |
 | --- | ---: | ---: | ---: | ---: |
-| Hebrew and Aramaic | 929 | 23,213 | 23,342 | 23,203 |
-| Greek | 260 | 7,957 | 8,011 | 7,951 |
+| Hebrew and Aramaic | 929 | 23,213 | 23,417 | 23,203 |
+| Greek | 260 | 7,957 | 8,045 | 7,951 |
 
 The theorem `parallel_iff` makes the two lookup directions equivalent. Every target exists in the Douay text. The theorem `all_sources` gives each source verse a checked reading. Two Hebrew verses have no separate Douay counterpart. `purchase` connects the notice at Genesis 49:32 with the account of the purchase at Douay 49:30. `heading` gives the title of the Song its own place before the words of the first speaker. The command line marks both readings as contextual.
 
 `shared_reading` locates all 3,472 excerpts in the consonant words of complete Hebrew verses. Each interval agrees with the Talmud word list and each of its Douay addresses has an argument using a common Talmud theorem. The Lean audit tokenizes the pointed text afresh, compares all 306,773 words with the stored lists and reconstructs both editions from their compiled declarations. The same audit compares all 141,058 space-delimited Greek tokens with the Textus Receptus, including the bracketed closing notes. The verse divisions and the choice of readings are editorial.
 
-`water_subject` requires the topic and the name to share a Douay address even if a longer source verse corresponds to several shorter verses. The index uses the precise Hebrew Psalm excerpts. The Hebrew and Aramaic edition has 4,517 topic links at 2,185 verses, with 244 verses in 39 titled readings. The Greek edition has 2,213 topic links at 1,167 verses, with 247 verses in 45 titled readings. The two readings at Acts 27:27 and 27:28 overlap in both languages of that comparison.
+`water_subject` requires the topic and the name to share a Douay address even if a longer source verse corresponds to several shorter verses. The index uses the precise Hebrew Psalm excerpts. For other divided verses, `imageAt` excludes the clauses without the relevant image. For example, the torrent of Gaas occurs in 1 Chronicles 11:32. The next pair of warriors, also in the same Douay verse, occupies Hebrew 11:33. The Hebrew and Aramaic edition has 4,518 topic links at 2,184 verses, with 244 verses in 39 titled readings. The Greek edition has 2,213 topic links at 1,167 verses, with 247 verses in 45 titled readings. The two readings at Acts 27:27 and 27:28 overlap in both languages of that comparison.
 
 After changing reader data, use `python3 editions.py --generate --site ../public`. This invokes the reader’s verse tables in Node and compares every result with the compiled register. Ordinary `python3 editions.py` works with this checkout alone.
 

@@ -8,7 +8,12 @@ namespace Bible.Editions
 open Canon Register
 
 def imageAt (lang : Language) (s r : Ref) : Bool :=
-  if lang = .he ∧ s.book = .Psa then
+  if lang = .el ∧ s = ⟨.Jas,4,12⟩ ∧ r = ⟨.Jas,4,13⟩ then false
+  else if lang = .he ∧ s = ⟨.Neh,3,4⟩ ∧ r = ⟨.Neh,3,3⟩ then false
+  else if lang = .he ∧ s = ⟨.Lev,15,23⟩ ∧ r = ⟨.Lev,15,23⟩ then false
+  else if lang = .he ∧ s = ⟨.Hos,6,2⟩ ∧ r = ⟨.Hos,6,3⟩ then false
+  else if lang = .he ∧ s = ⟨.«1Ch»,11,33⟩ ∧ r = ⟨.«1Ch»,11,32⟩ then false
+  else if lang = .he ∧ s.book = .Psa then
     Psalter.images.any fun a => decide (a.douay = r ∧ s ∈ a.hebrew)
   else true
 
