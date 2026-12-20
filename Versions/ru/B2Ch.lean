@@ -1566,7 +1566,7 @@ def notes26 : Array Note := #[
   ⟨[.«arabia», .«gurbaal», .«lord», .«meunites», .«philistia»], [], [], []⟩,
   ⟨[.«ammon», .«egypt», .«uzziah»], [], [], []⟩,
   ⟨[.«angle», .«corner-gate», .«jerusalem», .«uzziah», .«valley-gate»], [], [], []⟩,
-  ⟨[.«carmel-vineyards», .«shephelah», .«uzziah»], [.«Kings and Chronicles»], [], []⟩,
+  ⟨[.«carmel-vineyards», .«shephelah», .«uzziah»], [.«Wells & water», .«Kings and Chronicles»], [], []⟩,
   ⟨[.«hananiah-h2608q», .«jeiel-h3273k», .«maaseiah-h4641i», .«uzziah»], [], [], []⟩,
   blank,
   blank,

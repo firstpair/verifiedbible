@@ -1222,7 +1222,7 @@ def notes2 : Array Note := #[
 ]
 
 def notes3 : Array Note := #[
-  ⟨[.«john», .«judea»], [.«Wells & water»], [], []⟩,
+  ⟨[.«john», .«judea»], [], [], []⟩,
   blank,
   ⟨[.«isaiah», .«lord»], [], [], []⟩,
   ⟨[.«john»], [], [], []⟩,
@@ -1261,9 +1261,9 @@ def notes4 : Array Note := #[
   ⟨[.«jesus»], [], [], []⟩,
   ⟨[.«andrew», .«chinnereth», .«jesus», .«peter»], [.«Fish & fishing», .«Seas & shores», .«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Fish & fishing», .«Sea of Galilee»], [], []⟩,
-  ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
-  ⟨[.«james», .«john-g2491h», .«zebedee»], [.«Ships & boats», .«Sea of Galilee», .«Fish & fishing»], [], []⟩,
-  ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
+  ⟨[], [.«Fish & fishing», .«Sea of Galilee»], [], []⟩,
+  ⟨[.«james», .«john-g2491h», .«zebedee»], [.«Ships & boats», .«Fish & fishing», .«Sea of Galilee»], [], []⟩,
+  ⟨[], [.«Fish & fishing», .«Sea of Galilee»], [], []⟩,
   ⟨[.«galilee», .«jesus»], [], [], []⟩,
   ⟨[.«syria»], [], [], []⟩,
   ⟨[.«decapolis», .«galilee», .«jerusalem», .«jordan», .«judea»], [.«Rivers & crossings», .«Jordan River»], [], []⟩
@@ -1407,7 +1407,7 @@ def notes8 : Array Note := #[
   blank,
   blank,
   ⟨[.«isaiah»], [], [], []⟩,
-  ⟨[.«jesus»], [.«Water in the Synoptic Gospels»], [], []⟩,
+  ⟨[.«jesus»], [.«Seas & shores», .«Water in the Synoptic Gospels»], [], []⟩,
   blank,
   ⟨[.«jesus»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
@@ -1417,7 +1417,7 @@ def notes8 : Array Note := #[
   ⟨[.«jesus», .«lord»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms»], [], []⟩,
   ⟨[.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms»], [], []⟩,
   ⟨[.«jesus»], [.«Seas & shores», .«Water in the Synoptic Gospels», .«Sea of Galilee», .«Ships & boats», .«Floods & storms»], [], []⟩,
-  ⟨[.«gerasa», .«two-gerasa»], [.«Water in the Synoptic Gospels», .«Sea of Galilee»], [], []⟩,
+  ⟨[.«gerasa», .«two-gerasa»], [.«Seas & shores», .«Water in the Synoptic Gospels», .«Sea of Galilee»], [], []⟩,
   ⟨[.«jesus», .«lord», .«two-gerasa»], [.«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Sea of Galilee»], [], []⟩,
@@ -1427,7 +1427,7 @@ def notes8 : Array Note := #[
 ]
 
 def notes9 : Array Note := #[
-  ⟨[], [.«Ships & boats», .«Sea of Galilee»], [], []⟩,
+  ⟨[], [.«Ships & boats», .«Rivers & crossings», .«Sea of Galilee»], [], []⟩,
   ⟨[.«jesus», .«paralytic-on-bed», .«bearers-of-bed»], [], [], []⟩,
   blank,
   ⟨[.«jesus»], [], [], []⟩,
@@ -1523,8 +1523,8 @@ def notes11 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[.«john»], [.«Wells & water»], [], []⟩,
-  ⟨[.«john»], [.«Wells & water»], [], []⟩,
+  ⟨[.«john»], [], [], []⟩,
+  ⟨[.«john»], [], [], []⟩,
   ⟨[.«john»], [], [], []⟩,
   ⟨[.«elijah»], [], [], []⟩,
   blank,
@@ -1600,7 +1600,7 @@ def notes12 : Array Note := #[
 
 def notes13 : Array Note := #[
   ⟨[.«jesus»], [.«Seas & shores», .«Sea of Galilee»], [], []⟩,
-  ⟨[], [.«Ships & boats», .«Sea of Galilee»], [], []⟩,
+  ⟨[], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Sea of Galilee»], [], []⟩,
   blank,
   blank,
@@ -1646,7 +1646,7 @@ def notes13 : Array Note := #[
   blank,
   blank,
   ⟨[], [.«Fish & fishing», .«Seas & shores»], [], []⟩,
-  ⟨[], [.«Fish & fishing»], [], []⟩,
+  ⟨[], [.«Seas & shores», .«Fish & fishing»], [], []⟩,
   ⟨[], [.«Fish & fishing»], [], []⟩,
   ⟨[], [.«Fish & fishing»], [], []⟩,
   blank,
@@ -1661,13 +1661,13 @@ def notes13 : Array Note := #[
 
 def notes14 : Array Note := #[
   ⟨[.«herod», .«jesus»], [], [], []⟩,
-  ⟨[.«john»], [.«Wells & water»], [], []⟩,
+  ⟨[.«john»], [], [], []⟩,
   ⟨[.«herod», .«herodias», .«john», .«philip-g5376h»], [], [], []⟩,
   ⟨[.«john»], [], [], []⟩,
   blank,
   ⟨[.«herod», .«herodias», .«salome-g2266h»], [], [], []⟩,
   blank,
-  ⟨[.«john»], [.«Wells & water»], [], []⟩,
+  ⟨[.«john»], [], [], []⟩,
   blank,
   ⟨[.«john»], [], [], []⟩,
   blank,
@@ -1681,7 +1681,7 @@ def notes14 : Array Note := #[
   ⟨[], [.«Fish & fishing», .«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
-  ⟨[.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»], [(14,22)], []⟩,
+  ⟨[.«jesus»], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Story passages»], [(14,22)], []⟩,
   ⟨[.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Story passages»], [(14,22)], []⟩,
   ⟨[], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Floods & storms», .«Story passages»], [(14,22)], []⟩,
   ⟨[.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(14,22)], []⟩,
@@ -1693,7 +1693,7 @@ def notes14 : Array Note := #[
   ⟨[.«jesus», .«peter»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(14,22)], []⟩,
   ⟨[.«jesus», .«peter»], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»], [(14,22)], []⟩,
   ⟨[.«jesus», .«lord»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»], [(14,22)], []⟩,
-  ⟨[.«chinnereth»], [.«Sea of Galilee»], [], []⟩,
+  ⟨[.«chinnereth»], [.«Rivers & crossings», .«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Sea of Galilee»], [], []⟩
 ]
@@ -1745,7 +1745,7 @@ def notes16 : Array Note := #[
   ⟨[], [.«Floods & storms»], [], []⟩,
   ⟨[], [.«Floods & storms»], [], []⟩,
   ⟨[.«jonah»], [], [], [(.el,[(16,3), (16,4)]), (.ru,[(16,3), (16,4)])]⟩,
-  ⟨[], [.«Water in the Synoptic Gospels»], [], []⟩,
+  ⟨[], [.«Seas & shores», .«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«jesus», .«pharisee», .«sadducee»], [.«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[], [.«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«jesus»], [.«Water in the Synoptic Gospels»], [], []⟩,
@@ -1754,7 +1754,7 @@ def notes16 : Array Note := #[
   ⟨[.«pharisee», .«sadducee»], [.«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«pharisee», .«sadducee»], [.«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«caesarea-philippi», .«jesus»], [], [], []⟩,
-  ⟨[.«elijah», .«jeremiah», .«john»], [.«Wells & water»], [], []⟩,
+  ⟨[.«elijah», .«jeremiah», .«john»], [], [], []⟩,
   ⟨[.«jesus»], [], [], []⟩,
   ⟨[.«jesus», .«lord», .«peter»], [], [], []⟩,
   ⟨[.«jesus», .«john-g2491k», .«peter»], [], [], []⟩,
@@ -1784,7 +1784,7 @@ def notes17 : Array Note := #[
   ⟨[.«elijah»], [], [], []⟩,
   ⟨[.«elijah»], [], [], []⟩,
   ⟨[.«elijah»], [], [], []⟩,
-  ⟨[.«john»], [.«Wells & water»], [], []⟩,
+  ⟨[.«john»], [], [], []⟩,
   ⟨[.«boy-after-descent», .«father-after-descent», .«lord»], [.«Wells & water», .«Water in the Synoptic Gospels»], [], [(.el,[(17,14), (17,15)]), (.ru,[(17,14), (17,15)])]⟩,
   ⟨[.«boy-after-descent», .«father-after-descent»], [.«Water in the Synoptic Gospels»], [], [(.el,[(17,16)]), (.ru,[(17,16)])]⟩,
   ⟨[.«boy-after-descent», .«jesus»], [.«Water in the Synoptic Gospels»], [], [(.el,[(17,17)]), (.ru,[(17,17)])]⟩,

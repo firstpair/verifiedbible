@@ -120,7 +120,7 @@ def notes1 : Array Note := #[
 
 def notes2 : Array Note := #[
   ⟨[.«jerusalem», .«lord»], [], [], []⟩,
-  ⟨[], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«eden»], [], [], []⟩,
   blank,
   blank,

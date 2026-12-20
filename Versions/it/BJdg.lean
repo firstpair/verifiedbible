@@ -837,7 +837,7 @@ def notes5 : Array Note := #[
   ⟨[.«amalek», .«benjamin», .«ephraim», .«machir», .«zebulun»], [], [], []⟩,
   ⟨[.«barak», .«deborah», .«issachar», .«reuben»], [], [], []⟩,
   ⟨[.«reuben»], [], [], []⟩,
-  ⟨[.«asher», .«dan», .«gilead», .«jordan»], [.«Ships & boats», .«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Judges and Ruth»], [], []⟩,
+  ⟨[.«asher», .«dan», .«gilead», .«jordan»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Judges and Ruth»], [], []⟩,
   ⟨[.«merome-heights», .«naphtali», .«zebulun»], [], [], []⟩,
   ⟨[.«canaan», .«megiddo», .«taanach»], [.«Wells & water», .«Judges and Ruth»], [], []⟩,
   ⟨[.«sisera»], [], [], []⟩,

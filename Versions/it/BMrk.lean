@@ -890,10 +890,10 @@ def notes4 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(4,35)], []⟩,
+  ⟨[.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(4,35)], []⟩,
   ⟨[.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»], [(4,35)], []⟩,
   ⟨[], [.«Ships & boats», .«Seas & shores», .«Sea of Galilee», .«Floods & storms», .«Story passages»], [(4,35)], []⟩,
-  ⟨[.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(4,35)], []⟩,
+  ⟨[.«jesus»], [.«Voyages & harbours», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(4,35)], []⟩,
   ⟨[.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(4,35)], []⟩,
   ⟨[.«jesus»], [.«Seas & shores», .«Sea of Galilee», .«Ships & boats», .«Floods & storms», .«Story passages»], [(4,35)], [(.el,[(4,40), (4,41)]), (.ru,[(4,40), (4,41)])]⟩
 ]
@@ -927,7 +927,7 @@ def notes5 : Array Note := #[
   ⟨[.«woman-twelve-years»], [.«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«jesus», .«woman-twelve-years»], [.«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«woman-twelve-years»], [.«Water in the Synoptic Gospels»], [], []⟩,
-  ⟨[.«woman-twelve-years»], [.«Water in the Synoptic Gospels»], [], []⟩,
+  ⟨[.«woman-twelve-years»], [.«Wells & water», .«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«jesus», .«woman-twelve-years»], [.«Water in the Synoptic Gospels»], [], []⟩,
   ⟨[.«woman-twelve-years»], [], [], []⟩,
   ⟨[.«woman-twelve-years»], [], [], []⟩,
@@ -978,7 +978,7 @@ def notes6 : Array Note := #[
   blank,
   ⟨[.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Story passages»], [(6,32)], []⟩,
   ⟨[], [.«Sea of Galilee», .«Story passages»], [(6,32)], []⟩,
-  ⟨[.«jesus»], [.«Sea of Galilee», .«Story passages»], [(6,32)], []⟩,
+  ⟨[.«jesus»], [.«Voyages & harbours», .«Sea of Galilee», .«Story passages»], [(6,32)], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
@@ -998,7 +998,7 @@ def notes6 : Array Note := #[
   ⟨[.«jesus»], [.«Ships & boats», .«Sea of Galilee», .«Floods & storms», .«Story passages»], [(6,45)], []⟩,
   ⟨[], [.«Sea of Galilee», .«Ships & boats», .«Story passages»], [(6,45)], []⟩,
   ⟨[.«chinnereth», .«jesus»], [.«Voyages & harbours», .«Rivers & crossings», .«Sea of Galilee», .«Ships & boats», .«Story passages»], [(6,53)], []⟩,
-  ⟨[.«jesus»], [.«Sea of Galilee», .«Ships & boats», .«Story passages»], [(6,53)], []⟩,
+  ⟨[.«jesus»], [.«Voyages & harbours», .«Sea of Galilee», .«Ships & boats», .«Story passages»], [(6,53)], []⟩,
   ⟨[], [.«Sea of Galilee», .«Story passages»], [(6,53)], []⟩,
   ⟨[], [.«Sea of Galilee», .«Story passages»], [(6,53)], []⟩
 ]
@@ -1050,7 +1050,7 @@ def notes8 : Array Note := #[
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
   ⟨[.«jesus»], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
-  ⟨[.«jesus»], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
+  ⟨[.«jesus»], [.«Fish & fishing», .«Sea of Galilee»], [], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
   ⟨[], [.«Sea of Galilee», .«Fish & fishing»], [], []⟩,
   ⟨[.«jesus», .«magadan»], [.«Ships & boats», .«Sea of Galilee»], [], []⟩,

@@ -1295,7 +1295,7 @@ def notes5 : Array Note := #[
   ⟨[.«machabeus», .«timotheus-raphon»], [.«Rivers & crossings», .«Wells & water», .«Maccabean waterways»], [], []⟩,
   ⟨[], [.«Rivers & crossings», .«Maccabean waterways»], [], []⟩,
   ⟨[.«machabeus»], [.«Rivers & crossings», .«Wells & water», .«Maccabean waterways»], [], []⟩,
-  ⟨[.«carnaim»], [.«Maccabean waterways»], [], []⟩,
+  ⟨[.«carnaim»], [.«Rivers & crossings», .«Maccabean waterways»], [], []⟩,
   ⟨[.«carnaim», .«machabeus»], [], [], []⟩,
   ⟨[.«gilead», .«israel», .«judah», .«machabeus»], [], [], []⟩,
   ⟨[.«ephron-town»], [], [], []⟩,
@@ -1390,7 +1390,7 @@ def notes6 : Array Note := #[
 ]
 
 def notes7 : Array Note := #[
-  ⟨[.«demetrius-seleucus», .«rome», .«seleucus»], [.«Maccabean waterways»], [], []⟩,
+  ⟨[.«demetrius-seleucus», .«rome», .«seleucus»], [.«Seas & shores», .«Maccabean waterways»], [], []⟩,
   ⟨[.«antiochus-eupator», .«lysias-regent»], [.«Maccabean waterways»], [], []⟩,
   ⟨[], [.«Maccabean waterways»], [], []⟩,
   ⟨[.«demetrius-seleucus»], [.«Maccabean waterways»], [], []⟩,
@@ -1525,7 +1525,7 @@ def notes9 : Array Note := #[
   ⟨[.«jordan»], [.«Rivers & crossings», .«Wells & water», .«Jordan River», .«Maccabean waterways»], [], []⟩,
   ⟨[], [.«Maccabean waterways»], [], []⟩,
   ⟨[.«bacchides-river», .«jonathan-apphus»], [.«Maccabean waterways»], [], []⟩,
-  ⟨[.«jonathan-apphus», .«jordan»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Maccabean waterways»], [], []⟩,
+  ⟨[.«jonathan-apphus», .«jordan»], [.«Voyages & harbours», .«Seas & shores», .«Rivers & crossings», .«Jordan River», .«Maccabean waterways»], [], []⟩,
   ⟨[.«bacchides-river»], [.«Maccabean waterways»], [], []⟩,
   ⟨[.«jerusalem», .«bethel», .«bethoron-pass», .«emmaus-camp», .«jericho», .«judea», .«phara-town», .«thamnata», .«thopo»], [], [], [(.la,[(9,49), (9,50)]), (.it,[(9,49), (9,50)])]⟩,
   ⟨[.«israel»], [], [], []⟩,
@@ -1807,7 +1807,7 @@ def notes13 : Array Note := #[
   ⟨[.«israel»], [], [], []⟩,
   ⟨[.«simon-thasi»], [.«Maccabean waterways», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(13,27)], []⟩,
   ⟨[], [.«Maccabean waterways», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(13,27)], []⟩,
-  ⟨[], [.«Ships & boats», .«Seas & shores», .«Maccabean waterways», .«Fleets & trade», .«Story passages»], [(13,27)], []⟩,
+  ⟨[], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Maccabean waterways», .«Fleets & trade», .«Story passages»], [(13,27)], []⟩,
   ⟨[.«modin-ma»], [.«Maccabean waterways», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(13,27)], []⟩,
   ⟨[.«antiochus-alexander», .«tryphon»], [], [], []⟩,
   ⟨[.«asia-kings»], [], [], []⟩,
@@ -1924,7 +1924,7 @@ def notes15 : Array Note := #[
   ⟨[.«athenobius-envoy», .«gezer», .«joppa»], [.«Maccabean waterways»], [], []⟩,
   ⟨[.«simon-thasi»], [], [], []⟩,
   ⟨[.«orthosias», .«tryphon»], [.«Ships & boats», .«Maccabean waterways»], [], []⟩,
-  ⟨[.«cendebeus»], [.«Maccabean waterways»], [], []⟩,
+  ⟨[.«cendebeus»], [.«Seas & shores», .«Maccabean waterways»], [], []⟩,
   ⟨[.«gedor-coast», .«judea», .«tryphon»], [.«Maccabean waterways»], [], []⟩,
   ⟨[.«cendebeus», .«gedor-coast», .«jabneel», .«judea»], [.«Maccabean waterways»], [], []⟩,
   ⟨[.«judea»], [], [], []⟩

@@ -582,7 +582,7 @@ def notes4 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   blank,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
-  ⟨[], [.«Voyages in Wisdom»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Voyages in Wisdom»], [], []⟩,
   blank,
   blank,
   blank,
@@ -625,7 +625,7 @@ def notes5 : Array Note := #[
   ⟨[], [], [], [(.ru,[(5,20)])]⟩,
   ⟨[], [], [], [(.ru,[(5,21)])]⟩,
   ⟨[], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»], [], [(.ru,[(5,22)])]⟩,
-  ⟨[], [.«Voyages in Wisdom»], [], [(.ru,[(5,23), (5,24)])]⟩
+  ⟨[], [.«Floods & storms», .«Voyages in Wisdom»], [], [(.ru,[(5,23), (5,24)])]⟩
 ]
 
 def notes6 : Array Note := #[
@@ -741,7 +741,7 @@ def notes10 : Array Note := #[
   ⟨[.«adam», .«lord»], [], [], []⟩,
   ⟨[.«adam»], [], [], []⟩,
   ⟨[.«abel», .«cain»], [], [], []⟩,
-  ⟨[.«noah»], [.«Wells & water», .«Voyages in Wisdom», .«Noah’s Ark»], [], []⟩,
+  ⟨[.«noah»], [.«Wells & water», .«Floods & storms», .«Voyages in Wisdom», .«Noah’s Ark»], [], []⟩,
   ⟨[.«abraham», .«isaac», .«lord»], [], [], []⟩,
   ⟨[.«lot», .«pentapolis-plain»], [], [], []⟩,
   ⟨[.«a-wife-of-lot»], [], [], []⟩,
@@ -756,7 +756,7 @@ def notes10 : Array Note := #[
   ⟨[.«lord», .«moses»], [], [], []⟩,
   blank,
   ⟨[.«red-sea»], [.«Wells & water», .«Red Sea», .«Voyages in Wisdom»], [], []⟩,
-  ⟨[.«sheol»], [.«Seas & shores», .«Voyages in Wisdom», .«Red Sea»], [], [(.ru,[(10,19), (10,20)])]⟩,
+  ⟨[.«sheol»], [.«Seas & shores», .«Floods & storms», .«Voyages in Wisdom», .«Red Sea»], [], [(.ru,[(10,19), (10,20)])]⟩,
   ⟨[.«lord»], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩
 ]
@@ -844,7 +844,7 @@ def notes13 : Array Note := #[
 ]
 
 def notes14 : Array Note := #[
-  ⟨[], [.«Voyages & harbours», .«Seas & shores», .«Voyages in Wisdom», .«Ships & boats», .«Story passages»], [(14,1)], []⟩,
+  ⟨[], [.«Voyages & harbours», .«Seas & shores», .«Floods & storms», .«Voyages in Wisdom», .«Ships & boats», .«Story passages»], [(14,1)], []⟩,
   ⟨[], [.«Voyages in Wisdom», .«Ships & boats», .«Story passages»], [(14,1)], []⟩,
   ⟨[], [.«Seas & shores», .«Voyages in Wisdom», .«Ships & boats», .«Story passages»], [(14,1)], []⟩,
   ⟨[], [.«Seas & shores», .«Voyages in Wisdom», .«Ships & boats», .«Story passages»], [(14,1)], []⟩,
@@ -1000,7 +1000,7 @@ def notes19 : Array Note := #[
   blank,
   ⟨[.«lot»], [], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
-  ⟨[], [.«Voyages in Wisdom»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[.«lord»], [.«Voyages in Wisdom»], [], [(.ru,[(19,20), (19,21)])]⟩
 ]

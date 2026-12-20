@@ -208,7 +208,7 @@ def notes3 : Array Note := #[
 
 def notes4 : Array Note := #[
   ⟨[.«gilead»], [], [], []⟩,
-  ⟨[], [.«Wells of wisdom»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Wells of wisdom»], [], []⟩,
   blank,
   ⟨[.«david»], [], [], []⟩,
   blank,
@@ -218,7 +218,7 @@ def notes4 : Array Note := #[
   blank,
   blank,
   ⟨[.«lebanon»], [], [], []⟩,
-  ⟨[], [.«Wells of wisdom»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Wells of wisdom»], [], []⟩,
   blank,
   ⟨[.«lebanon»], [], [], []⟩,
   ⟨[.«lebanon»], [.«Rivers & crossings», .«Wells & water», .«Wells of wisdom»], [], []⟩,
@@ -250,7 +250,7 @@ def notes6 : Array Note := #[
   ⟨[], [], [], [(.la,[(6,2)]), (.it,[(6,2)])]⟩,
   ⟨[.«jerusalem», .«tirzah»], [], [], [(.la,[(6,3)]), (.it,[(6,3)])]⟩,
   ⟨[], [], [], [(.la,[(6,4)]), (.it,[(6,4)])]⟩,
-  ⟨[.«gilead»], [.«Wells of wisdom»], [], [(.he,[(6,5), (6,6)]), (.la,[(6,4), (6,5)]), (.it,[(6,4), (6,5)])]⟩,
+  ⟨[.«gilead»], [.«Wells & water», .«Wells of wisdom»], [], [(.he,[(6,5), (6,6)]), (.la,[(6,4), (6,5)]), (.it,[(6,4), (6,5)])]⟩,
   ⟨[], [], [], [(.la,[(6,6)]), (.it,[(6,6)])]⟩,
   ⟨[], [], [], [(.la,[(6,7)]), (.it,[(6,7)])]⟩,
   ⟨[], [], [], [(.la,[(6,8)]), (.it,[(6,8)])]⟩,

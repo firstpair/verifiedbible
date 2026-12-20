@@ -1467,7 +1467,7 @@ def notes18 : Array Note := #[
 
 def notes19 : Array Note := #[
   ⟨[.«david», .«jonathan», .«saul»], [], [], []⟩,
-  ⟨[.«david», .«jonathan», .«saul»], [.«Seas & shores»], [], []⟩,
+  ⟨[.«david», .«jonathan», .«saul»], [], [], []⟩,
   blank,
   ⟨[.«david», .«jonathan», .«saul»], [], [], []⟩,
   ⟨[.«david», .«israel», .«lord», .«philistia»], [], [], []⟩,
@@ -1487,7 +1487,7 @@ def notes19 : Array Note := #[
   ⟨[.«david», .«naioth», .«ramatha-samuel», .«saul»], [], [], []⟩,
   ⟨[.«david», .«lord», .«samuel», .«saul»], [], [], []⟩,
   ⟨[.«saul»], [], [], []⟩,
-  ⟨[.«david», .«naioth», .«ramatha-samuel», .«samuel», .«secu»], [.«Water in Samuel»], [], []⟩,
+  ⟨[.«david», .«naioth», .«ramatha-samuel», .«samuel», .«secu»], [.«Wells & water», .«Water in Samuel»], [], []⟩,
   ⟨[.«lord», .«naioth», .«ramatha-samuel»], [], [], []⟩,
   ⟨[.«samuel», .«saul»], [], [], []⟩
 ]
@@ -1758,7 +1758,7 @@ def notes28 : Array Note := #[
 ]
 
 def notes29 : Array Note := #[
-  ⟨[.«aphek», .«israel», .«jezreel», .«philistia»], [.«Water in Samuel»], [], []⟩,
+  ⟨[.«aphek», .«israel», .«jezreel», .«philistia»], [.«Wells & water», .«Water in Samuel»], [], []⟩,
   ⟨[.«achish», .«david», .«philistia»], [], [], []⟩,
   ⟨[.«achish», .«david», .«hebrews», .«israel», .«philistia», .«saul»], [], [], []⟩,
   ⟨[.«philistia»], [], [], []⟩,

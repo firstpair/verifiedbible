@@ -1281,7 +1281,7 @@ def notes9 : Array Note := #[
   ⟨[.«daughter-of-pharaoh», .«david», .«millo», .«pharaoh-h6547k», .«solomon»], [], [], []⟩,
   ⟨[.«lord», .«solomon»], [], [], []⟩,
   ⟨[.«edom», .«elath», .«ezion-geber», .«red-sea», .«solomon»], [.«Ships & boats», .«Seas & shores», .«Red Sea», .«Fleets & trade», .«Story passages»], [(9,26)], []⟩,
-  ⟨[.«hiram», .«solomon»], [.«Seas & shores», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(9,26)], []⟩,
+  ⟨[.«hiram», .«solomon»], [.«Voyages & harbours», .«Seas & shores», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(9,26)], []⟩,
   ⟨[.«ophir», .«solomon»], [.«Fleets & trade», .«Ships & boats», .«Story passages»], [(9,26)], []⟩
 ]
 
@@ -1760,7 +1760,7 @@ def notes22 : Array Note := #[
   ⟨[.«israel», .«syria»], [], [], []⟩,
   blank,
   ⟨[.«samaria»], [.«Kings and Chronicles»], [], []⟩,
-  ⟨[.«lord», .«samaria»], [.«Kings and Chronicles»], [], []⟩,
+  ⟨[.«lord», .«samaria»], [.«Fish & fishing», .«Wells & water», .«Kings and Chronicles»], [], []⟩,
   ⟨[.«ahab», .«chronicles», .«israel»], [], [], []⟩,
   ⟨[.«ahab», .«ahaziah-h0274g»], [], [], []⟩,
   ⟨[.«ahab», .«asa», .«israel», .«jehoshaphat», .«judah»], [], [], []⟩,

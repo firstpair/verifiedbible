@@ -312,7 +312,7 @@ def notes5 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   blank,
   blank,
   blank,

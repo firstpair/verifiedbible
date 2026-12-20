@@ -1170,7 +1170,7 @@ def notes2 : Array Note := #[
   blank,
   ⟨[.«israel», .«jesus», .«lord»], [], [], []⟩,
   ⟨[.«peter»], [], [], []⟩,
-  ⟨[.«jesus», .«peter»], [.«Baptism in Acts»], [], []⟩,
+  ⟨[.«jesus», .«peter»], [.«Wells & water», .«Baptism in Acts»], [], []⟩,
   ⟨[.«lord»], [.«Baptism in Acts»], [], []⟩,
   ⟨[], [.«Baptism in Acts»], [], []⟩,
   ⟨[], [.«Wells & water», .«Baptism in Acts»], [], []⟩,
@@ -1290,7 +1290,7 @@ def notes5 : Array Note := #[
   ⟨[.«theudas»], [], [], []⟩,
   ⟨[.«galilee», .«judas-g2455k»], [], [], []⟩,
   blank,
-  ⟨[.«lord»], [.«Seas & shores»], [], []⟩,
+  ⟨[.«lord»], [], [], []⟩,
   ⟨[.«jesus»], [], [], []⟩,
   ⟨[.«jesus»], [], [], []⟩,
   ⟨[.«jesus»], [], [], []⟩
@@ -1393,7 +1393,7 @@ def notes8 : Array Note := #[
   ⟨[.«philip», .«simon-g4613m»], [.«Baptism in Acts»], [], []⟩,
   ⟨[.«jerusalem», .«john-g2491h», .«lord», .«peter», .«samaria»], [.«Baptism in Acts»], [], []⟩,
   ⟨[], [.«Baptism in Acts»], [], []⟩,
-  ⟨[.«jesus», .«lord»], [.«Baptism in Acts»], [], []⟩,
+  ⟨[.«jesus», .«lord»], [.«Wells & water», .«Baptism in Acts»], [], []⟩,
   ⟨[], [.«Baptism in Acts»], [], []⟩,
   ⟨[.«simon-g4613m»], [.«Baptism in Acts»], [], []⟩,
   ⟨[], [.«Baptism in Acts»], [], []⟩,
@@ -1514,7 +1514,7 @@ def notes10 : Array Note := #[
   ⟨[.«cornelius», .«gentile», .«peter»], [.«Baptism in Acts»], [], []⟩,
   ⟨[.«cornelius», .«lord», .«peter»], [.«Baptism in Acts»], [], [(.la,[(10,46), (10,47)]), (.it,[(10,46), (10,47)])]⟩,
   ⟨[.«cornelius», .«peter»], [.«Wells & water», .«Baptism in Acts»], [], []⟩,
-  ⟨[.«cornelius», .«jesus», .«lord»], [.«Baptism in Acts»], [], []⟩
+  ⟨[.«cornelius», .«jesus», .«lord»], [.«Wells & water», .«Baptism in Acts»], [], []⟩
 ]
 
 def notes11 : Array Note := #[
@@ -1618,7 +1618,7 @@ def notes13 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   blank,
   ⟨[.«moses»], [], [], [(.la,[(13,38), (13,39)]), (.it,[(13,38), (13,39)])]⟩,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   blank,
   ⟨[.«sabbath», .«judah», .«gentile»], [], [], []⟩,
   ⟨[.«barnabas», .«judah», .«lord», .«paul»], [], [], []⟩,
@@ -1875,7 +1875,7 @@ def notes20 : Array Note := #[
   ⟨[.«paul»], [], [], []⟩,
   blank,
   blank,
-  ⟨[.«assos», .«paul»], [.«Ships & boats», .«Paul’s voyages», .«Story passages»], [(20,13)], []⟩,
+  ⟨[.«assos», .«paul»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Story passages»], [(20,13)], []⟩,
   ⟨[.«assos», .«mitylene»], [.«Paul’s voyages», .«Story passages»], [(20,13)], []⟩,
   ⟨[.«chios», .«miletus», .«paul», .«samos», .«trogyllium»], [.«Voyages & harbours», .«Paul’s voyages», .«Story passages»], [(20,13)], []⟩,
   ⟨[.«asia», .«ephesus», .«jerusalem», .«paul», .«weeks»], [.«Paul’s voyages», .«Story passages»], [(20,13)], []⟩,
@@ -2115,18 +2115,18 @@ def notes26 : Array Note := #[
 def notes27 : Array Note := #[
   ⟨[.«band-augusta», .«italy», .«julius», .«paul», .«voyage-prisoners»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,1)], []⟩,
   ⟨[.«adramyttium», .«aristarchus», .«asia», .«macedonia», .«ship-adramyttium», .«thessalonica»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Story passages»], [(27,1)], []⟩,
-  ⟨[.«julius», .«paul», .«ship-adramyttium», .«sidon»], [.«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,1)], []⟩,
+  ⟨[.«julius», .«paul», .«ship-adramyttium», .«sidon»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,1)], []⟩,
   ⟨[.«cyprus», .«ship-adramyttium»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,1)], []⟩,
-  ⟨[.«cilicia», .«lycia», .«myra», .«pamphylia», .«ship-adramyttium»], [.«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,1)], []⟩,
+  ⟨[.«cilicia», .«lycia», .«myra», .«pamphylia», .«ship-adramyttium»], [.«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,1)], []⟩,
   ⟨[.«alexandria», .«ship-wrecked», .«italy», .«julius»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Story passages»], [(27,6)], []⟩,
-  ⟨[.«ship-wrecked», .«caphtor», .«cnidus», .«salmone»], [.«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,6)], []⟩,
+  ⟨[.«ship-wrecked», .«caphtor», .«cnidus», .«salmone»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,6)], []⟩,
   ⟨[.«ship-wrecked», .«fair-havens», .«lasea»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,6)], []⟩,
   ⟨[.«ship-wrecked», .«paul»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,9)], []⟩,
   ⟨[.«ship-wrecked», .«paul»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,9)], []⟩,
   ⟨[.«ship-wrecked», .«julius», .«master-alexandria», .«paul», .«pilot-alexandria»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,9)], []⟩,
   ⟨[.«ship-wrecked», .«caphtor», .«phoenix»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,9)], []⟩,
-  ⟨[.«ship-wrecked», .«caphtor»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,13)], []⟩,
-  ⟨[.«ship-wrecked», .«wind-euroaquilo»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,13)], []⟩,
+  ⟨[.«ship-wrecked», .«caphtor»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,13)], []⟩,
+  ⟨[.«ship-wrecked», .«wind-euroaquilo»], [.«Floods & storms», .«Paul’s voyages», .«Ships & boats», .«Story passages»], [(27,13)], []⟩,
   ⟨[.«ship-wrecked», .«wind-euroaquilo»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,13)], []⟩,
   ⟨[.«ship-wrecked», .«boat-alexandria», .«cauda»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,13)], []⟩,
   ⟨[.«ship-wrecked», .«boat-alexandria», .«syrtis»], [.«Ships & boats», .«Voyages & harbours», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,13)], []⟩,
@@ -2153,9 +2153,9 @@ def notes27 : Array Note := #[
   ⟨[.«ship-wrecked»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,33)], []⟩,
   ⟨[.«ship-wrecked»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
   ⟨[.«ship-wrecked»], [.«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
-  ⟨[.«ship-wrecked»], [.«Ships & boats», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
-  ⟨[.«ship-wrecked», .«voyage-prisoners», .«voyage-soldiers»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
-  ⟨[.«ship-wrecked», .«julius», .«paul», .«voyage-soldiers»], [.«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
+  ⟨[.«ship-wrecked»], [.«Ships & boats», .«Voyages & harbours», .«Seas & shores», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
+  ⟨[.«ship-wrecked», .«voyage-prisoners», .«voyage-soldiers»], [.«Voyages & harbours», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
+  ⟨[.«ship-wrecked», .«julius», .«paul», .«voyage-soldiers»], [.«Rivers & crossings», .«Paul’s voyages», .«Ships & boats», .«Floods & storms», .«Story passages»], [(27,39)], []⟩,
   ⟨[.«ship-wrecked»], [.«Ships & boats», .«Paul’s voyages», .«Floods & storms», .«Story passages»], [(27,39)], []⟩
 ]
 

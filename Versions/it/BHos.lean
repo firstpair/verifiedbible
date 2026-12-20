@@ -465,7 +465,7 @@ def notes12 : Array Note := #[
 def notes13 : Array Note := #[
   ⟨[.«baal», .«ephraim», .«israel»], [], [], []⟩,
   blank,
-  ⟨[], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«egypt», .«lord»], [], [], []⟩,
   blank,
   blank,

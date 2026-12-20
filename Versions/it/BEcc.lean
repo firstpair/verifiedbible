@@ -298,7 +298,7 @@ def notes2 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[], [.«Wells & water», .«Wells of wisdom»], [], []⟩,
+  ⟨[], [.«Fish & fishing», .«Wells & water», .«Wells of wisdom»], [], []⟩,
   ⟨[.«jerusalem»], [], [], []⟩,
   blank,
   ⟨[.«jerusalem»], [], [], []⟩,

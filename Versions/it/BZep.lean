@@ -98,7 +98,7 @@ def notes1 : Array Note := #[
 
 def notes2 : Array Note := #[
   blank,
-  ⟨[.«lord»], [], [], []⟩,
+  ⟨[.«lord»], [.«Floods & storms»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«ashdod», .«ashkelon», .«ekron», .«gaza»], [], [], []⟩,
   ⟨[.«canaan», .«lord», .«philistia»], [.«Seas & shores», .«Waters of the Twelve»], [], []⟩,

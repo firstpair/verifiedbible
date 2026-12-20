@@ -834,7 +834,7 @@ def notes2 : Array Note := #[
   ⟨[.«abner», .«asahel»], [], [], []⟩,
   ⟨[.«abner», .«asahel», .«joab»], [], [], []⟩,
   ⟨[.«abner», .«asahel»], [], [], []⟩,
-  ⟨[.«abishai», .«abner», .«ammah», .«giah», .«gibeon», .«joab»], [], [], []⟩,
+  ⟨[.«abishai», .«abner», .«ammah», .«giah», .«gibeon», .«joab»], [.«Wells & water»], [], []⟩,
   ⟨[.«abner», .«benjamin»], [], [], []⟩,
   ⟨[.«abner», .«joab»], [], [], []⟩,
   ⟨[.«joab», .«lord»], [], [], []⟩,

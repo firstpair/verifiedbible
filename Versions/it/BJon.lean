@@ -76,7 +76,7 @@ def volume : Text := #[
 def notes1 : Array Note := #[
   ⟨[.«amittai», .«jonah», .«lord»], [.«Waters of the Twelve», .«Jonah’s ship & fish»], [], []⟩,
   ⟨[.«nineveh»], [.«Waters of the Twelve», .«Jonah’s ship & fish»], [], []⟩,
-  ⟨[.«jonah», .«joppa», .«lord», .«tarshish»], [.«Ships & boats», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(1,3)], []⟩,
+  ⟨[.«jonah», .«joppa», .«lord», .«tarshish»], [.«Ships & boats», .«Voyages & harbours», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(1,3)], []⟩,
   ⟨[.«lord»], [.«Ships & boats», .«Seas & shores», .«Floods & storms», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(1,3)], []⟩,
   ⟨[.«jonah»], [.«Ships & boats», .«Seas & shores», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Floods & storms», .«Story passages»], [(1,3)], []⟩,
   ⟨[.«lord»], [.«Waters of the Twelve», .«Jonah’s ship & fish», .«Ships & boats», .«Floods & storms», .«Story passages»], [(1,3)], []⟩,
@@ -98,12 +98,12 @@ def notes2 : Array Note := #[
   ⟨[.«lord», .«sheol»], [.«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
   ⟨[], [.«Seas & shores», .«Wells & water», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
   ⟨[], [.«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
-  ⟨[], [.«Wells & water», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
+  ⟨[], [.«Seas & shores», .«Wells & water», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
   ⟨[.«lord», .«sheol»], [.«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
   ⟨[.«lord»], [.«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
   ⟨[], [.«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
   ⟨[.«lord»], [.«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩,
-  ⟨[.«jonah», .«lord»], [.«Fish & fishing», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩
+  ⟨[.«jonah», .«lord»], [.«Fish & fishing», .«Seas & shores», .«Waters of the Twelve», .«Jonah’s ship & fish», .«Story passages»], [(2,1)], []⟩
 ]
 
 def notes3 : Array Note := #[

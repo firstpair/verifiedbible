@@ -1695,7 +1695,7 @@ def volume : Text := #[
 
 def notes1 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[.«lord»], [.«Wells & water»], [], []⟩,
+  ⟨[.«lord»], [.«Seas & shores», .«Wells & water»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank,
@@ -1881,7 +1881,7 @@ def notes7 : Array Note := #[
   ⟨[], [.«Noah’s Ark», .«Ships & boats»], [], []⟩,
   ⟨[.«lord», .«noah»], [.«Noah’s Ark», .«Ships & boats»], [], []⟩,
   ⟨[], [.«Wells & water», .«Floods & storms», .«Noah’s Ark», .«Ships & boats»], [], []⟩,
-  ⟨[.«noah»], [.«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(7,11)], []⟩,
+  ⟨[.«noah»], [.«Seas & shores», .«Wells & water», .«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(7,11)], []⟩,
   ⟨[], [.«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(7,11)], []⟩,
   ⟨[.«ham», .«japheth», .«noah», .«shem»], [.«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(7,11)], []⟩,
   ⟨[], [.«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(7,11)], []⟩,
@@ -1899,7 +1899,7 @@ def notes7 : Array Note := #[
 
 def notes8 : Array Note := #[
   ⟨[.«lord», .«noah»], [.«Wells & water», .«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(8,1)], []⟩,
-  ⟨[], [.«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(8,1)], []⟩,
+  ⟨[], [.«Seas & shores», .«Wells & water», .«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(8,1)], []⟩,
   ⟨[], [.«Wells & water», .«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(8,1)], []⟩,
   ⟨[.«ararat»], [.«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(8,1)], []⟩,
   ⟨[], [.«Wells & water», .«Noah’s Ark», .«Ships & boats», .«Floods & storms», .«Story passages»], [(8,1)], []⟩,
@@ -2373,7 +2373,7 @@ def notes24 : Array Note := #[
   ⟨[], [.«Wells & water», .«Wells of Genesis», .«Story passages»], [(24,15)], []⟩,
   ⟨[], [.«Wells of Genesis», .«Wells & water», .«Story passages»], [(24,15)], []⟩,
   ⟨[], [.«Wells & water», .«Wells of Genesis», .«Story passages»], [(24,15)], []⟩,
-  ⟨[], [.«Wells & water», .«Wells of Genesis», .«Story passages»], [(24,15)], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Wells of Genesis», .«Story passages»], [(24,15)], []⟩,
   ⟨[.«lord»], [.«Wells of Genesis», .«Wells & water», .«Story passages»], [(24,15)], []⟩,
   ⟨[], [.«Wells of Genesis», .«Wells & water»], [], []⟩,
   ⟨[], [.«Wells of Genesis», .«Wells & water»], [], []⟩,
@@ -2648,10 +2648,10 @@ def notes30 : Array Note := #[
   blank,
   ⟨[.«israel», .«laban»], [], [], []⟩,
   ⟨[.«israel»], [], [], []⟩,
-  ⟨[], [.«Wells & water»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water»], [], []⟩,
   blank,
-  ⟨[.«israel», .«laban»], [], [], []⟩,
-  ⟨[.«israel»], [.«Wells & water»], [], []⟩,
+  ⟨[.«israel», .«laban»], [.«Rivers & crossings»], [], []⟩,
+  ⟨[.«israel»], [.«Rivers & crossings», .«Wells & water»], [], []⟩,
   ⟨[.«israel», .«laban»], [], [], []⟩,
   blank
 ]
@@ -3009,9 +3009,9 @@ def notes40 : Array Note := #[
 ]
 
 def notes41 : Array Note := #[
-  ⟨[.«nile», .«pharaoh-h6547h»], [.«Rivers & crossings», .«Nile»], [], []⟩,
+  ⟨[.«nile», .«pharaoh-h6547h»], [.«Seas & shores», .«Rivers & crossings», .«Nile»], [], []⟩,
   ⟨[.«nile»], [.«Rivers & crossings», .«Nile»], [], []⟩,
-  ⟨[.«nile»], [.«Rivers & crossings», .«Nile»], [], []⟩,
+  ⟨[.«nile»], [.«Seas & shores», .«Rivers & crossings», .«Nile»], [], []⟩,
   ⟨[.«pharaoh-h6547h»], [.«Rivers & crossings»], [], []⟩,
   blank,
   blank,
@@ -3335,7 +3335,7 @@ def notes49 : Array Note := #[
   ⟨[.«joseph»], [], [], []⟩,
   blank,
   ⟨[.«israel»], [], [], []⟩,
-  ⟨[.«lord»], [], [], []⟩,
+  ⟨[.«lord»], [.«Seas & shores»], [], []⟩,
   ⟨[.«joseph»], [], [], []⟩,
   ⟨[.«benjamin»], [], [], []⟩,
   ⟨[.«israel»], [], [], []⟩,

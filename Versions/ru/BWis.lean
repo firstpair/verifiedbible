@@ -521,7 +521,7 @@ def notes1 : Array Note := #[
   blank,
   ⟨[.«lord»], [], [], []⟩,
   blank,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   blank,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«sheol»], [], [], []⟩,
@@ -615,7 +615,7 @@ def notes5 : Array Note := #[
   ⟨[], [.«Voyages in Wisdom», .«Ships & boats»], [], []⟩,
   blank,
   blank,
-  ⟨[], [.«Voyages in Wisdom»], [], [(.la,[(5,15)]), (.it,[(5,15)])]⟩,
+  ⟨[], [.«Floods & storms», .«Voyages in Wisdom»], [], [(.la,[(5,15)]), (.it,[(5,15)])]⟩,
   ⟨[.«lord»], [], [], [(.la,[(5,16)]), (.it,[(5,16)])]⟩,
   ⟨[.«lord»], [], [], [(.la,[(5,17)]), (.it,[(5,17)])]⟩,
   ⟨[], [], [], [(.la,[(5,18)]), (.it,[(5,18)])]⟩,
@@ -623,8 +623,8 @@ def notes5 : Array Note := #[
   ⟨[], [], [], [(.la,[(5,20)]), (.it,[(5,20)])]⟩,
   ⟨[], [], [], [(.la,[(5,21)]), (.it,[(5,21)])]⟩,
   ⟨[], [], [], [(.la,[(5,22)]), (.it,[(5,22)])]⟩,
-  ⟨[], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»], [], [(.la,[(5,23)]), (.it,[(5,23)])]⟩,
-  ⟨[], [.«Voyages in Wisdom»], [], [(.la,[(5,24)]), (.it,[(5,24)])]⟩,
+  ⟨[], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Floods & storms», .«Voyages in Wisdom»], [], [(.la,[(5,23)]), (.it,[(5,23)])]⟩,
+  ⟨[], [.«Floods & storms», .«Voyages in Wisdom»], [], [(.la,[(5,24)]), (.it,[(5,24)])]⟩,
   blank
 ]
 
@@ -741,7 +741,7 @@ def notes10 : Array Note := #[
   ⟨[.«adam», .«lord»], [], [], []⟩,
   ⟨[.«adam»], [], [], []⟩,
   ⟨[.«abel», .«cain»], [], [], []⟩,
-  ⟨[.«noah»], [.«Voyages in Wisdom», .«Noah’s Ark»], [], []⟩,
+  ⟨[.«noah»], [.«Floods & storms», .«Voyages in Wisdom», .«Noah’s Ark»], [], []⟩,
   ⟨[.«abraham», .«isaac», .«lord»], [], [], []⟩,
   ⟨[.«lot», .«pentapolis-plain»], [], [], []⟩,
   ⟨[.«a-wife-of-lot»], [], [], []⟩,
@@ -756,7 +756,7 @@ def notes10 : Array Note := #[
   ⟨[.«lord», .«moses»], [], [], []⟩,
   blank,
   ⟨[.«red-sea»], [.«Seas & shores», .«Wells & water», .«Red Sea», .«Voyages in Wisdom»], [], []⟩,
-  ⟨[.«sheol»], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩,
+  ⟨[.«sheol»], [.«Seas & shores», .«Floods & storms», .«Voyages in Wisdom», .«Red Sea»], [], []⟩,
   ⟨[.«lord»], [.«Voyages in Wisdom», .«Red Sea»], [], [(.la,[(10,19), (10,20)]), (.it,[(10,19), (10,20)])]⟩,
   ⟨[], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩
 ]
@@ -768,7 +768,7 @@ def notes11 : Array Note := #[
   ⟨[], [.«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[.«israel»], [.«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
-  ⟨[], [.«Rivers & crossings», .«Voyages in Wisdom»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
   blank,
@@ -824,7 +824,7 @@ def notes12 : Array Note := #[
 
 def notes13 : Array Note := #[
   ⟨[.«lord»], [.«Voyages in Wisdom»], [], []⟩,
-  ⟨[], [.«Wells & water», .«Voyages in Wisdom»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Floods & storms», .«Voyages in Wisdom»], [], []⟩,
   ⟨[.«lord»], [.«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
@@ -868,7 +868,7 @@ def notes14 : Array Note := #[
   blank,
   ⟨[.«lord»], [], [], []⟩,
   blank,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   blank,
   ⟨[.«lord»], [], [], []⟩,
   blank,
@@ -990,7 +990,7 @@ def notes19 : Array Note := #[
   blank,
   ⟨[], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩,
-  ⟨[.«red-sea»], [.«Seas & shores», .«Wells & water», .«Red Sea», .«Voyages in Wisdom»], [], []⟩,
+  ⟨[.«red-sea»], [.«Seas & shores», .«Wells & water», .«Floods & storms», .«Red Sea», .«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩,
   ⟨[.«lord»], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩,
   ⟨[], [.«Fish & fishing», .«Rivers & crossings», .«Voyages in Wisdom»], [], []⟩,

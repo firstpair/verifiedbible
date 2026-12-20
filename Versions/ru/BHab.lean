@@ -93,8 +93,8 @@ def notes1 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   blank,
   ⟨[], [.«Fish & fishing», .«Seas & shores», .«Waters of the Twelve»], [], []⟩,
-  ⟨[], [.«Waters of the Twelve», .«Fish & fishing»], [], []⟩,
-  ⟨[], [.«Waters of the Twelve», .«Fish & fishing»], [], []⟩,
+  ⟨[], [.«Fish & fishing», .«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Fish & fishing», .«Waters of the Twelve»], [], []⟩,
   ⟨[], [.«Waters of the Twelve», .«Fish & fishing»], [], []⟩
 ]
 
@@ -131,11 +131,11 @@ def notes3 : Array Note := #[
   ⟨[.«cushan», .«midian»], [], [], []⟩,
   ⟨[.«lord»], [.«Seas & shores», .«Rivers & crossings», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«selah»], [.«Rivers & crossings», .«Waters of the Twelve»], [], []⟩,
-  ⟨[], [.«Wells & water», .«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Seas & shores», .«Wells & water», .«Waters of the Twelve»], [], []⟩,
   blank,
   blank,
   ⟨[.«selah»], [.«Waters of the Twelve»], [], []⟩,
-  ⟨[], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[], [.«Seas & shores», .«Wells & water», .«Waters of the Twelve»], [], []⟩,
   blank,
   blank,

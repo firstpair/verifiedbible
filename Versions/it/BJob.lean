@@ -1256,9 +1256,9 @@ def notes3 : Array Note := #[
   blank,
   ⟨[.«lord»], [], [], []⟩,
   blank,
-  ⟨[], [.«Water in Job»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Job»], [], []⟩,
   blank,
-  ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], []⟩,
+  ⟨[.«leviathan»], [.«Fish & fishing», .«Water in Job»], [], []⟩,
   blank,
   blank,
   blank,
@@ -1432,7 +1432,7 @@ def notes9 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[], [.«Water in Job»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Job»], [], []⟩,
   blank,
   blank,
   blank,
@@ -1516,7 +1516,7 @@ def notes12 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[], [.«Wells & water», .«Water in Job»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Floods & storms», .«Water in Job»], [], []⟩,
   blank,
   blank,
   blank,
@@ -1774,7 +1774,7 @@ def notes21 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   blank,
   ⟨[], [.«Water in Job»], [], []⟩,
-  ⟨[], [.«Water in Job»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Job»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank,
@@ -1809,7 +1809,7 @@ def notes22 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   blank,
   blank,
-  ⟨[], [.«Water in Job»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Water in Job»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank,
   blank,
@@ -1921,7 +1921,7 @@ def notes27 : Array Note := #[
   blank,
   blank,
   ⟨[], [.«Floods & storms», .«Water in Job»], [], []⟩,
-  ⟨[], [.«Water in Job»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Job»], [], []⟩,
   blank,
   blank
 ]
@@ -1936,7 +1936,7 @@ def notes28 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[], [.«Wells & water», .«Water in Job»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Water in Job»], [], []⟩,
   ⟨[], [.«Rivers & crossings», .«Water in Job»], [], []⟩,
   ⟨[], [.«Water in Job»], [], []⟩,
   ⟨[], [.«Water in Job»], [], []⟩,
@@ -2246,7 +2246,7 @@ def notes37 : Array Note := #[
 ]
 
 def notes38 : Array Note := #[
-  ⟨[.«job», .«lord»], [.«Water in Job»], [], []⟩,
+  ⟨[.«job», .«lord»], [.«Floods & storms», .«Water in Job»], [], []⟩,
   blank,
   blank,
   blank,
@@ -2328,7 +2328,7 @@ def notes39 : Array Note := #[
 ]
 
 def notes40 : Array Note := #[
-  ⟨[.«job», .«lord»], [.«Water in Job»], [], [(.he,[(40,6)])]⟩,
+  ⟨[.«job», .«lord»], [.«Floods & storms», .«Water in Job»], [], [(.he,[(40,6)])]⟩,
   ⟨[], [.«Water in Job»], [], [(.he,[(40,7)])]⟩,
   ⟨[], [.«Water in Job»], [], [(.he,[(40,8)])]⟩,
   ⟨[.«lord»], [.«Water in Job»], [], [(.he,[(40,9)])]⟩,
@@ -2347,7 +2347,7 @@ def notes40 : Array Note := #[
   ⟨[.«behemoth»], [.«Rivers & crossings», .«Water in Job»], [], [(.he,[(40,22)])]⟩,
   ⟨[.«behemoth», .«jordan»], [.«Rivers & crossings», .«Jordan River», .«Water in Job»], [], [(.he,[(40,23)])]⟩,
   ⟨[.«behemoth»], [.«Water in Job»], [], [(.he,[(40,24)])]⟩,
-  ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(40,25)])]⟩,
+  ⟨[.«leviathan»], [.«Fish & fishing», .«Water in Job»], [], [(.he,[(40,25)])]⟩,
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(40,26)])]⟩,
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(40,27)])]⟩,
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(40,28)])]⟩,
@@ -2381,7 +2381,7 @@ def notes41 : Array Note := #[
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(41,21)]), (.ru,[(41,21)])]⟩,
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(41,22)]), (.ru,[(41,22)])]⟩,
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(41,23)]), (.ru,[(41,23)])]⟩,
-  ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(41,24)]), (.ru,[(41,24)])]⟩,
+  ⟨[.«leviathan»], [.«Seas & shores», .«Water in Job», .«Fish & fishing»], [], [(.he,[(41,24)]), (.ru,[(41,24)])]⟩,
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(41,25)]), (.ru,[(41,25)])]⟩,
   ⟨[.«leviathan»], [.«Water in Job», .«Fish & fishing»], [], [(.he,[(41,26)]), (.ru,[(41,26)])]⟩
 ]

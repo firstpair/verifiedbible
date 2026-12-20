@@ -2057,7 +2057,7 @@ def notes16 : Array Note := #[
   ⟨[.«aaron», .«lord»], [], [], []⟩,
   ⟨[.«abiram», .«dathan», .«eliab-h0446h», .«moses»], [.«Waters of the wilderness»], [], []⟩,
   ⟨[], [.«Waters of the wilderness»], [], []⟩,
-  ⟨[], [.«Waters of the wilderness»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Waters of the wilderness»], [], []⟩,
   ⟨[.«lord», .«moses»], [], [], []⟩,
   ⟨[.«aaron», .«korah», .«lord», .«moses»], [], [], []⟩,
   ⟨[.«aaron», .«lord»], [], [], []⟩,

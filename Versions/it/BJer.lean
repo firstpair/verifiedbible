@@ -1635,7 +1635,7 @@ def notes4 : Array Note := #[
   ⟨[.«jerusalem», .«lord»], [], [], []⟩,
   ⟨[.«jerusalem»], [], [], []⟩,
   blank,
-  ⟨[], [.«Water in Jeremiah»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Jeremiah»], [], []⟩,
   ⟨[.«jerusalem»], [.«Water in Jeremiah»], [], []⟩,
   ⟨[.«dan», .«ephraim-mount»], [], [], []⟩,
   ⟨[.«jerusalem», .«judah»], [], [], []⟩,
@@ -2224,7 +2224,7 @@ def notes25 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[.«lord»], [.«Water in Jeremiah»], [], []⟩,
+  ⟨[.«lord»], [.«Floods & storms», .«Water in Jeremiah»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank,
   blank,
@@ -2363,7 +2363,7 @@ def notes30 : Array Note := #[
   blank,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[.«lord»], [.«Water in Jeremiah»], [], []⟩,
+  ⟨[.«lord»], [.«Floods & storms», .«Water in Jeremiah»], [], []⟩,
   ⟨[.«lord»], [.«Water in Jeremiah»], [], []⟩
 ]
 
@@ -2674,7 +2674,7 @@ def notes41 : Array Note := #[
   ⟨[.«asa», .«baasha», .«gedaliah», .«ishmael-h3458h», .«israel», .«nethaniah»], [.«Wells & water», .«Water in Jeremiah»], [], []⟩,
   ⟨[.«ahikam», .«ammon», .«gedaliah», .«ishmael-h3458h», .«mizpah», .«nebuzaradan», .«nethaniah»], [], [], []⟩,
   ⟨[.«ishmael-h3458h», .«johanan», .«kareah», .«nethaniah»], [], [], []⟩,
-  ⟨[.«gibeon», .«ishmael-h3458h», .«nethaniah»], [.«Water in Jeremiah»], [], []⟩,
+  ⟨[.«gibeon», .«ishmael-h3458h», .«nethaniah»], [.«Fish & fishing», .«Wells & water», .«Water in Jeremiah»], [], []⟩,
   ⟨[.«ishmael-h3458h», .«johanan», .«kareah»], [.«Water in Jeremiah»], [], []⟩,
   ⟨[.«ishmael-h3458h», .«johanan», .«kareah», .«mizpah»], [.«Water in Jeremiah»], [], []⟩,
   ⟨[.«ammon», .«ishmael-h3458h», .«johanan», .«nethaniah»], [], [], []⟩,
@@ -2979,11 +2979,11 @@ def notes51 : Array Note := #[
   ⟨[.«babylon», .«lord»], [], [], []⟩,
   ⟨[.«babylon»], [], [], []⟩,
   ⟨[.«babylon»], [], [], []⟩,
-  ⟨[], [.«Water in Jeremiah»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Water in Jeremiah»], [], []⟩,
   ⟨[.«babylon», .«israel», .«lord»], [], [], []⟩,
   ⟨[.«babylon», .«nebuchadnezzar»], [], [], []⟩,
   ⟨[.«babylon», .«chaldea», .«jerusalem»], [], [], []⟩,
-  ⟨[.«lord»], [.«Seas & shores», .«Water in Jeremiah»], [], []⟩,
+  ⟨[.«lord»], [.«Seas & shores», .«Wells & water», .«Water in Jeremiah»], [], []⟩,
   ⟨[.«babylon»], [], [], []⟩,
   blank,
   ⟨[.«lord»], [], [], []⟩,
@@ -3011,7 +3011,7 @@ def notes51 : Array Note := #[
   ⟨[.«babylon», .«jeremiah», .«seraiah-h8304n»], [.«Water in Jeremiah»], [], []⟩,
   ⟨[.«lord»], [.«Water in Jeremiah»], [], []⟩,
   ⟨[.«euphrates»], [.«Rivers & crossings», .«Water in Jeremiah», .«Euphrates»], [], []⟩,
-  ⟨[.«babylon», .«jeremiah»], [.«Water in Jeremiah», .«Rivers & crossings»], [], []⟩
+  ⟨[.«babylon», .«jeremiah»], [.«Floods & storms», .«Water in Jeremiah», .«Rivers & crossings»], [], []⟩
 ]
 
 def notes52 : Array Note := #[

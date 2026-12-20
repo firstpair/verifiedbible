@@ -1,6 +1,6 @@
 import Concordance
 import Psalter
-import Variants
+import Maritime
 
 /-! Exact lookups in the local compiled Bible. Run with lean --run Lookup.lean. -/
 open Bible.Canon Bible.Concordance Bible.Register
@@ -16,6 +16,9 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean names ru tigris",
   "lean --run Lookup.lean names ru holofernes Jdt.12.6",
   "lean --run Lookup.lean story it \"Four anchors in the dark\"",
+  "lean --run Lookup.lean stories ru paul",
+  "lean --run Lookup.lean episode el Act.27.28",
+  "lean --run Lookup.lean question he \"A river from the threshold\"",
   "lean --run Lookup.lean waters he \"Ships & boats\" jonah",
   "lean --run Lookup.lean name Jonas",
   "lean --run Lookup.lean key jonah",
@@ -291,6 +294,34 @@ private def findStory (title : String) : IO Episode := do
     | throw (IO.userError ("Unknown episode " ++ title))
   return s
 
+private def episodeEdition (lang : String) : IO Bible.Maritime.Edition := do
+  if lang == "en" then return .douay
+  return .other (← findLanguage lang)
+
+private def showQuestion (edition : Bible.Maritime.Edition) (e : Bible.Maritime.Selection)
+    (title : String) : IO Unit := do
+  let refs := e.passage edition
+  if refs.isEmpty then
+    IO.println s!"No {edition.code} passage for {title}"
+    return
+  line title (refs.map Ref.code)
+  IO.println s!"Question · {e.model} · Douay {e.focus.code}"
+  for r in e.selected edition do
+    match edition with
+    | .douay =>
+      if let some v := lookup library r then IO.println s!"en {r.code}  {v.text}"
+    | .other lang => sourceLine lang r
+  for (r,c) in e.excerpts edition do
+    IO.println s!"Quotation · {r.code} · {c.text.name} · {c.page}"
+
+private def editionStories (edition : Bible.Maritime.Edition) (key : Option Key) : IO Unit := do
+  for (e,story) in Bible.Maritime.questions.zip stories do
+    match key with
+    | none => line story.title ((e.passage edition).map Ref.code)
+    | some k =>
+      for (r,proof) in e.witnesses edition k do
+        IO.println s!"{story.title} · {edition.code} {r.code} · {proof.name}"
+
 private def runQuery (args : List String) : IO Unit := do
   match args with
   | ["edition", lang, address] =>
@@ -353,6 +384,25 @@ private def runQuery (args : List String) : IO Unit := do
   | ["proofs", id, label] => selectProofs id (some label)
   | ["water", label] => selectWater label none
   | ["water", label, id] => selectWater label (some id)
+  | ["stories", label] => editionStories (← episodeEdition label) none
+  | ["stories", label, id] =>
+    let key := (← findProfile id).key
+    unless key.isSubject do throw (IO.userError "Use a specific subject for episode proofs")
+    editionStories (← episodeEdition label) (some key)
+  | ["episode", label, address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    let edition ← episodeEdition label
+    let mut found := false
+    for (e,story) in Bible.Maritime.questions.zip stories do
+      if e.anchor.book == r.book && r ∈ e.passage edition then
+        showQuestion edition e story.title
+        found := true
+    unless found do IO.println s!"No episode at {label} {address}"
+  | ["question", label, title] =>
+    let story ← findStory title
+    let some e := Bible.Maritime.questions.find? (·.refs == story.refs)
+      | throw (IO.userError "Missing episode question")
+    showQuestion (← episodeEdition label) e title
   | ["stories"] =>
     for s in stories do line s.title (s.refs.map Ref.code)
   | ["topics"] =>

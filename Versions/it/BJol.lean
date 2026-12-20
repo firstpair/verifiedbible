@@ -120,7 +120,7 @@ def notes1 : Array Note := #[
 
 def notes2 : Array Note := #[
   ⟨[.«jerusalem», .«lord»], [], [], []⟩,
-  ⟨[], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«eden»], [], [], []⟩,
   blank,
   blank,
@@ -171,7 +171,7 @@ def notes3 : Array Note := #[
   ⟨[], [], [], [(.he,[(4,15)])]⟩,
   ⟨[.«israel», .«jerusalem», .«lord»], [], [], [(.he,[(4,16)])]⟩,
   ⟨[.«jerusalem», .«lord»], [], [], [(.he,[(4,17)])]⟩,
-  ⟨[.«judah», .«lord», .«shittim-valley»], [.«Wells & water», .«Waters of the Twelve»], [], [(.he,[(4,18)])]⟩,
+  ⟨[.«judah», .«lord», .«shittim-valley»], [.«Rivers & crossings», .«Wells & water», .«Waters of the Twelve»], [], [(.he,[(4,18)])]⟩,
   ⟨[.«edom», .«egypt», .«judah»], [], [], [(.he,[(4,19)])]⟩,
   ⟨[.«jerusalem», .«judah»], [], [], [(.he,[(4,20)])]⟩,
   ⟨[.«jerusalem», .«lord»], [], [], [(.he,[(4,21)])]⟩

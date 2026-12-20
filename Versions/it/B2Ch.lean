@@ -1133,7 +1133,7 @@ def notes8 : Array Note := #[
   ⟨[.«david», .«levi», .«lord»], [], [], []⟩,
   ⟨[.«levi»], [], [], []⟩,
   ⟨[.«lord», .«solomon»], [], [], []⟩,
-  ⟨[.«edom», .«elath», .«ezion-geber», .«red-sea», .«solomon»], [.«Red Sea», .«Fleets & trade», .«Ships & boats»], [], []⟩,
+  ⟨[.«edom», .«elath», .«ezion-geber», .«red-sea», .«solomon»], [.«Seas & shores», .«Red Sea», .«Fleets & trade», .«Ships & boats»], [], []⟩,
   ⟨[.«hiram», .«ophir», .«solomon»], [.«Ships & boats», .«Seas & shores», .«Fleets & trade»], [], []⟩
 ]
 

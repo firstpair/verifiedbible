@@ -898,7 +898,7 @@ def notes6 : Array Note := #[
 ]
 
 def notes7 : Array Note := #[
-  ⟨[.«gideon», .«harod», .«midian», .«moreh-h4176h»], [.«Seas & shores», .«Judges and Ruth»], [], []⟩,
+  ⟨[.«gideon», .«harod», .«midian», .«moreh-h4176h»], [.«Wells & water», .«Judges and Ruth»], [], []⟩,
   ⟨[.«gideon», .«israel», .«lord», .«midian»], [], [], []⟩,
   ⟨[.«gilead»], [.«Judges and Ruth»], [], []⟩,
   ⟨[.«gideon», .«lord»], [.«Wells & water», .«Judges and Ruth», .«Story passages»], [(7,4)], []⟩,
@@ -1109,7 +1109,7 @@ def notes13 : Array Note := #[
   ⟨[.«israel», .«lord», .«philistia»], [], [], []⟩,
   ⟨[.«dan», .«manoah», .«zorah»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   ⟨[.«israel», .«lord», .«nazirites», .«philistia»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord», .«nazirites»], [], [], []⟩,

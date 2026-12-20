@@ -1303,7 +1303,7 @@ def notes5 : Array Note := #[
   ⟨[.«machabeus», .«timotheus-raphon»], [.«Rivers & crossings», .«Wells & water», .«Maccabean waterways»], [], []⟩,
   ⟨[], [.«Rivers & crossings», .«Maccabean waterways»], [], []⟩,
   ⟨[.«machabeus»], [.«Rivers & crossings», .«Wells & water», .«Maccabean waterways»], [], []⟩,
-  ⟨[.«carnaim»], [.«Maccabean waterways»], [], []⟩,
+  ⟨[.«carnaim»], [.«Rivers & crossings», .«Maccabean waterways»], [], []⟩,
   ⟨[.«carnaim», .«machabeus»], [], [], []⟩,
   ⟨[.«gilead», .«israel», .«judah», .«machabeus»], [], [], []⟩,
   ⟨[.«ephron-town»], [], [], []⟩,

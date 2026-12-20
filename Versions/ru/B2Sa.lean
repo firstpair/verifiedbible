@@ -823,7 +823,7 @@ def notes2 : Array Note := #[
   ⟨[.«david», .«ish-bosheth», .«israel», .«judah», .«saul»], [], [], []⟩,
   ⟨[.«david», .«hebron», .«judah»], [], [], []⟩,
   ⟨[.«abner», .«gibeon», .«ish-bosheth», .«mahanaim», .«ner», .«saul»], [], [], []⟩,
-  ⟨[.«david», .«gibeon», .«joab», .«zeruiah»], [.«Water in Samuel»], [], []⟩,
+  ⟨[.«david», .«gibeon», .«joab», .«zeruiah»], [.«Rivers & crossings», .«Water in Samuel»], [], []⟩,
   ⟨[.«abner», .«joab»], [], [], []⟩,
   ⟨[.«benjamin», .«david», .«ish-bosheth», .«saul»], [], [], []⟩,
   ⟨[.«gibeon», .«helkath-hazzurim»], [], [], []⟩,
@@ -899,7 +899,7 @@ def notes4 : Array Note := #[
   ⟨[.«baanah», .«beeroth», .«david», .«lord», .«rechab-h7394g», .«rimmon»], [], [], []⟩,
   ⟨[.«saul», .«ziklag»], [], [], []⟩,
   blank,
-  ⟨[.«abner», .«david», .«hebron», .«ish-bosheth»], [.«Water in Samuel»], [], []⟩
+  ⟨[.«abner», .«david», .«hebron», .«ish-bosheth»], [.«Rivers & crossings», .«Water in Samuel»], [], []⟩
 ]
 
 def notes5 : Array Note := #[
@@ -1272,7 +1272,7 @@ def notes17 : Array Note := #[
   ⟨[.«absalom», .«ahithophel», .«archites», .«hushai», .«israel», .«lord»], [], [], []⟩,
   ⟨[.«abiathar», .«absalom», .«ahithophel», .«hushai», .«israel», .«zadok»], [], [], []⟩,
   ⟨[.«david»], [], [], []⟩,
-  ⟨[.«ahimaaz», .«david», .«en-rogel», .«jonathan-h3083i»], [.«Water in Samuel»], [], []⟩,
+  ⟨[.«ahimaaz», .«david», .«en-rogel», .«jonathan-h3083i»], [.«Wells & water», .«Water in Samuel»], [], []⟩,
   ⟨[.«absalom», .«bahurim»], [.«Water in Samuel», .«Wells & water»], [], []⟩,
   ⟨[], [.«Water in Samuel», .«Wells & water»], [], []⟩,
   ⟨[.«absalom», .«ahimaaz», .«jerusalem», .«jonathan-h3083i»], [.«Rivers & crossings», .«Water in Samuel», .«Wells & water»], [], []⟩,
@@ -1439,7 +1439,7 @@ def notes22 : Array Note := #[
   blank,
   ⟨[.«lord»], [], [], []⟩,
   blank,
-  ⟨[.«lord»], [.«Seas & shores», .«Water in Samuel»], [], []⟩,
+  ⟨[.«lord»], [.«Seas & shores», .«Wells & water», .«Water in Samuel»], [], []⟩,
   ⟨[], [.«Wells & water», .«Water in Samuel»], [], []⟩,
   blank,
   ⟨[.«lord»], [], [], []⟩,

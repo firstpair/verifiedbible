@@ -625,7 +625,7 @@ def notes5 : Array Note := #[
   ⟨[], [], [], [(.ru,[(5,20)])]⟩,
   ⟨[], [], [], [(.ru,[(5,21)])]⟩,
   ⟨[], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»], [], [(.ru,[(5,22)])]⟩,
-  ⟨[], [.«Voyages in Wisdom»], [], [(.ru,[(5,23), (5,24)])]⟩
+  ⟨[], [.«Floods & storms», .«Voyages in Wisdom»], [], [(.ru,[(5,23), (5,24)])]⟩
 ]
 
 def notes6 : Array Note := #[
@@ -756,7 +756,7 @@ def notes10 : Array Note := #[
   ⟨[.«lord», .«moses»], [], [], []⟩,
   blank,
   ⟨[.«red-sea»], [.«Seas & shores», .«Wells & water», .«Red Sea», .«Voyages in Wisdom»], [], []⟩,
-  ⟨[.«sheol»], [.«Seas & shores», .«Voyages in Wisdom», .«Red Sea»], [], [(.ru,[(10,19), (10,20)])]⟩,
+  ⟨[.«sheol»], [.«Seas & shores», .«Floods & storms», .«Voyages in Wisdom», .«Red Sea»], [], [(.ru,[(10,19), (10,20)])]⟩,
   ⟨[.«lord»], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom», .«Red Sea»], [], []⟩
 ]
@@ -768,7 +768,7 @@ def notes11 : Array Note := #[
   ⟨[], [.«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[.«israel»], [.«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
-  ⟨[], [.«Rivers & crossings», .«Voyages in Wisdom»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
   blank,
@@ -1000,7 +1000,7 @@ def notes19 : Array Note := #[
   blank,
   ⟨[.«lot»], [], [], []⟩,
   ⟨[], [.«Voyages in Wisdom»], [], []⟩,
-  ⟨[], [.«Voyages in Wisdom»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[], [.«Wells & water», .«Voyages in Wisdom»], [], []⟩,
   ⟨[.«lord»], [.«Voyages in Wisdom»], [], [(.ru,[(19,20), (19,21)])]⟩
 ]

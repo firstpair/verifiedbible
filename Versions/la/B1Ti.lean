@@ -163,7 +163,7 @@ def notes1 : Array Note := #[
   ⟨[.«jesus»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«timothy»], [], [], []⟩,
-  ⟨[], [.«Water in the letters», .«Ships & boats»], [], []⟩,
+  ⟨[], [.«Ships & boats», .«Floods & storms», .«Water in the letters»], [], []⟩,
   ⟨[.«alexander», .«hymenaeus», .«satan»], [.«Water in the letters»], [], []⟩
 ]
 

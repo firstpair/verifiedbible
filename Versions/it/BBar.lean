@@ -319,7 +319,7 @@ def notes3 : Array Note := #[
   ⟨[.«israel»], [], [], []⟩,
   ⟨[.«israel»], [], [], []⟩,
   ⟨[.«sheol»], [], [], [(.ru,[(3,10), (3,11)])]⟩,
-  ⟨[], [.«Rivers of exile»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Rivers of exile»], [], []⟩,
   ⟨[.«lord»], [.«Rivers of exile»], [], []⟩,
   blank,
   blank,

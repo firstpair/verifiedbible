@@ -1555,7 +1555,7 @@ def notes12 : Array Note := #[
   ⟨[.«elzabad», .«johanan-h3076h»], [], [], [(.he,[(12,13)])]⟩,
   ⟨[.«jeremiah-h3414k», .«machbannai»], [], [], [(.he,[(12,14)])]⟩,
   ⟨[.«gad»], [], [], [(.he,[(12,15)])]⟩,
-  ⟨[.«jordan»], [.«Rivers & crossings», .«Jordan River»], [], [(.he,[(12,16)])]⟩,
+  ⟨[.«jordan»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River»], [], [(.he,[(12,16)])]⟩,
   ⟨[.«benjamin», .«david», .«judah»], [], [], [(.he,[(12,17)])]⟩,
   ⟨[.«david», .«lord»], [], [], [(.he,[(12,18)])]⟩,
   ⟨[.«amasai-h6022h», .«david», .«jesse», .«lord»], [], [], [(.he,[(12,19)])]⟩,

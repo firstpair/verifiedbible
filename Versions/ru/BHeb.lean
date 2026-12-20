@@ -623,7 +623,7 @@ def notes11 : Array Note := #[
   ⟨[.«egypt», .«jesus»], [], [], []⟩,
   ⟨[.«egypt»], [], [], []⟩,
   ⟨[.«passover»], [], [], []⟩,
-  ⟨[.«egypt», .«red-sea»], [.«Seas & shores», .«Red Sea», .«Water in the letters», .«Story passages»], [(11,29)], []⟩,
+  ⟨[.«egypt», .«red-sea»], [.«Seas & shores», .«Floods & storms», .«Red Sea», .«Water in the letters», .«Story passages»], [(11,29)], []⟩,
   ⟨[.«jericho»], [], [], []⟩,
   ⟨[.«rahab»], [], [], []⟩,
   ⟨[.«barak», .«david», .«gideon», .«jephthah», .«samson», .«samuel»], [], [], []⟩,

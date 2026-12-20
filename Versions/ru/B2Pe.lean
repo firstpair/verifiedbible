@@ -124,7 +124,7 @@ def notes2 : Array Note := #[
   blank,
   ⟨[.«balaam», .«beor»], [], [], []⟩,
   blank,
-  ⟨[], [.«Water in the letters»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Floods & storms», .«Water in the letters»], [], []⟩,
   blank,
   blank,
   ⟨[.«jesus», .«lord»], [], [], []⟩,
@@ -138,7 +138,7 @@ def notes3 : Array Note := #[
   ⟨[], [.«Water in the letters»], [], []⟩,
   ⟨[], [.«Water in the letters»], [], []⟩,
   ⟨[.«lord»], [.«Wells & water», .«Water in the letters»], [], []⟩,
-  ⟨[], [.«Wells & water», .«Water in the letters»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Floods & storms», .«Water in the letters»], [], []⟩,
   ⟨[], [.«Water in the letters»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
@@ -149,7 +149,7 @@ def notes3 : Array Note := #[
   blank,
   ⟨[.«lord», .«paul»], [], [], []⟩,
   blank,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   ⟨[.«jesus», .«lord»], [], [], []⟩
 ]
 

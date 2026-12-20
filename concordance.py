@@ -1,6 +1,6 @@
 """Check the name profiles, relationship graph and titled readings in Lean.
 
-Run after the text and proof audits through versions.py. With --site PUBLIC
+Run after variants.py. This also checks the maritime index. With --site PUBLIC
 also compare to the reader. Only --generate writes declarations, using the reviewed site data.
 """
 import argparse
@@ -244,7 +244,8 @@ def check_terms():
         assert match and set(re.split(r',\s*', match[1] or '')) <= {'', 'propext', 'Classical.choice', 'Quot.sound'}, decl
 
 
-def check():
+def check(site=None, generate=False):
+    import maritime
     compile_lean('Concordance/Index')
     compile_lean('Concordance/Stories')
     compile_lean('Concordance/Uses')
@@ -256,6 +257,9 @@ def check():
     compile_lean('Concordance/Directory')
     compile_lean('Concordance')
     check_terms()
+    for module in maritime.MODULES:
+        compile_lean(module)
+    maritime.verify(site, generate)
     out = subprocess.check_output(['lean', '--run', 'ConcordanceAudit.lean'], text=True)
     rows, items, readings = decode(out)
     locations = compare((rows, items, readings))
@@ -364,6 +368,17 @@ def check_queries(query, items):
     assert len(split) == 2 and split[1].startswith('la Tob.6.1  ')
     assert any(s.startswith('ru Tob.6.2  ') for s in query('parallel', 'la', 'ru', 'Tob.6.1'))
     assert len(query('parallel', 'ru', 'en', 'Psa.151.1')) == 1
+    assert len(query('stories','en')) == 90
+    assert len(query('stories','el')) == 45
+    paul = query('stories','ru','paul')
+    assert 'A fire on Malta · ru Act.28.1 · Bible.Variants.Acts.island' in paul
+    overlap = query('episode','el','Act.27.28')
+    assert [s.split(' · ')[1] for s in overlap if s.startswith('Question · ')] == [
+        'Bible.ActsVessels.stern', 'Bible.VoyageToRome.soundings']
+    assert 'Question · Bible.Waters.damaged_fleet · Douay 1Ki.22.49' in query('episode','ru','1Ki.22.48')
+    split = query('question','he','A river from the threshold')
+    assert [s.split()[1] for s in split if s.startswith('he ')] == ['Ezk.47.4','Ezk.47.5']
+    assert query('question','he','A fire on Malta') == ['No he passage for A fire on Malta']
     assert '1 quotation check' in query('edition', 'it', 'Psa.103.27')
     assert '0 quotation checks' in query('edition', 'it', 'Psa.103.26')
     assert not any('Ships & boats' in s for s in query('edition', 'la', 'Sir.33.1'))
@@ -394,4 +409,4 @@ if __name__ == '__main__':
         if args.compare_only:
             print(json.dumps(locations))
             sys.exit(0)
-    check()
+    check(args.site, args.generate)

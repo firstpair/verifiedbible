@@ -225,7 +225,7 @@ def notes2 : Array Note := #[
   ⟨[.«jerusalem»], [], [], []⟩,
   blank,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[.«jerusalem», .«lord»], [.«Rivers of exile»], [], []⟩,
+  ⟨[.«jerusalem», .«lord»], [.«Rivers & crossings», .«Rivers of exile»], [], []⟩,
   ⟨[.«lord»], [.«Wells & water», .«Rivers of exile»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank,

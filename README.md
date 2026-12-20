@@ -22,7 +22,7 @@ python3 concordance.py
 
 With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last seven reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
 
-The default Lake targets include the six-edition text, the five-edition Psalm parallels, the quotation module, verse arguments and the concordance. The Python checks also validate the exported registers.
+The default Lake targets include the six-edition text, the five-edition Psalm parallels, the quotation module, verse arguments, the concordance and maritime readings. The Python checks also validate the exported registers.
 
 ## Hebrew and Greek editions
 
@@ -50,9 +50,9 @@ After changing reader data, use `python3 editions.py --generate --site ../public
 | English | 35,811 | 82,947 | 3,790 | 90 | 526 |
 | Hebrew and Aramaic | 23,213 | 33,433 | 2,184 | 39 | 244 |
 | Greek | 7,957 | 7,893 | 1,167 | 45 | 247 |
-| Latin | 35,809 | 44,992 | 3,878 | 90 | 526 |
-| Italian | 35,761 | 44,985 | 3,832 | 90 | 526 |
-| Russian | 35,589 | 44,916 | 3,851 | 90 | 526 |
+| Latin | 35,809 | 44,992 | 3,824 | 90 | 526 |
+| Italian | 35,761 | 44,985 | 3,841 | 90 | 526 |
+| Russian | 35,589 | 44,916 | 3,825 | 90 | 526 |
 
 Only the English count includes the 36,864 spelling links. Each other edition has its own subject and title index. The 51 independent Synodal readings in `Versions/Readings.lean` cover every verse without a Douay parallel, including Psalm 151. They are separate from the Douay register. Theorems `verse_coverage` and `Library.story_proof` give readings at every occupied address and every episode address. Each episode points to a common Douay passage, even across verse divisions. Two overlapping episodes remain separately accessible at Acts 27:27–28.
 
@@ -83,7 +83,7 @@ For repeated lookups use `lean --run Lookup.lean --batch`. Supply one tab-separa
 
 ## Subject proofs in each edition
 
-`import Variants` connects the five non-English indexes to the subjects used by the formal readings. The 142,380 specific subject links at 66,064 edition addresses have 173,891 direct links to proofs. This excludes the separate title index for Lord. The same test covers the 19,122 subject links on water passages and 2,862 in maritime episodes.
+`import Variants` connects the five non-English indexes to the subjects used by the formal readings. The 142,380 specific subject links at 66,064 edition addresses have 173,891 direct links to proofs. This excludes the separate title index for Lord. The same test covers the 19,105 subject links on water passages and 2,862 in maritime episodes.
 
 ```lean
 import Variants
@@ -105,6 +105,35 @@ lean --run Lookup.lean names ru ecbatana Tob.6.6
 ```
 
 `Variants/Forms.tsv` records reviewed words and zero-based Unicode code point positions. Edit this file before regenerating the relevant `Editions` or `Versions` volumes. Run `python3 variants.py --generate --site ../public` after the volume checks. The audit compares all direct proofs, marked words, water tags and episode anchors in the compiled library with the reader. The standalone check uses the checked-in manifest.
+
+## Maritime readings across editions
+
+`import Maritime` connects all 90 titles to their exact passages in the concordance. Each row of `Maritime/Questions.lean` is an editorial choice of one question, one Douay verse and one proof. The opening verses and proof names are distinct. Lean checks that the cited proof occurs at the selected verse and at each corresponding address inside the local passage.
+
+```lean
+import Maritime
+open Bible.Maritime
+
+#check for_each_title
+#check has_question
+#check focused
+#check indexed_subject
+#check mem_withSubject
+#check excerpt_reading
+```
+
+The six editions supply 444 passages. The selected verses have 446 local addresses because the measurement in Ezekiel 47 spans verses 4 and 5 in Hebrew and Russian. The two readings of the soundings in Acts share verses 27 and 28. Counting both gives 2,605 verse appearances at 2,595 distinct edition addresses.
+
+The passages contain 3,610 links from subjects to verses. These yield 7,454 links to proofs when counted separately for each subject, verse and episode. For each of the 47 distinct Hebrew quotations in this selection, the local argument and the quotation check use a common Verified Talmud theorem. The audit keeps the Hebrew, English, Latin, Italian and Russian addresses separate.
+
+```sh
+export LEAN_PATH=.lake/audit
+lean --run Lookup.lean question he "A river from the threshold"
+lean --run Lookup.lean stories ru paul
+lean --run Lookup.lean episode el Act.27.28
+```
+
+`python3 concordance.py` runs the maritime audit after the profile checks. Use `python3 concordance.py --site ../public --generate` to compare with the reader and write the manifests. With the prerequisites compiled, `python3 maritime.py --site ../public` repeats the maritime check alone.
 
 ## Hebrew Psalms and parallel verses
 

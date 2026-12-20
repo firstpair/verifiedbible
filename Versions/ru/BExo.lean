@@ -1646,7 +1646,7 @@ def notes10 : Array Note := #[
   ⟨[.«lord», .«moses»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord», .«pharaoh»], [], [], []⟩,
-  ⟨[.«moses», .«pharaoh»], [.«Seas & shores»], [], []⟩,
+  ⟨[.«moses», .«pharaoh»], [], [], []⟩,
   ⟨[.«moses»], [], [], []⟩
 ]
 
@@ -1769,7 +1769,7 @@ def notes14 : Array Note := #[
   ⟨[.«egypt», .«lord»], [.«Red Sea», .«Story passages»], [(14,19)], []⟩,
   ⟨[.«egypt», .«israel», .«lord»], [.«Red Sea», .«Story passages»], [(14,19)], []⟩,
   ⟨[.«egypt», .«lord», .«moses»], [.«Seas & shores», .«Wells & water», .«Red Sea»], [], []⟩,
-  ⟨[.«egypt», .«lord», .«moses»], [.«Seas & shores», .«Wells & water», .«Red Sea»], [], []⟩,
+  ⟨[.«egypt», .«lord», .«moses»], [.«Seas & shores», .«Wells & water», .«Floods & storms», .«Red Sea»], [], []⟩,
   ⟨[.«pharaoh»], [.«Seas & shores», .«Wells & water», .«Red Sea»], [], []⟩,
   ⟨[.«israel»], [.«Seas & shores», .«Wells & water», .«Red Sea»], [], []⟩,
   ⟨[.«egypt», .«israel», .«lord»], [.«Seas & shores», .«Red Sea»], [], [(.la,[(14,30), (14,31)]), (.it,[(14,30), (14,31)])]⟩,
@@ -1780,8 +1780,8 @@ def notes15 : Array Note := #[
   ⟨[.«lord»], [.«Seas & shores», .«Red Sea»], [], []⟩,
   ⟨[.«lord»], [.«Red Sea»], [], []⟩,
   ⟨[.«lord»], [.«Red Sea», .«Floods & storms»], [], []⟩,
-  ⟨[.«pharaoh», .«red-sea»], [.«Seas & shores», .«Red Sea», .«Floods & storms»], [], []⟩,
-  ⟨[], [.«Red Sea», .«Floods & storms»], [], []⟩,
+  ⟨[.«pharaoh», .«red-sea»], [.«Seas & shores», .«Floods & storms», .«Red Sea»], [], []⟩,
+  ⟨[], [.«Seas & shores», .«Red Sea», .«Floods & storms»], [], []⟩,
   ⟨[.«lord»], [.«Red Sea»], [], []⟩,
   ⟨[], [.«Red Sea»], [], []⟩,
   ⟨[], [.«Seas & shores», .«Wells & water», .«Red Sea»], [], []⟩,
@@ -1906,7 +1906,7 @@ def notes19 : Array Note := #[
   ⟨[.«lord», .«moses»], [], [], []⟩,
   ⟨[.«moses»], [], [], []⟩,
   ⟨[.«lord», .«sinai»], [], [], []⟩,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   blank,
   ⟨[.«moses»], [], [], []⟩,
   blank,

@@ -201,7 +201,7 @@ def notes1 : Array Note := #[
   ⟨[.«edom», .«lord»], [], [], []⟩,
   ⟨[.«bozrah», .«teman-h8487h»], [], [], []⟩,
   ⟨[.«ammon», .«gilead», .«lord»], [], [], []⟩,
-  ⟨[.«rabbah»], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[.«rabbah»], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«lord», .«molech»], [], [], []⟩
 ]
 
@@ -310,7 +310,7 @@ def notes7 : Array Note := #[
   ⟨[.«lord»], [.«Waters of the Twelve»], [], []⟩,
   ⟨[.«israel», .«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[.«lord»], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[.«lord»], [.«Seas & shores», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«israel», .«lord»], [.«Waters of the Twelve»], [], []⟩,
   ⟨[.«lord»], [.«Waters of the Twelve»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,

@@ -1714,7 +1714,7 @@ def notes23 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord», .«sabbath»], [], [], []⟩,
   ⟨[.«booths-festival», .«lord», .«sabbath»], [], [], []⟩,
-  ⟨[.«lord»], [.«Waters of Leviticus»], [], []⟩,
+  ⟨[.«lord»], [.«Rivers & crossings», .«Waters of Leviticus»], [], []⟩,
   blank,
   ⟨[.«booths-festival», .«israel»], [], [], []⟩,
   ⟨[.«booths-festival», .«egypt», .«israel», .«lord»], [], [], []⟩,

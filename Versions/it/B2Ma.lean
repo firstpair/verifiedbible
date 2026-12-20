@@ -1055,10 +1055,10 @@ def notes12 : Array Note := #[
   ⟨[.«joppa», .«judah»], [.«Ships & boats», .«Maccabean waterways», .«Fleets & trade», .«Story passages»], [(12,3)], []⟩,
   ⟨[], [.«Seas & shores», .«Floods & storms», .«Maccabean waterways», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(12,3)], []⟩,
   ⟨[.«machabeus», .«lord»], [.«Maccabean waterways», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(12,3)], [(.ru,[(12,5), (12,6)])]⟩,
-  ⟨[], [.«Ships & boats», .«Maccabean waterways», .«Fleets & trade», .«Story passages»], [(12,3)], []⟩,
+  ⟨[], [.«Ships & boats», .«Voyages & harbours», .«Maccabean waterways», .«Fleets & trade», .«Story passages»], [(12,3)], []⟩,
   ⟨[.«joppites»], [.«Maccabean waterways», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(12,3)], []⟩,
   ⟨[.«jabneel», .«judah»], [.«Maccabean waterways», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(12,3)], []⟩,
-  ⟨[.«jamnites», .«jerusalem»], [.«Ships & boats», .«Maccabean waterways», .«Fleets & trade», .«Story passages»], [(12,3)], []⟩,
+  ⟨[.«jamnites», .«jerusalem»], [.«Ships & boats», .«Voyages & harbours», .«Maccabean waterways», .«Fleets & trade», .«Story passages»], [(12,3)], []⟩,
   ⟨[.«arabia», .«timotheus-captive»], [], [], []⟩,
   ⟨[.«arabia», .«machabeus», .«lord»], [], [], []⟩,
   ⟨[.«machabeus»], [], [], []⟩,
@@ -1128,7 +1128,7 @@ def notes13 : Array Note := #[
 ]
 
 def notes14 : Array Note := #[
-  ⟨[.«demetrius-seleucus», .«machabeus», .«seleucus», .«tripolis»], [.«Ships & boats», .«Maccabean waterways»], [], []⟩,
+  ⟨[.«demetrius-seleucus», .«machabeus», .«seleucus», .«tripolis»], [.«Ships & boats», .«Voyages & harbours», .«Maccabean waterways»], [], []⟩,
   ⟨[.«antiochus-eupator», .«lysias-regent»], [], [], []⟩,
   ⟨[.«alcimus»], [], [], []⟩,
   ⟨[.«demetrius-seleucus»], [], [], []⟩,

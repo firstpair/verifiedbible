@@ -550,7 +550,7 @@ def notes11 : Array Note := #[
   ⟨[.«abraham», .«hebrews», .«israel»], [], [], []⟩,
   ⟨[.«jesus»], [], [], []⟩,
   ⟨[.«judah»], [], [], []⟩,
-  ⟨[.«paul»], [.«Ships & boats», .«Seas & shores», .«Water in the letters», .«Paul’s voyages», .«Story passages»], [(11,25)], []⟩,
+  ⟨[.«paul»], [.«Ships & boats», .«Seas & shores», .«Floods & storms», .«Water in the letters», .«Paul’s voyages», .«Story passages»], [(11,25)], []⟩,
   ⟨[.«gentile», .«paul»], [.«Seas & shores», .«Rivers & crossings», .«Water in the letters», .«Paul’s voyages», .«Story passages»], [(11,25)], []⟩,
   ⟨[.«paul»], [.«Water in the letters», .«Story passages»], [(11,25)], []⟩,
   blank,

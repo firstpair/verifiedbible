@@ -727,7 +727,7 @@ def notes12 : Array Note := #[
   ⟨[.«child-woman-sun», .«satan», .«woman-sun»], [.«Waters of Revelation»], [], []⟩,
   ⟨[.«satan», .«woman-sun»], [.«Waters of Revelation», .«Story passages»], [(12,14)], []⟩,
   ⟨[.«satan», .«woman-sun»], [.«Rivers & crossings», .«Wells & water», .«Waters of Revelation», .«Story passages»], [(12,14)], []⟩,
-  ⟨[.«satan», .«woman-sun»], [.«Waters of Revelation», .«Story passages»], [(12,14)], []⟩,
+  ⟨[.«satan», .«woman-sun»], [.«Rivers & crossings», .«Waters of Revelation», .«Story passages»], [(12,14)], []⟩,
   ⟨[.«jesus», .«lord», .«satan», .«woman-sun»], [.«Waters of Revelation»], [], []⟩,
   ⟨[], [.«Seas & shores», .«Waters of Revelation»], [], [(.el,[(13,1)]), (.ru,[(13,1)])]⟩
 ]
@@ -879,7 +879,7 @@ def notes19 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   blank,
   blank,
-  ⟨[.«false-prophet-rev»], [.«Waters of Revelation»], [], []⟩,
+  ⟨[.«false-prophet-rev»], [.«Rivers & crossings», .«Waters of Revelation»], [], []⟩,
   blank
 ]
 
@@ -892,13 +892,13 @@ def notes20 : Array Note := #[
   ⟨[.«jesus», .«lord»], [], [], []⟩,
   ⟨[.«gog», .«magog», .«satan»], [.«Seas & shores», .«Waters of Revelation»], [], [(.el,[(20,7), (20,8)])]⟩,
   ⟨[], [.«Waters of Revelation»], [], [(.el,[(20,9)])]⟩,
-  ⟨[.«lord», .«satan»], [.«Waters of Revelation»], [], [(.el,[(20,9), (20,10)]), (.ru,[(20,9), (20,10)])]⟩,
+  ⟨[.«lord», .«satan»], [.«Rivers & crossings», .«Waters of Revelation»], [], [(.el,[(20,9), (20,10)]), (.ru,[(20,9), (20,10)])]⟩,
   ⟨[.«false-prophet-rev»], [.«Waters of Revelation»], [], []⟩,
   blank,
   blank,
   ⟨[.«sheol»], [.«Seas & shores», .«Waters of Revelation»], [], []⟩,
-  ⟨[.«sheol»], [.«Waters of Revelation»], [], []⟩,
-  ⟨[], [.«Waters of Revelation»], [], []⟩
+  ⟨[.«sheol»], [.«Rivers & crossings», .«Waters of Revelation»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Waters of Revelation»], [], []⟩
 ]
 
 def notes21 : Array Note := #[
@@ -909,7 +909,7 @@ def notes21 : Array Note := #[
   blank,
   ⟨[.«alpha», .«omega»], [.«Wells & water», .«Waters of Revelation»], [], []⟩,
   ⟨[.«lord»], [.«Waters of Revelation»], [], []⟩,
-  ⟨[], [.«Waters of Revelation»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Waters of Revelation»], [], []⟩,
   ⟨[.«bride-city», .«the-lamb»], [], [], []⟩,
   ⟨[.«bride-city», .«jerusalem», .«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,

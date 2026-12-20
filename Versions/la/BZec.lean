@@ -422,10 +422,10 @@ def notes9 : Array Note := #[
   blank,
   ⟨[.«jerusalem»], [], [], []⟩,
   ⟨[.«ephraim», .«euphrates», .«gentile», .«jerusalem»], [.«Seas & shores», .«Rivers & crossings», .«Waters of the Twelve», .«Euphrates»], [], []⟩,
-  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Waters of the Twelve»], [], []⟩,
   ⟨[], [.«Waters of the Twelve»], [], []⟩,
   ⟨[.«ephraim», .«greece», .«jerusalem», .«judah»], [], [], []⟩,
-  ⟨[.«lord»], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[.«lord»], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank

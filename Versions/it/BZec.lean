@@ -415,7 +415,7 @@ def notes9 : Array Note := #[
   ⟨[.«damascus», .«hadrach», .«israel», .«lord»], [], [], []⟩,
   ⟨[.«hamath», .«sidon», .«tyre»], [], [], []⟩,
   ⟨[.«tyre»], [.«Waters of the Twelve»], [], []⟩,
-  ⟨[.«lord»], [.«Seas & shores», .«Waters of the Twelve»], [], []⟩,
+  ⟨[.«lord»], [.«Seas & shores», .«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«ashkelon», .«ekron», .«gaza»], [], [], []⟩,
   ⟨[.«ashdod», .«philistia»], [], [], []⟩,
   ⟨[.«ekron», .«jebusites», .«judah», .«lord»], [], [], []⟩,
@@ -425,7 +425,7 @@ def notes9 : Array Note := #[
   ⟨[], [.«Wells & water», .«Waters of the Twelve»], [], []⟩,
   ⟨[], [.«Waters of the Twelve»], [], []⟩,
   ⟨[.«ephraim», .«greece», .«jerusalem», .«judah»], [], [], []⟩,
-  ⟨[.«lord»], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[.«lord»], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank

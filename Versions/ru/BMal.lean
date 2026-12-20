@@ -112,7 +112,7 @@ def notes2 : Array Note := #[
   ⟨[.«israel», .«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[.«lord»], [.«Seas & shores»], [], []⟩,
+  ⟨[.«lord»], [], [], []⟩,
   ⟨[.«israel», .«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩
 ]

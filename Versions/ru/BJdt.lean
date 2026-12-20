@@ -408,7 +408,7 @@ def notes1 : Array Note := #[
   ⟨[], [], [], [(.la,[(1,3), (1,4)]), (.it,[(1,3), (1,4)])]⟩,
   ⟨[.«nabuchodonosor-judith», .«arphaxad-judith»], [], [], [(.la,[(1,5), (1,6)]), (.it,[(1,5), (1,6)])]⟩,
   ⟨[.«euphrates», .«tigris», .«erioch», .«elicians»], [.«Rivers & crossings», .«Euphrates», .«Tigris»], [], []⟩,
-  ⟨[.«nabuchodonosor-judith», .«assyria», .«persia», .«cilicia», .«damascus», .«lebanon»], [], [], [(.la,[(1,7), (1,10)]), (.it,[(1,7), (1,10)])]⟩,
+  ⟨[.«nabuchodonosor-judith», .«assyria», .«persia», .«cilicia», .«damascus», .«lebanon»], [.«Seas & shores»], [], [(.la,[(1,7), (1,10)]), (.it,[(1,7), (1,10)])]⟩,
   ⟨[.«carmelus», .«gilead», .«galilee», .«esdrelon»], [], [], []⟩,
   ⟨[.«samaria», .«jordan», .«jerusalem», .«egypt», .«rameses», .«goshen»], [.«Rivers & crossings», .«Jordan River»], [], []⟩,
   ⟨[.«zoan», .«memphis», .«egypt», .«cush»], [], [], [(.la,[(1,9)]), (.it,[(1,9)])]⟩,
@@ -448,7 +448,7 @@ def notes2 : Array Note := #[
   ⟨[.«cilicia», .«japheth-coast», .«arabia»], [.«Water in Tobit and Judith»], [], [(.la,[(2,15)]), (.it,[(2,15)])]⟩,
   ⟨[.«midian»], [], [], [(.la,[(2,16)]), (.it,[(2,16)])]⟩,
   ⟨[.«damascus»], [], [], [(.la,[(2,17)]), (.it,[(2,17)])]⟩,
-  ⟨[.«sidon», .«tyre», .«ashdod», .«ashkelon»], [], [], [(.la,[(2,18)]), (.it,[(2,18)])]⟩
+  ⟨[.«sidon», .«tyre», .«ashdod», .«ashkelon»], [.«Seas & shores»], [], [(.la,[(2,18)]), (.it,[(2,18)])]⟩
 ]
 
 def notes3 : Array Note := #[
@@ -457,7 +457,7 @@ def notes3 : Array Note := #[
   ⟨[], [], [], [(.la,[(3,3), (3,4)]), (.it,[(3,3), (3,4)])]⟩,
   ⟨[], [], [], [(.la,[(3,3), (3,5), (3,6)]), (.it,[(3,3), (3,5), (3,6)])]⟩,
   ⟨[.«holofernes»], [], [], [(.la,[(3,1)]), (.it,[(3,1)])]⟩,
-  ⟨[], [], [], [(.la,[(3,7), (3,8)]), (.it,[(3,7), (3,8)])]⟩,
+  ⟨[], [.«Seas & shores»], [], [(.la,[(3,7), (3,8)]), (.it,[(3,7), (3,8)])]⟩,
   ⟨[], [], [], [(.la,[(3,9), (3,10)]), (.it,[(3,9), (3,10)])]⟩,
   ⟨[.«nabuchodonosor-judith»], [], [], [(.la,[(3,12), (3,13)]), (.it,[(3,12), (3,13)])]⟩,
   ⟨[.«esdrelon», .«judah»], [], [], [(.la,[(3,14)]), (.it,[(3,14)])]⟩,
@@ -484,7 +484,7 @@ def notes4 : Array Note := #[
 
 def notes5 : Array Note := #[
   ⟨[.«holofernes», .«assyria», .«israel»], [], [], []⟩,
-  ⟨[.«moab», .«ammon»], [], [], []⟩,
+  ⟨[.«moab», .«ammon»], [.«Seas & shores»], [], []⟩,
   ⟨[.«canaan»], [], [], []⟩,
   blank,
   ⟨[.«achior-judith», .«ammon»], [], [], []⟩,
@@ -504,7 +504,7 @@ def notes5 : Array Note := #[
   ⟨[.«jerusalem»], [], [], [(.la,[(5,19), (5,23)]), (.it,[(5,19), (5,23)])]⟩,
   ⟨[], [], [], [(.la,[(5,24)]), (.it,[(5,24)])]⟩,
   ⟨[.«lord»], [], [], [(.la,[(5,25)]), (.it,[(5,25)])]⟩,
-  ⟨[.«achior-judith», .«holofernes», .«moab»], [], [], [(.la,[(5,26)]), (.it,[(5,26)])]⟩,
+  ⟨[.«achior-judith», .«holofernes», .«moab»], [.«Seas & shores»], [], [(.la,[(5,26)]), (.it,[(5,26)])]⟩,
   ⟨[.«israel»], [], [], [(.la,[(5,27)]), (.it,[(5,27)])]⟩,
   ⟨[.«holofernes»], [], [], [(.la,[(5,28)]), (.it,[(5,28)])]⟩
 ]
@@ -520,7 +520,7 @@ def notes6 : Array Note := #[
   ⟨[], [], [], [(.la,[(6,3), (6,4), (6,6)]), (.it,[(6,3), (6,4), (6,6)])]⟩,
   ⟨[], [], [], [(.la,[(6,5)]), (.it,[(6,5)])]⟩,
   ⟨[.«holofernes», .«achior-judith», .«bethulia», .«israel»], [], [], [(.la,[(6,7)]), (.it,[(6,7)])]⟩,
-  ⟨[.«bethulia»], [], [], [(.la,[(6,8)]), (.it,[(6,8)])]⟩,
+  ⟨[.«bethulia»], [.«Wells & water»], [], [(.la,[(6,8)]), (.it,[(6,8)])]⟩,
   ⟨[], [], [], [(.la,[(6,8)]), (.it,[(6,8)])]⟩,
   ⟨[.«achior-judith»], [], [], [(.la,[(6,9)]), (.it,[(6,9)])]⟩,
   ⟨[.«israel», .«bethulia»], [], [], [(.la,[(6,10)]), (.it,[(6,10)])]⟩,
@@ -536,12 +536,12 @@ def notes6 : Array Note := #[
 def notes7 : Array Note := #[
   ⟨[.«holofernes», .«bethulia», .«israel»], [], [], []⟩,
   blank,
-  ⟨[.«bethulia», .«dothan», .«esdrelon»], [], [], []⟩,
+  ⟨[.«bethulia», .«dothan», .«esdrelon»], [.«Wells & water»], [], []⟩,
   ⟨[.«israel»], [], [], []⟩,
   blank,
   ⟨[.«holofernes», .«israel», .«bethulia»], [], [], [(.la,[]), (.it,[])]⟩,
   ⟨[], [.«Wells & water», .«Water in Tobit and Judith»], [], [(.la,[(7,6)]), (.it,[(7,6)])]⟩,
-  ⟨[.«esau», .«moab»], [], [], []⟩,
+  ⟨[.«esau», .«moab»], [.«Seas & shores»], [], []⟩,
   ⟨[], [], [], [(.la,[]), (.it,[])]⟩,
   ⟨[.«israel»], [], [], [(.la,[(7,8)]), (.it,[(7,8)])]⟩,
   ⟨[], [], [], [(.la,[(7,9)]), (.it,[(7,9)])]⟩,

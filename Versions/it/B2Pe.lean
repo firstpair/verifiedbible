@@ -124,7 +124,7 @@ def notes2 : Array Note := #[
   blank,
   ⟨[.«balaam», .«beor»], [], [], []⟩,
   blank,
-  ⟨[], [.«Wells & water», .«Water in the letters»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Floods & storms», .«Water in the letters»], [], []⟩,
   blank,
   blank,
   ⟨[.«jesus», .«lord»], [], [], []⟩,

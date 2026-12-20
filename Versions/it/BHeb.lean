@@ -453,7 +453,7 @@ def notes5 : Array Note := #[
 
 def notes6 : Array Note := #[
   ⟨[.«jesus», .«lord»], [.«Water in the letters»], [], []⟩,
-  ⟨[], [.«Water in the letters»], [], []⟩,
+  ⟨[], [.«Wells & water», .«Water in the letters»], [], []⟩,
   ⟨[.«lord»], [.«Water in the letters»], [], []⟩,
   blank,
   ⟨[.«lord»], [], [], []⟩,
@@ -470,7 +470,7 @@ def notes6 : Array Note := #[
   blank,
   ⟨[.«lord»], [.«Water in the letters», .«Story passages»], [(6,17)], []⟩,
   ⟨[.«lord»], [.«Water in the letters», .«Story passages»], [(6,17)], []⟩,
-  ⟨[], [.«Water in the letters», .«Story passages»], [(6,17)], []⟩,
+  ⟨[], [.«Voyages & harbours», .«Water in the letters», .«Story passages»], [(6,17)], []⟩,
   ⟨[.«jesus», .«melchizedek»], [.«Water in the letters», .«Story passages»], [(6,17)], []⟩
 ]
 
@@ -655,7 +655,7 @@ def notes12 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«esau»], [], [], []⟩,
   blank,
-  ⟨[], [.«Water in the letters»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in the letters»], [], []⟩,
   blank,
   blank,
   ⟨[.«moses»], [], [], []⟩,

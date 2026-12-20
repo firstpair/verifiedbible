@@ -193,7 +193,7 @@ def notes4 : Array Note := #[
   ⟨[.«ephesus», .«tychicus»], [], [], []⟩,
   ⟨[.«carpus», .«troas»], [], [], []⟩,
   ⟨[.«alexander-smith», .«lord»], [], [], []⟩,
-  ⟨[], [.«Seas & shores»], [], []⟩,
+  blank,
   blank,
   ⟨[.«gentile», .«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,

@@ -382,7 +382,7 @@ def notes8 : Array Note := #[
   blank,
   ⟨[.«samaria»], [], [], []⟩,
   ⟨[.«israel», .«samaria»], [], [], []⟩,
-  ⟨[], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«gentile», .«israel»], [], [], []⟩,
   ⟨[.«assyria», .«ephraim»], [], [], []⟩,
   blank,
@@ -465,7 +465,7 @@ def notes12 : Array Note := #[
 def notes13 : Array Note := #[
   ⟨[.«baal», .«ephraim», .«israel»], [], [], []⟩,
   blank,
-  ⟨[], [.«Waters of the Twelve»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Waters of the Twelve»], [], []⟩,
   ⟨[.«egypt», .«lord»], [], [], []⟩,
   blank,
   blank,

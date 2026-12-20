@@ -1434,7 +1434,7 @@ def notes1 : Array Note := #[
   ⟨[.«chebar», .«lord»], [.«Rivers & crossings», .«Water in Ezekiel», .«Chebar»], [], []⟩,
   ⟨[.«jehoiachin»], [], [], []⟩,
   ⟨[.«buzi», .«chaldea», .«chebar», .«ezekiel», .«lord»], [.«Rivers & crossings», .«Water in Ezekiel», .«Chebar»], [], []⟩,
-  ⟨[], [.«Water in Ezekiel»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Ezekiel»], [], []⟩,
   blank,
   blank,
   blank,
@@ -1721,9 +1721,9 @@ def notes13 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«israel», .«lord»], [], [], []⟩,
   ⟨[], [.«Water in Ezekiel», .«Floods & storms»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Ezekiel»], [], []⟩,
   ⟨[], [.«Water in Ezekiel», .«Floods & storms»], [], []⟩,
-  ⟨[], [.«Water in Ezekiel», .«Floods & storms»], [], []⟩,
-  ⟨[.«lord»], [.«Water in Ezekiel», .«Floods & storms»], [], []⟩,
+  ⟨[.«lord»], [.«Floods & storms», .«Water in Ezekiel»], [], []⟩,
   ⟨[.«lord»], [.«Water in Ezekiel», .«Floods & storms»], [], []⟩,
   ⟨[], [.«Water in Ezekiel», .«Floods & storms»], [], []⟩,
   ⟨[.«israel», .«jerusalem», .«lord»], [], [], []⟩,
@@ -2158,9 +2158,9 @@ def notes26 : Array Note := #[
   ⟨[.«lord»], [.«Water in Ezekiel», .«Fleets & trade», .«Fish & fishing»], [], []⟩,
   ⟨[.«lord», .«tyre»], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»], [], []⟩,
   ⟨[], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»], [], []⟩,
+  ⟨[], [.«Ships & boats», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»], [], []⟩,
   ⟨[], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»], [], []⟩,
-  ⟨[], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade»], [], []⟩,
-  ⟨[.«lord»], [.«Wells & water», .«Water in Ezekiel»], [], []⟩,
+  ⟨[.«lord»], [.«Seas & shores», .«Wells & water», .«Water in Ezekiel»], [], []⟩,
   blank,
   ⟨[.«lord»], [], [], []⟩
 ]
@@ -2170,7 +2170,7 @@ def notes27 : Array Note := #[
   ⟨[.«tyre»], [.«Water in Ezekiel», .«Fleets & trade»], [], []⟩,
   ⟨[.«lord», .«tyre»], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(27,3)], []⟩,
   ⟨[], [.«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(27,3)], []⟩,
-  ⟨[.«hermon-mount», .«lebanon»], [.«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(27,3)], []⟩,
+  ⟨[.«hermon-mount», .«lebanon»], [.«Voyages & harbours», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(27,3)], []⟩,
   ⟨[.«asher», .«bashan», .«cyprus», .«india», .«italy»], [.«Voyages & harbours», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(27,3)], []⟩,
   ⟨[.«cyprus», .«egypt»], [.«Voyages & harbours», .«Seas & shores», .«Water in Ezekiel», .«Fleets & trade», .«Ships & boats», .«Story passages»], [(27,3)], []⟩,
   ⟨[.«arabia», .«arvad», .«sidon», .«tyre»], [.«Ships & boats», .«Voyages & harbours», .«Water in Ezekiel», .«Fleets & trade», .«Story passages»], [(27,3)], []⟩,
@@ -2290,7 +2290,7 @@ def notes31 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«egypt», .«hophra»], [], [], []⟩,
   ⟨[.«assyria», .«lebanon»], [.«Water in Ezekiel»], [], []⟩,
-  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Water in Ezekiel»], [], []⟩,
+  ⟨[], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Water in Ezekiel»], [], []⟩,
   ⟨[], [.«Wells & water», .«Water in Ezekiel»], [], []⟩,
   ⟨[], [.«Water in Ezekiel»], [], []⟩,
   ⟨[], [.«Wells & water», .«Water in Ezekiel»], [], []⟩,
@@ -2301,7 +2301,7 @@ def notes31 : Array Note := #[
   blank,
   blank,
   ⟨[], [.«Wells & water», .«Water in Ezekiel»], [], []⟩,
-  ⟨[.«lebanon», .«lord», .«sheol»], [.«Rivers & crossings», .«Wells & water», .«Water in Ezekiel»], [], []⟩,
+  ⟨[.«lebanon», .«lord», .«sheol»], [.«Seas & shores», .«Rivers & crossings», .«Wells & water», .«Water in Ezekiel»], [], []⟩,
   ⟨[.«eden», .«lebanon», .«sheol»], [.«Wells & water», .«Water in Ezekiel»], [], []⟩,
   ⟨[.«sheol»], [], [], []⟩,
   ⟨[.«eden», .«hophra», .«lord»], [], [], []⟩
@@ -2524,7 +2524,7 @@ def notes38 : Array Note := #[
   ⟨[.«israel»], [], [], []⟩,
   ⟨[], [.«Fish & fishing», .«Seas & shores», .«Water in Ezekiel»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[], [.«Water in Ezekiel»], [], []⟩,
+  ⟨[], [.«Floods & storms», .«Water in Ezekiel»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩
 ]
 

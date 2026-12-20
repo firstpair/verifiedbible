@@ -280,7 +280,7 @@ def notes3 : Array Note := #[
   blank,
   blank,
   blank,
-  ⟨[], [.«Wells & water», .«Rivers of exile»], [], []⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Rivers of exile»], [], []⟩,
   ⟨[], [.«Rivers of exile»], [], []⟩,
   ⟨[.«lord»], [.«Rivers of exile»], [], []⟩,
   blank,

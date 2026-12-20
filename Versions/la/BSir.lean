@@ -2133,7 +2133,7 @@ def notes11 : Array Note := #[
   ⟨[], [], [], [(.ru,[(11,31)])]⟩,
   ⟨[], [], [], [(.ru,[(11,32)])]⟩,
   ⟨[], [], [], [(.ru,[(11,33)])]⟩,
-  ⟨[], [.«Waters of Sirach»], [], [(.ru,[(11,34)])]⟩
+  ⟨[], [.«Floods & storms», .«Waters of Sirach»], [], [(.ru,[(11,34)])]⟩
 ]
 
 def notes12 : Array Note := #[
@@ -2266,7 +2266,7 @@ def notes16 : Array Note := #[
   blank,
   ⟨[.«lord»], [], [], []⟩,
   blank,
-  ⟨[], [.«Waters of Sirach»], [], []⟩,
+  ⟨[], [.«Seas & shores», .«Waters of Sirach»], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank,
   ⟨[], [.«Floods & storms», .«Waters of Sirach»], [], []⟩,
@@ -2517,7 +2517,7 @@ def notes23 : Array Note := #[
   ⟨[], [], [], [(.ru,[(23,24)])]⟩,
   ⟨[], [], [], [(.ru,[(23,25)])]⟩,
   ⟨[.«lord»], [], [], [(.ru,[(23,26)])]⟩,
-  ⟨[.«lord»], [.«Waters of Sirach»], [], [(.ru,[(23,27), (23,28)])]⟩,
+  ⟨[.«lord»], [.«Seas & shores», .«Waters of Sirach»], [], [(.ru,[(23,27), (23,28)])]⟩,
   ⟨[.«lord»], [], [], []⟩,
   blank,
   ⟨[.«lord»], [], [], [(.ru,[])]⟩,
@@ -3089,7 +3089,7 @@ def notes39 : Array Note := #[
   ⟨[], [], [], [(.ru,[(39,13)])]⟩,
   ⟨[], [], [], [(.ru,[(39,14)])]⟩,
   ⟨[], [], [], [(.ru,[(39,15)])]⟩,
-  ⟨[], [.«Wells & water», .«Waters of Sirach»], [], [(.ru,[(39,16)])]⟩,
+  ⟨[], [.«Rivers & crossings», .«Wells & water», .«Waters of Sirach»], [], [(.ru,[(39,16)])]⟩,
   ⟨[], [], [], [(.ru,[(39,17)])]⟩,
   ⟨[.«lord»], [], [], [(.ru,[(39,18), (39,19)])]⟩,
   ⟨[], [], [], [(.ru,[(39,19), (39,20)])]⟩,
@@ -3200,7 +3200,7 @@ def notes42 : Array Note := #[
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
   ⟨[.«lord»], [], [], []⟩,
-  ⟨[], [.«Waters of Sirach»], [], []⟩,
+  ⟨[], [.«Seas & shores», .«Waters of Sirach»], [], []⟩,
   ⟨[.«lord»], [], [], [(.ru,[(42,18), (42,19)])]⟩,
   blank,
   ⟨[], [], [], [(.ru,[(42,21), (42,22)])]⟩,
@@ -3384,11 +3384,11 @@ def notes48 : Array Note := #[
   blank,
   ⟨[.«sinai»], [], [], []⟩,
   blank,
-  ⟨[.«elijah»], [.«Waters of Sirach», .«Floods & storms»], [], []⟩,
+  ⟨[.«elijah»], [.«Floods & storms», .«Waters of Sirach»], [], []⟩,
   ⟨[.«israel», .«lord»], [], [], []⟩,
   blank,
   ⟨[], [], [], [(.ru,[(48,11)])]⟩,
-  ⟨[.«elijah», .«elisha»], [.«Waters of Sirach», .«Floods & storms»], [], [(.ru,[(48,12), (48,13)])]⟩,
+  ⟨[.«elijah», .«elisha»], [.«Floods & storms», .«Waters of Sirach»], [], [(.ru,[(48,12), (48,13)])]⟩,
   blank,
   blank,
   blank,
