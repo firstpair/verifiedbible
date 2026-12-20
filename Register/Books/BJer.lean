@@ -46,6 +46,7 @@ import Bible.RainAndTitheAgreements
 import Bible.RainPsalmAgreements
 import Bible.ReadingAgreements
 import Bible.RedSea
+import Bible.RiversOfJudges
 import Bible.SeaCrossings
 import Bible.SecondCorinthMeasure
 import Bible.SecondCorinthVeil
@@ -584,7 +585,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
-  ⟨reading% Bible.JeremiahPotter.valley, [reading% Bible.TwoKingsAgreements.notCommanded]⟩,
+  ⟨reading% Bible.JeremiahPotter.valley, [reading% Bible.RiversOfJudges.notSpoken, reading% Bible.TwoKingsAgreements.notCommanded]⟩,
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
   ⟨reading% Bible.JeremiahPotter.shards, []⟩,
   ⟨reading% Bible.JeremiahPotter.shards, []⟩,

@@ -61,6 +61,7 @@ import Bible.IsaiahTalmudOne
 import Bible.JohnAgreements
 import Bible.JohnPavement
 import Bible.JosephHouse
+import Bible.JoshuaJericho
 import Bible.JubileeAgreements
 import Bible.JudgesAgreements
 import Bible.LawAndHistory
@@ -177,7 +178,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.ActsAgreements.holyGround, [reading% Bible.ExodusBondage.horeb, reading% Bible.ExodusEgyptAgreements.redistribution]⟩,
   ⟨reading% Bible.ActsAgreements.holyGround, [reading% Bible.ExodusBondage.horeb, reading% Bible.ExodusEgyptAgreements.redistribution]⟩,
   ⟨reading% Bible.ActsAgreements.holyGround, [reading% Bible.ExodusBondage.horeb, reading% Bible.ExodusEgyptAgreements.redistribution]⟩,
-  ⟨reading% Bible.ActsAgreements.holyGround, [reading% Bible.ExodusBondage.horeb, reading% Bible.ExodusEgyptAgreements.redistribution]⟩,
+  ⟨reading% Bible.ActsAgreements.holyGround, [reading% Bible.ExodusBondage.horeb, reading% Bible.ExodusEgyptAgreements.redistribution, reading% Bible.JoshuaJericho.looseShoes]⟩,
   ⟨reading% Bible.ActsAgreements.beholding, [reading% Bible.ActsGate.fathers, reading% Bible.ExodusBondage.horeb, reading% Bible.ExodusBondage.name, reading% Bible.ExodusEgyptAgreements.rewards, reading% Bible.ExodusSanctuaryAgreements.face, reading% Bible.ExodusSanctuaryAgreements.threeRewards, reading% Bible.LukeAgreements.moses, reading% Bible.LukeQuestions.bush, reading% Bible.MarkAgreements.face, reading% Bible.MarkTemple.bush, reading% Bible.MatthewQuestions.patriarchs]⟩,
   ⟨reading% Bible.ExodusBondage.horeb, [reading% Bible.NileDecree.heard]⟩,
   ⟨reading% Bible.ExodusBondage.horeb, [reading% Bible.ExodusBondage.sixPeoples, reading% Bible.NileDecree.heard]⟩,

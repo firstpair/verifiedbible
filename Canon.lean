@@ -21,6 +21,8 @@ structure AlternateClause where
   right : String
 
 def longerReadings : List AlternateClause := [
+  ⟨⟨.Jdg, 7, 18⟩, "When the trumpet shall sound in my hand, do you also blow the trumpets on every side of the camp",
+    ", and shout together to the Lord and to Gedeon", "."⟩,
   ⟨⟨.Mrk, 8, 6⟩, "", "And he commanded the people to sit down on the ground. ",
     "And taking the seven loaves, giving thanks, he broke, and gave to his disciples for to set before them; and they set them before the people."⟩,
   ⟨⟨.Eph, 1, 18⟩, "The eyes of your heart enlightened, that you may know what the hope is of ",

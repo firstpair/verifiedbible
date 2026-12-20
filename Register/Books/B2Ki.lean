@@ -27,6 +27,7 @@ import Bible.LukeSynagogue
 import Bible.MegiddoLament
 import Bible.Parallels
 import Bible.Readings
+import Bible.RiversOfJudges
 import Bible.RoyalAgreements
 import Bible.SamuelWaters
 import Bible.ShoreBoundaries
@@ -125,7 +126,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsElisha.redWater, []⟩,
   ⟨reading% Bible.KingsWaters.landscape, [reading% Bible.TwoKingsElisha.redWater]⟩,
   ⟨reading% Bible.TwoKingsElisha.redWater, []⟩,
-  ⟨reading% Bible.TwoKingsAgreements.notCommanded, [reading% Bible.TwoKingsElisha.redWater]⟩
+  ⟨reading% Bible.RiversOfJudges.notSpoken, [reading% Bible.TwoKingsAgreements.notCommanded, reading% Bible.TwoKingsElisha.redWater]⟩
 ]
 
 def chapter4 : Array Bundle := #[

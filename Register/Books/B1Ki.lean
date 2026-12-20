@@ -12,6 +12,7 @@ import Bible.BorderStreams
 import Bible.BrookCrossings
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.CrossingsOfIsrael
 import Bible.EpisodeWitnesses
 import Bible.Euphrates
 import Bible.Fishing
@@ -360,7 +361,7 @@ def chapter7 : Array Bundle := #[
 def chapter8 : Array Bundle := #[
   ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
   ⟨reading% Bible.OneKingsTemple.ethanim, [reading% Bible.ZechariahAgreements.festival]⟩,
-  ⟨reading% Bible.Agreements.three_carryings, [reading% Bible.OneKingsTemple.ethanim]⟩,
+  ⟨reading% Bible.Agreements.three_carryings, [reading% Bible.CrossingsOfIsrael.carrying, reading% Bible.OneKingsTemple.ethanim]⟩,
   ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
   ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
   ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
@@ -713,7 +714,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.AlternativeAgreements.weight, [reading% Bible.OneKingsDynasties.jezabel]⟩,
   ⟨reading% Bible.OneKingsDynasties.jezabel, []⟩,
   ⟨reading% Bible.OneKingsAgreements.doors, [reading% Bible.OneKingsAgreements.replaced, reading% Bible.OneKingsDynasties.jezabel]⟩,
-  ⟨reading% Bible.OneKingsDynasties.jericho, []⟩
+  ⟨reading% Bible.CrossingsOfIsrael.rebuilt, [reading% Bible.OneKingsDynasties.jericho]⟩
 ]
 
 def chapter17 : Array Bundle := #[

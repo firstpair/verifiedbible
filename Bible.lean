@@ -688,3 +688,7 @@ import Bible.MoabRoll
 import Bible.WaterAndBorders
 import Bible.BeyondJordan
 import Bible.DutiesOfIsrael
+import Bible.CrossingsOfIsrael
+import Bible.SharedBoundaries
+import Bible.FieldsAndCities
+import Bible.RiversOfJudges

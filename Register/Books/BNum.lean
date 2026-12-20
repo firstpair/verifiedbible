@@ -18,6 +18,7 @@ import Bible.CampAgreements
 import Bible.CampsByName
 import Bible.CatholicLetters
 import Bible.CrossingAgreements
+import Bible.CrossingsOfIsrael
 import Bible.DeuWaters
 import Bible.DutiesInCamp
 import Bible.EpisodeWells
@@ -29,6 +30,7 @@ import Bible.ExodusJudgments
 import Bible.ExodusSanctuaryAgreements
 import Bible.ExodusSinai
 import Bible.FestivalAgreements
+import Bible.FieldsAndCities
 import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthReadings
 import Bible.FirstCorinthSea
@@ -51,6 +53,7 @@ import Bible.JohnWitnessAgreements
 import Bible.JordanAgreements
 import Bible.JordanCrossing
 import Bible.JordanLaw
+import Bible.JoshuaCovenant
 import Bible.JudgesAgreements
 import Bible.LakeNames
 import Bible.LawAndHistory
@@ -81,6 +84,7 @@ import Bible.RestitutionAgreements
 import Bible.SacredFood
 import Bible.ScoutRoster
 import Bible.SeaCrossings
+import Bible.SharedBoundaries
 import Bible.ShipAccounts
 import Bible.ShipAgreements
 import Bible.ShipNames
@@ -1151,9 +1155,9 @@ def chapter27 : Array Bundle := #[
   ⟨reading% Bible.NumbersInheritance.shepherd, []⟩,
   ⟨reading% Bible.NumbersInheritance.shepherd, []⟩,
   ⟨reading% Bible.NumbersInheritance.shepherd, []⟩,
-  ⟨reading% Bible.NumbersInheritance.shepherd, [reading% Bible.WildernessAgreements.manna]⟩,
-  ⟨reading% Bible.NumbersInheritance.shepherd, []⟩,
-  ⟨reading% Bible.BalaamAgreements.glory, [reading% Bible.NumbersInheritance.shepherd]⟩,
+  ⟨reading% Bible.CrossingsOfIsrael.esteem, [reading% Bible.NumbersInheritance.shepherd, reading% Bible.WildernessAgreements.manna]⟩,
+  ⟨reading% Bible.CrossingsOfIsrael.esteem, [reading% Bible.NumbersInheritance.shepherd]⟩,
+  ⟨reading% Bible.BalaamAgreements.glory, [reading% Bible.CrossingsOfIsrael.esteem, reading% Bible.NumbersInheritance.shepherd]⟩,
   ⟨reading% Bible.BalaamAgreements.optionalWar, [reading% Bible.BalaamAgreements.urim, reading% Bible.BalaamAgreements.inquirers, reading% Bible.NumbersInheritance.shepherd]⟩,
   ⟨reading% Bible.NumbersInheritance.shepherd, []⟩,
   ⟨reading% Bible.NumbersInheritance.shepherd, []⟩
@@ -1263,7 +1267,7 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.NumbersCensus.midianArmy, []⟩,
   ⟨reading% Bible.NumbersCensus.midianArmy, []⟩,
   ⟨reading% Bible.NumbersCensus.midianArmy, []⟩,
-  ⟨reading% Bible.NumbersCensus.midianArmy, [reading% Bible.RefugeAgreements.camel, reading% Bible.RefugeAgreements.partialGain]⟩,
+  ⟨reading% Bible.NumbersCensus.midianArmy, [reading% Bible.RefugeAgreements.camel, reading% Bible.RefugeAgreements.partialGain, reading% Bible.SharedBoundaries.princes]⟩,
   ⟨reading% Bible.NumbersCensus.midianArmy, []⟩,
   ⟨reading% Bible.NumbersCensus.midianArmy, []⟩,
   ⟨reading% Bible.NumbersCensus.midianArmy, []⟩,
@@ -1454,8 +1458,8 @@ def chapter35 : Array Bundle := #[
   ⟨reading% Bible.NumbersInheritance.levitesCities, [reading% Bible.RefugeAgreements.laundering]⟩,
   ⟨reading% Bible.NumbersInheritance.levitesCities, [reading% Bible.RefugeAgreements.karpef, reading% Bible.RefugeAgreements.fields, reading% Bible.RefugeAgreements.limits]⟩,
   ⟨reading% Bible.NumAgreements.corners, [reading% Bible.NumbersInheritance.levitesCities, reading% Bible.RefugeAgreements.fields, reading% Bible.RefugeAgreements.limits, reading% Bible.RefugeAgreements.thirdLoaf]⟩,
-  ⟨reading% Bible.NumbersInheritance.levitesCities, []⟩,
-  ⟨reading% Bible.NumbersInheritance.levitesCities, []⟩,
+  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.JoshuaCovenant.fortyEight, reading% Bible.NumbersInheritance.levitesCities]⟩,
+  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.NumbersInheritance.levitesCities]⟩,
   ⟨reading% Bible.NumbersInheritance.levitesCities, []⟩,
   ⟨reading% Bible.NumbersInheritance.levitesCities, [reading% Bible.WaterAndBorders.refuge]⟩,
   ⟨reading% Bible.JordanLaw.refuge, [reading% Bible.WaterAndBorders.refuge]⟩,

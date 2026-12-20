@@ -98,6 +98,7 @@ def directory : List Profile := [
   Pages.M5,
   Pages.M6,
   Pages.M7,
+  Pages.M8,
   Pages.N0,
   Pages.N1,
   Pages.N2,

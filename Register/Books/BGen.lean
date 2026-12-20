@@ -101,6 +101,7 @@ import Bible.RainAndTitheAgreements
 import Bible.RainPsalmAgreements
 import Bible.ReadingAgreements
 import Bible.RedSea
+import Bible.RiversOfJudges
 import Bible.RomansAbraham
 import Bible.RomansAgreements
 import Bible.RomansPromise
@@ -754,7 +755,7 @@ def chapter21 : Array Bundle := #[
 
 def chapter22 : Array Bundle := #[
   ⟨reading% Bible.GenesisPatriarchsAgreements.akedah, [reading% Bible.GenesisPromise.thirdDay]⟩,
-  ⟨reading% Bible.GenesisPromise.thirdDay, []⟩,
+  ⟨reading% Bible.GenesisPromise.thirdDay, [reading% Bible.RiversOfJudges.notSpoken]⟩,
   ⟨reading% Bible.AdventAgreements.early, [reading% Bible.GenesisPatriarchsAgreements.departs, reading% Bible.GenesisPromise.thirdDay]⟩,
   ⟨reading% Bible.GenesisPromise.thirdDay, []⟩,
   ⟨reading% Bible.GenesisPatriarchsAgreements.donkey, [reading% Bible.GenesisPatriarchsAgreements.offspring, reading% Bible.GenesisPatriarchsAgreements.privacy, reading% Bible.GenesisPatriarchsAgreements.rises, reading% Bible.GenesisPromise.thirdDay]⟩,
