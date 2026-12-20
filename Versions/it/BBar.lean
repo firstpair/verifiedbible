@@ -166,7 +166,7 @@ def chapter5 : Page := #[
 ]
 
 def chapter6 : Page := #[
-  some (translation "COPIA della lettera mandata da Geremia a quegli, che doveano essere condotti schiavi a Babilonia dal re de' Babilonesi, per far loro sapere quello, che Dio aveva a lui comandato.Per ragion de' peccati commessi dinanzi al Signore voi sarete condotti schiavi a Babilonia da Nabuchodonosor re de' Babilonesi." [(6,1)]),
+  some (translation ⟨"COPIA della lettera mandata da ", [(⟨"Geremia", some .«jeremiah»⟩, " a quegli, che doveano essere condotti schiavi a Babilonia dal re de' Babilonesi, per far loro sapere quello, che Dio aveva a lui comandato.Per ragion de' peccati commessi dinanzi al Signore voi sarete condotti schiavi a Babilonia da Nabuchodonosor re de' Babilonesi.")], false⟩ [(6,1)]),
   some (translation "Arrivati adunque a Babilonia, ivi starete per moltissimi anni, e per lungo tempo fino a sette generazioni: e dipoi vi trarrò di colà in pace." [(6,2)]),
   some (translation "Ma adesso voi vedrete in Babilonia dei d'oro, e d'argento, e di pietra, e di legno portarsi sopra le spalle, e incuter timore alle genti." [(6,3)]),
   some (translation "Badate adunque di non imitar voi pure il fare degli stranieri, sicché abbiate paura, e vi prenda il timore di tali dei." [(6,4)]),

@@ -14,7 +14,8 @@ import os
 import re
 import subprocess
 
-from canon import BOOKS, ROOT, quote
+import edition_words
+from canon import BOOKS, ROOT
 from citations import ordered
 from editions import point
 from register import OUT, compile_lean
@@ -81,11 +82,12 @@ def points(b, refs):
     return seq(point(b, r) for r in refs)
 
 
-def text_line(b, row):
+def text_line(lang, b, c, v, row):
     if row is None:
         return 'none'
     text, refs, _ = row
-    return f'some (translation {quote(text)} {points(b, refs)})'
+    wording = edition_words.render(lang, f'{b}.{c}.{v}', text)
+    return f'some (translation {wording} {points(b, refs)})'
 
 
 def note_line(b, row):
@@ -104,7 +106,7 @@ def render_book(lang, b, chapters):
            '', 'namespace ' + ns, '', 'open Canon Editions', '',
            'set_option maxRecDepth 32768', 'set_option maxHeartbeats 64000000', '']
     starts = {}
-    for key, kind, fmt in [('chapter', 'Page', text_line), ('notes', 'Array Note', note_line)]:
+    for key, kind in [('chapter', 'Page'), ('notes', 'Array Note')]:
         if key == 'chapter' and original:
             out.extend([f'abbrev volume := Bible.Editions.{lang}.B{b}.volume', ''])
             continue
@@ -113,7 +115,8 @@ def render_book(lang, b, chapters):
             out.append(f'def {key}{c} : {kind} := #[')
             starts[key].append(len(out) + 1)
             for v, row in enumerate(chapter, 1):
-                out.append('  ' + fmt(b, row) + (',' if v < len(chapter) else ''))
+                value = text_line(lang,b,c,v,row) if key == 'chapter' else note_line(b,row)
+                out.append('  ' + value + (',' if v < len(chapter) else ''))
             out.extend([']', ''])
         field = 'volume : Text' if key == 'chapter' else 'index : Notes'
         out.extend([f'def {field} := #[', '  ' +

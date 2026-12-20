@@ -30,8 +30,8 @@ theorem version_complete (lang : Version) : lang ∈ Version.all := by
   cases lang <;> decide
 
 /-- The translation files use one space between successive words. -/
-def translation (text : String) (links : List (Nat × Nat)) : Line :=
-  ⟨text, text.splitOn " ", links⟩
+def translation (w : Wording) (links : List (Nat × Nat)) : Line :=
+  ⟨w, w.text.splitOn " ", links⟩
 
 /-- Each story is identified by its opening Douay address, in the same
 book. Store explicit changes to verse numbers between every pair of

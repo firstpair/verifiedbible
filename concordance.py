@@ -345,6 +345,18 @@ def check_queries(query, items):
     assert 'Tob.6.2' in query('names', 'ru', 'tigris')
     assert 'Tob.5.17' not in query('names', 'ru', 'tigris')
     assert 'Names · euphrates, jordan' in query('edition', 'ru', 'Sir.24.28')
+    ask = query('names', 'ru', 'holofernes', 'Jdt.12.6')
+    assert 'Marked forms · Олоферну' in ask
+    assert 'Direct arguments · Bible.Variants.JudithReturn.leave' in ask
+    assert any(s.startswith('Episodes · ') for s in ask)
+    assert 'Marked forms · Иона' in query('names', 'ru', 'jonah', 'Tob.14.8')
+    for lang, key, address, name in [
+            ('ru', 'paul', 'Act.28.1', 'Variants.Acts.island'),
+            ('ru', 'ecbatana', 'Tob.6.6', 'TobiasRoutes.rages'),
+            ('he', 'solomon', 'Sng.1.1', 'SongWitnesses.title'),
+            ('ru', 'goliath', 'Psa.151.1', 'Versions.Readings.shepherd')]:
+        assert any(s.startswith('Direct arguments · ') and 'Bible.'+name in s
+                   for s in query('names', lang, key, address))
     native = query('waters', 'ru', 'Tigris', 'tigris')
     assert any(s.startswith('ru Tob.6.2 · Douay Tob.6.1 · ') for s in native)
     assert not any(s.startswith('ru Tob.5.17 ') for s in native)

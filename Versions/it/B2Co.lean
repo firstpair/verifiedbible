@@ -71,7 +71,7 @@ def chapter3 : Page := #[
   some (translation "E non come Mosè, il quale metteva un velo sopra la sua faccia, affinchè non fissasser lo sguardo i figliuoli di Israele nel fine di quella cosa, che non doveva durare." [(3,13)]),
   some (translation "Per la qual cosa si son indurate le menti loro. Imperocché anche al di d'oggi nella lettura del vecchio testamento lo stesso velo rimane non alzato (conciossiaché per Cristo si toglie)." [(3,14)]),
   some (translation "Ma anche al di d'oggi quando si legge Mosè, il velo è posto sopra del loro cuore." [(3,15)]),
-  some (translation "Ma allorché siasi (Israele) rivolto al Signore, sarà tolto il velame." [(3,16)]),
+  some (translation ⟨"Ma allorché siasi (", [(⟨"Israele", some .«israel»⟩, ") rivolto al Signore, sarà tolto il velame.")], false⟩ [(3,16)]),
   some (translation "Or Signore è lo Spirito: e dove è lo Spirito del Signore, ivi libertà." [(3,17)]),
   some (translation "Noi tutti però a faccia svelata mirando quasi in uno specchio la gloria del Signore, nella stessa immagine siam trasformati di gloria in gloria come dallo spirito del Signore." [(3,18)])
 ]

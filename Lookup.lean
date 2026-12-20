@@ -1,6 +1,6 @@
 import Concordance
 import Psalter
-import Versions
+import Variants
 
 /-! Exact lookups in the local compiled Bible. Run with lean --run Lookup.lean. -/
 open Bible.Canon Bible.Concordance Bible.Register
@@ -14,6 +14,7 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean parallels Psa.103.26",
   "lean --run Lookup.lean parallel ru la Tob.6.2",
   "lean --run Lookup.lean names ru tigris",
+  "lean --run Lookup.lean names ru holofernes Jdt.12.6",
   "lean --run Lookup.lean story it \"Four anchors in the dark\"",
   "lean --run Lookup.lean waters he \"Ships & boats\" jonah",
   "lean --run Lookup.lean name Jonas",
@@ -205,6 +206,9 @@ private def displayEdition (lang : Version) (s : Ref) : IO Unit := do
       line "Douay index" (v.names.map Key.id)
       line "Arguments" ((arguments r).map fun a => a.name.toString)
   line "Local arguments" ((Bible.Versions.additional lang s).map fun a => a.name.toString)
+  if let some l := Bible.Editions.find shelf.texts lang s then
+    line "Marked forms" (l.wording.rest.map fun f => f.1.word)
+  line "Edition readings" ((Bible.Variants.supplement lang s).map fun a => a.name.toString)
   match lang with
   | .he =>
     for (r,item) in Bible.Editions.contextual .he s do
@@ -214,6 +218,22 @@ private def displayEdition (lang : Version) (s : Ref) : IO Unit := do
   | .it => quotations (Bible.Versions.atTranslation .it s)
   | .ru => quotations (Bible.Versions.atTranslation .ru s)
   | .el => pure ()
+
+private def displaySubject (lang : Version) (key : Key) (s : Ref) : IO Unit := do
+  unless key ∈ (shelf.note lang s).names do
+    throw (IO.userError s!"No entry for {key.id} at {lang.code} {s.code}")
+  sourceLine lang s
+  if let some l := Bible.Editions.find shelf.texts lang s then
+    line "Marked forms" ((l.wording.formsFor key).map Form.word)
+  if key.isSubject then
+    let hits := Bible.Variants.direct shelf lang key s
+    line "Direct arguments" (hits.map fun a => a.name.toString)
+  else IO.println "Title index"
+  let note := shelf.note lang s
+  line "Water" (note.waters.map Topic.label)
+  let episodes := (note.anchors s.book).filterMap fun anchor =>
+    stories.find? (fun e => e.refs.head? == some anchor)
+  line "Episodes" (episodes.map Episode.title)
 
 private def parallelLines (src dst : String) (r : Ref) : IO Unit := do
   if src == "en" then
@@ -251,12 +271,20 @@ private def editionWaters (lang : Version) (label : String) (id : Option String)
       if !hits.isEmpty then
         line s!"{lead} · Douay {r.code}" (hits.map fun m => m.name.toString)
         listed := true
-    -- Keep a local index hit visible even when no Douay argument
-    -- explicitly names the selected key and shares this water topic.
-    unless listed do
-      let hits := Bible.Versions.additional lang s
+    -- The local topic or subject may be absent from the Douay index.
+    -- Preserve the source of each argument and avoid duplicate results.
+    let localItems := Bible.Variants.supplement lang s ++ Bible.Versions.additional lang s
+    let extra := match key with
+      | none => localItems
+      | some k => localItems.filter fun item => decide (k ∈ item.keys)
+    if !extra.isEmpty then
+      line s!"{lead} · Local arguments" (extra.map fun m => m.name.toString)
+    else unless listed do
+      let hits := match key with
+        | none => Bible.Variants.readings shelf lang s
+        | some k => Bible.Variants.wet shelf lang k topic s
       if hits.isEmpty then IO.println s!"{lead} · Local index"
-      else line s!"{lead} · Local arguments" (hits.map fun m => m.name.toString)
+      else line s!"{lead} · Passage arguments" (hits.map fun m => m.name.toString)
 
 private def findStory (title : String) : IO Episode := do
   let some s := stories.find? (fun e => e.title == title)
@@ -274,6 +302,9 @@ private def runQuery (args : List String) : IO Unit := do
   | ["parallel", src, dst, address] =>
     let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
     parallelLines src dst r
+  | ["names", label, id, address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    displaySubject (← findLanguage label) (← findProfile id).key r
   | ["names", label, id] =>
     let lang ← findLanguage label
     let key := (← findProfile id).key

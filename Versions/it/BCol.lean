@@ -78,7 +78,7 @@ def chapter3 : Page := #[
   some (translation "Ora poi rigettate anche voi tutto questo: l'ira, l'amarezza, la malizia, la maldicenza, gli osceni discorsi dalla vostra bocca." [(3,8)]),
   some (translation "Non usate bugia l'uno verso dell'altro, essendovi spogliati dell'uomo vecchio, e di tutte le opere di lui," [(3,9)]),
   some (translation "Ed essendovi rivestiti del nuovo, di quello, il quale si rinnovella a conoscimento, secondo l'immagine di colui, che lo creò:" [(3,10)]),
-  some (translation "Dove non è Greco, e Giudeo, circonciso, e incirconciso. Barbaro, e Scita, servo, e libero: ma Cristo (è) ogni cosa, ed è in tutti." [(3,11)]),
+  some (translation ⟨"Dove non è ", [(⟨"Greco", some .«greeks-nt»⟩, ", e Giudeo, circonciso, e incirconciso. Barbaro, e Scita, servo, e libero: ma Cristo (è) ogni cosa, ed è in tutti.")], false⟩ [(3,11)]),
   some (translation "Rivestitevi adunque, come eletti di Dio, santi, ed amati, di viscere di misericordia, di benignità, di umiltà, di modestia, di pazienza:" [(3,12)]),
   some (translation "Sopportandovi, gli uni gli altri, e perdonandovi scambievolmente, ove alcuno abbia da dolersi d'un altro: conforme anche il Signore a voi perdonò, così anche voi." [(3,13)]),
   some (translation "E sopra tutte queste cose conservate la carità, la quale è il vincolo della perfezione." [(3,14)]),

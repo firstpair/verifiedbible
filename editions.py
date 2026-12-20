@@ -13,6 +13,7 @@ import os
 import re
 import subprocess
 
+import edition_words
 from canon import ROOT, BOOKS, quote
 from quotations import verses
 from register import OUT, compile_lean
@@ -55,13 +56,14 @@ def point(book, ref):
     return f'({c},{v})'
 
 
-def render_line(book, row):
+def render_line(lang, book, c, v, row):
     if row is None:
         return 'none'
     text, words, refs = row
     tokens = ', '.join(map(quote, words))
     spans = ', '.join(point(book, r) for r in refs)
-    return f'some ⟨{quote(text)}, [{tokens}], [{spans}]⟩'
+    wording = edition_words.render(lang, f'{book}.{c}.{v}', text)
+    return f'some ⟨{wording}, [{tokens}], [{spans}]⟩'
 
 
 def render_book(lang, book, chapters):
@@ -73,7 +75,7 @@ def render_book(lang, book, chapters):
     for c, chapter in enumerate(chapters, 1):
         out.append(f'def chapter{c} : Page := #[')
         starts.append(len(out) + 1)
-        out.extend('  ' + render_line(book, row) + (',' if i < len(chapter) else '')
+        out.extend('  ' + render_line(lang, book, c, i, row) + (',' if i < len(chapter) else '')
                    for i, row in enumerate(chapter, 1))
         out.extend([']', ''])
     out.extend(['def volume : Text := #[', '  ' +

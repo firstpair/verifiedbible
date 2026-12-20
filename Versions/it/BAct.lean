@@ -734,7 +734,7 @@ def chapter19 : Page := #[
   some (translation "Questi erano in tutto circa dodici uomini." [(19,7)]),
   some (translation "Ed entrato nella Sinagoga parlava liberamente, disputando per tre mesi, e rendendo ragione delle cose del regno di Dio." [(19,8)]),
   some (translation "Ma indurandosi alcuni, e non credendo, e dicendo male della via del Signore dinanzi alla moltitudine, ritiratosi da coloro, segregò i discepoli, e disputava ogni di nella scuola di un certo Tiranno." [(19,9)]),
-  some (translation "E ciò fu per due anni, talmente che tutti quelli, che abitavan nell'Asia, udirono la parola del Signore e Giudei, e Greci." [(19,10)]),
+  some (translation ⟨"E ciò fu per due anni, talmente che tutti quelli, che abitavan nell'Asia, udirono la parola del Signore e Giudei, e ", [(⟨"Greci", some .«greeks-nt»⟩, ".")], false⟩ [(19,10)]),
   some (translation "E miracoli non ordinari faceva Dio per mano di Paolo:" [(19,11)]),
   some (translation "Di modo che persino portavansi ai malati i fazzoletti, e le fasce state sul corpo di lui, e partivansi da essi le malattie, e gli spiriti cattivi ne uscivano." [(19,12)]),
   some (translation "E si provarono anche alcuni di que', che andavano attorno esorcisti Giudei, ad invocare il nome del Signore Gesù sopra coloro, che avevano degli spiriti cattivi, dicendo: Vi scongiuro per quel Gesù predicato da Paolo." [(19,13)]),

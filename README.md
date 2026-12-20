@@ -16,10 +16,11 @@ python3 citations.py
 python3 psalter.py
 python3 editions.py
 python3 versions.py
+python3 variants.py
 python3 concordance.py
 ```
 
-With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last six reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
+With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last seven reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
 
 The default Lake targets include the six-edition text, the five-edition Psalm parallels, the quotation module, verse arguments and the concordance. The Python checks also validate the exported registers.
 
@@ -79,6 +80,31 @@ lean --run Lookup.lean story it "Four anchors in the dark"
 ```
 
 For repeated lookups use `lean --run Lookup.lean --batch`. Supply one tab-separated command per line. Each reply ends with `-- end of lookup --`. To regenerate the translation files after a reader change, run `python3 versions.py --generate --site ../public`. The standalone audit reconstructs each text and index from compiled Lean, checks its dimensions, compares the files and verifies that every quotation and independent reading occupies the expected position.
+
+## Subject proofs in each edition
+
+`import Variants` connects the five non-English indexes to the subjects used by the formal readings. The 142,380 specific subject links at 66,064 edition addresses have 173,891 direct links to proofs. This excludes the separate title index for Lord. The same test covers the 19,122 subject links on water passages and 2,862 in maritime episodes.
+
+```lean
+import Variants
+open Bible.Variants
+
+#check native_subject
+#check native_water
+#check native_episode
+#check distinctive
+```
+
+The first three theorems characterize membership in the respective indexes by the existence of a checked reading whose proposition uses that catalog key. The reader’s identification of an unnamed participant can be interpretive. Lean checks the premises, conclusions and keys supplied by the readings.
+
+For 375 links at 271 addresses, the key is missing from every parallel Douay index. `distinctive` requires both a marked occurrence in the local verse text and a direct reading. Some arguments already mention a person in a joint passage. Another 100 readings in `Variants` cover differences in wording and numbering. For example, in Synodal Judith 12:6 Judith asks permission of Holofernes. His subsequent order is a separate reading. Try either lookup with `LEAN_PATH=.lake/audit`.
+
+```sh
+lean --run Lookup.lean names ru holofernes Jdt.12.6
+lean --run Lookup.lean names ru ecbatana Tob.6.6
+```
+
+`Variants/Forms.tsv` records reviewed words and zero-based Unicode code point positions. Edit this file before regenerating the relevant `Editions` or `Versions` volumes. Run `python3 variants.py --generate --site ../public` after the volume checks. The audit compares all direct proofs, marked words, water tags and episode anchors in the compiled library with the reader. The standalone check uses the checked-in manifest.
 
 ## Hebrew Psalms and parallel verses
 

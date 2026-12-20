@@ -18,15 +18,22 @@ def Language.code : Language → String
   | .he => "he"
   | .el => "el"
 
+/-- Plain verses retain the entire string in the opening field.
+Marked verses keep the same lossless representation as the Douay text. -/
+scoped instance : Coe String Wording where
+  coe s := ⟨s, [], false⟩
+
 /-- Preserve the complete text. Hebrew and Aramaic use the consonant
 words of the quotation register. Greek keeps the space-delimited forms,
 including the brackets around closing notes. Translations can use
 this same address format with their own language identifiers. -/
 structure Line where
-  text : String
+  wording : Wording
   words : List String
   parallels : List (Nat × Nat)
   deriving Repr
+
+def Line.text (l : Line) := l.wording.text
 
 def Line.douay (l : Line) (b : Book) : List Ref :=
   l.parallels.map fun p => ⟨b, p.1, p.2⟩

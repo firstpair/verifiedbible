@@ -247,7 +247,7 @@ def chapter13 : Page := #[
   some (translation "indicavit mihi in toto orbe terrarum populum esse dispersum, qui novis uteretur legibus, et, contra omnium gentium consuetudinem faciens, regum jussa contemneret, et universarum concordiam nationum sua dissensione violaret." [(13,4)]),
   some (translation "Quod cum didicissemus, videntes unam gentem rebellem adversus omne hominum genus perversis uti legibus, nostrisque jussionibus contraire, et turbare subjectarum nobis provinciarum pacem atque concordiam," [(13,5)]),
   some (translation "jussimus ut quoscumque Aman, qui omnibus provinciis præpositus est et secundus a rege, et quem patris loco colimus, monstraverit, cum conjugibus ac liberis deleantur ab inimicis suis, nullusque eorum misereatur, quartadecima die duodecimi mensis Adar anni præsentis:" [(13,6)]),
-  some (translation "ut nefarii homines uno die ad inferos descendentes, reddant imperio nostro pacem, quam turbaverant. Pergensque Mardochæus, fecit omnia quæ ei mandaverat Esther." [(13,7)]),
+  some (translation ⟨"ut nefarii homines uno die ad inferos descendentes, reddant imperio nostro pacem, quam turbaverant. Pergensque ", [(⟨"Mardochæus", some .«mordecai»⟩, ", fecit omnia quæ ei mandaverat "), (⟨"Esther", some .«esther»⟩, ".")], false⟩ [(13,7)]),
   some (translation "Mardochæus autem deprecatus est Dominum, memor omnium operum ejus," [(13,8)]),
   some (translation "et dixit: Domine, Domine rex omnipotens, in ditione enim tua cuncta sunt posita, et non est qui possit tuæ resistere voluntati, si decreveris salvare Israël." [(13,9)]),
   some (translation "Tu fecisti cælum et terram, et quidquid cæli ambitu continetur." [(13,10)]),

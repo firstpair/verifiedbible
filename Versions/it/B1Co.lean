@@ -33,7 +33,7 @@ def chapter1 : Page := #[
   some (translation "Conciossiachè dopo che nella sapienza di Dio il mondo non conobbe Dio per mezzo della sapienza: piacque a Dio di salvare i credenti per mezzo della stoltezza della predicazione." [(1,21)]),
   some (translation "Dappoiché e i Giudei chieggono i miracoli, e i Greci cercano la sapienza:" [(1,22)]),
   some (translation "Ma noi predichiamo Cristo crocifisso: scandalo pe' Giudei, stoltezza pe' Gentili;" [(1,23)]),
-  some (translation "Per quegli poi, che sono chiamati e Giudei, e Gentili, Cristo virtù di Dio, e sapienza di Dio:" [(1,24)]),
+  some (translation ⟨"Per quegli poi, che sono chiamati e Giudei, e ", [(⟨"Gentili", some .«gentile»⟩, ", Cristo virtù di Dio, e sapienza di Dio:")], false⟩ [(1,24)]),
   some (translation "Perocché la stoltezza di Dio è più saggia degli uomini: e la debolezza di Dio, è più robusta degli uomini." [(1,25)]),
   some (translation "Imperocché considerate la vostra vocazione, o fratelli, come non molti sapienti secondo la carne, non molti potenti, non molti nobili:" [(1,26)]),
   some (translation "Ma le cose stolte del mondo elesse Dio per confondere i sapienti: e le cose deboli del mondo elesse Dio per confonder le forti:" [(1,27)]),
