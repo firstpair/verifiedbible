@@ -203,16 +203,19 @@ theorem lastDays (away : Catalog.Entry → Nat → Prop)
     away Catalog.moab a ∧ ¬ (∀ t, a ≤ t → away Catalog.moab t) := by
   grind
 
-/-! Jer.49.1 Jer.49.2 Jer.49.3 | israel gad ammon heshbon ai-h5857h | What is presupposed by the question about possessing Gad’s towns?
-The address to Ammon asks whether Israel lacks an heir and promises a reversal of possession. Hesebon is called to lament over Hai. Possession by an outsider cannot by itself establish the extinction of the heirs. -/
+/-! Jer.49.1 Jer.49.2 Jer.49.3 | ammon rabbah israel gad heshbon ai-h5857h | What is presupposed by the question about possessing Gad’s towns?
+The address to Ammon asks whether Israel lacks an heir and predicts a reversal at Rabbath. Hesebon is called to lament over Hai. Conquest alone cannot establish that a family has no heir. -/
 theorem gad (heir : Talmud.Person → Talmud.Person → Prop)
     (holds : Catalog.Entry → Talmud.Person → Prop)
     (cries : Catalog.Entry → Catalog.Entry → Prop)
+    (capital : Catalog.Entry → Catalog.Entry)
+    (city : capital Catalog.ammon = Catalog.rabbah)
     (inheritance : heir Catalog.israel Catalog.gad)
     (occupation : holds Catalog.ammon Catalog.gad)
     (news : cries Catalog.heshbon Catalog.«ai-h5857h») :
-    cries Catalog.heshbon Catalog.«ai-h5857h» ∧ ¬ (holds Catalog.ammon Catalog.gad → ¬ heir Catalog.israel Catalog.gad) := by
-  grind
+    capital Catalog.ammon ≠ Catalog.heshbon ∧ cries Catalog.heshbon Catalog.«ai-h5857h» ∧ ¬ (holds Catalog.ammon Catalog.gad → ¬ heir Catalog.israel Catalog.gad) := by
+  rw [city]
+  exact ⟨by decide,news,fun h => h occupation inheritance⟩
 
 /-! Jer.49.4 Jer.49.5 Jer.49.6 | ammon | When is the return of Ammon’s captives compatible with the lack of anyone gathering them?
 The boast in valleys and treasure is followed by fear on every side. The promise of return is expressly later. A universal claim of abandonment extending beyond the flight would contradict the promise. -/

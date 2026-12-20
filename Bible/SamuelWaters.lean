@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.SamuelWaters
 
 /-! 1Sa.5.6 1Sa.6.9 1Sa.11.3 1Sa.11.7 1Sa.27.1 2Sa.21.5 1Ki.1.3 2Ki.10.32 1Ch.21.12 | israel | Does the word “coasts” locate a scene at the sea?
@@ -80,10 +82,15 @@ theorem naming (normalize : String → String)
     normalize "Baal Pharisim" = normalize "Baalpharasim" ∧ "Baal Pharisim" ≠ "Baalpharasim" :=
   ⟨samuel.trans chronicles.symm,by decide⟩
 
-/-! 2Sa.12.27 2Sa.12.28 | joab david | Why distinguish the report about the city of waters from the credit for taking it?
-Joab’s message assumes that completing the capture himself would bring him the credit. If credit to Joab is excluded under this assumption, so is completion by Joab alone. -/
-theorem credit (complete credited : Prop) (reason : complete → credited) :
-    ¬ credited → ¬ complete := fun avoid finish => avoid (reason finish)
+/-! 2Sa.12.26 2Sa.12.27 2Sa.12.28 2Sa.12.29 | joab david rabbah | Why distinguish the report about the city of waters from the credit for taking it?
+Joab’s message to David about Rabbath distinguishes the siege from its completion. If finishing the capture alone would give Joab the credit and he wants to avoid that result, he must leave the last step to someone else. -/
+theorem credit (report : Talmud.Person → Talmud.Person → Catalog.Entry)
+    (city : report Catalog.joab Catalog.david = Catalog.rabbah)
+    (complete credited : Talmud.Person → Catalog.Entry → Prop)
+    (reason : complete Catalog.joab Catalog.rabbah → credited Catalog.joab Catalog.rabbah) :
+    ¬ credited Catalog.joab (report Catalog.joab Catalog.david) → ¬ complete Catalog.joab Catalog.rabbah := by
+  rw [city]
+  exact fun avoid finish => avoid (reason finish)
 
 /-! 2Sa.14.14 | david absalom | Can the image of water lost in the ground rule out recalling an exile?
 The woman distinguishes mortality from banishment. In a model where the dead cannot return but a living exile can, the exile cannot belong to the first class. -/

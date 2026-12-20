@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 
 namespace Bible.Fleets
 
@@ -8,11 +10,18 @@ theorem coast {Tribe : Type} (coast : Tribe → Prop) (z a : Tribe)
     ¬ ∀ x y, coast x → coast y → x = y :=
   fun unique => different (unique z a zabulon aser)
 
-/-! Deu.28.68 |  | Does being offered for sale after the voyage imply that a sale is completed?
-The warning includes the offer and the absence of buyers. A completed sale would require a buyer. -/
-theorem sale (offered buyer sold : Prop) (offer : offered) (none : ¬ buyer)
-    (necessary : sold → buyer) : offered ∧ ¬ sold :=
-  ⟨offer, fun sale => none (necessary sale)⟩
+/-! Deu.28.68 | israel egypt | Does being offered for sale after the voyage imply that a sale is completed?
+The travelers reach Egypt in the warning and are offered for sale there. A sale would require a buyer at that destination. Use the reported lack of buyers to rule out a completed sale within this scene. -/
+theorem sale (destination : Talmud.Person → Catalog.Entry)
+    (voyage : destination Catalog.israel = Catalog.egypt)
+    (offered sold : Talmud.Person → Catalog.Entry → Prop)
+    (buys : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
+    (offer : offered Catalog.israel Catalog.egypt)
+    (none : ¬ ∃ p, buys p Catalog.israel Catalog.egypt)
+    (required : ∀ site, sold Catalog.israel site → ∃ p, buys p Catalog.israel site) :
+    offered Catalog.israel (destination Catalog.israel) ∧ ¬ sold Catalog.israel (destination Catalog.israel) := by
+  rw [voyage]
+  exact ⟨offer,fun sale => none (required _ sale)⟩
 
 /-! 1Ki.5.9 2Ch.2.16 | hiram solomon joppa jerusalem | Which handover connects the sea journey to Jerusalem?
 In Kings the place for taking the floats apart is to be designated. Chronicles names Joppe and gives the onward journey to the recipient. The combined delivery plan needs both legs. -/

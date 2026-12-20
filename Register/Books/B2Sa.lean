@@ -368,10 +368,10 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.Comparisons.meal, []⟩,
   ⟨reading% Bible.TwoSamuelAgreements.comforted, [reading% Bible.TwoSamuelAgreements.noChange]⟩,
   ⟨reading% Bible.TwoSamuelHouse.amiable, []⟩,
-  ⟨reading% Bible.TwoSamuelHouse.crown, []⟩,
+  ⟨reading% Bible.SamuelWaters.credit, [reading% Bible.TwoSamuelHouse.crown]⟩,
   ⟨reading% Bible.SamuelWaters.credit, []⟩,
   ⟨reading% Bible.SamuelWaters.credit, []⟩,
-  ⟨reading% Bible.TwoSamuelHouse.crown, []⟩,
+  ⟨reading% Bible.SamuelWaters.credit, [reading% Bible.TwoSamuelHouse.crown]⟩,
   ⟨reading% Bible.TwoSamuelHouse.crown, []⟩,
   ⟨reading% Bible.TwoSamuelHouse.crown, []⟩
 ]

@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BNeh
 import Bible.BeyondTheRiver
+import Bible.DutiesOfIsrael
 import Bible.Fishing
 import Bible.FishingAccounts
 import Bible.GateAgreements
@@ -439,8 +440,8 @@ def chapter12 : Array Bundle := #[
 ]
 
 def chapter13 : Array Bundle := #[
-  ⟨reading% Bible.NehemiahLaw.notEnter, []⟩,
-  ⟨reading% Bible.GateAgreements.welcome, [reading% Bible.Gates.reversal, reading% Bible.NehemiahLaw.notEnter]⟩,
+  ⟨reading% Bible.DutiesOfIsrael.hired, [reading% Bible.NehemiahLaw.notEnter]⟩,
+  ⟨reading% Bible.DutiesOfIsrael.hired, [reading% Bible.GateAgreements.welcome, reading% Bible.Gates.reversal, reading% Bible.NehemiahLaw.notEnter]⟩,
   ⟨reading% Bible.NehemiahLaw.notEnter, []⟩,
   ⟨reading% Bible.NehemiahLaw.castOut, []⟩,
   ⟨reading% Bible.NehemiahLaw.castOut, []⟩,

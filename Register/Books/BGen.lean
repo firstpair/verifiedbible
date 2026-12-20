@@ -19,6 +19,7 @@ import Bible.CatholicLetters
 import Bible.Comparisons
 import Bible.Covenant
 import Bible.CrossingAgreements
+import Bible.DeuteronomyCommand
 import Bible.DoveAgreements
 import Bible.EarlyPsalmAgreements
 import Bible.EphesianWitnesses
@@ -1677,19 +1678,19 @@ def chapter46 : Array Bundle := #[
   ⟨reading% Bible.GenesisEgypt.liaThirtyThree, [reading% Bible.JosephHouse.beforeTheJourney]⟩,
   ⟨reading% Bible.GenesisEgypt.liaThirtyThree, []⟩,
   ⟨reading% Bible.GenesisEgypt.liaThirtyThree, []⟩,
-  ⟨reading% Bible.GenesisEgypt.liaThirtyThree, [reading% Bible.GenesisPatriarchsAgreements.signs, reading% Bible.JosephHouse.twoReturns]⟩,
+  ⟨reading% Bible.DeuteronomyCommand.seventySouls, [reading% Bible.GenesisEgypt.liaThirtyThree, reading% Bible.GenesisPatriarchsAgreements.signs, reading% Bible.JosephHouse.twoReturns]⟩,
   ⟨reading% Bible.GenesisEgypt.othersThirtySeven, []⟩,
   ⟨reading% Bible.GenesisEgypt.othersThirtySeven, []⟩,
-  ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts]⟩,
+  ⟨reading% Bible.DeuteronomyCommand.seventySouls, [reading% Bible.GenesisEgypt.othersThirtySeven, reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts]⟩,
   ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.GenesisEgypt.sixtySix, reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts, reading% Bible.JosephHouse.bornThere]⟩,
   ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.GenesisEgypt.sixtySix, reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts, reading% Bible.JosephHouse.bornThere]⟩,
   ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts, reading% Bible.JosephHouse.bornThere]⟩,
-  ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts, reading% Bible.JosephHouse.bornThere]⟩,
+  ⟨reading% Bible.DeuteronomyCommand.seventySouls, [reading% Bible.GenesisEgypt.othersThirtySeven, reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts, reading% Bible.JosephHouse.bornThere]⟩,
   ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts]⟩,
   ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts]⟩,
-  ⟨reading% Bible.GenesisEgypt.othersThirtySeven, [reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts]⟩,
-  ⟨reading% Bible.ActsStephen.householdNumbers, [reading% Bible.GenesisEgypt.sixtySix, reading% Bible.JosephHouse.beforeTheJourney, reading% Bible.JosephHouse.twoReturns]⟩,
-  ⟨reading% Bible.ActsReadings.household, [reading% Bible.ActsStephen.householdNumbers, reading% Bible.GenesisEgypt.sixtySix, reading% Bible.GenesisPatriarchsAgreements.signs, reading% Bible.JosephHouse.beforeTheJourney, reading% Bible.JosephHouse.bornThere]⟩,
+  ⟨reading% Bible.DeuteronomyCommand.seventySouls, [reading% Bible.GenesisEgypt.othersThirtySeven, reading% Bible.JosephHouse.twoReturns, reading% Bible.JosephHouse.twoGifts]⟩,
+  ⟨reading% Bible.ActsStephen.householdNumbers, [reading% Bible.DeuteronomyCommand.seventySouls, reading% Bible.GenesisEgypt.sixtySix, reading% Bible.JosephHouse.beforeTheJourney, reading% Bible.JosephHouse.twoReturns]⟩,
+  ⟨reading% Bible.ActsReadings.household, [reading% Bible.ActsStephen.householdNumbers, reading% Bible.DeuteronomyCommand.seventySouls, reading% Bible.GenesisEgypt.sixtySix, reading% Bible.GenesisPatriarchsAgreements.signs, reading% Bible.JosephHouse.beforeTheJourney, reading% Bible.JosephHouse.bornThere]⟩,
   ⟨reading% Bible.GenesisEgypt.apart, []⟩,
   ⟨reading% Bible.GenesisEgypt.apart, []⟩,
   ⟨reading% Bible.GenesisEgypt.apart, []⟩,

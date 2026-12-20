@@ -132,7 +132,9 @@ def check(source, compiled=False):
         run(['lean', '-j2', '-o', str(obj), str(source)], stdout=subprocess.PIPE)
     audit=''.join('#print axioms '+entry['theorem']+'\n' for entry in entries)
     dependencies=dependency_check(entries)
-    code=('import Lean\n' if dependencies else '') + f'import Register.Keys\nimport Bible.{source.stem}\n'
+    # Register.Keys already imports Command and FoldConsts for both checks.
+    # Loading the full compiler for each module can exhaust open files.
+    code=f'import Register.Keys\nimport Bible.{source.stem}\n'
     if source.stem == "JubileeCycle":
         code += """
 #eval IO.println ("harvests:" ++ String.intercalate "," ((List.range 50).map
@@ -178,7 +180,7 @@ def check(source, compiled=False):
 #eval IO.println ("ship:" ++ String.intercalate "," ([false,true].map fun b =>
   toString (Talmud.WhatIsSoldWithAShip.soldItems 4 3 b)))
 """
-    result=run(['lean','--stdin'],input=code+'\n'+audit+dependencies+direct_check(entries)+truth_tables(entries),stdout=subprocess.PIPE)
+    result=run(['lean','-j2','--stdin'],input=code+'\n'+audit+dependencies+direct_check(entries)+truth_tables(entries),stdout=subprocess.PIPE)
     attach_direct(entries,result.stdout)
     attach_tables(entries,result.stdout)
     if source.stem == "Ruth":

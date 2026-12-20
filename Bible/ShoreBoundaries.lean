@@ -34,9 +34,9 @@ theorem corner (southern eastern : Catalog.Entry → Prop)
     (endPoint : eastern Catalog.«salt-sea») : ∃ p, southern p ∧ eastern p ∧ p.slug ∉ [Catalog.zin.slug,Catalog.edom.slug,Catalog.jordan.slug,Catalog.«beth-hoglah».slug] := by
   exact ⟨_,start,endPoint,by decide⟩
 
-/-! Num.34.5 Num.34.6 Num.34.7 Jos.15.4 | azmon brook-of-egypt great-sea hermon-mount | Where does the end of the southern description become the starting point for the north?
-Both boundary lists reach the great sea through Asemona and the torrent of Egypt. Numbers follows the western edge and begins its northern description from the same sea. The highest mountain is indexed under Hermon. -/
-theorem boundary : [Catalog.azmon,Catalog.«brook-of-egypt»,Catalog.«great-sea»].getLast? = [Catalog.«great-sea»,Catalog.«hermon-mount»].head? ∧ Catalog.«great-sea» ≠ Catalog.«hermon-mount» := by
+/-! Num.34.5 Num.34.6 Num.34.7 Jos.15.4 | azmon brook-of-egypt great-sea hor-north | Where does the end of the southern description become the starting point for the north?
+Both boundary lists reach the great sea through Asemona and the torrent of Egypt. Numbers follows the western edge and begins its northern description from the same sea. The northern mountain has its own entry for Hor, distinct from the mountain by Edom. -/
+theorem boundary : [Catalog.azmon,Catalog.«brook-of-egypt»,Catalog.«great-sea»].getLast? = [Catalog.«great-sea»,Catalog.«hor-north»].head? ∧ Catalog.«great-sea» ≠ Catalog.«hor-north» := by
   decide
 
 /-! Deu.1.7 Deu.11.24 Jos.1.4 | amorites arabah shephelah negeb canaan lebanon great-sea heth euphrates | Which northern and western markers persist in the two statements of extent?

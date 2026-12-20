@@ -128,26 +128,26 @@ theorem fewLevites (levites : Talmud.Person → List Talmud.Person)
   rw [songs,lev,gates,roll,royal]
   decide
 
-/-! Ezr.2.59 Ezr.2.60 Ezr.2.61 Ezr.2.62 Ezr.2.63 | tel-melah tel-harsha cherub addan immer-h0564i israel delaiah tobiah-h2900h nekoda-h5353h habaiah hakkoz barzillai-h1271i barzillai gilead | Which two enquiries into ancestry are separate?
+/-! Ezr.2.59 Ezr.2.60 Ezr.2.61 Ezr.2.62 Ezr.2.63 | tel-melah tel-harsha cherub addan immer-h0564i israel delaiah tobiah-h2900h nekoda-h5353h habaiah hakkoz barzillai-h1271i barzillai gileadites | Which two enquiries into ancestry are separate?
 Five localities and three families come first. In the following priestly enquiry the name Berzellai is shared with the Galaadite by marriage. The name alone cannot supply the missing record of priesthood. -/
 theorem noRecord (places : List Catalog.Entry)
     (families : Talmud.Person → List Talmud.Person)
     (priests : List Talmud.Person)
     (namedFor : Talmud.Person → Talmud.Person)
-    (home : Talmud.Person → Catalog.Entry)
+    (people : Talmud.Person → Catalog.Entry)
     (origins : places = [Catalog.«tel-melah»,Catalog.«tel-harsha»,Catalog.cherub,Catalog.addan,Catalog.«immer-h0564i»])
     (claims : families Catalog.israel = [Catalog.delaiah,Catalog.«tobiah-h2900h»,Catalog.«nekoda-h5353h»])
     (roll : priests = [Catalog.habaiah,Catalog.hakkoz,Catalog.«barzillai-h1271i»])
     (name : namedFor Catalog.«barzillai-h1271i» = Catalog.barzillai)
-    (land : home Catalog.barzillai = Catalog.gilead)
+    (peopleOf : people Catalog.barzillai = Catalog.gileadites)
     (record accepted : Talmud.Person → Prop)
     (rule : ∀ p ∈ priests, accepted p → record p)
     (missing : ∀ p ∈ priests, ¬ record p) :
-    places.length = 5 ∧ (families Catalog.israel).length = 3 ∧ home (namedFor Catalog.«barzillai-h1271i») = Catalog.gilead ∧
+    places.length = 5 ∧ (families Catalog.israel).length = 3 ∧ people (namedFor Catalog.«barzillai-h1271i») = Catalog.gileadites ∧
     namedFor Catalog.«barzillai-h1271i» ∉ priests ∧ ¬ accepted Catalog.«barzillai-h1271i» := by
   have member : Catalog.«barzillai-h1271i» ∈ priests := by rw [roll]; decide
   have denied : ¬ accepted Catalog.«barzillai-h1271i» := fun a => missing _ member (rule _ member a)
-  rw [origins,claims,name,land,roll]
+  rw [origins,claims,name,peopleOf,roll]
   exact ⟨rfl,rfl,rfl,by decide,denied⟩
 
 /-! Ezr.2.64 Ezr.2.65 Ezr.2.66 Ezr.2.67 |  | Do the numbered entries account for the assembly?

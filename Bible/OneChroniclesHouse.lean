@@ -62,16 +62,19 @@ theorem help (strong helps : Bool) (h : helps = strong) (hs : strong = true) : h
 Seven thousand chariots and forty thousand footmen, with Sophach their general. -/
 theorem syrians : 7000 + 40000 = 47000 := by decide
 
-/-! 1Ch.20.1 1Ch.20.2 1Ch.20.3 | joab ammon david jerusalem | Does the gold weight give the weight of the entire crown?
+/-! 1Ch.20.1 1Ch.20.2 1Ch.20.3 | ammon rabbah joab david jerusalem | Does the gold weight give the weight of the entire crown?
 Joab attacks Rabba of Ammon while David remains in Jerusalem. The crown is reported with a talent of gold and precious stones. Counting the gold alone gives a strict lower bound if the stones have positive weight in the same units. -/
 theorem crown (attacks stays : Talmud.Person → Catalog.Entry → Prop)
-    (expedition : attacks Catalog.joab Catalog.ammon)
+    (capital : Catalog.Entry → Catalog.Entry)
+    (city : capital Catalog.ammon = Catalog.rabbah)
+    (expedition : attacks Catalog.joab Catalog.rabbah)
     (home : stays Catalog.david Catalog.jerusalem)
     (talent gold stones total : Nat)
     (report : gold = talent)
     (gems : 0 < stones)
     (parts : gold + stones ≤ total) :
-    ∃ commander king, attacks commander Catalog.ammon ∧ stays king Catalog.jerusalem ∧ commander ≠ king ∧ talent < total := by
+    ∃ commander king, attacks commander (capital Catalog.ammon) ∧ stays king Catalog.jerusalem ∧ commander ≠ king ∧ talent < total := by
+  rw [city]
   exact ⟨_,_,expedition,home,by decide,by omega⟩
 
 /-! 1Ch.20.4 1Ch.20.5 1Ch.20.6 1Ch.20.7 | sibbecai saph elhanan lahmi jonathan-shimeah huge-man shimeah gezer hushathites philistia rapha gath goliath jaare-oregim david israel | Which of the three encounters gives the count of fingers and toes?

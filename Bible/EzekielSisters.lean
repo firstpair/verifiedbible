@@ -187,14 +187,18 @@ theorem escape (arrives speaks : Nat → Prop)
   obtain ⟨d,h⟩ := message
   exact ⟨d,h,fun mute => mute d (Nat.le_refl d) (opened d h)⟩
 
-/-! Ezk.25.1 Ezk.25.2 Ezk.25.3 Ezk.25.4 Ezk.25.5 Ezk.25.6 Ezk.25.7 | ammon israel judah east | Who benefits from the fruit and milk after Ammon rejoices at the losses of its neighbours?
-Gloating over the sanctuary, Israel’s waste and Juda’s captivity is followed by appropriation of the produce by people of the east. Rabbath, indexed under Ammon, becomes a camel stable. Those rejoicing and those who enjoy the produce are different groups. -/
+/-! Ezk.25.1 Ezk.25.2 Ezk.25.3 Ezk.25.4 Ezk.25.5 Ezk.25.6 Ezk.25.7 | ammon israel judah east rabbah | Who benefits from the fruit and milk after Ammon rejoices at the losses of its neighbours?
+Gloating over Israel and Juda is followed by people of the east enjoying the produce. The oracle assigns the city of Rabbath to camels and the land of Ammon to flocks. -/
 theorem ammon (mocks : Catalog.Entry → Talmud.Person → Prop)
     (enjoys : Catalog.Entry → Catalog.Entry → Prop)
+    (rest : Catalog.Entry → String)
     (disdain : mocks Catalog.ammon Catalog.israel ∧ mocks Catalog.ammon Catalog.judah)
-    (fruit : enjoys Catalog.east Catalog.ammon) :
-    ∃ p, mocks Catalog.ammon Catalog.israel ∧ mocks Catalog.ammon Catalog.judah ∧ enjoys p Catalog.ammon ∧ p.slug ≠ Catalog.ammon.slug := by
-  exact ⟨_,disdain.1,disdain.2,fruit,by decide⟩
+    (fruit : enjoys Catalog.east Catalog.ammon)
+    (city : rest Catalog.rabbah = "camels")
+    (country : rest Catalog.ammon = "flocks") :
+    rest Catalog.rabbah ≠ rest Catalog.ammon ∧ ∃ p, mocks Catalog.ammon Catalog.israel ∧ mocks Catalog.ammon Catalog.judah ∧ enjoys p Catalog.ammon ∧ p ≠ Catalog.ammon := by
+  rw [city,country]
+  exact ⟨by decide,_,disdain.1,disdain.2,fruit,by decide⟩
 
 /-! Ezk.25.8 Ezk.25.9 Ezk.25.10 Ezk.25.11 | moab judah seir beth-jeshimoth baal-meon kiriathaim ammon east | Which three cities belong to the exposed flank in the oracle concerning Moab?
 Moab and Seir speak of Juda as like the other nations. Three cities mark the opening of Moab’s flank. Ammon and the people of the east enter the description of the transfer. Neither belongs among those three city names. -/

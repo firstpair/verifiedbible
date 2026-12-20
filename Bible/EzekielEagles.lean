@@ -223,12 +223,17 @@ theorem gates (ready : Nat → Bool → Prop)
   intro g side
   cases side <;> simp [(both g).1,(both g).2]
 
-/-! Ezk.21.18 Ezk.21.19 Ezk.21.20 Ezk.21.21 Ezk.21.22 Ezk.21.23 Ezk.21.24 | babylon ammon jerusalem judah | Which city is selected at the fork in the king of Babylon’s route?
+/-! Ezk.21.18 Ezk.21.19 Ezk.21.20 Ezk.21.21 Ezk.21.22 Ezk.21.23 Ezk.21.24 | ammon rabbah babylon jerusalem judah | Which city is selected at the fork in the king of Babylon’s route?
 Both roads leave the same land. One leads to Rabbath of Ammon and the other to Jerusalem in Juda. The right-hand lot points to Jerusalem and its siege. The reaction of those who doubt the omen changes neither endpoint nor the direction recorded. -/
-theorem fork :
-    let roads := [(Catalog.babylon.slug,Catalog.ammon.slug),(Catalog.babylon.slug,Catalog.jerusalem.slug)]
-  let right := (Catalog.judah.slug,Catalog.jerusalem.slug)
-  (roads.map Prod.fst).eraseDups = [Catalog.babylon.slug] ∧ roads.filter (fun r => r.2 == right.2) = [(Catalog.babylon.slug,Catalog.jerusalem.slug)] ∧ right.1 ≠ Catalog.ammon.slug := by
+theorem fork (capital : Catalog.Entry → Catalog.Entry)
+    (ammon : capital Catalog.ammon = Catalog.rabbah)
+    (roads : List (Catalog.Entry × Catalog.Entry))
+    (split : roads = [(Catalog.babylon,capital Catalog.ammon),(Catalog.babylon,Catalog.jerusalem)])
+    (chosen : Talmud.Person → Catalog.Entry)
+    (right : chosen Catalog.judah = Catalog.jerusalem) :
+    (roads.map Prod.fst).eraseDups = [Catalog.babylon] ∧
+  roads.filter (fun r => r.2 == chosen Catalog.judah) = [(Catalog.babylon,Catalog.jerusalem)] ∧ chosen Catalog.judah ≠ Catalog.rabbah := by
+  rw [split,ammon,right]
   decide
 
 /-! Ezk.21.25 Ezk.21.26 Ezk.21.27 | israel | Does removal of the crown identify the next holder immediately?

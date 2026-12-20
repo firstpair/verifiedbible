@@ -334,7 +334,7 @@ theorem people (seat : Talmud.Person → Catalog.Entry)
   rw [entries,returns,king,province,roll]
   decide
 
-/-! Neh.7.39 Neh.7.40 Neh.7.41 Neh.7.42 Neh.7.43 Neh.7.44 Neh.7.45 Neh.7.46 Neh.7.47 Neh.7.48 Neh.7.49 Neh.7.50 Neh.7.51 Neh.7.52 Neh.7.53 Neh.7.54 Neh.7.55 Neh.7.56 Neh.7.57 Neh.7.58 Neh.7.59 Neh.7.60 Neh.7.61 Neh.7.62 Neh.7.63 Neh.7.64 Neh.7.65 | jedaiah-h3048h jeshua-h3442g immer pashhur harim levi jeshua kadmiel hodaviah asaph akkub ater-h0333h hatita shallum-h7967m shobai talmon hasupha nathinites-temple tabbaoth ziha hagabah keros lebanah padon shalmai siaha gahar giddel hanan-h2605j nekoda reaiah rezin-h7526h gazzam paseah uzza besai meunim nephushesim bakbuk hakupha harhur bazluth harsha mehida barkos sisera-h5516h temah hatipha neziah peruda solomon sophereth sotai darkon giddel-h1435h jaalah ami hattil pochereth-hazzebaim shephatiah-h8203m addan cherub immer-h0564i israel tel-harsha tel-melah delaiah nekoda-h5353h tobiah-h2900h barzillai barzillai-h1271i gilead habaiah hakkoz | Can the list after Senaa be totalled without counting every named household as a separate number?
+/-! Neh.7.39 Neh.7.40 Neh.7.41 Neh.7.42 Neh.7.43 Neh.7.44 Neh.7.45 Neh.7.46 Neh.7.47 Neh.7.48 Neh.7.49 Neh.7.50 Neh.7.51 Neh.7.52 Neh.7.53 Neh.7.54 Neh.7.55 Neh.7.56 Neh.7.57 Neh.7.58 Neh.7.59 Neh.7.60 Neh.7.61 Neh.7.62 Neh.7.63 Neh.7.64 Neh.7.65 | jedaiah-h3048h jeshua-h3442g immer pashhur harim levi jeshua kadmiel hodaviah asaph akkub ater-h0333h hatita shallum-h7967m shobai talmon hasupha nathinites-temple tabbaoth ziha hagabah keros lebanah padon shalmai siaha gahar giddel hanan-h2605j nekoda reaiah rezin-h7526h gazzam paseah uzza besai meunim nephushesim bakbuk hakupha harhur bazluth harsha mehida barkos sisera-h5516h temah hatipha neziah peruda solomon sophereth sotai darkon giddel-h1435h jaalah ami hattil pochereth-hazzebaim shephatiah-h8203m addan cherub immer-h0564i israel tel-harsha tel-melah delaiah nekoda-h5353h tobiah-h2900h barzillai barzillai-h1271i gileadites habaiah hakkoz | Can the list after Senaa be totalled without counting every named household as a separate number?
 Four priestly entries give 4,289. The next three counts cover the Levites, the children of Asaph and six families of porters. The Nathinites share a total with the children of Solomon’s servants. The last 642 are followed by a priestly claim without a number. The nine figures give 5,683. -/
 theorem others (rows : List (List (Sum Talmud.Person Catalog.Entry)))
     (entries : rows = [
@@ -362,7 +362,7 @@ theorem others (rows : List (List (Sum Talmud.Person Catalog.Entry)))
      [.inr Catalog.«nathinites-temple»,.inl Catalog.solomon],
      [.inr Catalog.addan,.inr Catalog.cherub,.inr Catalog.«immer-h0564i»,.inl Catalog.israel,.inr Catalog.«tel-harsha»,.inr Catalog.«tel-melah»],
      [.inl Catalog.delaiah,.inl Catalog.«nekoda-h5353h»,.inl Catalog.«tobiah-h2900h»],
-     [.inl Catalog.barzillai,.inl Catalog.«barzillai-h1271i»,.inr Catalog.gilead,.inl Catalog.habaiah,.inl Catalog.hakkoz],
+     [.inl Catalog.barzillai,.inl Catalog.«barzillai-h1271i»,.inr Catalog.gileadites,.inl Catalog.habaiah,.inl Catalog.hakkoz],
      [],
      []]) :
     rows.length = 27 ∧ (clergy.take 4).sum = 4289 ∧

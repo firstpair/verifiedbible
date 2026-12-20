@@ -4,6 +4,7 @@ import Canon.Books.BJos
 import Bible.ActsReadings
 import Bible.ActsStephen
 import Bible.Agreements
+import Bible.BeyondJordan
 import Bible.Birthright
 import Bible.BorderStreams
 import Bible.CrossingAgreements
@@ -632,7 +633,7 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.JoshuaCovenant.unawares, []⟩,
   ⟨reading% Bible.JoshuaCovenant.unawares, []⟩,
   ⟨reading% Bible.JoshuaCovenant.sixRefuge, []⟩,
-  ⟨reading% Bible.JordanLaw.refuge, []⟩,
+  ⟨reading% Bible.BeyondJordan.refuge, [reading% Bible.JordanLaw.refuge]⟩,
   ⟨reading% Bible.JoshuaCovenant.sixRefuge, []⟩
 ]
 

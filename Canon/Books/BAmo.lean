@@ -20,7 +20,7 @@ def chapter1 : Chapter := #[
   ⟨"Thus saith the Lord: For three crimes of Edom, and for four I will not convert him: because he hath pursued his brother with the sword, and hath cast off all pity, and hath carried on his fury, and hath kept his wrath to the end.", [.«edom», .«lord», .«lord-douay»], []⟩, -- Amo.1.11
   ⟨"I will send a fire into Theman: and it shall devour the houses of Bosra.", [.«bosra», .«bozrah», .«teman-h8487h», .«theman»], []⟩, -- Amo.1.12
   ⟨"Thus saith the Lord: For three crimes of the children of Ammon, and for four I will not convert him: because he hath ripped up the women with child of Galaad to enlarge his border.", [.«ammon», .«ammon-douay», .«galaad», .«gilead», .«lord», .«lord-douay»], []⟩, -- Amo.1.13
-  ⟨"And I will kindle a fire in the wall of Rabba: and it shall devour the houses thereof with shouting in the day of battle, and with a whirlwind in the day of trouble.", [.«ammon», .«rabba»], [.«Floods & storms», .«Waters of the Twelve»]⟩, -- Amo.1.14
+  ⟨"And I will kindle a fire in the wall of Rabba: and it shall devour the houses thereof with shouting in the day of battle, and with a whirlwind in the day of trouble.", [.«rabba», .«rabbah»], [.«Floods & storms», .«Waters of the Twelve»]⟩, -- Amo.1.14
   ⟨"And Melchom shall go into captivity, both he, and his princes together, saith the Lord.", [.«lord», .«lord-douay», .«melchom»], []⟩ -- Amo.1.15
 ]
 

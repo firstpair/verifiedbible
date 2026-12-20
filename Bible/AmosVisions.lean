@@ -15,9 +15,12 @@ theorem summit (voice green dry : Prop)
     (incompatible : green → ¬dry) : green → ¬voice := by
   exact fun g v => incompatible g (effect v)
 
-/-! Amo.1.4 Amo.1.5 Amo.1.7 Amo.1.8 Amo.1.10 Amo.1.12 Amo.1.14 Amo.1.15 Amo.2.2 Amo.2.3 Amo.2.5 | hazael ben-hadad-h1130i damascus gaza tyre teman-h8487h bozrah ammon moab judah jerusalem | How many fire announcements precede the address to Israel?
-The sequence runs through Damascus, Gaza, Tyre, Theman, Ammon and Moab before reaching Juda. Counting the announcements once each keeps the additional houses, rulers and captives within their own oracles. -/
-theorem fires : [Catalog.damascus.slug,Catalog.gaza.slug,Catalog.tyre.slug,Catalog.«teman-h8487h».slug,Catalog.ammon.slug,Catalog.moab.slug,Catalog.judah.slug].eraseDups.length = 7 := by
+/-! Amo.1.4 Amo.1.5 Amo.1.7 Amo.1.8 Amo.1.10 Amo.1.12 Amo.1.14 Amo.1.15 Amo.2.2 Amo.2.3 Amo.2.5 | damascus gaza tyre teman-h8487h rabbah moab judah hazael ben-hadad-h1130i bozrah jerusalem | How many fire announcements precede the address to Israel?
+Follow the fire announcements at Damascus, Gaza, Tyre, Theman, Rabba, Moab and Juda. The wall of Rabba is the target in Ammon. The additional houses and rulers are part of the respective oracles. -/
+theorem fires (targets : List (Sum Talmud.Person Catalog.Entry))
+    (sequence : targets = [.inr Catalog.damascus,.inr Catalog.gaza,.inr Catalog.tyre,.inr Catalog.«teman-h8487h»,.inr Catalog.rabbah,.inr Catalog.moab,.inl Catalog.judah]) :
+    targets.Nodup ∧ targets.length = 7 ∧ targets[4]? = some (.inr Catalog.rabbah) := by
+  rw [sequence]
   decide
 
 /-! Amo.1.7 Amo.1.8 | gaza ashdod ashkelon ekron philistia | Does the oracle stop at the wall of Gaza?

@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 namespace Bible.HarvestAndRain
 
 /-! Deu.25.13 Deu.25.14 Deu.25.15 Deu.25.16 |  | Can a larger and a smaller weight both represent the same standard?
@@ -75,10 +77,13 @@ theorem remnant (before afterCount : Nat) (ignored : Prop)
   have := warning failed
   omega
 
-/-! Deu.28.68 Deu.17.16 |  | What makes the voyage to Egypt a reversal?
-The earlier rule forbids the king to make the people return that way. The warning pictures them carried back by ship. A prohibition on imposing a journey does not establish that the journey can never occur. -/
-theorem voyage (forbidden returns : Prop) (rule : forbidden) (scene : returns) :
-    ¬ (forbidden → ¬ returns) :=
-  fun claim => claim rule scene
+/-! Deu.28.68 Deu.17.16 | israel egypt | What makes the voyage to Egypt a reversal?
+The earlier rule forbids the king to send the people back to Egypt to acquire more horses. The warning envisions Israel carried back by ship. Distinguish a ban on a ruler’s action from a claim about which destinations are possible. -/
+theorem voyage (forbidden : Talmud.Person → Catalog.Entry → Prop)
+    (rule : forbidden Catalog.israel Catalog.egypt)
+    (possible : Talmud.Person → Catalog.Entry → String → Prop)
+    (scene : possible Catalog.israel Catalog.egypt "ship") :
+    ¬ (∀ land, forbidden Catalog.israel land → ∀ means, ¬ possible Catalog.israel land means) := by
+  exact fun excludes => excludes Catalog.egypt rule "ship" scene
 
 end Bible.HarvestAndRain

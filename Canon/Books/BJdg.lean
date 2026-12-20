@@ -339,7 +339,7 @@ def chapter9 : Chapter := #[
 def chapter10 : Chapter := #[
   ⟨"After Abimelech there arose a ruler in Israel, Thola son of Phua the uncle of Abimelech, a man of Issachar, who dwelt in Samir of mount Ephraim:", [.«abimelech», .«dodo-h1734g», .«ephraim», .«ephraim-douay», .«ephraim-mount», .«israel», .«israel-douay», .«issachar», .«phua», .«puah-h6312h», .«samir», .«shamir», .«thola», .«tola-h8439h»], []⟩, -- Jdg.10.1
   ⟨"And he judged Israel three and twenty years, and he died and was buried in Samir.", [.«israel», .«israel-douay», .«samir», .«shamir»], []⟩, -- Jdg.10.2
-  ⟨"To him succeeded Jair the Galaadite, who judged Israel for two and twenty years.", [.«galaadite», .«gilead», .«israel», .«israel-douay», .«jair-h2971i»], []⟩, -- Jdg.10.3
+  ⟨"To him succeeded Jair the Galaadite, who judged Israel for two and twenty years.", [.«galaadite», .«gileadites», .«israel», .«israel-douay», .«jair-h2971i»], []⟩, -- Jdg.10.3
   ⟨"Having thirty sons that rode on thirty ass colts, and were princes of thirty cities, which from his name were called Havoth Jair, that is, the towns of Jair, until this present day in the land of Galaad.", [.«galaad», .«gilead», .«havoth», .«havvoth-jair»], []⟩, -- Jdg.10.4
   ⟨"And Jair died: and was buried in the place which was called Camon.", [.«jair-h2971i», .«kamon»], []⟩, -- Jdg.10.5
   ⟨"But the children of Israel, adding new sins to their old ones, did evil in the sight of the Lord, and served idols, Baalim and Astaroth, and the gods of Syria and of Sidon and of Moab and of the children of Ammon and of the Philistines: and they left the Lord, and did not serve him.", [.«ammon», .«ammon-douay», .«ashtaroth-h6252g», .«baal», .«baalim», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moab», .«moab-douay», .«philistia», .«philistines», .«sidon», .«sidon-douay», .«syria», .«syria-douay»], []⟩, -- Jdg.10.6
@@ -358,7 +358,7 @@ def chapter10 : Chapter := #[
 ]
 
 def chapter11 : Chapter := #[
-  ⟨"There was at that time Jephte the Galaadite, a most valiant man and a warrior, the son of a woman that was a harlot, and his father was Galaad.", [.«galaad», .«galaadite», .«gilead», .«gilead-h1568i», .«jephte», .«jephthah»], []⟩, -- Jdg.11.1
+  ⟨"There was at that time Jephte the Galaadite, a most valiant man and a warrior, the son of a woman that was a harlot, and his father was Galaad.", [.«galaad», .«galaadite», .«gilead-h1568i», .«gileadites», .«jephte», .«jephthah»], []⟩, -- Jdg.11.1
   ⟨"Now Galaad had a wife of whom he had sons: who after they were grown up, thrust out Jephte, saying: Thou canst not inherit in the house of our father, because thou art born of another mother.", [.«galaad», .«gilead-h1568i», .«jephte», .«jephthah»], []⟩, -- Jdg.11.2
   ⟨"Then he fled and avoided them and dwelt in the land of Tob: and there were gathered to him needy men, and robbers, and they followed him as their prince.", [.«jephthah», .«tob»], []⟩, -- Jdg.11.3
   ⟨"In those days the children of Ammon made war against Israel.", [.«ammon», .«ammon-douay», .«israel», .«israel-douay»], []⟩, -- Jdg.11.4
@@ -397,7 +397,7 @@ def chapter11 : Chapter := #[
   ⟨"And she said to her father: Grant me only this which I desire: Let me go, that I may go about the mountains for two months, and may bewail my virginity with my companions.", [], []⟩, -- Jdg.11.37
   ⟨"And he answered her: Go. And he sent her away for two months. And when she was gone with her comrades and companions, she mourned her virginity in the mountains.", [], []⟩, -- Jdg.11.38
   ⟨"And the two months being expired, she returned to her father, and he did to her as he had vowed, and she knew no man. From thence came a fashion in Israel, and a custom has been kept:", [.«israel», .«israel-douay»], []⟩, -- Jdg.11.39
-  ⟨"That from year to year the daughters of Israel assemble together, and lament the daughter of Jephte the Galaadite for four days.", [.«galaadite», .«gilead», .«israel», .«israel-douay», .«jephte», .«jephthah»], []⟩ -- Jdg.11.40
+  ⟨"That from year to year the daughters of Israel assemble together, and lament the daughter of Jephte the Galaadite for four days.", [.«galaadite», .«gileadites», .«israel», .«israel-douay», .«jephte», .«jephthah»], []⟩ -- Jdg.11.40
 ]
 
 def chapter12 : Chapter := #[
@@ -405,9 +405,9 @@ def chapter12 : Chapter := #[
   ⟨"And he answered them: I and my people were at great strife with the children of Ammon: and I called you to assist me, and you would not do it.", [.«ammon», .«ammon-douay», .«jephthah»], []⟩, -- Jdg.12.2
   ⟨"And when I saw this, I put my life in my own hands, and passed over against the children of Ammon, and the Lord delivered them into my hands. What have I deserved, that you should rise up to fight against me?", [.«ammon», .«ammon-douay», .«lord», .«lord-douay»], []⟩, -- Jdg.12.3
   ⟨"Then calling to him all the men of Galaad, he fought against Ephraim: and the men of Galaad defeated Ephraim, because he had said: Galaad is a fugitive of Ephraim, and dwelleth in the midst of Ephraim and Manasses.", [.«ephraim», .«ephraim-douay», .«galaad», .«gilead», .«jephthah», .«manasseh», .«manasses»], []⟩, -- Jdg.12.4
-  ⟨"And the Galaadites secured the fords of the Jordan, by which Ephraim was to return. And when any one of the number of Ephraim came thither in the flight, and said: I beseech you let me pass: the Galaadites said to him: Art thou not an Ephraimite? If he said: I am not:", [.«ephraim», .«ephraim-douay», .«galaadites», .«gilead», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River», .«Judges and Ruth»]⟩, -- Jdg.12.5
+  ⟨"And the Galaadites secured the fords of the Jordan, by which Ephraim was to return. And when any one of the number of Ephraim came thither in the flight, and said: I beseech you let me pass: the Galaadites said to him: Art thou not an Ephraimite? If he said: I am not:", [.«ephraim», .«ephraim-douay», .«galaadites», .«gileadites», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River», .«Judges and Ruth»]⟩, -- Jdg.12.5
   ⟨"They asked him: Say then, Scibboleth, which is interpreted, An ear of corn. But he answered, Sibboleth, not being able to express an ear of corn by the same letter. Then presently they took him and killed him in the very passage of the Jordan. And there fell at that time of Ephraim two and forty thousand.", [.«ephraim», .«ephraim-douay», .«jordan», .«jordan-douay», .«scibboleth», .«shibboleth», .«sibboleth»], [.«Rivers & crossings», .«Jordan River», .«Judges and Ruth»]⟩, -- Jdg.12.6
-  ⟨"And Jephte the Galaadite judged Israel six years: and he died, and was buried in his city of Galaad.", [.«galaad», .«galaadite», .«gilead», .«israel», .«israel-douay», .«jephte», .«jephthah»], []⟩, -- Jdg.12.7
+  ⟨"And Jephte the Galaadite judged Israel six years: and he died, and was buried in his city of Galaad.", [.«galaad», .«galaadite», .«gilead», .«gileadites», .«israel», .«israel-douay», .«jephte», .«jephthah»], []⟩, -- Jdg.12.7
   ⟨"After him Abesan of Bethlehem judged Israel:", [.«abesan», .«bethlehem», .«ibzan», .«israel», .«israel-douay»], []⟩, -- Jdg.12.8
   ⟨"He had thirty sons, and as many daughters, whom he sent abroad, and gave to husbands, and took wives for his sons of the same number, bringing them into his house. And he judged Israel seven years:", [.«israel», .«israel-douay»], []⟩, -- Jdg.12.9
   ⟨"And he died, and was buried in Bethlehem.", [.«bethlehem», .«ibzan»], []⟩, -- Jdg.12.10

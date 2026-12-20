@@ -680,3 +680,11 @@ import Bible.PriestlyPortions
 import Bible.ConsecrationHouse
 import Bible.CampAndSanctuary
 import Bible.AssemblyAndInheritance
+import Bible.TribalLeaders
+import Bible.DutiesInCamp
+import Bible.ScoutRoster
+import Bible.CampsByName
+import Bible.MoabRoll
+import Bible.WaterAndBorders
+import Bible.BeyondJordan
+import Bible.DutiesOfIsrael
