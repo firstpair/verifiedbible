@@ -55,18 +55,20 @@ theorem hometown (knownAsSon : Talmud.Person → Talmud.Person → Prop)
     ¬ (knownAsSon Catalog.jesus Catalog.«joseph-g2501g» ∧ news Catalog.capernaum → welcome Catalog.nazareth) := by
   grind
 
-/-! Luk.4.25 Luk.4.26 1Ki.17.8 1Ki.17.9 1Ki.17.10 Jas.5.17 | israel elijah zarephath sidon | How long is the drought, and which widow receives Elias?
-Luke and James both specify three years and six months. The command in Kings sends Elias to Sarepta of Sidon during the drought. The contrast with many widows in Israel concerns the destination of this mission. It supplies no count of all who suffered hunger. -/
-theorem widow (sent : Talmud.Person → Catalog.Entry → Prop)
+/-! Luk.4.25 Luk.4.26 1Ki.17.8 1Ki.17.9 1Ki.17.10 Jas.5.17 | israel elijah widow-zarephath zarephath sidon | How long is the drought, and which widow receives Elias?
+Luke and James give three years and six months. Luke identifies the widow by her town. The command in Kings places her in that same town. The contrast with the widows in Israel does not supply a total number of people who suffered hunger. -/
+theorem widow (sent : Talmud.Person → Talmud.Person → Prop)
+    (home : Talmud.Person → Catalog.Entry)
     (district : Catalog.Entry → Catalog.Entry)
     (widows : Talmud.Person → Nat)
     (many : 1 < widows Catalog.israel)
-    (mission : sent Catalog.elijah Catalog.zarephath)
+    (mission : sent Catalog.elijah Catalog.«widow-zarephath»)
+    (town : home Catalog.«widow-zarephath» = Catalog.zarephath)
     (place : district Catalog.zarephath = Catalog.sidon)
     (years months : Nat)
     (period : years = 3 ∧ months = 6) :
-    1 < widows Catalog.israel ∧ (∃ town, sent Catalog.elijah town ∧ district town = Catalog.sidon) ∧ years * 12 + months = 42 := by
-  exact ⟨many,⟨_,mission,place⟩,by omega⟩
+    1 < widows Catalog.israel ∧ (∃ woman, sent Catalog.elijah woman ∧ district (home woman) = Catalog.sidon) ∧ years * 12 + months = 42 := by
+  exact ⟨many,⟨_,mission,by rw [town,place]⟩,by omega⟩
 
 /-! Luk.4.27 2Ki.5.10 2Ki.5.14 | israel elisha naaman syria jordan | Which river belongs to the second example even though Luke here gives only Naaman’s origin?
 The next comparison names Eliseus, many lepers in Israel and Naaman the Syrian. The account in Kings locates the washing in the Jordan and gives the count of seven. The region attached to the person and the river attached to the action answer different questions. -/

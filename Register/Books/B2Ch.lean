@@ -21,6 +21,7 @@ import Bible.FourRivers
 import Bible.Gates
 import Bible.HarbourRoutes
 import Bible.JordanHistory
+import Bible.KingsAtSea
 import Bible.KingsWaters
 import Bible.LakeNames
 import Bible.LawAndHistory
@@ -41,6 +42,7 @@ import Bible.TwoChroniclesCaptivity
 import Bible.TwoChroniclesJosaphat
 import Bible.TwoChroniclesOzias
 import Bible.TwoChroniclesSolomon
+import Bible.TwoKingsExile
 import Bible.VowAgreements
 
 namespace Bible.Register.B2Ch
@@ -238,8 +240,8 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.TwoChroniclesSolomon.threeFeasts, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.threeFeasts, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.threeFeasts, []⟩,
-  ⟨reading% Bible.ArkAndShore.shore, [reading% Bible.SeaCrossings.ports, reading% Bible.ShipAccounts.talents, reading% Bible.ShipNames.coastline, reading% Bible.TwoChroniclesSolomon.ophir]⟩,
-  ⟨reading% Bible.ArkAndShore.shore, [reading% Bible.Fleets.ophir, reading% Bible.ShipAccounts.talents, reading% Bible.TwoChroniclesSolomon.ophir]⟩
+  ⟨reading% Bible.ArkAndShore.shore, [reading% Bible.KingsAtSea.sameCoast, reading% Bible.SeaCrossings.ports, reading% Bible.ShipAccounts.talents, reading% Bible.ShipNames.coastline, reading% Bible.TwoChroniclesSolomon.ophir]⟩,
+  ⟨reading% Bible.ArkAndShore.shore, [reading% Bible.Fleets.ophir, reading% Bible.KingsAtSea.sameCoast, reading% Bible.ShipAccounts.talents, reading% Bible.TwoChroniclesSolomon.ophir]⟩
 ]
 
 def chapter9 : Array Bundle := #[
@@ -263,7 +265,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.TwoChroniclesSolomon.gold, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.gold, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.gold, []⟩,
-  ⟨reading% Bible.Fleets.cycle, [reading% Bible.ShipAccounts.cycle, reading% Bible.TwoChroniclesSolomon.gold]⟩,
+  ⟨reading% Bible.Fleets.cycle, [reading% Bible.KingsAtSea.voyageYears, reading% Bible.ShipAccounts.cycle, reading% Bible.TwoChroniclesSolomon.gold]⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.stalls, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.stalls, []⟩,
   ⟨reading% Bible.TwoChroniclesSolomon.stalls, []⟩,
@@ -944,9 +946,9 @@ def chapter35 : Array Bundle := #[
   ⟨reading% Bible.TwoChroniclesCaptivity.noneLike, []⟩,
   ⟨reading% Bible.Euphrates.place, [reading% Bible.MegiddoLament.twoKings, reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
   ⟨reading% Bible.MegiddoLament.journeys, [reading% Bible.TempleAgreements.message, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
-  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TempleAgreements.message, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
-  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
-  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TempleAgreements.message, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo]⟩,
   ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩
@@ -961,7 +963,7 @@ def chapter36 : Array Bundle := #[
   ⟨reading% Bible.TwoChroniclesCaptivity.joachin, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.joachin, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.joachin, []⟩,
-  ⟨reading% Bible.TwoChroniclesCaptivity.joachin, []⟩,
+  ⟨reading% Bible.TwoChroniclesCaptivity.joachin, [reading% Bible.TwoKingsExile.joachin]⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.joachin, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.noRemedy, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.noRemedy, []⟩,

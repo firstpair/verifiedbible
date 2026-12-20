@@ -697,3 +697,6 @@ import Bible.SignsOfSaul
 import Bible.BesorShares
 import Bible.MessengersAtWater
 import Bible.SamuelParallels
+import Bible.RoyalDistricts
+import Bible.KingsAtSea
+import Bible.PrayersAndKings

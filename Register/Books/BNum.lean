@@ -55,6 +55,7 @@ import Bible.JordanCrossing
 import Bible.JordanLaw
 import Bible.JoshuaCovenant
 import Bible.JudgesAgreements
+import Bible.KingsAtSea
 import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.MachabeesOpening
@@ -1025,8 +1026,8 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.BalaamAgreements.entrances, [reading% Bible.NumbersInheritance.noDivination]⟩,
   ⟨reading% Bible.NumbersInheritance.noDivination, []⟩,
   ⟨reading% Bible.NumbersInheritance.noDivination, []⟩,
-  ⟨reading% Bible.BalaamAgreements.entrances, [reading% Bible.NumbersInheritance.noDivination, reading% Bible.Wilderness.gardens]⟩,
-  ⟨reading% Bible.Wilderness.gardens, []⟩,
+  ⟨reading% Bible.BalaamAgreements.entrances, [reading% Bible.KingsAtSea.reed, reading% Bible.NumbersInheritance.noDivination, reading% Bible.Wilderness.gardens]⟩,
+  ⟨reading% Bible.KingsAtSea.reed, [reading% Bible.Wilderness.gardens]⟩,
   ⟨reading% Bible.NumAgreements.answers, [reading% Bible.NumbersInheritance.noDivination, reading% Bible.Wilderness.gardens]⟩,
   ⟨reading% Bible.NumbersInheritance.noDivination, []⟩,
   ⟨reading% Bible.BalaamAgreements.shema, [reading% Bible.BalaamAgreements.themes]⟩,

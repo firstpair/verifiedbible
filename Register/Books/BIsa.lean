@@ -78,6 +78,7 @@ import Bible.NileDecree
 import Bible.OneKingsAgreements
 import Bible.OneSamuelAgreements
 import Bible.Parallels
+import Bible.PrayersAndKings
 import Bible.RainPsalmAgreements
 import Bible.ReadingAgreements
 import Bible.RomansAgreements
@@ -291,7 +292,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.IsaiahRemnant.witnesses, [reading% Bible.IsaiahRemnant.speech]⟩,
   ⟨reading% Bible.IsaiahRemnant.witnesses, [reading% Bible.IsaiahRemnant.speech]⟩,
   ⟨reading% Bible.IsaiahRemnant.waters, []⟩,
-  ⟨reading% Bible.Euphrates.overflow, [reading% Bible.IsaiahAgreements.shiloah, reading% Bible.IsaiahPools.current, reading% Bible.IsaiahPools.overflow, reading% Bible.IsaiahRemnant.waters]⟩,
+  ⟨reading% Bible.Euphrates.overflow, [reading% Bible.IsaiahAgreements.shiloah, reading% Bible.IsaiahPools.current, reading% Bible.IsaiahPools.overflow, reading% Bible.IsaiahRemnant.waters, reading% Bible.PrayersAndKings.quietWaters]⟩,
   ⟨reading% Bible.Euphrates.overflow, [reading% Bible.IsaiahPools.current, reading% Bible.IsaiahPools.overflow, reading% Bible.IsaiahRemnant.waters]⟩,
   ⟨reading% Bible.IsaiahPools.current, [reading% Bible.IsaiahPools.overflow, reading% Bible.IsaiahRemnant.waters]⟩,
   ⟨reading% Bible.IsaiahRemnant.fear, []⟩,

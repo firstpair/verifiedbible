@@ -13,6 +13,7 @@ import Bible.Parallels
 import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.StormWitnesses
+import Bible.TwoKingsSamaria
 import Bible.TwoWarnings
 import Bible.Voyages
 
@@ -22,7 +23,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Jonah.direction, [reading% Bible.StormWitnesses.charge]⟩,
+  ⟨reading% Bible.Jonah.direction, [reading% Bible.StormWitnesses.charge, reading% Bible.TwoKingsSamaria.jeroboamTwo]⟩,
   ⟨reading% Bible.Jonah.direction, [reading% Bible.StormWitnesses.charge, reading% Bible.TwoWarnings.turn]⟩,
   ⟨reading% Bible.Fleets.fare, [reading% Bible.Jonah.direction, reading% Bible.ShipAccounts.lot, reading% Bible.ShipNames.destination, reading% Bible.StormWitnesses.charge, reading% Bible.TwoWarnings.turn]⟩,
   ⟨reading% Bible.Fleets.fare, []⟩,

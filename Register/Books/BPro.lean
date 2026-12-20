@@ -21,6 +21,7 @@ import Bible.JamesSpeech
 import Bible.JeremiahTalmudAgreements
 import Bible.JobTalmudAgreements
 import Bible.JudgesAgreements
+import Bible.KingsAtSea
 import Bible.KoheletAgreements
 import Bible.NeighbourAgreements
 import Bible.OneKingsAgreements
@@ -912,7 +913,7 @@ def chapter27 : Array Bundle := #[
   ⟨reading% Bible.ProverbsRulersAndFriends.angerWeight, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.angerWeight, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.neighbourNear, []⟩,
-  ⟨reading% Bible.ProverbsJudgmentAgreements.friend, [reading% Bible.ProverbsJudgmentAgreements.reed, reading% Bible.ProverbsRulersAndFriends.neighbourNear]⟩,
+  ⟨reading% Bible.KingsAtSea.reed, [reading% Bible.ProverbsJudgmentAgreements.friend, reading% Bible.ProverbsJudgmentAgreements.reed, reading% Bible.ProverbsRulersAndFriends.neighbourNear]⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.appetite, []⟩,
   ⟨reading% Bible.JeremiahTalmudAgreements.scholarLeft, [reading% Bible.JeremiahTalmudAgreements.dreamOmen]⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.neighbourNear, []⟩,

@@ -117,6 +117,7 @@ import Bible.SongPsalmAgreements
 import Bible.SongRefrains
 import Bible.TempleAgreements
 import Bible.TorahAgreements
+import Bible.TwoKingsSamaria
 import Bible.TwoSamuelAgreements
 import Bible.WaterAndBorders
 import Bible.WildernessAgreements
@@ -845,7 +846,7 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.LostAndFound.sunset, [reading% Bible.PledgeAgreements.acquisition, reading% Bible.PledgeAgreements.garment, reading% Bible.PledgeAgreements.possession]⟩,
   ⟨reading% Bible.JamesSpeech.wages, [reading% Bible.LostAndFound.sunset, reading% Bible.Neighbour.wages]⟩,
   ⟨reading% Bible.JamesAgreements.demand, [reading% Bible.JamesAgreements.count, reading% Bible.JamesSpeech.wages, reading% Bible.LostAndFound.sunset, reading% Bible.Neighbour.wages]⟩,
-  ⟨reading% Bible.BirthrightAgreements.descendants, [reading% Bible.LostAndFound.personal, reading% Bible.PledgeAgreements.lineage]⟩,
+  ⟨reading% Bible.BirthrightAgreements.descendants, [reading% Bible.LostAndFound.personal, reading% Bible.PledgeAgreements.lineage, reading% Bible.TwoKingsSamaria.ownSin]⟩,
   ⟨reading% Bible.DutiesOfIsrael.harvest, [reading% Bible.LostAndFound.memory]⟩,
   ⟨reading% Bible.DutiesOfIsrael.harvest, [reading% Bible.LostAndFound.memory]⟩,
   ⟨reading% Bible.DutiesOfIsrael.harvest, [reading% Bible.LostAndFound.sheaf, reading% Bible.Readings.sheaf]⟩,

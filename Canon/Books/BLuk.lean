@@ -211,7 +211,7 @@ def chapter4 : Chapter := #[
   ⟨"And he said to them: Doubtless you will say to me this similitude: Physician, heal thyself: as great things as we have heard done in Capharnaum, do also here in thy own country.", [.«capernaum», .«capharnaum»], []⟩, -- Luk.4.23
   ⟨"And he said: Amen I say to you, that no prophet is accepted in his own country.", [], []⟩, -- Luk.4.24
   ⟨"In truth I say to you, there were many widows in the days of Elias in Israel, when heaven was shut up three years and six months, when there was a great famine throughout all the earth.", [.«elias», .«elijah», .«israel», .«israel-douay»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.4.25
-  ⟨"And to none of them was Elias sent, but to Sarepta of Sidon, to a widow woman.", [.«elias», .«elijah», .«sidon», .«sidon-douay», .«zarephath»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.4.26
+  ⟨"And to none of them was Elias sent, but to Sarepta of Sidon, to a widow woman.", [.«elias», .«elijah», .«sidon», .«sidon-douay», .«widow-zarephath», .«zarephath»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.4.26
   ⟨"And there were many lepers in Israel in the time of Eliseus the prophet: and none of them was cleansed but Naaman the Syrian.", [.«eliseus», .«elisha», .«israel», .«israel-douay», .«naaman», .«syria», .«syrian»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.4.27
   ⟨"And all they in the synagogue, hearing these things, were filled with anger.", [], []⟩, -- Luk.4.28
   ⟨"And they rose up and thrust him out of the city; and they brought him to the brow of the hill, whereon their city was built, that they might cast him down headlong.", [], []⟩, -- Luk.4.29

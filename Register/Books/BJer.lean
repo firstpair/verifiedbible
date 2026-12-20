@@ -56,6 +56,7 @@ import Bible.StormProphets
 import Bible.StormWitnesses
 import Bible.TempleSea
 import Bible.TwoKingsAgreements
+import Bible.TwoKingsExile
 import Bible.Watering
 import Bible.WildernessAgreements
 import Bible.Wisdom
@@ -1551,15 +1552,15 @@ def chapter52 : Array Bundle := #[
   ⟨reading% Bible.JeremiahBabylon.libnah, []⟩,
   ⟨reading% Bible.JeremiahBabylon.libnah, []⟩,
   ⟨reading% Bible.JeremiahBabylon.libnah, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.days, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.days, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.days, [reading% Bible.JeremiahTalmudAgreements.breachDays]⟩,
+  ⟨reading% Bible.JeremiahBabylon.days, [reading% Bible.TwoKingsExile.siege]⟩,
+  ⟨reading% Bible.JeremiahBabylon.days, [reading% Bible.TwoKingsExile.siege]⟩,
+  ⟨reading% Bible.JeremiahBabylon.days, [reading% Bible.JeremiahTalmudAgreements.breachDays, reading% Bible.TwoKingsExile.siege]⟩,
   ⟨reading% Bible.JeremiahBabylon.days, [reading% Bible.JeremiahBabylon.stations]⟩,
   ⟨reading% Bible.JeremiahBabylon.stations, []⟩,
   ⟨reading% Bible.JeremiahBabylon.stations, []⟩,
   ⟨reading% Bible.JeremiahBabylon.stations, []⟩,
   ⟨reading% Bible.JeremiahBabylon.stations, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.twoGroups, []⟩,
+  ⟨reading% Bible.JeremiahBabylon.twoGroups, [reading% Bible.TwoKingsExile.left]⟩,
   ⟨reading% Bible.JeremiahBabylon.twoGroups, []⟩,
   ⟨reading% Bible.JeremiahBabylon.twoGroups, []⟩,
   ⟨reading% Bible.JeremiahBabylon.twoGroups, []⟩,
@@ -1568,20 +1569,20 @@ def chapter52 : Array Bundle := #[
   ⟨reading% Bible.JeremiahBabylon.bronze, []⟩,
   ⟨reading% Bible.JeremiahBabylon.bronze, []⟩,
   ⟨reading% Bible.BasinAgreements.east, [reading% Bible.JeremiahBabylon.bronze, reading% Bible.LakeNames.bronze, reading% Bible.TempleSea.inventory]⟩,
+  ⟨reading% Bible.JeremiahBabylon.capitals, [reading% Bible.TwoKingsExile.pillars]⟩,
+  ⟨reading% Bible.JeremiahBabylon.capitals, [reading% Bible.TwoKingsExile.pillars]⟩,
   ⟨reading% Bible.JeremiahBabylon.capitals, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.capitals, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.capitals, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.prisoners, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.prisoners, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.prisoners, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.prisoners, []⟩,
+  ⟨reading% Bible.JeremiahBabylon.prisoners, [reading% Bible.TwoKingsExile.atRebla]⟩,
+  ⟨reading% Bible.JeremiahBabylon.prisoners, [reading% Bible.TwoKingsExile.atRebla]⟩,
+  ⟨reading% Bible.JeremiahBabylon.prisoners, [reading% Bible.TwoKingsExile.atRebla]⟩,
+  ⟨reading% Bible.JeremiahBabylon.prisoners, [reading% Bible.TwoKingsExile.atRebla]⟩,
   ⟨reading% Bible.JeremiahBabylon.deportations, []⟩,
   ⟨reading% Bible.JeremiahBabylon.deportations, []⟩,
   ⟨reading% Bible.JeremiahBabylon.deportations, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.allowance, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.allowance, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.allowance, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.allowance, []⟩
+  ⟨reading% Bible.JeremiahBabylon.allowance, [reading% Bible.TwoKingsExile.raised]⟩,
+  ⟨reading% Bible.JeremiahBabylon.allowance, [reading% Bible.TwoKingsExile.raised]⟩,
+  ⟨reading% Bible.JeremiahBabylon.allowance, [reading% Bible.TwoKingsExile.raised]⟩,
+  ⟨reading% Bible.JeremiahBabylon.allowance, [reading% Bible.TwoKingsExile.raised]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

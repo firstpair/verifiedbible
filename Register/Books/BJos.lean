@@ -36,6 +36,7 @@ import Bible.JudgesAgreements
 import Bible.LakeNames
 import Bible.LakesideAgreement
 import Bible.NeighbourAgreements
+import Bible.OneKingsDynasties
 import Bible.Readings
 import Bible.RedSea
 import Bible.RiversOfJudges
@@ -191,7 +192,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.JoshuaJericho.oathKept, []⟩,
   ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.JoshuaJericho.consecrated, reading% Bible.JoshuaJericho.oathKept]⟩,
   ⟨reading% Bible.CrossingsOfIsrael.ancestry, [reading% Bible.HebrewsFaith.sevenDays, reading% Bible.JoshuaJericho.oathKept]⟩,
-  ⟨reading% Bible.CrossingsOfIsrael.rebuilt, [reading% Bible.JoshuaJericho.firstAndLast]⟩,
+  ⟨reading% Bible.CrossingsOfIsrael.rebuilt, [reading% Bible.JoshuaJericho.firstAndLast, reading% Bible.OneKingsDynasties.jericho]⟩,
   ⟨reading% Bible.JoshuaJericho.firstAndLast, []⟩
 ]
 
