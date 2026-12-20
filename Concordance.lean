@@ -60,6 +60,26 @@ theorem directArgumentsFor_iff (term : String) (p : Profile)
   · rintro ⟨hp, ht, item, hi, hc⟩
     exact ⟨item, ⟨hp, ht, hi⟩, hc⟩
 
+/-- A spelling can have many bearers in the directory. Retain just the
+bearers tagged alongside the spelling at this address. -/
+def bearersAt (spelling : Profile) (r : Ref) : List Key :=
+  match lookup library r with
+  | none => []
+  | some line => (spelling.targets "Bearers").filter fun k =>
+      decide (spelling.key ∈ line.names ∧ k ∈ line.names)
+
+theorem mem_bearersAt (p : Profile) (r : Ref) (k : Key) :
+    k ∈ bearersAt p r ↔
+      k ∈ p.targets "Bearers" ∧ r ∈ byName library p.key ∧ r ∈ byName library k := by
+  rw [mem_byName, mem_byName]
+  cases h : lookup library r <;> simp [bearersAt, h]
+
+theorem bearer_coverage (p : Profile) (r : Ref) {k : Key}
+    (hk : geographicOrPersonal k = true) :
+    k ∈ bearersAt p r ↔ k ∈ p.targets "Bearers" ∧ r ∈ byName library p.key ∧
+      ∃ item, (r, item) ∈ directNamed k ∧ item.claim := by
+  rw [mem_bearersAt, direct_coverage hk]
+
 theorem story_iff (episode : Episode) (r : Ref) :
     episode ∈ atAddress stories r ↔ episode ∈ stories ∧ episode.refs ∈ episodesAt r := by
   rw [mem_atAddress, mem_episodesAt, ← passages]
@@ -137,6 +157,17 @@ theorem two_gihons :
     here ⟨.Gen,2,13⟩ = some [river.key] ∧ here ⟨.Sir,24,37⟩ = some [river.key] ∧
     here ⟨.«1Ki»,1,33⟩ = some [spring.key] ∧
     here ⟨.«2Ch»,32,30⟩ = some [spring.key] := by
+  decide
+
+/-- A father and son can share the same spelling even at one address.
+The other four bearers do not enter that result. -/
+theorem six_bearers :
+    (Profiles.tobias.targets "Bearers").length = 6 ∧
+    bearersAt Profiles.tobias ⟨.Tob,4,1⟩ = [.«tobias-elder»,.«tobias-younger»] ∧
+    bearersAt Profiles.tobias ⟨.«2Ch»,17,8⟩ = [.«tobijah-h2900g»] ∧
+    bearersAt Profiles.tobias ⟨.Neh,2,10⟩ = [.tobiah] ∧
+    bearersAt Profiles.tobias ⟨.Zec,6,10⟩ = [.tobijah] ∧
+    bearersAt Profiles.tobias ⟨.«2Ma»,3,11⟩ = [.«tobias-hircanus»] := by
   decide
 
 theorem david_identity :

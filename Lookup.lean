@@ -7,6 +7,7 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean verse Act.27.27",
   "lean --run Lookup.lean name Jonas",
   "lean --run Lookup.lean key jonah",
+  "lean --run Lookup.lean bearers tobias Tob.4.1",
   "lean --run Lookup.lean proofs jonah",
   "lean --run Lookup.lean proofs jonah \"Ships & boats\"",
   "lean --run Lookup.lean talmud king-david",
@@ -87,6 +88,16 @@ def main (args : List String) : IO Unit := do
     displayVerse r
   | ["name", term] => displayProfiles (matching directory term)
   | ["key", id] => displayProfiles (directory.filter (fun p => p.key.id == id))
+  | ["bearers", id, address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    let some _ := lookup library r | throw (IO.userError ("Unknown verse " ++ address))
+    let some p := directory.find? (fun entry => entry.key.id == id)
+      | throw (IO.userError ("Unknown key " ++ id))
+    let keys := bearersAt p r
+    IO.println s!"{keys.length} indexed bearers of {p.english} at {address}"
+    for key in keys do
+      IO.println key.id
+      line "Direct proofs" ((directAt key r).map (fun item => item.name.toString))
   | ["talmud", slug] => displayProfiles (byIdentity directory ⟨slug⟩)
   | ["proofs", id] => selectProofs id none
   | ["proofs", id, label] => selectProofs id (some label)

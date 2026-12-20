@@ -209,6 +209,12 @@ def check():
     assert [line for line in sites if line.startswith('Verses (')] == [
         'Verses (2) · Gen.2.13, Sir.24.37',
         'Verses (5) · 1Ki.1.33, 1Ki.1.38, 1Ki.1.45, 2Ch.32.30, 2Ch.33.14']
+    people = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
+                                      'Lookup.lean', 'bearers', 'tobias', 'Tob.4.1'],
+                                     text=True).splitlines()
+    assert people[0] == '2 indexed bearers of Tobias at Tob.4.1'
+    assert people[1::2] == ['tobias-elder', 'tobias-younger']
+    assert len(people) == 5 and all(s.startswith('Direct proofs · Bible.') for s in people[2::2])
     print('Checked concordance', locations['counts'])
 
 

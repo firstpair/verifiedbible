@@ -83,7 +83,7 @@ In Joshua and Judges, 2,961 personal and geographical links occur in the stateme
 
 ## Looking up a name or an episode
 
-`import Concordance` exposes 7,480 profiles with 7,389 aliases, 17,773 directed relationships and 90 titled readings. The profiles preserve the language forms, Strong identifiers, descriptions, family labels and other relationships as editorial data. The 429 shared identities reuse the exact values in the pinned Verified Talmud catalog. For example `Profiles.david.shared?` is `some Talmud.Catalog.«king-david»`. A Bible-only person has no shared value. A spelling can have several bearers. The name fields and relationships follow the attribution and license of the English name index above.
+`import Concordance` exposes 7,480 profiles with 7,390 aliases, 17,775 directed relationships and 90 titled readings. The profiles preserve the language forms, Strong identifiers, descriptions, family labels and other relationships as editorial data. The 429 shared identities reuse the exact values in the pinned Verified Talmud catalog. For example `Profiles.david.shared?` is `some Talmud.Catalog.«king-david»`. A Bible-only person has no shared value. A spelling can have several bearers. The name fields and relationships follow the attribution and license of the English name index above.
 
 ```lean
 import Concordance
@@ -92,6 +92,8 @@ open Bible.Concordance Bible.Canon
 #eval (matching directory "Jonas").map (·.key.id)
 #eval (matching directory "H1521").map (·.key.id)
 #check two_gihons
+#check six_bearers
+#check bearer_coverage
 #check directArgumentsFor_iff
 #check namedStories_direct
 #eval (byIdentity directory Talmud.Catalog.«king-david»).map (·.english)
@@ -109,6 +111,7 @@ export LEAN_PATH=.lake/audit
 lean --run Lookup.lean verse Act.27.27
 lean --run Lookup.lean name Jonas
 lean --run Lookup.lean name H1521
+lean --run Lookup.lean bearers tobias Tob.4.1
 lean --run Lookup.lean talmud king-david
 lean --run Lookup.lean water "Ships & boats" jonah
 lean --run Lookup.lean proofs jonah "Ships & boats"
