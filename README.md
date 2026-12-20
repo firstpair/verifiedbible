@@ -14,12 +14,30 @@ python3 canon.py
 python3 register.py
 python3 citations.py
 python3 psalter.py
+python3 editions.py
 python3 concordance.py
 ```
 
-With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last four reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
+With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last five reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
 
-The default Lake targets cover the arguments, the text with its indexes, lookup of proofs by verse and the concordance. Run `lake build Psalter` for the five-edition Psalm parallels, the quotation module and the complete register. The Python checks also validate the exported registers.
+The default Lake targets cover the arguments, the text with its indexes, lookup of proofs by verse and the concordance. Run `lake build Editions Psalter` for the five-edition Psalm parallels, the quotation module and the complete register. The Python checks also validate the exported registers.
+
+## Hebrew and Greek editions
+
+`import Editions` adds the 39 books of the Westminster Leningrad Codex and the 27 books of the Greek Textus Receptus in the [reader’s pinned source](https://github.com/scrollmapper/bible_databases/tree/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json). The Hebrew edition includes the Aramaic passages. The Greek closing notes stay bracketed, with their own name records in `Canon`.
+
+| Edition | Chapters | Verses | Links to Douay | Distinct Douay verses |
+| --- | ---: | ---: | ---: | ---: |
+| Hebrew and Aramaic | 929 | 23,213 | 23,342 | 23,203 |
+| Greek | 260 | 7,957 | 8,011 | 7,951 |
+
+The theorem `parallel_iff` makes the two lookup directions equivalent. Every target exists in the Douay text. The theorem `all_sources` gives each source verse a checked reading. Two Hebrew verses have no separate Douay counterpart. `purchase` connects the notice at Genesis 49:32 with the account of the purchase at Douay 49:30. `heading` gives the title of the Song its own place before the words of the first speaker. The command line marks both readings as contextual.
+
+`shared_reading` locates all 3,472 excerpts in the consonant words of complete Hebrew verses. Each interval agrees with the Talmud word list and each of its Douay addresses has an argument using a common Talmud theorem. The Lean audit tokenizes the pointed text afresh, compares all 306,773 words with the stored lists and reconstructs both editions from their compiled declarations. The verse divisions and the choice of readings are editorial.
+
+`water_subject` requires the topic and the name to share a Douay address even if a longer source verse corresponds to several shorter verses. The index uses the precise Hebrew Psalm excerpts. The Hebrew and Aramaic edition has 4,517 topic links at 2,185 verses, with 244 verses in 39 titled readings. The Greek edition has 2,213 topic links at 1,167 verses, with 247 verses in 45 titled readings. The two readings at Acts 27:27 and 27:28 overlap in both languages of that comparison.
+
+After changing reader data, use `python3 editions.py --generate --site ../public`. This invokes the reader’s verse tables in Node and compares every result with the compiled register. Ordinary `python3 editions.py` works with this checkout alone.
 
 ## Hebrew Psalms and parallel verses
 
@@ -143,6 +161,10 @@ To use these indexes from a terminal after the Python checks, run the following 
 ```sh
 export LEAN_PATH=.lake/audit
 lean --run Lookup.lean verse Act.27.27
+lean --run Lookup.lean edition he Gen.49.32
+lean --run Lookup.lean edition el Act.27.27
+lean --run Lookup.lean parallels Psa.103.26
+lean --run Lookup.lean waters he "Ships & boats" jonah
 lean --run Lookup.lean name Jonas
 lean --run Lookup.lean name H1521
 lean --run Lookup.lean bearers tobias Tob.4.1

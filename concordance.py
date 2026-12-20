@@ -313,6 +313,16 @@ def check():
     ship = query('quotations', 'water', 'Ships & boats', 'noah')
     assert ship[0] == '3 quotation links'
     assert [s for s in ship if s.startswith('At ')] == ['At Gen.7.23', 'At Gen.7.23', 'At Gen.8.13']
+    greek = query('edition', 'el', 'Act.27.27')
+    assert greek[0].startswith('el Act.27.27  ') and 'αδρια' in greek[0]
+    assert 'Episodes · ' + ', '.join(both) in greek
+    assert 'Douay index · adriatic-sea, ship-wrecked, voyage-crew' in greek
+    assert 'Context only · Gen.49.30 · Bible.GenesisEgypt.doubleCave' in query('edition', 'he', 'Gen.49.32')
+    assert 'Context only · Sng.1.1 · Bible.SongWitnesses.title' in query('edition', 'he', 'Sng.1.1')
+    assert any(s.startswith('he Psa.104.26  ') for s in query('parallels', 'Psa.103.26'))
+    he = query('waters', 'he', 'Ships & boats', 'jonah')
+    assert len(he) == 4 and he[0].startswith('he Jon.1.3 · Douay Jon.1.3 · ')
+    assert 'Bible.ShipNames.destination' in he[0] and 'Bible.Fleets.fare' not in he[0]
     print('Checked concordance', locations['counts'])
 
 
