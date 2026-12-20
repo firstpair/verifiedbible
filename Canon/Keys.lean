@@ -286,6 +286,7 @@ def Key.«aharhel» : Key := .person "aharhel" Catalog.«aharhel»
 def Key.«ahasbai» : Key := .person "ahasbai" Catalog.«ahasbai»
 def Key.«ahasthari» : Key := .entry Catalog.«ahasthari»
 def Key.«ahasuerus» : Key := .person "ahasuerus" Catalog.«ahasuerus»
+def Key.«ahasuerus-daniel» : Key := .person "ahasuerus-daniel" Catalog.«ahasuerus-daniel»
 def Key.«ahava» : Key := .entry Catalog.«ahava»
 def Key.«ahaz» : Key := .person "ahaz" Catalog.«ahaz»
 def Key.«ahaz-h0271h» : Key := .person "ahaz-h0271h" Catalog.«ahaz-h0271h»

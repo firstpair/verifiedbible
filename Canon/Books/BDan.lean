@@ -306,7 +306,7 @@ def chapter7 : Chapter := #[
   ⟨"I went near to one of them that stood by, and asked the truth of him concerning all these things, and he told me the interpretation of the words, and instructed me:", [], []⟩, -- Dan.7.16
   ⟨"These four great beasts are four kingdoms, which shall arise out of the earth.", [], []⟩, -- Dan.7.17
   ⟨"But the saints of the most high God shall take the kingdom: and they shall possess the kingdom for ever and ever.", [.«god», .«lord»], []⟩, -- Dan.7.18
-  ⟨"After this I would diligently learn concerning the fourth beast. which was very different from all, and exceeding terrible: his teeth and claws were of iron: he devoured and broke in pieces, and the rest he stamped upon with his feet:", [], []⟩, -- Dan.7.19
+  ⟨"After this I would diligently learn concerning the fourth beast, which was very different from all, and exceeding terrible: his teeth and claws were of iron: he devoured and broke in pieces, and the rest he stamped upon with his feet:", [], []⟩, -- Dan.7.19
   ⟨"And concerning the ten horns that he had on his head: and concerning the other that came up, before which three horns fell: and of that horn that had eyes, and a mouth speaking great things, and was greater than the rest.", [], []⟩, -- Dan.7.20
   ⟨"I beheld, and lo, that horn made war against the saints, and prevailed over them,", [], []⟩, -- Dan.7.21
   ⟨"Till the Ancient of days came and gave judgment to the saints of the most High, and the time came, and the saints obtained the kingdom.", [.«lord»], []⟩, -- Dan.7.22
@@ -349,7 +349,7 @@ def chapter8 : Chapter := #[
 ]
 
 def chapter9 : Chapter := #[
-  ⟨"In the first year of Darius the son of Assuerus of the seed of the Medes, who reigned over the kingdom of the Chaldeans:", [.«ahasuerus», .«assuerus», .«chaldea», .«chaldeans», .«darius-douay», .«darius-h1867i», .«medes», .«media»], []⟩, -- Dan.9.1
+  ⟨"In the first year of Darius the son of Assuerus of the seed of the Medes, who reigned over the kingdom of the Chaldeans:", [.«ahasuerus-daniel», .«assuerus», .«chaldea», .«chaldeans», .«darius-douay», .«darius-h1867i», .«medes», .«media»], []⟩, -- Dan.9.1
   ⟨"The first year of his reign, I Daniel understood by books the number of the years, concerning which the word of the Lord came to Jeremias the prophet, that seventy years should be accomplished of the desolation of Jerusalem.", [.«daniel», .«daniel-douay», .«jeremiah», .«jeremias», .«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Dan.9.2
   ⟨"And I set my face to the Lord my God, to pray and make supplication with fasting, and sackcloth, and ashes.", [.«god», .«lord», .«lord-douay»], []⟩, -- Dan.9.3
   ⟨"And I prayed to the Lord my God, and I made my confession, and said: I beseech thee, O Lord God, great and terrible, who keepest the covenant, and mercy to them that love thee, and keep thy commandments.", [.«god», .«lord», .«lord-douay»], []⟩, -- Dan.9.4
@@ -531,12 +531,12 @@ def chapter13 : Chapter := #[
   ⟨"To fulfill the law of Moses: and they put them to death, and innocent blood was saved in that day.", [.«moses», .«moses-douay»], []⟩, -- Dan.13.62
   ⟨"But Helcias and his wife praised God, for their daughter Susanna, with Joakim her husband, and all her kindred, because there was no dishonesty found in her.", [.«god», .«helcias», .«helcias-babylon», .«joakim», .«joakim-babylon», .«lord», .«susanna-babylon»], []⟩, -- Dan.13.63
   ⟨"And Daniel became great in the sight of the people from that day, and thenceforward.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.13.64
-  ⟨"And king Astyages was gathered to his fathers, and Cyrus the Persian received his kingdom.", [.«astyages», .«astyages-king», .«cyrus»], []⟩ -- Dan.13.65
+  ⟨"And king Astyages was gathered to his fathers, and Cyrus the Persian received his kingdom.", [.«astyages», .«astyages-king», .«cyrus», .«persia»], []⟩ -- Dan.13.65
 ]
 
 def chapter14 : Chapter := #[
   ⟨"And Daniel was the king’s guest, and was honoured above all his friends.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.1
-  ⟨"Now the Babylonians had an idol called Bel: and there were spent upon him every day twelve great measures of fine flour, and forty sheep, and sixty vessels of wine.", [.«babylonians», .«bel», .«bel-douay»], []⟩, -- Dan.14.2
+  ⟨"Now the Babylonians had an idol called Bel: and there were spent upon him every day twelve great measures of fine flour, and forty sheep, and sixty vessels of wine.", [.«babylon», .«babylonians», .«bel», .«bel-douay»], []⟩, -- Dan.14.2
   ⟨"The king also worshipped him, and went every day to adore him: but Daniel adored his God. And the king said to him: Why dost thou not adore Bel?", [.«bel», .«bel-douay», .«daniel», .«daniel-douay», .«god», .«lord»], []⟩, -- Dan.14.3
   ⟨"And he answered, and said to him: Because I do not worship idols made with hands, but the living God, that created heaven and earth, and hath power over all flesh.", [.«god», .«lord»], []⟩, -- Dan.14.4
   ⟨"And the king said to him: Doth not Bel seem to thee to be a living god? Seest thou not how much he eateth and drinketh every day?", [.«bel», .«bel-douay»], []⟩, -- Dan.14.5
@@ -556,12 +556,12 @@ def chapter14 : Chapter := #[
   ⟨"And the king said: I see the footsteps of men, and women, and children. And the king was angry.", [], []⟩, -- Dan.14.19
   ⟨"Then he took the priests, and their wives, and their children: and they shewed him the private doors by which they came in, and consumed the things that were on the table.", [], []⟩, -- Dan.14.20
   ⟨"The king therefore put them to death, and delivered Bel into the power of Daniel: who destroyed him, and his temple.", [.«bel», .«bel-douay», .«daniel», .«daniel-douay»], []⟩, -- Dan.14.21
-  ⟨"And there was a great dragon in that place, and the Babylonians worshipped him.", [.«babylonians»], []⟩, -- Dan.14.22
+  ⟨"And there was a great dragon in that place, and the Babylonians worshipped him.", [.«babylon», .«babylonians»], []⟩, -- Dan.14.22
   ⟨"And the king said to Daniel: Behold thou canst not say now, that this is not a living god: adore him therefore.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.23
   ⟨"And Daniel said: I adore the Lord my God: for he is the living God: but that is no living god.", [.«daniel», .«daniel-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Dan.14.24
   ⟨"But give me leave, O king, and I will kill this dragon without sword or club. And the king said: I give thee leave.", [], []⟩, -- Dan.14.25
   ⟨"Then Daniel took pitch, and fat, and hair, and boiled them together: and he made lumps, and put them into the dragon’s mouth, and the dragon burst asunder. And he said: Behold him whom you worshipped.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.26
-  ⟨"And when the Babylonians had heard this, they took great indignation: and being gathered together against the king, they said: The king is become a Jew. He hath destroyed Bel, he hath killed the dragon, and he hath put the priests to death.", [.«babylonians», .«bel», .«bel-douay», .«jew», .«judah»], []⟩, -- Dan.14.27
+  ⟨"And when the Babylonians had heard this, they took great indignation: and being gathered together against the king, they said: The king is become a Jew. He hath destroyed Bel, he hath killed the dragon, and he hath put the priests to death.", [.«babylon», .«babylonians», .«bel», .«bel-douay», .«jew», .«judah»], []⟩, -- Dan.14.27
   ⟨"And they came to the king, and said: Deliver us Daniel, or else we will destroy thee and thy house.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.28
   ⟨"And the king saw that they pressed upon him violently: and being constrained by necessity he delivered Daniel to them.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.29
   ⟨"And they cast him into the den of lions, and he was there six days.", [], []⟩, -- Dan.14.30

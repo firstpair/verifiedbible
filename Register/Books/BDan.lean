@@ -5,6 +5,7 @@ import Bible.ApocalypseAgreements
 import Bible.Bel
 import Bible.DanielAgreements
 import Bible.DanielCourt
+import Bible.DanielNames
 import Bible.DanielVisions
 import Bible.Fishing
 import Bible.Fleets
@@ -115,8 +116,8 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.SongOfThree.summons, []⟩,
   ⟨reading% Bible.SongOfThree.summons, []⟩,
   ⟨reading% Bible.SongOfThree.summons, []⟩,
-  ⟨reading% Bible.FurnaceAgreements.reproach, [reading% Bible.SongOfThree.names]⟩,
-  ⟨reading% Bible.FurnaceAgreements.reproach, []⟩,
+  ⟨reading% Bible.DanielNames.fourth, [reading% Bible.FurnaceAgreements.reproach, reading% Bible.SongOfThree.names, reading% Bible.SongOfThree.summons, reading% Bible.SongOfThree.resolve]⟩,
+  ⟨reading% Bible.FurnaceAgreements.reproach, [reading% Bible.SongOfThree.summons, reading% Bible.SongOfThree.resolve]⟩,
   ⟨reading% Bible.FurnaceAgreements.reproach, [reading% Bible.SongOfThree.resolve]⟩,
   ⟨reading% Bible.FurnaceAgreements.reproach, [reading% Bible.SongOfThree.resolve]⟩,
   ⟨reading% Bible.FurnaceAgreements.reproach, [reading% Bible.SongOfThree.resolve]⟩,
@@ -191,12 +192,12 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.SongOfThree.groups, []⟩,
   ⟨reading% Bible.SongOfThree.groups, []⟩,
   ⟨reading% Bible.SongOfThree.groups, []⟩,
-  ⟨reading% Bible.SongOfThree.names, [reading% Bible.SongOfThree.voices, reading% Bible.SongOfThree.groups]⟩,
+  ⟨reading% Bible.DanielNames.fourth, [reading% Bible.SongOfThree.names, reading% Bible.SongOfThree.voices, reading% Bible.SongOfThree.groups]⟩,
   ⟨reading% Bible.SongOfThree.voices, []⟩,
   ⟨reading% Bible.SongOfThree.voices, []⟩,
-  ⟨reading% Bible.FurnaceAgreements.fourth, []⟩,
-  ⟨reading% Bible.FurnaceAgreements.fourth, [reading% Bible.FurnaceAgreements.reproach]⟩,
-  ⟨reading% Bible.FurnaceAgreements.fourth, [reading% Bible.SongOfThree.names, reading% Bible.SongOfThree.report]⟩,
+  ⟨reading% Bible.DanielNames.fourth, [reading% Bible.FurnaceAgreements.fourth, reading% Bible.SongOfThree.report]⟩,
+  ⟨reading% Bible.DanielNames.fourth, [reading% Bible.FurnaceAgreements.fourth, reading% Bible.FurnaceAgreements.reproach, reading% Bible.SongOfThree.report]⟩,
+  ⟨reading% Bible.DanielNames.fourth, [reading% Bible.FurnaceAgreements.fourth, reading% Bible.SongOfThree.names, reading% Bible.SongOfThree.report]⟩,
   ⟨reading% Bible.SongOfThree.heat, [reading% Bible.SongOfThree.report]⟩,
   ⟨reading% Bible.FurnaceAgreements.reproach, [reading% Bible.SongOfThree.report]⟩,
   ⟨reading% Bible.SongOfThree.report, []⟩,
@@ -274,7 +275,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.DanielCourt.writing, []⟩,
   ⟨reading% Bible.DanielCourt.authority, [reading% Bible.DanielCourt.writing]⟩,
   ⟨reading% Bible.DanielAgreements.report, [reading% Bible.DanielCourt.writing]⟩,
-  ⟨reading% Bible.DanielCourt.writing, []⟩
+  ⟨reading% Bible.DanielCourt.writing, [reading% Bible.DanielNames.father]⟩
 ]
 
 def chapter6 : Array Bundle := #[
@@ -340,8 +341,8 @@ def chapter7 : Array Bundle := #[
 ]
 
 def chapter8 : Array Bundle := #[
-  ⟨reading% Bible.DanielVisions.banks, []⟩,
-  ⟨reading% Bible.DanielVisions.banks, []⟩,
+  ⟨reading% Bible.DanielVisions.sea, [reading% Bible.DanielVisions.banks]⟩,
+  ⟨reading% Bible.DanielVisions.sea, [reading% Bible.DanielVisions.banks]⟩,
   ⟨reading% Bible.DanielVisions.banks, [reading% Bible.DanielVisions.succession]⟩,
   ⟨reading% Bible.DanielVisions.banks, [reading% Bible.DanielVisions.succession]⟩,
   ⟨reading% Bible.DanielVisions.succession, []⟩,
@@ -370,7 +371,7 @@ def chapter8 : Array Bundle := #[
 ]
 
 def chapter9 : Array Bundle := #[
-  ⟨reading% Bible.DanielVisions.years, []⟩,
+  ⟨reading% Bible.DanielNames.father, [reading% Bible.DanielVisions.years]⟩,
   ⟨reading% Bible.DanielVisions.years, []⟩,
   ⟨reading% Bible.DanielVisions.years, []⟩,
   ⟨reading% Bible.DanielVisions.years, [reading% Bible.DanielVisions.grounds]⟩,
@@ -390,9 +391,9 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.DanielVisions.grounds, []⟩,
   ⟨reading% Bible.DanielVisions.grounds, []⟩,
   ⟨reading% Bible.DanielVisions.message, []⟩,
-  ⟨reading% Bible.DanielVisions.message, []⟩,
-  ⟨reading% Bible.DanielVisions.message, []⟩,
-  ⟨reading% Bible.DanielVisions.message, []⟩,
+  ⟨reading% Bible.DanielVisions.years, [reading% Bible.DanielVisions.message]⟩,
+  ⟨reading% Bible.DanielVisions.years, [reading% Bible.DanielVisions.message]⟩,
+  ⟨reading% Bible.DanielVisions.years, [reading% Bible.DanielVisions.message]⟩,
   ⟨reading% Bible.DanielVisions.years, []⟩,
   ⟨reading% Bible.DanielVisions.years, []⟩,
   ⟨reading% Bible.DanielVisions.years, []⟩,
@@ -424,7 +425,7 @@ def chapter10 : Array Bundle := #[
 ]
 
 def chapter11 : Array Bundle := #[
-  ⟨reading% Bible.DanielVisions.partition, []⟩,
+  ⟨reading% Bible.DanielNames.father, [reading% Bible.DanielVisions.partition]⟩,
   ⟨reading% Bible.DanielVisions.partition, []⟩,
   ⟨reading% Bible.DanielVisions.partition, []⟩,
   ⟨reading% Bible.DanielVisions.partition, []⟩,
@@ -538,17 +539,17 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.Susanna.review, []⟩,
   ⟨reading% Bible.Susanna.review, []⟩,
   ⟨reading% Bible.Susanna.review, []⟩,
-  ⟨reading% Bible.Susanna.review, [reading% Bible.Susanna.consistency]⟩,
-  ⟨reading% Bible.Susanna.review, [reading% Bible.Susanna.consistency]⟩,
-  ⟨reading% Bible.Susanna.review, [reading% Bible.Susanna.consistency]⟩,
-  ⟨reading% Bible.Susanna.consistency, [reading% Bible.Susanna.trees]⟩,
-  ⟨reading% Bible.Susanna.consistency, [reading% Bible.Susanna.trees]⟩,
-  ⟨reading% Bible.Susanna.consistency, [reading% Bible.Susanna.trees]⟩,
-  ⟨reading% Bible.Susanna.consistency, [reading% Bible.Susanna.trees]⟩,
-  ⟨reading% Bible.Susanna.consistency, [reading% Bible.Susanna.trees]⟩,
-  ⟨reading% Bible.Susanna.consistency, [reading% Bible.Susanna.trees]⟩,
-  ⟨reading% Bible.Susanna.trees, [reading% Bible.Susanna.judgment]⟩,
-  ⟨reading% Bible.Susanna.trees, [reading% Bible.Susanna.judgment]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.review, reading% Bible.Susanna.consistency]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.review, reading% Bible.Susanna.consistency]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.review, reading% Bible.Susanna.consistency]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.consistency, reading% Bible.Susanna.trees]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.consistency, reading% Bible.Susanna.trees]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.consistency, reading% Bible.Susanna.trees]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.consistency, reading% Bible.Susanna.trees]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.consistency, reading% Bible.Susanna.trees]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.consistency, reading% Bible.Susanna.trees]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.trees, reading% Bible.Susanna.judgment]⟩,
+  ⟨reading% Bible.DanielNames.rebuke, [reading% Bible.Susanna.trees, reading% Bible.Susanna.judgment]⟩,
   ⟨reading% Bible.Susanna.judgment, []⟩,
   ⟨reading% Bible.Susanna.names, [reading% Bible.Susanna.judgment]⟩,
   ⟨reading% Bible.Susanna.judgment, []⟩,

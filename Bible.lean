@@ -665,3 +665,6 @@ import Bible.AmosVisionsNamed
 import Bible.ZechariahTemple
 import Bible.ZechariahWaters
 import Bible.MegiddoLament
+import Bible.EstherSeals
+import Bible.Counsellors
+import Bible.DanielNames

@@ -2,11 +2,14 @@
 import Register.Index
 import Canon.Books.BEst
 import Bible.ChroniclesAgreements
+import Bible.Counsellors
 import Bible.DanielAgreements
+import Bible.DanielNames
 import Bible.EstherAgreements
 import Bible.EstherCourt
 import Bible.EstherDream
 import Bible.EstherLetters
+import Bible.EstherSeals
 import Bible.ExodusCovenantAgreements
 import Bible.ExodusSanctuaryAgreements
 import Bible.FestivalAgreements
@@ -25,8 +28,8 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.DanielAgreements.governors, [reading% Bible.EstherCourt.feasts, reading% Bible.EstherCourt.cycle, reading% Bible.FestivalAgreements.periods]⟩,
-  ⟨reading% Bible.EstherAgreements.years, [reading% Bible.EstherCourt.feasts]⟩,
+  ⟨reading% Bible.DanielAgreements.governors, [reading% Bible.DanielNames.father, reading% Bible.EstherCourt.feasts, reading% Bible.EstherCourt.cycle, reading% Bible.EstherSeals.secondName, reading% Bible.FestivalAgreements.periods]⟩,
+  ⟨reading% Bible.DanielNames.father, [reading% Bible.EstherAgreements.years, reading% Bible.EstherCourt.feasts]⟩,
   ⟨reading% Bible.EstherAgreements.years, [reading% Bible.EstherCourt.feasts]⟩,
   ⟨reading% Bible.EstherCourt.feasts, []⟩,
   ⟨reading% Bible.EstherCourt.feasts, []⟩,
@@ -34,13 +37,13 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.feasts, [reading% Bible.EstherCourt.choice]⟩,
   ⟨reading% Bible.EstherCourt.choice, []⟩,
   ⟨reading% Bible.EstherCourt.feasts, []⟩,
-  ⟨reading% Bible.EstherCourt.generalization, []⟩,
-  ⟨reading% Bible.EstherCourt.generalization, []⟩,
-  ⟨reading% Bible.EstherCourt.generalization, []⟩,
+  ⟨reading% Bible.EstherCourt.council, [reading% Bible.EstherCourt.generalization, reading% Bible.EstherSeals.bagatha]⟩,
+  ⟨reading% Bible.EstherCourt.council, [reading% Bible.EstherCourt.generalization]⟩,
+  ⟨reading% Bible.EstherCourt.council, [reading% Bible.EstherCourt.generalization]⟩,
   ⟨reading% Bible.EstherCourt.council, []⟩,
-  ⟨reading% Bible.EstherCourt.council, [reading% Bible.ExodusCovenantAgreements.advisers]⟩,
+  ⟨reading% Bible.Counsellors.seven, [reading% Bible.Counsellors.gemstone, reading% Bible.Counsellors.last, reading% Bible.EstherCourt.council, reading% Bible.ExodusCovenantAgreements.advisers]⟩,
   ⟨reading% Bible.EstherCourt.council, []⟩,
-  ⟨reading% Bible.EstherCourt.generalization, []⟩,
+  ⟨reading% Bible.Counsellors.seven, [reading% Bible.Counsellors.last, reading% Bible.EstherCourt.council, reading% Bible.EstherCourt.generalization]⟩,
   ⟨reading% Bible.EstherCourt.generalization, []⟩,
   ⟨reading% Bible.EstherCourt.generalization, []⟩,
   ⟨reading% Bible.EstherCourt.generalization, []⟩,
@@ -54,9 +57,9 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.selection, []⟩,
   ⟨reading% Bible.EstherCourt.selection, []⟩,
   ⟨reading% Bible.EstherCourt.selection, []⟩,
-  ⟨reading% Bible.EstherCourt.kin, [reading% Bible.ExodusSanctuaryAgreements.cypress]⟩,
+  ⟨reading% Bible.EstherCourt.kin, [reading% Bible.EstherDream.order, reading% Bible.ExodusSanctuaryAgreements.cypress]⟩,
   ⟨reading% Bible.EstherCourt.kin, []⟩,
-  ⟨reading% Bible.EstherCourt.kin, []⟩,
+  ⟨reading% Bible.EstherCourt.kin, [reading% Bible.EstherSeals.secondName]⟩,
   ⟨reading% Bible.EstherCourt.selection, []⟩,
   ⟨reading% Bible.EstherCourt.selection, []⟩,
   ⟨reading% Bible.EstherCourt.silence, []⟩,
@@ -64,19 +67,19 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EstherAgreements.myrrh, [reading% Bible.EstherCourt.preparation]⟩,
   ⟨reading% Bible.EstherCourt.preparation, []⟩,
   ⟨reading% Bible.EstherCourt.preparation, [reading% Bible.Unless.summons]⟩,
-  ⟨reading% Bible.EstherCourt.selection, []⟩,
-  ⟨reading% Bible.EstherAgreements.month, [reading% Bible.EstherCourt.selection]⟩,
-  ⟨reading% Bible.EstherCourt.selection, []⟩,
+  ⟨reading% Bible.EstherCourt.selection, [reading% Bible.EstherCourt.kin, reading% Bible.EstherSeals.secondName]⟩,
+  ⟨reading% Bible.EstherAgreements.month, [reading% Bible.EstherCourt.selection, reading% Bible.EstherSeals.secondName]⟩,
+  ⟨reading% Bible.EstherCourt.selection, [reading% Bible.EstherSeals.secondName]⟩,
   ⟨reading% Bible.EstherCourt.selection, []⟩,
   ⟨reading% Bible.EstherCourt.silence, []⟩,
   ⟨reading% Bible.EstherCourt.silence, []⟩,
-  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
-  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
-  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩
+  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
+  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
+  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.EstherCourt.scope, []⟩,
+  ⟨reading% Bible.Counsellors.last, [reading% Bible.EstherCourt.scope]⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
@@ -85,12 +88,12 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.interval, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
+  ⟨reading% Bible.EstherCourt.scope, [reading% Bible.EstherSeals.ring]⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
-  ⟨reading% Bible.EstherCourt.scope, []⟩,
+  ⟨reading% Bible.EstherCourt.interval, [reading% Bible.EstherSeals.ring]⟩,
   ⟨reading% Bible.EstherCourt.interval, []⟩,
   ⟨reading% Bible.EstherCourt.interval, []⟩,
-  ⟨reading% Bible.EstherCourt.interval, []⟩,
-  ⟨reading% Bible.EstherCourt.interval, []⟩
+  ⟨reading% Bible.EstherCourt.interval, [reading% Bible.EstherSeals.city]⟩
 ]
 
 def chapter4 : Array Bundle := #[
@@ -122,26 +125,26 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.banquets, []⟩,
   ⟨reading% Bible.EstherCourt.banquets, []⟩,
   ⟨reading% Bible.EstherCourt.banquets, []⟩,
+  ⟨reading% Bible.Counsellors.gate, [reading% Bible.EstherCourt.discontent]⟩,
   ⟨reading% Bible.EstherCourt.discontent, []⟩,
-  ⟨reading% Bible.EstherCourt.discontent, []⟩,
-  ⟨reading% Bible.EstherCourt.discontent, []⟩,
-  ⟨reading% Bible.EstherCourt.discontent, []⟩,
-  ⟨reading% Bible.EstherCourt.discontent, []⟩,
+  ⟨reading% Bible.Counsellors.gate, [reading% Bible.EstherCourt.discontent]⟩,
+  ⟨reading% Bible.Counsellors.gate, [reading% Bible.EstherCourt.discontent]⟩,
+  ⟨reading% Bible.Counsellors.gate, [reading% Bible.EstherCourt.discontent]⟩,
   ⟨reading% Bible.EstherCourt.discontent, []⟩
 ]
 
 def chapter6 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory]⟩,
+  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
   ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory]⟩,
-  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory]⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
-  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.ReadingAgreements.honor]⟩,
-  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.ReadingAgreements.honor]⟩,
+  ⟨reading% Bible.Counsellors.gate, [reading% Bible.EstherCourt.recipient, reading% Bible.ReadingAgreements.honor]⟩,
+  ⟨reading% Bible.Counsellors.gate, [reading% Bible.EstherCourt.recipient, reading% Bible.ReadingAgreements.honor]⟩,
   ⟨reading% Bible.EstherCourt.warning, []⟩,
   ⟨reading% Bible.EstherCourt.warning, []⟩,
   ⟨reading% Bible.EstherCourt.warning, []⟩
@@ -150,7 +153,7 @@ def chapter6 : Array Bundle := #[
 def chapter7 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.banquets, []⟩,
   ⟨reading% Bible.EstherCourt.banquets, []⟩,
-  ⟨reading% Bible.EstherCourt.silence, []⟩,
+  ⟨reading% Bible.EstherCourt.silence, [reading% Bible.EstherCourt.banquets]⟩,
   ⟨reading% Bible.EstherCourt.silence, []⟩,
   ⟨reading% Bible.EstherCourt.warning, []⟩,
   ⟨reading% Bible.EstherCourt.warning, []⟩,
@@ -161,23 +164,23 @@ def chapter7 : Array Bundle := #[
 ]
 
 def chapter8 : Array Bundle := #[
-  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.PreacherAgreements.house]⟩,
-  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.PreacherAgreements.house]⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherAgreements.source, [reading% Bible.EstherCourt.interval, reading% Bible.EstherCourt.authority]⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.spoils, []⟩,
-  ⟨reading% Bible.EstherCourt.interval, [reading% Bible.EstherCourt.spoils]⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩,
-  ⟨reading% Bible.EstherAgreements.four, [reading% Bible.EstherCourt.authority]⟩,
-  ⟨reading% Bible.EstherCourt.authority, []⟩
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring, reading% Bible.PreacherAgreements.house]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring, reading% Bible.PreacherAgreements.house]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.ring]⟩,
+  ⟨reading% Bible.EstherAgreements.source, [reading% Bible.EstherCourt.interval, reading% Bible.EstherCourt.authority, reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherCourt.spoils, [reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherCourt.interval, [reading% Bible.EstherCourt.spoils, reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherAgreements.four, [reading% Bible.EstherCourt.authority, reading% Bible.EstherSeals.city]⟩,
+  ⟨reading% Bible.EstherCourt.authority, [reading% Bible.EstherSeals.city]⟩
 ]
 
 def chapter9 : Array Bundle := #[
@@ -233,7 +236,7 @@ def chapter10 : Array Bundle := #[
 
 def chapter11 : Array Bundle := #[
   ⟨reading% Bible.EstherDream.roles, [reading% Bible.EstherDream.reported]⟩,
-  ⟨reading% Bible.EstherAgreements.years, [reading% Bible.EstherCourt.kin, reading% Bible.EstherDream.order]⟩,
+  ⟨reading% Bible.EstherAgreements.years, [reading% Bible.EstherCourt.kin, reading% Bible.EstherDream.order, reading% Bible.EstherSeals.secondName]⟩,
   ⟨reading% Bible.EstherCourt.kin, [reading% Bible.EstherDream.order]⟩,
   ⟨reading% Bible.EstherCourt.kin, [reading% Bible.EstherDream.order]⟩,
   ⟨reading% Bible.EstherDream.river, []⟩,
@@ -247,8 +250,8 @@ def chapter11 : Array Bundle := #[
 ]
 
 def chapter12 : Array Bundle := #[
-  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
-  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
+  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
+  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
   ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
   ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
   ⟨reading% Bible.EstherDream.memory, []⟩,
@@ -321,7 +324,7 @@ def chapter15 : Array Bundle := #[
 ]
 
 def chapter16 : Array Bundle := #[
-  ⟨reading% Bible.EstherLetters.reach, []⟩,
+  ⟨reading% Bible.EstherLetters.reach, [reading% Bible.EstherSeals.secondName]⟩,
   ⟨reading% Bible.EstherLetters.advice, []⟩,
   ⟨reading% Bible.EstherLetters.advice, []⟩,
   ⟨reading% Bible.EstherLetters.advice, []⟩,

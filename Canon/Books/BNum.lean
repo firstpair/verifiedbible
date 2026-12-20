@@ -305,7 +305,7 @@ def chapter7 : Chapter := #[
   ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.32
   ⟨"An ox of the herd, and a ram, and a lamb of a year old, for a holocaust:", [], []⟩, -- Num.7.33
   ⟨"And a buck goat for sin:", [], []⟩, -- Num.7.34
-  ⟨"And for victims of peace offerings two oxen, five rams, five buck goats. five lambs of a year old. This was the offering of Elisur the son of Sedeur.", [.«elisur», .«elizur», .«sedeur», .«shedeur»], []⟩, -- Num.7.35
+  ⟨"And for victims of peace offerings two oxen, five rams, five buck goats, five lambs of a year old. This was the offering of Elisur the son of Sedeur.", [.«elisur», .«elizur», .«sedeur», .«shedeur»], []⟩, -- Num.7.35
   ⟨"The fifth day the prince of the sons of Simeon, Salamiel the son of Surisaddai,", [.«salamiel», .«shelumiel», .«simeon», .«simeon-douay», .«surisaddai», .«zurishaddai»], []⟩, -- Num.7.36
   ⟨"Offered a silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles after the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:", [], []⟩, -- Num.7.37
   ⟨"A little mortar of gold weighing ten sicles full of incense:", [], []⟩, -- Num.7.38
@@ -586,7 +586,7 @@ def chapter14 : Chapter := #[
   ⟨"For as I have spoken, so will I do to all this wicked multitude, that hath risen up together against me: in this wilderness shall it faint away and die.", [], []⟩, -- Num.14.35
   ⟨"Therefore all the men, whom Moses had sent to view the land, and who at their return had made the whole multitude to murmur against him, speaking ill of the land that it was naught,", [.«moses», .«moses-douay»], []⟩, -- Num.14.36
   ⟨"Died and were struck in the sight of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Num.14.37
-  ⟨"But Josue. the son of Nun. and Caleb the son of Jephone lived, of all them that had gone to view the land.", [.«caleb», .«caleb-douay», .«jephone», .«jephunneh», .«joshua», .«josue», .«nun»], []⟩, -- Num.14.38
+  ⟨"But Josue the son of Nun, and Caleb the son of Jephone lived, of all them that had gone to view the land.", [.«caleb», .«caleb-douay», .«jephone», .«jephunneh», .«joshua», .«josue», .«nun»], []⟩, -- Num.14.38
   ⟨"And Moses spoke all these words to all the children of Israel, and the people mourned exceedingly.", [.«israel», .«israel-douay», .«moses», .«moses-douay»], []⟩, -- Num.14.39
   ⟨"And behold rising up very early in the morning, they went up to the top of the mountain, and said: We are ready to go up to the place, of which the Lord hath spoken: for we have sinned.", [.«lord», .«lord-douay»], []⟩, -- Num.14.40
   ⟨"And Moses said to them: Why transgress you the word of the Lord, which shall not succeed prosperously with you?", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Num.14.41
@@ -918,7 +918,7 @@ def chapter23 : Chapter := #[
 ]
 
 def chapter24 : Chapter := #[
-  ⟨"And when Balaam saw that it pleased the Lord that he should bless Israel. he went not as he had gone before, to seek divination: but setting his face towards the desert,", [.«balaam», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Num.24.1
+  ⟨"And when Balaam saw that it pleased the Lord that he should bless Israel, he went not as he had gone before, to seek divination: but setting his face towards the desert,", [.«balaam», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Num.24.1
   ⟨"And lifting up his eyes, he saw Israel abiding in their tents by their tribes: and the spirit of God rushing upon him,", [.«balaam», .«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Num.24.2
   ⟨"He took up his parable and said: Balaam the son of Beor hath said: The man hath said, whose eye is stopped up:", [.«balaam», .«beor»], []⟩, -- Num.24.3
   ⟨"The hearer of the words of God hath said, he that hath beheld the vision of the Almighty, he that falleth, and so his eyes are opened:", [.«almighty», .«god», .«lord»], []⟩, -- Num.24.4
@@ -1066,7 +1066,7 @@ def chapter28 : Chapter := #[
   ⟨"These are the sacrifices which you shall offer: Two lambs of a year old without blemish every day for the perpetual holocaust:", [], []⟩, -- Num.28.3
   ⟨"One you shall offer in the morning, and the other in the evening:", [], []⟩, -- Num.28.4
   ⟨"And the tenth part of an ephi of flour, which shall be tempered with the purest oil, of the measure of the fourth part of a hin.", [], []⟩, -- Num.28.5
-  ⟨"It is the continual holocaust which you offered in mount Sinai for a most sweet. odour of a sacrifice by fire to the Lord.", [.«lord», .«lord-douay», .«sinai»], []⟩, -- Num.28.6
+  ⟨"It is the continual holocaust which you offered in mount Sinai for a most sweet odour of a sacrifice by fire to the Lord.", [.«lord», .«lord-douay», .«sinai»], []⟩, -- Num.28.6
   ⟨"And for a libation you shall offer of wine the fourth part of a hin for every lamb in the sanctuary of the Lord.", [.«holy-place», .«lord», .«lord-douay»], []⟩, -- Num.28.7
   ⟨"And you shall offer the other lamb in like manner in the evening according to all the rites of the morning sacrifice, and of the libations thereof, an oblation of most sweet odour to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Num.28.8
   ⟨"And on the sabbath day you shall offer two lambs of a year old without blemish, and two tenths of flour tempered with oil in sacrifice, and the libations,", [.«sabbath»], []⟩, -- Num.28.9

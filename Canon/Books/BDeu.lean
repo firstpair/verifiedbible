@@ -354,7 +354,7 @@ def chapter10 : Chapter := #[
 
 def chapter11 : Chapter := #[
   ⟨"Therefore love the Lord thy God and observe his precepts and ceremonies, his judgments and commandments at all times.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.11.1
-  ⟨"Know this day the things that your children know not, who saw not the chastisements of the Lord your God. his great doings and strong hand, and stretched out arm,", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.11.2
+  ⟨"Know this day the things that your children know not, who saw not the chastisements of the Lord your God, his great doings and strong hand, and stretched out arm,", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.11.2
   ⟨"The signs and works which he did in the midst of Egypt to king Pharao, and to all his land,", [.«egypt», .«egypt-douay», .«pharao», .«pharaoh»], []⟩, -- Deu.11.3
   ⟨"And to all the host of the Egyptians, and to their horses and chariots: how the waters of the Red Sea covered them, when they pursued you, and how the Lord destroyed them until this present day:", [.«egypt», .«egyptians», .«lord», .«lord-douay», .«red-sea»], [.«Seas & shores», .«Wells & water», .«Red Sea», .«Waters of Deuteronomy»]⟩, -- Deu.11.4
   ⟨"And what he hath done to you in the wilderness, till you came to this place:", [], []⟩, -- Deu.11.5
@@ -401,7 +401,7 @@ def chapter12 : Chapter := #[
   ⟨"In the place, which the Lord your God shall choose, that his name may be therein. Thither shall you bring all the things that I command you, holocausts, and victims, and tithes, and the firstfruits of your hands: and whatsoever is the choicest in the gifts which you shall vow to the Lord.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.12.11
   ⟨"There shall you feast before the Lord your God, you and your sons and your daughters, your menservants and maid-servants, and the Levite that dwelleth in your cities. For he hath no other part and possession among you.", [.«god», .«lord», .«lord-douay», .«tribe-levi»], []⟩, -- Deu.12.12
   ⟨"Beware lest thou offer thy holocausts in every place that thou shalt see:", [], []⟩, -- Deu.12.13
-  ⟨"But in the place which the Lord shall choose in one of thy tribes shalt thou offer sacrifices. and shalt do all that I command thee.", [.«lord», .«lord-douay»], []⟩, -- Deu.12.14
+  ⟨"But in the place which the Lord shall choose in one of thy tribes shalt thou offer sacrifices, and shalt do all that I command thee.", [.«lord», .«lord-douay»], []⟩, -- Deu.12.14
   ⟨"But if thou desirest to eat, and the eating of flesh delight thee, kill, and eat according to the blessing of the Lord thy God, which he hath given thee, in thy cities: whether it be unclean, that is to say, having blemish or defect: or clean, that is to say, sound and without blemish, such as may be offered, as the roe, and the hart, shalt thou eat it:", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.12.15
   ⟨"Only the blood thou shalt not eat, but thou shalt pour it out upon the earth as water.", [], [.«Wells & water», .«Waters of Deuteronomy»]⟩, -- Deu.12.16
   ⟨"Thou mayst not eat in thy towns the tithes of thy corn, and thy wine, and thy oil, the firstborn of thy herds and thy cattle, nor any thing that thou vowest, and that thou wilt offer voluntarily, and the firstfruits of thy hands:", [], []⟩, -- Deu.12.17
@@ -529,7 +529,7 @@ def chapter16 : Chapter := #[
 def chapter17 : Chapter := #[
   ⟨"Thou shalt not sacrifice to the Lord thy God a sheep, or an ox, wherein there is blemish, or any fault: for that is an abomination to the Lord thy God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.17.1
   ⟨"When there shall be found among you within any of thy gates, which the Lord thy God shall give thee, man or woman that do evil in the sight of the Lord thy God, and transgress his covenant,", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.17.2
-  ⟨"So as to go and serve strange gods, and adore them, the sun and the moon. and all the host of heaven, which I have not commanded:", [], []⟩, -- Deu.17.3
+  ⟨"So as to go and serve strange gods, and adore them, the sun and the moon, and all the host of heaven, which I have not commanded:", [], []⟩, -- Deu.17.3
   ⟨"And this is told thee, and hearing it thou hast inquired diligently, and found it to be true, and that the abomination is committed in Israel:", [.«israel», .«israel-douay»], []⟩, -- Deu.17.4
   ⟨"Thou shalt bring forth the man or the woman, who have committed that most wicked thing, to the gates of thy city, and they shall be stoned.", [], []⟩, -- Deu.17.5
   ⟨"By the mouth of two or three witnesses shall he die that is to be slain. Let no man be put to death, when only one beareth witness against him.", [], []⟩, -- Deu.17.6
@@ -551,7 +551,7 @@ def chapter17 : Chapter := #[
 
 def chapter18 : Chapter := #[
   ⟨"The priests and Levites, and all that are of the same tribe, shall have no part nor inheritance with the rest of Israel, because they shall eat the sacrifices of the Lord, and his oblations,", [.«israel», .«israel-douay», .«levites», .«lord», .«lord-douay», .«tribe-levi»], []⟩, -- Deu.18.1
-  ⟨"And they shall receive nothing else. of the possession of their brethren: for the Lord himself is their inheritance, as he hath said to them.", [.«lord», .«lord-douay»], []⟩, -- Deu.18.2
+  ⟨"And they shall receive nothing else of the possession of their brethren: for the Lord himself is their inheritance, as he hath said to them.", [.«lord», .«lord-douay»], []⟩, -- Deu.18.2
   ⟨"This shall be the priest’s due from the people, and from them that offer victims: whether they sacrifice an ox, or a sheep, they shall give to the priest the shoulder and the breast:", [], []⟩, -- Deu.18.3
   ⟨"The firstfruits also of corn, of wine, and of oil, and a part of the wool from the shearing of their sheep.", [], []⟩, -- Deu.18.4
   ⟨"For the Lord thy God hath chosen him of all thy tribes, to stand and to minister to the name of the Lord, him and his sons for ever.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.18.5
@@ -580,7 +580,7 @@ def chapter19 : Chapter := #[
   ⟨"Paving diligently the way: and thou shalt divide the whole province of thy land equally into three parts: that he who is forced to flee for manslaughter, may have near at hand whither to escape.", [.«paving»], []⟩, -- Deu.19.3
   ⟨"This shall be the law of the slayer that fleeth, whose life is to be saved: He that killeth his neighbour ignorantly, and who is proved to have had no hatred against him yesterday and the day before:", [], []⟩, -- Deu.19.4
   ⟨"But to have gone with him to the wood to hew wood, and in cutting down the tree the axe slipped out of his hand, and the iron slipping from the handle struck his friend, and killed him: he shall flee to one of the cities aforesaid, and live:", [], []⟩, -- Deu.19.5
-  ⟨"Lest perhaps the next kinsman of him whose blood was shed, pushed on by his grief should pursue, and apprehend him. if the way be too long, and take away the life of him who is not guilty of death, because he is proved to have had no hatred before against him that was slain.", [], []⟩, -- Deu.19.6
+  ⟨"Lest perhaps the next kinsman of him whose blood was shed, pushed on by his grief should pursue, and apprehend him, if the way be too long, and take away the life of him who is not guilty of death, because he is proved to have had no hatred before against him that was slain.", [], []⟩, -- Deu.19.6
   ⟨"Therefore I command thee, that thou separate three cities at equal distance one from another.", [], []⟩, -- Deu.19.7
   ⟨"And when the Lord thy God shall have enlarged thy borders, as he swore to thy fathers, and shall give thee all the land that he promised them,", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.19.8
   ⟨"(Yet so, if thou keep his commandments, and do the things which I command thee this day, that thou love the Lord thy God, and walk in his ways at all times) thou shalt add to thee other three cities, and shalt double the number of the three cities aforesaid:", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.19.9
@@ -588,7 +588,7 @@ def chapter19 : Chapter := #[
   ⟨"But if any man hating his neighbour, lie in wait for his life, and rise and strike him, and he die, and he flee to one of the cities aforesaid,", [], []⟩, -- Deu.19.11
   ⟨"The ancients of his city shall send, and take him out of the place of refuge, and shall deliver him into the hand of the kinsman of him whose blood was shed, and he shall die.", [], []⟩, -- Deu.19.12
   ⟨"Thou shalt not pity him, and thou shalt take away the guilt of innocent blood out of Israel, that it may be well with thee.", [.«israel», .«israel-douay»], []⟩, -- Deu.19.13
-  ⟨"Thou shalt not take nor remove thy neighbour’s landmark, which thy predecessors have set in thy possession. which the Lord thy God will give thee in the land that thou shalt receive to possess.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.19.14
+  ⟨"Thou shalt not take nor remove thy neighbour’s landmark, which thy predecessors have set in thy possession, which the Lord thy God will give thee in the land that thou shalt receive to possess.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.19.14
   ⟨"One witness shall not rise up against any man, whatsoever the sin or wickedness be: but in the mouth of two or three witnesses every word shall stand.", [], []⟩, -- Deu.19.15
   ⟨"If a lying witness stand against a man, accusing him of transgression,", [], []⟩, -- Deu.19.16
   ⟨"Both of them, between whom the controversy is, shall stand before the Lord in the sight of the priests and the judges that shall be in those days.", [.«lord», .«lord-douay»], []⟩, -- Deu.19.17
@@ -957,7 +957,7 @@ def chapter31 : Chapter := #[
   ⟨"Moses therefore wrote the canticle and taught it to the children of Israel.", [.«israel», .«israel-douay», .«moses», .«moses-douay»], []⟩, -- Deu.31.22
   ⟨"And the Lord commanded Josue the son of Nun, and said: Take courage, and be valiant: for thou shalt bring the children of Israel into the land which I have promised, and I will be with thee.", [.«israel», .«israel-douay», .«joshua», .«josue», .«lord», .«lord-douay», .«nun»], []⟩, -- Deu.31.23
   ⟨"Therefore after Moses had wrote the words of this law in a volume, and finished it:", [.«moses», .«moses-douay»], []⟩, -- Deu.31.24
-  ⟨"He commanded the Levites, who carried the ark of the covenant of the Lord. saying:", [.«levites», .«lord», .«lord-douay», .«moses», .«tribe-levi»], []⟩, -- Deu.31.25
+  ⟨"He commanded the Levites, who carried the ark of the covenant of the Lord, saying:", [.«levites», .«lord», .«lord-douay», .«moses», .«tribe-levi»], []⟩, -- Deu.31.25
   ⟨"Take this book, and put it in the side of the ark of the covenant of the Lord your God: that it may be there for a testimony against thee.", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.31.26
   ⟨"For I know thy obstinacy, and thy most stiff neck, While I am yet living, and going in with you, you have always been rebellious against the Lord: how much more when I shall be dead?", [.«lord», .«lord-douay»], []⟩, -- Deu.31.27
   ⟨"Gather unto me all the ancients of your tribes, and your doctors, and I will speak these words in their hearing, and will call heaven and earth to witness against them.", [], []⟩, -- Deu.31.28

@@ -19,6 +19,7 @@ import Bible.ChroniclesAgreements
 import Bible.CoastalLetters
 import Bible.Comparisons
 import Bible.Conclusions
+import Bible.Counsellors
 import Bible.CrossingAgreements
 import Bible.DeuWaters
 import Bible.DoveAgreements
@@ -977,7 +978,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.ExodusTabernacle.rational, [reading% Bible.WisdomAtTheSea.fourRows]⟩,
   ⟨reading% Bible.ExodusTabernacle.rational, [reading% Bible.WisdomAtTheSea.fourRows]⟩,
   ⟨reading% Bible.ExodusTabernacle.rational, [reading% Bible.WisdomAtTheSea.fourRows]⟩,
-  ⟨reading% Bible.ExodusCovenantAgreements.advisers, [reading% Bible.WisdomAtTheSea.fourRows]⟩,
+  ⟨reading% Bible.Counsellors.gemstone, [reading% Bible.ExodusCovenantAgreements.advisers, reading% Bible.WisdomAtTheSea.fourRows]⟩,
   ⟨reading% Bible.ExodusTabernacle.rational, [reading% Bible.GenesisJosephAgreements.ephod, reading% Bible.WisdomAtTheSea.fourRows]⟩,
   ⟨reading% Bible.ExodusTabernacle.rings, []⟩,
   ⟨reading% Bible.ExodusTabernacle.rings, []⟩,

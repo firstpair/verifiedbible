@@ -397,7 +397,7 @@ def chapter13 : Chapter := #[
   ⟨"Shall have his clothes hanging loose, his head bare, his mouth covered with a cloth, and he shall cry out that he is defiled and unclean.", [], []⟩, -- Lev.13.45
   ⟨"All the time that he is a leper and unclean, he shall dwell alone without the camp.", [], []⟩, -- Lev.13.46
   ⟨"A woollen or linen garment that shall have the leprosy", [], []⟩, -- Lev.13.47
-  ⟨"In the warp, and the woof, or a skin. or whatsoever is made of a skin,", [], []⟩, -- Lev.13.48
+  ⟨"In the warp, and the woof, or a skin, or whatsoever is made of a skin,", [], []⟩, -- Lev.13.48
   ⟨"If it be infected with a white or red spot, it shall be accounted the leprosy, and shall be shewn to the priest.", [], []⟩, -- Lev.13.49
   ⟨"And he shall look upon it and shall shut it up seven days:", [], []⟩, -- Lev.13.50
   ⟨"And on the seventh day when he looketh on it again, if he find that it is grown, it is a fixed leprosy: he shall judge the garment unclean, and every thing wherein it shall be found:", [], []⟩, -- Lev.13.51
@@ -423,10 +423,10 @@ def chapter14 : Chapter := #[
   ⟨"And on the seventh day he shall shave the hair of his head, and his beard and his eyebrows, and the hair of all his body. And having washed again his clothes, and his body,", [], [.«Waters of Leviticus»]⟩, -- Lev.14.9
   ⟨"On the eighth day he shall take two lambs without blemish, and an ewe of a year old without blemish, and three tenths of flour tempered with oil for a sacrifice, and a sextary of oil apart.", [], []⟩, -- Lev.14.10
   ⟨"And when the priest that purifieth the man, hath presented him, and all these things before the Lord, at the door of the tabernacle of the testimony,", [.«lord», .«lord-douay»], []⟩, -- Lev.14.11
-  ⟨"He shall take a. lamb, and offer it for a trespass offering with the sextary of oil: and having offered all before the Lord,", [.«lord», .«lord-douay»], []⟩, -- Lev.14.12
+  ⟨"He shall take a lamb, and offer it for a trespass offering with the sextary of oil: and having offered all before the Lord,", [.«lord», .«lord-douay»], []⟩, -- Lev.14.12
   ⟨"He shall immolate the lamb, where the victim for sin is wont to be immolated, and the holocaust, that is, in the holy place: for as that which is for sin, so also the victim for a trespass offering pertaineth to the priest: it is holy of holies.", [], []⟩, -- Lev.14.13
   ⟨"And the priest taking of the blood of the victim that was immolated for trespass, shall put it upon the tip of the right ear of him that is cleansed, and upon the thumb of his right hand and the great toe of his right foot:", [], []⟩, -- Lev.14.14
-  ⟨"And he shall pour of the sextary of oil into his own left. hand,", [], []⟩, -- Lev.14.15
+  ⟨"And he shall pour of the sextary of oil into his own left hand,", [], []⟩, -- Lev.14.15
   ⟨"And shall dip his right finger in it, and sprinkle it before the Lord seven times.", [.«lord», .«lord-douay»], []⟩, -- Lev.14.16
   ⟨"And the rest of the oil in his left hand, he shall pour upon the tip of the right ear of him that is cleansed, and upon the thumb of his right hand and the great toe of his right foot, and upon the blood that was shed for trespass,", [], []⟩, -- Lev.14.17
   ⟨"And upon his head.", [], []⟩, -- Lev.14.18
@@ -914,7 +914,7 @@ def chapter27 : Chapter := #[
   ⟨"If it be a man from twenty years old unto sixty years old, he shall give fifty sicles of silver, after the weight of the sanctuary:", [], []⟩, -- Lev.27.3
   ⟨"If a woman, thirty.", [], []⟩, -- Lev.27.4
   ⟨"But from the fifth year until the twentieth, a man shall give twenty sicles: a woman ten.", [], []⟩, -- Lev.27.5
-  ⟨"From one month until the fifth year. for a male shall be given five sicles: for a female three.", [], []⟩, -- Lev.27.6
+  ⟨"From one month until the fifth year, for a male shall be given five sicles: for a female three.", [], []⟩, -- Lev.27.6
   ⟨"A man that is sixty years old or upward, shall give fifteen sicles: a woman ten.", [], []⟩, -- Lev.27.7
   ⟨"If he be poor, and not able to pay the estimation, he shall stand before the priest: and as much as he shall value him at, and see him able to pay, so much shall he give.", [], []⟩, -- Lev.27.8
   ⟨"But a beast that may be sacrificed to the Lord, if any one shall vow, shall be holy,", [.«lord», .«lord-douay»], []⟩, -- Lev.27.9

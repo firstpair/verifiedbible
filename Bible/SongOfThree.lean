@@ -9,28 +9,58 @@ theorem names  : [Catalog.hananiah, Catalog.mishael, Catalog.azariah].Perm
     [Catalog.hananiah, Catalog.mishael, Catalog.azariah].Nodup := by
   exact ⟨List.Perm.cons _ (List.Perm.swap _ _ []), by decide⟩
 
-/-! Dan.3.1 Dan.3.2 Dan.3.3 Dan.3.4 Dan.3.5 Dan.3.6 Dan.3.7 Dan.3.8 Dan.3.9 Dan.3.10 Dan.3.11 | nebuchadnezzar | Does the order to bow mean that every listener obeys?
-The herald addresses all listeners. One listener who refuses is enough to distinguish the announced rule from the observed response. -/
-theorem summons {Person : Type} (heard bows : Person → Prop) (w : Person) (attends : heard w)
-    (refusal : ¬ bows w) : ¬ ∀ x, heard x → bows x := by
-  exact fun universal => refusal (universal w attends)
+/-! Dan.3.1 Dan.3.2 Dan.3.3 Dan.3.4 Dan.3.5 Dan.3.6 Dan.3.7 Dan.3.8 Dan.3.9 Dan.3.10 Dan.3.11 Dan.3.12 Dan.3.13 | nebuchadnezzar dura chaldea judah babylon hananiah mishael azariah | Does the order to bow mean that every listener obeys?
+The herald addresses all listeners. One listener who refuses is enough to distinguish the announced rule from the observed response. The order comes from Nabuchodonosor at Dura. The Chaldeans accuse the three Jews who oversee affairs in Babylon. -/
+theorem summons (decree : Talmud.Person → Catalog.Entry → Prop)
+    (charge : Catalog.Entry → Talmud.Person → Prop)
+    (posted : Catalog.Entry → List Talmud.Person)
+    (heard bows : Talmud.Person → Prop)
+    (order : decree Catalog.nebuchadnezzar Catalog.dura)
+    (accusers : charge Catalog.chaldea Catalog.judah)
+    (office : posted Catalog.babylon = [Catalog.hananiah,Catalog.mishael,Catalog.azariah])
+    (attends : heard Catalog.hananiah)
+    (refusal : ¬ bows Catalog.hananiah) :
+    decree Catalog.nebuchadnezzar Catalog.dura ∧ charge Catalog.chaldea Catalog.judah ∧
+    ¬ ∀ x ∈ posted Catalog.babylon, heard x → bows x := by
+  rw [office]
+  exact ⟨order,accusers,fun rule => refusal (rule _ (by decide) attends)⟩
 
-/-! Dan.3.14 Dan.3.15 Dan.3.16 Dan.3.17 Dan.3.18 | hananiah mishael azariah | Does the answer depend on knowing that rescue will occur?
+/-! Dan.3.12 Dan.3.13 Dan.3.14 Dan.3.15 Dan.3.16 Dan.3.17 Dan.3.18 | nebuchadnezzar hananiah mishael azariah | Does the answer depend on knowing that rescue will occur?
 The three affirm the power to deliver and state their refusal even if no rescue occurs. Combine the refusal in both possible cases without deriving actual rescue from ability. -/
-theorem resolve (rescued bows : Prop) (yes : rescued → ¬ bows) (no : ¬ rescued → ¬ bows) : ¬ bows := by
-  exact fun b => no (fun h => yes h b) b
+theorem resolve (brought : Talmud.Person → List Talmud.Person)
+    (rescued bows : Talmud.Person → Prop)
+    (beforeKing : brought Catalog.nebuchadnezzar = [Catalog.hananiah,Catalog.mishael,Catalog.azariah])
+    (yes : ∀ p ∈ brought Catalog.nebuchadnezzar, rescued p → ¬ bows p)
+    (no : ∀ p ∈ brought Catalog.nebuchadnezzar, ¬ rescued p → ¬ bows p) :
+    ∀ p ∈ [Catalog.hananiah,Catalog.mishael,Catalog.azariah], ¬ bows p := by
+  rw [← beforeKing]
+  exact fun p hp b => no p hp (fun h => yes p hp h b) b
 
-/-! Dan.3.19 Dan.3.20 Dan.3.21 Dan.3.22 Dan.3.23 Dan.3.24 Dan.3.46 Dan.3.47 Dan.3.48 Dan.3.49 Dan.3.50 Dan.3.94 | hananiah mishael azariah | Can the report about people near the furnace be applied unchanged to those inside?
+/-! Dan.3.19 Dan.3.20 Dan.3.21 Dan.3.22 Dan.3.23 Dan.3.24 Dan.3.46 Dan.3.47 Dan.3.48 Dan.3.49 Dan.3.50 Dan.3.94 | nebuchadnezzar hananiah mishael azariah chaldea | Can the report about people near the furnace be applied unchanged to those inside?
 The narrative describes harm near the furnace and preservation in its midst. Since the outcomes differ, a single uniform outcome for both positions cannot represent the account. -/
-theorem heat {Place : Type} (hurt : Place → Prop) (near within : Place)
-    (a : hurt near) (b : ¬ hurt within) : near ≠ within ∧ ¬ (∀ x, hurt x) := by
-  exact ⟨fun eq => b (eq ▸ a), fun all => b (all within)⟩
+theorem heat (cast : Talmud.Person → List Talmud.Person)
+    (hurt : Talmud.Person → Prop)
+    (near : Catalog.Entry → Talmud.Person → Prop)
+    (thrown : cast Catalog.nebuchadnezzar = [Catalog.hananiah,Catalog.mishael,Catalog.azariah])
+    (outside : ∃ p, near Catalog.chaldea p ∧ hurt p)
+    (inside : ∀ p ∈ cast Catalog.nebuchadnezzar, ¬ hurt p) :
+    (∃ p, near Catalog.chaldea p ∧ p ∉ [Catalog.hananiah,Catalog.mishael,Catalog.azariah]) ∧
+    ¬ hurt Catalog.azariah ∧ ¬ ∀ x, hurt x := by
+  obtain ⟨p,h,k⟩ := outside
+  rw [thrown] at inside
+  have ok := inside Catalog.azariah (by decide)
+  exact ⟨⟨p,h,fun h' => inside _ h' k⟩,ok,fun all => ok (all _)⟩
 
-/-! Dan.3.25 Dan.3.26 Dan.3.27 Dan.3.28 Dan.3.29 Dan.3.30 Dan.3.31 Dan.3.32 Dan.3.33 Dan.3.34 Dan.3.35 Dan.3.36 Dan.3.37 Dan.3.43 Dan.3.44 Dan.3.45 | azariah abraham isaac jerusalem | How can Azariah admit fault and still appeal to mercy?
+/-! Dan.3.25 Dan.3.26 Dan.3.27 Dan.3.28 Dan.3.29 Dan.3.30 Dan.3.31 Dan.3.32 Dan.3.33 Dan.3.34 Dan.3.35 Dan.3.36 Dan.3.37 Dan.3.43 Dan.3.44 Dan.3.45 | azariah abraham isaac israel jerusalem | How can Azariah admit fault and still appeal to mercy?
 The plea invokes the promise to the ancestors. If that promise supplies a reason to petition even after wrongdoing, innocence is not a necessary condition for making this petition. -/
-theorem mercy (innocent promise plead : Prop) (fault : ¬ innocent) (given : promise)
-    (appeal : promise → plead) : ¬ (plead → innocent) := by
-  exact fun required => fault (required (appeal given))
+theorem mercy (innocent : Talmud.Person → Prop)
+    (remembers : Talmud.Person → List Talmud.Person → Prop)
+    (pleads : Talmud.Person → Catalog.Entry → Prop)
+    (fault : ¬ innocent Catalog.azariah)
+    (given : remembers Catalog.azariah [Catalog.abraham,Catalog.isaac,Catalog.israel])
+    (appeal : ∀ p, remembers p [Catalog.abraham,Catalog.isaac,Catalog.israel] → pleads p Catalog.jerusalem) :
+    ¬ (∀ p, pleads p Catalog.jerusalem → innocent p) := by
+  exact fun rule => fault (rule _ (appeal _ given))
 
 /-! Dan.3.38 Dan.3.39 Dan.3.40 Dan.3.41 Dan.3.42 | azariah | How is a petition possible when offerings are unavailable?
 Azariah asks for a contrite heart to be accepted like an offering. Under the proposed comparison, an inward offering remains possible even in the absence of the usual means. This models the request. -/
@@ -66,16 +96,27 @@ theorem waters  : (sequence.drop 1).take 3 = [.seasAndRivers, .aquaticLife, .bir
     sequence.head? = some .springs ∧ sequence.getLast? = some .people := by
   decide
 
-/-! Dan.3.82 Dan.3.83 Dan.3.84 Dan.3.85 Dan.3.86 Dan.3.87 Dan.3.88 | hananiah mishael azariah | Must the groups addressed after humanity be additional populations?
-A call addressed to all people can include the later named groups. Assuming the priests belong to that wider class, the general invitation already reaches every priest. -/
-theorem groups {Person : Type} (human priest invited : Person → Prop)
-    (all : ∀ p, human p → invited p) (sub : ∀ p, priest p → human p) : ∀ p, priest p → invited p := by
-  exact fun p h => all p (sub p h)
+/-! Dan.3.82 Dan.3.83 Dan.3.84 Dan.3.85 Dan.3.86 Dan.3.87 Dan.3.88 | israel hananiah azariah mishael | Must the groups addressed after humanity be additional populations?
+The invitation to the children of men is followed by Israel, the priests and other groups. If the three named singers are themselves members of Israel, they are already within the earlier invitation. These consecutive addresses need not be added up as separate populations. -/
+theorem groups (human invited : Talmud.Person → Prop)
+    (child : Talmud.Person → Talmud.Person → Prop)
+    (all : ∀ p, human p → invited p)
+    (sub : ∀ p, child p Catalog.israel → human p)
+    (three : ∀ p ∈ [Catalog.hananiah,Catalog.azariah,Catalog.mishael], child p Catalog.israel) :
+    ∀ p ∈ [Catalog.hananiah,Catalog.azariah,Catalog.mishael], invited p := by
+  exact fun p h => all p (sub p (three p h))
 
-/-! Dan.3.93 Dan.3.94 Dan.3.95 Dan.3.96 Dan.3.97 Dan.3.98 Dan.3.99 Dan.3.100 | nebuchadnezzar hananiah mishael azariah | What evidence does the gathering have for the king’s report?
+/-! Dan.3.91 Dan.3.92 Dan.3.93 Dan.3.94 Dan.3.95 Dan.3.96 Dan.3.97 Dan.3.98 Dan.3.99 Dan.3.100 | nebuchadnezzar hananiah mishael azariah babylon | What evidence does the gathering have for the king’s report?
 The observers inspect bodies, clothing and even the absence of a smell. Compare the joint testimony with a weaker claim about clothing alone. Knowing that a garment is intact cannot supply a missing observation about the body. -/
-theorem report (body garment smell : Prop) (cloth : garment) (odor : smell) :
-    (body ∧ garment ∧ smell) ↔ body := by
-  exact ⟨And.left, fun b => ⟨b, cloth, odor⟩⟩
+theorem report (calls : Talmud.Person → List Talmud.Person)
+    (raised : Catalog.Entry → List Talmud.Person)
+    (body cloth noOdor : Talmud.Person → Prop)
+    (seen : calls Catalog.nebuchadnezzar = [Catalog.hananiah,Catalog.mishael,Catalog.azariah])
+    (promotion : raised Catalog.babylon = [Catalog.hananiah,Catalog.mishael,Catalog.azariah])
+    (clothes : ∀ p ∈ calls Catalog.nebuchadnezzar, cloth p)
+    (odor : ∀ p ∈ calls Catalog.nebuchadnezzar, noOdor p) :
+    ∀ p ∈ raised Catalog.babylon, (body p ∧ cloth p ∧ noOdor p) ↔ body p := by
+  rw [promotion,← seen]
+  exact fun p h => ⟨And.left,fun b => ⟨b,clothes _ h,odor _ h⟩⟩
 
 end Bible.SongOfThree

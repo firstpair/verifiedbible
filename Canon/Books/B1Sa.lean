@@ -202,7 +202,7 @@ def chapter8 : Chapter := #[
   ⟨"Moreover he will take the tenth of your corn, and of the revenues of your vineyards, to give his eunuchs and servants.", [], []⟩, -- 1Sa.8.15
   ⟨"Your servants also and handmaids, and your goodliest young men, and your asses he will take away, and put them to his work.", [], []⟩, -- 1Sa.8.16
   ⟨"Your flocks also he will tithe, and you shall be his servants.", [], []⟩, -- 1Sa.8.17
-  ⟨"And you shall cry out in that day from the face of the king, whom you have chosen to yourselves. and the Lord will not hear you in that day, because you desired unto yourselves a king.", [.«lord», .«lord-douay»], []⟩, -- 1Sa.8.18
+  ⟨"And you shall cry out in that day from the face of the king, whom you have chosen to yourselves: and the Lord will not hear you in that day, because you desired unto yourselves a king.", [.«lord», .«lord-douay»], []⟩, -- 1Sa.8.18
   ⟨"But the people would not hear the voice of Samuel, and they said: Nay: but there shall be a king over us.", [.«samuel», .«samuel-douay»], []⟩, -- 1Sa.8.19
   ⟨"And we also will be like all nations: and our king shall judge us, and go out before us, and fight our battles for us.", [], []⟩, -- 1Sa.8.20
   ⟨"And Samuel heard all the words of the people, and rehearsed them in the ears of the Lord.", [.«lord», .«lord-douay», .«samuel», .«samuel-douay»], []⟩, -- 1Sa.8.21
@@ -788,7 +788,7 @@ def chapter26 : Chapter := #[
   ⟨"And David said: As the Lord liveth, unless the Lord shall strike him, or his day shall come to die, or he shall go down to battle and perish:", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- 1Sa.26.10
   ⟨"The Lord be merciful unto me, that I extend not my hand upon the Lord’s anointed. But now take the spear, which is at his head, and the cup of water, and let us go.", [.«lord», .«lord-douay»], [.«Wells & water»]⟩, -- 1Sa.26.11
   ⟨"So David took the spear, and the cup of water which was at Saul’s head, and they went away: and no man saw it, or knew it, or awaked, but they were all asleep, for a deep sleep from the Lord was fallen upon them.", [.«david», .«david-douay», .«lord», .«lord-douay», .«saul», .«saul-douay»], [.«Wells & water», .«Water in Samuel»]⟩, -- 1Sa.26.12
-  ⟨"And when David was gone over to the other side. and stood on the top of the hill afar off, and a good space was between them,", [.«david», .«david-douay»], []⟩, -- 1Sa.26.13
+  ⟨"And when David was gone over to the other side, and stood on the top of the hill afar off, and a good space was between them,", [.«david», .«david-douay»], []⟩, -- 1Sa.26.13
   ⟨"David cried to the people, and to Abner the son of Ner, saying: Wilt thou not answer, Abner? And Abner answering, said: Who art thou, that criest, and disturbest the king?", [.«abner», .«david», .«david-douay», .«ner»], []⟩, -- 1Sa.26.14
   ⟨"And David said to Abner: Art not thou a man? and who is like thee in Israel? why then hast thou not kept thy lord the king? for there came one of the people in to kill the king thy lord.", [.«abner», .«david», .«david-douay», .«israel», .«israel-douay»], []⟩, -- 1Sa.26.15
   ⟨"This thing is not good, that thou hast done: as the Lord liveth, you are the sons of death, who have not kept your master, the Lord’s anointed. And now where is the king’s spear, and the cup of water, which was at his head?", [.«lord», .«lord-douay»], [.«Wells & water», .«Water in Samuel»]⟩, -- 1Sa.26.16

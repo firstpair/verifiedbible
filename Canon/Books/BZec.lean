@@ -43,7 +43,7 @@ def chapter2 : Chapter := #[
   ⟨"Sing praise, and rejoice, O daughter of Sion: for behold I come, and I will dwell in the midst of thee: saith the Lord.", [.«jerusalem», .«lord», .«lord-douay», .«sion»], []⟩, -- Zec.2.10
   ⟨"And many nations shall be joined to the Lord in that day, and they shall be my people, and I will dwell in the midst of thee: and thou shalt know that the Lord of hosts hath sent me to thee.", [.«lord», .«lord-douay»], []⟩, -- Zec.2.11
   ⟨"And the Lord shall possess Juda his portion in the sanctified land: and he shall yet choose Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah», .«lord», .«lord-douay»], []⟩, -- Zec.2.12
-  ⟨"Let all flesh be silent at the presence of the Lord: for he is risen up out of his. holy habitation.", [.«lord», .«lord-douay»], []⟩ -- Zec.2.13
+  ⟨"Let all flesh be silent at the presence of the Lord: for he is risen up out of his holy habitation.", [.«lord», .«lord-douay»], []⟩ -- Zec.2.13
 ]
 
 def chapter3 : Chapter := #[
@@ -100,11 +100,11 @@ def chapter6 : Chapter := #[
   ⟨"And they that were most strong, went out, and sought to go, and to run to and fro through all the earth. And he said: Go, walk throughout the earth: and they walked throughout the earth.", [], []⟩, -- Zec.6.7
   ⟨"And he called me, and spoke to me, saying: Behold they that go forth into the land of the north, have quieted my spirit in the land of the north.", [], []⟩, -- Zec.6.8
   ⟨"And the word of the Lord came to me, saying:", [.«lord», .«lord-douay»], []⟩, -- Zec.6.9
-  ⟨"Take of them of the captivity, of Holdai, and of Tobias, and of Idaias; thou shalt come in that day, and shalt go into the house of Josias, the son of Sophonias, who came out of Babylon.", [.«babylon», .«babylon-douay», .«heldai», .«holdai», .«idaias», .«jedaiah-h3048j», .«josiah-h2977h», .«josias», .«sophonias», .«tobijah», .«zephaniah-h6846i»], []⟩, -- Zec.6.10
+  ⟨"Take of them of the captivity, of Holdai, and of Tobias, and of Idaias; thou shalt come in that day, and shalt go into the house of Josias, the son of Sophonias, who came out of Babylon.", [.«babylon», .«babylon-douay», .«heldai», .«holdai», .«idaias», .«jedaiah-h3048j», .«josiah-h2977h», .«josias», .«sophonias», .«tobias», .«tobijah», .«zephaniah-h6846i»], []⟩, -- Zec.6.10
   ⟨"And thou shalt take gold and silver: and shalt make crowns, and thou shalt set them on the head of Jesus the son of Josedec, the high priest.", [.«jehozadak», .«jesus-douay», .«josedec», .«joshua-h3091j»], []⟩, -- Zec.6.11
   ⟨"And thou shalt speak to him, saying: Thus saith the Lord of hosts, saying: BEHOLD A MAN, THE ORIENT IS HIS NAME: and under him shall he spring up, and shall build a temple to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Zec.6.12
   ⟨"Yea, he shall build a temple to the Lord: and he shall bear the glory, and shall sit, and rule upon his throne: and he shall be a priest upon his throne, and the counsel of peace shall be between them both.", [.«lord», .«lord-douay»], []⟩, -- Zec.6.13
-  ⟨"And the crowns shall be to Helem, and Tobias, and Idaias, and to Hem, the son of Sophonias, a memorial in the temple of the Lord.", [.«heldai», .«idaias», .«jedaiah-h3048j», .«josiah-h2977h», .«lord», .«lord-douay», .«sophonias», .«tobijah», .«zephaniah-h6846i»], []⟩, -- Zec.6.14
+  ⟨"And the crowns shall be to Helem, and Tobias, and Idaias, and to Hem, the son of Sophonias, a memorial in the temple of the Lord.", [.«heldai», .«idaias», .«jedaiah-h3048j», .«josiah-h2977h», .«lord», .«lord-douay», .«sophonias», .«tobias», .«tobijah», .«zephaniah-h6846i»], []⟩, -- Zec.6.14
   ⟨"And they that are far off, shall come and shall build in the temple of the Lord: and you shall know that the Lord of hosts sent me to you. But this shall come to pass, if hearing you will hear the voice of the Lord your God.", [.«god», .«lord», .«lord-douay»], []⟩ -- Zec.6.15
 ]
 
