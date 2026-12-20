@@ -14,11 +14,13 @@ import Bible.ArkAgreements
 import Bible.ArkAndShore
 import Bible.BalaamAgreements
 import Bible.Birthright
+import Bible.BookOfTheJust
 import Bible.CampsAndKin
 import Bible.CatholicLetters
 import Bible.Comparisons
 import Bible.Covenant
 import Bible.CrossingAgreements
+import Bible.DescentAndReturn
 import Bible.DeuteronomyCommand
 import Bible.DoveAgreements
 import Bible.EarlyPsalmAgreements
@@ -32,6 +34,7 @@ import Bible.ExodusEgyptAgreements
 import Bible.ExodusSanctuaryAgreements
 import Bible.ExodusWaters
 import Bible.FestivalAgreements
+import Bible.FiguresAtTheArk
 import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthAssembly
 import Bible.FirstCorinthBody
@@ -65,6 +68,7 @@ import Bible.HebrewsFaith
 import Bible.HebrewsHope
 import Bible.HebrewsPriesthood
 import Bible.HebrewsRest
+import Bible.HiddenImages
 import Bible.HorebAgreements
 import Bible.HoseaAgreements
 import Bible.InquiryAgreements
@@ -232,7 +236,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.GenesisCreation.sentOut, []⟩,
   ⟨reading% Bible.GenesisCreation.sentOut, []⟩,
   ⟨reading% Bible.GenesisCreation.sentOut, []⟩,
-  ⟨reading% Bible.GenesisBeginningsAgreements.sorcery, [reading% Bible.GenesisBeginningsAgreements.arts, reading% Bible.GenesisCreation.sentOut]⟩
+  ⟨reading% Bible.FiguresAtTheArk.guard, [reading% Bible.GenesisBeginningsAgreements.sorcery, reading% Bible.GenesisBeginningsAgreements.arts, reading% Bible.GenesisCreation.sentOut]⟩
 ]
 
 def chapter4 : Array Bundle := #[
@@ -1129,7 +1133,7 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.GenesisJacob.nothingLeft, []⟩,
   ⟨reading% Bible.GenesisJacob.overtook, []⟩,
   ⟨reading% Bible.GenesisJacob.overtook, []⟩,
-  ⟨reading% Bible.GenesisJacob.overtook, [reading% Bible.GenesisJacob.searched]⟩,
+  ⟨reading% Bible.GenesisJacob.overtook, [reading% Bible.GenesisJacob.searched, reading% Bible.HiddenImages.search, reading% Bible.HiddenImages.searched]⟩,
   ⟨reading% Bible.GenesisJacob.overtook, []⟩,
   ⟨reading% Bible.Euphrates.passing, [reading% Bible.GenesisJacob.overtook]⟩,
   ⟨reading% Bible.GenesisJacob.overtook, []⟩,
@@ -1144,8 +1148,8 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.GenesisJacob.searched, []⟩,
   ⟨reading% Bible.GenesisJacob.searched, []⟩,
   ⟨reading% Bible.GenesisJacob.searched, []⟩,
-  ⟨reading% Bible.GenesisJacob.searched, []⟩,
-  ⟨reading% Bible.GenesisJacob.searched, []⟩,
+  ⟨reading% Bible.GenesisJacob.searched, [reading% Bible.HiddenImages.search, reading% Bible.HiddenImages.searched]⟩,
+  ⟨reading% Bible.GenesisJacob.searched, [reading% Bible.HiddenImages.search, reading% Bible.HiddenImages.searched]⟩,
   ⟨reading% Bible.GenesisJacob.twentyYears, []⟩,
   ⟨reading% Bible.GenesisJacob.twentyYears, []⟩,
   ⟨reading% Bible.GenesisJacob.twentyYears, [reading% Bible.Offerings.nameChange]⟩,
@@ -1373,7 +1377,7 @@ def chapter37 : Array Bundle := #[
   ⟨reading% Bible.GenesisJoseph.emptyPit, []⟩,
   ⟨reading% Bible.GenesisJoseph.emptyPit, []⟩,
   ⟨reading% Bible.GenesisJoseph.emptyPit, []⟩,
-  ⟨reading% Bible.GenesisJoseph.emptyPit, []⟩,
+  ⟨reading% Bible.DescentAndReturn.grief, [reading% Bible.GenesisJoseph.emptyPit]⟩,
   ⟨reading% Bible.GenesisJoseph.emptyPit, [reading% Bible.GenesisJoseph.soldTwice]⟩
 ]
 
@@ -1560,7 +1564,7 @@ def chapter42 : Array Bundle := #[
   ⟨reading% Bible.GenesisEgypt.everySack, []⟩,
   ⟨reading% Bible.GenesisEgypt.twoSons, [reading% Bible.GenesisJosephAgreements.signs, reading% Bible.JosephHouse.undertaking]⟩,
   ⟨reading% Bible.GenesisEgypt.twoSons, [reading% Bible.JosephHouse.undertaking]⟩,
-  ⟨reading% Bible.GenesisEgypt.twoSons, [reading% Bible.JosephHouse.undertaking]⟩
+  ⟨reading% Bible.DescentAndReturn.grief, [reading% Bible.GenesisEgypt.twoSons, reading% Bible.JosephHouse.undertaking]⟩
 ]
 
 def chapter43 : Array Bundle := #[
@@ -1629,9 +1633,9 @@ def chapter44 : Array Bundle := #[
   ⟨reading% Bible.GenesisEgypt.secondLoss, []⟩,
   ⟨reading% Bible.GenesisEgypt.secondLoss, []⟩,
   ⟨reading% Bible.GenesisEgypt.secondLoss, []⟩,
+  ⟨reading% Bible.DescentAndReturn.grief, [reading% Bible.GenesisEgypt.secondLoss]⟩,
   ⟨reading% Bible.GenesisEgypt.secondLoss, []⟩,
-  ⟨reading% Bible.GenesisEgypt.secondLoss, []⟩,
-  ⟨reading% Bible.GenesisEgypt.secondLoss, []⟩,
+  ⟨reading% Bible.DescentAndReturn.grief, [reading% Bible.GenesisEgypt.secondLoss]⟩,
   ⟨reading% Bible.Agreements.pledge, [reading% Bible.GenesisEgypt.surety, reading% Bible.GenesisEgypt.secondLoss, reading% Bible.GenesisEgypt.insteadOfTheBoy, reading% Bible.JosephHouse.undertaking, reading% Bible.Unless.liability]⟩,
   ⟨reading% Bible.GenesisEgypt.insteadOfTheBoy, [reading% Bible.JosephHouse.undertaking]⟩,
   ⟨reading% Bible.GenesisEgypt.insteadOfTheBoy, [reading% Bible.JosephHouse.undertaking]⟩
@@ -1772,7 +1776,7 @@ def chapter49 : Array Bundle := #[
   ⟨reading% Bible.GenesisEgypt.simeonLevi, [reading% Bible.GenesisEgypt.judaFourth]⟩,
   ⟨reading% Bible.GenesisEgypt.simeonLevi, [reading% Bible.GenesisEgypt.judaFourth]⟩,
   ⟨reading% Bible.GenesisEgypt.simeonLevi, [reading% Bible.GenesisEgypt.judaFourth]⟩,
-  ⟨reading% Bible.GenesisEgypt.judaFourth, []⟩,
+  ⟨reading% Bible.BookOfTheJust.bow, [reading% Bible.GenesisEgypt.judaFourth]⟩,
   ⟨reading% Bible.GenesisEgypt.judaFourth, []⟩,
   ⟨reading% Bible.DoveAgreements.names, [reading% Bible.GenesisEgypt.judaFourth]⟩,
   ⟨reading% Bible.GenesisEgypt.judaFourth, []⟩,

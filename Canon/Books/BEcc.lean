@@ -193,7 +193,7 @@ def chapter8 : Chapter := #[
 def chapter9 : Chapter := #[
   ⟨"All these things have I considered in my heart, that I might carefully understand them: there are just men and wise men, and their works are in the hand of God: and yet man knoweth not whether he be worthy of love, or hatred:", [.«god», .«lord»], []⟩, -- Ecc.9.1
   ⟨"But all things are kept uncertain for the time to come, because all things equally happen to the just and to the wicked, to the good and to the evil, to the clean and to the unclean, to him that offereth victims, and to him that despiseth sacrifices. As the good is, so also is the sinner: as the perjured, so he also that sweareth truth.", [], []⟩, -- Ecc.9.2
-  ⟨"This is a very great evil among all things that are done under the sun, that the same things happen to all men: whereby also the hearts of the children of men are filled with evil, and with contempt while they live, and afterwards they shall be brought down to hell.", [], []⟩, -- Ecc.9.3
+  ⟨"This is a very great evil among all things that are done under the sun, that the same things happen to all men: whereby also the hearts of the children of men are filled with evil, and with contempt while they live, and afterwards they shall be brought down to hell.", [.«sheol»], []⟩, -- Ecc.9.3
   ⟨"There is no man that liveth always, or that hopeth for this: a living dog is better than a dead lion.", [], []⟩, -- Ecc.9.4
   ⟨"For the living know that they shall die, but the dead know nothing more, neither have they a reward any more: for the memory of them is forgotten.", [], []⟩, -- Ecc.9.5
   ⟨"Their love also, and their hatred, and their envy are all perished, neither have they any part in this world, and in the work that is done under the sun.", [], []⟩, -- Ecc.9.6

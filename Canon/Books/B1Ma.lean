@@ -47,14 +47,14 @@ def chapter1 : Chapter := #[
   ⟨"And this was a place to lie in wait against the sanctuary, and an evil devil in Israel.", [.«israel», .«israel-douay»], []⟩, -- 1Ma.1.38
   ⟨"And they shed innocent blood round about the sanctuary, and defiled the holy place.", [], []⟩, -- 1Ma.1.39
   ⟨"And the inhabitants of Jerusalem fled away by reason of them, and the city was made the habitation of strangers, and she became a stranger to her own seed, and her children forsook her.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.1.40
-  ⟨"Her sanctuary was desolate like a wilderness, her festival days were turned into mourning, her sabbaths into reproach, her honours were brought to nothing.", [], []⟩, -- 1Ma.1.41
+  ⟨"Her sanctuary was desolate like a wilderness, her festival days were turned into mourning, her sabbaths into reproach, her honours were brought to nothing.", [.«sabbath»], []⟩, -- 1Ma.1.41
   ⟨"Her dishonour was increased according to her glory, and her excellency was turned into mourning.", [], []⟩, -- 1Ma.1.42
   ⟨"And king Antiochus wrote to all his kingdom, that all the people should be one: and every one should leave his own law.", [.«antiochus», .«antiochus-illustrious»], []⟩, -- 1Ma.1.43
   ⟨"And all nations consented according to the word of king Antiochus.", [.«antiochus», .«antiochus-illustrious»], []⟩, -- 1Ma.1.44
-  ⟨"And many of Israel consented to his service, and they sacrificed to idols, and profaned the sabbath.", [.«israel», .«israel-douay»], []⟩, -- 1Ma.1.45
+  ⟨"And many of Israel consented to his service, and they sacrificed to idols, and profaned the sabbath.", [.«israel», .«israel-douay», .«sabbath»], []⟩, -- 1Ma.1.45
   ⟨"And the king sent letters by the hands of messengers to Jerusalem, and to all the cities of Juda: that they should follow the law of the nations of the earth,", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah»], []⟩, -- 1Ma.1.46
   ⟨"And should forbid holocausts and sacrifices, and atonements to be made in the temple of God.", [.«god», .«lord»], []⟩, -- 1Ma.1.47
-  ⟨"And should prohibit the sabbath, and the festival days, to be celebrated.", [], []⟩, -- 1Ma.1.48
+  ⟨"And should prohibit the sabbath, and the festival days, to be celebrated.", [.«sabbath»], []⟩, -- 1Ma.1.48
   ⟨"And he commanded the holy places to be profaned, and the holy people of Israel.", [.«israel», .«israel-douay»], []⟩, -- 1Ma.1.49
   ⟨"And he commanded altars to be built, and temples, and idols, and swine’s flesh to be immolated, and unclean beasts.", [], []⟩, -- 1Ma.1.50
   ⟨"And that they should leave their children uncircumcised, and let their souls be defiled with all uncleannesses, and abominations, to the end that they should forget the law, and should change all the justifications of God.", [.«god», .«lord»], []⟩, -- 1Ma.1.51
@@ -108,16 +108,16 @@ def chapter2 : Chapter := #[
   ⟨"Then many that sought after judgment, and justice, went down into the desert:", [], []⟩, -- 1Ma.2.29
   ⟨"And they abode there, they and their children, and their wives, and their cattle: because afflictions increased upon them.", [], []⟩, -- 1Ma.2.30
   ⟨"And it was told to the king’s men, and to the army that was in Jerusalem in the city of David, that certain men who had broken the king’s commandment, were gone away into the secret places in the wilderness, and that many were gone after them.", [.«david», .«david-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.2.31
-  ⟨"And forthwith they went out towards them, and made war against them on the sabbath day,", [], []⟩, -- 1Ma.2.32
+  ⟨"And forthwith they went out towards them, and made war against them on the sabbath day,", [.«sabbath»], []⟩, -- 1Ma.2.32
   ⟨"And they said to them: Do you still resist? come forth, and do according to the edict of king Antiochus, and you shall live.", [.«antiochus», .«antiochus-illustrious»], []⟩, -- 1Ma.2.33
-  ⟨"And they said: We will not come forth, neither will we obey the king’s edict, to profane the sabbath day.", [], []⟩, -- 1Ma.2.34
+  ⟨"And they said: We will not come forth, neither will we obey the king’s edict, to profane the sabbath day.", [.«sabbath»], []⟩, -- 1Ma.2.34
   ⟨"And they made haste to give them battle.", [], []⟩, -- 1Ma.2.35
   ⟨"But they answered them not, neither did they cast a stone at them, nor stopped up the secret places,", [], []⟩, -- 1Ma.2.36
   ⟨"Saying: Let us all die in our innocency: and heaven and earth shall be witnesses for us, that you put us to death wrongfully.", [], []⟩, -- 1Ma.2.37
-  ⟨"So they gave them battle on the sabbath: and they were slain with their wives, and their children, and their cattle, to the number of a thousand persons.", [], []⟩, -- 1Ma.2.38
+  ⟨"So they gave them battle on the sabbath: and they were slain with their wives, and their children, and their cattle, to the number of a thousand persons.", [.«sabbath»], []⟩, -- 1Ma.2.38
   ⟨"And Mathathias and his friends heard of it, and they mourned for them exceedingly.", [.«mathathias», .«mathathias-modin»], []⟩, -- 1Ma.2.39
   ⟨"And every man said to his neighbour: If we shall all do as our brethren have done, and not fight against the heathens for our lives, and our justifications: they will now quickly root us out of the earth.", [], []⟩, -- 1Ma.2.40
-  ⟨"And they determined in that day, saying: Whosoever shall come up against us to fight on the sabbath day, we will fight against him: and we will not all die, as our brethren that were slain in the secret places.", [], []⟩, -- 1Ma.2.41
+  ⟨"And they determined in that day, saying: Whosoever shall come up against us to fight on the sabbath day, we will fight against him: and we will not all die, as our brethren that were slain in the secret places.", [.«sabbath»], []⟩, -- 1Ma.2.41
   ⟨"Then was assembled to them the congregation of the Assideans, the stoutest of Israel, every one that had a good will for the law.", [.«assideans», .«israel», .«israel-douay»], []⟩, -- 1Ma.2.42
   ⟨"And all they that fled from the evils, joined themselves to them, and were a support to them.", [], []⟩, -- 1Ma.2.43
   ⟨"And they gathered an army, and slew the sinners in their wrath, and the wicked men in their indignation: and the rest fled to the nations for safety.", [], []⟩, -- 1Ma.2.44
@@ -264,14 +264,14 @@ def chapter4 : Chapter := #[
   ⟨"And they made new holy vessels, and brought in the candlestick, and the altar of incense, and the table into the temple.", [], []⟩, -- 1Ma.4.49
   ⟨"And they put incense upon the altar, and lighted up the lamps that were upon the candlestick, and they gave light in the temple.", [], []⟩, -- 1Ma.4.50
   ⟨"And they set the loaves upon the table, and hung up the veils, and finished all the works that they had begun to make.", [], []⟩, -- 1Ma.4.51
-  ⟨"And they arose before the morning on the five and twentieth day of the ninth month (which is the month of Casleu) in the hundred and forty-eighth year.", [.«casleu», .«chislev»], []⟩, -- 1Ma.4.52
+  ⟨"And they arose before the morning on the five and twentieth day of the ninth month (which is the month of Casleu) in the hundred and forty-eighth year.", [.«casleu», .«chislev», .«dedication-festival»], []⟩, -- 1Ma.4.52
   ⟨"And they offered sacrifice according to the law upon the new altar of holocausts which they had made.", [], []⟩, -- 1Ma.4.53
   ⟨"According to the time, and according to the day wherein the heathens had defiled it, in the same was it dedicated anew with canticles, and harps, and lutes, and cymbals.", [], []⟩, -- 1Ma.4.54
   ⟨"And all the people fell upon their faces, and adored, and blessed up to heaven, him that had prospered them.", [], []⟩, -- 1Ma.4.55
-  ⟨"And they kept the dedication of the altar eight days, and they offered holocausts with joy, and sacrifices of salvation, and of praise.", [], []⟩, -- 1Ma.4.56
+  ⟨"And they kept the dedication of the altar eight days, and they offered holocausts with joy, and sacrifices of salvation, and of praise.", [.«dedication-festival»], []⟩, -- 1Ma.4.56
   ⟨"And they adorned the front of the temple with crowns of gold, and escutcheons, and they renewed the gates, and the chambers, and hanged doors upon them.", [], []⟩, -- 1Ma.4.57
   ⟨"And there was exceeding great joy among the people, and the reproach of the Gentiles was turned away.", [.«gentile»], []⟩, -- 1Ma.4.58
-  ⟨"And Judas, and his brethren, and all the church of Israel decreed, that the day of the dedication of the altar should be kept in its season from year to year for eight days, from the five and twentieth day of the month of Casleu, with joy and gladness.", [.«casleu», .«chislev», .«israel», .«israel-douay», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.59
+  ⟨"And Judas, and his brethren, and all the church of Israel decreed, that the day of the dedication of the altar should be kept in its season from year to year for eight days, from the five and twentieth day of the month of Casleu, with joy and gladness.", [.«casleu», .«chislev», .«dedication-festival», .«israel», .«israel-douay», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.59
   ⟨"They built up also at that time mount Sion, with high walls, and strong towers round about, lest the Gentiles should at any time come, and tread it down as they did before.", [.«gentile», .«jerusalem», .«sion»], []⟩, -- 1Ma.4.60
   ⟨"And he placed a garrison there to keep it, and he fortified it to secure Bethsura, that the people might have a defence against Idumea.", [.«beth-zur», .«bethsura», .«idumea», .«idumea-douay»], []⟩ -- 1Ma.4.61
 ]
@@ -535,7 +535,7 @@ def chapter9 : Chapter := #[
   ⟨"So Jonathan took upon him the government at that time, and rose up in the place of Judas his brother.", [.«jonathan-apphus», .«jonathan-douay», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.9.31
   ⟨"And Bacchides had knowledge of it, and sought to kill him.", [.«bacchides», .«bacchides-river»], [.«Maccabean waterways»]⟩, -- 1Ma.9.32
   ⟨"And Jonathan and Simon his brother, knew it, and all that were with them: and they fled into the desert of Thecua, and they pitched by the water of the lake of Asphar,", [.«asphar», .«jonathan-apphus», .«jonathan-douay», .«simon-douay», .«simon-thasi», .«tekoa», .«thecua»], [.«Rivers & crossings», .«Wells & water», .«Maccabean waterways»]⟩, -- 1Ma.9.33
-  ⟨"And Bacchides understood it, and he came himself with all his army over the Jordan on the sabbath day.", [.«bacchides», .«bacchides-river», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River», .«Maccabean waterways»]⟩, -- 1Ma.9.34
+  ⟨"And Bacchides understood it, and he came himself with all his army over the Jordan on the sabbath day.", [.«bacchides», .«bacchides-river», .«jordan», .«jordan-douay», .«sabbath»], [.«Rivers & crossings», .«Jordan River», .«Maccabean waterways»]⟩, -- 1Ma.9.34
   ⟨"And Jonathan sent his brother a captain of the people, to desire the Nabutheans his friends, that they would lend them their equipage, which was copious.", [.«jonathan-apphus», .«jonathan-douay», .«nabutheans»], []⟩, -- 1Ma.9.35
   ⟨"And the children of Jambri came forth out of Madaba, and took John, and all that he had, and went away with them.", [.«jambri», .«john-douay», .«john-gaddis», .«madaba», .«medeba»], []⟩, -- 1Ma.9.36
   ⟨"After this it was told Jonathan, and Simon his brother, that the children of Jambri made a great marriage, and were bringing the bride out of Madaba, the daughter of one of the great princes of Chanaan, with great pomp.", [.«canaan», .«chanaan», .«jambri», .«jonathan-apphus», .«jonathan-douay», .«madaba», .«medeba», .«simon-douay», .«simon-thasi»], []⟩, -- 1Ma.9.37
@@ -544,7 +544,7 @@ def chapter9 : Chapter := #[
   ⟨"And they rose up against them from the place where they lay in ambush, and slew them, and there fell many wounded, and the rest fled into the mountains, and they took all their spoils:", [], []⟩, -- 1Ma.9.40
   ⟨"And the marriage was turned into mourning, and the noise of their musical instruments into lamentation.", [], []⟩, -- 1Ma.9.41
   ⟨"And they took revenge for the blood of their brother: and they returned to the bank of the Jordan.", [.«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River», .«Maccabean waterways»]⟩, -- 1Ma.9.42
-  ⟨"And Bacchides heard it, and he came on the sabbath day even to the bank of the Jordan with a great power.", [.«bacchides», .«bacchides-river», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Jordan River», .«Maccabean waterways»]⟩, -- 1Ma.9.43
+  ⟨"And Bacchides heard it, and he came on the sabbath day even to the bank of the Jordan with a great power.", [.«bacchides», .«bacchides-river», .«jordan», .«jordan-douay», .«sabbath»], [.«Rivers & crossings», .«Jordan River», .«Maccabean waterways»]⟩, -- 1Ma.9.43
   ⟨"And Jonathan said to his company: Let us arise, and fight against our enemies: for it is not now as yesterday, and the day before.", [.«jonathan-apphus», .«jonathan-douay»], [.«Maccabean waterways»]⟩, -- 1Ma.9.44
   ⟨"And behold the battle is before us, and the water of the Jordan on this side and on that side, and banks, and marshes, and woods: and there is no place for us to turn aside.", [.«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Wells & water», .«Jordan River», .«Maccabean waterways»]⟩, -- 1Ma.9.45
   ⟨"Now therefore cry ye to heaven, that ye may be delivered from the hand of your enemies. And they joined battle.", [], [.«Maccabean waterways»]⟩, -- 1Ma.9.46
@@ -598,7 +598,7 @@ def chapter10 : Chapter := #[
   ⟨"King Alexander to his brother Jonathan, greeting.", [.«alexander-balas», .«alexander-douay», .«jonathan-apphus», .«jonathan-douay»], []⟩, -- 1Ma.10.18
   ⟨"We have heard of thee, that thou art a man of great power, and fit to be our friend:", [], []⟩, -- 1Ma.10.19
   ⟨"Now therefore we make thee this day high priest of thy nation, and that thou be called the king’s friend, (and he sent him a purple robe, and a crown of gold,) and that thou be of one mind with us in our affairs, and keep friendship with us.", [], []⟩, -- 1Ma.10.20
-  ⟨"Then Jonathan put on the holy vestment in the seventh month, in the year one hundred and threescore, at the feast day of the tabernacles: and he gathered together an army, and made a great number of arms.", [.«jonathan-apphus», .«jonathan-douay»], []⟩, -- 1Ma.10.21
+  ⟨"Then Jonathan put on the holy vestment in the seventh month, in the year one hundred and threescore, at the feast day of the tabernacles: and he gathered together an army, and made a great number of arms.", [.«booths-festival», .«jonathan-apphus», .«jonathan-douay»], []⟩, -- 1Ma.10.21
   ⟨"And Demetrius heard these words, and was exceeding sorry, and said:", [.«demetrius-douay», .«demetrius-seleucus»], []⟩, -- 1Ma.10.22
   ⟨"What is this that we have done, that Alexander hath prevented us to gain the friendship of the Jews to strengthen himself?", [.«alexander-balas», .«alexander-douay», .«jews», .«judah»], []⟩, -- 1Ma.10.23
   ⟨"I also will write to them words of request, and offer dignities, and gifts: that they may be with me to aid me.", [], []⟩, -- 1Ma.10.24
@@ -611,7 +611,7 @@ def chapter10 : Chapter := #[
   ⟨"And let Jerusalem be holy and free, with the borders thereof: and let the tenths, and tributes be for itself.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.10.31
   ⟨"I yield up also the power of the castle that is in Jerusalem, and I give it to the high priest, to place therein such men as he shall choose to keep it.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.10.32
   ⟨"And every soul of the Jews that hath been carried captive from the land of Juda in all my kingdom, I set at liberty freely, that all be discharged from tributes even of their cattle.", [.«jews», .«juda», .«judah»], []⟩, -- 1Ma.10.33
-  ⟨"And I will that all the feasts, and the sabbaths, and the new moons, and the days appointed, and three days before the solemn day, and three days after the solemn day, be all days of immunity and freedom, for all the Jews that are in my kingdom:", [.«jews», .«judah»], []⟩, -- 1Ma.10.34
+  ⟨"And I will that all the feasts, and the sabbaths, and the new moons, and the days appointed, and three days before the solemn day, and three days after the solemn day, be all days of immunity and freedom, for all the Jews that are in my kingdom:", [.«jews», .«judah», .«new-moon», .«sabbath»], []⟩, -- 1Ma.10.34
   ⟨"And no man shall have power to do any thing against them, or to molest any of them, in any cause.", [], []⟩, -- 1Ma.10.35
   ⟨"And let there be enrolled in the king’s army to the number of thirty thousand of the Jews: and allowance shall be made them as is due to all the king’s forces, and certain of them shall be appointed to be in the fortresses of the great king:", [.«jews», .«judah»], []⟩, -- 1Ma.10.36
   ⟨"And some of them shall be set over the affairs of the kingdom, that are of trust, and let the governors be taken from among themselves, and let them walk in their own laws, as the king hath commanded in the land of Juda.", [.«juda», .«judah»], []⟩, -- 1Ma.10.37
@@ -979,8 +979,8 @@ def chapter16 : Chapter := #[
   ⟨"And he sent others to take Jerusalem, and the mountain of the temple.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.16.20
   ⟨"Now one running before, told John in Gazara, that his father and his brethren were slain, and that he hath sent men to kill thee also.", [.«gazara», .«gezer», .«john-douay», .«john-simon»], []⟩, -- 1Ma.16.21
   ⟨"But when he heard it he was exceedingly afraid: and he apprehended the men that came to kill him, and he put them to death: for he knew that they sought to make him away.", [], []⟩, -- 1Ma.16.22
-  ⟨"And as concerning the rest of the acts of John, and his wars, and the worthy deeds, which he bravely achieved, and the building of the walls, which he made, and the things that he did:", [.«john-douay», .«john-simon»], []⟩, -- 1Ma.16.23
-  ⟨"Behold these are written in the book of the days of his priesthood, from the time he was made high priest after his father.", [], []⟩ -- 1Ma.16.24
+  ⟨"And as concerning the rest of the acts of John, and his wars, and the worthy deeds, which he bravely achieved, and the building of the walls, which he made, and the things that he did:", [.«chronicles», .«john-douay», .«john-simon»], []⟩, -- 1Ma.16.23
+  ⟨"Behold these are written in the book of the days of his priesthood, from the time he was made high priest after his father.", [.«chronicles»], []⟩ -- 1Ma.16.24
 ]
 
 def volume : Volume := #[chapter1, chapter2, chapter3, chapter4, chapter5, chapter6, chapter7, chapter8, chapter9, chapter10, chapter11, chapter12, chapter13, chapter14, chapter15, chapter16]

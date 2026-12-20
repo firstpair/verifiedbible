@@ -7,10 +7,12 @@ import Bible.DanielAgreements
 import Bible.DanielCourt
 import Bible.DanielNames
 import Bible.DanielVisions
+import Bible.FiguresAtTheArk
 import Bible.Fishing
 import Bible.Fleets
 import Bible.FourRivers
 import Bible.FurnaceAgreements
+import Bible.GatesAndDepths
 import Bible.IsaiahTalmudOne
 import Bible.NamesInTheOracles
 import Bible.Readings
@@ -160,7 +162,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.SongOfThree.voices, []⟩,
   ⟨reading% Bible.SongOfThree.voices, []⟩,
   ⟨reading% Bible.SongOfThree.voices, []⟩,
-  ⟨reading% Bible.SongOfThree.voices, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.depths, [reading% Bible.SongOfThree.voices]⟩,
   ⟨reading% Bible.SongOfThree.voices, []⟩,
   ⟨reading% Bible.SongOfThree.allWorks, []⟩,
   ⟨reading% Bible.SongOfThree.allWorks, []⟩,
@@ -193,7 +195,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.SongOfThree.groups, []⟩,
   ⟨reading% Bible.SongOfThree.groups, []⟩,
   ⟨reading% Bible.SongOfThree.groups, []⟩,
-  ⟨reading% Bible.DanielNames.fourth, [reading% Bible.SongOfThree.names, reading% Bible.SongOfThree.voices, reading% Bible.SongOfThree.groups]⟩,
+  ⟨reading% Bible.DanielNames.fourth, [reading% Bible.GatesAndDepths.replacement, reading% Bible.SongOfThree.names, reading% Bible.SongOfThree.voices, reading% Bible.SongOfThree.groups]⟩,
   ⟨reading% Bible.SongOfThree.voices, []⟩,
   ⟨reading% Bible.SongOfThree.voices, []⟩,
   ⟨reading% Bible.DanielNames.fourth, [reading% Bible.FurnaceAgreements.fourth, reading% Bible.SongOfThree.report]⟩,

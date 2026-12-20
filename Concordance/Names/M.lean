@@ -666,4 +666,17 @@ def M6 : List Profile := [Profiles.«mibhar», Profiles.«mibsam», Profiles.«m
 def M7 : List Profile := [Profiles.«misor», Profiles.«misor-plain», Profiles.«mispar», Profiles.«misphat», Profiles.«misrephoth-maim», Profiles.«mithkah», Profiles.«mithnites», Profiles.«mithredath», Profiles.«mithredath-h4990h», Profiles.«mithridates», Profiles.«mithumite», Profiles.«mitylene», Profiles.«mizael», Profiles.«mizar-mount», Profiles.«mizpah», Profiles.«mizpah-moab», Profiles.«mizpeh», Profiles.«mizpeh-valley», Profiles.«mizzah», Profiles.«mnason», Profiles.«mnestheus», Profiles.«moab», Profiles.«moab-douay», Profiles.«moab-h4124h», Profiles.«moab-plains», Profiles.«moabites», Profiles.«moabitess», Profiles.«moadia», Profiles.«mobonnai», Profiles.«mochona», Profiles.«mochori», Profiles.«modin», Profiles.«modin-ma», Profiles.«mohola», Profiles.«moholi», Profiles.«moholites», Profiles.«molada», Profiles.«moladah», Profiles.«molathi», Profiles.«molathite», Profiles.«molchom», Profiles.«molech», Profiles.«molid», Profiles.«molten-sea», Profiles.«moos», Profiles.«mophim», Profiles.«morasthi», Profiles.«mordecai», Profiles.«mordecai-h4782g», Profiles.«moreh», Profiles.«moreh-h4176h», Profiles.«moresheth», Profiles.«moria», Profiles.«moriah-mount», Profiles.«mortar», Profiles.«morter», Profiles.«mosabab», Profiles.«mosallam», Profiles.«mosel», Profiles.«moserah», Profiles.«moseroth», Profiles.«moses», Profiles.«moses-douay», Profiles.«mosoch», Profiles.«mosollam», Profiles.«mosollamia», Profiles.«mosollamith», Profiles.«mosollamoth», Profiles.«most-holy-place», Profiles.«mother-rufus-rome», Profiles.«motherinlaw-of-peter», Profiles.«moza», Profiles.«moza-h4162g», Profiles.«mozah», Profiles.«munim», Profiles.«muppim», Profiles.«musach», Profiles.«musach-temple», Profiles.«mushi», Profiles.«musi»]
 def M8 : List Profile := [Profiles.«musites», Profiles.«muster-gate», Profiles.«muth-labben», Profiles.«myndus», Profiles.«myra», Profiles.«mysia»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem M0_subjects : M0.all bearerSubjects = true := by decide
+theorem M1_subjects : M1.all bearerSubjects = true := by decide
+theorem M2_subjects : M2.all bearerSubjects = true := by decide
+theorem M3_subjects : M3.all bearerSubjects = true := by decide
+theorem M4_subjects : M4.all bearerSubjects = true := by decide
+theorem M5_subjects : M5.all bearerSubjects = true := by decide
+theorem M6_subjects : M6.all bearerSubjects = true := by decide
+theorem M7_subjects : M7.all bearerSubjects = true := by decide
+theorem M8_subjects : M8.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

@@ -9,10 +9,13 @@ import Bible.AmosAgreements
 import Bible.AmosVisions
 import Bible.AmosVisionsNamed
 import Bible.BorderStreams
+import Bible.GatesAndDepths
+import Bible.MerchantsAndGuards
 import Bible.NamesInTheOracles
 import Bible.Nile
 import Bible.PropheticWaters
 import Bible.Readings
+import Bible.SkyAndSea
 import Bible.StormProphets
 import Bible.WaterReadings
 import Bible.Wisdom
@@ -102,7 +105,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.AmosAddresses.pilgrimage, [reading% Bible.AmosVisions.seek]⟩,
   ⟨reading% Bible.Amos.seek, [reading% Bible.AmosAddresses.pilgrimage]⟩,
   ⟨reading% Bible.AmosVisions.wormwood, []⟩,
-  ⟨reading% Bible.PropheticWaters.refrain, []⟩,
+  ⟨reading% Bible.PropheticWaters.refrain, [reading% Bible.SkyAndSea.order, reading% Bible.SkyAndSea.transitions]⟩,
   ⟨reading% Bible.AmosVisions.wormwood, []⟩,
   ⟨reading% Bible.AmosVisions.wormwood, []⟩,
   ⟨reading% Bible.Amos.labor, []⟩,
@@ -167,7 +170,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.AmosVisions.answers, [reading% Bible.AmosVisionsNamed.sword]⟩,
   ⟨reading% Bible.AmosVisions.answers, []⟩,
   ⟨reading% Bible.AmosVisions.scales, []⟩,
-  ⟨reading% Bible.AmosVisions.scales, []⟩,
+  ⟨reading% Bible.AmosVisions.scales, [reading% Bible.MerchantsAndGuards.fish]⟩,
   ⟨reading% Bible.AmosVisions.scales, []⟩,
   ⟨reading% Bible.AmosVisions.scales, [reading% Bible.AmosVisionsNamed.sword]⟩,
   ⟨reading% Bible.AmosVisionsNamed.river, [reading% Bible.Nile.motion]⟩,
@@ -181,7 +184,7 @@ def chapter8 : Array Bundle := #[
 
 def chapter9 : Array Bundle := #[
   ⟨reading% Bible.AmosVisions.height, []⟩,
-  ⟨reading% Bible.AmosVisions.height, []⟩,
+  ⟨reading% Bible.AmosVisions.height, [reading% Bible.GatesAndDepths.height]⟩,
   ⟨reading% Bible.Amos.remnant, [reading% Bible.AmosVisionsNamed.river, reading% Bible.PropheticWaters.refuges]⟩,
   ⟨reading% Bible.Amos.remnant, []⟩,
   ⟨reading% Bible.AmosVisionsNamed.river, [reading% Bible.Nile.motion]⟩,

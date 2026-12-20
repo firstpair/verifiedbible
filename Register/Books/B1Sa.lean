@@ -11,10 +11,13 @@ import Bible.BrookCrossings
 import Bible.ChroniclesAgreements
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.DescentAndReturn
 import Bible.ExodusJudgments
 import Bible.FestivalAgreements
+import Bible.FiguresAtTheArk
 import Bible.FirstFruitsAgreements
 import Bible.GrovesAndAltars
+import Bible.HiddenImages
 import Bible.HouseOfEli
 import Bible.JordanHistory
 import Bible.JubileeAgreements
@@ -27,6 +30,7 @@ import Bible.MarkHouse
 import Bible.MatthewAgreements
 import Bible.MatthewSigns
 import Bible.NamesInTheOracles
+import Bible.NewMoonAndSabbath
 import Bible.OneSamuelAgreements
 import Bible.OneSamuelDavid
 import Bible.OneSamuelFugitive
@@ -46,6 +50,8 @@ import Bible.SirachAncestors
 import Bible.TemplesAndTorrents
 import Bible.TwoSamuelMighty
 import Bible.Unless
+import Bible.UrimAndThummim
+import Bible.WordsForWrongdoing
 
 namespace Bible.Register.B1Sa
 
@@ -68,7 +74,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.AdventAgreements.lips, [reading% Bible.OneSamuelShiloh.vow]⟩,
   ⟨reading% Bible.OneSamuelShiloh.vow, []⟩,
   ⟨reading% Bible.AdventAgreements.lips, [reading% Bible.OneSamuelShiloh.notDrunk]⟩,
-  ⟨reading% Bible.OneSamuelShiloh.notDrunk, []⟩,
+  ⟨reading% Bible.OneSamuelShiloh.notDrunk, [reading% Bible.WordsForWrongdoing.speakers]⟩,
   ⟨reading% Bible.OneSamuelShiloh.notDrunk, []⟩,
   ⟨reading% Bible.HouseOfEli.voice, [reading% Bible.OneSamuelShiloh.notDrunk]⟩,
   ⟨reading% Bible.OneSamuelShiloh.notDrunk, []⟩,
@@ -89,13 +95,13 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelShiloh.reversals, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.reversals, []⟩,
   ⟨reading% Bible.Advent.hunger, []⟩,
-  ⟨reading% Bible.OneSamuelShiloh.reversals, []⟩,
+  ⟨reading% Bible.DescentAndReturn.returning, [reading% Bible.OneSamuelShiloh.reversals]⟩,
   ⟨reading% Bible.OneSamuelShiloh.reversals, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.reversals, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.reversals, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.reversals, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.threePronged, []⟩,
-  ⟨reading% Bible.OneSamuelShiloh.threePronged, []⟩,
+  ⟨reading% Bible.OneSamuelShiloh.threePronged, [reading% Bible.WordsForWrongdoing.plural]⟩,
   ⟨reading% Bible.OneSamuelShiloh.threePronged, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.threePronged, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.beforeFat, []⟩,
@@ -150,7 +156,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelShiloh.fourThousand, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.fourThousand, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.fourThousand, []⟩,
-  ⟨reading% Bible.OneSamuelShiloh.fourThousand, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.fetching, [reading% Bible.OneSamuelShiloh.fourThousand]⟩,
   ⟨reading% Bible.OneSamuelShiloh.afraid, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.afraid, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.afraid, []⟩,
@@ -312,7 +318,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelKingdom.hidden, []⟩,
   ⟨reading% Bible.OneSamuelKingdom.dissembled, []⟩,
   ⟨reading% Bible.OneSamuelKingdom.dissembled, []⟩,
-  ⟨reading% Bible.OneSamuelKingdom.dissembled, []⟩
+  ⟨reading% Bible.OneSamuelKingdom.dissembled, [reading% Bible.WordsForWrongdoing.plural]⟩
 ]
 
 def chapter11 : Array Bundle := #[
@@ -428,8 +434,8 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelSaul.noAnswer, []⟩,
   ⟨reading% Bible.OneSamuelSaul.noAnswer, []⟩,
   ⟨reading% Bible.OneSamuelSaul.lots, []⟩,
-  ⟨reading% Bible.OneSamuelSaul.lots, []⟩,
-  ⟨reading% Bible.OneSamuelSaul.lots, []⟩,
+  ⟨reading% Bible.OneSamuelSaul.lots, [reading% Bible.UrimAndThummim.sign]⟩,
+  ⟨reading% Bible.OneSamuelSaul.lots, [reading% Bible.UrimAndThummim.sign]⟩,
   ⟨reading% Bible.OneSamuelSaul.delivered, []⟩,
   ⟨reading% Bible.OneSamuelSaul.delivered, []⟩,
   ⟨reading% Bible.OneSamuelSaul.delivered, []⟩,
@@ -465,7 +471,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelSaul.people, []⟩,
   ⟨reading% Bible.OneSamuelSaul.people, []⟩,
   ⟨reading% Bible.OneSamuelSaul.obedienceBetter, []⟩,
-  ⟨reading% Bible.OneSamuelSaul.obedienceBetter, []⟩,
+  ⟨reading% Bible.HiddenImages.contexts, [reading% Bible.OneSamuelSaul.obedienceBetter]⟩,
   ⟨reading% Bible.OneSamuelSaul.rent, []⟩,
   ⟨reading% Bible.OneSamuelSaul.rent, []⟩,
   ⟨reading% Bible.OneSamuelSaul.rent, []⟩,
@@ -612,11 +618,11 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelDavid.spearMissed, []⟩,
   ⟨reading% Bible.OneSamuelDavid.spearMissed, []⟩,
   ⟨reading% Bible.OneSamuelDavid.image, [reading% Bible.Unless.warning]⟩,
-  ⟨reading% Bible.OneSamuelDavid.image, [reading% Bible.Unless.warning]⟩,
+  ⟨reading% Bible.HiddenImages.bed, [reading% Bible.OneSamuelDavid.image, reading% Bible.Unless.warning]⟩,
+  ⟨reading% Bible.HiddenImages.bed, [reading% Bible.OneSamuelDavid.image]⟩,
   ⟨reading% Bible.OneSamuelDavid.image, []⟩,
   ⟨reading% Bible.OneSamuelDavid.image, []⟩,
-  ⟨reading% Bible.OneSamuelDavid.image, []⟩,
-  ⟨reading% Bible.OneSamuelDavid.image, []⟩,
+  ⟨reading% Bible.HiddenImages.bed, [reading% Bible.OneSamuelDavid.image]⟩,
   ⟨reading% Bible.OneSamuelDavid.image, []⟩,
   ⟨reading% Bible.OneSamuelDavid.thriceSent, []⟩,
   ⟨reading% Bible.OneSamuelDavid.thriceSent, []⟩,
@@ -632,7 +638,7 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelFugitive.oneStep, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.oneStep, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.oneStep, []⟩,
-  ⟨reading% Bible.OneSamuelFugitive.test, [reading% Bible.SignsOfSaul.byEzel]⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.seat, [reading% Bible.OneSamuelFugitive.test, reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.test, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.test, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.test, [reading% Bible.SignsOfSaul.byEzel]⟩,
@@ -645,23 +651,23 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelFugitive.forEver, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.forEver, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.forEver, []⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.seat, [reading% Bible.OneSamuelFugitive.arrows, reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.arrows, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.arrows, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.arrows, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.arrows, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.arrows, [reading% Bible.SignsOfSaul.byEzel]⟩,
-  ⟨reading% Bible.OneSamuelFugitive.arrows, [reading% Bible.SignsOfSaul.byEzel]⟩,
-  ⟨reading% Bible.OneSamuelFugitive.emptyTwice, []⟩,
-  ⟨reading% Bible.OneSamuelFugitive.emptyTwice, []⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.seat, [reading% Bible.OneSamuelFugitive.emptyTwice]⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.seat, [reading% Bible.OneSamuelFugitive.emptyTwice]⟩,
   ⟨reading% Bible.OneSamuelAgreements.purified, [reading% Bible.OneSamuelFugitive.emptyTwice]⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.seat, [reading% Bible.OneSamuelFugitive.emptyTwice, reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.emptyTwice, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.emptyTwice, [reading% Bible.SignsOfSaul.byEzel]⟩,
-  ⟨reading% Bible.OneSamuelFugitive.emptyTwice, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.notEstablished, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.notEstablished, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.notEstablished, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.notEstablished, [reading% Bible.SignsOfSaul.byEzel]⟩,
-  ⟨reading% Bible.OneSamuelFugitive.notEstablished, [reading% Bible.SignsOfSaul.byEzel]⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.seat, [reading% Bible.OneSamuelFugitive.notEstablished, reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.twoKnew, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.twoKnew, [reading% Bible.SignsOfSaul.byEzel]⟩,
   ⟨reading% Bible.OneSamuelFugitive.twoKnew, [reading% Bible.SignsOfSaul.byEzel]⟩,
@@ -791,7 +797,7 @@ def chapter25 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelFugitive.wall, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.wall, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.wall, []⟩,
-  ⟨reading% Bible.OneSamuelFugitive.wall, []⟩,
+  ⟨reading% Bible.OneSamuelFugitive.wall, [reading% Bible.WordsForWrongdoing.speakers]⟩,
   ⟨reading% Bible.OneSamuelFugitive.gift, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.gift, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.gift, []⟩,
@@ -799,7 +805,7 @@ def chapter25 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelFugitive.vainKeeping, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.foolByName, [reading% Bible.OneSamuelFugitive.bundle]⟩,
   ⟨reading% Bible.OneSamuelFugitive.foolByName, []⟩,
-  ⟨reading% Bible.OneSamuelFugitive.foolByName, []⟩,
+  ⟨reading% Bible.OneSamuelFugitive.foolByName, [reading% Bible.WordsForWrongdoing.speakers]⟩,
   ⟨reading% Bible.OneSamuelFugitive.foolByName, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.foolByName, []⟩,
   ⟨reading% Bible.OneSamuelFugitive.bundle, []⟩,
@@ -870,7 +876,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelGilboa.threeSilent, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.threeSilent, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.threeSilent, []⟩,
-  ⟨reading% Bible.OneSamuelGilboa.threeSilent, []⟩,
+  ⟨reading% Bible.OneSamuelGilboa.threeSilent, [reading% Bible.UrimAndThummim.permission, reading% Bible.UrimAndThummim.omission]⟩,
   ⟨reading% Bible.OneSamuelGilboa.disguised, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.disguised, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.disguised, []⟩,
@@ -879,7 +885,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelGilboa.recognized, []⟩,
   ⟨reading% Bible.OneSamuelAgreements.endorWoman, [reading% Bible.OneSamuelGilboa.recognized]⟩,
   ⟨reading% Bible.OneSamuelGilboa.recognized, []⟩,
-  ⟨reading% Bible.FirstFruitsAgreements.tears, [reading% Bible.OneSamuelAgreements.ashamed, reading% Bible.OneSamuelAgreements.urim, reading% Bible.OneSamuelGilboa.tomorrow]⟩,
+  ⟨reading% Bible.FirstFruitsAgreements.tears, [reading% Bible.OneSamuelAgreements.ashamed, reading% Bible.OneSamuelAgreements.urim, reading% Bible.OneSamuelGilboa.tomorrow, reading% Bible.UrimAndThummim.omission]⟩,
   ⟨reading% Bible.OneSamuelGilboa.tomorrow, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.tomorrow, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.tomorrow, []⟩,
@@ -928,7 +934,7 @@ def chapter30 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelGilboa.nothingMissing, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.nothingMissing, []⟩,
   ⟨reading% Bible.BesorShares.companies, [reading% Bible.BesorShares.samePortion, reading% Bible.BesorShares.ration, reading% Bible.BrookCrossings.company, reading% Bible.BrookCrossings.shares]⟩,
-  ⟨reading% Bible.BesorShares.samePortion, [reading% Bible.BesorShares.ration, reading% Bible.BrookCrossings.shares]⟩,
+  ⟨reading% Bible.BesorShares.samePortion, [reading% Bible.BesorShares.ration, reading% Bible.BrookCrossings.shares, reading% Bible.WordsForWrongdoing.floods]⟩,
   ⟨reading% Bible.BesorShares.samePortion, [reading% Bible.BesorShares.ration, reading% Bible.BrookCrossings.shares]⟩,
   ⟨reading% Bible.BesorShares.samePortion, [reading% Bible.BesorShares.ration, reading% Bible.BrookCrossings.shares]⟩,
   ⟨reading% Bible.BesorShares.samePortion, [reading% Bible.BesorShares.ration, reading% Bible.BrookCrossings.shares]⟩,

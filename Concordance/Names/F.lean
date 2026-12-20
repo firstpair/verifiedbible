@@ -44,4 +44,9 @@ namespace Bible.Concordance.Pages
 
 def F0 : List Profile := [Profiles.«fair-havens», Profiles.«false-prophet-rev», Profiles.«father-after-descent», Profiles.«father-of-barnabas», Profiles.«father-of-conaniah», Profiles.«father-of-elizabeth», Profiles.«father-of-eunice», Profiles.«father-of-hilkiah», Profiles.«father-of-hodiah», Profiles.«father-of-jonathan-absalom», Profiles.«father-of-lazarus», Profiles.«father-of-mamre», Profiles.«father-of-mathathias-absalom», Profiles.«father-of-nathan», Profiles.«father-of-tahpenes», Profiles.«father-of-timothy», Profiles.«father-publius», Profiles.«father-two-sons», Profiles.«fathers-wife-corinth», Profiles.«felix», Profiles.«festus», Profiles.«fish-gate», Profiles.«five-hundred-brethren», Profiles.«forest-ephraim», Profiles.«forrest», Profiles.«fortunatus», Profiles.«fortune», Profiles.«forum», Profiles.«forum-of-appius», Profiles.«foundation-gate», Profiles.«fountain-gate», Profiles.«freedmen»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem F0_subjects : F0.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

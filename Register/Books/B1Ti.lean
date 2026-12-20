@@ -10,7 +10,9 @@ import Bible.Measures
 import Bible.RainAndWashing
 import Bible.SeaPassages
 import Bible.StormReadings
+import Bible.TemptationAndAccusation
 import Bible.TimothyCharges
+import Bible.WordsForWrongdoing
 
 namespace Bible.Register.B1Ti
 
@@ -64,8 +66,8 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.TimothyCharges.neophyte, []⟩,
   ⟨reading% Bible.Letters.care, [reading% Bible.TimothyCharges.neophyte]⟩,
   ⟨reading% Bible.Letters.care, [reading% Bible.TimothyCharges.neophyte]⟩,
-  ⟨reading% Bible.FirstTimothy.oversight, [reading% Bible.TimothyCharges.neophyte]⟩,
-  ⟨reading% Bible.FirstTimothy.oversight, [reading% Bible.TimothyCharges.neophyte]⟩,
+  ⟨reading% Bible.FirstTimothy.oversight, [reading% Bible.TemptationAndAccusation.snare, reading% Bible.TimothyCharges.neophyte]⟩,
+  ⟨reading% Bible.FirstTimothy.oversight, [reading% Bible.TemptationAndAccusation.snare, reading% Bible.TimothyCharges.neophyte]⟩,
   ⟨reading% Bible.TimothyCharges.proved, []⟩,
   ⟨reading% Bible.TimothyCharges.proved, []⟩,
   ⟨reading% Bible.TimothyCharges.proved, []⟩,
@@ -133,7 +135,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.TimothyCharges.nothing, []⟩,
   ⟨reading% Bible.TimothyCharges.nothing, []⟩,
   ⟨reading% Bible.TimothyCharges.nothing, []⟩,
-  ⟨reading% Bible.StormReadings.desire, [reading% Bible.TimothyCharges.nothing]⟩,
+  ⟨reading% Bible.StormReadings.desire, [reading% Bible.TemptationAndAccusation.snare, reading% Bible.TimothyCharges.nothing, reading% Bible.WordsForWrongdoing.voices]⟩,
   ⟨reading% Bible.TimothyCharges.nothing, []⟩,
   ⟨reading% Bible.TimothyCharges.pursue, []⟩,
   ⟨reading% Bible.TimothyCharges.pursue, []⟩,

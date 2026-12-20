@@ -28,4 +28,9 @@ namespace Bible.Concordance.Pages
 
 def V0 : List Profile := [Profiles.«vagao», Profiles.«vagao-judith», Profiles.«vah», Profiles.«vaizatha», Profiles.«valley-gate», Profiles.«vania», Profiles.«vaniah», Profiles.«vapsi», Profiles.«vashti», Profiles.«vasseni», Profiles.«vasthi», Profiles.«vedan», Profiles.«vophsi», Profiles.«voyage-crew», Profiles.«voyage-prisoners», Profiles.«voyage-soldiers»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem V0_subjects : V0.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

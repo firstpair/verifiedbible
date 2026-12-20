@@ -766,4 +766,18 @@ def J7 : List Profile := [Profiles.«joel-h3100j», Profiles.«joel-h3100k», Pr
 def J8 : List Profile := [Profiles.«joram», Profiles.«joram-h3141g», Profiles.«joram-h3141i», Profiles.«jordan», Profiles.«jordan-douay», Profiles.«jorim», Profiles.«jorkeam», Profiles.«josa», Profiles.«josaba», Profiles.«josabeth», Profiles.«josabhesed», Profiles.«josabia», Profiles.«josachar», Profiles.«josaia», Profiles.«josech», Profiles.«josedec», Profiles.«joseph», Profiles.«joseph-division», Profiles.«joseph-douay», Profiles.«joseph-g2501g», Profiles.«joseph-g2501i», Profiles.«joseph-g2501j», Profiles.«joseph-g2501l», Profiles.«joseph-g2501m», Profiles.«joseph-h3130h», Profiles.«joseph-h3130i», Profiles.«joseph-h3130j», Profiles.«joseph-h3130k», Profiles.«joseph-judith», Profiles.«joseph-zacharias», Profiles.«joses», Profiles.«joses-g2500g», Profiles.«joshah», Profiles.«joshaphat», Profiles.«joshaphat-h3146h», Profiles.«joshaviah», Profiles.«joshbekashah», Profiles.«joshibiah», Profiles.«joshua», Profiles.«joshua-g2424k», Profiles.«joshua-h3091h», Profiles.«joshua-h3091i», Profiles.«joshua-h3091j», Profiles.«josiah», Profiles.«josiah-h2977h», Profiles.«josias», Profiles.«josiphiah», Profiles.«josphia», Profiles.«josue», Profiles.«jota», Profiles.«jotbah», Profiles.«jotbathah», Profiles.«jotham», Profiles.«jotham-h3147g», Profiles.«jotham-h3147i», Profiles.«jozabad», Profiles.«jozabad-h3107h», Profiles.«jozabad-h3107j», Profiles.«jozabad-h3107k», Profiles.«jozabad-h3107l», Profiles.«jozabad-h3107m», Profiles.«jozabad-h3107n», Profiles.«jozabad-h3107o», Profiles.«jozabad-h3107p», Profiles.«jozabad-h3107q», Profiles.«jozabed», Profiles.«jozacar», Profiles.«jozadak», Profiles.«jubal», Profiles.«jucadam», Profiles.«juchal», Profiles.«jud», Profiles.«juda», Profiles.«judah», Profiles.«judah-g2455j», Profiles.«judah-h3063h», Profiles.«judah-h3063i», Profiles.«judah-h3063j», Profiles.«judah-h3063k», Profiles.«judaia»]
 def J9 : List Profile := [Profiles.«judaism», Profiles.«judas», Profiles.«judas-calphi», Profiles.«judas-douay», Profiles.«judas-g2455g», Profiles.«judas-g2455k», Profiles.«judas-g2455l», Profiles.«judas-g2455m», Profiles.«judas-simon», Profiles.«jude», Profiles.«judea», Profiles.«judea-douay», Profiles.«judge-unjust», Profiles.«judi», Profiles.«judith», Profiles.«judith-douay», Profiles.«julia», Profiles.«julius», Profiles.«junia», Profiles.«junias», Profiles.«jupiter», Profiles.«jushab-hesed», Profiles.«justus», Profiles.«justus-g2459h», Profiles.«juttah»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem J0_subjects : J0.all bearerSubjects = true := by decide
+theorem J1_subjects : J1.all bearerSubjects = true := by decide
+theorem J2_subjects : J2.all bearerSubjects = true := by decide
+theorem J3_subjects : J3.all bearerSubjects = true := by decide
+theorem J4_subjects : J4.all bearerSubjects = true := by decide
+theorem J5_subjects : J5.all bearerSubjects = true := by decide
+theorem J6_subjects : J6.all bearerSubjects = true := by decide
+theorem J7_subjects : J7.all bearerSubjects = true := by decide
+theorem J8_subjects : J8.all bearerSubjects = true := by decide
+theorem J9_subjects : J9.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BNeh
 import Bible.BeyondTheRiver
+import Bible.BoothsAndDedication
 import Bible.DutiesOfIsrael
 import Bible.Fishing
 import Bible.FishingAccounts
@@ -11,20 +12,24 @@ import Bible.HarbourRoutes
 import Bible.HebrewsPriesthood
 import Bible.JordanHistory
 import Bible.LawAndHistory
+import Bible.MerchantsAndGuards
 import Bible.NamesAtWater
 import Bible.NamesOfTheReturn
 import Bible.NationsAndExiles
 import Bible.NehemiahLaw
 import Bible.NehemiahWall
+import Bible.NewMoonAndSabbath
 import Bible.Readings
 import Bible.RecordsAndPrayers
 import Bible.RedSea
 import Bible.Resettlement
 import Bible.ReturnAgreements
 import Bible.ReturnRolls
+import Bible.RoyalAnnals
 import Bible.SeaCrossings
 import Bible.TempleLots
 import Bible.TradeRoutes
+import Bible.UrimAndThummim
 import Bible.VowAgreements
 import Bible.WaterReadings
 import Bible.WordsInTwoTongues
@@ -239,8 +244,8 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.HebrewsPriesthood.overTheArk, [reading% Bible.NehemiahWall.others, reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly, reading% Bible.VowAgreements.places]⟩,
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.assembly]⟩,
+  ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.assembly, reading% Bible.UrimAndThummim.untilThen]⟩,
+  ⟨reading% Bible.NehemiahWall.others, [reading% Bible.ReturnRolls.assembly, reading% Bible.UrimAndThummim.awaiting, reading% Bible.UrimAndThummim.untilThen]⟩,
   ⟨reading% Bible.LawAndHistory.returnees, [reading% Bible.NehemiahWall.total, reading% Bible.ReturnRolls.assembly, reading% Bible.ReturnRolls.servants]⟩,
   ⟨reading% Bible.LawAndHistory.returnees, [reading% Bible.LawAndHistory.singers, reading% Bible.NehemiahWall.total, reading% Bible.ReturnRolls.assembly, reading% Bible.ReturnRolls.servants]⟩,
   ⟨reading% Bible.NehemiahWall.total, [reading% Bible.ReturnRolls.assembly, reading% Bible.ReturnRolls.servants]⟩,
@@ -265,11 +270,11 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
   ⟨reading% Bible.NehemiahLaw.booths, []⟩,
-  ⟨reading% Bible.NehemiahLaw.booths, []⟩,
-  ⟨reading% Bible.NehemiahLaw.booths, []⟩,
-  ⟨reading% Bible.Gates.meeting, [reading% Bible.NehemiahLaw.booths]⟩,
-  ⟨reading% Bible.NehemiahLaw.booths, []⟩,
-  ⟨reading% Bible.NehemiahLaw.booths, []⟩
+  ⟨reading% Bible.BoothsAndDedication.materials, [reading% Bible.BoothsAndDedication.reading, reading% Bible.NehemiahLaw.booths]⟩,
+  ⟨reading% Bible.BoothsAndDedication.materials, [reading% Bible.NehemiahLaw.booths]⟩,
+  ⟨reading% Bible.BoothsAndDedication.materials, [reading% Bible.BoothsAndDedication.reading, reading% Bible.Gates.meeting, reading% Bible.NehemiahLaw.booths]⟩,
+  ⟨reading% Bible.BoothsAndDedication.materials, [reading% Bible.BoothsAndDedication.reading, reading% Bible.NehemiahLaw.booths]⟩,
+  ⟨reading% Bible.BoothsAndDedication.reading, [reading% Bible.NehemiahLaw.booths]⟩
 ]
 
 def chapter9 : Array Bundle := #[
@@ -286,7 +291,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.recalled, [reading% Bible.RedSea.memory]⟩,
   ⟨reading% Bible.NehemiahLaw.recalled, []⟩,
   ⟨reading% Bible.NehemiahLaw.recalled, []⟩,
-  ⟨reading% Bible.NehemiahLaw.recalled, []⟩,
+  ⟨reading% Bible.MerchantsAndGuards.fish, [reading% Bible.NehemiahLaw.recalled]⟩,
   ⟨reading% Bible.Gates.provision, [reading% Bible.NehemiahLaw.recalled]⟩,
   ⟨reading% Bible.NehemiahLaw.nothingLacking, []⟩,
   ⟨reading% Bible.NehemiahLaw.nothingLacking, []⟩,
@@ -344,9 +349,9 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.sworn, []⟩,
   ⟨reading% Bible.NehemiahLaw.sworn, []⟩,
   ⟨reading% Bible.NehemiahLaw.sworn, []⟩,
-  ⟨reading% Bible.NehemiahLaw.sworn, []⟩,
+  ⟨reading% Bible.MerchantsAndGuards.fish, [reading% Bible.NehemiahLaw.sworn]⟩,
   ⟨reading% Bible.NehemiahLaw.third, [reading% Bible.ReturnAgreements.yearly]⟩,
-  ⟨reading% Bible.NehemiahLaw.third, []⟩,
+  ⟨reading% Bible.MerchantsAndGuards.fish, [reading% Bible.NehemiahLaw.third, reading% Bible.NewMoonAndSabbath.offerings]⟩,
   ⟨reading% Bible.NehemiahLaw.third, [reading% Bible.ReturnAgreements.wood]⟩,
   ⟨reading% Bible.NehemiahLaw.third, []⟩,
   ⟨reading% Bible.NehemiahLaw.third, []⟩,
@@ -416,8 +421,8 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.NamesOfTheReturn.idaia, [reading% Bible.NehemiahLaw.recorded]⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
   ⟨reading% Bible.NamesOfTheReturn.idaia, [reading% Bible.NehemiahLaw.recorded]⟩,
-  ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
-  ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
+  ⟨reading% Bible.NehemiahLaw.recorded, [reading% Bible.RoyalAnnals.returns]⟩,
+  ⟨reading% Bible.NehemiahLaw.recorded, [reading% Bible.RoyalAnnals.returns, reading% Bible.RoyalAnnals.reading]⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
@@ -458,14 +463,14 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.fled, []⟩,
   ⟨reading% Bible.NehemiahLaw.fled, []⟩,
   ⟨reading% Bible.NehemiahLaw.fled, []⟩,
-  ⟨reading% Bible.NehemiahLaw.shut, []⟩,
-  ⟨reading% Bible.HarbourRoutes.market, [reading% Bible.NehemiahLaw.shut, reading% Bible.TradeRoutes.marketDay]⟩,
-  ⟨reading% Bible.NehemiahLaw.shut, [reading% Bible.TradeRoutes.marketDay]⟩,
-  ⟨reading% Bible.NehemiahLaw.shut, []⟩,
-  ⟨reading% Bible.NehemiahLaw.shut, [reading% Bible.TradeRoutes.marketDay]⟩,
-  ⟨reading% Bible.NehemiahLaw.shut, [reading% Bible.TradeRoutes.marketDay]⟩,
-  ⟨reading% Bible.NehemiahLaw.shut, [reading% Bible.TradeRoutes.marketDay]⟩,
-  ⟨reading% Bible.NehemiahLaw.shut, []⟩,
+  ⟨reading% Bible.MerchantsAndGuards.fish, [reading% Bible.MerchantsAndGuards.wall, reading% Bible.NehemiahLaw.shut]⟩,
+  ⟨reading% Bible.HarbourRoutes.market, [reading% Bible.MerchantsAndGuards.fish, reading% Bible.MerchantsAndGuards.wall, reading% Bible.NehemiahLaw.shut, reading% Bible.TradeRoutes.marketDay]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.fish, [reading% Bible.NehemiahLaw.shut, reading% Bible.TradeRoutes.marketDay]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.fish, [reading% Bible.NehemiahLaw.shut]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.musach, [reading% Bible.MerchantsAndGuards.wall, reading% Bible.MerchantsAndGuards.loads, reading% Bible.NehemiahLaw.shut, reading% Bible.TradeRoutes.marketDay]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.wall, [reading% Bible.NehemiahLaw.shut, reading% Bible.TradeRoutes.marketDay]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.wall, [reading% Bible.NehemiahLaw.shut, reading% Bible.TradeRoutes.marketDay]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.wall, [reading% Bible.NehemiahLaw.shut]⟩,
   ⟨reading% Bible.NehemiahLaw.halfSpeech, [reading% Bible.WordsInTwoTongues.hearing]⟩,
   ⟨reading% Bible.NehemiahLaw.halfSpeech, [reading% Bible.WordsInTwoTongues.hearing]⟩,
   ⟨reading% Bible.NehemiahLaw.halfSpeech, []⟩,

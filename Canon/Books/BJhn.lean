@@ -35,14 +35,14 @@ def chapter1 : Chapter := #[
   ⟨"John answered them, saying: I baptize with water; but there hath stood one in the midst of you, whom you know not.", [.«john», .«john-douay»], [.«Wells & water», .«Water in John», .«Jordan River»]⟩, -- Jhn.1.26
   ⟨"The same is he that shall come after me, who is preferred before me: the latchet of whose shoe I am not worthy to loose.", [], [.«Water in John», .«Jordan River»]⟩, -- Jhn.1.27
   ⟨"These things were done in Bethania, beyond the Jordan, where John was baptizing.", [.«bethania», .«bethany-jordan», .«john», .«john-douay», .«jordan», .«jordan-douay»], [.«Rivers & crossings», .«Wells & water», .«Jordan River», .«Water in John»]⟩, -- Jhn.1.28
-  ⟨"The next day, John saw Jesus coming to him, and he saith: Behold the Lamb of God, behold him who taketh away the sin of the world.", [.«god», .«jesus», .«jesus-douay», .«john», .«john-douay», .«lord»], [.«Water in John», .«Jordan River»]⟩, -- Jhn.1.29
+  ⟨"The next day, John saw Jesus coming to him, and he saith: Behold the Lamb of God, behold him who taketh away the sin of the world.", [.«god», .«jesus», .«jesus-douay», .«john», .«john-douay», .«lord», .«the-lamb»], [.«Water in John», .«Jordan River»]⟩, -- Jhn.1.29
   ⟨"This is he, of whom I said: After me there cometh a man, who is preferred before me: because he was before me.", [], [.«Water in John», .«Jordan River»]⟩, -- Jhn.1.30
   ⟨"And I knew him not, but that he may be made manifest in Israel, therefore am I come baptizing with water.", [.«israel», .«israel-douay»], [.«Wells & water», .«Water in John», .«Jordan River»]⟩, -- Jhn.1.31
   ⟨"And John gave testimony, saying: I saw the Spirit coming down, as a dove from heaven, and he remained upon him.", [.«john», .«john-douay»], [.«Water in John», .«Jordan River»]⟩, -- Jhn.1.32
   ⟨"And I knew him not; but he who sent me to baptize with water, said to me: He upon whom thou shalt see the Spirit descending, and remaining upon him, he it is that baptizeth with the Holy Ghost.", [], [.«Wells & water», .«Water in John», .«Jordan River»]⟩, -- Jhn.1.33
   ⟨"And I saw, and I gave testimony, that this is the Son of God.", [.«god», .«lord»], [.«Water in John», .«Jordan River»]⟩, -- Jhn.1.34
   ⟨"The next day again John stood, and two of his disciples.", [.«andrew», .«companion-andrew», .«john», .«john-douay»], []⟩, -- Jhn.1.35
-  ⟨"And beholding Jesus walking, he saith: Behold the Lamb of God.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Jhn.1.36
+  ⟨"And beholding Jesus walking, he saith: Behold the Lamb of God.", [.«god», .«jesus», .«jesus-douay», .«lord», .«the-lamb»], []⟩, -- Jhn.1.36
   ⟨"And the two disciples heard him speak, and they followed Jesus.", [.«andrew», .«companion-andrew», .«jesus», .«jesus-douay»], []⟩, -- Jhn.1.37
   ⟨"And Jesus turning, and seeing them following him, saith to them: What seek you? Who said to him, Rabbi, (which is to say, being interpreted, Master,) where dwellest thou?", [.«andrew», .«companion-andrew», .«jesus», .«jesus-douay», .«rabbi»], []⟩, -- Jhn.1.38
   ⟨"He saith to them: Come and see. They came, and saw where he abode, and they stayed with him that day: now it was about the tenth hour.", [.«andrew», .«companion-andrew»], []⟩, -- Jhn.1.39
@@ -346,7 +346,7 @@ def chapter7 : Chapter := #[
   ⟨"You shall seek me, and shall not find me: and where I am, thither you cannot come.", [], []⟩, -- Jhn.7.34
   ⟨"The Jews therefore said among themselves: Whither will he go, that we shall not find him? will he go unto the dispersed among the Gentiles, and teach the Gentiles?", [.«gentile», .«jews», .«judah»], []⟩, -- Jhn.7.35
   ⟨"What is this saying that he hath said: You shall seek me, and shall not find me; and where I am, you cannot come?", [], []⟩, -- Jhn.7.36
-  ⟨"And on the last, and great day of the festivity, Jesus stood and cried, saying: If any man thirst, let him come to me, and drink.", [.«jesus», .«jesus-douay»], [.«Water in John»]⟩, -- Jhn.7.37
+  ⟨"And on the last, and great day of the festivity, Jesus stood and cried, saying: If any man thirst, let him come to me, and drink.", [.«booths-festival», .«jesus», .«jesus-douay»], [.«Water in John»]⟩, -- Jhn.7.37
   ⟨"He that believeth in me, as the scripture saith, Out of his belly shall flow rivers of living water.", [], [.«Rivers & crossings», .«Wells & water», .«Water in John»]⟩, -- Jhn.7.38
   ⟨"Now this he said of the Spirit which they should receive, who believed in him: for as yet the Spirit was not given, because Jesus was not yet glorified.", [.«jesus», .«jesus-douay»], [.«Water in John»]⟩, -- Jhn.7.39
   ⟨"Of that multitude therefore, when they had heard these words of his, some said: This is the prophet indeed.", [], [.«Water in John»]⟩, -- Jhn.7.40

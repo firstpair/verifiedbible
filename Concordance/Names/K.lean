@@ -88,4 +88,9 @@ namespace Bible.Concordance.Pages
 
 def K0 : List Profile := [Profiles.«kabzeel», Profiles.«kadesh», Profiles.«kadmiel», Profiles.«kadmonites», Profiles.«kain», Profiles.«kallai», Profiles.«kamon», Profiles.«kanah», Profiles.«kanah-h7071g», Profiles.«kareah», Profiles.«karka», Profiles.«karkor», Profiles.«kartan», Profiles.«kedar», Profiles.«kedemah», Profiles.«kedemoth», Profiles.«kedesh», Profiles.«kehelathah», Profiles.«keilah», Profiles.«kelaiah», Profiles.«kelita», Profiles.«kemuel», Profiles.«kemuel-h7055g», Profiles.«kemuel-h7055h», Profiles.«kenan», Profiles.«kenath», Profiles.«kenaz», Profiles.«kenaz-h7073g», Profiles.«kenaz-h7073h», Profiles.«kenite», Profiles.«kenizzites», Profiles.«keren-happuch», Profiles.«kerioth-hezron», Profiles.«kerioth-moab», Profiles.«keros», Profiles.«keturah», Profiles.«keziah», Profiles.«kibroth-hattaavah», Profiles.«kibzaim», Profiles.«kidron», Profiles.«kinah», Profiles.«king-joash-father», Profiles.«king-s-highway», Profiles.«king-s-valley», Profiles.«kings-babylon», Profiles.«kings-east», Profiles.«kinsman-malchus», Profiles.«kir», Profiles.«kir-h7024b», Profiles.«kiriath-huzoth», Profiles.«kiriath-jearim», Profiles.«kiriathaim», Profiles.«kiriathaim-h7156i», Profiles.«kish», Profiles.«kish-gibeon», Profiles.«kish-h7027h», Profiles.«kish-h7027i», Profiles.«kish-h7027j», Profiles.«kishi», Profiles.«kishion», Profiles.«kishon», Profiles.«kitron», Profiles.«kittim», Profiles.«kiyyun», Profiles.«koa», Profiles.«kohath», Profiles.«kolaiah», Profiles.«kolaiah-h6964g», Profiles.«korah», Profiles.«korah-h7141g», Profiles.«korah-h7141h», Profiles.«korah-h7141j», Profiles.«kore», Profiles.«kore-h6981h», Profiles.«koz», Profiles.«kue»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem K0_subjects : K0.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

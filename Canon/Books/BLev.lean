@@ -735,7 +735,7 @@ def chapter23 : Chapter := #[
   ⟨"Six days shall ye do work: the seventh day, because it is the rest of the sabbath, shall be called holy. You shall do no work on that day: it is the sabbath of the Lord in all your habitations.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Lev.23.3
   ⟨"These also are the holy days of the Lord, which you must celebrate in their seasons.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.4
   ⟨"The first month, the fourteenth day of the month at evening, is the phase of the Lord:", [.«lord», .«lord-douay», .«passover»], []⟩, -- Lev.23.5
-  ⟨"And the fifteenth day of the same month is the solemnity of the unleavened bread of the Lord. Seven days shall you eat unleavened bread.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.6
+  ⟨"And the fifteenth day of the same month is the solemnity of the unleavened bread of the Lord. Seven days shall you eat unleavened bread.", [.«azymes», .«lord», .«lord-douay»], []⟩, -- Lev.23.6
   ⟨"The first day shall be most solemn unto you, and holy: you shall do no servile work therein:", [], []⟩, -- Lev.23.7
   ⟨"But you shall offer sacrifice in fire to the Lord seven days. And the seventh day shall be more solemn, and more holy: and you shall do no servile work therein.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.8
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.23.9
@@ -753,7 +753,7 @@ def chapter23 : Chapter := #[
   ⟨"And you shall call this day most solemn, and most holy. You shall do no servile work therein. It shall be an everlasting ordinance in all your dwellings and generations.", [], []⟩, -- Lev.23.21
   ⟨"And when you reap the corn of your land, you shall not cut it to the very ground: neither shall you gather the ears that remain; but you shall leave them for the poor and for the strangers. I am the Lord your God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Lev.23.22
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.23.23
-  ⟨"Say to the children of Israel: The seventh month, on the first day of the month, you shall keep a sabbath, a memorial, with the sound of trumpets, and it shall be called holy.", [.«israel», .«israel-douay»], []⟩, -- Lev.23.24
+  ⟨"Say to the children of Israel: The seventh month, on the first day of the month, you shall keep a sabbath, a memorial, with the sound of trumpets, and it shall be called holy.", [.«israel», .«israel-douay», .«sabbath»], []⟩, -- Lev.23.24
   ⟨"You shall do no servile work therein, and you shall offer a holocaust to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.25
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.23.26
   ⟨"Upon the tenth day of this seventh month shall be the day of atonement, it shall be most solemn, and shall be called holy: and you shall afflict your souls on that day, and shall offer a holocaust to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.27
@@ -763,16 +763,16 @@ def chapter23 : Chapter := #[
   ⟨"You shall do no work therefore on that day: it shall be an everlasting ordinance unto you in all your generations, and dwellings.", [], []⟩, -- Lev.23.31
   ⟨"It is a sabbath of rest, and you shall afflict your souls beginning on the ninth day of the month: from evening until evening you shall celebrate your sabbaths.", [.«sabbath»], []⟩, -- Lev.23.32
   ⟨"And the Lord spoke to Moses, saying:", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Lev.23.33
-  ⟨"Say to the children of Israel: From the fifteenth day of this same seventh month, shall be kept the feast of tabernacles seven days to the Lord.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Lev.23.34
+  ⟨"Say to the children of Israel: From the fifteenth day of this same seventh month, shall be kept the feast of tabernacles seven days to the Lord.", [.«booths-festival», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Lev.23.34
   ⟨"The first day shall be called most solemn and most holy: you shall do no servile work therein. And seven days you shall offer holocausts to the Lord.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.35
   ⟨"The eighth day also shall be most solemn and most holy, and you shall offer holocausts to the Lord: for it is the day of assembly and congregation: you shall do no servile work therein.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.36
   ⟨"These are the feasts of the Lord, which you shall call most solemn and most holy, and shall offer on them oblations to the Lord, holocausts and libations according to the rite of every day,", [.«lord», .«lord-douay»], []⟩, -- Lev.23.37
   ⟨"Besides the sabbaths of the Lord, and your gifts, and those things that you offer by vow, or which you shall give to the Lord voluntarily.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Lev.23.38
-  ⟨"So from the fifteenth day of the seventh month, when you shall have gathered in all the fruits of your land, you shall celebrate the feast of the Lord seven days: on the first day and the eighth shall be a sabbath, that is a day of rest.", [.«lord», .«lord-douay»], []⟩, -- Lev.23.39
+  ⟨"So from the fifteenth day of the seventh month, when you shall have gathered in all the fruits of your land, you shall celebrate the feast of the Lord seven days: on the first day and the eighth shall be a sabbath, that is a day of rest.", [.«booths-festival», .«lord», .«lord-douay», .«sabbath»], []⟩, -- Lev.23.39
   ⟨"And you shall take to you on the first day the fruits of the fairest tree, and branches of palm trees, and boughs of thick trees, and willows of the brook, and you shall rejoice before the Lord your God.", [.«god», .«lord», .«lord-douay»], [.«Rivers & crossings», .«Waters of Leviticus»]⟩, -- Lev.23.40
   ⟨"And you shall keep the solemnity thereof seven days in the year. It shall be an everlasting ordinance in your generations. In the seventh month shall you celebrate this feast.", [], []⟩, -- Lev.23.41
-  ⟨"And you shall dwell in bowers seven days: every one that is of the race of Israel, shall dwell in tabernacles:", [.«israel», .«israel-douay»], []⟩, -- Lev.23.42
-  ⟨"That your posterity may know, that I made the children of Israel to dwell in tabernacles, when I brought them out of the land of Egypt. I am the Lord your God.", [.«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Lev.23.43
+  ⟨"And you shall dwell in bowers seven days: every one that is of the race of Israel, shall dwell in tabernacles:", [.«booths-festival», .«israel», .«israel-douay»], []⟩, -- Lev.23.42
+  ⟨"That your posterity may know, that I made the children of Israel to dwell in tabernacles, when I brought them out of the land of Egypt. I am the Lord your God.", [.«booths-festival», .«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Lev.23.43
   ⟨"And Moses spoke concerning the feasts of the Lord to the children of Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩ -- Lev.23.44
 ]
 

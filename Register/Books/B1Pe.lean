@@ -11,6 +11,7 @@ import Bible.Letters
 import Bible.PeterThessalonians
 import Bible.ShipAccounts
 import Bible.ShortLetters
+import Bible.TemptationAndAccusation
 
 namespace Bible.Register.B1Pe
 
@@ -128,8 +129,8 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.FirstPeter.dueTime, [reading% Bible.PeterThessalonians.resist]⟩,
   ⟨reading% Bible.FirstPeter.dueTime, [reading% Bible.PeterThessalonians.resist]⟩,
   ⟨reading% Bible.PeterThessalonians.resist, []⟩,
-  ⟨reading% Bible.FirstPeter.vigilance, [reading% Bible.PeterThessalonians.resist]⟩,
-  ⟨reading% Bible.PeterThessalonians.resist, []⟩,
+  ⟨reading% Bible.FirstPeter.vigilance, [reading% Bible.PeterThessalonians.resist, reading% Bible.TemptationAndAccusation.resist]⟩,
+  ⟨reading% Bible.PeterThessalonians.resist, [reading% Bible.TemptationAndAccusation.resist]⟩,
   ⟨reading% Bible.PeterThessalonians.sylvanus, []⟩,
   ⟨reading% Bible.PeterThessalonians.sylvanus, []⟩,
   ⟨reading% Bible.PeterThessalonians.sylvanus, []⟩,

@@ -394,7 +394,7 @@ def chapter8 : Chapter := #[
 ]
 
 def chapter9 : Chapter := #[
-  ⟨"And all Israel was numbered: and the sum of them was written in the book of the kings of Israel, and Juda: and they were carried away to Babylon for their transgression.", [.«babylon», .«babylon-douay», .«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- 1Ch.9.1
+  ⟨"And all Israel was numbered: and the sum of them was written in the book of the kings of Israel, and Juda: and they were carried away to Babylon for their transgression.", [.«babylon», .«babylon-douay», .«chronicles», .«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- 1Ch.9.1
   ⟨"Now the first that dwelt in their possessions, and in their cities, were the Israelites, and the priests, and the Levites, and the Nathineans.", [.«israel», .«israelites», .«levi», .«levites», .«nathineans», .«nathinites-temple»], []⟩, -- 1Ch.9.2
   ⟨"And in Jerusalem dwelt of the children of Juda, and of the children of Benjamin, and of the children of Ephraim, and of Manasses.", [.«benjamin», .«benjamin-douay», .«ephraim», .«ephraim-douay», .«jerusalem», .«jerusalem-douay», .«juda», .«judah», .«manasseh», .«manasses»], []⟩, -- 1Ch.9.3
   ⟨"Othei the son of Ammiud, the son of Amri, the son of Omrai, the son of Bonni, of the sons of Phares the son of Juda.", [.«ammihud-h5989k», .«ammiud», .«amri», .«bani-h1137i», .«bonni», .«imri», .«juda», .«judah», .«omrai», .«omri-h6018i», .«othei», .«perez», .«uthai»], []⟩, -- 1Ch.9.4
@@ -418,7 +418,7 @@ def chapter9 : Chapter := #[
   ⟨"All these that were chosen to be porters at the gates, were two hundred and twelve: and they were registered in their proper towns: whom David and Samuel the seer appointed in their trust.", [.«david», .«david-douay», .«samuel», .«samuel-douay»], []⟩, -- 1Ch.9.22
   ⟨"As well them as their sons, to keep the gates of the house of the Lord, and the tabernacle by their turns.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.9.23
   ⟨"In four quarters were the porters: that is to say, toward the east, and west, and north, and south.", [], []⟩, -- 1Ch.9.24
-  ⟨"And their brethren dwelt in villages, and came upon their sabbath days from time to time.", [], []⟩, -- 1Ch.9.25
+  ⟨"And their brethren dwelt in villages, and came upon their sabbath days from time to time.", [.«sabbath»], []⟩, -- 1Ch.9.25
   ⟨"To these four Levites were committed the whole number of the porters, and they were over the chambers, and treasures, of the house of the Lord.", [.«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- 1Ch.9.26
   ⟨"And they abode in their watches round about the temple of the Lord: that when it was time, they might open the gates in the morning.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.9.27
   ⟨"And some of their stock had the charge of the vessels for the ministry: for the vessels were both brought in and carried out by number.", [], []⟩, -- 1Ch.9.28
@@ -832,7 +832,7 @@ def chapter23 : Chapter := #[
   ⟨"And they are to be under the hand of the sons of Aaron for the service of the house of the Lord, in the porches, and in the chambers, and in the place of purification, and in the sanctuary, and in all the works of the ministry of the temple of the Lord.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.23.28
   ⟨"And the priests have the charge of the loaves of proposition, and of the sacrifice of fine flour, and of the unleavened cakes, and of the fryingpan, and of the roasting, and of every weight and measure.", [], []⟩, -- 1Ch.23.29
   ⟨"And the Levites are to stand in the morning to give thanks, and to sing praises to the Lord: and in like manner in the evening,", [.«levi», .«levites», .«lord», .«lord-douay»], []⟩, -- 1Ch.23.30
-  ⟨"As well in the oblation of the holocausts of the Lord, as in the sabbaths and in the new moons, and the rest of the solemnities, according to the number and ceremonies prescribed for every thing, continually before the Lord.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- 1Ch.23.31
+  ⟨"As well in the oblation of the holocausts of the Lord, as in the sabbaths and in the new moons, and the rest of the solemnities, according to the number and ceremonies prescribed for every thing, continually before the Lord.", [.«lord», .«lord-douay», .«new-moon», .«sabbath»], []⟩, -- 1Ch.23.31
   ⟨"And let them keep the observances of the tabernacle of the covenant, and the ceremonies of the sanctuary, and the charge of the sons of Aaron their brethren, that they may minister in the house of the Lord.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩ -- 1Ch.23.32
 ]
 
@@ -963,7 +963,7 @@ def chapter27 : Chapter := #[
   ⟨"And over the half tribe of Manasses: in Galaad, Jaddo the son of Zacharias: and over Benjamin, Jasiel the son of Abner.", [.«abner», .«benjamin», .«benjamin-douay», .«galaad», .«gilead», .«iddo-h3035g», .«jaasiel-h3300h», .«jaddo», .«manasseh», .«manasses», .«tribe-manasseh», .«zacharias», .«zechariah-h2148g»], []⟩, -- 1Ch.27.21
   ⟨"And over Dan, Ezrihel the son of Jeroham: these were the princes of the children of Israel.", [.«azarel-h5832h», .«dan», .«ezrihel», .«israel», .«israel-douay», .«jeroham-h3395l»], []⟩, -- 1Ch.27.22
   ⟨"But David would not number them from twenty years old and under: because the Lord had said that he would multiply Israel like the stars of heaven.", [.«david», .«david-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- 1Ch.27.23
-  ⟨"Joab the son of Sarvia began to number, but he finished not: because upon this there fell wrath upon Israel: and therefore the number of them that were numbered, was not registered in the chronicles of king David.", [.«david», .«david-douay», .«israel», .«israel-douay», .«joab», .«sarvia», .«zeruiah»], []⟩, -- 1Ch.27.24
+  ⟨"Joab the son of Sarvia began to number, but he finished not: because upon this there fell wrath upon Israel: and therefore the number of them that were numbered, was not registered in the chronicles of king David.", [.«chronicles», .«david», .«david-douay», .«israel», .«israel-douay», .«joab», .«sarvia», .«zeruiah»], []⟩, -- 1Ch.27.24
   ⟨"And over the king’s treasures was Azmoth the son of Adiel: and over those stores which were in the cities, and in the villages, and in the castles, was Jonathan the son of Ozias.", [.«adiel-h5717i», .«azmaveth-h5820j», .«azmoth», .«jonathan-douay», .«jonathan-h3083k», .«ozias», .«uzziah-h5818i»], []⟩, -- 1Ch.27.25
   ⟨"And over the tillage, and the husbandmen, who tilled the ground, was Ezri the son of Chelub:", [.«chelub», .«ezri»], []⟩, -- 1Ch.27.26
   ⟨"And over the dressers of the vineyards, was Semeias a Romathite: and over the wine cellars, Zabdias an Aphonite.", [.«aphonite», .«ramathites», .«romathite», .«semeias», .«shimei-h8096o», .«shiphmites», .«zabdi-h2067i», .«zabdias»], []⟩, -- 1Ch.27.27

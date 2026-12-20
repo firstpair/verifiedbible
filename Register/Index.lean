@@ -100,9 +100,17 @@ def geographicOrPersonal : Key → Bool
     | .place | .people => true
     | _ => false
 
+theorem personal_is_subject {key : Key} (hk : geographicOrPersonal key = true) :
+    key.isSubject = true := by
+  cases key with
+  | person => rfl
+  | entry e =>
+    cases e with
+    | mk kind slug => cases kind <;> first | rfl | contradiction
+
 def namesCovered (v : Verse) (items : List Reading) : Bool :=
   v.names.all fun key =>
-    !geographicOrPersonal key || items.any (fun item => decide (key ∈ item.keys))
+    !key.isSubject || items.any (fun item => decide (key ∈ item.keys))
 
 /-- Check the keys against the arguments at the very same chapter and verse.
 The separate alignment proof ensures that neither zip can drop a row. -/

@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.B1Ma
 import Bible.ArkAndShore
 import Bible.BeyondTheRiver
+import Bible.BoothsAndDedication
 import Bible.BrookCrossings
 import Bible.CoastalLetters
 import Bible.Euphrates
@@ -22,9 +23,12 @@ import Bible.Modin
 import Bible.NamedMonths
 import Bible.NamesInTheHeadings
 import Bible.NationsAndSanctuary
+import Bible.NewMoonAndSabbath
 import Bible.Readings
 import Bible.RedSea
+import Bible.RestUnderAttack
 import Bible.RomanLetters
+import Bible.RoyalAnnals
 import Bible.SeaCrossings
 import Bible.ShipAccounts
 import Bible.ShipNames
@@ -79,14 +83,14 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.MachabeesOpening.fortress, []⟩,
   ⟨reading% Bible.MachabeesOpening.fortress, []⟩,
   ⟨reading% Bible.MachabeesOpening.fortress, []⟩,
-  ⟨reading% Bible.MachabeesOpening.fortress, []⟩,
+  ⟨reading% Bible.MachabeesOpening.fortress, [reading% Bible.RestUnderAttack.decision]⟩,
   ⟨reading% Bible.MachabeesOpening.fortress, []⟩,
   ⟨reading% Bible.MachabeesOpening.license, [reading% Bible.MachabeesOpening.allNations]⟩,
   ⟨reading% Bible.MachabeesOpening.allNations, []⟩,
-  ⟨reading% Bible.MachabeesOpening.allNations, []⟩,
+  ⟨reading% Bible.MachabeesOpening.allNations, [reading% Bible.RestUnderAttack.decision]⟩,
   ⟨reading% Bible.MachabeesOpening.allNations, [reading% Bible.MachabeesOpening.orders]⟩,
   ⟨reading% Bible.MachabeesOpening.orders, []⟩,
-  ⟨reading% Bible.MachabeesOpening.orders, []⟩,
+  ⟨reading% Bible.MachabeesOpening.orders, [reading% Bible.RestUnderAttack.decision]⟩,
   ⟨reading% Bible.MachabeesOpening.orders, []⟩,
   ⟨reading% Bible.MachabeesOpening.orders, []⟩,
   ⟨reading% Bible.MachabeesOpening.orders, []⟩,
@@ -140,16 +144,16 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.MachabeesOpening.desert, []⟩,
   ⟨reading% Bible.MachabeesOpening.desert, []⟩,
   ⟨reading% Bible.MachabeesOpening.desert, []⟩,
+  ⟨reading% Bible.MachabeesOpening.desert, [reading% Bible.RestUnderAttack.decision]⟩,
   ⟨reading% Bible.MachabeesOpening.desert, []⟩,
+  ⟨reading% Bible.MachabeesOpening.desert, [reading% Bible.RestUnderAttack.decision]⟩,
   ⟨reading% Bible.MachabeesOpening.desert, []⟩,
-  ⟨reading% Bible.MachabeesOpening.desert, []⟩,
-  ⟨reading% Bible.MachabeesOpening.desert, []⟩,
-  ⟨reading% Bible.MachabeesOpening.desert, []⟩,
-  ⟨reading% Bible.MachabeesOpening.desert, []⟩,
-  ⟨reading% Bible.MachabeesOpening.desert, [reading% Bible.MachabeesOpening.sabbath]⟩,
+  ⟨reading% Bible.MachabeesOpening.desert, [reading% Bible.RestUnderAttack.decision]⟩,
+  ⟨reading% Bible.MachabeesOpening.desert, [reading% Bible.RestUnderAttack.decision]⟩,
+  ⟨reading% Bible.MachabeesOpening.desert, [reading% Bible.MachabeesOpening.sabbath, reading% Bible.RestUnderAttack.decision, reading% Bible.RestUnderAttack.survival]⟩,
   ⟨reading% Bible.MachabeesOpening.sabbath, []⟩,
-  ⟨reading% Bible.MachabeesOpening.sabbath, []⟩,
-  ⟨reading% Bible.MachabeesOpening.sabbath, []⟩,
+  ⟨reading% Bible.MachabeesOpening.sabbath, [reading% Bible.RestUnderAttack.decision, reading% Bible.RestUnderAttack.survival]⟩,
+  ⟨reading% Bible.MachabeesOpening.sabbath, [reading% Bible.RestUnderAttack.decision, reading% Bible.RestUnderAttack.survival]⟩,
   ⟨reading% Bible.MachabeesOpening.allies, []⟩,
   ⟨reading% Bible.MachabeesOpening.allies, []⟩,
   ⟨reading% Bible.MachabeesOpening.allies, []⟩,
@@ -296,14 +300,14 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.MachabeesOpening.anniversary, []⟩,
   ⟨reading% Bible.MachabeesOpening.anniversary, []⟩,
   ⟨reading% Bible.MachabeesOpening.anniversary, []⟩,
-  ⟨reading% Bible.MachabeesOpening.anniversary, [reading% Bible.MachabeesTestimony.commonDate, reading% Bible.Readings.dedication]⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.MachabeesOpening.anniversary, reading% Bible.MachabeesTestimony.commonDate, reading% Bible.Readings.dedication]⟩,
   ⟨reading% Bible.MachabeesOpening.anniversary, [reading% Bible.MachabeesTestimony.commonDate]⟩,
   ⟨reading% Bible.MachabeesOpening.anniversary, [reading% Bible.MachabeesTestimony.commonDate]⟩,
   ⟨reading% Bible.MachabeesOpening.anniversary, [reading% Bible.MachabeesTestimony.commonDate]⟩,
-  ⟨reading% Bible.MachabeesOpening.eightDays, [reading% Bible.MachabeesTestimony.commonDate, reading% Bible.Readings.dedication]⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.MachabeesOpening.eightDays, reading% Bible.MachabeesTestimony.commonDate, reading% Bible.Readings.dedication]⟩,
   ⟨reading% Bible.MachabeesOpening.eightDays, [reading% Bible.MachabeesTestimony.commonDate]⟩,
   ⟨reading% Bible.MachabeesOpening.eightDays, [reading% Bible.MachabeesTestimony.commonDate, reading% Bible.NationsAndSanctuary.altar]⟩,
-  ⟨reading% Bible.MachabeesOpening.eightDays, [reading% Bible.MachabeesTestimony.commonDate, reading% Bible.Readings.dedication]⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.MachabeesOpening.eightDays, reading% Bible.MachabeesTestimony.commonDate, reading% Bible.Readings.dedication]⟩,
   ⟨reading% Bible.MachabeesOpening.defences, [reading% Bible.NationsAndSanctuary.altar]⟩,
   ⟨reading% Bible.MachabeesOpening.defences, []⟩
 ]
@@ -567,7 +571,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.MachabeesEnvoys.newCaptain, []⟩,
   ⟨reading% Bible.CoastalLetters.lake, [reading% Bible.MachabeesEnvoys.waters]⟩,
   ⟨reading% Bible.CoastalLetters.lake, [reading% Bible.MachabeesEnvoys.waters]⟩,
-  ⟨reading% Bible.CoastalLetters.lake, [reading% Bible.JordanPoetry.sabbath, reading% Bible.MachabeesEnvoys.waters]⟩,
+  ⟨reading% Bible.CoastalLetters.lake, [reading% Bible.JordanPoetry.sabbath, reading% Bible.MachabeesEnvoys.waters, reading% Bible.RestUnderAttack.river]⟩,
   ⟨reading% Bible.MachabeesEnvoys.waters, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.wedding, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.wedding, []⟩,
@@ -576,12 +580,12 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.MachabeesEnvoys.wedding, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.wedding, []⟩,
   ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.JordanPoetry.sabbath, reading% Bible.MachabeesEnvoys.wedding]⟩,
-  ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.JordanPoetry.sabbath, reading% Bible.MachabeesEnvoys.swim]⟩,
-  ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.MachabeesEnvoys.swim]⟩,
+  ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.JordanPoetry.sabbath, reading% Bible.MachabeesEnvoys.swim, reading% Bible.RestUnderAttack.river]⟩,
+  ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.MachabeesEnvoys.swim, reading% Bible.RestUnderAttack.river]⟩,
   ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.JordanPoetry.riverbank, reading% Bible.MachabeesEnvoys.swim]⟩,
   ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.MachabeesEnvoys.swim]⟩,
   ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.MachabeesEnvoys.swim]⟩,
-  ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.JordanPoetry.riverbank, reading% Bible.MachabeesEnvoys.swim]⟩,
+  ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.JordanPoetry.riverbank, reading% Bible.MachabeesEnvoys.swim, reading% Bible.RestUnderAttack.river]⟩,
   ⟨reading% Bible.CoastalLetters.banks, [reading% Bible.MachabeesEnvoys.swim]⟩,
   ⟨reading% Bible.MachabeesEnvoys.posts, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.posts, []⟩,
@@ -630,7 +634,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.MachabeesEnvoys.appointment, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.appointment, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.appointment, []⟩,
-  ⟨reading% Bible.MachabeesEnvoys.appointment, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.season, [reading% Bible.MachabeesEnvoys.appointment]⟩,
   ⟨reading% Bible.MachabeesEnvoys.twoVoices, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.twoVoices, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.twoVoices, []⟩,
@@ -643,7 +647,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.MachabeesEnvoys.shares, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.shares, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.shares, []⟩,
-  ⟨reading% Bible.MachabeesEnvoys.immunity, []⟩,
+  ⟨reading% Bible.MachabeesEnvoys.immunity, [reading% Bible.NewMoonAndSabbath.threeLists, reading% Bible.NewMoonAndSabbath.interval]⟩,
   ⟨reading% Bible.MachabeesEnvoys.immunity, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.immunity, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.immunity, []⟩,
@@ -1011,8 +1015,8 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.MachabeesSuccession.forewarned, []⟩,
   ⟨reading% Bible.MachabeesSuccession.forewarned, []⟩,
   ⟨reading% Bible.MachabeesSuccession.forewarned, []⟩,
-  ⟨reading% Bible.MachabeesSuccession.otherRecords, []⟩,
-  ⟨reading% Bible.MachabeesSuccession.otherRecords, []⟩
+  ⟨reading% Bible.MachabeesSuccession.otherRecords, [reading% Bible.RoyalAnnals.priesthood]⟩,
+  ⟨reading% Bible.MachabeesSuccession.otherRecords, [reading% Bible.RoyalAnnals.priesthood]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

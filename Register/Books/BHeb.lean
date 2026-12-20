@@ -5,7 +5,9 @@ import Bible.ArkAndShore
 import Bible.AtonementDay
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.DayOrWeek
 import Bible.EpisodeWitnesses
+import Bible.FirstAndSecondPassover
 import Bible.FirstCorinthSea
 import Bible.GospelReadings
 import Bible.HebrewsFaith
@@ -23,6 +25,7 @@ import Bible.SeaCrossings
 import Bible.SeaJourneys
 import Bible.ShipAccounts
 import Bible.StormReadings
+import Bible.TemptationAndAccusation
 import Bible.Unless
 import Bible.Unwitting
 import Bible.WaterWitnesses
@@ -63,7 +66,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsWitnesses.family]⟩,
   ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsWitnesses.family]⟩,
   ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsWitnesses.family]⟩,
-  ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsRest.likeness]⟩,
+  ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsRest.likeness, reading% Bible.TemptationAndAccusation.object]⟩,
   ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsRest.likeness]⟩,
   ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsRest.likeness]⟩,
   ⟨reading% Bible.HebrewsPriesthood.solidarity, [reading% Bible.HebrewsRest.likeness]⟩,
@@ -101,7 +104,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.HebrewsPriesthood.twoBearers, [reading% Bible.HebrewsRest.remaining]⟩,
   ⟨reading% Bible.HebrewsPriesthood.twoBearers, [reading% Bible.HebrewsRest.laterDay]⟩,
   ⟨reading% Bible.HebrewsPriesthood.twoBearers, [reading% Bible.HebrewsRest.laterDay, reading% Bible.LetterReadings.threeNames]⟩,
-  ⟨reading% Bible.HebrewsPriesthood.twoBearers, [reading% Bible.HebrewsRest.laterDay]⟩,
+  ⟨reading% Bible.DayOrWeek.rest, [reading% Bible.HebrewsPriesthood.twoBearers, reading% Bible.HebrewsRest.laterDay]⟩,
   ⟨reading% Bible.HebrewsPriesthood.twoBearers, [reading% Bible.HebrewsRest.laterDay]⟩,
   ⟨reading% Bible.HebrewsRest.remaining, []⟩,
   ⟨reading% Bible.HebrewsWitnesses.word, []⟩,
@@ -299,7 +302,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.HebrewsFaith.threeMonths, [reading% Bible.HebrewsWitnesses.choice]⟩,
   ⟨reading% Bible.HebrewsFaith.threeMonths, [reading% Bible.HebrewsWitnesses.choice]⟩,
   ⟨reading% Bible.HebrewsFaith.threeMonths, [reading% Bible.HebrewsWitnesses.choice]⟩,
-  ⟨reading% Bible.HebrewsWitnesses.choice, []⟩,
+  ⟨reading% Bible.FirstAndSecondPassover.name, [reading% Bible.HebrewsWitnesses.choice]⟩,
   ⟨reading% Bible.FirstCorinthSea.passage, [reading% Bible.HebrewsFaith.sevenDays, reading% Bible.HebrewsWitnesses.crossing, reading% Bible.RedSea.passage, reading% Bible.SeaCrossings.scope]⟩,
   ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.HebrewsWitnesses.crossing]⟩,
   ⟨reading% Bible.HebrewsFaith.sevenDays, [reading% Bible.HebrewsWitnesses.crossing]⟩,

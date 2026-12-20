@@ -860,7 +860,7 @@ def chapter23 : Chapter := #[
   ⟨"And whosoever shall exalt himself shall be humbled: and he that shall humble himself shall be exalted.", [], []⟩, -- Mat.23.12
   ⟨"But woe to you scribes and Pharisees, hypocrites; because you shut the kingdom of heaven against men, for you yourselves do not enter in; and those that are going in, you suffer not to enter.", [.«pharisee», .«pharisees»], []⟩, -- Mat.23.13
   ⟨"Woe to you scribes and Pharisees, hypocrites: because you devour the houses of widows, praying long prayers. For this you shall receive the greater judgment.", [.«pharisee», .«pharisees»], []⟩, -- Mat.23.14
-  ⟨"Woe to you scribes and Pharisees, hypocrites; because you go round about the sea and the land to make one proselyte; and when he is made, you make him the child of hell twofold more than yourselves.", [.«pharisee», .«pharisees»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mat.23.15
+  ⟨"Woe to you scribes and Pharisees, hypocrites; because you go round about the sea and the land to make one proselyte; and when he is made, you make him the child of hell twofold more than yourselves.", [.«pharisee», .«pharisees», .«sheol»], [.«Seas & shores», .«Water in the Synoptic Gospels»]⟩, -- Mat.23.15
   ⟨"Woe to you blind guides, that say, Whosoever shall swear by the temple, it is nothing; but he that shall swear by the gold of the temple, is a debtor.", [], []⟩, -- Mat.23.16
   ⟨"Ye foolish and blind; for whether is greater, the gold, or the temple that sanctifieth the gold?", [], []⟩, -- Mat.23.17
   ⟨"And whosoever shall swear by the altar, it is nothing; but whosoever shall swear by the gift that is upon it, is a debtor.", [], []⟩, -- Mat.23.18
@@ -870,7 +870,7 @@ def chapter23 : Chapter := #[
   ⟨"And he that sweareth by heaven, sweareth by the throne of God, and by him that sitteth thereon.", [.«god», .«lord»], []⟩, -- Mat.23.22
   ⟨"Woe to you scribes and Pharisees, hypocrites; because you tithe mint, and anise, and cummin, and have left the weightier things of the law; judgment, and mercy, and faith. These things you ought to have done, and not to leave those undone.", [.«pharisee», .«pharisees»], []⟩, -- Mat.23.23
   ⟨"Blind guides, who strain out a gnat, and swallow a camel.", [], []⟩, -- Mat.23.24
-  ⟨"Woe to you scribes and Pharisees, hypocrites; because you make clean the outside of the cup and of the dish, but within you are full of rapine and uncleanness.", [.«pharisee», .«pharisees», .«sheol»], []⟩, -- Mat.23.25
+  ⟨"Woe to you scribes and Pharisees, hypocrites; because you make clean the outside of the cup and of the dish, but within you are full of rapine and uncleanness.", [.«pharisee», .«pharisees»], []⟩, -- Mat.23.25
   ⟨"Thou blind Pharisee, first make clean the inside of the cup and of the dish, that the outside may become clean.", [.«pharisee»], []⟩, -- Mat.23.26
   ⟨"Woe to you scribes and Pharisees, hypocrites; because you are like to whited sepulchres, which outwardly appear to men beautiful, but within are full of dead men’s bones, and of all filthiness.", [.«pharisee», .«pharisees»], []⟩, -- Mat.23.27
   ⟨"So you also outwardly indeed appear to men just; but inwardly you are full of hypocrisy and iniquity.", [], []⟩, -- Mat.23.28

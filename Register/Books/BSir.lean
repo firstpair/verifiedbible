@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BSir
 import Bible.Comparisons
 import Bible.CypressAndCedar
+import Bible.FiguresAtTheRiver
 import Bible.Fleets
 import Bible.FourRivers
 import Bible.Households
@@ -25,8 +26,10 @@ import Bible.StormWitnesses
 import Bible.TempleWaters
 import Bible.Unless
 import Bible.Wisdom
+import Bible.WisdomAndTheDepths
 import Bible.WisdomSpeakers
 import Bible.WisdomVoyage
+import Bible.WordsForWrongdoing
 
 namespace Bible.Register.BSir
 
@@ -324,7 +327,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.SirachHousehold.wine, []⟩,
   ⟨reading% Bible.SirachHousehold.wine, []⟩,
   ⟨reading% Bible.SirachHousehold.distance, []⟩,
-  ⟨reading% Bible.SirachHousehold.distance, []⟩,
+  ⟨reading% Bible.SirachHousehold.distance, [reading% Bible.WisdomAndTheDepths.before]⟩,
   ⟨reading% Bible.SirachHousehold.distance, []⟩,
   ⟨reading% Bible.SirachHousehold.distance, []⟩,
   ⟨reading% Bible.SirachHousehold.distance, []⟩,
@@ -480,12 +483,12 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.SirachChoices.hoard, []⟩,
   ⟨reading% Bible.SirachChoices.hoard, []⟩,
   ⟨reading% Bible.SirachChoices.whileAble, []⟩,
+  ⟨reading% Bible.SirachChoices.whileAble, [reading% Bible.WisdomAndTheDepths.before]⟩,
   ⟨reading% Bible.SirachChoices.whileAble, []⟩,
   ⟨reading% Bible.SirachChoices.whileAble, []⟩,
   ⟨reading% Bible.SirachChoices.whileAble, []⟩,
   ⟨reading% Bible.SirachChoices.whileAble, []⟩,
-  ⟨reading% Bible.SirachChoices.whileAble, []⟩,
-  ⟨reading% Bible.SirachChoices.whileAble, []⟩,
+  ⟨reading% Bible.SirachChoices.whileAble, [reading% Bible.WisdomAndTheDepths.before]⟩,
   ⟨reading% Bible.SirachChoices.leaves, []⟩,
   ⟨reading% Bible.SirachChoices.leaves, []⟩,
   ⟨reading% Bible.SirachChoices.leaves, []⟩,
@@ -705,7 +708,7 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.SirachSpeech.pavement, []⟩,
   ⟨reading% Bible.SirachSpeech.pavement, []⟩,
   ⟨reading% Bible.SirachSpeech.pavement, []⟩,
-  ⟨reading% Bible.SirachSpeech.pavement, []⟩,
+  ⟨reading% Bible.SirachSpeech.pavement, [reading% Bible.WisdomAndTheDepths.before]⟩,
   ⟨reading% Bible.SirachSpeech.pavement, [reading% Bible.SirachSpeech.vessel]⟩,
   ⟨reading% Bible.SirachSpeech.pavement, [reading% Bible.SirachSpeech.vessel]⟩,
   ⟨reading% Bible.SirachSpeech.vessel, []⟩,
@@ -724,7 +727,7 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.SirachSpeech.door, []⟩,
   ⟨reading% Bible.SirachSpeech.door, []⟩,
   ⟨reading% Bible.SirachSpeech.door, []⟩,
-  ⟨reading% Bible.SirachSpeech.door, []⟩,
+  ⟨reading% Bible.SirachSpeech.door, [reading% Bible.WordsForWrongdoing.voices]⟩,
   ⟨reading% Bible.SirachSpeech.door, []⟩
 ]
 
@@ -986,7 +989,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.SirachNeighbours.sword, []⟩,
   ⟨reading% Bible.SirachNeighbours.sword, []⟩,
   ⟨reading% Bible.SirachNeighbours.sword, []⟩,
-  ⟨reading% Bible.SirachNeighbours.sword, []⟩,
+  ⟨reading% Bible.SirachNeighbours.sword, [reading% Bible.WisdomAndTheDepths.tongue]⟩,
   ⟨reading% Bible.SirachNeighbours.sword, []⟩,
   ⟨reading% Bible.SirachNeighbours.sword, []⟩,
   ⟨reading% Bible.SirachNeighbours.twoGates, []⟩,
@@ -1690,7 +1693,7 @@ def chapter49 : Array Bundle := #[
   ⟨reading% Bible.SirachAncestors.exceptions, [reading% Bible.SirachAncestors.twoTasks]⟩,
   ⟨reading% Bible.SirachAncestors.twoTasks, []⟩,
   ⟨reading% Bible.SirachAncestors.twoTasks, []⟩,
-  ⟨reading% Bible.SirachAncestors.visionAndRain, []⟩,
+  ⟨reading% Bible.FiguresAtTheRiver.wheels, [reading% Bible.SirachAncestors.visionAndRain]⟩,
   ⟨reading% Bible.SirachAncestors.visionAndRain, []⟩,
   ⟨reading% Bible.SirachAncestors.visionAndRain, []⟩,
   ⟨reading% Bible.SirachAncestors.builders, []⟩,
@@ -1743,9 +1746,9 @@ def chapter51 : Array Bundle := #[
   ⟨reading% Bible.SirachAncestors.flames, []⟩,
   ⟨reading% Bible.SirachAncestors.flames, []⟩,
   ⟨reading% Bible.SirachAncestors.flames, []⟩,
+  ⟨reading% Bible.SirachAncestors.flames, [reading% Bible.WisdomAndTheDepths.tongue]⟩,
   ⟨reading% Bible.SirachAncestors.flames, []⟩,
-  ⟨reading% Bible.SirachAncestors.flames, []⟩,
-  ⟨reading% Bible.SirachAncestors.succour, []⟩,
+  ⟨reading% Bible.SirachAncestors.succour, [reading% Bible.WisdomAndTheDepths.tongue]⟩,
   ⟨reading% Bible.SirachAncestors.succour, []⟩,
   ⟨reading% Bible.SirachAncestors.succour, []⟩,
   ⟨reading% Bible.SirachAncestors.succour, []⟩,

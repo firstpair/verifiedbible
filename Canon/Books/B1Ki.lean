@@ -468,7 +468,7 @@ def chapter11 : Chapter := #[
   ⟨"If then thou wilt hearken to all that I shall command thee, and wilt walk in my ways, and do what is right before me, keeping my commandments and my precepts, as David my servant did: I will be with thee, and will build thee up a faithful house, as I built a house for David, and I will deliver Israel to thee:", [.«david», .«david-douay», .«israel», .«israel-douay»], []⟩, -- 1Ki.11.38
   ⟨"And I will for this afflict the seed of David, but yet not for ever.", [.«david», .«david-douay»], []⟩, -- 1Ki.11.39
   ⟨"Solomon therefore sought to kill Jeroboam: but he arose, and fled into Egypt to Sesac the king of Egypt, and was in Egypt till the death of Solomon.", [.«egypt», .«egypt-douay», .«jeroboam», .«jeroboam-douay», .«sesac», .«shishak», .«solomon», .«solomon-douay»], []⟩, -- 1Ki.11.40
-  ⟨"And the rest of the words of Solomon, and all that he did, and his wisdom: behold they are all written in the book of the words of the days of Solomon.", [.«solomon», .«solomon-douay»], []⟩, -- 1Ki.11.41
+  ⟨"And the rest of the words of Solomon, and all that he did, and his wisdom: behold they are all written in the book of the words of the days of Solomon.", [.«chronicles», .«solomon», .«solomon-douay»], []⟩, -- 1Ki.11.41
   ⟨"And the days that Solomon reigned in Jerusalem over all Israel, were forty years.", [.«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«solomon», .«solomon-douay»], []⟩, -- 1Ki.11.42
   ⟨"And Solomon slept with his fathers, and was buried in the city of David his father, and Roboam his son reigned in his stead.", [.«david», .«david-douay», .«rehoboam», .«roboam», .«solomon», .«solomon-douay»], []⟩ -- 1Ki.11.43
 ]

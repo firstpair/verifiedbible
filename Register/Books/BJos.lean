@@ -6,6 +6,7 @@ import Bible.ActsStephen
 import Bible.Agreements
 import Bible.BeyondJordan
 import Bible.Birthright
+import Bible.BookOfTheJust
 import Bible.BorderStreams
 import Bible.CrossingAgreements
 import Bible.CrossingsOfIsrael
@@ -13,6 +14,7 @@ import Bible.Euphrates
 import Bible.ExodusLawAgreements
 import Bible.FestivalAgreements
 import Bible.FieldsAndCities
+import Bible.FirstAndSecondPassover
 import Bible.Galilee
 import Bible.GenesisBeginningsAgreements
 import Bible.GenesisJosephAgreements
@@ -159,8 +161,8 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.JoshuaJericho.secondCircumcision, []⟩,
   ⟨reading% Bible.JoshuaJericho.secondCircumcision, []⟩,
   ⟨reading% Bible.JoshuaJericho.secondCircumcision, []⟩,
-  ⟨reading% Bible.CrossingsOfIsrael.grain, [reading% Bible.FestivalAgreements.ownTime]⟩,
-  ⟨reading% Bible.CrossingsOfIsrael.grain, [reading% Bible.JoshuaAgreements.grain]⟩,
+  ⟨reading% Bible.CrossingsOfIsrael.grain, [reading% Bible.FestivalAgreements.ownTime, reading% Bible.FirstAndSecondPassover.morrow]⟩,
+  ⟨reading% Bible.CrossingsOfIsrael.grain, [reading% Bible.FirstAndSecondPassover.morrow, reading% Bible.JoshuaAgreements.grain]⟩,
   ⟨reading% Bible.CrossingsOfIsrael.grain, [reading% Bible.ExodusLawAgreements.stored]⟩,
   ⟨reading% Bible.JoshuaAgreements.visitor, [reading% Bible.JoshuaAgreements.omissions, reading% Bible.JoshuaJericho.looseShoes]⟩,
   ⟨reading% Bible.JoshuaAgreements.visitor, [reading% Bible.JoshuaJericho.looseShoes]⟩,
@@ -308,7 +310,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.JoshuaKings.moreByHail, []⟩,
   ⟨reading% Bible.JoshuaKings.moreByHail, [reading% Bible.SirachAncestors.longDay]⟩,
   ⟨reading% Bible.JoshuaKings.unique, [reading% Bible.JudgesAbimelech.ahialon, reading% Bible.SirachAncestors.longDay]⟩,
-  ⟨reading% Bible.GenesisJosephAgreements.yashar, [reading% Bible.GenesisJosephAgreements.sunStood, reading% Bible.JoshuaAgreements.sun, reading% Bible.JoshuaAgreements.upright, reading% Bible.JoshuaKings.unique, reading% Bible.SirachAncestors.longDay]⟩,
+  ⟨reading% Bible.BookOfTheJust.bow, [reading% Bible.GenesisJosephAgreements.yashar, reading% Bible.GenesisJosephAgreements.sunStood, reading% Bible.JoshuaAgreements.sun, reading% Bible.JoshuaAgreements.upright, reading% Bible.JoshuaKings.unique, reading% Bible.SirachAncestors.longDay]⟩,
   ⟨reading% Bible.JoshuaKings.unique, [reading% Bible.SirachAncestors.longDay]⟩,
   ⟨reading% Bible.JoshuaKings.unique, []⟩,
   ⟨reading% Bible.JoshuaKings.caveFirst, []⟩,

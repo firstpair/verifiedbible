@@ -8,6 +8,7 @@ import Bible.GospelReadings
 import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
+import Bible.TemptationAndAccusation
 
 namespace Bible.Register.BEph
 
@@ -116,7 +117,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.EphesianWitnesses.learning, [reading% Bible.Ephesians.renewal]⟩,
   ⟨reading% Bible.GospelReadings.speech, []⟩,
   ⟨reading% Bible.EphesiansReadings.sunset, []⟩,
-  ⟨reading% Bible.EphesiansReadings.sunset, []⟩,
+  ⟨reading% Bible.EphesiansReadings.sunset, [reading% Bible.TemptationAndAccusation.resist]⟩,
   ⟨reading% Bible.EphesiansReadings.labour, []⟩,
   ⟨reading% Bible.GospelReadings.speech, []⟩,
   ⟨reading% Bible.EphesiansReadings.malice, []⟩,
@@ -171,7 +172,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.EphesianWitnesses.recompense, [reading% Bible.Ephesians.recompense]⟩,
   ⟨reading% Bible.EphesianWitnesses.recompense, [reading% Bible.Ephesians.recompense]⟩,
   ⟨reading% Bible.EphesiansReadings.armour, []⟩,
-  ⟨reading% Bible.EphesiansReadings.armour, []⟩,
+  ⟨reading% Bible.EphesiansReadings.armour, [reading% Bible.TemptationAndAccusation.resist]⟩,
   ⟨reading% Bible.EphesiansReadings.armour, []⟩,
   ⟨reading% Bible.Ephesians.standFirm, []⟩,
   ⟨reading% Bible.Ephesians.standFirm, []⟩,

@@ -132,12 +132,22 @@ def render(rows, items, readings):
             pages.append('Pages.' + name)
             values = ', '.join(f'Profiles.«{k}»' for k in keys[start:start+80])
             lines.append(f'def {name} : List Profile := [{values}]')
+        lines.extend(['', 'set_option maxRecDepth 4096', 'set_option maxHeartbeats 1500000', ''])
+        for i in range((len(keys) + 79) // 80):
+            page = f'{initial}{i}'
+            lines.append(f'theorem {page}_subjects : {page}.all bearerSubjects = true := by decide')
         lines.extend(['', 'end Bible.Concordance.Pages', ''])
         files[Path(f'Concordance/Names/{initial}.lean')] = '\n'.join(lines)
     imports = ''.join('import Concordance.Names.' + i + '\n' for i in groups)
     files[Path('Concordance/Directory.lean')] = HEADER + imports + (
         '\nnamespace Bible.Concordance\n\ndef directory : List Profile := [\n  ' +
-        ',\n  '.join(pages) + '\n].flatten\n\nend Bible.Concordance\n')
+        ',\n  '.join(pages) + '\n].flatten\n\n' +
+        'set_option maxRecDepth 4096 in\n' +
+        'theorem directory_subjects : directory.all bearerSubjects = true := by\n' +
+        '  rw [directory, List.all_flatten]\n' +
+        '  simp only [List.all_cons, List.all_nil, Bool.and_eq_true]\n' +
+        '  exact ⟨' + ',\n    '.join(page + '_subjects' for page in pages) +
+        ', True.intro⟩\n\nend Bible.Concordance\n')
     lines = [*HEADER.splitlines(), 'import Concordance.Index', 'import Canon.Episodes',
              '', 'namespace Bible.Concordance', '', 'def stories : List Episode := [']
     titles = {}
@@ -222,7 +232,7 @@ def decode(out):
 
 def check_terms():
     names = []
-    for path in ['Concordance/Index.lean', 'Concordance/Stories.lean', 'Concordance.lean']:
+    for path in ['Concordance/Index.lean', 'Concordance/Directory.lean', 'Concordance/Stories.lean', 'Concordance.lean']:
         names.extend(re.findall(r'^theorem (\w+)', Path(path).read_text(), re.M))
     assert len(names) == len(set(names)) and 'passages' in names
     decls = ['Bible.Concordance.' + name for name in names]

@@ -38,7 +38,11 @@ import Bible.ActsWater
 import Bible.AtSea
 import Bible.BeyondTheRiver
 import Bible.Conditions
+import Bible.DayOrWeek
+import Bible.DisputesOnTheSabbath
+import Bible.FormsOfAddress
 import Bible.GospelReadings
+import Bible.GreekWordsForTheDepths
 import Bible.GrovesAndAltars
 import Bible.HarbourRoutes
 import Bible.LetterReadings
@@ -52,8 +56,11 @@ import Bible.SeaJourneys
 import Bible.SeaPassages
 import Bible.SecondCorinthMinistry
 import Bible.SecondCorinthShipwrecks
+import Bible.SeventhDayAndYear
 import Bible.ShipAccounts
 import Bible.ShipNames
+import Bible.TemptationAndAccusation
+import Bible.TheRoomAndTheFeast
 import Bible.Unless
 import Bible.VoyageToRome
 import Bible.Voyages
@@ -78,7 +85,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ActsUpperRoom.sight, []⟩,
   ⟨reading% Bible.ActsUpperRoom.sight, []⟩,
   ⟨reading% Bible.ActsUpperRoom.sight, []⟩,
-  ⟨reading% Bible.ActsUpperRoom.sight, []⟩,
+  ⟨reading% Bible.ActsUpperRoom.sight, [reading% Bible.SeventhDayAndYear.limit]⟩,
   ⟨reading% Bible.ActsSeven.list, [reading% Bible.ActsTyre.evangelist, reading% Bible.ActsUpperRoom.eleven, reading% Bible.ActsUpperRoom.assembly]⟩,
   ⟨reading% Bible.ActsUpperRoom.assembly, []⟩,
   ⟨reading% Bible.ActsUpperRoom.assembly, [reading% Bible.ActsUpperRoom.part]⟩,
@@ -119,14 +126,14 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.ActsLanguages.prophecy, []⟩,
   ⟨reading% Bible.ActsLanguages.samePerson, []⟩,
   ⟨reading% Bible.ActsLanguages.samePerson, []⟩,
-  ⟨reading% Bible.ActsLanguages.samePerson, []⟩,
+  ⟨reading% Bible.ActsLanguages.samePerson, [reading% Bible.GreekWordsForTheDepths.death]⟩,
+  ⟨reading% Bible.ActsLanguages.speaker, []⟩,
+  ⟨reading% Bible.ActsLanguages.speaker, []⟩,
+  ⟨reading% Bible.ActsLanguages.speaker, [reading% Bible.GreekWordsForTheDepths.death]⟩,
   ⟨reading% Bible.ActsLanguages.speaker, []⟩,
   ⟨reading% Bible.ActsLanguages.speaker, []⟩,
   ⟨reading% Bible.ActsLanguages.speaker, []⟩,
-  ⟨reading% Bible.ActsLanguages.speaker, []⟩,
-  ⟨reading% Bible.ActsLanguages.speaker, []⟩,
-  ⟨reading% Bible.ActsLanguages.speaker, []⟩,
-  ⟨reading% Bible.ActsLanguages.speaker, []⟩,
+  ⟨reading% Bible.ActsLanguages.speaker, [reading% Bible.GreekWordsForTheDepths.death]⟩,
   ⟨reading% Bible.ActsLanguages.samePerson, [reading% Bible.ActsLanguages.rightHand]⟩,
   ⟨reading% Bible.ActsLanguages.rightHand, []⟩,
   ⟨reading% Bible.ActsLanguages.rightHand, []⟩,
@@ -217,7 +224,7 @@ def chapter4 : Array Bundle := #[
 def chapter5 : Array Bundle := #[
   ⟨reading% Bible.ActsDamascus.threeAnanias, [reading% Bible.ActsPrison.price]⟩,
   ⟨reading% Bible.ActsPrison.price, [reading% Bible.ActsPrison.threeHours]⟩,
-  ⟨reading% Bible.ActsPrison.price, []⟩,
+  ⟨reading% Bible.ActsPrison.price, [reading% Bible.TemptationAndAccusation.supper]⟩,
   ⟨reading% Bible.ActsPrison.price, []⟩,
   ⟨reading% Bible.ActsPrison.threeHours, []⟩,
   ⟨reading% Bible.ActsPrison.threeHours, []⟩,
@@ -465,8 +472,8 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.ActsCornelius.anyNation, []⟩,
   ⟨reading% Bible.ActsCornelius.anyNation, []⟩,
   ⟨reading% Bible.ActsCornelius.anyNation, []⟩,
-  ⟨reading% Bible.ActsCornelius.witnessRange, [reading% Bible.ActsWater.beginning]⟩,
-  ⟨reading% Bible.ActsCornelius.witnessRange, [reading% Bible.ActsWater.beginning]⟩,
+  ⟨reading% Bible.ActsCornelius.witnessRange, [reading% Bible.ActsWater.beginning, reading% Bible.TemptationAndAccusation.healing]⟩,
+  ⟨reading% Bible.ActsCornelius.witnessRange, [reading% Bible.ActsWater.beginning, reading% Bible.TemptationAndAccusation.healing]⟩,
   ⟨reading% Bible.ActsCornelius.witnessRange, [reading% Bible.ActsCornelius.audiences]⟩,
   ⟨reading% Bible.ActsCornelius.audiences, []⟩,
   ⟨reading% Bible.ActsCornelius.audiences, []⟩,
@@ -515,8 +522,8 @@ def chapter11 : Array Bundle := #[
 def chapter12 : Array Bundle := #[
   ⟨reading% Bible.ActsHerod.prisoners, []⟩,
   ⟨reading% Bible.ActsHerod.prisoners, [reading% Bible.ActsHerod.twoJames]⟩,
-  ⟨reading% Bible.ActsHerod.prisoners, []⟩,
-  ⟨reading% Bible.ActsHerod.prisoners, [reading% Bible.ActsHerod.files]⟩,
+  ⟨reading% Bible.ActsHerod.prisoners, [reading% Bible.TheRoomAndTheFeast.sailing, reading% Bible.TheRoomAndTheFeast.genitives]⟩,
+  ⟨reading% Bible.ActsHerod.prisoners, [reading% Bible.ActsHerod.files, reading% Bible.TheRoomAndTheFeast.sailing, reading% Bible.TheRoomAndTheFeast.genitives]⟩,
   ⟨reading% Bible.ActsHerod.prisoners, [reading% Bible.ActsHerod.files]⟩,
   ⟨reading% Bible.ActsHerod.files, []⟩,
   ⟨reading% Bible.ActsHerod.files, [reading% Bible.ActsHerod.wards]⟩,
@@ -550,11 +557,11 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.ActsCyprus.names, [reading% Bible.ActsCyprus.contrary, reading% Bible.ActsWater.paphos]⟩,
   ⟨reading% Bible.ActsCyprus.names, [reading% Bible.ActsCyprus.contrary, reading% Bible.ActsWater.paphos]⟩,
   ⟨reading% Bible.ActsCyprus.names, [reading% Bible.ActsCyprus.contrary, reading% Bible.ActsWater.paphos]⟩,
-  ⟨reading% Bible.ActsCyprus.names, [reading% Bible.ActsCyprus.contrary]⟩,
+  ⟨reading% Bible.ActsCyprus.names, [reading% Bible.ActsCyprus.contrary, reading% Bible.TemptationAndAccusation.child]⟩,
   ⟨reading% Bible.ActsCyprus.names, [reading% Bible.ActsCyprus.contrary]⟩,
   ⟨reading% Bible.ActsCyprus.names, [reading% Bible.ActsCyprus.contrary]⟩,
   ⟨reading% Bible.ActsCyprus.twoSailings, [reading% Bible.ActsCyprus.antiochs, reading% Bible.ActsLetter.disagreement, reading% Bible.HarbourRoutes.parting, reading% Bible.PaulJourneys.assistant, reading% Bible.SeaPassages.companies]⟩,
-  ⟨reading% Bible.ActsCyprus.antiochs, [reading% Bible.ActsLycaonia.retracing]⟩,
+  ⟨reading% Bible.ActsCyprus.antiochs, [reading% Bible.ActsLycaonia.retracing, reading% Bible.DisputesOnTheSabbath.reading]⟩,
   ⟨reading% Bible.ActsCyprus.antiochs, []⟩,
   ⟨reading% Bible.ActsPisidia.periods, []⟩,
   ⟨reading% Bible.ActsPisidia.periods, []⟩,
@@ -567,7 +574,7 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.ActsPisidia.before, [reading% Bible.ActsWater.beginning]⟩,
   ⟨reading% Bible.ActsPisidia.before, [reading% Bible.ActsWater.beginning]⟩,
   ⟨reading% Bible.ActsPisidia.before, []⟩,
-  ⟨reading% Bible.ActsAgreements.burial, [reading% Bible.ActsPisidia.fulfilled]⟩,
+  ⟨reading% Bible.ActsAgreements.burial, [reading% Bible.ActsPisidia.fulfilled, reading% Bible.DisputesOnTheSabbath.reading]⟩,
   ⟨reading% Bible.ActsAgreements.burial, [reading% Bible.ActsPisidia.fulfilled]⟩,
   ⟨reading% Bible.ActsAgreements.burial, [reading% Bible.ActsPisidia.fulfilled]⟩,
   ⟨reading% Bible.ActsAgreements.burial, [reading% Bible.ActsPisidia.days]⟩,
@@ -582,9 +589,9 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.ActsPisidia.warning, []⟩,
   ⟨reading% Bible.ActsPisidia.warning, []⟩,
   ⟨reading% Bible.ActsPisidia.warning, []⟩,
+  ⟨reading% Bible.ActsPisidia.twoSabbaths, [reading% Bible.DisputesOnTheSabbath.three]⟩,
   ⟨reading% Bible.ActsPisidia.twoSabbaths, []⟩,
-  ⟨reading% Bible.ActsPisidia.twoSabbaths, []⟩,
-  ⟨reading% Bible.ActsPisidia.twoSabbaths, []⟩,
+  ⟨reading% Bible.ActsPisidia.twoSabbaths, [reading% Bible.DisputesOnTheSabbath.three]⟩,
   ⟨reading% Bible.ActsPisidia.twoSabbaths, []⟩,
   ⟨reading% Bible.ActsPisidia.light, []⟩,
   ⟨reading% Bible.ActsPisidia.light, []⟩,
@@ -646,7 +653,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.ActsAgreements.fallenBooth, [reading% Bible.ActsLetter.testimony]⟩,
   ⟨reading% Bible.ActsAgreements.living, [reading% Bible.ActsAgreements.derivation, reading% Bible.ActsLetter.four, reading% Bible.ActsPhilippi.individual]⟩,
   ⟨reading% Bible.ActsAgreements.living, [reading% Bible.ActsAgreements.derivation, reading% Bible.ActsAgreements.blood, reading% Bible.ActsAgreements.scope, reading% Bible.ActsLetter.four, reading% Bible.ActsPhilippi.individual]⟩,
-  ⟨reading% Bible.ActsAgreements.derivation, [reading% Bible.ActsLetter.four]⟩,
+  ⟨reading% Bible.ActsAgreements.derivation, [reading% Bible.ActsLetter.four, reading% Bible.DisputesOnTheSabbath.reading]⟩,
   ⟨reading% Bible.ActsLetter.authorization, []⟩,
   ⟨reading% Bible.ActsLetter.authorization, []⟩,
   ⟨reading% Bible.ActsLetter.authorization, []⟩,
@@ -714,7 +721,7 @@ def chapter16 : Array Bundle := #[
 
 def chapter17 : Array Bundle := #[
   ⟨reading% Bible.ActsAthens.sabbaths, []⟩,
-  ⟨reading% Bible.ActsAthens.sabbaths, []⟩,
+  ⟨reading% Bible.ActsAthens.sabbaths, [reading% Bible.DisputesOnTheSabbath.three]⟩,
   ⟨reading% Bible.ActsAthens.sabbaths, []⟩,
   ⟨reading% Bible.ActsAthens.sabbaths, []⟩,
   ⟨reading% Bible.ActsAthens.host, []⟩,
@@ -753,7 +760,7 @@ def chapter18 : Array Bundle := #[
   ⟨reading% Bible.ActsCorinth.tentmakers, []⟩,
   ⟨reading% Bible.ActsCorinth.tentmakers, [reading% Bible.VoyageToRome.letter]⟩,
   ⟨reading% Bible.ActsCorinth.tentmakers, []⟩,
-  ⟨reading% Bible.ActsCorinth.synagogue, []⟩,
+  ⟨reading% Bible.ActsCorinth.synagogue, [reading% Bible.DisputesOnTheSabbath.reading]⟩,
   ⟨reading% Bible.ActsCorinth.synagogue, []⟩,
   ⟨reading% Bible.ActsCorinth.synagogue, []⟩,
   ⟨reading% Bible.ActsCorinth.neighbours, []⟩,
@@ -810,8 +817,8 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.ActsEphesus.craft, []⟩,
   ⟨reading% Bible.ActsEphesus.craft, []⟩,
   ⟨reading% Bible.ActsEphesus.theatre, [reading% Bible.RomansReadings.host]⟩,
-  ⟨reading% Bible.ActsEphesus.theatre, []⟩,
-  ⟨reading% Bible.ActsEphesus.theatre, []⟩,
+  ⟨reading% Bible.ActsEphesus.theatre, [reading% Bible.FormsOfAddress.friends]⟩,
+  ⟨reading% Bible.ActsEphesus.theatre, [reading% Bible.FormsOfAddress.friends]⟩,
   ⟨reading% Bible.ActsEphesus.theatre, [reading% Bible.ActsEphesus.chant]⟩,
   ⟨reading% Bible.ActsEphesus.chant, []⟩,
   ⟨reading% Bible.ActsEphesus.chant, []⟩,
@@ -829,8 +836,8 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.ActsMiletus.returnDecision, [reading% Bible.HarbourRoutes.detour, reading% Bible.SeaPassages.route]⟩,
   ⟨reading% Bible.ActsMiletus.advance, [reading% Bible.HarbourRoutes.travellers, reading% Bible.HarbourRoutes.origins, reading% Bible.PaulJourneys.ahead, reading% Bible.RomansGreetings.sosipater, reading% Bible.RomansReadings.sender, reading% Bible.RomansReadings.host]⟩,
   ⟨reading% Bible.ActsMiletus.advance, [reading% Bible.ActsMiletus.stay, reading% Bible.HarbourRoutes.origins, reading% Bible.HarbourRoutes.days, reading% Bible.PaulJourneys.ahead]⟩,
-  ⟨reading% Bible.ActsMiletus.advance, [reading% Bible.ActsMiletus.stay, reading% Bible.HarbourRoutes.days, reading% Bible.SeaPassages.troas]⟩,
-  ⟨reading% Bible.ActsMiletus.stay, [reading% Bible.ActsMiletus.fall]⟩,
+  ⟨reading% Bible.ActsMiletus.advance, [reading% Bible.ActsMiletus.stay, reading% Bible.HarbourRoutes.days, reading% Bible.SeaPassages.troas, reading% Bible.TheRoomAndTheFeast.sailing, reading% Bible.TheRoomAndTheFeast.genitives]⟩,
+  ⟨reading% Bible.ActsMiletus.stay, [reading% Bible.ActsMiletus.fall, reading% Bible.DayOrWeek.weekly, reading% Bible.DayOrWeek.rest]⟩,
   ⟨reading% Bible.ActsMiletus.fall, []⟩,
   ⟨reading% Bible.ActsMiletus.fall, []⟩,
   ⟨reading% Bible.ActsMiletus.fall, []⟩,

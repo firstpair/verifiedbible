@@ -122,7 +122,7 @@ def chapter6 : Chapter := #[
   ⟨"But godliness with contentment is great gain.", [], []⟩, -- 1Ti.6.6
   ⟨"For we brought nothing into this world: and certainly we can carry nothing out.", [], []⟩, -- 1Ti.6.7
   ⟨"But having food, and wherewith to be covered, with these we are content.", [], []⟩, -- 1Ti.6.8
-  ⟨"For they that will become rich, fall into temptation, and into the snare of the devil, and into many unprofitable and hurtful desires, which drown men into destruction and perdition.", [], [.«Floods & storms», .«Water in the letters»]⟩, -- 1Ti.6.9
+  ⟨"For they that will become rich, fall into temptation, and into the snare of the devil, and into many unprofitable and hurtful desires, which drown men into destruction and perdition.", [.«satan»], [.«Floods & storms», .«Water in the letters»]⟩, -- 1Ti.6.9
   ⟨"For the desire of money is the root of all evils; which some coveting have erred from the faith, and have entangled themselves in many sorrows.", [], []⟩, -- 1Ti.6.10
   ⟨"But thou, O man of God, fly these things: and pursue justice, godliness, faith, charity, patience, mildness.", [.«god», .«lord»], []⟩, -- 1Ti.6.11
   ⟨"Fight the good fight of faith: lay hold on eternal life, whereunto thou art called, and hast confessed a good confession before many witnesses.", [], []⟩, -- 1Ti.6.12

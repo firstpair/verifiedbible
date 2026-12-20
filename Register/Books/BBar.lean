@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BBar
 import Bible.BaruchExile
+import Bible.GatesAndDepths
 import Bible.PropheticWaters
 import Bible.Readings
 import Bible.Wisdom
@@ -53,7 +54,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.BaruchExile.plea, []⟩,
   ⟨reading% Bible.BaruchExile.plea, []⟩,
   ⟨reading% Bible.BaruchExile.plea, []⟩,
-  ⟨reading% Bible.BaruchExile.glory, []⟩,
+  ⟨reading% Bible.BaruchExile.glory, [reading% Bible.GatesAndDepths.praise]⟩,
   ⟨reading% Bible.BaruchExile.glory, []⟩,
   ⟨reading% Bible.BaruchExile.glory, []⟩,
   ⟨reading% Bible.BaruchExile.glory, []⟩,
@@ -85,7 +86,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.BaruchExile.exile, []⟩,
   ⟨reading% Bible.BaruchExile.peace, []⟩,
   ⟨reading% Bible.BaruchExile.peace, []⟩,
-  ⟨reading% Bible.BaruchExile.peace, []⟩,
+  ⟨reading% Bible.BaruchExile.peace, [reading% Bible.GatesAndDepths.replacement]⟩,
   ⟨reading% Bible.BaruchExile.peace, [reading% Bible.PropheticWaters.peace]⟩,
   ⟨reading% Bible.BaruchExile.peace, [reading% Bible.PropheticWaters.peace]⟩,
   ⟨reading% Bible.BaruchExile.peace, []⟩,
@@ -93,7 +94,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.BaruchExile.merchants, []⟩,
   ⟨reading% Bible.BaruchExile.merchants, []⟩,
   ⟨reading% Bible.BaruchExile.merchants, []⟩,
-  ⟨reading% Bible.BaruchExile.merchants, []⟩,
+  ⟨reading% Bible.BaruchExile.merchants, [reading% Bible.GatesAndDepths.replacement]⟩,
   ⟨reading% Bible.BaruchExile.merchants, []⟩,
   ⟨reading% Bible.BaruchExile.merchants, []⟩,
   ⟨reading% Bible.BaruchExile.merchants, []⟩,

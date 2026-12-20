@@ -31,7 +31,7 @@ def chapter2 : Chapter := #[
   ⟨"And she did not know that I gave her corn and wine, and oil, and multiplied her silver, and gold, which they have used in the service of Baal.", [.«baal»], []⟩, -- Hos.2.8
   ⟨"Therefore will I return, and take away my corn in its season, and my wine in its season, and I will set at liberty my wool, and my flax, which covered her disgrace.", [], []⟩, -- Hos.2.9
   ⟨"And now I will lay open her folly in the eyes of her lovers: and no man shall deliver her out of my hand:", [], []⟩, -- Hos.2.10
-  ⟨"And I will cause all her mirth to cease, her solemnities, her new moons, her sabbaths, and all her festival times.", [.«sabbath»], []⟩, -- Hos.2.11
+  ⟨"And I will cause all her mirth to cease, her solemnities, her new moons, her sabbaths, and all her festival times.", [.«new-moon», .«sabbath»], []⟩, -- Hos.2.11
   ⟨"And I will destroy her vines, and her fig trees, of which she said: These are my rewards, which my lovers have given me: and I will make her as a forest, and the beasts of the field shall devour her.", [], []⟩, -- Hos.2.12
   ⟨"And I will visit upon her the days of Baalim, to whom she burnt incense, and decked herself out with her earrings, and with her jewels, and went after her lovers, and forgot me, saith the Lord.", [.«baal», .«baalim», .«lord», .«lord-douay»], []⟩, -- Hos.2.13
   ⟨"Therefore, behold I will allure her, and will lead her into the wilderness: and I will speak to her heart.", [], []⟩, -- Hos.2.14
@@ -207,7 +207,7 @@ def chapter12 : Chapter := #[
   ⟨"Therefore turn thou to thy God: keep mercy and judgment, and hope in thy God always.", [.«god», .«lord»], []⟩, -- Hos.12.6
   ⟨"He is like Chanaan, there is a deceitful balance in his hand, he hath loved oppression.", [.«canaan», .«chanaan»], []⟩, -- Hos.12.7
   ⟨"And Ephraim said: But yet I am become rich, I have found me an idol: all my labours shall not find me the iniquity that I have committed.", [.«ephraim», .«ephraim-douay»], []⟩, -- Hos.12.8
-  ⟨"And I that am the Lord thy God from the land of Egypt, will yet cause thee to dwell in tabernacles, as in the days of the feast.", [.«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Hos.12.9
+  ⟨"And I that am the Lord thy God from the land of Egypt, will yet cause thee to dwell in tabernacles, as in the days of the feast.", [.«booths-festival», .«egypt», .«egypt-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Hos.12.9
   ⟨"And I have spoken by the prophets, and I have multiplied visions, and I have used similitudes by the ministry of the prophets.", [], []⟩, -- Hos.12.10
   ⟨"If Galaad be an idol, then in vain were they in Galgal offering sacrifices with bullocks: for their altars also are as heaps in the furrows of the field.", [.«galaad», .«galgal», .«gilead», .«gilgal»], []⟩, -- Hos.12.11
   ⟨"Jacob fled into the country of Syria, and Israel served for a wife, and was a keeper for a wife.", [.«israel», .«israel-douay», .«jacob-douay», .«syria», .«syria-douay»], []⟩, -- Hos.12.12

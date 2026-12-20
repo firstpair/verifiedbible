@@ -4,6 +4,7 @@ import Canon.Books.BJon
 import Bible.Agreements
 import Bible.ArkAndShore
 import Bible.CriesAndNames
+import Bible.DescentAndReturn
 import Bible.Fleets
 import Bible.FloodAndSign
 import Bible.IsaiahInDiscussion
@@ -47,7 +48,7 @@ def chapter1 : Array Bundle := #[
 def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Agreements.both_fish_words, [reading% Bible.Jonah.prayer, reading% Bible.MatthewSigns.sign, reading% Bible.StormWitnesses.periods, reading% Bible.Voyages.sign]⟩,
   ⟨reading% Bible.Agreements.both_fish_words, [reading% Bible.CriesAndNames.cryInTheSea, reading% Bible.IsaiahInDiscussion.seaAndCity, reading% Bible.Jonah.prayer, reading% Bible.StormWitnesses.periods, reading% Bible.WordsOverWater.downAndUp]⟩,
-  ⟨reading% Bible.CriesAndNames.cryInTheSea, [reading% Bible.FloodAndSign.entrance, reading% Bible.FloodAndSign.names, reading% Bible.IsaiahInDiscussion.seaAndCity, reading% Bible.Jonah.prayer, reading% Bible.WordsOverWater.downAndUp]⟩,
+  ⟨reading% Bible.CriesAndNames.cryInTheSea, [reading% Bible.DescentAndReturn.entrances, reading% Bible.DescentAndReturn.destruction, reading% Bible.FloodAndSign.entrance, reading% Bible.FloodAndSign.names, reading% Bible.IsaiahInDiscussion.seaAndCity, reading% Bible.Jonah.prayer, reading% Bible.WordsOverWater.downAndUp]⟩,
   ⟨reading% Bible.CriesAndNames.cryInTheSea, [reading% Bible.Jonah.prayer]⟩,
   ⟨reading% Bible.Jonah.temple, []⟩,
   ⟨reading% Bible.Jonah.prayer, [reading% Bible.WordsOverWater.downAndUp]⟩,

@@ -10,6 +10,7 @@ import Bible.CrossingAgreements
 import Bible.EpisodeWitnesses
 import Bible.Euphrates
 import Bible.ExodusLawAgreements
+import Bible.FiguresAtTheArk
 import Bible.FourRivers
 import Bible.GenesisPatriarchsAgreements
 import Bible.IsaiahTalmudOne
@@ -18,9 +19,11 @@ import Bible.KingsWaters
 import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.LeviticalTowns
+import Bible.MerchantsAndGuards
 import Bible.NamesAtWater
 import Bible.NamesInTheOracles
 import Bible.NationsInSong
+import Bible.NewMoonAndSabbath
 import Bible.Nile
 import Bible.OneChroniclesArk
 import Bible.OneChroniclesCourses
@@ -32,6 +35,7 @@ import Bible.PatriarchWaters
 import Bible.Readings
 import Bible.RecordsAndPrayers
 import Bible.RoyalAgreements
+import Bible.RoyalAnnals
 import Bible.SamuelParallels
 import Bible.SamuelWaters
 import Bible.ShoreBoundaries
@@ -433,7 +437,7 @@ def chapter8 : Array Bundle := #[
 ]
 
 def chapter9 : Array Bundle := #[
-  ⟨reading% Bible.OneChroniclesReturn.firstDwellers, []⟩,
+  ⟨reading% Bible.OneChroniclesReturn.firstDwellers, [reading% Bible.RoyalAnnals.returns]⟩,
   ⟨reading% Bible.OneChroniclesReturn.firstDwellers, []⟩,
   ⟨reading% Bible.OneChroniclesReturn.firstDwellers, []⟩,
   ⟨reading% Bible.OneChroniclesReturn.firstDwellers, []⟩,
@@ -457,7 +461,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesReturn.porters, []⟩,
   ⟨reading% Bible.OneChroniclesReturn.fourQuarters, []⟩,
   ⟨reading% Bible.OneChroniclesReturn.fourQuarters, []⟩,
-  ⟨reading% Bible.OneChroniclesReturn.fourQuarters, []⟩,
+  ⟨reading% Bible.MerchantsAndGuards.relief, [reading% Bible.OneChroniclesReturn.fourQuarters]⟩,
   ⟨reading% Bible.OneChroniclesReturn.fourQuarters, []⟩,
   ⟨reading% Bible.OneChroniclesReturn.fourQuarters, []⟩,
   ⟨reading% Bible.OneChroniclesReturn.everySabbath, []⟩,
@@ -594,7 +598,7 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesArk.sought, []⟩,
   ⟨reading% Bible.Nile.assembly, [reading% Bible.OneChroniclesArk.sought]⟩,
   ⟨reading% Bible.Nile.assembly, [reading% Bible.OneChroniclesArk.sought]⟩,
-  ⟨reading% Bible.Nile.assembly, [reading% Bible.OneChroniclesArk.sought]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.fetching, [reading% Bible.Nile.assembly, reading% Bible.OneChroniclesArk.sought]⟩,
   ⟨reading% Bible.OneChroniclesArk.breach, []⟩,
   ⟨reading% Bible.OneChroniclesArk.breach, []⟩,
   ⟨reading% Bible.OneChroniclesArk.breach, []⟩,
@@ -871,7 +875,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesCourses.morningEvening, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.morningEvening, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.morningEvening, []⟩,
-  ⟨reading% Bible.OneChroniclesCourses.morningEvening, []⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.offerings, [reading% Bible.OneChroniclesCourses.morningEvening]⟩,
   ⟨reading% Bible.OneChroniclesCourses.morningEvening, []⟩
 ]
 
@@ -1002,7 +1006,7 @@ def chapter27 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesCourses.eliu, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.eliu, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.stars, []⟩,
-  ⟨reading% Bible.OneChroniclesCourses.stars, []⟩,
+  ⟨reading% Bible.OneChroniclesCourses.stars, [reading% Bible.RoyalAnnals.returns]⟩,
   ⟨reading% Bible.OneChroniclesCourses.substance, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.substance, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.substance, []⟩,
@@ -1033,7 +1037,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesCourses.pattern, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.pattern, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.pattern, []⟩,
-  ⟨reading% Bible.OneChroniclesCourses.pattern, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.covered, [reading% Bible.OneChroniclesCourses.pattern]⟩,
   ⟨reading% Bible.ChroniclesAgreements.plan, [reading% Bible.OneChroniclesCourses.pattern]⟩,
   ⟨reading% Bible.OneChroniclesCourses.courage, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.courage, []⟩
@@ -1068,7 +1072,7 @@ def chapter29 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesCourses.davidForty, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.davidForty, []⟩,
   ⟨reading% Bible.OneChroniclesCourses.davidForty, []⟩,
-  ⟨reading% Bible.OneChroniclesCourses.davidForty, []⟩,
+  ⟨reading% Bible.OneChroniclesCourses.davidForty, [reading% Bible.RoyalAnnals.sources]⟩,
   ⟨reading% Bible.OneChroniclesCourses.davidForty, []⟩
 ]
 

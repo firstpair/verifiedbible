@@ -21,7 +21,7 @@ def chapter1 : Chapter := #[
   ⟨"Thus saith the Lord: Though they were perfect: and many of them so, yet thus shall they be cut off, and he shall pass: I have afflicted thee, and I will afflict thee no more.", [.«lord», .«lord-douay»], []⟩, -- Nam.1.12
   ⟨"And now I will break in pieces his rod with which he struck thy back, and I will burst thy bonds asunder.", [], []⟩, -- Nam.1.13
   ⟨"And the Lord will give a commandment concerning thee, that no more of thy name shall be sown: I will destroy the graven and molten thing out of the house of thy God, I will make it thy grave, for thou art disgraced.", [.«god», .«lord», .«lord-douay»], []⟩, -- Nam.1.14
-  ⟨"Behold upon the mountains the feet of him that bringeth good tidings, and that preacheth peace: O Juda, keep thy festivals, and pay thy vows: for Belial shall no more pass through thee again, he is utterly cut off.", [.«juda», .«judah»], []⟩ -- Nam.1.15
+  ⟨"Behold upon the mountains the feet of him that bringeth good tidings, and that preacheth peace: O Juda, keep thy festivals, and pay thy vows: for Belial shall no more pass through thee again, he is utterly cut off.", [.«juda», .«judah», .«satan»], []⟩ -- Nam.1.15
 ]
 
 def chapter2 : Chapter := #[

@@ -40,6 +40,7 @@ import Bible.LakeNames
 import Bible.LamentAgreements
 import Bible.LukePounds
 import Bible.MarkTemple
+import Bible.MerchantsAndGuards
 import Bible.NamedOfferings
 import Bible.NamesInTheOracles
 import Bible.NeighbourAgreements
@@ -57,6 +58,7 @@ import Bible.SirachAncestors
 import Bible.SongPsalmAgreements
 import Bible.StormProphets
 import Bible.StormWitnesses
+import Bible.SupportsInTheCourt
 import Bible.TempleSea
 import Bible.TwoKingsAgreements
 import Bible.TwoKingsExile
@@ -550,13 +552,13 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.JeremiahPotter.pursuit, [reading% Bible.JobTalmudAgreements.vesselRemedy]⟩,
   ⟨reading% Bible.JeremiahPotter.gates, []⟩,
   ⟨reading% Bible.JeremiahPotter.gates, []⟩,
+  ⟨reading% Bible.JeremiahPotter.gates, [reading% Bible.MerchantsAndGuards.loads]⟩,
+  ⟨reading% Bible.JeremiahPotter.gates, [reading% Bible.MerchantsAndGuards.loads]⟩,
   ⟨reading% Bible.JeremiahPotter.gates, []⟩,
-  ⟨reading% Bible.JeremiahPotter.gates, []⟩,
-  ⟨reading% Bible.JeremiahPotter.gates, []⟩,
+  ⟨reading% Bible.JeremiahPotter.traffic, [reading% Bible.MerchantsAndGuards.loads]⟩,
   ⟨reading% Bible.JeremiahPotter.traffic, []⟩,
   ⟨reading% Bible.JeremiahPotter.traffic, []⟩,
-  ⟨reading% Bible.JeremiahPotter.traffic, []⟩,
-  ⟨reading% Bible.JeremiahPotter.traffic, []⟩
+  ⟨reading% Bible.JeremiahPotter.traffic, [reading% Bible.MerchantsAndGuards.loads]⟩
 ]
 
 def chapter18 : Array Bundle := #[
@@ -1569,7 +1571,7 @@ def chapter52 : Array Bundle := #[
   ⟨reading% Bible.JeremiahBabylon.twoGroups, []⟩,
   ⟨reading% Bible.JeremiahBabylon.twoGroups, []⟩,
   ⟨reading% Bible.JeremiahBabylon.twoGroups, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.bronze, [reading% Bible.LakeNames.bronze, reading% Bible.TempleSea.removal]⟩,
+  ⟨reading% Bible.JeremiahBabylon.bronze, [reading% Bible.LakeNames.bronze, reading% Bible.SupportsInTheCourt.twoRemovals, reading% Bible.TempleSea.removal]⟩,
   ⟨reading% Bible.JeremiahBabylon.bronze, []⟩,
   ⟨reading% Bible.JeremiahBabylon.bronze, []⟩,
   ⟨reading% Bible.BasinAgreements.east, [reading% Bible.JeremiahBabylon.bronze, reading% Bible.LakeNames.bronze, reading% Bible.TempleSea.inventory]⟩,

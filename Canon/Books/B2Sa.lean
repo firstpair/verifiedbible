@@ -654,7 +654,7 @@ def chapter22 : Chapter := #[
   ⟨"And he said: The Lord is my rock, and my strength, and my saviour.", [.«lord», .«lord-douay»], []⟩, -- 2Sa.22.2
   ⟨"God is my strong one, in him will I trust: my shield, and the horn of my salvation: he lifteth me up, and is my refuge: my saviour, thou wilt deliver me from iniquity.", [.«god», .«lord»], []⟩, -- 2Sa.22.3
   ⟨"I will call on the Lord who is worthy to be praised: and I shall be saved from my enemies.", [.«lord», .«lord-douay»], []⟩, -- 2Sa.22.4
-  ⟨"For the pangs of death have surrounded me: the floods of Belial have made me afraid.", [], [.«Floods & storms»]⟩, -- 2Sa.22.5
+  ⟨"For the pangs of death have surrounded me: the floods of Belial have made me afraid.", [.«satan»], [.«Floods & storms»]⟩, -- 2Sa.22.5
   ⟨"The cords of hell compassed me: the snares of death prevented me.", [.«sheol»], []⟩, -- 2Sa.22.6
   ⟨"In my distress I will call upon the Lord, and I will cry to my God: and he will hear my voice out of his temple, and my cry shall come to his ears.", [.«god», .«lord», .«lord-douay»], []⟩, -- 2Sa.22.7
   ⟨"The earth shook and trembled, the foundations of the mountains were moved, and shaken, because he was angry with them.", [], []⟩, -- 2Sa.22.8

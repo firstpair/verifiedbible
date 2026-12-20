@@ -40,7 +40,10 @@ import Bible.ExodusSanctuaryAgreements
 import Bible.ExodusSinai
 import Bible.ExodusTabernacle
 import Bible.ExodusWaters
+import Bible.FeastOfUnleavenedBread
 import Bible.FestivalAgreements
+import Bible.FiguresAtTheArk
+import Bible.FirstAndSecondPassover
 import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthInside
 import Bible.FirstCorinthSea
@@ -99,6 +102,7 @@ import Bible.RomansPromise
 import Bible.SeaCrossings
 import Bible.SecondCorinthCollection
 import Bible.SecondCorinthVeil
+import Bible.SeventhDayAndYear
 import Bible.ShipNames
 import Bible.SirachWaters
 import Bible.SirachWork
@@ -108,6 +112,7 @@ import Bible.Springs
 import Bible.StormWitnesses
 import Bible.TorahAgreements
 import Bible.Unless
+import Bible.UrimAndThummim
 import Bible.VowAgreements
 import Bible.Voyages
 import Bible.WaterRoad
@@ -445,10 +450,10 @@ def chapter11 : Array Bundle := #[
 def chapter12 : Array Bundle := #[
   ⟨reading% Bible.ExodusPlagues.doorposts, []⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.newMoon, [reading% Bible.ExodusEgyptAgreements.twoWeeks, reading% Bible.ExodusEgyptAgreements.shekels, reading% Bible.ExodusEgyptAgreements.analogy, reading% Bible.ExodusEgyptAgreements.sighting, reading% Bible.ExodusPlagues.doorposts, reading% Bible.ReleaseAgreements.nisan]⟩,
-  ⟨reading% Bible.ExodusEgyptAgreements.tenth, [reading% Bible.ExodusEgyptAgreements.leavenDays, reading% Bible.ExodusEgyptAgreements.agent, reading% Bible.ExodusPlagues.doorposts]⟩,
+  ⟨reading% Bible.ExodusEgyptAgreements.tenth, [reading% Bible.ExodusEgyptAgreements.leavenDays, reading% Bible.ExodusEgyptAgreements.agent, reading% Bible.ExodusPlagues.doorposts, reading% Bible.FirstAndSecondPassover.departure]⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.child, [reading% Bible.ExodusPlagues.doorposts]⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.slitEar, [reading% Bible.ExodusPlagues.doorposts]⟩,
-  ⟨reading% Bible.ExodusEgyptAgreements.tenth, [reading% Bible.ExodusPlagues.doorposts]⟩,
+  ⟨reading% Bible.ExodusEgyptAgreements.tenth, [reading% Bible.ExodusPlagues.doorposts, reading% Bible.FirstAndSecondPassover.departure]⟩,
   ⟨reading% Bible.ExodusPlagues.doorposts, []⟩,
   ⟨reading% Bible.ExodusAgreements.roast, [reading% Bible.ExodusEgyptAgreements.midnight, reading% Bible.ExodusPlagues.doorposts]⟩,
   ⟨reading% Bible.ExodusAgreements.roast, [reading% Bible.ExodusPlagues.doorposts]⟩,
@@ -457,19 +462,19 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.ExodusEgyptAgreements.eclipse, [reading% Bible.ExodusEgyptAgreements.midnight, reading% Bible.ExodusPlagues.doorposts]⟩,
   ⟨reading% Bible.ExodusPlagues.doorposts, []⟩,
   ⟨reading% Bible.ExodusPlagues.leaven, []⟩,
-  ⟨reading% Bible.ExodusEgyptAgreements.leavenDays, [reading% Bible.ExodusPlagues.leaven, reading% Bible.FirstCorinthInside.leaven]⟩,
+  ⟨reading% Bible.ExodusEgyptAgreements.leavenDays, [reading% Bible.ExodusPlagues.leaven, reading% Bible.FeastOfUnleavenedBread.evenings, reading% Bible.FeastOfUnleavenedBread.sixAndOne, reading% Bible.FirstCorinthInside.leaven]⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.facilitating, [reading% Bible.ExodusEgyptAgreements.sabbathOffering, reading% Bible.ExodusEgyptAgreements.foodItself, reading% Bible.ExodusPlagues.leaven, reading% Bible.FestivalAgreements.eating, reading% Bible.LukeAgreements.prepare]⟩,
-  ⟨reading% Bible.ExodusEgyptAgreements.lukewarm, [reading% Bible.ExodusPlagues.leaven]⟩,
-  ⟨reading% Bible.Agreements.two_foods, [reading% Bible.ExodusPlagues.leaven, reading% Bible.Parallels.feast, reading% Bible.Parallels.midnight]⟩,
+  ⟨reading% Bible.ExodusEgyptAgreements.lukewarm, [reading% Bible.ExodusPlagues.leaven, reading% Bible.FeastOfUnleavenedBread.evenings]⟩,
+  ⟨reading% Bible.Agreements.two_foods, [reading% Bible.ExodusPlagues.leaven, reading% Bible.FeastOfUnleavenedBread.evenings, reading% Bible.Parallels.feast, reading% Bible.Parallels.midnight]⟩,
   ⟨reading% Bible.ExodusPlagues.leaven, []⟩,
-  ⟨reading% Bible.ExodusPlagues.leaven, []⟩,
-  ⟨reading% Bible.ExodusEgyptAgreements.agent, [reading% Bible.ExodusPlagues.leaven]⟩,
+  ⟨reading% Bible.ExodusPlagues.leaven, [reading% Bible.FeastOfUnleavenedBread.evenings]⟩,
+  ⟨reading% Bible.ExodusEgyptAgreements.agent, [reading% Bible.ExodusPlagues.leaven, reading% Bible.FirstAndSecondPassover.departure, reading% Bible.FirstAndSecondPassover.name]⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.destroyer, [reading% Bible.ExodusPlagues.leaven]⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.destroyer, [reading% Bible.ExodusPlagues.leaven]⟩,
   ⟨reading% Bible.ExodusPlagues.leaven, []⟩,
   ⟨reading% Bible.ExodusPlagues.leaven, []⟩,
   ⟨reading% Bible.ExodusPlagues.leaven, []⟩,
-  ⟨reading% Bible.ExodusEgyptAgreements.otherName, [reading% Bible.ExodusPlagues.leaven]⟩,
+  ⟨reading% Bible.ExodusEgyptAgreements.otherName, [reading% Bible.ExodusPlagues.leaven, reading% Bible.FirstAndSecondPassover.departure, reading% Bible.FirstAndSecondPassover.name]⟩,
   ⟨reading% Bible.ExodusPlagues.everyHouse, []⟩,
   ⟨reading% Bible.ExodusPlagues.everyHouse, [reading% Bible.WisdomAtTheSea.voicesAtNight]⟩,
   ⟨reading% Bible.ExodusPlagues.everyHouse, [reading% Bible.WisdomAtTheSea.voicesAtNight]⟩,
@@ -490,8 +495,8 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.ExodusPlagues.mixed, [reading% Bible.ExodusPlagues.phase]⟩,
   ⟨reading% Bible.BreadAndBasin.scriptures, [reading% Bible.ExodusPlagues.mixed, reading% Bible.ExodusPlagues.phase, reading% Bible.JohnAgreements.valid, reading% Bible.JohnAgreements.action, reading% Bible.JohnAgreements.citation, reading% Bible.JohnAgreements.fitness, reading% Bible.JohnAgreements.edible, reading% Bible.JohnPavement.twoTexts]⟩,
   ⟨reading% Bible.ExodusPlagues.mixed, [reading% Bible.ExodusPlagues.phase]⟩,
-  ⟨reading% Bible.Agreements.household, [reading% Bible.Agreements.two_foods, reading% Bible.ExodusPlagues.mixed, reading% Bible.ExodusPlagues.phase]⟩,
-  ⟨reading% Bible.ExodusPlagues.mixed, [reading% Bible.ExodusPlagues.phase]⟩,
+  ⟨reading% Bible.Agreements.household, [reading% Bible.Agreements.two_foods, reading% Bible.ExodusPlagues.mixed, reading% Bible.ExodusPlagues.phase, reading% Bible.FirstAndSecondPassover.sameLaw]⟩,
+  ⟨reading% Bible.ExodusPlagues.mixed, [reading% Bible.ExodusPlagues.phase, reading% Bible.FirstAndSecondPassover.sameLaw]⟩,
   ⟨reading% Bible.ExodusPlagues.mixed, [reading% Bible.ExodusPlagues.phase]⟩,
   ⟨reading% Bible.ExodusPlagues.mixed, []⟩
 ]
@@ -502,8 +507,8 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.ExodusPlagues.seventhDay, []⟩,
   ⟨reading% Bible.ExodusPlagues.seventhDay, []⟩,
   ⟨reading% Bible.AdventAgreements.wilderness, [reading% Bible.ExodusPlagues.seventhDay]⟩,
-  ⟨reading% Bible.ExodusPlagues.seventhDay, []⟩,
-  ⟨reading% Bible.DeuWaters.deadlines, [reading% Bible.ExodusAgreements.duration, reading% Bible.ExodusAgreements.grain, reading% Bible.ExodusPlagues.seventhDay]⟩,
+  ⟨reading% Bible.ExodusPlagues.seventhDay, [reading% Bible.FeastOfUnleavenedBread.evenings, reading% Bible.FeastOfUnleavenedBread.sixAndOne]⟩,
+  ⟨reading% Bible.DeuWaters.deadlines, [reading% Bible.ExodusAgreements.duration, reading% Bible.ExodusAgreements.grain, reading% Bible.ExodusPlagues.seventhDay, reading% Bible.FeastOfUnleavenedBread.evenings]⟩,
   ⟨reading% Bible.ExodusPlagues.seventhDay, []⟩,
   ⟨reading% Bible.ExodusEgyptAgreements.sign, [reading% Bible.ExodusEgyptAgreements.compartments, reading% Bible.ExodusEgyptAgreements.women, reading% Bible.ExodusPlagues.seventhDay, reading% Bible.RainAndTitheAgreements.writing]⟩,
   ⟨reading% Bible.ExodusPlagues.seventhDay, []⟩,
@@ -607,15 +612,15 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
   ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
   ⟨reading% Bible.ExodusLawAgreements.melts, [reading% Bible.ExodusLawAgreements.tamid, reading% Bible.ExodusSinai.eveningMorning, reading% Bible.ExodusSinai.rots]⟩,
-  ⟨reading% Bible.Conclusions.provision, [reading% Bible.ExodusLawAgreements.prepare, reading% Bible.ExodusSinai.eveningMorning, reading% Bible.ExodusSinai.rots]⟩,
+  ⟨reading% Bible.Conclusions.provision, [reading% Bible.ExodusLawAgreements.prepare, reading% Bible.ExodusSinai.eveningMorning, reading% Bible.ExodusSinai.rots, reading% Bible.SeventhDayAndYear.manna]⟩,
+  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots, reading% Bible.SeventhDayAndYear.manna]⟩,
+  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
+  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots, reading% Bible.SeventhDayAndYear.manna]⟩,
+  ⟨reading% Bible.Conclusions.provision, [reading% Bible.ExodusSinai.eveningMorning, reading% Bible.ExodusSinai.rots, reading% Bible.SeventhDayAndYear.manna]⟩,
   ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
   ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
-  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
-  ⟨reading% Bible.Conclusions.provision, [reading% Bible.ExodusSinai.eveningMorning, reading% Bible.ExodusSinai.rots]⟩,
-  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
-  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
-  ⟨reading% Bible.Agreements.sabbath_limits, [reading% Bible.Conclusions.provision, reading% Bible.ExodusSinai.eveningMorning, reading% Bible.ExodusSinai.rots]⟩,
-  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots]⟩,
+  ⟨reading% Bible.Agreements.sabbath_limits, [reading% Bible.Conclusions.provision, reading% Bible.ExodusSinai.eveningMorning, reading% Bible.ExodusSinai.rots, reading% Bible.SeventhDayAndYear.manna, reading% Bible.SeventhDayAndYear.limit]⟩,
+  ⟨reading% Bible.ExodusSinai.eveningMorning, [reading% Bible.ExodusSinai.rots, reading% Bible.SeventhDayAndYear.manna]⟩,
   ⟨reading% Bible.ExodusSinai.eveningMorning, []⟩,
   ⟨reading% Bible.ExodusSinai.ephi, []⟩,
   ⟨reading% Bible.ExodusSinai.ephi, []⟩,
@@ -709,10 +714,10 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.likeness]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, []⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, []⟩,
-  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh]⟩,
-  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh]⟩,
-  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh]⟩,
-  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh]⟩,
+  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh, reading% Bible.SeventhDayAndYear.twoReasons]⟩,
+  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh, reading% Bible.SeventhDayAndYear.twoReasons]⟩,
+  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh, reading% Bible.SeventhDayAndYear.twoReasons]⟩,
+  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh, reading% Bible.SeventhDayAndYear.twoReasons]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.HolinessAgreements.sharedTerm, reading% Bible.LukeAgreements.honour, reading% Bible.LukeReturn.ruler, reading% Bible.MarkAgreements.parents, reading% Bible.MatthewAgreements.honour, reading% Bible.WordsInThePsalms.kings]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.LukeReturn.ruler, reading% Bible.RomansDebts.sequence]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.LukeReturn.ruler, reading% Bible.RomansDebts.sequence]⟩,
@@ -818,7 +823,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.ExodusCovenantAgreements.utensils, []⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.utensils, [reading% Bible.ExodusCovenantAgreements.schools, reading% Bible.ExodusCovenantAgreements.tower]⟩,
   ⟨reading% Bible.ExodusSinai.threeFeasts, []⟩,
-  ⟨reading% Bible.ExodusCovenantAgreements.appearance, [reading% Bible.ExodusCovenantAgreements.courtyard, reading% Bible.ExodusCovenantAgreements.inner, reading% Bible.ExodusSinai.threeFeasts]⟩,
+  ⟨reading% Bible.ExodusCovenantAgreements.appearance, [reading% Bible.ExodusCovenantAgreements.courtyard, reading% Bible.ExodusCovenantAgreements.inner, reading% Bible.ExodusSinai.threeFeasts, reading% Bible.FeastOfUnleavenedBread.inside, reading% Bible.FeastOfUnleavenedBread.names]⟩,
   ⟨reading% Bible.ExodusSinai.threeFeasts, []⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.appearance, [reading% Bible.ExodusCovenantAgreements.bothEyes]⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.firstMorning, [reading% Bible.ExodusSanctuaryAgreements.member]⟩,
@@ -997,7 +1002,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.ExodusTabernacle.rings, []⟩,
   ⟨reading% Bible.ExodusTabernacle.rings, []⟩,
   ⟨reading% Bible.ExodusTabernacle.twice, []⟩,
-  ⟨reading% Bible.ExodusTabernacle.twice, []⟩,
+  ⟨reading% Bible.ExodusTabernacle.twice, [reading% Bible.UrimAndThummim.order, reading% Bible.UrimAndThummim.blessing]⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.robe, []⟩,
   ⟨reading% Bible.ExodusTabernacle.bells, []⟩,
   ⟨reading% Bible.ExodusTabernacle.bells, []⟩,
@@ -1116,10 +1121,10 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.ExodusCalf.works, []⟩,
   ⟨reading% Bible.ExodusCalf.works, []⟩,
   ⟨reading% Bible.ExodusCalf.week, []⟩,
-  ⟨reading% Bible.ExodusCalf.week, [reading% Bible.ExodusSanctuaryAgreements.privately]⟩,
-  ⟨reading% Bible.BirthrightAgreements.sabbath, [reading% Bible.ExodusCalf.week, reading% Bible.ExodusSanctuaryAgreements.eighthDay, reading% Bible.ExodusSanctuaryAgreements.death, reading% Bible.ExodusSanctuaryAgreements.merit, reading% Bible.ExodusSanctuaryAgreements.settled, reading% Bible.ExodusSanctuaryAgreements.product, reading% Bible.ExodusSanctuaryAgreements.disputants, reading% Bible.ExodusSanctuaryAgreements.eatenNotBenefit, reading% Bible.HolinessAgreements.count, reading% Bible.RefugeAgreements.execution]⟩,
-  ⟨reading% Bible.ExodusCalf.week, []⟩,
-  ⟨reading% Bible.ExodusCalf.week, []⟩,
+  ⟨reading% Bible.ExodusCalf.week, [reading% Bible.ExodusSanctuaryAgreements.privately, reading% Bible.SeventhDayAndYear.eighthDay]⟩,
+  ⟨reading% Bible.BirthrightAgreements.sabbath, [reading% Bible.ExodusCalf.week, reading% Bible.ExodusSanctuaryAgreements.eighthDay, reading% Bible.ExodusSanctuaryAgreements.death, reading% Bible.ExodusSanctuaryAgreements.merit, reading% Bible.ExodusSanctuaryAgreements.settled, reading% Bible.ExodusSanctuaryAgreements.product, reading% Bible.ExodusSanctuaryAgreements.disputants, reading% Bible.ExodusSanctuaryAgreements.eatenNotBenefit, reading% Bible.HolinessAgreements.count, reading% Bible.RefugeAgreements.execution, reading% Bible.SeventhDayAndYear.eighthDay]⟩,
+  ⟨reading% Bible.ExodusCalf.week, [reading% Bible.SeventhDayAndYear.eighthDay]⟩,
+  ⟨reading% Bible.ExodusCalf.week, [reading% Bible.SeventhDayAndYear.eighthDay]⟩,
   ⟨reading% Bible.ExodusCalf.week, [reading% Bible.ExodusSanctuaryAgreements.privately, reading% Bible.ExodusSanctuaryAgreements.extraSoul]⟩,
   ⟨reading% Bible.ExodusCalf.week, []⟩
 ]
@@ -1206,14 +1211,14 @@ def chapter34 : Array Bundle := #[
   ⟨reading% Bible.ExodusCalf.destroy, []⟩,
   ⟨reading% Bible.ExodusCalf.destroy, []⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.festivals, []⟩,
-  ⟨reading% Bible.ExodusCovenantAgreements.festivals, [reading% Bible.NileDecree.memorial]⟩,
+  ⟨reading% Bible.ExodusCovenantAgreements.festivals, [reading% Bible.FeastOfUnleavenedBread.inside, reading% Bible.FeastOfUnleavenedBread.names, reading% Bible.NileDecree.memorial]⟩,
   ⟨reading% Bible.ExodusCalf.threeTimes, []⟩,
   ⟨reading% Bible.ExodusCalf.threeTimes, [reading% Bible.ExodusCovenantAgreements.donkey]⟩,
   ⟨reading% Bible.ExodusCalf.threeTimes, [reading% Bible.JubileeAgreements.eve]⟩,
+  ⟨reading% Bible.ExodusCalf.threeTimes, [reading% Bible.FeastOfUnleavenedBread.weeks]⟩,
   ⟨reading% Bible.ExodusCalf.threeTimes, []⟩,
   ⟨reading% Bible.ExodusCalf.threeTimes, []⟩,
-  ⟨reading% Bible.ExodusCalf.threeTimes, []⟩,
-  ⟨reading% Bible.ExodusSanctuaryAgreements.benTema, [reading% Bible.ExodusSanctuaryAgreements.joy, reading% Bible.ExodusSanctuaryAgreements.overLeaven, reading% Bible.ExodusSanctuaryAgreements.sixthHour, reading% Bible.ExodusSanctuaryAgreements.member, reading% Bible.ExodusSanctuaryAgreements.counted]⟩,
+  ⟨reading% Bible.ExodusSanctuaryAgreements.benTema, [reading% Bible.ExodusSanctuaryAgreements.joy, reading% Bible.ExodusSanctuaryAgreements.overLeaven, reading% Bible.ExodusSanctuaryAgreements.sixthHour, reading% Bible.ExodusSanctuaryAgreements.member, reading% Bible.ExodusSanctuaryAgreements.counted, reading% Bible.FirstAndSecondPassover.noLeaven]⟩,
   ⟨reading% Bible.ExodusCovenantAgreements.threeTimes, []⟩,
   ⟨reading% Bible.ExodusAgreements.words, [reading% Bible.ExodusWaters.fast]⟩,
   ⟨reading% Bible.ExodusAgreements.words, [reading% Bible.ExodusWaters.fast]⟩,
@@ -1228,8 +1233,8 @@ def chapter34 : Array Bundle := #[
 
 def chapter35 : Array Bundle := #[
   ⟨reading% Bible.ExodusBuilding.sabbathFirst, []⟩,
-  ⟨reading% Bible.ExodusBuilding.sabbathFirst, []⟩,
-  ⟨reading% Bible.BirthrightAgreements.sabbath, [reading% Bible.ExodusBuilding.sabbathFirst, reading% Bible.ExodusSanctuaryAgreements.kindling, reading% Bible.RefugeAgreements.dwellings]⟩,
+  ⟨reading% Bible.ExodusBuilding.sabbathFirst, [reading% Bible.SeventhDayAndYear.eighthDay, reading% Bible.SeventhDayAndYear.kindling]⟩,
+  ⟨reading% Bible.BirthrightAgreements.sabbath, [reading% Bible.ExodusBuilding.sabbathFirst, reading% Bible.ExodusSanctuaryAgreements.kindling, reading% Bible.RefugeAgreements.dwellings, reading% Bible.SeventhDayAndYear.kindling]⟩,
   ⟨reading% Bible.ExodusBuilding.sabbathFirst, []⟩,
   ⟨reading% Bible.ExodusSanctuaryAgreements.vows, [reading% Bible.ExodusSanctuaryAgreements.twoVerses]⟩,
   ⟨reading% Bible.ExodusBuilding.sameGifts, []⟩,
@@ -1312,9 +1317,9 @@ def chapter37 : Array Bundle := #[
   ⟨reading% Bible.ExodusBuilding.coverFits, []⟩,
   ⟨reading% Bible.ExodusBuilding.coverFits, []⟩,
   ⟨reading% Bible.ExodusBuilding.coverFits, []⟩,
-  ⟨reading% Bible.ExodusBuilding.coverFits, []⟩,
-  ⟨reading% Bible.ExodusBuilding.coverFits, []⟩,
-  ⟨reading% Bible.ExodusBuilding.coverFits, []⟩,
+  ⟨reading% Bible.ExodusBuilding.coverFits, [reading% Bible.FiguresAtTheArk.guard, reading% Bible.FiguresAtTheArk.between]⟩,
+  ⟨reading% Bible.ExodusBuilding.coverFits, [reading% Bible.FiguresAtTheArk.guard, reading% Bible.FiguresAtTheArk.between]⟩,
+  ⟨reading% Bible.ExodusBuilding.coverFits, [reading% Bible.FiguresAtTheArk.guard, reading% Bible.FiguresAtTheArk.faces]⟩,
   ⟨reading% Bible.ExodusBuilding.table, []⟩,
   ⟨reading% Bible.ExodusBuilding.table, []⟩,
   ⟨reading% Bible.ExodusBuilding.table, []⟩,

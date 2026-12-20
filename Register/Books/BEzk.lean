@@ -27,6 +27,8 @@ import Bible.EzekielTemple
 import Bible.EzekielTyre
 import Bible.EzekielVine
 import Bible.EzekielWaters
+import Bible.FeastOfUnleavenedBread
+import Bible.FiguresAtTheRiver
 import Bible.FinalPsalmAgreements
 import Bible.FirstFruitsAgreements
 import Bible.Fishing
@@ -34,9 +36,11 @@ import Bible.FishingAccounts
 import Bible.Fleets
 import Bible.FourRivers
 import Bible.GateAndGiftAgreements
+import Bible.GatesAndDepths
 import Bible.GenesisBeginningsAgreements
 import Bible.HallelAgreements
 import Bible.HarbourRoutes
+import Bible.HiddenImages
 import Bible.HolinessAgreements
 import Bible.HoseaAgreements
 import Bible.JeremiahTalmudAgreements
@@ -46,6 +50,7 @@ import Bible.JubileeAgreements
 import Bible.JudgesAgreements
 import Bible.LamentAgreements
 import Bible.Markets
+import Bible.NewMoonAndSabbath
 import Bible.Nile
 import Bible.OneSamuelAgreements
 import Bible.Parallels
@@ -57,6 +62,7 @@ import Bible.ShipAccounts
 import Bible.ShipAgreements
 import Bible.ShipNames
 import Bible.ShoreBoundaries
+import Bible.SignAndSanctuary
 import Bible.SongAgreements
 import Bible.Springs
 import Bible.StormAgreements
@@ -65,6 +71,7 @@ import Bible.TradeRoutes
 import Bible.TwoSamuelAgreements
 import Bible.Waters
 import Bible.WildernessAgreements
+import Bible.WingsAndFaces
 import Bible.Wisdom
 import Bible.ZechariahAgreements
 
@@ -79,7 +86,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.EasternAgreements.earlier, [reading% Bible.EzekielChobar.twoClocks, reading% Bible.FourRivers.chebar]⟩,
   ⟨reading% Bible.EzekielChobar.wings, [reading% Bible.StormAgreements.north, reading% Bible.StormProphets.directions]⟩,
   ⟨reading% Bible.EzekielChobar.wings, []⟩,
-  ⟨reading% Bible.ApocalypseAgreements.wings, [reading% Bible.EzekielChobar.wings, reading% Bible.EzekielTalmudAgreements.wingTotals]⟩,
+  ⟨reading% Bible.ApocalypseAgreements.wings, [reading% Bible.EzekielChobar.wings, reading% Bible.EzekielTalmudAgreements.wingTotals, reading% Bible.WingsAndFaces.equalTotals, reading% Bible.WingsAndFaces.onePair]⟩,
   ⟨reading% Bible.EzekielChobar.wings, [reading% Bible.EzekielTalmudAgreements.deathDelay, reading% Bible.HallelAgreements.feet]⟩,
   ⟨reading% Bible.EzekielChobar.wings, []⟩,
   ⟨reading% Bible.EzekielChobar.wings, [reading% Bible.EzekielChobar.straight]⟩,
@@ -257,7 +264,7 @@ def chapter8 : Array Bundle := #[
 def chapter9 : Array Bundle := #[
   ⟨reading% Bible.EzekielGlory.thau, []⟩,
   ⟨reading% Bible.EzekielGlory.thau, [reading% Bible.EzekielTalmudAgreements.beginSanctified]⟩,
-  ⟨reading% Bible.EzekielGlory.thau, [reading% Bible.EzekielGlory.eastGate]⟩,
+  ⟨reading% Bible.EzekielGlory.thau, [reading% Bible.EzekielGlory.eastGate, reading% Bible.FiguresAtTheRiver.threshold]⟩,
   ⟨reading% Bible.EzekielGlory.thau, []⟩,
   ⟨reading% Bible.EzekielGlory.thau, []⟩,
   ⟨reading% Bible.EzekielGlory.thau, [reading% Bible.EzekielTalmudAgreements.beginSanctified]⟩,
@@ -269,27 +276,27 @@ def chapter9 : Array Bundle := #[
 ]
 
 def chapter10 : Array Bundle := #[
-  ⟨reading% Bible.EzekielGlory.coals, []⟩,
-  ⟨reading% Bible.EzekielGlory.coals, []⟩,
-  ⟨reading% Bible.EzekielGlory.coals, []⟩,
-  ⟨reading% Bible.EzekielGlory.coals, []⟩,
-  ⟨reading% Bible.EzekielGlory.coals, []⟩,
-  ⟨reading% Bible.EzekielGlory.coals, []⟩,
-  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.EzekielTalmudAgreements.michaelPlea]⟩,
-  ⟨reading% Bible.EzekielGlory.coals, []⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.FiguresAtTheRiver.courts]⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.FiguresAtTheRiver.courts, reading% Bible.FiguresAtTheRiver.fire]⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.FiguresAtTheRiver.courts]⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.FiguresAtTheRiver.threshold, reading% Bible.FiguresAtTheRiver.courts]⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.FiguresAtTheRiver.courts]⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.FiguresAtTheRiver.fire]⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.EzekielTalmudAgreements.michaelPlea, reading% Bible.FiguresAtTheRiver.fire]⟩,
+  ⟨reading% Bible.EzekielGlory.coals, [reading% Bible.FiguresAtTheRiver.fire]⟩,
+  ⟨reading% Bible.EzekielGlory.faces, [reading% Bible.FiguresAtTheRiver.wheels]⟩,
   ⟨reading% Bible.EzekielGlory.faces, []⟩,
   ⟨reading% Bible.EzekielGlory.faces, []⟩,
   ⟨reading% Bible.EzekielGlory.faces, []⟩,
   ⟨reading% Bible.EzekielGlory.faces, []⟩,
-  ⟨reading% Bible.EzekielGlory.faces, []⟩,
-  ⟨reading% Bible.EzekielGlory.faces, [reading% Bible.EzekielTalmudAgreements.cherubFaces]⟩,
-  ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.FourRivers.recognition]⟩,
-  ⟨reading% Bible.EzekielGlory.recognized, []⟩,
-  ⟨reading% Bible.EzekielGlory.recognized, []⟩,
-  ⟨reading% Bible.EzekielGlory.eastGate, [reading% Bible.EzekielTemple.east]⟩,
-  ⟨reading% Bible.EzekielGlory.eastGate, [reading% Bible.EzekielTemple.east]⟩,
-  ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.EzekielGlory.eastGate, reading% Bible.EzekielTemple.east, reading% Bible.FourRivers.recognition]⟩,
-  ⟨reading% Bible.EzekielGlory.recognized, []⟩,
+  ⟨reading% Bible.EzekielGlory.faces, [reading% Bible.EzekielTalmudAgreements.cherubFaces, reading% Bible.FiguresAtTheRiver.twoFaces]⟩,
+  ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.FiguresAtTheRiver.wheels, reading% Bible.FourRivers.recognition]⟩,
+  ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.FiguresAtTheRiver.wheels]⟩,
+  ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.FiguresAtTheRiver.wheels]⟩,
+  ⟨reading% Bible.EzekielGlory.eastGate, [reading% Bible.EzekielTemple.east, reading% Bible.FiguresAtTheRiver.threshold]⟩,
+  ⟨reading% Bible.EzekielGlory.eastGate, [reading% Bible.EzekielTemple.east, reading% Bible.FiguresAtTheRiver.threshold, reading% Bible.FiguresAtTheRiver.wheels]⟩,
+  ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.EzekielGlory.eastGate, reading% Bible.EzekielTemple.east, reading% Bible.FiguresAtTheRiver.wheels, reading% Bible.FourRivers.recognition, reading% Bible.WingsAndFaces.equalTotals]⟩,
+  ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.WingsAndFaces.equalTotals]⟩,
   ⟨reading% Bible.EzekielGlory.recognized, [reading% Bible.FourRivers.recognition]⟩
 ]
 
@@ -315,7 +322,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.EzekielGlory.heart, []⟩,
   ⟨reading% Bible.EzekielGlory.heart, []⟩,
   ⟨reading% Bible.EzekielGlory.heart, []⟩,
-  ⟨reading% Bible.EzekielGlory.returnVision, []⟩,
+  ⟨reading% Bible.EzekielGlory.returnVision, [reading% Bible.FiguresAtTheRiver.threshold, reading% Bible.FiguresAtTheRiver.wheels]⟩,
   ⟨reading% Bible.EzekielGlory.returnVision, []⟩,
   ⟨reading% Bible.EzekielGlory.returnVision, []⟩,
   ⟨reading% Bible.EzekielGlory.returnVision, []⟩
@@ -572,19 +579,19 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.EzekielEagles.exodus, []⟩,
   ⟨reading% Bible.EzekielEagles.exodus, []⟩,
   ⟨reading% Bible.EzekielEagles.spared, [reading% Bible.EzekielEagles.statutes]⟩,
+  ⟨reading% Bible.EzekielEagles.spared, [reading% Bible.SignAndSanctuary.twoGroups]⟩,
+  ⟨reading% Bible.EzekielEagles.spared, [reading% Bible.SignAndSanctuary.twoGroups]⟩,
   ⟨reading% Bible.EzekielEagles.spared, []⟩,
   ⟨reading% Bible.EzekielEagles.spared, []⟩,
-  ⟨reading% Bible.EzekielEagles.spared, []⟩,
-  ⟨reading% Bible.EzekielEagles.spared, []⟩,
-  ⟨reading% Bible.EzekielEagles.spared, []⟩,
+  ⟨reading% Bible.EzekielEagles.spared, [reading% Bible.SignAndSanctuary.twoGroups]⟩,
   ⟨reading% Bible.EzekielEagles.spared, []⟩,
   ⟨reading% Bible.EzekielEagles.children, []⟩,
   ⟨reading% Bible.EzekielEagles.children, []⟩,
+  ⟨reading% Bible.EzekielEagles.children, [reading% Bible.SignAndSanctuary.twoGroups]⟩,
+  ⟨reading% Bible.EzekielEagles.children, [reading% Bible.SignAndSanctuary.twoGroups]⟩,
   ⟨reading% Bible.EzekielEagles.children, []⟩,
   ⟨reading% Bible.EzekielEagles.children, []⟩,
-  ⟨reading% Bible.EzekielEagles.children, []⟩,
-  ⟨reading% Bible.EzekielEagles.children, []⟩,
-  ⟨reading% Bible.EzekielEagles.children, []⟩,
+  ⟨reading% Bible.EzekielEagles.children, [reading% Bible.SignAndSanctuary.twoGroups]⟩,
   ⟨reading% Bible.EzekielEagles.statutes, [reading% Bible.EzekielTalmudAgreements.scholarsAtOdds]⟩,
   ⟨reading% Bible.EzekielEagles.statutes, []⟩,
   ⟨reading% Bible.EzekielEagles.bamah, []⟩,
@@ -633,9 +640,9 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.EzekielEagles.fork, []⟩,
   ⟨reading% Bible.EzekielEagles.fork, []⟩,
   ⟨reading% Bible.EzekielEagles.fork, [reading% Bible.EzekielEagles.otherRoad]⟩,
-  ⟨reading% Bible.EzekielEagles.fork, []⟩,
-  ⟨reading% Bible.EzekielEagles.fork, [reading% Bible.EzekielEagles.otherRoad]⟩,
-  ⟨reading% Bible.EzekielEagles.fork, []⟩,
+  ⟨reading% Bible.EzekielEagles.fork, [reading% Bible.HiddenImages.fork]⟩,
+  ⟨reading% Bible.EzekielEagles.fork, [reading% Bible.EzekielEagles.otherRoad, reading% Bible.HiddenImages.fork]⟩,
+  ⟨reading% Bible.EzekielEagles.fork, [reading% Bible.SignAndSanctuary.oracle]⟩,
   ⟨reading% Bible.EzekielEagles.fork, []⟩,
   ⟨reading% Bible.EzekielEagles.crown, []⟩,
   ⟨reading% Bible.EzekielEagles.crown, []⟩,
@@ -655,7 +662,7 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.EzekielSisters.blood, []⟩,
   ⟨reading% Bible.EzekielSisters.blood, []⟩,
   ⟨reading% Bible.EzekielSisters.charge, []⟩,
-  ⟨reading% Bible.EzekielSisters.charge, []⟩,
+  ⟨reading% Bible.EzekielSisters.charge, [reading% Bible.SignAndSanctuary.duties]⟩,
   ⟨reading% Bible.EzekielSisters.charge, []⟩,
   ⟨reading% Bible.EzekielSisters.charge, []⟩,
   ⟨reading% Bible.EzekielSisters.charge, []⟩,
@@ -673,7 +680,7 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.EzekielSisters.rain, []⟩,
   ⟨reading% Bible.EzekielSisters.rain, []⟩,
   ⟨reading% Bible.EzekielSisters.rain, []⟩,
-  ⟨reading% Bible.EzekielSisters.rain, [reading% Bible.EzekielSisters.gap]⟩,
+  ⟨reading% Bible.EzekielSisters.rain, [reading% Bible.EzekielSisters.gap, reading% Bible.SignAndSanctuary.duties]⟩,
   ⟨reading% Bible.EzekielSisters.rain, []⟩,
   ⟨reading% Bible.EzekielSisters.rain, []⟩,
   ⟨reading% Bible.EzekielSisters.rain, []⟩,
@@ -719,7 +726,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.EzekielSisters.cup, []⟩,
   ⟨reading% Bible.EzekielSisters.sameDay, []⟩,
   ⟨reading% Bible.EzekielSisters.sameDay, []⟩,
-  ⟨reading% Bible.EzekielSisters.sameDay, []⟩,
+  ⟨reading% Bible.EzekielSisters.sameDay, [reading% Bible.SignAndSanctuary.duties]⟩,
   ⟨reading% Bible.EzekielSisters.sameDay, []⟩,
   ⟨reading% Bible.EzekielSisters.visitors, []⟩,
   ⟨reading% Bible.EzekielSisters.visitors, []⟩,
@@ -854,15 +861,15 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.EzekielTyre.secrets, [reading% Bible.EzekielWaters.wealth]⟩,
   ⟨reading% Bible.EzekielTyre.mortal, []⟩,
   ⟨reading% Bible.EzekielTyre.mortal, []⟩,
-  ⟨reading% Bible.EzekielTyre.mortal, [reading% Bible.EzekielWaters.wealth]⟩,
+  ⟨reading% Bible.EzekielTyre.mortal, [reading% Bible.EzekielWaters.wealth, reading% Bible.GatesAndDepths.lexicon]⟩,
   ⟨reading% Bible.EzekielTyre.mortal, []⟩,
   ⟨reading% Bible.EzekielTyre.mortal, []⟩,
   ⟨reading% Bible.EzekielTyre.covering, []⟩,
   ⟨reading% Bible.EzekielTyre.covering, []⟩,
   ⟨reading% Bible.EzekielTyre.covering, []⟩,
-  ⟨reading% Bible.EzekielTyre.covering, []⟩,
+  ⟨reading% Bible.EzekielTyre.covering, [reading% Bible.FiguresAtTheRiver.mountain]⟩,
   ⟨reading% Bible.EzekielTyre.covering, [reading% Bible.EzekielTyre.beauty]⟩,
-  ⟨reading% Bible.EzekielTyre.beauty, []⟩,
+  ⟨reading% Bible.EzekielTyre.beauty, [reading% Bible.FiguresAtTheRiver.mountain]⟩,
   ⟨reading% Bible.EzekielTyre.beauty, []⟩,
   ⟨reading% Bible.EzekielTyre.beauty, []⟩,
   ⟨reading% Bible.EzekielTyre.beauty, []⟩,
@@ -943,9 +950,9 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.EzekielNile.shelter, []⟩,
   ⟨reading% Bible.EzekielNile.shelter, []⟩,
   ⟨reading% Bible.EzekielNile.shelter, [reading% Bible.EzekielNile.deep, reading% Bible.EzekielWaters.cedar]⟩,
-  ⟨reading% Bible.EzekielNile.deep, [reading% Bible.EzekielWaters.cedar]⟩,
-  ⟨reading% Bible.EzekielNile.deep, [reading% Bible.EzekielWaters.cedar]⟩,
-  ⟨reading% Bible.EzekielNile.deep, []⟩,
+  ⟨reading% Bible.EzekielNile.deep, [reading% Bible.EzekielWaters.cedar, reading% Bible.GatesAndDepths.rivers]⟩,
+  ⟨reading% Bible.EzekielNile.deep, [reading% Bible.EzekielWaters.cedar, reading% Bible.GatesAndDepths.rivers]⟩,
+  ⟨reading% Bible.EzekielNile.deep, [reading% Bible.GatesAndDepths.rivers]⟩,
   ⟨reading% Bible.EzekielNile.deep, []⟩
 ]
 
@@ -970,13 +977,13 @@ def chapter32 : Array Bundle := #[
   ⟨reading% Bible.EzekielNile.twoDates, []⟩,
   ⟨reading% Bible.EzekielNile.twoDates, [reading% Bible.EzekielTalmudAgreements.tyrantDown, reading% Bible.EzekielTalmudAgreements.angelEscort]⟩,
   ⟨reading% Bible.EzekielNile.twoDates, []⟩,
-  ⟨reading% Bible.EzekielNile.twoDates, [reading% Bible.EzekielNile.comfort]⟩,
+  ⟨reading% Bible.EzekielNile.twoDates, [reading% Bible.EzekielNile.comfort, reading% Bible.GatesAndDepths.rivers]⟩,
   ⟨reading% Bible.EzekielNile.pit, []⟩,
   ⟨reading% Bible.EzekielNile.pit, []⟩,
   ⟨reading% Bible.EzekielNile.pit, []⟩,
   ⟨reading% Bible.EzekielNile.pit, []⟩,
   ⟨reading% Bible.EzekielNile.pit, []⟩,
-  ⟨reading% Bible.EzekielNile.pit, []⟩,
+  ⟨reading% Bible.EzekielNile.pit, [reading% Bible.GatesAndDepths.rivers]⟩,
   ⟨reading% Bible.EzekielNile.pit, []⟩,
   ⟨reading% Bible.EzekielNile.pit, [reading% Bible.EzekielTalmudAgreements.edomExcluded]⟩,
   ⟨reading% Bible.EzekielNile.pit, []⟩,
@@ -1272,14 +1279,14 @@ def chapter41 : Array Bundle := #[
   ⟨reading% Bible.EzekielTemple.seaward, []⟩,
   ⟨reading% Bible.EzekielTemple.panels, []⟩,
   ⟨reading% Bible.EzekielTemple.panels, []⟩,
-  ⟨reading% Bible.EzekielTemple.panels, []⟩,
-  ⟨reading% Bible.EzekielTemple.panels, []⟩,
-  ⟨reading% Bible.EzekielTemple.panels, []⟩,
+  ⟨reading% Bible.EzekielTemple.panels, [reading% Bible.FiguresAtTheRiver.twoFaces, reading% Bible.FiguresAtTheRiver.palms]⟩,
+  ⟨reading% Bible.EzekielTemple.panels, [reading% Bible.FiguresAtTheRiver.twoFaces, reading% Bible.FiguresAtTheRiver.palms]⟩,
+  ⟨reading% Bible.EzekielTemple.panels, [reading% Bible.FiguresAtTheRiver.palms]⟩,
   ⟨reading% Bible.EzekielTemple.wickets, []⟩,
   ⟨reading% Bible.EzekielTemple.wickets, []⟩,
   ⟨reading% Bible.EzekielTemple.wickets, []⟩,
   ⟨reading% Bible.EzekielTemple.wickets, []⟩,
-  ⟨reading% Bible.EzekielTemple.panels, []⟩,
+  ⟨reading% Bible.EzekielTemple.panels, [reading% Bible.FiguresAtTheRiver.palms]⟩,
   ⟨reading% Bible.EzekielTemple.panels, []⟩
 ]
 
@@ -1360,7 +1367,7 @@ def chapter44 : Array Bundle := #[
   ⟨reading% Bible.EzekielPortions.dress, []⟩,
   ⟨reading% Bible.EzekielPortions.widow, []⟩,
   ⟨reading% Bible.EzekielPortions.distinguish, []⟩,
-  ⟨reading% Bible.EzekielPortions.distinguish, []⟩,
+  ⟨reading% Bible.EzekielPortions.distinguish, [reading% Bible.SignAndSanctuary.duties]⟩,
   ⟨reading% Bible.EzekielPortions.sevenDays, []⟩,
   ⟨reading% Bible.EzekielPortions.sevenDays, []⟩,
   ⟨reading% Bible.EzekielPortions.sevenDays, []⟩,
@@ -1387,11 +1394,11 @@ def chapter45 : Array Bundle := #[
   ⟨reading% Bible.EzekielPortions.firstfruits, []⟩,
   ⟨reading% Bible.EzekielPortions.firstfruits, [reading% Bible.EzekielPortions.parties]⟩,
   ⟨reading% Bible.EzekielPortions.parties, []⟩,
-  ⟨reading% Bible.EzekielPortions.parties, []⟩,
+  ⟨reading% Bible.EzekielPortions.parties, [reading% Bible.NewMoonAndSabbath.offerings, reading% Bible.SignAndSanctuary.duties]⟩,
   ⟨reading% Bible.EzekielPortions.dates, []⟩,
   ⟨reading% Bible.EzekielPortions.dates, []⟩,
   ⟨reading% Bible.EzekielPortions.dates, []⟩,
-  ⟨reading% Bible.EzekielPortions.dates, [reading% Bible.EzekielPortions.festival]⟩,
+  ⟨reading% Bible.EzekielPortions.dates, [reading% Bible.EzekielPortions.festival, reading% Bible.FeastOfUnleavenedBread.evenings, reading% Bible.FeastOfUnleavenedBread.names]⟩,
   ⟨reading% Bible.EzekielPortions.festival, []⟩,
   ⟨reading% Bible.EzekielPortions.festival, []⟩,
   ⟨reading% Bible.EzekielPortions.festival, []⟩,
@@ -1399,18 +1406,18 @@ def chapter45 : Array Bundle := #[
 ]
 
 def chapter46 : Array Bundle := #[
-  ⟨reading% Bible.EzekielPortions.twoGates, [reading% Bible.EzekielPortions.closing]⟩,
-  ⟨reading% Bible.EzekielPortions.twoGates, [reading% Bible.EzekielPortions.closing]⟩,
-  ⟨reading% Bible.EzekielPortions.twoGates, [reading% Bible.EzekielPortions.closing]⟩,
+  ⟨reading% Bible.EzekielPortions.twoGates, [reading% Bible.EzekielPortions.closing, reading% Bible.NewMoonAndSabbath.eastGate, reading% Bible.SignAndSanctuary.close]⟩,
+  ⟨reading% Bible.EzekielPortions.twoGates, [reading% Bible.EzekielPortions.closing, reading% Bible.SignAndSanctuary.close]⟩,
+  ⟨reading% Bible.EzekielPortions.twoGates, [reading% Bible.EzekielPortions.closing, reading% Bible.NewMoonAndSabbath.eastGate]⟩,
+  ⟨reading% Bible.EzekielPortions.variableShare, [reading% Bible.NewMoonAndSabbath.eastGate]⟩,
   ⟨reading% Bible.EzekielPortions.variableShare, []⟩,
-  ⟨reading% Bible.EzekielPortions.variableShare, []⟩,
-  ⟨reading% Bible.EzekielPortions.variableShare, []⟩,
+  ⟨reading% Bible.EzekielPortions.variableShare, [reading% Bible.NewMoonAndSabbath.eastGate]⟩,
   ⟨reading% Bible.EzekielPortions.variableShare, []⟩,
   ⟨reading% Bible.EzekielPortions.procession, []⟩,
   ⟨reading% Bible.EzekielPortions.procession, []⟩,
   ⟨reading% Bible.EzekielPortions.procession, []⟩,
   ⟨reading% Bible.EzekielPortions.variableShare, []⟩,
-  ⟨reading% Bible.EzekielPortions.closing, []⟩,
+  ⟨reading% Bible.EzekielPortions.closing, [reading% Bible.SignAndSanctuary.close]⟩,
   ⟨reading% Bible.EzekielPortions.morning, []⟩,
   ⟨reading% Bible.EzekielPortions.morning, []⟩,
   ⟨reading% Bible.EzekielPortions.morning, []⟩,

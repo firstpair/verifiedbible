@@ -12,10 +12,15 @@ import Bible.Comparisons
 import Bible.Conditions
 import Bible.Covenant
 import Bible.CupAndPitcher
+import Bible.DayOrWeek
+import Bible.DisputesOnTheSabbath
 import Bible.Fishing
+import Bible.FormsOfAddress
 import Bible.Galilee
+import Bible.GivenAndInferred
 import Bible.GospelBoats
 import Bible.GospelReadings
+import Bible.GreekWordsForTheDepths
 import Bible.JohnBethany
 import Bible.JohnPavement
 import Bible.Jonah
@@ -60,6 +65,8 @@ import Bible.ShipNames
 import Bible.StormReadings
 import Bible.StormWitnesses
 import Bible.TempleLots
+import Bible.TemptationAndAccusation
+import Bible.TheRoomAndTheFeast
 import Bible.TobiasRoutes
 import Bible.Unless
 import Bible.VoyageToRome
@@ -75,7 +82,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ActsUpperRoom.recipient, [reading% Bible.LukeVisits.order]⟩,
   ⟨reading% Bible.ActsUpperRoom.recipient, [reading% Bible.LukeVisits.order]⟩,
   ⟨reading% Bible.ActsUpperRoom.recipient, [reading% Bible.LukeVisits.order]⟩,
-  ⟨reading% Bible.LukeVisits.household, [reading% Bible.TempleLots.eighth]⟩,
+  ⟨reading% Bible.GivenAndInferred.house, [reading% Bible.LukeVisits.household, reading% Bible.TempleLots.eighth]⟩,
   ⟨reading% Bible.LukeVisits.household, []⟩,
   ⟨reading% Bible.LukeVisits.household, []⟩,
   ⟨reading% Bible.LukeVisits.incense, [reading% Bible.TempleLots.eighth]⟩,
@@ -194,7 +201,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Advent.audience, [reading% Bible.LukeTemple.anna, reading% Bible.LukeTemple.redemption]⟩,
   ⟨reading% Bible.LukeTemple.journeys, []⟩,
   ⟨reading% Bible.LukeTemple.journeys, []⟩,
-  ⟨reading% Bible.LukeTemple.journeys, []⟩,
+  ⟨reading% Bible.LukeTemple.journeys, [reading% Bible.TheRoomAndTheFeast.sixDays]⟩,
   ⟨reading% Bible.LukeTemple.journeys, []⟩,
   ⟨reading% Bible.LukeTemple.journeys, [reading% Bible.LukeTemple.search]⟩,
   ⟨reading% Bible.LukeTemple.search, []⟩,
@@ -251,21 +258,21 @@ def chapter3 : Array Bundle := #[
 
 def chapter4 : Array Bundle := #[
   ⟨reading% Bible.JordanGospels.returnFromJordan, [reading% Bible.LukeSynagogue.bread]⟩,
+  ⟨reading% Bible.LukeSynagogue.bread, [reading% Bible.TemptationAndAccusation.order]⟩,
+  ⟨reading% Bible.LukeSynagogue.bread, [reading% Bible.TemptationAndAccusation.order]⟩,
   ⟨reading% Bible.LukeSynagogue.bread, []⟩,
-  ⟨reading% Bible.LukeSynagogue.bread, []⟩,
-  ⟨reading% Bible.LukeSynagogue.bread, []⟩,
+  ⟨reading% Bible.LukeSynagogue.offer, [reading% Bible.TemptationAndAccusation.order]⟩,
+  ⟨reading% Bible.LukeSynagogue.offer, [reading% Bible.TemptationAndAccusation.order]⟩,
   ⟨reading% Bible.LukeSynagogue.offer, []⟩,
-  ⟨reading% Bible.LukeSynagogue.offer, []⟩,
-  ⟨reading% Bible.LukeSynagogue.offer, []⟩,
-  ⟨reading% Bible.LukeSynagogue.offer, []⟩,
+  ⟨reading% Bible.LukeSynagogue.offer, [reading% Bible.TemptationAndAccusation.order, reading% Bible.TemptationAndAccusation.address]⟩,
+  ⟨reading% Bible.LukeSynagogue.pinnacle, [reading% Bible.TemptationAndAccusation.order]⟩,
   ⟨reading% Bible.LukeSynagogue.pinnacle, []⟩,
   ⟨reading% Bible.LukeSynagogue.pinnacle, []⟩,
-  ⟨reading% Bible.LukeSynagogue.pinnacle, []⟩,
-  ⟨reading% Bible.LukeSynagogue.pinnacle, []⟩,
-  ⟨reading% Bible.LukeSynagogue.pinnacle, []⟩,
+  ⟨reading% Bible.LukeSynagogue.pinnacle, [reading% Bible.TemptationAndAccusation.order]⟩,
+  ⟨reading% Bible.LukeSynagogue.pinnacle, [reading% Bible.TemptationAndAccusation.order]⟩,
   ⟨reading% Bible.LukeSynagogue.reader, []⟩,
   ⟨reading% Bible.LukeSynagogue.reader, []⟩,
-  ⟨reading% Bible.LukeSynagogue.reader, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.reading, [reading% Bible.LukeSynagogue.reader]⟩,
   ⟨reading% Bible.LukeSynagogue.reader, []⟩,
   ⟨reading% Bible.LukeSynagogue.reader, []⟩,
   ⟨reading% Bible.LukeSynagogue.reader, []⟩,
@@ -280,7 +287,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.LukeSynagogue.edge, []⟩,
   ⟨reading% Bible.LukeSynagogue.edge, []⟩,
   ⟨reading% Bible.LukeSynagogue.edge, []⟩,
-  ⟨reading% Bible.LukeSynagogue.edge, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.reading, [reading% Bible.LukeSynagogue.edge]⟩,
   ⟨reading% Bible.LukeSynagogue.edge, []⟩,
   ⟨reading% Bible.LukeSynagogue.unhurt, [reading% Bible.MarkDesert.synagogue]⟩,
   ⟨reading% Bible.LukeSynagogue.unhurt, [reading% Bible.MarkDesert.synagogue]⟩,
@@ -339,15 +346,15 @@ def chapter5 : Array Bundle := #[
 ]
 
 def chapter6 : Array Bundle := #[
-  ⟨reading% Bible.LukePlain.precedent, []⟩,
-  ⟨reading% Bible.LukePlain.precedent, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.field, [reading% Bible.LukePlain.precedent]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.field, [reading% Bible.LukePlain.precedent]⟩,
   ⟨reading% Bible.LukeAgreements.loaves, [reading% Bible.LukePlain.precedent]⟩,
   ⟨reading% Bible.LukeAgreements.loaves, [reading% Bible.LukePlain.precedent]⟩,
-  ⟨reading% Bible.LukeAgreements.loaves, [reading% Bible.LukePlain.precedent]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.field, [reading% Bible.LukeAgreements.loaves, reading% Bible.LukePlain.precedent]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.LukePlain.hand]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.LukePlain.hand]⟩,
   ⟨reading% Bible.LukePlain.hand, []⟩,
-  ⟨reading% Bible.LukePlain.hand, []⟩,
-  ⟨reading% Bible.LukePlain.hand, []⟩,
-  ⟨reading% Bible.LukePlain.hand, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.LukePlain.hand]⟩,
   ⟨reading% Bible.LukePlain.hand, []⟩,
   ⟨reading% Bible.LukePlain.hand, []⟩,
   ⟨reading% Bible.LukePlain.names, []⟩,
@@ -455,7 +462,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.LukeStorm.soil, []⟩,
   ⟨reading% Bible.LukeStorm.soil, []⟩,
   ⟨reading% Bible.LukeStorm.soil, []⟩,
-  ⟨reading% Bible.LukeStorm.soil, []⟩,
+  ⟨reading% Bible.LukeStorm.soil, [reading% Bible.TemptationAndAccusation.seed]⟩,
   ⟨reading% Bible.LukeStorm.soil, []⟩,
   ⟨reading% Bible.LukeStorm.soil, []⟩,
   ⟨reading% Bible.LukeStorm.soil, []⟩,
@@ -473,13 +480,13 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.LukeReadings.shore, [reading% Bible.LukeStorm.legion]⟩,
   ⟨reading% Bible.LukeStorm.legion, []⟩,
   ⟨reading% Bible.LukeStorm.legion, [reading% Bible.LukeStorm.herd]⟩,
-  ⟨reading% Bible.LukeStorm.legion, [reading% Bible.LukeStorm.herd, reading% Bible.MarkLanding.legion]⟩,
+  ⟨reading% Bible.FormsOfAddress.legionAtLake, [reading% Bible.LukeStorm.legion, reading% Bible.LukeStorm.herd, reading% Bible.MarkLanding.legion]⟩,
   ⟨reading% Bible.CoastReadings.abyss, [reading% Bible.LukeStorm.herd]⟩,
-  ⟨reading% Bible.CoastReadings.abyss, [reading% Bible.Galilee.permission, reading% Bible.LukeStorm.herd]⟩,
-  ⟨reading% Bible.CoastReadings.abyss, [reading% Bible.Galilee.permission, reading% Bible.LukeStorm.herd, reading% Bible.LukeStorm.fear, reading% Bible.MarkLanding.keepers]⟩,
+  ⟨reading% Bible.CoastReadings.abyss, [reading% Bible.FormsOfAddress.legionAtLake, reading% Bible.Galilee.permission, reading% Bible.LukeStorm.herd]⟩,
+  ⟨reading% Bible.CoastReadings.abyss, [reading% Bible.FormsOfAddress.legionAtLake, reading% Bible.Galilee.permission, reading% Bible.LukeStorm.herd, reading% Bible.LukeStorm.fear, reading% Bible.MarkLanding.keepers]⟩,
   ⟨reading% Bible.Galilee.reports, [reading% Bible.LukeStorm.fear, reading% Bible.MarkLanding.keepers]⟩,
   ⟨reading% Bible.Galilee.reports, [reading% Bible.LakeNames.meeting, reading% Bible.LukeStorm.fear, reading% Bible.MarkLanding.keepers]⟩,
-  ⟨reading% Bible.Galilee.reports, [reading% Bible.LukeStorm.fear, reading% Bible.MarkLanding.legion, reading% Bible.MarkLanding.keepers]⟩,
+  ⟨reading% Bible.FormsOfAddress.legionAtLake, [reading% Bible.Galilee.reports, reading% Bible.LukeStorm.fear, reading% Bible.MarkLanding.legion, reading% Bible.MarkLanding.keepers]⟩,
   ⟨reading% Bible.Galilee.reports, [reading% Bible.Galilee.oppositeBanks, reading% Bible.GospelBoats.returnTrip, reading% Bible.LukeReadings.shore, reading% Bible.LukeStorm.fear, reading% Bible.LukeStorm.returnVoyage, reading% Bible.ShipNames.crossing]⟩,
   ⟨reading% Bible.Galilee.oppositeBanks, [reading% Bible.LakeNames.report, reading% Bible.LukeStorm.returnVoyage, reading% Bible.MarkLanding.embarkation]⟩,
   ⟨reading% Bible.Galilee.oppositeBanks, [reading% Bible.LakeNames.report, reading% Bible.LukeStorm.returnVoyage, reading% Bible.MarkLanding.embarkation]⟩,
@@ -582,7 +589,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.LukeNeighbour.towns, []⟩,
   ⟨reading% Bible.LukeNeighbour.towns, []⟩,
   ⟨reading% Bible.LukeNeighbour.towns, []⟩,
-  ⟨reading% Bible.LukeNeighbour.towns, []⟩,
+  ⟨reading% Bible.GreekWordsForTheDepths.gates, [reading% Bible.LukeNeighbour.towns]⟩,
   ⟨reading% Bible.LukeNeighbour.joy, []⟩,
   ⟨reading% Bible.LukeNeighbour.labourers, [reading% Bible.LukeNeighbour.joy]⟩,
   ⟨reading% Bible.LukeNeighbour.joy, []⟩,
@@ -605,8 +612,8 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.LukeNeighbour.inn, [reading% Bible.LukeNeighbour.mercy]⟩,
   ⟨reading% Bible.GospelReadings.neighbor, [reading% Bible.LukeNeighbour.mercy, reading% Bible.Neighbour.mercy]⟩,
   ⟨reading% Bible.GospelReadings.neighbor, [reading% Bible.LukeNeighbour.mercy, reading% Bible.Neighbour.mercy]⟩,
-  ⟨reading% Bible.LukeNeighbour.sisters, []⟩,
-  ⟨reading% Bible.LukeNeighbour.sisters, []⟩,
+  ⟨reading% Bible.GivenAndInferred.sister, [reading% Bible.LukeNeighbour.sisters]⟩,
+  ⟨reading% Bible.GivenAndInferred.sister, [reading% Bible.LukeNeighbour.sisters]⟩,
   ⟨reading% Bible.LukeNeighbour.sisters, []⟩,
   ⟨reading% Bible.LukeNeighbour.sisters, []⟩,
   ⟨reading% Bible.LukeNeighbour.sisters, []⟩
@@ -674,7 +681,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.LukeSteward.whisper, []⟩,
   ⟨reading% Bible.LukeSteward.whisper, []⟩,
   ⟨reading% Bible.LukeSteward.sparrows, []⟩,
-  ⟨reading% Bible.LukeSteward.sparrows, []⟩,
+  ⟨reading% Bible.GreekWordsForTheDepths.mark, [reading% Bible.LukeSteward.sparrows]⟩,
   ⟨reading% Bible.LukeSteward.sparrows, [reading% Bible.MatthewTwelve.sparrows]⟩,
   ⟨reading% Bible.LukeSteward.sparrows, [reading% Bible.MatthewTwelve.sparrows]⟩,
   ⟨reading% Bible.LukeSteward.witness, []⟩,
@@ -741,13 +748,13 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.LukeGate.fruit, []⟩,
   ⟨reading% Bible.Conditions.fig, [reading% Bible.LukeGate.fruit]⟩,
   ⟨reading% Bible.Conditions.fig, [reading% Bible.LukeGate.fruit]⟩,
-  ⟨reading% Bible.LukeGate.eighteen, [reading% Bible.LukeGate.watering]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.water, [reading% Bible.DisputesOnTheSabbath.reading, reading% Bible.LukeGate.eighteen, reading% Bible.LukeGate.watering]⟩,
+  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.DisputesOnTheSabbath.water, reading% Bible.LukeGate.eighteen, reading% Bible.LukeGate.watering]⟩,
   ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.LukeGate.eighteen, reading% Bible.LukeGate.watering]⟩,
   ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.LukeGate.eighteen, reading% Bible.LukeGate.watering]⟩,
-  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.LukeGate.eighteen, reading% Bible.LukeGate.watering]⟩,
-  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.LukeGate.watering]⟩,
-  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.LukeGate.watering, reading% Bible.LukeGate.pit]⟩,
-  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.LukeGate.eighteen, reading% Bible.LukeGate.watering]⟩,
+  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.DisputesOnTheSabbath.water, reading% Bible.LukeGate.watering]⟩,
+  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.DisputesOnTheSabbath.water, reading% Bible.LukeGate.watering, reading% Bible.LukeGate.pit]⟩,
+  ⟨reading% Bible.CupAndPitcher.sabbath, [reading% Bible.DisputesOnTheSabbath.water, reading% Bible.LukeGate.eighteen, reading% Bible.LukeGate.watering]⟩,
   ⟨reading% Bible.LukeGate.watering, []⟩,
   ⟨reading% Bible.LukeGate.leaven, []⟩,
   ⟨reading% Bible.LukeGate.leaven, []⟩,
@@ -770,11 +777,11 @@ def chapter13 : Array Bundle := #[
 ]
 
 def chapter14 : Array Bundle := #[
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.LukeGate.pit]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.LukeGate.pit]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.LukeGate.pit]⟩,
   ⟨reading% Bible.LukeGate.pit, []⟩,
-  ⟨reading% Bible.LukeGate.pit, []⟩,
-  ⟨reading% Bible.LukeGate.pit, []⟩,
-  ⟨reading% Bible.LukeGate.pit, []⟩,
-  ⟨reading% Bible.LukeGate.pit, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.LukeGate.pit]⟩,
   ⟨reading% Bible.LukeGate.pit, []⟩,
   ⟨reading% Bible.LukeGate.seats, []⟩,
   ⟨reading% Bible.LukeGate.seats, []⟩,
@@ -864,8 +871,8 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.LukeFound.lazarus]⟩,
   ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.JohnBethany.household, reading% Bible.LukeFound.lazarus]⟩,
   ⟨reading% Bible.LukeFound.lazarus, []⟩,
-  ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.LukeFound.lazarus]⟩,
-  ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.LukeFound.lazarus, reading% Bible.LukeFound.water]⟩,
+  ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.GreekWordsForTheDepths.boundary, reading% Bible.LukeFound.lazarus]⟩,
+  ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.GreekWordsForTheDepths.boundary, reading% Bible.LukeFound.lazarus, reading% Bible.LukeFound.water]⟩,
   ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.LukeFound.water]⟩,
   ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.LukeFound.water]⟩,
   ⟨reading% Bible.CupAndPitcher.gulf, [reading% Bible.LukeFound.water]⟩,
@@ -928,7 +935,7 @@ def chapter18 : Array Bundle := #[
   ⟨reading% Bible.LukeReturn.publican, []⟩,
   ⟨reading% Bible.LukeReturn.publican, []⟩,
   ⟨reading% Bible.LukeReturn.publican, []⟩,
-  ⟨reading% Bible.LukeReturn.publican, []⟩,
+  ⟨reading% Bible.DayOrWeek.weekly, [reading% Bible.DayOrWeek.rest, reading% Bible.LukeReturn.publican]⟩,
   ⟨reading% Bible.LukeReturn.publican, []⟩,
   ⟨reading% Bible.LukeReturn.publican, []⟩,
   ⟨reading% Bible.LukeReturn.children, []⟩,
@@ -1105,22 +1112,22 @@ def chapter21 : Array Bundle := #[
 ]
 
 def chapter22 : Array Bundle := #[
-  ⟨reading% Bible.LukeSupper.crowd, []⟩,
+  ⟨reading% Bible.LukeSupper.crowd, [reading% Bible.TheRoomAndTheFeast.twoDays]⟩,
   ⟨reading% Bible.LukeSupper.crowd, []⟩,
   ⟨reading% Bible.LukeSupper.crowd, [reading% Bible.LukeSupper.table]⟩,
   ⟨reading% Bible.LukeSupper.crowd, []⟩,
   ⟨reading% Bible.LukeSupper.crowd, []⟩,
   ⟨reading% Bible.LukeSupper.crowd, []⟩,
-  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.CupAndPitcher.route, reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.LukeSupper.chalice, []⟩,
-  ⟨reading% Bible.LukeSupper.chalice, []⟩,
-  ⟨reading% Bible.LukeSupper.chalice, []⟩,
+  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.TheRoomAndTheFeast.twoDays, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher, reading% Bible.TheRoomAndTheFeast.desire]⟩,
+  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.CupAndPitcher.route, reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.LukeAgreements.prepare, reading% Bible.LukeSupper.pitcher, reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher, reading% Bible.TheRoomAndTheFeast.desire]⟩,
+  ⟨reading% Bible.LukeSupper.chalice, [reading% Bible.TheRoomAndTheFeast.desire]⟩,
+  ⟨reading% Bible.LukeSupper.chalice, [reading% Bible.TheRoomAndTheFeast.desire]⟩,
+  ⟨reading% Bible.LukeSupper.chalice, [reading% Bible.TheRoomAndTheFeast.desire]⟩,
   ⟨reading% Bible.LukeSupper.chalice, []⟩,
   ⟨reading% Bible.LukeSupper.chalice, []⟩,
   ⟨reading% Bible.LukeSupper.chalice, []⟩,
@@ -1232,13 +1239,13 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.LukePilate.councillor, [reading% Bible.LukeReadings.city]⟩,
   ⟨reading% Bible.LukePilate.councillor, [reading% Bible.LukePilate.spices]⟩,
   ⟨reading% Bible.LukePilate.councillor, [reading% Bible.LukePilate.spices]⟩,
+  ⟨reading% Bible.LukePilate.spices, [reading% Bible.TheRoomAndTheFeast.preparation, reading% Bible.TheRoomAndTheFeast.descriptions]⟩,
   ⟨reading% Bible.LukePilate.spices, []⟩,
-  ⟨reading% Bible.LukePilate.spices, []⟩,
-  ⟨reading% Bible.LukePilate.spices, []⟩
+  ⟨reading% Bible.LukePilate.spices, [reading% Bible.TheRoomAndTheFeast.preparation]⟩
 ]
 
 def chapter24 : Array Bundle := #[
-  ⟨reading% Bible.LukeEmmaus.reminder, [reading% Bible.LukePilate.spices]⟩,
+  ⟨reading% Bible.DayOrWeek.ending, [reading% Bible.LukeEmmaus.reminder, reading% Bible.LukePilate.spices]⟩,
   ⟨reading% Bible.LukeEmmaus.reminder, []⟩,
   ⟨reading% Bible.LukeEmmaus.reminder, []⟩,
   ⟨reading% Bible.LukeEmmaus.reminder, []⟩,

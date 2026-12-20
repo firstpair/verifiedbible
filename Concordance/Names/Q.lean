@@ -17,4 +17,9 @@ namespace Bible.Concordance.Pages
 
 def Q0 : List Profile := [Profiles.«quartus», Profiles.«queen-of-sheba», Profiles.«quintus», Profiles.«quintus-memmius», Profiles.«quirinius»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem Q0_subjects : Q0.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

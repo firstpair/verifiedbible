@@ -14,8 +14,10 @@ import Bible.ChronicleParallels
 import Bible.Comparisons
 import Bible.Conditions
 import Bible.CrossingsOfIsrael
+import Bible.DescentAndReturn
 import Bible.EpisodeWitnesses
 import Bible.Euphrates
+import Bible.FiguresAtTheArk
 import Bible.Fishing
 import Bible.FishingAccounts
 import Bible.Fleets
@@ -50,6 +52,7 @@ import Bible.RomansAgreements
 import Bible.RomansOlive
 import Bible.RomansReadings
 import Bible.RoyalAgreements
+import Bible.RoyalAnnals
 import Bible.RoyalDistricts
 import Bible.RoyalRemovals
 import Bible.SamuelWaters
@@ -60,6 +63,7 @@ import Bible.SirachAncestors
 import Bible.SongOfMosesAgreements
 import Bible.SongPsalmAgreements
 import Bible.Springs
+import Bible.SupportsInTheCourt
 import Bible.TempleAgreements
 import Bible.TempleSea
 import Bible.TempleWaters
@@ -71,6 +75,7 @@ import Bible.TwoKingsElisha
 import Bible.TwoSamuelAgreements
 import Bible.Waters
 import Bible.WisdomAndMemory
+import Bible.WordsForWrongdoing
 import Bible.ZechariahAgreements
 
 namespace Bible.Register.B1Ki
@@ -139,11 +144,11 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.OneKingsThrone.wayOfAllFlesh, []⟩,
   ⟨reading% Bible.OneKingsThrone.wayOfAllFlesh, []⟩,
   ⟨reading% Bible.OneKingsThrone.wayOfAllFlesh, []⟩,
+  ⟨reading% Bible.DescentAndReturn.peace, [reading% Bible.OneKingsThrone.three]⟩,
+  ⟨reading% Bible.DescentAndReturn.peace, [reading% Bible.OneKingsThrone.three]⟩,
   ⟨reading% Bible.OneKingsThrone.three, []⟩,
-  ⟨reading% Bible.OneKingsThrone.three, []⟩,
-  ⟨reading% Bible.OneKingsThrone.three, []⟩,
-  ⟨reading% Bible.JordanAgreements.word, [reading% Bible.JordanHistory.oath, reading% Bible.OneKingsThrone.three]⟩,
-  ⟨reading% Bible.OneKingsThrone.three, []⟩,
+  ⟨reading% Bible.DescentAndReturn.peace, [reading% Bible.JordanAgreements.word, reading% Bible.JordanHistory.oath, reading% Bible.OneKingsThrone.three]⟩,
+  ⟨reading% Bible.DescentAndReturn.peace, [reading% Bible.OneKingsThrone.three]⟩,
   ⟨reading% Bible.OneKingsThrone.forty, []⟩,
   ⟨reading% Bible.OneKingsDivided.fortyAgain, [reading% Bible.OneKingsThrone.forty]⟩,
   ⟨reading% Bible.OneKingsThrone.forty, []⟩,
@@ -295,19 +300,19 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.OneKingsAgreements.heights, [reading% Bible.OneKingsTemple.cube]⟩,
   ⟨reading% Bible.OneKingsTemple.allGold, []⟩,
   ⟨reading% Bible.OneKingsTemple.allGold, []⟩,
-  ⟨reading% Bible.OneKingsTemple.wings, []⟩,
-  ⟨reading% Bible.OneKingsTemple.wings, []⟩,
-  ⟨reading% Bible.OneKingsTemple.wings, []⟩,
-  ⟨reading% Bible.OneKingsTemple.wings, []⟩,
-  ⟨reading% Bible.OneKingsTemple.wings, []⟩,
-  ⟨reading% Bible.OneKingsTemple.wings, []⟩,
-  ⟨reading% Bible.OneKingsAgreements.cherubims, [reading% Bible.OneKingsTemple.carvings]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.span, [reading% Bible.OneKingsTemple.wings]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.span, [reading% Bible.OneKingsTemple.wings]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.span, [reading% Bible.OneKingsTemple.wings]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.span, [reading% Bible.OneKingsTemple.wings]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.span, [reading% Bible.OneKingsTemple.wings]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.span, [reading% Bible.OneKingsTemple.wings]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.surfaces, [reading% Bible.OneKingsAgreements.cherubims, reading% Bible.OneKingsTemple.carvings]⟩,
   ⟨reading% Bible.OneKingsTemple.carvings, []⟩,
   ⟨reading% Bible.OneKingsTemple.carvings, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.surfaces, [reading% Bible.OneKingsTemple.carvings]⟩,
   ⟨reading% Bible.OneKingsTemple.carvings, []⟩,
   ⟨reading% Bible.OneKingsTemple.carvings, []⟩,
-  ⟨reading% Bible.OneKingsTemple.carvings, []⟩,
-  ⟨reading% Bible.OneKingsTemple.carvings, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.surfaces, [reading% Bible.OneKingsTemple.carvings]⟩,
   ⟨reading% Bible.OneKingsTemple.sevenYears, []⟩,
   ⟨reading% Bible.OneKingsTemple.sevenYears, []⟩,
   ⟨reading% Bible.OneKingsTemple.sevenYears, [reading% Bible.OneKingsTemple.thirteen]⟩
@@ -338,26 +343,26 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.OneKingsTemple.pillars, []⟩,
   ⟨reading% Bible.BasinAgreements.cord, [reading% Bible.OneKingsTemple.moltenSea, reading% Bible.TempleSea.records]⟩,
   ⟨reading% Bible.OneKingsTemple.moltenSea, [reading% Bible.TempleSea.records]⟩,
-  ⟨reading% Bible.BasinAgreements.east, [reading% Bible.BasinAgreements.groups, reading% Bible.OneKingsTemple.moltenSea, reading% Bible.TempleSea.records, reading% Bible.TempleSea.sides, reading% Bible.TempleSea.moved]⟩,
+  ⟨reading% Bible.BasinAgreements.east, [reading% Bible.BasinAgreements.groups, reading% Bible.OneKingsTemple.moltenSea, reading% Bible.SupportsInTheCourt.directions, reading% Bible.TempleSea.records, reading% Bible.TempleSea.sides, reading% Bible.TempleSea.moved]⟩,
   ⟨reading% Bible.BasinAgreements.brim, [reading% Bible.BasinAgreements.volume, reading% Bible.OneKingsTemple.moltenSea, reading% Bible.TempleSea.records, reading% Bible.TempleSea.singleReading, reading% Bible.TempleSea.scales, reading% Bible.TempleSea.bound, reading% Bible.TempleWaters.lavers]⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.lavers, [reading% Bible.OneKingsTemple.bases]⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.lavers, [reading% Bible.OneKingsTemple.bases]⟩,
   ⟨reading% Bible.OneKingsTemple.bases, []⟩,
-  ⟨reading% Bible.OneKingsTemple.bases, []⟩,
-  ⟨reading% Bible.OneKingsTemple.bases, []⟩,
-  ⟨reading% Bible.OneKingsTemple.lavers, [reading% Bible.TempleSea.lavers, reading% Bible.TempleWaters.lavers]⟩,
-  ⟨reading% Bible.OneKingsTemple.lavers, [reading% Bible.TempleSea.lavers, reading% Bible.TempleWaters.lavers]⟩,
+  ⟨reading% Bible.OneKingsTemple.lavers, [reading% Bible.SupportsInTheCourt.differentUnits, reading% Bible.SupportsInTheCourt.directions, reading% Bible.TempleSea.lavers, reading% Bible.TempleWaters.lavers]⟩,
+  ⟨reading% Bible.OneKingsTemple.lavers, [reading% Bible.SupportsInTheCourt.directions, reading% Bible.SupportsInTheCourt.rightSide, reading% Bible.TempleSea.lavers, reading% Bible.TempleWaters.lavers]⟩,
   ⟨reading% Bible.BasinAgreements.craft, [reading% Bible.LakeNames.craftsman, reading% Bible.OneKingsTemple.lavers]⟩,
   ⟨reading% Bible.OneKingsTemple.pomegranates, []⟩,
   ⟨reading% Bible.OneKingsTemple.pomegranates, []⟩,
-  ⟨reading% Bible.OneKingsTemple.pomegranates, [reading% Bible.TempleSea.lavers]⟩,
-  ⟨reading% Bible.BasinAgreements.east, [reading% Bible.OneKingsTemple.pomegranates, reading% Bible.TempleSea.sides]⟩,
+  ⟨reading% Bible.OneKingsTemple.pomegranates, [reading% Bible.SupportsInTheCourt.differentUnits, reading% Bible.SupportsInTheCourt.directions, reading% Bible.SupportsInTheCourt.rightSide, reading% Bible.SupportsInTheCourt.changes, reading% Bible.TempleSea.lavers]⟩,
+  ⟨reading% Bible.BasinAgreements.east, [reading% Bible.OneKingsTemple.pomegranates, reading% Bible.SupportsInTheCourt.differentUnits, reading% Bible.SupportsInTheCourt.directions, reading% Bible.SupportsInTheCourt.rightSide, reading% Bible.SupportsInTheCourt.changes, reading% Bible.TempleSea.sides]⟩,
   ⟨reading% Bible.BasinAgreements.craft, [reading% Bible.LakeNames.craftsman, reading% Bible.OneKingsTemple.pomegranates]⟩,
   ⟨reading% Bible.JordanHistory.clay, [reading% Bible.LakeNames.casting, reading% Bible.OneKingsTemple.pomegranates]⟩,
   ⟨reading% Bible.OneKingsTemple.candlesticks, []⟩,
@@ -373,8 +378,8 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.Agreements.three_carryings, [reading% Bible.CrossingsOfIsrael.carrying, reading% Bible.OneKingsTemple.ethanim]⟩,
   ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
   ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
-  ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
-  ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.covered, [reading% Bible.OneKingsTemple.ethanim]⟩,
+  ⟨reading% Bible.FiguresAtTheArk.covered, [reading% Bible.OneKingsTemple.ethanim]⟩,
   ⟨reading% Bible.OneKingsTemple.ethanim, []⟩,
   ⟨reading% Bible.OneKingsAgreements.twoHandbreadths, [reading% Bible.OneKingsTemple.ethanim]⟩,
   ⟨reading% Bible.OneKingsTemple.cloud, []⟩,
@@ -540,7 +545,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.Conditions.grant, [reading% Bible.OneKingsDivided.notForEver]⟩,
   ⟨reading% Bible.OneKingsDivided.notForEver, []⟩,
   ⟨reading% Bible.OneKingsDivided.notForEver, []⟩,
-  ⟨reading% Bible.OneKingsDivided.fortyAgain, []⟩,
+  ⟨reading% Bible.OneKingsDivided.fortyAgain, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDivided.fortyAgain, []⟩,
   ⟨reading% Bible.OneKingsDivided.fortyAgain, [reading% Bible.SirachAncestors.twoKings]⟩
 ]
@@ -637,7 +642,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.OneKingsDynasties.goodThing, []⟩,
   ⟨reading% Bible.OneKingsDynasties.jeroboam, []⟩,
   ⟨reading% Bible.OneKingsDynasties.jeroboam, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.jeroboam, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.jeroboam, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDynasties.jeroboam, []⟩,
   ⟨reading% Bible.ActsAgreements.kindreds, [reading% Bible.OneKingsDynasties.roboam]⟩,
   ⟨reading% Bible.OneKingsDynasties.roboam, []⟩,
@@ -647,7 +652,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.OneKingsDynasties.brass, []⟩,
   ⟨reading% Bible.OneKingsDynasties.brass, []⟩,
   ⟨reading% Bible.OneKingsDynasties.brass, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.always, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.always, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDynasties.always, []⟩,
   ⟨reading% Bible.ActsAgreements.kindreds, [reading% Bible.OneKingsDynasties.always]⟩
 ]
@@ -659,7 +664,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.OneKingsDynasties.abiam, []⟩,
   ⟨reading% Bible.OneKingsAgreements.uriah, [reading% Bible.OneKingsAgreements.slander, reading% Bible.OneKingsDynasties.abiam, reading% Bible.SongOfMosesAgreements.difference]⟩,
   ⟨reading% Bible.OneKingsDynasties.abiam, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.abiam, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.abiam, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDynasties.abiam, []⟩,
   ⟨reading% Bible.OneKingsDynasties.asaRemoved, []⟩,
   ⟨reading% Bible.OneKingsDynasties.asaRemoved, []⟩,
@@ -674,8 +679,8 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.KingsAtSea.letter, [reading% Bible.OneKingsDynasties.leftOff]⟩,
   ⟨reading% Bible.Galilee.shoreNames, [reading% Bible.KingsAtSea.letter, reading% Bible.LakeNames.campaign, reading% Bible.OneKingsDynasties.leftOff]⟩,
   ⟨reading% Bible.OneKingsDynasties.leftOff, []⟩,
-  ⟨reading% Bible.OneKingsAgreements.noneExcused, [reading% Bible.OneKingsDynasties.rebuilt]⟩,
-  ⟨reading% Bible.OneKingsAgreements.noneExcused, [reading% Bible.OneKingsDynasties.rebuilt]⟩,
+  ⟨reading% Bible.OneKingsAgreements.noneExcused, [reading% Bible.OneKingsDynasties.rebuilt, reading% Bible.RoyalAnnals.asa]⟩,
+  ⟨reading% Bible.OneKingsAgreements.noneExcused, [reading% Bible.OneKingsDynasties.rebuilt, reading% Bible.RoyalAnnals.firstBook, reading% Bible.RoyalAnnals.asa]⟩,
   ⟨reading% Bible.OneKingsDynasties.rebuilt, []⟩,
   ⟨reading% Bible.OneKingsDynasties.noneLeft, []⟩,
   ⟨reading% Bible.OneKingsDynasties.noneLeft, []⟩,
@@ -683,7 +688,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.OneKingsDynasties.noneLeft, []⟩,
   ⟨reading% Bible.OneKingsDynasties.noneLeft, []⟩,
   ⟨reading% Bible.OneKingsDynasties.noneLeft, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.noneLeft, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.noneLeft, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDynasties.baasa, []⟩,
   ⟨reading% Bible.ChronicleParallels.ramah, [reading% Bible.OneKingsDynasties.baasa]⟩,
   ⟨reading% Bible.OneKingsDynasties.baasa, []⟩
@@ -694,7 +699,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.OneKingsDynasties.likeJeroboam, []⟩,
   ⟨reading% Bible.OneKingsDynasties.likeJeroboam, []⟩,
   ⟨reading% Bible.OneKingsDynasties.likeJeroboam, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.likeJeroboam, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.likeJeroboam, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.ChronicleParallels.ramah, [reading% Bible.OneKingsDynasties.likeJeroboam]⟩,
   ⟨reading% Bible.ChronicleParallels.ramah, [reading% Bible.OneKingsDynasties.likeJeroboam]⟩,
   ⟨reading% Bible.ChronicleParallels.ramah, [reading% Bible.OneKingsDynasties.ela]⟩,
@@ -703,20 +708,20 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.OneKingsDynasties.ela, []⟩,
   ⟨reading% Bible.OneKingsDynasties.ela, []⟩,
   ⟨reading% Bible.OneKingsDynasties.ela, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.ela, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.ela, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDynasties.sevenDays, []⟩,
   ⟨reading% Bible.OneKingsDynasties.sevenDays, []⟩,
   ⟨reading% Bible.OneKingsDynasties.sevenDays, []⟩,
   ⟨reading% Bible.OneKingsDynasties.sevenDays, []⟩,
   ⟨reading% Bible.OneKingsDynasties.sevenDays, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.sevenDays, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.sevenDays, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDynasties.samaria, []⟩,
   ⟨reading% Bible.OneKingsDynasties.samaria, []⟩,
   ⟨reading% Bible.OneKingsDynasties.samaria, []⟩,
   ⟨reading% Bible.OneKingsDynasties.samaria, []⟩,
   ⟨reading% Bible.OneKingsDynasties.worse, []⟩,
   ⟨reading% Bible.OneKingsDynasties.worse, []⟩,
-  ⟨reading% Bible.OneKingsDynasties.worse, []⟩,
+  ⟨reading% Bible.OneKingsDynasties.worse, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsDynasties.worse, []⟩,
   ⟨reading% Bible.OneKingsDynasties.jezabel, []⟩,
   ⟨reading% Bible.OneKingsDynasties.jezabel, []⟩,
@@ -882,10 +887,10 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.OneKingsAhab.twoWitnesses, []⟩,
   ⟨reading% Bible.OneKingsAhab.twoWitnesses, []⟩,
   ⟨reading% Bible.OneKingsAhab.twoWitnesses, []⟩,
-  ⟨reading% Bible.OneKingsAhab.twoWitnesses, []⟩,
+  ⟨reading% Bible.OneKingsAhab.twoWitnesses, [reading% Bible.WordsForWrongdoing.accusers]⟩,
   ⟨reading% Bible.OneKingsAhab.stoned, []⟩,
   ⟨reading% Bible.OneKingsAhab.stoned, []⟩,
-  ⟨reading% Bible.OneKingsAgreements.mentionKing, [reading% Bible.OneKingsAhab.stoned]⟩,
+  ⟨reading% Bible.OneKingsAgreements.mentionKing, [reading% Bible.OneKingsAhab.stoned, reading% Bible.WordsForWrongdoing.accusers]⟩,
   ⟨reading% Bible.OneKingsAhab.stoned, []⟩,
   ⟨reading% Bible.OneKingsAhab.stoned, []⟩,
   ⟨reading% Bible.OneKingsAgreements.vineyard, [reading% Bible.OneKingsAhab.stoned]⟩,
@@ -943,14 +948,14 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.OneKingsAhab.venture, []⟩,
   ⟨reading% Bible.KingsWaters.returnTest, [reading% Bible.OneKingsAhab.venture]⟩,
   ⟨reading% Bible.KingsWaters.returnTest, [reading% Bible.OneKingsAhab.venture]⟩,
+  ⟨reading% Bible.OneKingsAhab.ivory, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsAhab.ivory, []⟩,
-  ⟨reading% Bible.OneKingsAhab.ivory, []⟩,
   ⟨reading% Bible.OneKingsAhab.josaphat, []⟩,
   ⟨reading% Bible.OneKingsAhab.josaphat, []⟩,
   ⟨reading% Bible.OneKingsAhab.josaphat, []⟩,
   ⟨reading% Bible.OneKingsAhab.josaphat, []⟩,
   ⟨reading% Bible.OneKingsAhab.josaphat, []⟩,
-  ⟨reading% Bible.OneKingsAhab.josaphat, []⟩,
+  ⟨reading% Bible.OneKingsAhab.josaphat, [reading% Bible.RoyalAnnals.firstBook]⟩,
   ⟨reading% Bible.OneKingsAhab.broken, []⟩,
   ⟨reading% Bible.OneKingsAhab.broken, []⟩,
   ⟨reading% Bible.OneKingsAhab.broken, [reading% Bible.ShipAccounts.yard, reading% Bible.ShipNames.proposals, reading% Bible.TempleWaters.shipyard, reading% Bible.Waters.damaged_fleet]⟩,

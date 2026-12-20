@@ -14,6 +14,7 @@ import Bible.JudithVictory
 import Bible.LawAndHistory
 import Bible.NamesInTheHeadings
 import Bible.NationsAndExiles
+import Bible.NewMoonAndSabbath
 import Bible.RedSea
 import Bible.SeaCrossings
 import Bible.ShoreBoundaries
@@ -189,7 +190,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
-  ⟨reading% Bible.JudithSiege.widow, []⟩,
+  ⟨reading% Bible.JudithSiege.widow, [reading% Bible.NewMoonAndSabbath.threeLists]⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.Households.ancestry, [reading% Bible.JudithMarch.twoOzias, reading% Bible.JudithSiege.noDeadline]⟩,

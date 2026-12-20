@@ -4,10 +4,14 @@ import Canon.Books.BJhn
 import Bible.Advent
 import Bible.AtSea
 import Bible.Birthright
+import Bible.BoothsAndDedication
 import Bible.BreadAndBasin
 import Bible.BrookCrossings
 import Bible.Conditions
+import Bible.DayOrWeek
+import Bible.DisputesOnTheSabbath
 import Bible.FishingAccounts
+import Bible.FormsOfAddress
 import Bible.GalileeMeals
 import Bible.GospelBoats
 import Bible.GospelReadings
@@ -43,8 +47,11 @@ import Bible.LukeFound
 import Bible.LukePilate
 import Bible.MarkPassover
 import Bible.SeaJourneys
+import Bible.SeventhDayAndYear
 import Bible.ShipAccounts
 import Bible.ShipNames
+import Bible.TemptationAndAccusation
+import Bible.TheRoomAndTheFeast
 import Bible.Unless
 import Bible.Voyages
 import Bible.WaterWitnesses
@@ -85,19 +92,19 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JohnWitness.water, [reading% Bible.JordanGospels.order]⟩,
   ⟨reading% Bible.JohnWitness.water, [reading% Bible.JordanGospels.order]⟩,
   ⟨reading% Bible.JacobsWell.bethany, [reading% Bible.JohnReadings.bethany, reading% Bible.JohnShepherd.beyondJordan, reading% Bible.JohnWitness.water, reading% Bible.JohnWitness.twoVillages, reading% Bible.JordanGospels.order]⟩,
-  ⟨reading% Bible.JohnWitness.remains, [reading% Bible.JordanGospels.order, reading% Bible.JordanGospels.testimony]⟩,
+  ⟨reading% Bible.JohnWitness.remains, [reading% Bible.JordanGospels.order, reading% Bible.JordanGospels.testimony, reading% Bible.TheRoomAndTheFeast.lamb]⟩,
   ⟨reading% Bible.JohnWitness.remains, [reading% Bible.JordanGospels.order, reading% Bible.JordanGospels.testimony]⟩,
   ⟨reading% Bible.JohnWitness.remains, [reading% Bible.JordanGospels.testimony]⟩,
   ⟨reading% Bible.JohnWitness.remains, [reading% Bible.JordanGospels.testimony]⟩,
   ⟨reading% Bible.JohnWitness.remains, [reading% Bible.JordanGospels.testimony]⟩,
   ⟨reading% Bible.JohnWitness.remains, [reading% Bible.JordanGospels.testimony]⟩,
   ⟨reading% Bible.Advent.twoDisciples, [reading% Bible.JohnWitness.two]⟩,
-  ⟨reading% Bible.JohnWitness.two, []⟩,
+  ⟨reading% Bible.JohnWitness.two, [reading% Bible.TheRoomAndTheFeast.lamb]⟩,
   ⟨reading% Bible.Advent.twoDisciples, [reading% Bible.JohnWitness.two]⟩,
-  ⟨reading% Bible.JohnWitness.two, []⟩,
+  ⟨reading% Bible.FormsOfAddress.gloss, [reading% Bible.FormsOfAddress.addressed, reading% Bible.JohnWitness.two]⟩,
   ⟨reading% Bible.JohnWitness.two, []⟩,
   ⟨reading% Bible.Advent.twoDisciples, [reading% Bible.JohnWitness.two, reading% Bible.JohnWitness.interpretations]⟩,
-  ⟨reading% Bible.Advent.twoDisciples, [reading% Bible.JohnWitness.interpretations]⟩,
+  ⟨reading% Bible.Advent.twoDisciples, [reading% Bible.FormsOfAddress.interpretation, reading% Bible.JohnWitness.interpretations]⟩,
   ⟨reading% Bible.Advent.twoDisciples, [reading% Bible.JohnReadings.patronymic, reading% Bible.JohnShore.father, reading% Bible.JohnWitness.interpretations]⟩,
   ⟨reading% Bible.JohnWitness.towns, []⟩,
   ⟨reading% Bible.JerusalemPools.names, [reading% Bible.JohnPalms.request, reading% Bible.JohnPorches.porches, reading% Bible.JohnReadings.porches, reading% Bible.JohnWitness.towns]⟩,
@@ -105,7 +112,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JohnWitness.towns, [reading% Bible.JohnWitness.figTree]⟩,
   ⟨reading% Bible.JohnWitness.figTree, [reading% Bible.JohnWitnessAgreements.angels]⟩,
   ⟨reading% Bible.JohnWitness.figTree, [reading% Bible.JohnWitnessAgreements.angels]⟩,
-  ⟨reading% Bible.JohnWitness.figTree, [reading% Bible.JohnWitnessAgreements.angels]⟩,
+  ⟨reading% Bible.FormsOfAddress.addressed, [reading% Bible.JohnWitness.figTree, reading% Bible.JohnWitnessAgreements.angels]⟩,
   ⟨reading% Bible.JohnWitness.figTree, [reading% Bible.JohnWitnessAgreements.angels]⟩,
   ⟨reading% Bible.JohnWitness.figTree, [reading% Bible.JohnWitnessAgreements.angels]⟩
 ]
@@ -123,7 +130,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.JohnCana.source, [reading% Bible.JohnCana.later, reading% Bible.WaterWitnesses.wine]⟩,
   ⟨reading% Bible.JacobsWell.twoSigns, [reading% Bible.JohnCana.later, reading% Bible.JohnCana.route, reading% Bible.JohnWell.hour, reading% Bible.WaterWitnesses.wine]⟩,
   ⟨reading% Bible.JohnCana.route, []⟩,
-  ⟨reading% Bible.JohnCana.route, [reading% Bible.JohnCana.zeal]⟩,
+  ⟨reading% Bible.JohnCana.route, [reading% Bible.JohnCana.zeal, reading% Bible.TheRoomAndTheFeast.near, reading% Bible.TheRoomAndTheFeast.sixDays]⟩,
   ⟨reading% Bible.JohnCana.zeal, []⟩,
   ⟨reading% Bible.JohnCana.zeal, []⟩,
   ⟨reading% Bible.JohnCana.zeal, []⟩,
@@ -133,14 +140,14 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.JohnCana.temple, []⟩,
   ⟨reading% Bible.JohnCana.temple, []⟩,
   ⟨reading% Bible.JohnCana.temple, []⟩,
-  ⟨reading% Bible.JohnCana.trust, []⟩,
+  ⟨reading% Bible.JohnCana.trust, [reading% Bible.TheRoomAndTheFeast.near, reading% Bible.TheRoomAndTheFeast.sixDays]⟩,
   ⟨reading% Bible.JohnCana.trust, []⟩,
   ⟨reading% Bible.JohnCana.trust, []⟩
 ]
 
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JacobsWell.born, [reading% Bible.JohnEnnon.signs, reading% Bible.JohnPavement.burial]⟩,
-  ⟨reading% Bible.JacobsWell.born, [reading% Bible.JohnEnnon.signs, reading% Bible.JohnPavement.burial, reading% Bible.Unless.signs]⟩,
+  ⟨reading% Bible.FormsOfAddress.addressed, [reading% Bible.JacobsWell.born, reading% Bible.JohnEnnon.signs, reading% Bible.JohnPavement.burial, reading% Bible.Unless.signs]⟩,
   ⟨reading% Bible.JacobsWell.born, [reading% Bible.JohnEnnon.signs, reading% Bible.JohnEnnon.water, reading% Bible.Unless.birth]⟩,
   ⟨reading% Bible.JacobsWell.born, [reading% Bible.JohnEnnon.water]⟩,
   ⟨reading% Bible.JacobsWell.born, [reading% Bible.JohnEnnon.water, reading% Bible.Unless.birth]⟩,
@@ -164,7 +171,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JacobsWell.aenon, [reading% Bible.JohnEnnon.agency, reading% Bible.JohnEnnon.waterSite]⟩,
   ⟨reading% Bible.JacobsWell.aenon, [reading% Bible.JohnEnnon.agency, reading% Bible.JohnEnnon.waterSite]⟩,
   ⟨reading% Bible.JacobsWell.aenon, [reading% Bible.JohnEnnon.agency]⟩,
-  ⟨reading% Bible.JacobsWell.aenon, [reading% Bible.JohnEnnon.agency, reading% Bible.JohnEnnon.friend, reading% Bible.JordanGospels.report]⟩,
+  ⟨reading% Bible.FormsOfAddress.addressed, [reading% Bible.JacobsWell.aenon, reading% Bible.JohnEnnon.agency, reading% Bible.JohnEnnon.friend, reading% Bible.JordanGospels.report]⟩,
   ⟨reading% Bible.JohnEnnon.friend, [reading% Bible.JordanGospels.report, reading% Bible.Unless.gift]⟩,
   ⟨reading% Bible.JohnEnnon.friend, [reading% Bible.JordanGospels.report]⟩,
   ⟨reading% Bible.JohnEnnon.friend, [reading% Bible.JordanGospels.report]⟩,
@@ -202,13 +209,13 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.JacobsWell.worship, [reading% Bible.JohnWell.mountain]⟩,
   ⟨reading% Bible.JacobsWell.worship, [reading% Bible.JohnWell.mountain]⟩,
   ⟨reading% Bible.JacobsWell.worship, [reading% Bible.JohnWell.mountain]⟩,
-  ⟨reading% Bible.JacobsWell.messiah, [reading% Bible.JohnWell.waterpot]⟩,
+  ⟨reading% Bible.FormsOfAddress.interpretation, [reading% Bible.JacobsWell.messiah, reading% Bible.JohnWell.waterpot]⟩,
   ⟨reading% Bible.JacobsWell.messiah, [reading% Bible.JohnWell.waterpot]⟩,
   ⟨reading% Bible.JacobsWell.sychar, [reading% Bible.JacobsWell.messiah, reading% Bible.JohnWell.waterpot, reading% Bible.JohnWell.food]⟩,
   ⟨reading% Bible.JacobsWell.sychar, [reading% Bible.JacobsWell.messiah, reading% Bible.JacobsWell.testimony, reading% Bible.JohnWell.waterpot, reading% Bible.JohnWell.belief]⟩,
   ⟨reading% Bible.JacobsWell.sychar, [reading% Bible.JacobsWell.messiah, reading% Bible.JacobsWell.testimony, reading% Bible.JohnWell.waterpot, reading% Bible.JohnWell.belief]⟩,
   ⟨reading% Bible.JacobsWell.sychar, [reading% Bible.JacobsWell.messiah, reading% Bible.JacobsWell.testimony, reading% Bible.JohnWell.waterpot, reading% Bible.JohnWell.belief]⟩,
-  ⟨reading% Bible.JacobsWell.food, [reading% Bible.JohnWell.food]⟩,
+  ⟨reading% Bible.FormsOfAddress.whatFollows, [reading% Bible.JacobsWell.food, reading% Bible.JohnWell.food]⟩,
   ⟨reading% Bible.JacobsWell.food, [reading% Bible.JohnWell.food]⟩,
   ⟨reading% Bible.JacobsWell.food, [reading% Bible.JohnWell.food]⟩,
   ⟨reading% Bible.JacobsWell.food, [reading% Bible.JohnWell.food]⟩,
@@ -236,23 +243,23 @@ def chapter4 : Array Bundle := #[
 
 def chapter5 : Array Bundle := #[
   ⟨reading% Bible.JerusalemPools.names, [reading% Bible.JohnPorches.porches]⟩,
-  ⟨reading% Bible.JerusalemPools.names, [reading% Bible.JerusalemPools.arrival, reading% Bible.JohnPorches.porches, reading% Bible.JohnReadings.porches, reading% Bible.JohnSiloe.twoPools, reading% Bible.WordsInTwoTongues.hebrewPlaces]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JerusalemPools.names, reading% Bible.JerusalemPools.arrival, reading% Bible.JohnPorches.porches, reading% Bible.JohnReadings.porches, reading% Bible.JohnSiloe.twoPools, reading% Bible.WordsInTwoTongues.hebrewPlaces]⟩,
   ⟨reading% Bible.JerusalemPools.names, [reading% Bible.JerusalemPools.arrival, reading% Bible.JohnPorches.porches, reading% Bible.JohnPorches.first]⟩,
   ⟨reading% Bible.JerusalemPools.arrival, [reading% Bible.JerusalemPools.first, reading% Bible.JohnPorches.first]⟩,
   ⟨reading% Bible.JerusalemPools.arrival, [reading% Bible.JerusalemPools.duration, reading% Bible.JerusalemPools.first, reading% Bible.JohnPorches.first]⟩,
   ⟨reading% Bible.JerusalemPools.arrival, [reading% Bible.JerusalemPools.duration, reading% Bible.JerusalemPools.first, reading% Bible.JohnPorches.first]⟩,
   ⟨reading% Bible.JerusalemPools.arrival, [reading% Bible.JerusalemPools.duration, reading% Bible.JerusalemPools.first, reading% Bible.JohnPorches.first, reading% Bible.JohnPorches.walking, reading% Bible.JohnSiloe.twoPools]⟩,
-  ⟨reading% Bible.JerusalemPools.duration, [reading% Bible.JerusalemPools.first, reading% Bible.JerusalemPools.instruction, reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnPorches.walking, reading% Bible.JohnSiloe.twoPools]⟩,
-  ⟨reading% Bible.JerusalemPools.duration, [reading% Bible.JerusalemPools.first, reading% Bible.JerusalemPools.instruction, reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnPorches.walking, reading% Bible.JohnPorches.identity, reading% Bible.JohnSiloe.twoPools]⟩,
-  ⟨reading% Bible.JerusalemPools.instruction, [reading% Bible.JohnPorches.identity]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JerusalemPools.duration, reading% Bible.JerusalemPools.first, reading% Bible.JerusalemPools.instruction, reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnPorches.walking, reading% Bible.JohnSiloe.twoPools]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JerusalemPools.duration, reading% Bible.JerusalemPools.first, reading% Bible.JerusalemPools.instruction, reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnPorches.walking, reading% Bible.JohnPorches.identity, reading% Bible.JohnSiloe.twoPools]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JerusalemPools.instruction, reading% Bible.JohnPorches.identity]⟩,
   ⟨reading% Bible.JerusalemPools.instruction, [reading% Bible.JohnPorches.identity]⟩,
   ⟨reading% Bible.JerusalemPools.instruction, [reading% Bible.JerusalemPools.later, reading% Bible.JohnPorches.identity]⟩,
   ⟨reading% Bible.JerusalemPools.instruction, [reading% Bible.JerusalemPools.later, reading% Bible.JohnPorches.identity]⟩,
   ⟨reading% Bible.JerusalemPools.later, [reading% Bible.JohnPorches.identity]⟩,
   ⟨reading% Bible.JerusalemPools.later, [reading% Bible.JohnPorches.identity, reading% Bible.JohnPorches.work]⟩,
-  ⟨reading% Bible.JerusalemPools.later, [reading% Bible.JerusalemPools.objection, reading% Bible.JohnPorches.work]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JerusalemPools.later, reading% Bible.JerusalemPools.objection, reading% Bible.JohnPorches.work]⟩,
   ⟨reading% Bible.JerusalemPools.objection, [reading% Bible.JohnPorches.work]⟩,
-  ⟨reading% Bible.JerusalemPools.objection, [reading% Bible.JohnPorches.work]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JerusalemPools.objection, reading% Bible.JohnPorches.work]⟩,
   ⟨reading% Bible.JerusalemPools.works, [reading% Bible.JohnPorches.work]⟩,
   ⟨reading% Bible.JerusalemPools.works, [reading% Bible.JohnPorches.work, reading% Bible.JohnPorches.honour]⟩,
   ⟨reading% Bible.JerusalemPools.works, [reading% Bible.JohnPorches.honour]⟩,
@@ -285,10 +292,10 @@ def chapter5 : Array Bundle := #[
 ]
 
 def chapter6 : Array Bundle := #[
-  ⟨reading% Bible.GalileeMeals.request, [reading% Bible.GalileeMeals.twoNames, reading% Bible.JohnCrossing.tiberias, reading% Bible.LakeNames.withdrawal]⟩,
+  ⟨reading% Bible.GalileeMeals.request, [reading% Bible.GalileeMeals.twoNames, reading% Bible.JohnCrossing.tiberias, reading% Bible.LakeNames.withdrawal, reading% Bible.TheRoomAndTheFeast.near]⟩,
   ⟨reading% Bible.GalileeMeals.request, [reading% Bible.JohnCrossing.tiberias]⟩,
   ⟨reading% Bible.GalileeMeals.test, [reading% Bible.JohnCrossing.tiberias]⟩,
-  ⟨reading% Bible.GalileeMeals.test, [reading% Bible.JohnCrossing.tiberias, reading% Bible.LakeNames.withdrawal]⟩,
+  ⟨reading% Bible.GalileeMeals.test, [reading% Bible.JohnCrossing.tiberias, reading% Bible.LakeNames.withdrawal, reading% Bible.TheRoomAndTheFeast.near]⟩,
   ⟨reading% Bible.FishingAccounts.inventory, [reading% Bible.GalileeMeals.test, reading% Bible.GalileeMeals.price, reading% Bible.JohnCrossing.units]⟩,
   ⟨reading% Bible.FishingAccounts.inventory, [reading% Bible.GalileeMeals.test, reading% Bible.GalileeMeals.price, reading% Bible.JohnCrossing.units]⟩,
   ⟨reading% Bible.FishingAccounts.inventory, [reading% Bible.GalileeMeals.test, reading% Bible.GalileeMeals.price, reading% Bible.JohnCrossing.units]⟩,
@@ -309,7 +316,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.GospelBoats.otherBoats, [reading% Bible.JohnCrossing.arrival, reading% Bible.ShipAccounts.approach, reading% Bible.WordsOverWater.rabbi]⟩,
   ⟨reading% Bible.GospelBoats.otherBoats, [reading% Bible.JohnCrossing.tiberias, reading% Bible.JohnCrossing.arrival, reading% Bible.ShipNames.otherBoats]⟩,
   ⟨reading% Bible.GospelBoats.otherBoats, [reading% Bible.JohnCrossing.arrival, reading% Bible.ShipAccounts.approach, reading% Bible.ShipNames.otherBoats, reading% Bible.WordsOverWater.rabbi]⟩,
-  ⟨reading% Bible.BreadAndBasin.motive, [reading% Bible.GospelBoats.otherBoats, reading% Bible.JohnCrossing.arrival, reading% Bible.WordsInTwoTongues.teacher, reading% Bible.WordsOverWater.rabbi]⟩,
+  ⟨reading% Bible.BreadAndBasin.motive, [reading% Bible.FormsOfAddress.whatFollows, reading% Bible.GospelBoats.otherBoats, reading% Bible.JohnCrossing.arrival, reading% Bible.WordsInTwoTongues.teacher, reading% Bible.WordsOverWater.rabbi]⟩,
   ⟨reading% Bible.BreadAndBasin.motive, [reading% Bible.JohnCrossing.arrival, reading% Bible.JohnCrossing.giver, reading% Bible.WordsOverWater.rabbi]⟩,
   ⟨reading% Bible.BreadAndBasin.motive, [reading% Bible.BreadAndBasin.work, reading% Bible.JohnCrossing.giver]⟩,
   ⟨reading% Bible.BreadAndBasin.work, [reading% Bible.JohnCrossing.giver]⟩,
@@ -361,7 +368,7 @@ def chapter6 : Array Bundle := #[
 
 def chapter7 : Array Bundle := #[
   ⟨reading% Bible.JohnFeast.proposal, []⟩,
-  ⟨reading% Bible.JohnFeast.proposal, [reading% Bible.JohnWitnessAgreements.ingathering, reading% Bible.JohnWitnessAgreements.drawing, reading% Bible.JohnWitnessAgreements.libations]⟩,
+  ⟨reading% Bible.BoothsAndDedication.drink, [reading% Bible.JohnFeast.proposal, reading% Bible.JohnWitnessAgreements.ingathering, reading% Bible.JohnWitnessAgreements.drawing, reading% Bible.JohnWitnessAgreements.libations]⟩,
   ⟨reading% Bible.JohnFeast.proposal, []⟩,
   ⟨reading% Bible.JohnFeast.proposal, []⟩,
   ⟨reading% Bible.JohnFeast.proposal, []⟩,
@@ -381,8 +388,8 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.JohnFeast.transmission, []⟩,
   ⟨reading% Bible.JohnFeast.transmission, []⟩,
   ⟨reading% Bible.JohnFeast.transmission, [reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnWitnessAgreements.sabbath]⟩,
-  ⟨reading% Bible.JohnFeast.transmission, [reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnWitnessAgreements.sabbath]⟩,
-  ⟨reading% Bible.JohnFeast.wholeMan, [reading% Bible.JohnWitnessAgreements.sabbath]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JohnFeast.transmission, reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnWitnessAgreements.sabbath, reading% Bible.SeventhDayAndYear.eighthDay]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.bed, [reading% Bible.JohnFeast.wholeMan, reading% Bible.JohnWitnessAgreements.sabbath, reading% Bible.SeventhDayAndYear.eighthDay]⟩,
   ⟨reading% Bible.JohnFeast.wholeMan, [reading% Bible.JohnWitnessAgreements.sabbath]⟩,
   ⟨reading% Bible.JohnFeast.known, []⟩,
   ⟨reading% Bible.JohnFeast.known, []⟩,
@@ -396,7 +403,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.JohnBasin.newCommand, [reading% Bible.JohnFeast.destination]⟩,
   ⟨reading% Bible.JohnFeast.destination, []⟩,
   ⟨reading% Bible.JohnFeast.destination, []⟩,
-  ⟨reading% Bible.BreadAndBasin.rivers, [reading% Bible.JohnFeast.lastDay, reading% Bible.JohnWitnessAgreements.ingathering, reading% Bible.JohnWitnessAgreements.drawing, reading% Bible.JohnWitnessAgreements.libations, reading% Bible.JohnWitnessAgreements.river]⟩,
+  ⟨reading% Bible.BoothsAndDedication.drink, [reading% Bible.BreadAndBasin.rivers, reading% Bible.JohnFeast.lastDay, reading% Bible.JohnWitnessAgreements.ingathering, reading% Bible.JohnWitnessAgreements.drawing, reading% Bible.JohnWitnessAgreements.libations, reading% Bible.JohnWitnessAgreements.river]⟩,
   ⟨reading% Bible.BreadAndBasin.rivers, [reading% Bible.JohnFeast.lastDay, reading% Bible.JohnWitnessAgreements.drawing, reading% Bible.JohnWitnessAgreements.libations, reading% Bible.JohnWitnessAgreements.river]⟩,
   ⟨reading% Bible.BreadAndBasin.rivers, [reading% Bible.JohnFeast.lastDay, reading% Bible.JohnWitnessAgreements.drawing, reading% Bible.JohnWitnessAgreements.libations, reading% Bible.JohnWitnessAgreements.river]⟩,
   ⟨reading% Bible.BreadAndBasin.origins, [reading% Bible.JohnFeast.origin]⟩,
@@ -459,7 +466,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.JohnTemple.hears, []⟩,
   ⟨reading% Bible.JohnTemple.hears, []⟩,
   ⟨reading% Bible.JohnTemple.hears, []⟩,
-  ⟨reading% Bible.JohnTemple.hears, []⟩,
+  ⟨reading% Bible.JohnTemple.hears, [reading% Bible.TemptationAndAccusation.child]⟩,
   ⟨reading% Bible.JohnTemple.hears, []⟩,
   ⟨reading% Bible.JohnTemple.hears, []⟩,
   ⟨reading% Bible.JohnTemple.hears, []⟩,
@@ -479,21 +486,21 @@ def chapter8 : Array Bundle := #[
 
 def chapter9 : Array Bundle := #[
   ⟨reading% Bible.JerusalemPools.falseChoice, [reading% Bible.JohnSiloe.alternatives]⟩,
-  ⟨reading% Bible.JerusalemPools.falseChoice, [reading% Bible.JohnSiloe.alternatives]⟩,
+  ⟨reading% Bible.FormsOfAddress.whatFollows, [reading% Bible.JerusalemPools.falseChoice, reading% Bible.JohnSiloe.alternatives]⟩,
   ⟨reading% Bible.JerusalemPools.falseChoice, [reading% Bible.JohnSiloe.alternatives]⟩,
   ⟨reading% Bible.JerusalemPools.daylight, [reading% Bible.JohnSiloe.alternatives]⟩,
   ⟨reading% Bible.JerusalemPools.daylight, [reading% Bible.JohnSiloe.alternatives]⟩,
   ⟨reading% Bible.JerusalemPools.daylight, [reading% Bible.JohnBethany.weeping, reading% Bible.JohnShepherd.division, reading% Bible.JohnSiloe.twoPools, reading% Bible.SeaJourneys.sent]⟩,
-  ⟨reading% Bible.JerusalemPools.names, [reading% Bible.JerusalemPools.daylight, reading% Bible.JohnBethany.weeping, reading% Bible.JohnReadings.sent, reading% Bible.JohnShepherd.division, reading% Bible.JohnSiloe.twoPools, reading% Bible.SeaJourneys.sent, reading% Bible.WaterWitnesses.identity]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.clay, [reading% Bible.JerusalemPools.names, reading% Bible.JerusalemPools.daylight, reading% Bible.JohnBethany.weeping, reading% Bible.JohnReadings.sent, reading% Bible.JohnShepherd.division, reading% Bible.JohnSiloe.twoPools, reading% Bible.SeaJourneys.sent, reading% Bible.WaterWitnesses.identity]⟩,
   ⟨reading% Bible.JerusalemPools.whereabouts, [reading% Bible.JohnSiloe.neighbours, reading% Bible.WaterWitnesses.identity]⟩,
   ⟨reading% Bible.JerusalemPools.whereabouts, [reading% Bible.JohnSiloe.neighbours, reading% Bible.WaterWitnesses.identity]⟩,
   ⟨reading% Bible.JerusalemPools.whereabouts, [reading% Bible.JohnSiloe.neighbours, reading% Bible.WaterWitnesses.identity]⟩,
   ⟨reading% Bible.JerusalemPools.whereabouts, [reading% Bible.JohnSiloe.twoPools, reading% Bible.JohnSiloe.neighbours, reading% Bible.SeaJourneys.sent, reading% Bible.WaterWitnesses.identity]⟩,
   ⟨reading% Bible.JerusalemPools.whereabouts, [reading% Bible.JohnSiloe.neighbours]⟩,
   ⟨reading% Bible.JerusalemPools.division, [reading% Bible.JohnSiloe.division]⟩,
-  ⟨reading% Bible.JerusalemPools.division, [reading% Bible.JohnSiloe.division]⟩,
-  ⟨reading% Bible.JerusalemPools.division, [reading% Bible.JohnSiloe.division]⟩,
-  ⟨reading% Bible.JerusalemPools.division, [reading% Bible.JohnSiloe.division]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.clay, [reading% Bible.JerusalemPools.division, reading% Bible.JohnSiloe.division]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.clay, [reading% Bible.JerusalemPools.division, reading% Bible.JohnSiloe.division]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.clay, [reading% Bible.JerusalemPools.division, reading% Bible.JohnSiloe.division]⟩,
   ⟨reading% Bible.JerusalemPools.division, [reading% Bible.JohnSiloe.division]⟩,
   ⟨reading% Bible.JerusalemPools.parents, [reading% Bible.JohnSiloe.parents]⟩,
   ⟨reading% Bible.JerusalemPools.parents, [reading% Bible.JohnSiloe.parents]⟩,
@@ -543,7 +550,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.JohnShepherd.division, []⟩,
   ⟨reading% Bible.JohnShepherd.division, []⟩,
   ⟨reading% Bible.JohnShepherd.division, []⟩,
-  ⟨reading% Bible.JohnShepherd.porch, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.drink, [reading% Bible.JohnShepherd.porch]⟩,
   ⟨reading% Bible.JohnShepherd.porch, []⟩,
   ⟨reading% Bible.JohnShepherd.porch, []⟩,
   ⟨reading% Bible.JohnShepherd.porch, []⟩,
@@ -574,7 +581,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.JohnBethany.household, [reading% Bible.JohnBethany.delay]⟩,
   ⟨reading% Bible.JohnBethany.delay, []⟩,
   ⟨reading% Bible.JohnBethany.delay, []⟩,
-  ⟨reading% Bible.JohnBethany.delay, [reading% Bible.JohnBethany.daylight]⟩,
+  ⟨reading% Bible.FormsOfAddress.whatFollows, [reading% Bible.JohnBethany.delay, reading% Bible.JohnBethany.daylight]⟩,
   ⟨reading% Bible.JohnBethany.daylight, []⟩,
   ⟨reading% Bible.JohnBethany.daylight, []⟩,
   ⟨reading% Bible.JohnBethany.sleep, []⟩,
@@ -621,13 +628,13 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.JohnBethany.widerScope, []⟩,
   ⟨reading% Bible.JohnBethany.widerScope, [reading% Bible.JohnBethany.withdrawal]⟩,
   ⟨reading% Bible.JohnBethany.withdrawal, []⟩,
-  ⟨reading% Bible.JohnBethany.withdrawal, []⟩,
+  ⟨reading% Bible.JohnBethany.withdrawal, [reading% Bible.TheRoomAndTheFeast.near, reading% Bible.TheRoomAndTheFeast.sixDays]⟩,
   ⟨reading% Bible.JohnBethany.withdrawal, []⟩,
   ⟨reading% Bible.JohnBethany.withdrawal, []⟩
 ]
 
 def chapter12 : Array Bundle := #[
-  ⟨reading% Bible.JohnBethany.household, [reading% Bible.JohnPalms.price]⟩,
+  ⟨reading% Bible.JohnBethany.household, [reading% Bible.JohnPalms.price, reading% Bible.TheRoomAndTheFeast.sixDays]⟩,
   ⟨reading% Bible.JohnBethany.household, [reading% Bible.JohnPalms.price]⟩,
   ⟨reading% Bible.JohnBethany.household, [reading% Bible.JohnPalms.price, reading% Bible.JohnWitnessAgreements.poverty]⟩,
   ⟨reading% Bible.JohnPalms.price, [reading% Bible.JohnPalms.care, reading% Bible.JohnReadings.opposite, reading% Bible.JohnWitnessAgreements.poverty]⟩,
@@ -639,7 +646,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.JohnPalms.twoCrowds, []⟩,
   ⟨reading% Bible.JohnPalms.twoCrowds, []⟩,
   ⟨reading% Bible.JohnPalms.colt, []⟩,
-  ⟨reading% Bible.JohnPalms.colt, []⟩,
+  ⟨reading% Bible.FormsOfAddress.cries, [reading% Bible.JohnPalms.colt]⟩,
   ⟨reading% Bible.JohnPalms.colt, []⟩,
   ⟨reading% Bible.JohnPalms.colt, []⟩,
   ⟨reading% Bible.JohnPalms.colt, []⟩,
@@ -680,11 +687,11 @@ def chapter12 : Array Bundle := #[
 ]
 
 def chapter13 : Array Bundle := #[
+  ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.JohnBasin.basin, reading% Bible.TheRoomAndTheFeast.near, reading% Bible.TheRoomAndTheFeast.sixDays]⟩,
+  ⟨reading% Bible.BreadAndBasin.twelve, [reading% Bible.BreadAndBasin.basin, reading% Bible.JohnBasin.basin, reading% Bible.TemptationAndAccusation.supper]⟩,
   ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.JohnBasin.basin]⟩,
-  ⟨reading% Bible.BreadAndBasin.twelve, [reading% Bible.BreadAndBasin.basin, reading% Bible.JohnBasin.basin]⟩,
-  ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.JohnBasin.basin]⟩,
-  ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.JohnBasin.basin]⟩,
-  ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.JohnBasin.basin]⟩,
+  ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.JohnBasin.basin, reading% Bible.TemptationAndAccusation.supper]⟩,
+  ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.JohnBasin.basin, reading% Bible.TemptationAndAccusation.supper]⟩,
   ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.BreadAndBasin.peter, reading% Bible.JohnBasin.part]⟩,
   ⟨reading% Bible.BreadAndBasin.basin, [reading% Bible.BreadAndBasin.peter, reading% Bible.JohnBasin.part]⟩,
   ⟨reading% Bible.BreadAndBasin.peter, [reading% Bible.JohnBasin.part]⟩,
@@ -705,8 +712,8 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.JohnBasin.question, [reading% Bible.JohnShore.rumour]⟩,
   ⟨reading% Bible.JohnBasin.question, [reading% Bible.JohnShore.rumour]⟩,
   ⟨reading% Bible.JohnBasin.question, [reading% Bible.JohnShore.rumour]⟩,
-  ⟨reading% Bible.JohnBasin.exception, [reading% Bible.JohnBasin.question, reading% Bible.JohnBasin.morsel, reading% Bible.JohnShore.rumour]⟩,
-  ⟨reading% Bible.JohnBasin.morsel, []⟩,
+  ⟨reading% Bible.JohnBasin.exception, [reading% Bible.JohnBasin.question, reading% Bible.JohnBasin.morsel, reading% Bible.JohnShore.rumour, reading% Bible.TemptationAndAccusation.supper]⟩,
+  ⟨reading% Bible.JohnBasin.morsel, [reading% Bible.TemptationAndAccusation.supper]⟩,
   ⟨reading% Bible.JohnBasin.morsel, []⟩,
   ⟨reading% Bible.JohnBasin.morsel, []⟩,
   ⟨reading% Bible.JohnBasin.morsel, [reading% Bible.JohnBasin.newCommand]⟩,
@@ -877,7 +884,7 @@ def chapter18 : Array Bundle := #[
   ⟨reading% Bible.JohnBasin.beforeCockcrow, [reading% Bible.JohnCedron.threeQuestions]⟩,
   ⟨reading% Bible.JohnBasin.beforeCockcrow, [reading% Bible.JohnCedron.kinsman, reading% Bible.JohnCedron.threeQuestions, reading% Bible.MarkPassover.servant]⟩,
   ⟨reading% Bible.JohnBasin.beforeCockcrow, [reading% Bible.JohnCedron.threeQuestions]⟩,
-  ⟨reading% Bible.JohnCedron.hall, []⟩,
+  ⟨reading% Bible.JohnCedron.hall, [reading% Bible.TheRoomAndTheFeast.hall]⟩,
   ⟨reading% Bible.JohnCedron.hall, []⟩,
   ⟨reading% Bible.JohnCedron.hall, []⟩,
   ⟨reading% Bible.JohnCedron.hall, []⟩,
@@ -888,8 +895,8 @@ def chapter18 : Array Bundle := #[
   ⟨reading% Bible.JohnCedron.kingdom, []⟩,
   ⟨reading% Bible.JohnCedron.kingdom, [reading% Bible.JohnCedron.release]⟩,
   ⟨reading% Bible.JohnCedron.release, []⟩,
-  ⟨reading% Bible.JohnCedron.release, []⟩,
-  ⟨reading% Bible.JohnCedron.release, []⟩
+  ⟨reading% Bible.JohnCedron.release, [reading% Bible.TheRoomAndTheFeast.hall]⟩,
+  ⟨reading% Bible.JohnCedron.release, [reading% Bible.TheRoomAndTheFeast.hall]⟩
 ]
 
 def chapter19 : Array Bundle := #[
@@ -906,7 +913,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.JohnPavement.power, [reading% Bible.Unless.authority]⟩,
   ⟨reading% Bible.JohnPavement.caesar, []⟩,
   ⟨reading% Bible.JohnPavement.caesar, [reading% Bible.JohnPavement.locations, reading% Bible.WordsInTwoTongues.hebrewPlaces]⟩,
-  ⟨reading% Bible.JohnPavement.caesar, []⟩,
+  ⟨reading% Bible.JohnPavement.caesar, [reading% Bible.TheRoomAndTheFeast.hall, reading% Bible.TheRoomAndTheFeast.preparation, reading% Bible.TheRoomAndTheFeast.descriptions]⟩,
   ⟨reading% Bible.JohnPavement.caesar, []⟩,
   ⟨reading% Bible.JohnPavement.caesar, [reading% Bible.JohnPavement.locations]⟩,
   ⟨reading% Bible.JohnPavement.locations, [reading% Bible.WordsInTwoTongues.hebrewPlaces]⟩,
@@ -923,7 +930,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.BreadAndBasin.thirst, [reading% Bible.JohnPavement.liquids]⟩,
   ⟨reading% Bible.BreadAndBasin.thirst, [reading% Bible.JohnPavement.liquids]⟩,
   ⟨reading% Bible.BreadAndBasin.thirst, [reading% Bible.JohnPavement.liquids]⟩,
-  ⟨reading% Bible.Birthright.sunset, [reading% Bible.BreadAndBasin.witness, reading% Bible.JohnPavement.liquids, reading% Bible.JohnPavement.twoTexts]⟩,
+  ⟨reading% Bible.Birthright.sunset, [reading% Bible.BreadAndBasin.witness, reading% Bible.JohnPavement.liquids, reading% Bible.JohnPavement.twoTexts, reading% Bible.TheRoomAndTheFeast.preparation]⟩,
   ⟨reading% Bible.BreadAndBasin.witness, [reading% Bible.JohnPavement.liquids, reading% Bible.JohnPavement.twoTexts]⟩,
   ⟨reading% Bible.BreadAndBasin.witness, [reading% Bible.BreadAndBasin.scriptures, reading% Bible.JohnPavement.liquids, reading% Bible.JohnPavement.twoTexts]⟩,
   ⟨reading% Bible.BreadAndBasin.witness, [reading% Bible.BreadAndBasin.scriptures, reading% Bible.JohnPavement.liquids, reading% Bible.JohnPavement.twoTexts]⟩,
@@ -934,11 +941,11 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.JohnPavement.burial, []⟩,
   ⟨reading% Bible.JohnPavement.burial, [reading% Bible.JohnPavement.garden]⟩,
   ⟨reading% Bible.JohnPavement.garden, []⟩,
-  ⟨reading% Bible.JohnPavement.garden, []⟩
+  ⟨reading% Bible.JohnPavement.garden, [reading% Bible.TheRoomAndTheFeast.preparation]⟩
 ]
 
 def chapter20 : Array Bundle := #[
-  ⟨reading% Bible.JohnGarden.firstReport, []⟩,
+  ⟨reading% Bible.DayOrWeek.ending, [reading% Bible.JohnGarden.firstReport]⟩,
   ⟨reading% Bible.JohnGarden.firstReport, [reading% Bible.JohnGarden.secondReport]⟩,
   ⟨reading% Bible.JohnGarden.firstReport, [reading% Bible.JohnGarden.order]⟩,
   ⟨reading% Bible.JohnGarden.order, []⟩,
@@ -953,10 +960,10 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.JohnGarden.firstReport, [reading% Bible.JohnGarden.name]⟩,
   ⟨reading% Bible.GospelReadings.recognition, [reading% Bible.JohnGarden.name]⟩,
   ⟨reading% Bible.GospelReadings.recognition, [reading% Bible.JohnGarden.name]⟩,
-  ⟨reading% Bible.GospelReadings.recognition, [reading% Bible.JohnGarden.name, reading% Bible.JohnGarden.secondReport, reading% Bible.WordsInTwoTongues.teacher]⟩,
+  ⟨reading% Bible.FormsOfAddress.gloss, [reading% Bible.GospelReadings.recognition, reading% Bible.JohnGarden.name, reading% Bible.JohnGarden.secondReport, reading% Bible.WordsInTwoTongues.teacher]⟩,
   ⟨reading% Bible.JohnGarden.secondReport, []⟩,
   ⟨reading% Bible.GospelReadings.recognition, [reading% Bible.JohnGarden.secondReport]⟩,
-  ⟨reading% Bible.JohnGarden.commission, [reading% Bible.JohnShore.third]⟩,
+  ⟨reading% Bible.DayOrWeek.ending, [reading% Bible.JohnGarden.commission, reading% Bible.JohnShore.third]⟩,
   ⟨reading% Bible.JohnGarden.commission, []⟩,
   ⟨reading% Bible.JohnGarden.commission, []⟩,
   ⟨reading% Bible.JohnGarden.commission, []⟩,

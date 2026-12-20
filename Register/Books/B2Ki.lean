@@ -11,7 +11,10 @@ import Bible.ErrorAgreements
 import Bible.Euphrates
 import Bible.EzekielSisters
 import Bible.FestivalAgreements
+import Bible.FiguresAtTheArk
+import Bible.FirstAndSecondPassover
 import Bible.FourRivers
+import Bible.HiddenImages
 import Bible.HoseaAgreements
 import Bible.IsaiahInDiscussion
 import Bible.IsaiahPools
@@ -27,18 +30,22 @@ import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.LukeSynagogue
 import Bible.MegiddoLament
+import Bible.MerchantsAndGuards
+import Bible.NewMoonAndSabbath
 import Bible.Parallels
 import Bible.PrayersAndKings
 import Bible.Readings
 import Bible.RecordsAndPrayers
 import Bible.RiversOfJudges
 import Bible.RoyalAgreements
+import Bible.RoyalAnnals
 import Bible.RoyalRemovals
 import Bible.SamuelWaters
 import Bible.ShoreBoundaries
 import Bible.SirachWaters
 import Bible.StormWisdom
 import Bible.StormWitnesses
+import Bible.SupportsInTheCourt
 import Bible.TempleAgreements
 import Bible.TempleSea
 import Bible.TempleWaters
@@ -77,7 +84,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsElisha.noSon, []⟩,
   ⟨reading% Bible.TwoKingsElisha.noSon, []⟩,
   ⟨reading% Bible.TwoKingsElisha.noSon, []⟩,
-  ⟨reading% Bible.TwoKingsElisha.noSon, []⟩
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsElisha.noSon]⟩
 ]
 
 def chapter2 : Array Bundle := #[
@@ -161,7 +168,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsElisha.noon, []⟩,
   ⟨reading% Bible.TwoKingsElisha.noon, []⟩,
   ⟨reading% Bible.TwoKingsElisha.noon, []⟩,
-  ⟨reading% Bible.TwoKingsElisha.noon, []⟩,
+  ⟨reading% Bible.NewMoonAndSabbath.visit, [reading% Bible.TwoKingsElisha.noon]⟩,
   ⟨reading% Bible.TwoKingsElisha.noon, []⟩,
   ⟨reading% Bible.TwoKingsElisha.staff, []⟩,
   ⟨reading% Bible.TwoKingsElisha.staff, []⟩,
@@ -297,7 +304,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsJehu.revolted, []⟩,
   ⟨reading% Bible.TwoKingsJehu.revolted, []⟩,
   ⟨reading% Bible.ErrorAgreements.errorTerm, [reading% Bible.TwoKingsJehu.revolted]⟩,
-  ⟨reading% Bible.TwoKingsJehu.revolted, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsJehu.revolted]⟩,
   ⟨reading% Bible.TwoKingsJehu.revolted, []⟩,
   ⟨reading% Bible.ChronicleParallels.ages, [reading% Bible.TwoKingsJehu.oneYear, reading% Bible.TwoKingsJehu.mageddo]⟩,
   ⟨reading% Bible.ChronicleParallels.ages, [reading% Bible.TwoKingsJehu.oneYear]⟩,
@@ -380,7 +387,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsJehu.fourthGeneration, []⟩,
   ⟨reading% Bible.KingsWaters.succession, [reading% Bible.SamuelWaters.territory, reading% Bible.TwoKingsJehu.jehu]⟩,
   ⟨reading% Bible.JordanHistory.directions, [reading% Bible.TwoKingsJehu.jehu]⟩,
-  ⟨reading% Bible.TwoKingsJehu.jehu, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsJehu.jehu]⟩,
   ⟨reading% Bible.TwoKingsJehu.jehu, []⟩,
   ⟨reading% Bible.TwoKingsJehu.jehu, []⟩
 ]
@@ -390,11 +397,11 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsJehu.hidden, []⟩,
   ⟨reading% Bible.TwoKingsJehu.hidden, []⟩,
   ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
+  ⟨reading% Bible.MerchantsAndGuards.relief, [reading% Bible.TwoKingsJehu.thirds]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.relief, [reading% Bible.MerchantsAndGuards.thirds, reading% Bible.TwoKingsJehu.thirds]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.relief, [reading% Bible.MerchantsAndGuards.thirds, reading% Bible.TwoKingsJehu.thirds]⟩,
   ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
-  ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
-  ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
-  ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
-  ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
+  ⟨reading% Bible.MerchantsAndGuards.relief, [reading% Bible.MerchantsAndGuards.thirds, reading% Bible.TwoKingsJehu.thirds]⟩,
   ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
   ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
   ⟨reading% Bible.TwoKingsJehu.thirds, []⟩,
@@ -428,7 +435,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsSamaria.priests, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.slainBy, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.slainBy, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.slainBy, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.slainBy]⟩,
   ⟨reading% Bible.TwoKingsSamaria.slainBy, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.slainBy, []⟩
 ]
@@ -441,11 +448,11 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsSamaria.asDust, []⟩,
   ⟨reading% Bible.TemplesAndTorrents.precedent, [reading% Bible.TwoKingsSamaria.asDust]⟩,
   ⟨reading% Bible.TwoKingsSamaria.asDust, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.asDust, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.asDust]⟩,
   ⟨reading% Bible.TwoKingsSamaria.asDust, [reading% Bible.TwoKingsSamaria.fourth]⟩,
   ⟨reading% Bible.TwoKingsSamaria.sixteen, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.sixteen, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.sixteen, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.RoyalAnnals.war, reading% Bible.TwoKingsSamaria.sixteen]⟩,
   ⟨reading% Bible.TwoKingsSamaria.sixteen, []⟩,
   ⟨reading% Bible.TwoKingsAgreements.threeIllnesses, [reading% Bible.TwoKingsAgreements.rebuke, reading% Bible.TwoKingsAgreements.lastIllness, reading% Bible.TwoKingsSamaria.threeTimes]⟩,
   ⟨reading% Bible.TwoKingsSamaria.threeTimes, []⟩,
@@ -476,10 +483,10 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsSamaria.fourHundred, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fourHundred, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fourHundred, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.fourHundred, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.RoyalAnnals.war, reading% Bible.TwoKingsSamaria.fourHundred]⟩,
   ⟨reading% Bible.TwoKingsSamaria.fourHundred, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fifteen, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.fifteen, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.fifteen]⟩,
   ⟨reading% Bible.TwoKingsSamaria.fifteen, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fifteen, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fifteen, []⟩,
@@ -489,7 +496,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.Agreements.third_call, [reading% Bible.ShoreBoundaries.prophet, reading% Bible.TwoKingsSamaria.jeroboamTwo]⟩,
   ⟨reading% Bible.TwoKingsSamaria.jeroboamTwo, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.jeroboamTwo, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.zacharias, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.zacharias]⟩,
   ⟨reading% Bible.TwoKingsSamaria.zacharias, []⟩
 ]
 
@@ -499,37 +506,37 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsSamaria.azarias, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.azarias, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.azarias, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.azarias]⟩,
   ⟨reading% Bible.TwoKingsSamaria.azarias, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.azarias, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fourth, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fourth, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.fourth, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.fourth, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.fourth]⟩,
   ⟨reading% Bible.TwoKingsSamaria.fourth, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.sellum, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.sellum, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.sellum]⟩,
   ⟨reading% Bible.TwoKingsSamaria.sellum, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.sellum, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.phul, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.phul, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.phul, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.phul, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.phul, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.phul]⟩,
   ⟨reading% Bible.TwoKingsSamaria.phul, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.phaceia, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.phaceia, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.phaceia, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.phaceia, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.phaceia]⟩,
   ⟨reading% Bible.TwoKingsSamaria.slain, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.slain, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.slain, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.slain, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.slain, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.slain]⟩,
   ⟨reading% Bible.TwoKingsSamaria.joatham, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.joatham, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.joatham, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.joatham, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.joatham, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.joatham]⟩,
   ⟨reading% Bible.TwoKingsSamaria.joatham, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.joatham, []⟩
 ]
@@ -551,9 +558,9 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsSamaria.altarMoved, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.altarMoved, []⟩,
   ⟨reading% Bible.TwoKingsSamaria.altarMoved, []⟩,
-  ⟨reading% Bible.LakeNames.supports, [reading% Bible.TempleSea.moved, reading% Bible.TwoKingsSamaria.cutOff]⟩,
-  ⟨reading% Bible.TwoKingsSamaria.cutOff, []⟩,
-  ⟨reading% Bible.TwoKingsSamaria.cutOff, []⟩,
+  ⟨reading% Bible.LakeNames.supports, [reading% Bible.SupportsInTheCourt.changes, reading% Bible.SupportsInTheCourt.twoRemovals, reading% Bible.TempleSea.moved, reading% Bible.TwoKingsSamaria.cutOff]⟩,
+  ⟨reading% Bible.MerchantsAndGuards.musach, [reading% Bible.TwoKingsSamaria.cutOff]⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsSamaria.cutOff]⟩,
   ⟨reading% Bible.TwoKingsSamaria.cutOff, []⟩
 ]
 
@@ -656,7 +663,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsHezekiah.threeKings, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.threeKings, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.notGods, []⟩,
-  ⟨reading% Bible.TwoKingsHezekiah.notGods, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.depths, [reading% Bible.TwoKingsHezekiah.notGods]⟩,
   ⟨reading% Bible.TwoKingsHezekiah.notGods, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.notGods, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.notGods, []⟩,
@@ -701,7 +708,7 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsHezekiah.inMyDays, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.inMyDays, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.inMyDays, []⟩,
-  ⟨reading% Bible.SirachWaters.city, [reading% Bible.TempleWaters.waterworks, reading% Bible.TwoKingsHezekiah.conduit]⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.RoyalAnnals.water, reading% Bible.SirachWaters.city, reading% Bible.TempleWaters.waterworks, reading% Bible.TwoKingsHezekiah.conduit]⟩,
   ⟨reading% Bible.TwoKingsHezekiah.conduit, []⟩
 ]
 
@@ -722,15 +729,15 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.wiped, []⟩,
   ⟨reading% Bible.TwoKingsExile.wiped, []⟩,
   ⟨reading% Bible.TwoKingsAgreements.noShare, [reading% Bible.TwoKingsAgreements.hatred, reading% Bible.TwoKingsAgreements.order, reading% Bible.TwoKingsExile.garden, reading% Bible.TwoSamuelAgreements.noShare]⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsExile.garden]⟩,
   ⟨reading% Bible.TwoKingsExile.garden, []⟩,
-  ⟨reading% Bible.TwoKingsExile.garden, []⟩,
   ⟨reading% Bible.TwoKingsExile.amon, []⟩,
   ⟨reading% Bible.TwoKingsExile.amon, []⟩,
   ⟨reading% Bible.TwoKingsExile.amon, []⟩,
   ⟨reading% Bible.TwoKingsExile.amon, []⟩,
   ⟨reading% Bible.TwoKingsExile.avenged, []⟩,
   ⟨reading% Bible.TwoKingsExile.avenged, []⟩,
-  ⟨reading% Bible.TwoKingsExile.avenged, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsExile.avenged]⟩,
   ⟨reading% Bible.TwoKingsExile.garden, [reading% Bible.TwoKingsExile.avenged]⟩
 ]
 
@@ -778,14 +785,14 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.spared, []⟩,
   ⟨reading% Bible.TwoKingsExile.spared, []⟩,
   ⟨reading% Bible.TwoKingsExile.spared, []⟩,
-  ⟨reading% Bible.FestivalAgreements.ownTime, [reading% Bible.TwoKingsExile.pasch]⟩,
-  ⟨reading% Bible.TwoKingsExile.pasch, []⟩,
-  ⟨reading% Bible.TwoKingsExile.pasch, []⟩,
+  ⟨reading% Bible.FestivalAgreements.ownTime, [reading% Bible.FirstAndSecondPassover.unlike, reading% Bible.TwoKingsExile.pasch]⟩,
+  ⟨reading% Bible.FirstAndSecondPassover.unlike, [reading% Bible.TwoKingsExile.pasch]⟩,
+  ⟨reading% Bible.FirstAndSecondPassover.unlike, [reading% Bible.TwoKingsExile.pasch]⟩,
+  ⟨reading% Bible.HiddenImages.contexts, [reading% Bible.TwoKingsExile.likeNone]⟩,
   ⟨reading% Bible.TwoKingsExile.likeNone, []⟩,
   ⟨reading% Bible.TwoKingsExile.likeNone, []⟩,
   ⟨reading% Bible.TwoKingsExile.likeNone, []⟩,
-  ⟨reading% Bible.TwoKingsExile.likeNone, []⟩,
-  ⟨reading% Bible.TwoKingsExile.mageddo, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsExile.mageddo]⟩,
   ⟨reading% Bible.Euphrates.place, [reading% Bible.MegiddoLament.twoKings, reading% Bible.MegiddoLament.journeys, reading% Bible.TwoKingsExile.inPeace, reading% Bible.TwoKingsExile.mageddo]⟩,
   ⟨reading% Bible.MegiddoLament.journeys, [reading% Bible.RecordsAndPrayers.firstToReign, reading% Bible.TwoKingsExile.inPeace, reading% Bible.TwoKingsExile.mageddo, reading% Bible.TwoKingsExile.threeMonths]⟩,
   ⟨reading% Bible.RecordsAndPrayers.firstToReign, [reading% Bible.TempleAgreements.ages, reading% Bible.TwoKingsExile.threeMonths, reading% Bible.TwoKingsExile.sedecias]⟩,
@@ -802,7 +809,7 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.rovers, []⟩,
   ⟨reading% Bible.TwoKingsExile.rovers, []⟩,
   ⟨reading% Bible.TwoKingsExile.rovers, []⟩,
-  ⟨reading% Bible.TwoKingsExile.rovers, []⟩,
+  ⟨reading% Bible.RoyalAnnals.secondBook, [reading% Bible.TwoKingsExile.rovers]⟩,
   ⟨reading% Bible.TwoKingsExile.rovers, []⟩,
   ⟨reading% Bible.Euphrates.endpoints, [reading% Bible.TwoKingsExile.rovers]⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.joachin, [reading% Bible.TwoKingsExile.joachin]⟩,
@@ -833,7 +840,7 @@ def chapter25 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.left, []⟩,
   ⟨reading% Bible.TwoKingsExile.left, []⟩,
   ⟨reading% Bible.TwoKingsExile.left, []⟩,
-  ⟨reading% Bible.LakeNames.bronze, [reading% Bible.TempleSea.removal, reading% Bible.TwoKingsExile.pillars]⟩,
+  ⟨reading% Bible.LakeNames.bronze, [reading% Bible.SupportsInTheCourt.twoRemovals, reading% Bible.TempleSea.removal, reading% Bible.TwoKingsExile.pillars]⟩,
   ⟨reading% Bible.TwoKingsExile.pillars, []⟩,
   ⟨reading% Bible.TwoKingsExile.pillars, []⟩,
   ⟨reading% Bible.LakeNames.bronze, [reading% Bible.TempleSea.inventory, reading% Bible.TwoKingsExile.pillars]⟩,

@@ -2,7 +2,9 @@
 import Register.Index
 import Canon.Books.B2Ma
 import Bible.ArkAndShore
+import Bible.BoothsAndDedication
 import Bible.CoastalLetters
+import Bible.FeastOfUnleavenedBread
 import Bible.Fleets
 import Bible.HarbourRoutes
 import Bible.LawAndHistory
@@ -13,6 +15,7 @@ import Bible.NationsAndSanctuary
 import Bible.NehemiasFire
 import Bible.Nephthar
 import Bible.Readings
+import Bible.RestUnderAttack
 import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.Unless
@@ -33,7 +36,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.NehemiasFire.greeting, []⟩,
   ⟨reading% Bible.NehemiasFire.twoNumbers, []⟩,
   ⟨reading% Bible.NehemiasFire.twoNumbers, []⟩,
-  ⟨reading% Bible.NehemiasFire.twoNumbers, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.NehemiasFire.twoNumbers]⟩,
   ⟨reading% Bible.NehemiasFire.twoNumbers, [reading% Bible.NehemiasFire.teacher]⟩,
   ⟨reading% Bible.NehemiasFire.teacher, []⟩,
   ⟨reading% Bible.NehemiasFire.teacher, []⟩,
@@ -42,7 +45,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.MachabeesTestimony.twoReports, [reading% Bible.NehemiasFire.nanea]⟩,
   ⟨reading% Bible.MachabeesTestimony.twoReports, [reading% Bible.NehemiasFire.nanea]⟩,
   ⟨reading% Bible.NehemiasFire.nanea, []⟩,
-  ⟨reading% Bible.NehemiasFire.pit, [reading% Bible.Nephthar.pit]⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.NehemiasFire.pit, reading% Bible.Nephthar.pit]⟩,
   ⟨reading% Bible.NehemiasFire.pit, [reading% Bible.Nephthar.pit]⟩,
   ⟨reading% Bible.NehemiasFire.pit, [reading% Bible.NehemiasFire.remainder, reading% Bible.Nephthar.pit, reading% Bible.Nephthar.order]⟩,
   ⟨reading% Bible.NehemiasFire.pit, [reading% Bible.NehemiasFire.remainder, reading% Bible.Nephthar.order, reading% Bible.Nephthar.remainder]⟩,
@@ -83,7 +86,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.NehemiasFire.expectation, []⟩,
   ⟨reading% Bible.NehemiasFire.expectation, []⟩,
   ⟨reading% Bible.NehemiasFire.expectation, []⟩,
-  ⟨reading% Bible.NehemiasFire.abridgment, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.NehemiasFire.abridgment]⟩,
   ⟨reading% Bible.NehemiasFire.abridgment, []⟩,
   ⟨reading% Bible.NehemiasFire.abridgment, []⟩,
   ⟨reading% Bible.NehemiasFire.abridgment, []⟩,
@@ -220,7 +223,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.NehemiasFire.seaOnFoot, []⟩,
   ⟨reading% Bible.NehemiasFire.seaOnFoot, []⟩,
   ⟨reading% Bible.NehemiasFire.withdrawal, []⟩,
-  ⟨reading% Bible.NehemiasFire.withdrawal, []⟩,
+  ⟨reading% Bible.NehemiasFire.withdrawal, [reading% Bible.RestUnderAttack.hidden]⟩,
   ⟨reading% Bible.NehemiasFire.withdrawal, []⟩,
   ⟨reading% Bible.NehemiasFire.withdrawal, []⟩
 ]
@@ -231,12 +234,12 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.MachabeesTestimony.twoTitles, []⟩,
   ⟨reading% Bible.MachabeesTestimony.twoTitles, [reading% Bible.NationsAndSanctuary.decree]⟩,
   ⟨reading% Bible.MachabeesTestimony.twoTitles, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.twoTitles, [reading% Bible.MachabeesTestimony.privateObservance]⟩,
-  ⟨reading% Bible.MachabeesTestimony.privateObservance, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.constraint, [reading% Bible.MachabeesTestimony.twoTitles, reading% Bible.MachabeesTestimony.privateObservance, reading% Bible.RestUnderAttack.hidden]⟩,
+  ⟨reading% Bible.BoothsAndDedication.constraint, [reading% Bible.MachabeesTestimony.privateObservance]⟩,
   ⟨reading% Bible.MachabeesTestimony.privateObservance, [reading% Bible.NationsAndSanctuary.decree]⟩,
   ⟨reading% Bible.MachabeesTestimony.privateObservance, [reading% Bible.NationsAndSanctuary.decree]⟩,
   ⟨reading% Bible.MachabeesTestimony.privateObservance, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.privateObservance, []⟩,
+  ⟨reading% Bible.MachabeesTestimony.privateObservance, [reading% Bible.RestUnderAttack.hidden]⟩,
   ⟨reading% Bible.MachabeesTestimony.interruption, []⟩,
   ⟨reading% Bible.MachabeesTestimony.interruption, []⟩,
   ⟨reading% Bible.MachabeesTestimony.interruption, []⟩,
@@ -330,9 +333,9 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.MachabeesTestimony.divisions, []⟩,
   ⟨reading% Bible.MachabeesTestimony.divisions, [reading% Bible.MachabeesTestimony.sabbath]⟩,
   ⟨reading% Bible.MachabeesTestimony.sabbath, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.sabbath, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.sabbath, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.sabbath, []⟩,
+  ⟨reading% Bible.MachabeesTestimony.sabbath, [reading% Bible.RestUnderAttack.following]⟩,
+  ⟨reading% Bible.MachabeesTestimony.sabbath, [reading% Bible.RestUnderAttack.following]⟩,
+  ⟨reading% Bible.MachabeesTestimony.sabbath, [reading% Bible.RestUnderAttack.following]⟩,
   ⟨reading% Bible.MachabeesTestimony.sabbath, []⟩,
   ⟨reading% Bible.MachabeesTestimony.division, []⟩,
   ⟨reading% Bible.MachabeesTestimony.division, []⟩,
@@ -380,10 +383,10 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.MachabeesTestimony.commonDate, []⟩,
   ⟨reading% Bible.MachabeesTestimony.commonDate, []⟩,
   ⟨reading% Bible.MachabeesTestimony.commonDate, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.MachabeesTestimony.commonDate]⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.MachabeesTestimony.commonDate]⟩,
   ⟨reading% Bible.MachabeesTestimony.commonDate, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.commonDate, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.commonDate, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.commonDate, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.casleu, [reading% Bible.MachabeesTestimony.commonDate]⟩,
   ⟨reading% Bible.MachabeesTestimony.appointments, []⟩,
   ⟨reading% Bible.MachabeesTestimony.appointments, []⟩,
   ⟨reading% Bible.MachabeesTestimony.appointments, []⟩,
@@ -437,7 +440,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.MachabeesTestimony.bearers, []⟩,
   ⟨reading% Bible.MachabeesTestimony.bearers, []⟩,
   ⟨reading% Bible.MachabeesTestimony.bearers, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.bearers, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.letters, [reading% Bible.MachabeesTestimony.bearers]⟩,
   ⟨reading% Bible.MachabeesTestimony.royalReply, []⟩,
   ⟨reading% Bible.MachabeesTestimony.royalReply, []⟩,
   ⟨reading% Bible.MachabeesTestimony.royalReply, []⟩,
@@ -446,15 +449,15 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.MachabeesTestimony.safeConduct, []⟩,
   ⟨reading% Bible.MachabeesTestimony.safeConduct, []⟩,
   ⟨reading% Bible.MachabeesTestimony.safeConduct, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.letters, [reading% Bible.MachabeesTestimony.safeConduct]⟩,
   ⟨reading% Bible.MachabeesTestimony.safeConduct, []⟩,
   ⟨reading% Bible.MachabeesTestimony.safeConduct, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.safeConduct, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.safeConduct, [reading% Bible.MachabeesTestimony.romanLetter]⟩,
+  ⟨reading% Bible.BoothsAndDedication.letters, [reading% Bible.MachabeesTestimony.safeConduct, reading% Bible.MachabeesTestimony.romanLetter]⟩,
   ⟨reading% Bible.MachabeesTestimony.romanLetter, []⟩,
   ⟨reading% Bible.MachabeesTestimony.romanLetter, []⟩,
   ⟨reading% Bible.MachabeesTestimony.romanLetter, []⟩,
   ⟨reading% Bible.MachabeesTestimony.romanLetter, []⟩,
-  ⟨reading% Bible.MachabeesTestimony.romanLetter, []⟩
+  ⟨reading% Bible.BoothsAndDedication.letters, [reading% Bible.MachabeesTestimony.romanLetter]⟩
 ]
 
 def chapter12 : Array Bundle := #[
@@ -488,15 +491,15 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.MachabeesPeace.testimony, []⟩,
   ⟨reading% Bible.MachabeesPeace.testimony, []⟩,
   ⟨reading% Bible.MachabeesPeace.testimony, []⟩,
-  ⟨reading% Bible.MachabeesPeace.testimony, []⟩,
-  ⟨reading% Bible.MachabeesPeace.horseman, [reading% Bible.WordsOverWater.pentecost]⟩,
+  ⟨reading% Bible.FeastOfUnleavenedBread.pentecost, [reading% Bible.MachabeesPeace.testimony]⟩,
+  ⟨reading% Bible.FeastOfUnleavenedBread.pentecost, [reading% Bible.MachabeesPeace.horseman, reading% Bible.WordsOverWater.pentecost]⟩,
   ⟨reading% Bible.MachabeesPeace.horseman, []⟩,
   ⟨reading% Bible.MachabeesPeace.horseman, []⟩,
   ⟨reading% Bible.MachabeesPeace.horseman, []⟩,
   ⟨reading% Bible.MachabeesPeace.discovery, []⟩,
   ⟨reading% Bible.MachabeesPeace.discovery, []⟩,
-  ⟨reading% Bible.MachabeesPeace.discovery, []⟩,
-  ⟨reading% Bible.MachabeesPeace.discovery, []⟩,
+  ⟨reading% Bible.MachabeesPeace.discovery, [reading% Bible.RestUnderAttack.following]⟩,
+  ⟨reading% Bible.MachabeesPeace.discovery, [reading% Bible.RestUnderAttack.following]⟩,
   ⟨reading% Bible.MachabeesPeace.discovery, [reading% Bible.Nephthar.finding]⟩,
   ⟨reading% Bible.MachabeesPeace.discovery, [reading% Bible.MachabeesPeace.prayer, reading% Bible.Nephthar.finding]⟩,
   ⟨reading% Bible.MachabeesPeace.prayer, [reading% Bible.Nephthar.finding]⟩,
@@ -585,10 +588,10 @@ def chapter14 : Array Bundle := #[
 ]
 
 def chapter15 : Array Bundle := #[
-  ⟨reading% Bible.MachabeesPeace.commands, []⟩,
-  ⟨reading% Bible.MachabeesPeace.commands, []⟩,
-  ⟨reading% Bible.MachabeesPeace.commands, []⟩,
-  ⟨reading% Bible.MachabeesPeace.commands, []⟩,
+  ⟨reading% Bible.MachabeesPeace.commands, [reading% Bible.RestUnderAttack.hidden]⟩,
+  ⟨reading% Bible.MachabeesPeace.commands, [reading% Bible.RestUnderAttack.hidden]⟩,
+  ⟨reading% Bible.MachabeesPeace.commands, [reading% Bible.RestUnderAttack.hidden]⟩,
+  ⟨reading% Bible.MachabeesPeace.commands, [reading% Bible.RestUnderAttack.hidden]⟩,
   ⟨reading% Bible.MachabeesPeace.commands, []⟩,
   ⟨reading% Bible.MachabeesPeace.prediction, []⟩,
   ⟨reading% Bible.MachabeesPeace.prediction, []⟩,

@@ -20,8 +20,10 @@ import Bible.Wisdom
 import Bible.WisdomAndCraft
 import Bible.WisdomAndJustice
 import Bible.WisdomAndMemory
+import Bible.WisdomAndTheDepths
 import Bible.WisdomAtTheSea
 import Bible.WisdomVoyage
+import Bible.WordsForWrongdoing
 
 namespace Bible.Register.BWis
 
@@ -42,13 +44,13 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.WisdomAndJustice.quietSpeech, []⟩,
   ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩,
   ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩,
-  ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩,
+  ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, [reading% Bible.WisdomAndTheDepths.whoSays]⟩,
   ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩,
   ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.WisdomAndJustice.unseenReturn, []⟩,
+  ⟨reading% Bible.WisdomAndJustice.unseenReturn, [reading% Bible.WisdomAndTheDepths.whoSays]⟩,
   ⟨reading% Bible.WisdomAndJustice.unseenReturn, []⟩,
   ⟨reading% Bible.WisdomAndJustice.unseenReturn, [reading% Bible.WisdomVoyage.trail]⟩,
   ⟨reading% Bible.WisdomAndJustice.unseenReturn, []⟩,
@@ -71,7 +73,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.WisdomAndJustice.proposedExperiment, []⟩,
   ⟨reading% Bible.WisdomAndJustice.proposedExperiment, []⟩,
   ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩,
-  ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩,
+  ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, [reading% Bible.WordsForWrongdoing.voices]⟩,
   ⟨reading% Bible.WisdomAndJustice.sourceOfDeath, []⟩
 ]
 
@@ -134,7 +136,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.ArkAndShore.traces, [reading% Bible.WisdomAndJustice.threeTrails, reading% Bible.WisdomVoyage.trail]⟩,
   ⟨reading% Bible.WisdomAndJustice.threeTrails, []⟩,
   ⟨reading% Bible.WisdomAndJustice.retraction, [reading% Bible.WisdomAndJustice.threeTrails]⟩,
-  ⟨reading% Bible.WisdomAndJustice.retraction, [reading% Bible.WisdomAndJustice.threeTrails]⟩,
+  ⟨reading% Bible.WisdomAndJustice.retraction, [reading% Bible.WisdomAndJustice.threeTrails, reading% Bible.WisdomAndTheDepths.whoSays]⟩,
   ⟨reading% Bible.StormWisdom.judgment, [reading% Bible.WisdomAndJustice.threeTrails, reading% Bible.WisdomAndJustice.durationOfHope, reading% Bible.WisdomVoyage.storm]⟩,
   ⟨reading% Bible.WisdomAndJustice.durationOfHope, []⟩,
   ⟨reading% Bible.WisdomAndJustice.durationOfHope, []⟩,
@@ -274,8 +276,8 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.WisdomAndMemory.servantAndSea, []⟩,
   ⟨reading% Bible.WisdomAndMemory.servantAndSea, []⟩,
   ⟨reading% Bible.WisdomAndMemory.servantAndSea, []⟩,
-  ⟨reading% Bible.RedSea.voices, [reading% Bible.SeaCrossings.path, reading% Bible.WisdomAndMemory.servantAndSea]⟩,
-  ⟨reading% Bible.RedSea.voices, [reading% Bible.WisdomAndMemory.servantAndSea]⟩,
+  ⟨reading% Bible.RedSea.voices, [reading% Bible.SeaCrossings.path, reading% Bible.WisdomAndMemory.servantAndSea, reading% Bible.WisdomAndTheDepths.redSea]⟩,
+  ⟨reading% Bible.RedSea.voices, [reading% Bible.WisdomAndMemory.servantAndSea, reading% Bible.WisdomAndTheDepths.redSea]⟩,
   ⟨reading% Bible.RedSea.voices, [reading% Bible.WisdomAndMemory.servantAndSea]⟩,
   ⟨reading% Bible.RedSea.voices, [reading% Bible.WisdomAndMemory.servantAndSea]⟩
 ]
@@ -463,7 +465,7 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.WisdomAtTheSea.failedPromise, []⟩,
   ⟨reading% Bible.WisdomAtTheSea.failedPromise, []⟩,
   ⟨reading% Bible.WisdomAtTheSea.failedPromise, []⟩,
-  ⟨reading% Bible.WisdomAtTheSea.sounds, []⟩,
+  ⟨reading% Bible.WisdomAndTheDepths.redSea, [reading% Bible.WisdomAtTheSea.sounds]⟩,
   ⟨reading% Bible.WisdomAtTheSea.sounds, []⟩,
   ⟨reading% Bible.WisdomAtTheSea.unlockedPrison, [reading% Bible.WisdomAtTheSea.sounds]⟩,
   ⟨reading% Bible.WisdomAtTheSea.unlockedPrison, [reading% Bible.WisdomAtTheSea.sounds]⟩,

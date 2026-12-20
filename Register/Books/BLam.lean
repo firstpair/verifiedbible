@@ -11,6 +11,7 @@ import Bible.MarineAgreements
 import Bible.Parallels
 import Bible.PrayerInThePsalms
 import Bible.PropheticWaters
+import Bible.SignAndSanctuary
 import Bible.WaterReadings
 import Bible.Wisdom
 import Bible.WordsInThePsalms
@@ -28,7 +29,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.LamentAgreements.replies, [reading% Bible.Lamentations.exile]⟩,
   ⟨reading% Bible.LamentAgreements.scroll, [reading% Bible.Lamentations.confession]⟩,
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
-  ⟨reading% Bible.LamentVoices.treasures, []⟩,
+  ⟨reading% Bible.LamentVoices.treasures, [reading% Bible.SignAndSanctuary.times]⟩,
   ⟨reading% Bible.Lamentations.confession, []⟩,
   ⟨reading% Bible.Lamentations.comfort, []⟩,
   ⟨reading% Bible.CityInLament.entry, [reading% Bible.LamentAgreements.gloss, reading% Bible.WordsOfLament.twoGlosses]⟩,
@@ -52,7 +53,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.CityInLament.glory, [reading% Bible.LamentAgreements.thousands]⟩,
   ⟨reading% Bible.LamentVoices.noise, []⟩,
   ⟨reading% Bible.LamentVoices.noise, []⟩,
-  ⟨reading% Bible.LamentVoices.noise, []⟩,
+  ⟨reading% Bible.LamentVoices.noise, [reading% Bible.SignAndSanctuary.times]⟩,
   ⟨reading% Bible.LamentVoices.noise, []⟩,
   ⟨reading% Bible.LamentVoices.visions, []⟩,
   ⟨reading% Bible.LamentVoices.visions, []⟩,

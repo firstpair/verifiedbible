@@ -17,4 +17,9 @@ namespace Bible.Concordance.Pages
 
 def Y0 : List Profile := [Profiles.«yeshanah-gate», Profiles.«yiron», Profiles.«young-man-linen», Profiles.«young-man-tomb», Profiles.«younger-son»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem Y0_subjects : Y0.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

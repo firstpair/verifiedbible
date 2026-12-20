@@ -3,16 +3,19 @@ import Register.Index
 import Canon.Books.BEzr
 import Bible.AlternativeAgreements
 import Bible.BeyondTheRiver
+import Bible.BoothsAndDedication
 import Bible.ChronicleParallels
 import Bible.Conclusions
 import Bible.EasternAgreements
 import Bible.EzraReturn
 import Bible.EzraScribe
+import Bible.FeastOfUnleavenedBread
 import Bible.Gates
 import Bible.HebrewsPriesthood
 import Bible.IsaiahInDiscussion
 import Bible.LawAndHistory
 import Bible.NamesOfTheReturn
+import Bible.NewMoonAndSabbath
 import Bible.Parallels
 import Bible.Readings
 import Bible.RecordsAndPrayers
@@ -22,6 +25,7 @@ import Bible.ShoreBoundaries
 import Bible.TempleSpeakers
 import Bible.TempleWaters
 import Bible.TwoChroniclesCaptivity
+import Bible.UrimAndThummim
 import Bible.WordsInTwoTongues
 
 namespace Bible.Register.BEzr
@@ -105,8 +109,8 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.HebrewsPriesthood.overTheArk, reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.assembly]⟩,
+  ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.assembly, reading% Bible.UrimAndThummim.untilThen]⟩,
+  ⟨reading% Bible.EzraReturn.noRecord, [reading% Bible.ReturnRolls.assembly, reading% Bible.UrimAndThummim.awaiting, reading% Bible.UrimAndThummim.untilThen]⟩,
   ⟨reading% Bible.EzraReturn.total, [reading% Bible.LawAndHistory.returnees, reading% Bible.Parallels.interval, reading% Bible.ReturnRolls.assembly, reading% Bible.ReturnRolls.servants]⟩,
   ⟨reading% Bible.EzraReturn.total, [reading% Bible.LawAndHistory.returnees, reading% Bible.LawAndHistory.singers, reading% Bible.ReturnRolls.assembly, reading% Bible.ReturnRolls.servants]⟩,
   ⟨reading% Bible.EzraReturn.total, [reading% Bible.ReturnRolls.assembly, reading% Bible.ReturnRolls.servants]⟩,
@@ -120,8 +124,8 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, [reading% Bible.NamesOfTheReturn.vessels, reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
-  ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
-  ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.reading, [reading% Bible.EzraReturn.altarFirst]⟩,
+  ⟨reading% Bible.EzraReturn.altarFirst, [reading% Bible.NewMoonAndSabbath.offerings]⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.twenty, [reading% Bible.Gates.cedar, reading% Bible.ShoreBoundaries.cedar, reading% Bible.TempleWaters.timber]⟩,
   ⟨reading% Bible.EzraReturn.twenty, [reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleWaters.timber]⟩,
@@ -201,7 +205,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.phase, []⟩,
   ⟨reading% Bible.EzraReturn.phase, []⟩,
   ⟨reading% Bible.EzraReturn.phase, []⟩,
-  ⟨reading% Bible.EzraReturn.phase, []⟩
+  ⟨reading% Bible.EzraReturn.phase, [reading% Bible.FeastOfUnleavenedBread.extraWeek]⟩
 ]
 
 def chapter7 : Array Bundle := #[

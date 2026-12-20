@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BEcc
 import Bible.AlternativeAgreements
+import Bible.DescentAndReturn
 import Bible.Fishing
 import Bible.GateAndGiftAgreements
 import Bible.Kohelet
@@ -205,14 +206,14 @@ def chapter8 : Array Bundle := #[
 def chapter9 : Array Bundle := #[
   ⟨reading% Bible.Preacher.commonFate, []⟩,
   ⟨reading% Bible.Preacher.commonFate, [reading% Bible.PreacherAgreements.mortality]⟩,
-  ⟨reading% Bible.Preacher.commonFate, []⟩,
+  ⟨reading% Bible.DescentAndReturn.escape, [reading% Bible.Preacher.commonFate]⟩,
   ⟨reading% Bible.Preacher.commonFate, []⟩,
   ⟨reading% Bible.Preacher.opportunity, [reading% Bible.PreacherAgreements.living, reading% Bible.SamuelParallels.fatherOfBenaiah]⟩,
   ⟨reading% Bible.Preacher.opportunity, [reading% Bible.PreacherAgreements.memory]⟩,
   ⟨reading% Bible.Preacher.opportunity, []⟩,
   ⟨reading% Bible.Preacher.opportunity, []⟩,
   ⟨reading% Bible.Preacher.opportunity, [reading% Bible.PreacherAgreements.trade, reading% Bible.PreacherAgreements.swimming]⟩,
-  ⟨reading% Bible.Preacher.opportunity, []⟩,
+  ⟨reading% Bible.DescentAndReturn.escape, [reading% Bible.Preacher.opportunity]⟩,
   ⟨reading% Bible.Preacher.race, []⟩,
   ⟨reading% Bible.Fishing.surprise, [reading% Bible.Preacher.race]⟩,
   ⟨reading% Bible.Preacher.city, []⟩,

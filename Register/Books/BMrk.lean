@@ -6,11 +6,15 @@ import Bible.BaptismQuestion
 import Bible.CoastReadings
 import Bible.Conditions
 import Bible.CupAndPitcher
+import Bible.DayOrWeek
+import Bible.DisputesOnTheSabbath
 import Bible.FishingAccounts
+import Bible.FormsOfAddress
 import Bible.Galilee
 import Bible.GalileeMeals
 import Bible.GospelBoats
 import Bible.GospelReadings
+import Bible.GreekWordsForTheDepths
 import Bible.JohnShore
 import Bible.JordanGospels
 import Bible.LakeNames
@@ -38,6 +42,8 @@ import Bible.RomansGreetings
 import Bible.SeaJourneys
 import Bible.ShipAccounts
 import Bible.ShipNames
+import Bible.TemptationAndAccusation
+import Bible.TheRoomAndTheFeast
 import Bible.Unless
 
 namespace Bible.Register.BMrk
@@ -66,7 +72,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Galilee.call, [reading% Bible.MarkDesert.boats, reading% Bible.SeaJourneys.hired_hands]⟩,
   ⟨reading% Bible.JohnShore.seven, [reading% Bible.MarkDesert.boats, reading% Bible.MarkDesert.house, reading% Bible.SeaJourneys.hired_hands, reading% Bible.ShipAccounts.partners]⟩,
   ⟨reading% Bible.MarkDesert.boats, [reading% Bible.SeaJourneys.hired_hands, reading% Bible.ShipAccounts.partners]⟩,
-  ⟨reading% Bible.MarkDesert.synagogue, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.reading, [reading% Bible.MarkDesert.synagogue]⟩,
   ⟨reading% Bible.MarkDesert.synagogue, []⟩,
   ⟨reading% Bible.MarkDesert.synagogue, []⟩,
   ⟨reading% Bible.MarkDesert.synagogue, []⟩,
@@ -116,19 +122,19 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.MarkHouse.fast, []⟩,
   ⟨reading% Bible.MarkHouse.losses, []⟩,
   ⟨reading% Bible.MarkHouse.losses, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.field, [reading% Bible.MarkHouse.bread]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.field, [reading% Bible.MarkHouse.bread]⟩,
   ⟨reading% Bible.MarkHouse.bread, []⟩,
   ⟨reading% Bible.MarkHouse.bread, []⟩,
-  ⟨reading% Bible.MarkHouse.bread, []⟩,
-  ⟨reading% Bible.MarkHouse.bread, []⟩,
-  ⟨reading% Bible.MarkHouse.purpose, []⟩,
-  ⟨reading% Bible.MarkHouse.purpose, []⟩
+  ⟨reading% Bible.DisputesOnTheSabbath.field, [reading% Bible.MarkHouse.purpose]⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.field, [reading% Bible.MarkHouse.purpose]⟩
 ]
 
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.MarkHouse.watchers, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.MarkHouse.watchers]⟩,
   ⟨reading% Bible.MarkHouse.watchers, []⟩,
-  ⟨reading% Bible.MarkHouse.watchers, []⟩,
-  ⟨reading% Bible.MarkHouse.watchers, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.pit, [reading% Bible.MarkHouse.watchers]⟩,
   ⟨reading% Bible.MarkHouse.watchers, []⟩,
   ⟨reading% Bible.MarkHouse.watchers, []⟩,
   ⟨reading% Bible.Galilee.precaution, [reading% Bible.LakeNames.crowd, reading% Bible.MarkHouse.littleShip]⟩,
@@ -146,11 +152,11 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.LukePlain.names, [reading% Bible.MarkHouse.twelve]⟩,
   ⟨reading% Bible.MarkHouse.charges, []⟩,
   ⟨reading% Bible.MarkHouse.charges, []⟩,
-  ⟨reading% Bible.MarkHouse.charges, []⟩,
-  ⟨reading% Bible.MarkHouse.charges, [reading% Bible.MarkHouse.standing]⟩,
+  ⟨reading% Bible.MarkHouse.charges, [reading% Bible.TemptationAndAccusation.divided]⟩,
+  ⟨reading% Bible.MarkHouse.charges, [reading% Bible.MarkHouse.standing, reading% Bible.TemptationAndAccusation.divided]⟩,
   ⟨reading% Bible.Letters.division, [reading% Bible.MarkHouse.standing]⟩,
   ⟨reading% Bible.Letters.division, [reading% Bible.MarkHouse.standing]⟩,
-  ⟨reading% Bible.MarkHouse.standing, []⟩,
+  ⟨reading% Bible.MarkHouse.standing, [reading% Bible.TemptationAndAccusation.divided]⟩,
   ⟨reading% Bible.MarkHouse.standing, [reading% Bible.Unless.order]⟩,
   ⟨reading% Bible.MarkHouse.exception, []⟩,
   ⟨reading% Bible.MarkHouse.exception, []⟩,
@@ -177,7 +183,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.MarkSower.hearing, []⟩,
   ⟨reading% Bible.MarkSower.hearing, []⟩,
   ⟨reading% Bible.MarkSower.hearing, []⟩,
-  ⟨reading% Bible.MarkSower.hearing, []⟩,
+  ⟨reading% Bible.MarkSower.hearing, [reading% Bible.TemptationAndAccusation.seed]⟩,
   ⟨reading% Bible.MarkSower.failure, []⟩,
   ⟨reading% Bible.MarkSower.failure, []⟩,
   ⟨reading% Bible.MarkSower.failure, []⟩,
@@ -214,7 +220,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.MarkLanding.meeting, [reading% Bible.MarkLanding.legion]⟩,
   ⟨reading% Bible.MarkLanding.legion, []⟩,
   ⟨reading% Bible.MarkLanding.legion, []⟩,
-  ⟨reading% Bible.MarkLanding.legion, []⟩,
+  ⟨reading% Bible.FormsOfAddress.legionAtLake, [reading% Bible.MarkLanding.legion]⟩,
   ⟨reading% Bible.MarkLanding.legion, [reading% Bible.MarkLanding.herd]⟩,
   ⟨reading% Bible.Galilee.permission, [reading% Bible.MarkLanding.herd]⟩,
   ⟨reading% Bible.Galilee.permission, [reading% Bible.MarkLanding.herd]⟩,
@@ -253,7 +259,7 @@ def chapter5 : Array Bundle := #[
 
 def chapter6 : Array Bundle := #[
   ⟨reading% Bible.MarkWatch.home, []⟩,
-  ⟨reading% Bible.MarkWatch.home, []⟩,
+  ⟨reading% Bible.DisputesOnTheSabbath.reading, [reading% Bible.MarkWatch.home]⟩,
   ⟨reading% Bible.MarkWatch.home, []⟩,
   ⟨reading% Bible.MarkWatch.home, [reading% Bible.MarkWatch.few]⟩,
   ⟨reading% Bible.MarkWatch.few, []⟩,
@@ -383,7 +389,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.MarkCoast.answer, [reading% Bible.MarkCoast.rebukes]⟩,
   ⟨reading% Bible.MarkCoast.rebukes, []⟩,
   ⟨reading% Bible.MarkCoast.rebukes, []⟩,
-  ⟨reading% Bible.MarkCoast.rebukes, []⟩,
+  ⟨reading% Bible.MarkCoast.rebukes, [reading% Bible.TemptationAndAccusation.address]⟩,
   ⟨reading% Bible.MarkCoast.exchange, []⟩,
   ⟨reading% Bible.MarkCoast.exchange, []⟩,
   ⟨reading% Bible.MarkCoast.exchange, []⟩,
@@ -396,7 +402,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.MarkMountain.three, []⟩,
   ⟨reading% Bible.MarkMountain.three, []⟩,
   ⟨reading% Bible.MarkMountain.three, []⟩,
-  ⟨reading% Bible.MarkMountain.three, []⟩,
+  ⟨reading% Bible.FormsOfAddress.whoSpeaks, [reading% Bible.MarkMountain.three]⟩,
   ⟨reading% Bible.MarkMountain.three, []⟩,
   ⟨reading% Bible.MarkMountain.three, []⟩,
   ⟨reading% Bible.MarkMountain.three, []⟩,
@@ -434,11 +440,11 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.MarkMountain.outside, []⟩,
   ⟨reading% Bible.CupAndPitcher.cup, [reading% Bible.MarkMountain.cup]⟩,
   ⟨reading% Bible.CupAndPitcher.comparison, [reading% Bible.MarkMountain.cup]⟩,
-  ⟨reading% Bible.MarkMountain.refrain, []⟩,
+  ⟨reading% Bible.GreekWordsForTheDepths.mark, [reading% Bible.MarkMountain.refrain]⟩,
   ⟨reading% Bible.MarkAgreements.fire, [reading% Bible.MarkMountain.refrain]⟩,
-  ⟨reading% Bible.MarkMountain.refrain, []⟩,
+  ⟨reading% Bible.GreekWordsForTheDepths.mark, [reading% Bible.MarkMountain.refrain]⟩,
   ⟨reading% Bible.MarkAgreements.fire, [reading% Bible.MarkMountain.refrain]⟩,
-  ⟨reading% Bible.MarkMountain.refrain, []⟩,
+  ⟨reading% Bible.GreekWordsForTheDepths.mark, [reading% Bible.MarkMountain.refrain]⟩,
   ⟨reading% Bible.MarkAgreements.fire, [reading% Bible.MarkMountain.refrain]⟩,
   ⟨reading% Bible.MarkAgreements.salt, [reading% Bible.MarkAgreements.offering, reading% Bible.MarkMountain.salt]⟩,
   ⟨reading% Bible.MarkAgreements.salt, [reading% Bible.MarkMountain.salt]⟩
@@ -495,7 +501,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.MarkRoad.twoSons, []⟩,
   ⟨reading% Bible.MarkRoad.requests, []⟩,
   ⟨reading% Bible.MarkRoad.requests, []⟩,
-  ⟨reading% Bible.MarkRoad.requests, []⟩,
+  ⟨reading% Bible.FormsOfAddress.gloss, [reading% Bible.MarkRoad.requests]⟩,
   ⟨reading% Bible.MarkRoad.requests, []⟩
 ]
 
@@ -508,8 +514,8 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.MarkTemple.colt, []⟩,
   ⟨reading% Bible.MarkTemple.evening, []⟩,
   ⟨reading% Bible.MarkTemple.evening, []⟩,
-  ⟨reading% Bible.MarkTemple.evening, []⟩,
-  ⟨reading% Bible.MarkTemple.evening, []⟩,
+  ⟨reading% Bible.FormsOfAddress.cries, [reading% Bible.MarkTemple.evening]⟩,
+  ⟨reading% Bible.FormsOfAddress.cries, [reading% Bible.MarkTemple.evening]⟩,
   ⟨reading% Bible.MarkTemple.evening, []⟩,
   ⟨reading% Bible.MarkTemple.evening, [reading% Bible.MarkTemple.fig]⟩,
   ⟨reading% Bible.MarkTemple.fig, []⟩,
@@ -520,7 +526,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.MarkTemple.house, []⟩,
   ⟨reading% Bible.MarkTemple.fig, [reading% Bible.MarkTemple.house]⟩,
   ⟨reading% Bible.MarkTemple.fig, []⟩,
-  ⟨reading% Bible.MarkTemple.fig, [reading% Bible.MarkTemple.mountain]⟩,
+  ⟨reading% Bible.FormsOfAddress.whoSpeaks, [reading% Bible.MarkTemple.fig, reading% Bible.MarkTemple.mountain]⟩,
   ⟨reading% Bible.CupAndPitcher.seaImages, [reading% Bible.MarkTemple.mountain]⟩,
   ⟨reading% Bible.CupAndPitcher.seaImages, [reading% Bible.MarkTemple.mountain]⟩,
   ⟨reading% Bible.MarkTemple.mountain, [reading% Bible.MarkTemple.forgive]⟩,
@@ -623,7 +629,7 @@ def chapter13 : Array Bundle := #[
 ]
 
 def chapter14 : Array Bundle := #[
-  ⟨reading% Bible.MarkPassover.timing, []⟩,
+  ⟨reading% Bible.MarkPassover.timing, [reading% Bible.TheRoomAndTheFeast.twoDays]⟩,
   ⟨reading% Bible.MarkPassover.timing, []⟩,
   ⟨reading% Bible.MarkPassover.price, []⟩,
   ⟨reading% Bible.MarkPassover.price, []⟩,
@@ -634,11 +640,11 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.MarkPassover.memorial, []⟩,
   ⟨reading% Bible.MarkPassover.timing, []⟩,
   ⟨reading% Bible.MarkPassover.timing, []⟩,
-  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.CupAndPitcher.route, reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.MarkPassover.pitcher]⟩,
-  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.MarkPassover.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher, reading% Bible.TheRoomAndTheFeast.genitives]⟩,
+  ⟨reading% Bible.CupAndPitcher.pair, [reading% Bible.CupAndPitcher.route, reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
+  ⟨reading% Bible.CupAndPitcher.route, [reading% Bible.MarkPassover.pitcher, reading% Bible.TheRoomAndTheFeast.pitcher]⟩,
   ⟨reading% Bible.MarkPassover.dish, []⟩,
   ⟨reading% Bible.MarkPassover.dish, []⟩,
   ⟨reading% Bible.MarkPassover.dish, []⟩,
@@ -667,7 +673,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.MarkPassover.returns, [reading% Bible.MarkPassover.kiss]⟩,
   ⟨reading% Bible.MarkPassover.kiss, []⟩,
   ⟨reading% Bible.MarkPassover.kiss, []⟩,
-  ⟨reading% Bible.MarkPassover.kiss, []⟩,
+  ⟨reading% Bible.FormsOfAddress.doubling, [reading% Bible.FormsOfAddress.whoSpeaks, reading% Bible.MarkPassover.kiss]⟩,
   ⟨reading% Bible.MarkPassover.kiss, []⟩,
   ⟨reading% Bible.MarkPassover.servant, []⟩,
   ⟨reading% Bible.MarkPassover.cloth, []⟩,
@@ -739,7 +745,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.MarkBurial.officer, []⟩,
   ⟨reading% Bible.MarkBurial.women, []⟩,
   ⟨reading% Bible.MarkBurial.women, []⟩,
-  ⟨reading% Bible.MarkBurial.linen, []⟩,
+  ⟨reading% Bible.MarkBurial.linen, [reading% Bible.TheRoomAndTheFeast.preparation, reading% Bible.TheRoomAndTheFeast.descriptions]⟩,
   ⟨reading% Bible.MarkBurial.linen, []⟩,
   ⟨reading% Bible.MarkBurial.officer, [reading% Bible.MarkBurial.linen]⟩,
   ⟨reading% Bible.MarkBurial.officer, [reading% Bible.MarkBurial.linen]⟩,
@@ -748,15 +754,15 @@ def chapter15 : Array Bundle := #[
 ]
 
 def chapter16 : Array Bundle := #[
-  ⟨reading% Bible.MarkBurial.women, [reading% Bible.MarkBurial.stone]⟩,
-  ⟨reading% Bible.MarkBurial.stone, []⟩,
+  ⟨reading% Bible.DayOrWeek.ending, [reading% Bible.MarkBurial.women, reading% Bible.MarkBurial.stone]⟩,
+  ⟨reading% Bible.DayOrWeek.ending, [reading% Bible.MarkBurial.stone]⟩,
   ⟨reading% Bible.MarkBurial.stone, []⟩,
   ⟨reading% Bible.MarkBurial.stone, []⟩,
   ⟨reading% Bible.MarkBurial.message, []⟩,
   ⟨reading% Bible.MarkBurial.message, []⟩,
   ⟨reading% Bible.MarkBurial.message, []⟩,
   ⟨reading% Bible.MarkBurial.later, []⟩,
-  ⟨reading% Bible.MarkBurial.later, [reading% Bible.MarkBurial.reports]⟩,
+  ⟨reading% Bible.DayOrWeek.ending, [reading% Bible.MarkBurial.later, reading% Bible.MarkBurial.reports]⟩,
   ⟨reading% Bible.MarkBurial.later, [reading% Bible.MarkBurial.reports]⟩,
   ⟨reading% Bible.MarkBurial.later, [reading% Bible.MarkBurial.reports]⟩,
   ⟨reading% Bible.MarkBurial.reports, []⟩,

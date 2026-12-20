@@ -12,6 +12,7 @@ import Bible.StormAgreements
 import Bible.StormProphets
 import Bible.TwoWarnings
 import Bible.Wisdom
+import Bible.WordsForWrongdoing
 
 namespace Bible.Register.BNam
 
@@ -33,7 +34,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Nahum.festivals, []⟩,
   ⟨reading% Bible.Nahum.festivals, []⟩,
   ⟨reading% Bible.Nahum.festivals, []⟩,
-  ⟨reading% Bible.Nahum.festivals, [reading% Bible.NahumWaters.vines, reading% Bible.Readings.festivals]⟩
+  ⟨reading% Bible.Nahum.festivals, [reading% Bible.NahumWaters.vines, reading% Bible.Readings.festivals, reading% Bible.WordsForWrongdoing.floods]⟩
 ]
 
 def chapter2 : Array Bundle := #[

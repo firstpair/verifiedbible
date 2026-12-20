@@ -11,6 +11,7 @@ import Bible.AssemblyAndInheritance
 import Bible.AtonementAgreements
 import Bible.AtonementDay
 import Bible.BirthrightAgreements
+import Bible.BoothsAndDedication
 import Bible.CampAgreements
 import Bible.CampAndSanctuary
 import Bible.Consecration
@@ -23,9 +24,11 @@ import Bible.ExodusCovenantAgreements
 import Bible.ExodusJudgments
 import Bible.ExodusLawAgreements
 import Bible.ExodusSanctuaryAgreements
+import Bible.FeastOfUnleavenedBread
 import Bible.FeastsAndVows
 import Bible.FestivalAgreements
 import Bible.FieldAndHousehold
+import Bible.FirstAndSecondPassover
 import Bible.FirstCorinthInside
 import Bible.FirstPeter
 import Bible.Galatians
@@ -46,6 +49,7 @@ import Bible.LawAndHistory
 import Bible.LevAgreements
 import Bible.Leviticus
 import Bible.LeviticusChoices
+import Bible.LotOfTheGoat
 import Bible.LukeAgreements
 import Bible.LukeBoats
 import Bible.LukeNeighbour
@@ -83,9 +87,11 @@ import Bible.RomansHearing
 import Bible.SacredFood
 import Bible.SecondCorinthMinistry
 import Bible.SeparationAndPriesthood
+import Bible.SeventhDayAndYear
 import Bible.SongOfMosesAgreements
 import Bible.Unless
 import Bible.Unwitting
+import Bible.UrimAndThummim
 import Bible.WildernessAgreements
 
 namespace Bible.Register.BLev
@@ -294,7 +300,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.ExodusCovenantAgreements.consecration, reading% Bible.ExodusCovenantAgreements.zeh, reading% Bible.InaugurationAgreements.reading]⟩,
   ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.Leviticus.vestments]⟩,
   ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.GenesisJosephAgreements.coat, reading% Bible.RitesAndDistinctions.vestments]⟩,
-  ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.RitesAndDistinctions.vestments]⟩,
+  ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.RitesAndDistinctions.vestments, reading% Bible.UrimAndThummim.order]⟩,
   ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.RitesAndDistinctions.vestments]⟩,
   ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.InaugurationAgreements.oil]⟩,
   ⟨reading% Bible.ConsecrationHouse.washing, [reading% Bible.RitesAndDistinctions.sprinkling]⟩,
@@ -601,10 +607,10 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.AtonementAgreements.washing, [reading% Bible.AtonementAgreements.order, reading% Bible.AtonementDay.access, reading% Bible.AtonementDay.vesting, reading% Bible.AtonementDay.succession, reading% Bible.CampAndSanctuary.approach, reading% Bible.LevAgreements.garments, reading% Bible.LevAgreements.precedence, reading% Bible.Leviticus.vestments]⟩,
   ⟨reading% Bible.AtonementAgreements.personal, [reading% Bible.AtonementAgreements.likeness, reading% Bible.AtonementAgreements.exceptionCase, reading% Bible.AtonementAgreements.validException, reading% Bible.AtonementDay.rams, reading% Bible.AtonementDay.lots, reading% Bible.CampAndSanctuary.approach, reading% Bible.CampAndSanctuary.lots]⟩,
   ⟨reading% Bible.Agreements.personalOffering, [reading% Bible.AtonementAgreements.personal, reading% Bible.AtonementAgreements.priests, reading% Bible.AtonementAgreements.confession, reading% Bible.AtonementDay.rams, reading% Bible.AtonementDay.assembly, reading% Bible.CampAndSanctuary.approach, reading% Bible.CampAndSanctuary.lots, reading% Bible.Parallels.confession, reading% Bible.Parallels.funds, reading% Bible.Parallels.standIns]⟩,
-  ⟨reading% Bible.AtonementAgreements.likeness, [reading% Bible.AtonementAgreements.exceptionCase, reading% Bible.AtonementAgreements.juxtaposition, reading% Bible.AtonementAgreements.validException, reading% Bible.AtonementDay.lots, reading% Bible.CampAndSanctuary.lots]⟩,
-  ⟨reading% Bible.AtonementAgreements.exceptionCase, [reading% Bible.AtonementAgreements.validException, reading% Bible.AtonementDay.lots, reading% Bible.AtonementDay.distinct, reading% Bible.CampAndSanctuary.lots]⟩,
-  ⟨reading% Bible.AtonementAgreements.exceptionCase, [reading% Bible.AtonementDay.lots, reading% Bible.AtonementDay.distinct, reading% Bible.CampAndSanctuary.lots]⟩,
-  ⟨reading% Bible.AtonementAgreements.exceptionCase, [reading% Bible.AtonementDay.lots, reading% Bible.AtonementDay.distinct, reading% Bible.CampAndSanctuary.lots]⟩,
+  ⟨reading% Bible.AtonementAgreements.likeness, [reading% Bible.AtonementAgreements.exceptionCase, reading% Bible.AtonementAgreements.juxtaposition, reading% Bible.AtonementAgreements.validException, reading% Bible.AtonementDay.lots, reading% Bible.CampAndSanctuary.lots, reading% Bible.LotOfTheGoat.threeLines, reading% Bible.LotOfTheGoat.lots]⟩,
+  ⟨reading% Bible.AtonementAgreements.exceptionCase, [reading% Bible.AtonementAgreements.validException, reading% Bible.AtonementDay.lots, reading% Bible.AtonementDay.distinct, reading% Bible.CampAndSanctuary.lots, reading% Bible.LotOfTheGoat.threeLines, reading% Bible.LotOfTheGoat.lots]⟩,
+  ⟨reading% Bible.AtonementAgreements.exceptionCase, [reading% Bible.AtonementDay.lots, reading% Bible.AtonementDay.distinct, reading% Bible.CampAndSanctuary.lots, reading% Bible.LotOfTheGoat.lots]⟩,
+  ⟨reading% Bible.AtonementAgreements.exceptionCase, [reading% Bible.AtonementDay.lots, reading% Bible.AtonementDay.distinct, reading% Bible.CampAndSanctuary.lots, reading% Bible.LotOfTheGoat.threeLines, reading% Bible.LotOfTheGoat.lots, reading% Bible.LotOfTheGoat.dispatcher]⟩,
   ⟨reading% Bible.AtonementAgreements.confession, [reading% Bible.AtonementDay.rams, reading% Bible.AtonementDay.assembly, reading% Bible.CampAndSanctuary.approach]⟩,
   ⟨reading% Bible.AtonementAgreements.coals, [reading% Bible.AtonementAgreements.incense, reading% Bible.AtonementDay.access, reading% Bible.AtonementDay.alone]⟩,
   ⟨reading% Bible.AtonementAgreements.coals, [reading% Bible.AtonementAgreements.incense, reading% Bible.AtonementDay.access, reading% Bible.AtonementDay.alone]⟩,
@@ -620,12 +626,12 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.AtonementAgreements.washing, [reading% Bible.AtonementAgreements.categories, reading% Bible.AtonementAgreements.order, reading% Bible.AtonementDay.vesting, reading% Bible.AtonementDay.returnToCamp, reading% Bible.CampAndSanctuary.alone, reading% Bible.CampAndSanctuary.returnToTent]⟩,
   ⟨reading% Bible.AtonementAgreements.washing, [reading% Bible.AtonementAgreements.cutoff, reading% Bible.AtonementDay.rams, reading% Bible.AtonementDay.vesting, reading% Bible.AtonementDay.returnToCamp, reading% Bible.CampAndSanctuary.returnToTent, reading% Bible.Leviticus.vestments]⟩,
   ⟨reading% Bible.AtonementAgreements.cutoff, [reading% Bible.AtonementDay.returnToCamp]⟩,
-  ⟨reading% Bible.AtonementDay.returnToCamp, [reading% Bible.LevAgreements.threshold, reading% Bible.Leviticus.returnToCamp]⟩,
+  ⟨reading% Bible.AtonementDay.returnToCamp, [reading% Bible.LevAgreements.threshold, reading% Bible.Leviticus.returnToCamp, reading% Bible.LotOfTheGoat.threeLines, reading% Bible.LotOfTheGoat.dispatcher, reading% Bible.LotOfTheGoat.returnToCamp]⟩,
   ⟨reading% Bible.AtonementAgreements.entry, [reading% Bible.AtonementAgreements.cutoff, reading% Bible.AtonementAgreements.camp, reading% Bible.AtonementDay.returnToCamp, reading% Bible.ErrorAgreements.camps, reading% Bible.HebrewsFaith.outside, reading% Bible.Restitution.inside]⟩,
   ⟨reading% Bible.AtonementAgreements.camp, [reading% Bible.AtonementDay.returnToCamp, reading% Bible.Leviticus.returnToCamp]⟩,
   ⟨reading% Bible.AtonementDay.calendar, [reading% Bible.AtonementDay.rest, reading% Bible.CampAndSanctuary.returnToTent, reading% Bible.LeviticusChoices.rest]⟩,
   ⟨reading% Bible.AtonementAgreements.confession, [reading% Bible.AtonementAgreements.immediate, reading% Bible.AtonementAgreements.doubt, reading% Bible.AtonementDay.calendar, reading% Bible.BirthrightAgreements.scope, reading% Bible.CampAndSanctuary.returnToTent]⟩,
-  ⟨reading% Bible.AtonementDay.calendar, [reading% Bible.AtonementDay.rest, reading% Bible.CampAndSanctuary.returnToTent]⟩,
+  ⟨reading% Bible.AtonementDay.calendar, [reading% Bible.AtonementDay.rest, reading% Bible.CampAndSanctuary.returnToTent, reading% Bible.SeventhDayAndYear.evening]⟩,
   ⟨reading% Bible.AtonementAgreements.order, [reading% Bible.AtonementDay.vesting, reading% Bible.AtonementDay.succession, reading% Bible.CampAndSanctuary.returnToTent]⟩,
   ⟨reading% Bible.AtonementAgreements.juxtaposition, [reading% Bible.AtonementAgreements.priests, reading% Bible.AtonementAgreements.common, reading% Bible.AtonementAgreements.place, reading% Bible.AtonementDay.places, reading% Bible.AtonementDay.succession, reading% Bible.CampAndSanctuary.returnToTent]⟩,
   ⟨reading% Bible.AtonementAgreements.order, [reading% Bible.AtonementDay.succession, reading% Bible.AtonementDay.recurring, reading% Bible.CampAndSanctuary.returnToTent]⟩
@@ -686,7 +692,7 @@ def chapter18 : Array Bundle := #[
 def chapter19 : Array Bundle := #[
   ⟨reading% Bible.CampAndSanctuary.differentHearers, [reading% Bible.Neighbour.address]⟩,
   ⟨reading% Bible.CampAndSanctuary.differentHearers, [reading% Bible.FirstPeter.exampleCall, reading% Bible.Neighbour.address]⟩,
-  ⟨reading% Bible.HolinessAgreements.priority, [reading% Bible.HolinessAgreements.sharedTerm, reading% Bible.HolinessAgreements.request, reading% Bible.Neighbour.sabbath]⟩,
+  ⟨reading% Bible.HolinessAgreements.priority, [reading% Bible.HolinessAgreements.sharedTerm, reading% Bible.HolinessAgreements.request, reading% Bible.Neighbour.sabbath, reading% Bible.SeventhDayAndYear.parents]⟩,
   ⟨reading% Bible.HolinessAgreements.images, []⟩,
   ⟨reading% Bible.Neighbour.days, [reading% Bible.PeaceOfferings.difference]⟩,
   ⟨reading% Bible.Neighbour.days, [reading% Bible.OfferingDays.meal, reading% Bible.PeaceAgreements.repetition, reading% Bible.PeaceOfferings.difference]⟩,
@@ -713,7 +719,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.Neighbour.scope, []⟩,
   ⟨reading% Bible.Neighbour.scope, []⟩,
   ⟨reading% Bible.HolinessAgreements.known, [reading% Bible.HolinessAgreements.uncertain]⟩,
-  ⟨reading% Bible.Neighbour.sabbath, []⟩,
+  ⟨reading% Bible.Neighbour.sabbath, [reading% Bible.SeventhDayAndYear.parents]⟩,
   ⟨reading% Bible.HolinessAgreements.grammar, []⟩,
   ⟨reading% Bible.HolinessAgreements.sequence, []⟩,
   ⟨reading% Bible.CampAndSanctuary.twoLands, [reading% Bible.HolinessAgreements.sequence, reading% Bible.Neighbour.stranger]⟩,
@@ -819,47 +825,47 @@ def chapter22 : Array Bundle := #[
 def chapter23 : Array Bundle := #[
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FeastsAndVows.habitations]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FestivalAgreements.declare, reading% Bible.FestivalAgreements.twice]⟩,
-  ⟨reading% Bible.FeastsAndVows.habitations, []⟩,
+  ⟨reading% Bible.FeastsAndVows.habitations, [reading% Bible.SeventhDayAndYear.eighthDay]⟩,
   ⟨reading% Bible.FeastsAndVows.unleavened, []⟩,
-  ⟨reading% Bible.FeastsAndVows.unleavened, []⟩,
-  ⟨reading% Bible.FeastsAndVows.unleavened, []⟩,
+  ⟨reading% Bible.FeastsAndVows.unleavened, [reading% Bible.FirstAndSecondPassover.departure]⟩,
+  ⟨reading% Bible.FeastOfUnleavenedBread.evenings, [reading% Bible.FeastsAndVows.unleavened]⟩,
   ⟨reading% Bible.FeastsAndVows.unleavened, []⟩,
   ⟨reading% Bible.FeastsAndVows.unleavened, []⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FeastsAndVows.sheaf]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FeastsAndVows.sheaf, reading% Bible.RestitutionAgreements.daylight]⟩,
-  ⟨reading% Bible.FeastsAndVows.sheaf, [reading% Bible.RestitutionAgreements.daylight]⟩,
+  ⟨reading% Bible.FeastsAndVows.sheaf, [reading% Bible.RestitutionAgreements.daylight, reading% Bible.SeventhDayAndYear.sheaf]⟩,
   ⟨reading% Bible.FeastsAndVows.sheaf, []⟩,
   ⟨reading% Bible.FeastsAndVows.sheaf, []⟩,
   ⟨reading% Bible.LeviticusChoices.grain, []⟩,
-  ⟨reading% Bible.FeastsAndVows.fifty, [reading% Bible.RestitutionAgreements.daylight]⟩,
-  ⟨reading% Bible.FeastsAndVows.fifty, []⟩,
-  ⟨reading% Bible.FeastsAndVows.leavened, []⟩,
+  ⟨reading% Bible.FeastsAndVows.fifty, [reading% Bible.RestitutionAgreements.daylight, reading% Bible.SeventhDayAndYear.sheaf]⟩,
+  ⟨reading% Bible.FeastOfUnleavenedBread.loaves, [reading% Bible.FeastsAndVows.fifty, reading% Bible.SeventhDayAndYear.sheaf]⟩,
+  ⟨reading% Bible.FeastOfUnleavenedBread.loaves, [reading% Bible.FeastsAndVows.leavened]⟩,
   ⟨reading% Bible.FeastsAndVows.animals, [reading% Bible.FestivalAgreements.lambs]⟩,
   ⟨reading% Bible.FeastsAndVows.animals, []⟩,
   ⟨reading% Bible.FeastsAndVows.leavened, []⟩,
   ⟨reading% Bible.FeastsAndVows.servile, []⟩,
   ⟨reading% Bible.FestivalAgreements.dough, []⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FeastsAndVows.twoDuties]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FestivalAgreements.readings, reading% Bible.FestivalAgreements.temple, reading% Bible.FestivalAgreements.memorial, reading% Bible.FestivalAgreements.visited, reading% Bible.RefugeAgreements.temple, reading% Bible.RefugeAgreements.labor]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FestivalAgreements.readings, reading% Bible.FestivalAgreements.temple, reading% Bible.FestivalAgreements.memorial, reading% Bible.FestivalAgreements.visited, reading% Bible.RefugeAgreements.temple, reading% Bible.RefugeAgreements.labor, reading% Bible.SeventhDayAndYear.memorial]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FeastsAndVows.servile]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FeastsAndVows.twoDuties]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AtonementDay.calendar, reading% Bible.FestivalAgreements.afflict]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AtonementDay.calendar, reading% Bible.FestivalAgreements.afflict, reading% Bible.SeventhDayAndYear.evening]⟩,
   ⟨reading% Bible.AtonementDay.calendar, [reading% Bible.FeastsAndVows.servile]⟩,
   ⟨reading% Bible.FeastsAndVows.twoDuties, [reading% Bible.FestivalAgreements.afflict]⟩,
   ⟨reading% Bible.FeastsAndVows.twoDuties, [reading% Bible.FestivalAgreements.afflict]⟩,
   ⟨reading% Bible.FeastsAndVows.servile, [reading% Bible.FeastsAndVows.twoDuties]⟩,
-  ⟨reading% Bible.Parallels.midnight, []⟩,
+  ⟨reading% Bible.Parallels.midnight, [reading% Bible.SeventhDayAndYear.evening]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FeastsAndVows.eighthDay]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AssemblyAndInheritance.booths, reading% Bible.FeastsAndVows.eighthDay]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AssemblyAndInheritance.booths, reading% Bible.BoothsAndDedication.season, reading% Bible.FeastsAndVows.eighthDay]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.booths, [reading% Bible.FeastsAndVows.servile, reading% Bible.FeastsAndVows.eighthDay]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.booths, [reading% Bible.FeastsAndVows.servile, reading% Bible.FeastsAndVows.eighthDay]⟩,
   ⟨reading% Bible.FeastsAndVows.besides, []⟩,
-  ⟨reading% Bible.FeastsAndVows.besides, []⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.booths, [reading% Bible.FestivalAgreements.ingathering, reading% Bible.JohnWitnessAgreements.ingathering]⟩,
+  ⟨reading% Bible.FeastsAndVows.besides, [reading% Bible.SeventhDayAndYear.eighth]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.booths, [reading% Bible.BoothsAndDedication.season, reading% Bible.FestivalAgreements.ingathering, reading% Bible.JohnWitnessAgreements.ingathering, reading% Bible.SeventhDayAndYear.eighth]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.booths, [reading% Bible.FeastsAndVows.bowers, reading% Bible.Leviticus.willow]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.booths, [reading% Bible.FeastsAndVows.bowers]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AssemblyAndInheritance.booths, reading% Bible.FeastsAndVows.bowers]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AssemblyAndInheritance.booths, reading% Bible.FeastsAndVows.bowers]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AssemblyAndInheritance.booths, reading% Bible.BoothsAndDedication.season, reading% Bible.FeastsAndVows.bowers]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.AssemblyAndInheritance.booths, reading% Bible.BoothsAndDedication.season, reading% Bible.FeastsAndVows.bowers]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.feasts, [reading% Bible.FestivalAgreements.declare, reading% Bible.FestivalAgreements.twice, reading% Bible.FestivalAgreements.appointed, reading% Bible.FestivalAgreements.extension, reading% Bible.FestivalAgreements.ownTime, reading% Bible.FestivalAgreements.laymen]⟩
 ]
 
@@ -868,10 +874,10 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.veil, reading% Bible.FestivalAgreements.lamp]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.veil]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.veil]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.rows, reading% Bible.RestitutionAgreements.freshness]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.rows]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.rows, reading% Bible.RestitutionAgreements.freshness, reading% Bible.SeventhDayAndYear.weekly]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.rows, reading% Bible.SeventhDayAndYear.weekly]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FestivalAgreements.adjacent, reading% Bible.FestivalAgreements.beside]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.rows, reading% Bible.RestitutionAgreements.freshness]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FeastsAndVows.rows, reading% Bible.RestitutionAgreements.freshness, reading% Bible.SeventhDayAndYear.weekly]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.lampAndBread, [reading% Bible.FestivalAgreements.half]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.mother, [reading% Bible.FeastsAndVows.prison]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.mother, [reading% Bible.FeastsAndVows.prison]⟩,
@@ -891,11 +897,11 @@ def chapter24 : Array Bundle := #[
 
 def chapter25 : Array Bundle := #[
   ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.JubileeCycle.weeks, reading% Bible.PriestlyPortions.mountAndDesert]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.JubileeCycle.weeks, reading% Bible.PriestlyPortions.mountAndDesert]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.JubileeCycle.weeks, reading% Bible.PriestlyPortions.mountAndDesert, reading% Bible.SeventhDayAndYear.land]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.ExodusCovenantAgreements.cycle, reading% Bible.JubileeAgreements.eve, reading% Bible.JubileeCycle.weeks, reading% Bible.JubileeCycle.step]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.JubileeAgreements.eve, reading% Bible.JubileeAgreements.harvest, reading% Bible.JubileeCycle.weeks, reading% Bible.JubileeCycle.step]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.JubileeAgreements.eve, reading% Bible.JubileeAgreements.harvest, reading% Bible.JubileeCycle.weeks, reading% Bible.JubileeCycle.step, reading% Bible.SeventhDayAndYear.land]⟩,
   ⟨reading% Bible.JubileeAgreements.harvest, [reading% Bible.JubileeCycle.weeks, reading% Bible.JubileeCycle.food]⟩,
-  ⟨reading% Bible.JubileeAgreements.supply, [reading% Bible.JubileeCycle.food]⟩,
+  ⟨reading% Bible.JubileeAgreements.supply, [reading% Bible.JubileeCycle.food, reading% Bible.SeventhDayAndYear.land]⟩,
   ⟨reading% Bible.JubileeAgreements.supply, [reading% Bible.JubileeCycle.food]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.JubileeCycle.weeks, reading% Bible.JubileeCycle.step, reading% Bible.JubileeCycle.jubilee]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.sabbaths, [reading% Bible.AtonementDay.calendar, reading% Bible.ExodusSanctuaryAgreements.sounded, reading% Bible.JubileeCycle.jubilee]⟩,
@@ -949,7 +955,7 @@ def chapter25 : Array Bundle := #[
 
 def chapter26 : Array Bundle := #[
   ⟨reading% Bible.FestivalAgreements.stone, []⟩,
-  ⟨reading% Bible.FeastsAndVows.habitations, []⟩,
+  ⟨reading% Bible.FeastsAndVows.habitations, [reading% Bible.SeventhDayAndYear.parents]⟩,
   ⟨reading% Bible.LevAgreements.rain, [reading% Bible.Leviticus.rain]⟩,
   ⟨reading% Bible.LevAgreements.rain, [reading% Bible.Leviticus.rain]⟩,
   ⟨reading% Bible.Leviticus.rain, []⟩,
@@ -981,8 +987,8 @@ def chapter26 : Array Bundle := #[
   ⟨reading% Bible.FeastsAndVows.landRest, []⟩,
   ⟨reading% Bible.FeastsAndVows.landRest, []⟩,
   ⟨reading% Bible.AssemblyAndInheritance.remembrance, [reading% Bible.FeastsAndVows.landRest]⟩,
-  ⟨reading% Bible.FeastsAndVows.landRest, []⟩,
-  ⟨reading% Bible.FeastsAndVows.landRest, []⟩,
+  ⟨reading% Bible.FeastsAndVows.landRest, [reading% Bible.SeventhDayAndYear.desolation]⟩,
+  ⟨reading% Bible.FeastsAndVows.landRest, [reading% Bible.SeventhDayAndYear.desolation]⟩,
   ⟨reading% Bible.FeastsAndVows.flyingLeaf, []⟩,
   ⟨reading% Bible.FeastsAndVows.flyingLeaf, []⟩,
   ⟨reading% Bible.AssemblyAndInheritance.remembrance, [reading% Bible.FeastsAndVows.flyingLeaf]⟩,
@@ -990,7 +996,7 @@ def chapter26 : Array Bundle := #[
   ⟨reading% Bible.FeastsAndVows.remember, []⟩,
   ⟨reading% Bible.FeastsAndVows.remember, []⟩,
   ⟨reading% Bible.AssemblyAndInheritance.remembrance, [reading% Bible.FeastsAndVows.remember]⟩,
-  ⟨reading% Bible.AssemblyAndInheritance.remembrance, [reading% Bible.HolinessAgreements.count]⟩,
+  ⟨reading% Bible.AssemblyAndInheritance.remembrance, [reading% Bible.HolinessAgreements.count, reading% Bible.SeventhDayAndYear.desolation]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.remembrance, [reading% Bible.FestivalAgreements.periods]⟩,
   ⟨reading% Bible.AssemblyAndInheritance.remembrance, [reading% Bible.AssemblyAndInheritance.sameMediator, reading% Bible.FeastsAndVows.remember]⟩
 ]

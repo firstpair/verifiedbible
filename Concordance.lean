@@ -48,18 +48,24 @@ theorem mem_directArgumentsFor (term : String) (p : Profile) (r : Ref) (item : R
     directAt_iff, directNamed_iff, and_assoc]
 
 /-- Searching by any recorded term, including a Talmud slug or a source
-identifier, preserves direct coverage for people, peoples and places. -/
-theorem directArgumentsFor_iff (term : String) (p : Profile)
-    (hk : geographicOrPersonal p.key = true) (r : Ref) :
+identifier, preserves direct coverage for all specific subjects. -/
+theorem subjectArgumentsFor_iff (term : String) (p : Profile)
+    (hk : p.key.isSubject = true) (r : Ref) :
     (∃ item, (p, r, item) ∈ directArgumentsFor term ∧ item.claim) ↔
       (p, r) ∈ occurrences library directory term := by
-  rw [mem_occurrences, ← mem_byName, direct_coverage hk]
+  rw [mem_occurrences, ← mem_byName, subject_coverage hk]
   simp only [mem_directArgumentsFor, directAt_iff]
   constructor
   · rintro ⟨item, ⟨hp, ht, hi⟩, hc⟩
     exact ⟨hp, ht, item, hi, hc⟩
   · rintro ⟨hp, ht, item, hi, hc⟩
     exact ⟨item, ⟨hp, ht, hi⟩, hc⟩
+
+theorem directArgumentsFor_iff (term : String) (p : Profile)
+    (hk : geographicOrPersonal p.key = true) (r : Ref) :
+    (∃ item, (p, r, item) ∈ directArgumentsFor term ∧ item.claim) ↔
+      (p, r) ∈ occurrences library directory term :=
+  subjectArgumentsFor_iff term p (personal_is_subject hk) r
 
 /-- A co-occurring key can belong to another word in the verse. For
 example, the Simon named in the question at Acts 10:17 is the tanner. -/
@@ -113,6 +119,21 @@ theorem mem_bearerProofs (p : Profile) (r : Ref) (k : Key) (item : Reading) :
     (k, item) ∈ bearerProofs p r ↔ k ∈ bearersAt p r ∧ item ∈ directAt k r := by
   simp [bearerProofs]
 
+/-- Every registered bearer link has a direct proof without a restriction to
+personal or geographical names. For example, Pentecost is a festival. -/
+theorem registered_bearer_iff {p : Profile} (hp : p ∈ directory) (r : Ref) (k : Key) :
+    k ∈ bearersAt p r ↔ ∃ item, (k, item) ∈ bearerProofs p r ∧ item.claim := by
+  constructor
+  · intro h
+    obtain ⟨edge, _, indexed, _⟩ := (mem_bearersAt ..).mp h
+    have checked : (p.targets "Bearers").all Key.isSubject = true :=
+      List.all_eq_true.mp directory_subjects p hp
+    have subject := List.all_eq_true.mp checked k edge
+    obtain ⟨item, hi, hc⟩ := (subject_coverage subject r).mp indexed
+    exact ⟨item, (mem_bearerProofs ..).mpr ⟨h, (directAt_iff ..).mpr hi⟩, hc⟩
+  · rintro ⟨item, hi, _⟩
+    exact ((mem_bearerProofs ..).mp hi).1
+
 theorem bearer_proof_at_verse (p : Profile) (r : Ref) {k : Key} {item : Reading}
     (hit : (k, item) ∈ bearerProofs p r) :
     k ∈ p.targets "Bearers" ∧ k ∉ excludedAt p r ∧
@@ -155,16 +176,22 @@ theorem mem_namedStories (term : String) (p : Profile) (s : Episode) :
 
 /-- A matching story contains a proof whose claim uses this particular
 bearer's catalog constant at a verse tagged with the same name. -/
-theorem namedStories_direct (term : String) (p : Profile)
-    (hk : geographicOrPersonal p.key = true) (s : Episode) :
+theorem subjectStories_direct (term : String) (p : Profile)
+    (hk : p.key.isSubject = true) (s : Episode) :
     (p, s) ∈ namedStories term ↔ p ∈ directory ∧ term ∈ p.terms ∧ s ∈ stories ∧
       ∃ r ∈ s.refs, ∃ item, (r, item) ∈ directAtWater p.key .«Story passages» ∧ item.claim := by
   rw [mem_namedStories]
   constructor
   · rintro ⟨hp, ht, hs, r, hr, item, hi, _⟩
-    exact ⟨hp, ht, hs, r, hr, (direct_water_coverage hk _ r).mp ((mem_onPassages ..).mp hi).1⟩
+    exact ⟨hp, ht, hs, r, hr, (subject_water_coverage hk _ r).mp ((mem_onPassages ..).mp hi).1⟩
   · rintro ⟨hp, ht, hs, r, hr, item, hi, hc⟩
     exact ⟨hp, ht, hs, r, hr, item, (List.mem_filter.mp hi).1, hc⟩
+
+theorem namedStories_direct (term : String) (p : Profile)
+    (hk : geographicOrPersonal p.key = true) (s : Episode) :
+    (p, s) ∈ namedStories term ↔ p ∈ directory ∧ term ∈ p.terms ∧ s ∈ stories ∧
+      ∃ r ∈ s.refs, ∃ item, (r, item) ∈ directAtWater p.key .«Story passages» ∧ item.claim :=
+  subjectStories_direct term p (personal_is_subject hk) s
 
 theorem jonas_forms :
     "Jonas" ∈ Profiles.jonah.terms ∧ "יוֹנָה" ∈ Profiles.jonah.terms ∧

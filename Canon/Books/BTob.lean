@@ -160,7 +160,7 @@ def chapter6 : Chapter := #[
   ⟨"All his substance is due to thee, and thou must take her to wife.", [], []⟩, -- Tob.6.12
   ⟨"Ask her therefore of her father, and he will give her thee to wife.", [], []⟩, -- Tob.6.13
   ⟨"Then Tobias answered, and said: I hear that she hath been given to seven husbands, and they all died: moreover I have heard, that a devil killed them.", [.«tobias», .«tobias-younger»], []⟩, -- Tob.6.14
-  ⟨"Now I am afraid, lest the same thing should happen to me also: and whereas I am the only child of my parents, I should bring down their old age with sorrow to hell.", [], []⟩, -- Tob.6.15
+  ⟨"Now I am afraid, lest the same thing should happen to me also: and whereas I am the only child of my parents, I should bring down their old age with sorrow to hell.", [.«sheol»], []⟩, -- Tob.6.15
   ⟨"Then the angel Raphael said to him: Hear me, and I will shew thee who they are, over whom the devil can prevail.", [.«raphael»], []⟩, -- Tob.6.16
   ⟨"For they who in such manner receive matrimony, as to shut out God from themselves, and from their mind, and to give themselves to their lust, as the horse and mule, which have not understanding, over them the devil hath power.", [.«god», .«lord»], []⟩, -- Tob.6.17
   ⟨"But thou when thou shalt take her, go into the chamber, and for three days keep thyself continent from her, and give thyself to nothing else but to prayers with her.", [], []⟩, -- Tob.6.18
@@ -302,7 +302,7 @@ def chapter12 : Chapter := #[
 
 def chapter13 : Chapter := #[
   ⟨"And Tobias the elder opening his mouth, blessed the Lord, and said: Thou art great, O Lord, for ever, and thy kingdom is unto all ages:", [.«lord», .«lord-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.13.1
-  ⟨"For thou scourgest, and thou savest: thou leadest down to hell, and bringest up again: and there is none that can escape thy hand.", [], []⟩, -- Tob.13.2
+  ⟨"For thou scourgest, and thou savest: thou leadest down to hell, and bringest up again: and there is none that can escape thy hand.", [.«sheol»], []⟩, -- Tob.13.2
   ⟨"Give glory to the Lord, ye children of Israel, and praise him in the sight of the Gentiles:", [.«gentile», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Tob.13.3
   ⟨"Because he hath therefore scattered you among the Gentiles, who know not him, that you may declare his wonderful works, and make them know that there is no other almighty God besides him.", [.«gentile», .«god», .«lord»], []⟩, -- Tob.13.4
   ⟨"He hath chastised us for our iniquities: and he will save us for his own mercy.", [], []⟩, -- Tob.13.5

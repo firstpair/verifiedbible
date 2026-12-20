@@ -800,8 +800,8 @@ def chapter16 : Chapter := #[
   ⟨"There was a certain rich man, who was clothed in purple and fine linen; and feasted sumptuously every day.", [.«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.19
   ⟨"And there was a certain beggar, named Lazarus, who lay at his gate, full of sores,", [.«lazarus-g2976g»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.20
   ⟨"Desiring to be filled with the crumbs that fell from the rich man’s table, and no one did give him; moreover the dogs came, and licked his sores.", [], []⟩, -- Luk.16.21
-  ⟨"And it came to pass, that the beggar died, and was carried by the angels into Abraham’s bosom. And the rich man also died: and he was buried in hell.", [.«abraham», .«abraham-douay», .«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.22
-  ⟨"And lifting up his eyes when he was in torments, he saw Abraham afar off, and Lazarus in his bosom:", [.«abraham», .«abraham-douay», .«lazarus-g2976g», .«rich-man-lazarus», .«sheol»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.23
+  ⟨"And it came to pass, that the beggar died, and was carried by the angels into Abraham’s bosom. And the rich man also died: and he was buried in hell.", [.«abraham», .«abraham-douay», .«rich-man-lazarus», .«sheol»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.22
+  ⟨"And lifting up his eyes when he was in torments, he saw Abraham afar off, and Lazarus in his bosom:", [.«abraham», .«abraham-douay», .«lazarus-g2976g», .«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.23
   ⟨"And he cried, and said: Father Abraham, have mercy on me, and send Lazarus, that he may dip the tip of his finger in water, to cool my tongue: for I am tormented in this flame.", [.«abraham», .«abraham-douay», .«lazarus-g2976g», .«rich-man-lazarus»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.16.24
   ⟨"And Abraham said to him: Son, remember that thou didst receive good things in thy lifetime, and likewise Lazarus evil things, but now he is comforted; and thou art tormented.", [.«abraham», .«abraham-douay», .«lazarus-g2976g», .«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.25
   ⟨"And besides all this, between us and you, there is fixed a great chaos: so that they who would pass from hence to you, cannot, nor from thence come hither.", [.«rich-man-lazarus»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.16.26
@@ -1041,13 +1041,13 @@ def chapter21 : Chapter := #[
 ]
 
 def chapter22 : Chapter := #[
-  ⟨"Now the feast of unleavened bread, which is called the pasch, was at hand.", [.«passover»], []⟩, -- Luk.22.1
+  ⟨"Now the feast of unleavened bread, which is called the pasch, was at hand.", [.«azymes», .«passover»], []⟩, -- Luk.22.1
   ⟨"And the chief priests and the scribes sought how they might put Jesus to death: but they feared the people.", [.«jesus», .«jesus-douay»], []⟩, -- Luk.22.2
   ⟨"And Satan entered into Judas, who was surnamed Iscariot, one of the twelve.", [.«judas», .«judas-douay», .«satan»], []⟩, -- Luk.22.3
   ⟨"And he went, and discoursed with the chief priests and the magistrates, how he might betray him to them.", [], []⟩, -- Luk.22.4
   ⟨"And they were glad, and covenanted to give him money.", [], []⟩, -- Luk.22.5
   ⟨"And he promised. And he sought opportunity to betray him in the absence of the multitude.", [], []⟩, -- Luk.22.6
-  ⟨"And the day of the unleavened bread came, on which it was necessary that the pasch should be killed.", [.«passover»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.7
+  ⟨"And the day of the unleavened bread came, on which it was necessary that the pasch should be killed.", [.«azymes», .«passover»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.7
   ⟨"And he sent Peter and John, saying: Go, and prepare for us the pasch, that we may eat.", [.«jesus», .«john-douay», .«john-g2491h», .«passover», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.8
   ⟨"But they said: Where wilt thou that we prepare?", [.«john-g2491h», .«peter»], [.«Water in the Synoptic Gospels»]⟩, -- Luk.22.9
   ⟨"And he said to them: Behold, as you go into the city, there shall meet you a man carrying a pitcher of water: follow him into the house where he entereth in.", [.«jesus», .«john-g2491h», .«peter», .«pitcher-bearer»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Luk.22.10

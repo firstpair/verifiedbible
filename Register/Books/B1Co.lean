@@ -5,6 +5,7 @@ import Bible.ActsCorinth
 import Bible.Comparisons
 import Bible.Conditions
 import Bible.Corinth
+import Bible.DayOrWeek
 import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthAssembly
 import Bible.FirstCorinthBody
@@ -30,6 +31,7 @@ import Bible.FirstCorinthWisdom
 import Bible.FirstCorinthWitnesses
 import Bible.Fishing
 import Bible.GospelReadings
+import Bible.GreekWordsForTheDepths
 import Bible.Letters
 import Bible.Measures
 import Bible.RainAndWashing
@@ -497,7 +499,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.FirstCorinthChange.scope, [reading% Bible.FirstCorinthChange.victory]⟩,
   ⟨reading% Bible.FirstCorinthChange.victory, []⟩,
   ⟨reading% Bible.FirstCorinthAgreements.redemption, [reading% Bible.FirstCorinthChange.victory]⟩,
-  ⟨reading% Bible.FirstCorinthAgreements.redemption, [reading% Bible.FirstCorinthChange.victory, reading% Bible.FirstCorinthChange.labor, reading% Bible.FirstCorinthReadings.victory]⟩,
+  ⟨reading% Bible.FirstCorinthAgreements.redemption, [reading% Bible.FirstCorinthChange.victory, reading% Bible.FirstCorinthChange.labor, reading% Bible.FirstCorinthReadings.victory, reading% Bible.GreekWordsForTheDepths.victory]⟩,
   ⟨reading% Bible.FirstCorinthChange.labor, []⟩,
   ⟨reading% Bible.FirstCorinthChange.labor, []⟩,
   ⟨reading% Bible.FirstCorinthChange.labor, []⟩
@@ -505,7 +507,7 @@ def chapter15 : Array Bundle := #[
 
 def chapter16 : Array Bundle := #[
   ⟨reading% Bible.FirstCorinthFarewell.collection, []⟩,
-  ⟨reading% Bible.FirstCorinthFarewell.collection, [reading% Bible.FirstCorinthFarewell.delegates]⟩,
+  ⟨reading% Bible.DayOrWeek.weekly, [reading% Bible.DayOrWeek.rest, reading% Bible.FirstCorinthFarewell.collection, reading% Bible.FirstCorinthFarewell.delegates]⟩,
   ⟨reading% Bible.FirstCorinthFarewell.delegates, []⟩,
   ⟨reading% Bible.FirstCorinthFarewell.delegates, []⟩,
   ⟨reading% Bible.FirstCorinthFarewell.itinerary, []⟩,

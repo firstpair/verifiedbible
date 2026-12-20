@@ -20,13 +20,13 @@ def chapter1 : Chapter := #[
   ⟨"Keep yourselves therefore from murmuring, which profiteth nothing, and refrain your tongue from detraction, for an obscure speech shall not go for nought: and the mouth that belieth, killeth the soul.", [], []⟩, -- Wis.1.11
   ⟨"Seek not death in the error of your life, neither procure ye destruction by the works of your hands.", [], []⟩, -- Wis.1.12
   ⟨"For God made not death, neither hath he pleasure in the destruction of the living.", [.«god», .«lord»], []⟩, -- Wis.1.13
-  ⟨"For he created all things that they might be: and he made the nations of the earth for health: and there is no poison of destruction in them, nor kingdom of hell upon the earth.", [], []⟩, -- Wis.1.14
+  ⟨"For he created all things that they might be: and he made the nations of the earth for health: and there is no poison of destruction in them, nor kingdom of hell upon the earth.", [.«sheol»], []⟩, -- Wis.1.14
   ⟨"For justice is perpetual and immortal.", [], []⟩, -- Wis.1.15
   ⟨"But the wicked with works and words have called it to them: and esteeming it a friend have fallen away, and have made a covenant with it: because they are worthy to be of the part thereof.", [], []⟩ -- Wis.1.16
 ]
 
 def chapter2 : Chapter := #[
-  ⟨"For they have said, reasoning with themselves, but not right: The time of our life is short and tedious, and in the end of a man there is no remedy, and no man hath been known to have returned from hell:", [], []⟩, -- Wis.2.1
+  ⟨"For they have said, reasoning with themselves, but not right: The time of our life is short and tedious, and in the end of a man there is no remedy, and no man hath been known to have returned from hell:", [.«sheol»], []⟩, -- Wis.2.1
   ⟨"For we are born of nothing, and after this we shall be as if we had not been: for the breath in our nostrils is smoke: and speech a spark to move our heart,", [], []⟩, -- Wis.2.2
   ⟨"Which being put out, our body shall be ashes, and our spirit shall be poured abroad as soft air, and our life shall pass away as the trace of a cloud, and shall be dispersed as a mist, which is driven away by the beams of the sun, and overpowered with the heat thereof:", [], [.«Voyages in Wisdom»]⟩, -- Wis.2.3
   ⟨"And our name in time shall be forgotten, and no man shall have any remembrance of our works.", [], []⟩, -- Wis.2.4
@@ -49,7 +49,7 @@ def chapter2 : Chapter := #[
   ⟨"These things they thought, and were deceived: for their own malice blinded them.", [], []⟩, -- Wis.2.21
   ⟨"And they knew not the secrets of God, nor hoped for the wages of justice, nor esteemed the honour of holy souls.", [.«god», .«lord»], []⟩, -- Wis.2.22
   ⟨"For God created man incorruptible, and to the image of his own likeness he made him.", [.«god», .«lord»], []⟩, -- Wis.2.23
-  ⟨"But by the envy of the devil, death came into the world:", [], []⟩, -- Wis.2.24
+  ⟨"But by the envy of the devil, death came into the world:", [.«satan»], []⟩, -- Wis.2.24
   ⟨"And they follow him that are of his side.", [], []⟩ -- Wis.2.25
 ]
 
@@ -112,7 +112,7 @@ def chapter5 : Chapter := #[
   ⟨"Or as when a bird flieth through the air, of the passage of which no mark can be found, but only the sound of the wings beating the light air, and parting it by the force of her flight; she moved her wings, and hath flown through, and there is no mark found afterwards of her way:", [], [.«Voyages in Wisdom», .«Ships & boats»]⟩, -- Wis.5.11
   ⟨"Or as when an arrow is shot at a mark, the divided air presently cometh together again, so that the passage thereof is not known:", [], []⟩, -- Wis.5.12
   ⟨"So we also being born, forthwith ceased to be: and have been able to shew no mark of virtue: but are consumed in our wickedness.", [], []⟩, -- Wis.5.13
-  ⟨"Such things as these the sinners said in hell:", [], []⟩, -- Wis.5.14
+  ⟨"Such things as these the sinners said in hell:", [.«sheol»], []⟩, -- Wis.5.14
   ⟨"For the hope of the wicked is as dust, which is blown away with the wind, and as a thin froth which is dispersed by the storm: and a smoke that is scattered abroad by the wind: and as the remembrance of a guest of one day that passeth by.", [], [.«Floods & storms», .«Voyages in Wisdom»]⟩, -- Wis.5.15
   ⟨"But the just shall live for evermore: and their reward is with the Lord, and the care of them with the most High.", [.«lord», .«lord-douay»], []⟩, -- Wis.5.16
   ⟨"Therefore shall they receive a kingdom of glory, and a crown of beauty at the hand of the Lord: for with his right hand he will cover them, and with his holy arm he will defend them.", [.«lord», .«lord-douay»], []⟩, -- Wis.5.17
@@ -253,7 +253,7 @@ def chapter10 : Chapter := #[
   ⟨"She entered into the soul of the servant of God, and stood against dreadful kings in wonders and signs.", [.«god», .«lord», .«moses»], []⟩, -- Wis.10.16
   ⟨"And she rendered to the just the wages of their labours, and conducted them in a wonderful way: and she was to them for a covert by day, and for the light of stars by night:", [], []⟩, -- Wis.10.17
   ⟨"And she brought them through the Red Sea, and carried them over through a great water.", [.«red-sea»], [.«Seas & shores», .«Wells & water», .«Red Sea», .«Voyages in Wisdom»]⟩, -- Wis.10.18
-  ⟨"But their enemies she drowned in the sea, and from the depth of hell she brought them out. Therefore the just took the spoils of the wicked.", [], [.«Seas & shores», .«Floods & storms», .«Voyages in Wisdom», .«Red Sea»]⟩, -- Wis.10.19
+  ⟨"But their enemies she drowned in the sea, and from the depth of hell she brought them out. Therefore the just took the spoils of the wicked.", [.«sheol»], [.«Seas & shores», .«Floods & storms», .«Voyages in Wisdom», .«Red Sea»]⟩, -- Wis.10.19
   ⟨"And they sung to thy holy name, O Lord, and they praised with one accord thy victorious hand.", [.«lord», .«lord-douay»], [.«Voyages in Wisdom», .«Red Sea»]⟩, -- Wis.10.20
   ⟨"For wisdom opened the mouth of the dumb, and made the tongues of infants eloquent.", [], [.«Voyages in Wisdom», .«Red Sea»]⟩ -- Wis.10.21
 ]
@@ -441,7 +441,7 @@ def chapter17 : Chapter := #[
   ⟨"For whereas wickedness is fearful, it beareth witness of its condemnation: for a troubled conscience always forecasteth grievous things.", [], []⟩, -- Wis.17.10
   ⟨"For fear is nothing else but a yielding up of the succours from thought.", [], []⟩, -- Wis.17.11
   ⟨"And while there is less expectation from within, the greater doth it count the ignorance of that cause which bringeth the torment.", [], []⟩, -- Wis.17.12
-  ⟨"But they that during that night, in which nothing could be done, and which came upon them from the lowest and deepest hell, slept the same sleep.", [], []⟩, -- Wis.17.13
+  ⟨"But they that during that night, in which nothing could be done, and which came upon them from the lowest and deepest hell, slept the same sleep.", [.«sheol»], []⟩, -- Wis.17.13
   ⟨"Were sometimes molested with the fear of monsters, sometimes fainted away, their soul failing them: for a sudden and unlooked for fear was come upon them.", [], []⟩, -- Wis.17.14
   ⟨"Moreover if any of them had fallen down, he was kept shut up in prison without irons.", [], []⟩, -- Wis.17.15
   ⟨"For if any one were a husbandman, or a shepherd, or a labourer in the field, and was suddenly overtaken, he endured a necessity from which he could not fly.", [], []⟩, -- Wis.17.16

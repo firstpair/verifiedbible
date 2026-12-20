@@ -142,8 +142,8 @@ theorem namedProofsAt_iff (r : Ref) :
     rw [namedProofsAt, h]
     exact ⟨fun _ => ⟨v, rfl⟩, fun _ => covers_lookup aligned covered h⟩
 
-theorem direct_at_indexed (r : Ref) (h : namedProofsAt r = true)
-    {key : Key} (hk : geographicOrPersonal key = true) (hn : r ∈ byName library key) :
+theorem subject_at_indexed (r : Ref) (h : namedProofsAt r = true)
+    {key : Key} (hk : key.isSubject = true) (hn : r ∈ byName library key) :
     ∃ item, item ∈ directAt key r ∧ item.claim := by
   obtain ⟨v, hv, member⟩ := (mem_byName ..).mp hn
   rw [namedProofsAt, hv] at h
@@ -153,27 +153,27 @@ theorem direct_at_indexed (r : Ref) (h : namedProofsAt r = true)
   obtain ⟨item, hi, used⟩ := ha
   exact ⟨item, (directAt_iff ..).mpr ((directNamed_iff ..).mpr ⟨hn, hi, used⟩), item.proof⟩
 
-/-- Every individual, people or place indexed at an address occurs in the
+/-- Every specific subject indexed at an address occurs in the
 proposition of a checked theorem at precisely that address. -/
-theorem direct_coverage {key : Key} (hk : geographicOrPersonal key = true) (r : Ref) :
+theorem subject_coverage {key : Key} (hk : key.isSubject = true) (r : Ref) :
     r ∈ byName library key ↔ ∃ item, (r, item) ∈ directNamed key ∧ item.claim := by
   constructor
   · intro hn
     obtain ⟨v, hv, _⟩ := (mem_byName ..).mp hn
-    obtain ⟨item, hi, hc⟩ := direct_at_indexed r ((namedProofsAt_iff r).mpr ⟨v, hv⟩) hk hn
+    obtain ⟨item, hi, hc⟩ := subject_at_indexed r ((namedProofsAt_iff r).mpr ⟨v, hv⟩) hk hn
     exact ⟨item, (directAt_iff ..).mp hi, hc⟩
   · rintro ⟨item, hi, _⟩
     exact ((directNamed_iff ..).mp hi).1
 
 /-- The same guarantee holds after filtering to any water topic. -/
-theorem direct_water_coverage {key : Key} (hk : geographicOrPersonal key = true)
+theorem subject_water_coverage {key : Key} (hk : key.isSubject = true)
     (topic : Topic) (r : Ref) :
     r ∈ atWater library key topic ↔
     ∃ item, (r, item) ∈ directAtWater key topic ∧ item.claim := by
   rw [same_verse]
   constructor
   · rintro ⟨hn, hw⟩
-    obtain ⟨item, hi, hc⟩ := (direct_coverage hk r).mp hn
+    obtain ⟨item, hi, hc⟩ := (subject_coverage hk r).mp hn
     have hm := (maritime_iff topic r item).mpr ⟨hw, ((directNamed_iff ..).mp hi).2.1⟩
     exact ⟨item, (same_direct_argument ..).mpr ⟨hi, hm⟩, hc⟩
   · rintro ⟨item, hi, _⟩
@@ -186,12 +186,35 @@ theorem episodes_have_named_proofs :
   obtain ⟨v, h, _⟩ := (mem_byWater ..).mp ((episode_tag passage hp).2 r hr)
   exact (namedProofsAt_iff r).mpr ⟨v, h⟩
 
-/-- For every indexed individual, people or place in an episode, each tagged
+/-- For every specific subject in an episode, each tagged
 verse has a proof using that very key. The use may be in a premise. -/
-theorem episode_named_coverage {key : Key} (hk : geographicOrPersonal key = true)
+theorem episode_subject_coverage {key : Key} (hk : key.isSubject = true)
     {passage : List Ref} (hp : passage ∈ episodes) {r : Ref} (hr : r ∈ passage) :
     r ∈ byName library key ↔
     ∃ item, (r, item) ∈ directAtWater key .«Story passages» ∧ item.claim := by
-  rw [← direct_water_coverage hk, same_verse, and_iff_left ((episode_tag passage hp).2 r hr)]
+  rw [← subject_water_coverage hk, same_verse, and_iff_left ((episode_tag passage hp).2 r hr)]
+
+/-- The original statements for individuals, peoples and places follow by
+restriction. They remain available to proofs using the narrower hypothesis. -/
+theorem direct_at_indexed (r : Ref) (h : namedProofsAt r = true)
+    {key : Key} (hk : geographicOrPersonal key = true) (hn : r ∈ byName library key) :
+    ∃ item, item ∈ directAt key r ∧ item.claim :=
+  subject_at_indexed r h (personal_is_subject hk) hn
+
+theorem direct_coverage {key : Key} (hk : geographicOrPersonal key = true) (r : Ref) :
+    r ∈ byName library key ↔ ∃ item, (r, item) ∈ directNamed key ∧ item.claim :=
+  subject_coverage (personal_is_subject hk) r
+
+theorem direct_water_coverage {key : Key} (hk : geographicOrPersonal key = true)
+    (topic : Topic) (r : Ref) :
+    r ∈ atWater library key topic ↔
+    ∃ item, (r, item) ∈ directAtWater key topic ∧ item.claim :=
+  subject_water_coverage (personal_is_subject hk) topic r
+
+theorem episode_named_coverage {key : Key} (hk : geographicOrPersonal key = true)
+    {passage : List Ref} (hp : passage ∈ episodes) {r : Ref} (hr : r ∈ passage) :
+    r ∈ byName library key ↔
+    ∃ item, (r, item) ∈ directAtWater key .«Story passages» ∧ item.claim :=
+  episode_subject_coverage (personal_is_subject hk) hp hr
 
 end Bible.Register

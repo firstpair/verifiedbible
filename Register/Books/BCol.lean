@@ -8,6 +8,7 @@ import Bible.GospelReadings
 import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
+import Bible.NewMoonAndSabbath
 import Bible.PrisonLetters
 
 namespace Bible.Register.BCol
@@ -63,7 +64,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.ColossiansPhilippians.blotted, [reading% Bible.LetterWaters.rising]⟩,
   ⟨reading% Bible.ColossiansPhilippians.blotted, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.blotted, []⟩,
-  ⟨reading% Bible.ColossiansPhilippians.shadow, [reading% Bible.PrisonLetters.calendar]⟩,
+  ⟨reading% Bible.ColossiansPhilippians.shadow, [reading% Bible.NewMoonAndSabbath.threeLists, reading% Bible.PrisonLetters.calendar]⟩,
   ⟨reading% Bible.ColossiansPhilippians.shadow, [reading% Bible.PrisonLetters.calendar]⟩,
   ⟨reading% Bible.ColossiansPhilippians.shadow, []⟩,
   ⟨reading% Bible.ColossiansPhilippians.shadow, []⟩,

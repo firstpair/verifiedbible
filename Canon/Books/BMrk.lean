@@ -595,7 +595,7 @@ def chapter14 : Chapter := #[
   ⟨"Amen, I say to you, wheresoever this gospel shall be preached in the whole world, that also which she hath done, shall be told for a memorial of her.", [.«woman-bethany»], []⟩, -- Mrk.14.9
   ⟨"And Judas Iscariot, one of the twelve, went to the chief priests, to betray him to them.", [.«judas», .«judas-douay»], []⟩, -- Mrk.14.10
   ⟨"Who hearing it were glad; and they promised him they would give him money. And he sought how he might conveniently betray him.", [], []⟩, -- Mrk.14.11
-  ⟨"Now on the first day of the unleavened bread, when they sacrificed the pasch, the disciples say to him: Whither wilt thou that we go, and prepare for thee to eat the pasch?", [.«passover»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.14.12
+  ⟨"Now on the first day of the unleavened bread, when they sacrificed the pasch, the disciples say to him: Whither wilt thou that we go, and prepare for thee to eat the pasch?", [.«azymes», .«passover»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.14.12
   ⟨"And he sendeth two of his disciples, and saith to them: Go ye into the city; and there shall meet you a man carrying a pitcher of water, follow him;", [.«pitcher-bearer»], [.«Wells & water», .«Water in the Synoptic Gospels»]⟩, -- Mrk.14.13
   ⟨"And whithersoever he shall go in, say to the master of the house, The master saith, Where is my refectory, where I may eat the pasch with my disciples?", [.«passover», .«passover-host», .«pitcher-bearer»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.14.14
   ⟨"And he will shew you a large dining room furnished; and there prepare ye for us.", [.«passover-host»], [.«Water in the Synoptic Gospels»]⟩, -- Mrk.14.15

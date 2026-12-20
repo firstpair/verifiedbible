@@ -10,7 +10,7 @@ def «waiters-cana» : Profile := ⟨.«waiters-cana», "Waiters at Cana", "", "
 def «washer-s-field» : Profile := ⟨.«washer-s-field», "Washer's Field", "כָּבַס", "", "H3526G", ["Launderer's Field", "שָׂדֶה", "fuller’s field"], "Place", "", "A location near Jerusalem's wall, mentioned in prophecies", "The Washer's Field, a location near Jerusalem's wall, where the Assyrian officials stood and delivered messages to King Hezekiah (2Kgs. 18:17; Isa. 7:3; 36:2).", [("Beside", [.«upper-pool»])]⟩
 def «water-gate» : Profile := ⟨.«water-gate», "Water Gate", "מַי", "", "H4325H", ["Water (Gate)"], "Place", "", "A gate in Jerusalem's wall, rebuilt by Nehemiah", "The Water Gate, one of the gates in Jerusalem's wall, rebuilt by Nehemiah and associated with the reading of the Law and the celebration of the Feast of Tabernacles (Neh. 3:26; 8:1, 3, 16; 12:37).", [("Previous gate in the procession", [.«fountain-gate»]), ("Public reading", [.«ezra»]), ("Residents nearby", [.«nathinites-temple»])]⟩
 def «way-of-holiness» : Profile := ⟨.«way-of-holiness», "Way of Holiness", "קֹ֫דֶשׁ", "", "H1870H", ["דֶּ֫רֶךְ"], "Place", "", "A prophesied highway for the redeemed in Isaiah", "The Way of Holiness, a prophesied highway in Isaiah, reserved for the redeemed and leading to Zion (Isa. 35:8).", []⟩
-def «weeks» : Profile := ⟨.«weeks», "Weeks", "שָׁבוּעַ", "πεντηκοστή", "H7620G", ["Pentecost"], "Time", "", "A Jewish agricultural festival celebrated 50 days after Passover", "The Feast of Weeks, also known as Pentecost, was a Jewish agricultural festival celebrated fifty days after Passover, commemorating the wheat harvest and the giving of the Law at Sinai.", [("Same spelling", [.«pentecost»])]⟩
+def «weeks» : Profile := ⟨.«weeks», "Weeks", "שָׁבוּעַ", "πεντηκοστή", "H7620G", ["Pentecost"], "Time", "", "A Jewish agricultural festival celebrated 50 days after Passover", "The Feast of Weeks, also known as Pentecost, was a Jewish agricultural festival celebrated fifty days after Passover, commemorating the wheat harvest and the giving of the Law at Sinai.", [("Calendar", [.«azymes», .«passover», .«booths-festival»]), ("In Second Machabees", [.«pentecost-ma»]), ("Same spelling", [.«pentecost»])]⟩
 def «widow-naim» : Profile := ⟨.«widow-naim», "Widow of Naim", "", "", "", ["Widow of Nain", "widow"], "Douay", "", "The mother whom Jesus meets in a funeral procession at the gate of Naim.", "", [("At the gate of", [.«nain»]), ("Children", [.«son-naim»])]⟩
 def «widow-persistent» : Profile := ⟨.«widow-persistent», "Widow who persists", "", "", "", ["widow"], "Douay", "", "She keeps asking the judge for justice against her adversary.", "", [("Appeals to", [.«judge-unjust»])]⟩
 def «widow-prophet» : Profile := ⟨.«widow-prophet», "Widow with the oil", "", "", "", ["woman"], "Douay", "", "A creditor threatens to take her two sons. Eliseus tells her to borrow vessels, sell the oil and pay her debt.", "", [("Appeals to", [.«elisha»])]⟩
@@ -38,5 +38,10 @@ end Bible.Concordance.Profiles
 namespace Bible.Concordance.Pages
 
 def W0 : List Profile := [Profiles.«waheb», Profiles.«waiters-cana», Profiles.«washer-s-field», Profiles.«water-gate», Profiles.«way-of-holiness», Profiles.«weeks», Profiles.«widow-naim», Profiles.«widow-persistent», Profiles.«widow-prophet», Profiles.«widow-treasury», Profiles.«widow-zarephath», Profiles.«widows-jerusalem», Profiles.«widows-joppa», Profiles.«wife-of-heli», Profiles.«wildgoats-rocks», Profiles.«wind-euroaquilo», Profiles.«witnesses-after-cephas», Profiles.«woman-at-simons-table», Profiles.«woman-at-well», Profiles.«woman-bethany», Profiles.«woman-in-temple», Profiles.«woman-shunem», Profiles.«woman-sun», Profiles.«woman-twelve-years», Profiles.«woman-waters», Profiles.«word-of-god», Profiles.«wormwood»]
+
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem W0_subjects : W0.all bearerSubjects = true := by decide
 
 end Bible.Concordance.Pages

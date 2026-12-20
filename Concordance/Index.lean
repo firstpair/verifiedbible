@@ -66,6 +66,11 @@ theorem shared_is_person (p : Profile) (value : Talmud.Person) (h : p.shared? = 
 def Profile.targets (p : Profile) (label : String) : List Key :=
   p.relations.flatMap fun (kind, keys) => if kind = label then keys else []
 
+/-- A spelling can cover several bearers. Check every target before looking
+at its individual occurrences, including targets outside geography and people. -/
+def bearerSubjects (p : Profile) : Bool :=
+  (p.targets "Bearers").all Key.isSubject
+
 theorem mem_targets (p : Profile) (label : String) (key : Key) :
     key ∈ p.targets label ↔ ∃ targets, (label, targets) ∈ p.relations ∧ key ∈ targets := by
   simp only [Profile.targets, List.mem_flatMap]

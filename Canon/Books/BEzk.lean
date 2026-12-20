@@ -568,7 +568,7 @@ def chapter21 : Chapter := #[
   ⟨"Thou shalt make a way that the sword may come to Rabbath of the children of Ammon, and to Juda unto Jerusalem the strong city.", [.«ammon», .«ammon-douay», .«jerusalem», .«jerusalem-douay», .«juda», .«judah», .«rabbah»], []⟩, -- Ezk.21.20
   ⟨"For the king of Babylon stood in the highway, at the head of two ways, seeking divination, shuffling arrows: he inquired of the idols, and consulted entrails.", [.«babylon», .«babylon-douay», .«teraphim»], []⟩, -- Ezk.21.21
   ⟨"On his right hand was the divination for Jerusalem, to set battering rams, to open the mouth in slaughter, to lift up the voice in howling, to set engines against the gates, to cast up a mount, to build forts.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Ezk.21.22
-  ⟨"And he shall be in their eyes as one consulting the oracle in vain, and imitating the leisure of sabbaths: but he will call to remembrance the iniquity that they may be taken.", [], []⟩, -- Ezk.21.23
+  ⟨"And he shall be in their eyes as one consulting the oracle in vain, and imitating the leisure of sabbaths: but he will call to remembrance the iniquity that they may be taken.", [.«sabbath»], []⟩, -- Ezk.21.23
   ⟨"Therefore thus saith the Lord God: Because you have remembered your iniquity, and have discovered your prevarications, and your sins have appeared in all your devices: because, I say, you have remembered, you shall be taken with the hand.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.21.24
   ⟨"But thou profane wicked prince of Israel, whose day is come that hath been appointed in the time of iniquity:", [.«israel», .«israel-douay»], []⟩, -- Ezk.21.25
   ⟨"Thus saith the Lord God: Remove the diadem, take off the crown: is it not this that hath exalted the low one, and brought down him that was high?", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.21.26
@@ -1320,11 +1320,11 @@ def chapter45 : Chapter := #[
   ⟨"The measure of oil also, a bate of oil is the tenth part of a core: and ten bates make a core: for ten bates fill a core.", [], []⟩, -- Ezk.45.14
   ⟨"And one ram out of a flock of two hundred, of those that Israel feedeth for sacrifice, and for holocausts, and for peace offerings, to make atonement for them, saith the Lord God.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Ezk.45.15
   ⟨"All the people of the land shall be bound to these firstfruits for the prince in Israel.", [.«israel», .«israel-douay»], []⟩, -- Ezk.45.16
-  ⟨"And the prince shall give the holocaust, and the sacrifice, and the libations on the feasts, and on the new moons, and on the sabbaths, and on all the solemnities of the house of Israel: he shall offer the sacrifice for sin, and the holocaust, and the peace offerings to make expiation for the house of Israel.", [.«israel», .«israel-douay», .«sabbath»], []⟩, -- Ezk.45.17
+  ⟨"And the prince shall give the holocaust, and the sacrifice, and the libations on the feasts, and on the new moons, and on the sabbaths, and on all the solemnities of the house of Israel: he shall offer the sacrifice for sin, and the holocaust, and the peace offerings to make expiation for the house of Israel.", [.«israel», .«israel-douay», .«new-moon», .«sabbath»], []⟩, -- Ezk.45.17
   ⟨"Thus saith the Lord God: In the first month, the first of the month, thou shalt take a calf of the herd without blemish, and thou shalt expiate the sanctuary.", [.«god», .«lord», .«lord-douay»], []⟩, -- Ezk.45.18
   ⟨"And the priest shall take of the blood of the sin offering: and he shall put it on the posts of the house, and on the four corners of the brim of the altar, and on the posts of the gate of the inner court.", [], []⟩, -- Ezk.45.19
   ⟨"And so shalt thou do in the seventh day of the month, for every one that hath been ignorant, and hath been deceived by error, and thou shalt make expiation for the house.", [], []⟩, -- Ezk.45.20
-  ⟨"In the first month, the fourteenth day of the month, you shall observe the solemnity of the pasch: seven days unleavened bread shall be eaten.", [.«passover»], []⟩, -- Ezk.45.21
+  ⟨"In the first month, the fourteenth day of the month, you shall observe the solemnity of the pasch: seven days unleavened bread shall be eaten.", [.«azymes», .«passover»], []⟩, -- Ezk.45.21
   ⟨"And the prince on that day shall offer for himself, and for all the people of the land, a calf for sin.", [], []⟩, -- Ezk.45.22
   ⟨"And in the solemnity of the seven days he shall offer for a holocaust to the Lord, seven calves, and seven rams without blemish daily for seven days: and for sin a he goat daily.", [.«lord», .«lord-douay»], []⟩, -- Ezk.45.23
   ⟨"And he shall offer the sacrifice of an ephi for every calf, and an ephi for every ram: and a hin of oil for every ephi.", [], []⟩, -- Ezk.45.24
@@ -1332,12 +1332,12 @@ def chapter45 : Chapter := #[
 ]
 
 def chapter46 : Chapter := #[
-  ⟨"Thus saith the Lord God: The gate of the inner court that looketh toward the east, shall be shut the six days, on which work is done; but on the sabbath day it shall be opened, yea and on the day of the new moon it shall be opened.", [.«god», .«lord», .«lord-douay», .«sabbath»], []⟩, -- Ezk.46.1
+  ⟨"Thus saith the Lord God: The gate of the inner court that looketh toward the east, shall be shut the six days, on which work is done; but on the sabbath day it shall be opened, yea and on the day of the new moon it shall be opened.", [.«god», .«lord», .«lord-douay», .«new-moon», .«sabbath»], []⟩, -- Ezk.46.1
   ⟨"And the prince shall enter by the way of the porch of the gate from without, and he shall stand at the threshold of the gate: and the priests shall offer his holocaust, and his peace offerings: and he shall adore upon the threshold of the gate, and shall go out: but the gate shall not be shut till the evening.", [], []⟩, -- Ezk.46.2
-  ⟨"And the people of the land shall adore at the door of that gate before the Lord on the sabbaths, and on the new moons.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Ezk.46.3
+  ⟨"And the people of the land shall adore at the door of that gate before the Lord on the sabbaths, and on the new moons.", [.«lord», .«lord-douay», .«new-moon», .«sabbath»], []⟩, -- Ezk.46.3
   ⟨"And the holocaust that the prince shall offer to the Lord on the sabbath day, shall be six lambs without blemish, and a ram without blemish.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Ezk.46.4
   ⟨"And the sacrifice of an ephi for a ram: but for the lambs what sacrifice his hand shall allow: and a hin of oil for every ephi.", [], []⟩, -- Ezk.46.5
-  ⟨"And on the day of the new moon a calf of the herd without blemish: and the six lambs, and the rams shall be without blemish.", [], []⟩, -- Ezk.46.6
+  ⟨"And on the day of the new moon a calf of the herd without blemish: and the six lambs, and the rams shall be without blemish.", [.«new-moon»], []⟩, -- Ezk.46.6
   ⟨"And he shall offer in sacrifice an ephi for a calf, an ephi also for a ram: but for the lambs, as his hand shall find: and a hin of oil for every ephi.", [], []⟩, -- Ezk.46.7
   ⟨"And when the prince is to go in, let him go in by the way of the porch of the gate, and let him go out the same way.", [], []⟩, -- Ezk.46.8
   ⟨"But when the people of the land shall go in before the Lord in the solemn feasts, he that goeth in by the north gate to adore, shall go out by the way of the south gate: and he that goeth in by the way of the south gate, shall go out by the way of the north gate: he shall not return by the way of the gate whereby he came in, but shall go out at that over against it.", [.«lord», .«lord-douay»], []⟩, -- Ezk.46.9

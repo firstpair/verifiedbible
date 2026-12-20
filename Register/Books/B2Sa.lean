@@ -6,11 +6,14 @@ import Bible.Agreements
 import Bible.BalaamAgreements
 import Bible.Bethlehem
 import Bible.BirthrightAgreements
+import Bible.BookOfTheJust
 import Bible.BrookCrossings
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.DescentAndReturn
 import Bible.EpisodeWitnesses
 import Bible.Euphrates
+import Bible.FiguresAtTheArk
 import Bible.HorebAgreements
 import Bible.JordanHistory
 import Bible.JudgesAgreements
@@ -42,6 +45,7 @@ import Bible.TwoSamuelHebron
 import Bible.TwoSamuelHouse
 import Bible.TwoSamuelMighty
 import Bible.Unless
+import Bible.WordsForWrongdoing
 
 namespace Bible.Register.B2Sa
 
@@ -66,7 +70,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelHebron.ownMouth, []⟩,
   ⟨reading% Bible.TwoSamuelHebron.ownMouth, []⟩,
   ⟨reading% Bible.TwoSamuelHebron.tellItNot, []⟩,
-  ⟨reading% Bible.TwoSamuelAgreements.bow, [reading% Bible.TwoSamuelAgreements.threeUpright, reading% Bible.TwoSamuelHebron.tellItNot]⟩,
+  ⟨reading% Bible.BookOfTheJust.bow, [reading% Bible.BookOfTheJust.judges, reading% Bible.TwoSamuelAgreements.bow, reading% Bible.TwoSamuelAgreements.threeUpright, reading% Bible.TwoSamuelHebron.tellItNot]⟩,
   ⟨reading% Bible.TwoSamuelHebron.tellItNot, [reading% Bible.TwoSamuelHebron.threeRefrains]⟩,
   ⟨reading% Bible.TwoSamuelHebron.tellItNot, []⟩,
   ⟨reading% Bible.TwoSamuelHebron.notDivided, []⟩,
@@ -200,7 +204,7 @@ def chapter5 : Array Bundle := #[
 
 def chapter6 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelCovenant.newCart, []⟩,
-  ⟨reading% Bible.TwoSamuelCovenant.newCart, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.fetching, [reading% Bible.TwoSamuelCovenant.newCart]⟩,
   ⟨reading% Bible.TwoSamuelCovenant.newCart, []⟩,
   ⟨reading% Bible.TwoSamuelCovenant.newCart, []⟩,
   ⟨reading% Bible.TwoSamuelCovenant.newCart, []⟩,
@@ -504,7 +508,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.OneKingsAgreements.slander, [reading% Bible.TwoSamuelAbsalom.sibaClaim]⟩,
   ⟨reading% Bible.TwoSamuelAbsalom.stones, []⟩,
   ⟨reading% Bible.TwoSamuelAbsalom.stones, []⟩,
-  ⟨reading% Bible.TwoSamuelAbsalom.stones, []⟩,
+  ⟨reading% Bible.TwoSamuelAbsalom.stones, [reading% Bible.WordsForWrongdoing.speakers]⟩,
   ⟨reading% Bible.TwoSamuelAbsalom.stones, []⟩,
   ⟨reading% Bible.TwoSamuelAbsalom.letHimCurse, []⟩,
   ⟨reading% Bible.TwoSamuelAbsalom.letHimCurse, []⟩,
@@ -638,7 +642,7 @@ def chapter19 : Array Bundle := #[
 ]
 
 def chapter20 : Array Bundle := #[
-  ⟨reading% Bible.TwoSamuelMighty.noPart, []⟩,
+  ⟨reading% Bible.TwoSamuelMighty.noPart, [reading% Bible.WordsForWrongdoing.speakers]⟩,
   ⟨reading% Bible.JordanHistory.participation, [reading% Bible.TwoSamuelMighty.noPart]⟩,
   ⟨reading% Bible.TwoSamuelMighty.noPart, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.tarried, []⟩,
@@ -696,13 +700,13 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelMighty.titles, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.titles, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.titles, []⟩,
-  ⟨reading% Bible.StormWisdom.prayer, [reading% Bible.TwoSamuelMighty.titles]⟩,
+  ⟨reading% Bible.DescentAndReturn.images, [reading% Bible.StormWisdom.prayer, reading% Bible.TwoSamuelMighty.titles, reading% Bible.WordsForWrongdoing.floods]⟩,
+  ⟨reading% Bible.DescentAndReturn.images, [reading% Bible.TwoSamuelMighty.titles, reading% Bible.WordsForWrongdoing.floods]⟩,
   ⟨reading% Bible.TwoSamuelMighty.titles, []⟩,
-  ⟨reading% Bible.TwoSamuelMighty.titles, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.theophany, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.theophany, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.theophany, []⟩,
-  ⟨reading% Bible.TwoSamuelMighty.theophany, []⟩,
+  ⟨reading% Bible.FiguresAtTheArk.depths, [reading% Bible.TwoSamuelMighty.theophany]⟩,
   ⟨reading% Bible.KingdomAgreements.clouds, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.theophany, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.theophany, []⟩,
@@ -751,7 +755,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelAgreements.ruler, [reading% Bible.TwoSamuelMighty.withoutClouds]⟩,
   ⟨reading% Bible.TwoSamuelMighty.withoutClouds, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.withoutClouds, []⟩,
-  ⟨reading% Bible.TwoSamuelMighty.thorns, []⟩,
+  ⟨reading% Bible.TwoSamuelMighty.thorns, [reading% Bible.WordsForWrongdoing.floods]⟩,
   ⟨reading% Bible.TwoSamuelMighty.thorns, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.eightHundred, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.eightHundred, []⟩,

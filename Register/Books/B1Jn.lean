@@ -7,6 +7,7 @@ import Bible.GospelReadings
 import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
+import Bible.TemptationAndAccusation
 
 namespace Bible.Register.B1Jn
 
@@ -66,9 +67,9 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.CatholicLetters.born, []⟩,
   ⟨reading% Bible.CatholicLetters.born, []⟩,
   ⟨reading% Bible.CatholicLetters.born, []⟩,
-  ⟨reading% Bible.CatholicLetters.born, []⟩,
+  ⟨reading% Bible.CatholicLetters.born, [reading% Bible.TemptationAndAccusation.object, reading% Bible.TemptationAndAccusation.child]⟩,
   ⟨reading% Bible.CatholicLetters.born, [reading% Bible.FirstJohn.birth]⟩,
-  ⟨reading% Bible.CatholicLetters.born, []⟩,
+  ⟨reading% Bible.CatholicLetters.born, [reading% Bible.TemptationAndAccusation.child]⟩,
   ⟨reading% Bible.CatholicLetters.passed, []⟩,
   ⟨reading% Bible.CatholicLetters.passed, [reading% Bible.FirstJohn.hostility]⟩,
   ⟨reading% Bible.CatholicLetters.passed, [reading% Bible.FirstJohn.hostility]⟩,

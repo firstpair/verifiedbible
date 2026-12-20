@@ -108,7 +108,7 @@ def chapter4 : Chapter := #[
   ⟨"And when he had taken him, and brought him to his mother, she set him on her knees until noon, and then he died.", [.«woman-shunem»], []⟩, -- 2Ki.4.20
   ⟨"And she went up and laid him upon the bed of the man of God, and shut the door: and going out,", [.«god», .«lord»], []⟩, -- 2Ki.4.21
   ⟨"She called her husband, and said: Send with me, I beseech thee, one of thy servants, and an ass that I may run to the man of God, and come again.", [.«god», .«lord»], []⟩, -- 2Ki.4.22
-  ⟨"And he said to her: Why dost thou go to him? today is neither new moon nor sabbath. She answered: I will go.", [.«sabbath»], []⟩, -- 2Ki.4.23
+  ⟨"And he said to her: Why dost thou go to him? today is neither new moon nor sabbath. She answered: I will go.", [.«new-moon», .«sabbath»], []⟩, -- 2Ki.4.23
   ⟨"And she saddled an ass, and commanded her servant: Drive, and make haste, make no stay in going. And do that which I bid thee.", [], []⟩, -- 2Ki.4.24
   ⟨"So she went forward, and came to the man of God to mount Carmel: and when the man of God saw her coming towards, he said to Giezi his servant: Behold that Sunamitess.", [.«carmel-mount», .«gehazi», .«giezi», .«god», .«lord», .«shunammites», .«sunamitess», .«woman-shunem»], []⟩, -- 2Ki.4.25
   ⟨"Go therefore to meet her, and say to her: Is all well with thee, and with thy husband, and with thy son? and she answered: Well.", [], []⟩, -- 2Ki.4.26
@@ -338,7 +338,7 @@ def chapter11 : Chapter := #[
   ⟨"And he was with her six years hid in the house of the Lord. And Athalia reigned over the land.", [.«athalia», .«athaliah», .«lord», .«lord-douay»], []⟩, -- 2Ki.11.3
   ⟨"And in the seventh year Joiada sent, and taking the centurions and the soldiers, brought them in to him into the temple of the Lord, and made a covenant with them: and taking an oath of them in the house of the Lord, shewed them the king’s son:", [.«cherethite», .«jehoiada», .«lord», .«lord-douay»], []⟩, -- 2Ki.11.4
   ⟨"And he commanded them, saying: This is the thing that you must do:", [.«sabbath»], []⟩, -- 2Ki.11.5
-  ⟨"Let a third part of you go in on the sabbath, and keep the watch of the king’s house. And let a third part be at the gate of Sur: and let a third part be at the gate behind the dwelling of the shieldbearers: and you shall keep the watch of the house of Messa.", [.«messa», .«messa-watch», .«sur»], []⟩, -- 2Ki.11.6
+  ⟨"Let a third part of you go in on the sabbath, and keep the watch of the king’s house. And let a third part be at the gate of Sur: and let a third part be at the gate behind the dwelling of the shieldbearers: and you shall keep the watch of the house of Messa.", [.«messa», .«messa-watch», .«sabbath», .«sur»], []⟩, -- 2Ki.11.6
   ⟨"But let two parts of you, all that go forth on the sabbath, keep the watch of the house of the Lord about the king.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- 2Ki.11.7
   ⟨"And you shall compass him round about, having weapons in your hands: and if any man shall enter the precinct of the temple, let him be slain: and you shall be with the king coming in and going out.", [], []⟩, -- 2Ki.11.8
   ⟨"And the centurions did according to all things that Joiada the priest had commanded them: and taking every one their men, that went in on the sabbath, with them that went out on the sabbath, came to Joiada the priest.", [.«jehoiada», .«sabbath»], []⟩, -- 2Ki.11.9

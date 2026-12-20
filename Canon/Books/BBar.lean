@@ -48,7 +48,7 @@ def chapter2 : Chapter := #[
   ⟨"Hear, O Lord, our prayers, and our petitions, and deliver us for thy own sake: and grant that we may find favour in the sight of them that have led us away:", [.«lord», .«lord-douay»], []⟩, -- Bar.2.14
   ⟨"That all the earth may know that thou art the Lord our God, and that thy name is called upon Israel, and upon his posterity.", [.«god», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Bar.2.15
   ⟨"Look down upon us, O Lord, from thy holy house, and incline thy ear, and hear us.", [.«lord», .«lord-douay»], []⟩, -- Bar.2.16
-  ⟨"Open thy eyes, and behold: for the dead that are in hell, whose spirit is taken away from their bowels, shall not give glory and justice to the Lord:", [.«lord», .«lord-douay»], []⟩, -- Bar.2.17
+  ⟨"Open thy eyes, and behold: for the dead that are in hell, whose spirit is taken away from their bowels, shall not give glory and justice to the Lord:", [.«lord», .«lord-douay», .«sheol»], []⟩, -- Bar.2.17
   ⟨"But the soul that is sorrowful for the greatness of evil she hath done, and goeth bowed down, and feeble, and the eyes that fail, and the hungry soul giveth glory and justice to thee the Lord.", [.«lord», .«lord-douay»], []⟩, -- Bar.2.18
   ⟨"For it is not for the justices of our fathers that we pour out our prayers, and beg mercy in thy sight, O Lord our God:", [.«god», .«lord», .«lord-douay»], []⟩, -- Bar.2.19
   ⟨"But because thou hast sent out thy wrath, and thy indignation upon us, as thou hast spoken by the hand of thy servants the prophets, saying:", [], []⟩, -- Bar.2.20
@@ -80,7 +80,7 @@ def chapter3 : Chapter := #[
   ⟨"And behold we are at this day in our captivity, whereby thou hast scattered us to be a reproach, and a curse, and an offence, according to all the iniquities of our fathers, who departed from thee, O Lord our God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Bar.3.8
   ⟨"Hear, O Israel, the commandments of life: give ear, that thou mayst learn wisdom.", [.«israel», .«israel-douay»], []⟩, -- Bar.3.9
   ⟨"How happeneth it, O Israel, that thou art in thy enemies’ land?", [.«israel», .«israel-douay»], []⟩, -- Bar.3.10
-  ⟨"Thou art grown old in a strange country, thou art defiled with the dead: thou art counted with them that go down into hell.", [], []⟩, -- Bar.3.11
+  ⟨"Thou art grown old in a strange country, thou art defiled with the dead: thou art counted with them that go down into hell.", [.«sheol»], []⟩, -- Bar.3.11
   ⟨"Thou hast forsaken the fountain of wisdom:", [], [.«Wells & water», .«Rivers of exile»]⟩, -- Bar.3.12
   ⟨"For if thou hadst walked in the way of God, thou hadst surely dwelt in peace for ever.", [.«god», .«lord»], [.«Rivers of exile»]⟩, -- Bar.3.13
   ⟨"Learn where is wisdom, where is strength, where is understanding: that thou mayst know also where is length of days and life, where is the light of the eyes, and peace.", [], []⟩, -- Bar.3.14
@@ -88,7 +88,7 @@ def chapter3 : Chapter := #[
   ⟨"Where are the princes of the nations, and they that rule over the beasts that are upon the earth?", [], []⟩, -- Bar.3.16
   ⟨"That take their diversion with the birds of the air.", [], []⟩, -- Bar.3.17
   ⟨"That hoard up silver and gold, wherein men trust, and there is no end of their getting? who work in silver and are solicitous, and their works are unsearchable.", [], []⟩, -- Bar.3.18
-  ⟨"They are cut off, and are gone down to hell, and others are risen up in their place.", [], []⟩, -- Bar.3.19
+  ⟨"They are cut off, and are gone down to hell, and others are risen up in their place.", [.«sheol»], []⟩, -- Bar.3.19
   ⟨"Young men have seen the light, and dwelt upon the earth: but the way of knowledge they have not known,", [], []⟩, -- Bar.3.20
   ⟨"Nor have they understood the paths thereof, neither have their children received it, it is far from their face.", [], []⟩, -- Bar.3.21
   ⟨"It hath not been heard of in the land of Chanaan, neither hath it been seen in Theman.", [.«canaan», .«chanaan», .«teman-h8487h», .«theman»], []⟩, -- Bar.3.22

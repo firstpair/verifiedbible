@@ -169,7 +169,7 @@ def chapter8 : Chapter := #[
   ⟨"For he was standing over them that bound sheaves in the field; and the heat came upon his head, and he died in Bethulia his own city, and was buried there with his fathers.", [.«bethulia»], []⟩, -- Jdt.8.3
   ⟨"And Judith his relict was a widow now three years and six months.", [.«judith-douay»], []⟩, -- Jdt.8.4
   ⟨"And she made herself a private chamber in the upper part of her house, in which she abode shut up with her maids.", [], []⟩, -- Jdt.8.5
-  ⟨"And she wore haircloth upon her loins, and fasted all the days of her life, except the sabbaths, and new moons, and the feasts of the house of Israel.", [.«israel», .«israel-douay»], []⟩, -- Jdt.8.6
+  ⟨"And she wore haircloth upon her loins, and fasted all the days of her life, except the sabbaths, and new moons, and the feasts of the house of Israel.", [.«israel», .«israel-douay», .«new-moon», .«sabbath»], []⟩, -- Jdt.8.6
   ⟨"And she was exceedingly beautiful, and her husband left her great riches, and very many servants, and large possessions of herds of oxen, and flocks of sheep.", [], []⟩, -- Jdt.8.7
   ⟨"And she was greatly renowned among all, because she feared the Lord very much, neither was there any one that spoke an ill word of her.", [.«lord», .«lord-douay»], []⟩, -- Jdt.8.8
   ⟨"When therefore she had heard that Ozias had promised that he would deliver up the city after the fifth day, she sent to the ancients Chabri and Charmi.", [.«chabri», .«chabri-judith», .«charmi», .«charmi-judith», .«ozias», .«ozias-bethulia»], []⟩, -- Jdt.8.9

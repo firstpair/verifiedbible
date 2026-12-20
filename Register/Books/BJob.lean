@@ -6,6 +6,7 @@ import Bible.AmosAgreements
 import Bible.BalaamAgreements
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.DescentAndReturn
 import Bible.FinalPsalmAgreements
 import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthBuilders
@@ -31,12 +32,14 @@ import Bible.JobWhirlwind
 import Bible.JordanPoetry
 import Bible.JudgesAgreements
 import Bible.KoheletAgreements
+import Bible.LeviathanInJob
 import Bible.MarineAgreements
 import Bible.OneSamuelAgreements
 import Bible.Parallels
 import Bible.RainPsalmAgreements
 import Bible.Readings
 import Bible.RomansOlive
+import Bible.SkyAndSea
 import Bible.SongAgreements
 import Bible.SongOfMosesAgreements
 import Bible.SongPsalmAgreements
@@ -48,6 +51,7 @@ import Bible.TwoSamuelAgreements
 import Bible.WildernessAgreements
 import Bible.Wisdom
 import Bible.WisdomAndGifts
+import Bible.WordsForWrongdoing
 
 namespace Bible.Register.BJob
 
@@ -85,8 +89,8 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.JobTalmudAgreements.incitedMaster, [reading% Bible.JobTrials.unchangedAssessment, reading% Bible.JobTrials.limits]⟩,
   ⟨reading% Bible.JobTalmudAgreements.caskAndWine, [reading% Bible.JobTrials.limits]⟩,
   ⟨reading% Bible.JobTrials.limits, []⟩,
-  ⟨reading% Bible.GenesisBeginningsAgreements.aspects, [reading% Bible.JobTrials.limits]⟩,
-  ⟨reading% Bible.JobTalmudAgreements.satanAspects, [reading% Bible.JobTrials.twoResponses, reading% Bible.JobTrials.secondTest]⟩,
+  ⟨reading% Bible.GenesisBeginningsAgreements.aspects, [reading% Bible.JobTrials.limits, reading% Bible.WordsForWrongdoing.aspects]⟩,
+  ⟨reading% Bible.JobTalmudAgreements.satanAspects, [reading% Bible.JobTrials.twoResponses, reading% Bible.JobTrials.secondTest, reading% Bible.WordsForWrongdoing.aspects]⟩,
   ⟨reading% Bible.JobTrials.twoResponses, [reading% Bible.JobTrials.secondTest]⟩,
   ⟨reading% Bible.JobTrials.twoResponses, [reading% Bible.JobTrials.secondTest, reading% Bible.JobTrials.objectOfCurse]⟩,
   ⟨reading% Bible.JobTrials.twoResponses, [reading% Bible.JobTrials.secondTest, reading% Bible.JobTrials.objectOfCurse, reading% Bible.Parallels.jobPeriod, reading% Bible.Wisdom.adversity]⟩,
@@ -220,7 +224,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.JobTrials.hireling, [reading% Bible.JobTrials.noReturn]⟩,
   ⟨reading% Bible.JobTrials.noReturn, []⟩,
   ⟨reading% Bible.JobTrials.noReturn, []⟩,
-  ⟨reading% Bible.JobSpeeches.untilBoundary, [reading% Bible.JobTrials.noReturn]⟩,
+  ⟨reading% Bible.DescentAndReturn.returning, [reading% Bible.JobSpeeches.untilBoundary, reading% Bible.JobTrials.noReturn]⟩,
   ⟨reading% Bible.JobTrials.noReturn, []⟩,
   ⟨reading% Bible.JobTrials.noReturn, []⟩,
   ⟨reading% Bible.Fishing.sea, [reading% Bible.JobTrials.confined]⟩,
@@ -269,11 +273,11 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.AmosAgreements.waters, [reading% Bible.JobTrials.oneInAThousand]⟩,
   ⟨reading% Bible.JobTrials.oneInAThousand, []⟩,
   ⟨reading% Bible.JobSpeeches.waves, [reading% Bible.JobTrials.oneInAThousand]⟩,
-  ⟨reading% Bible.JobTrials.oneInAThousand, []⟩,
+  ⟨reading% Bible.JobTrials.oneInAThousand, [reading% Bible.SkyAndSea.order, reading% Bible.SkyAndSea.children]⟩,
   ⟨reading% Bible.JobTrials.oneInAThousand, [reading% Bible.JobTrials.hearing]⟩,
   ⟨reading% Bible.JobTrials.hearing, []⟩,
   ⟨reading% Bible.JobTrials.hearing, []⟩,
-  ⟨reading% Bible.JobTrials.hearing, []⟩,
+  ⟨reading% Bible.JobTrials.hearing, [reading% Bible.LeviathanInJob.proudOne, reading% Bible.LeviathanInJob.distinctVerbs]⟩,
   ⟨reading% Bible.JobTrials.hearing, []⟩,
   ⟨reading% Bible.JobTrials.hearing, [reading% Bible.JobTrials.mouthAgainstHim]⟩,
   ⟨reading% Bible.JobTrials.hearing, [reading% Bible.JobTrials.mouthAgainstHim]⟩,
@@ -331,7 +335,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.JobPetition.assessedPenalty, []⟩,
   ⟨reading% Bible.JobPetition.assessedPenalty, []⟩,
   ⟨reading% Bible.JobPetition.seaAsMeasure, []⟩,
-  ⟨reading% Bible.JobPetition.seaAsMeasure, [reading% Bible.JobSpeeches.dimensions]⟩,
+  ⟨reading% Bible.DescentAndReturn.hope, [reading% Bible.JobPetition.seaAsMeasure, reading% Bible.JobSpeeches.dimensions]⟩,
   ⟨reading% Bible.JobPetition.seaAsMeasure, [reading% Bible.JobSpeeches.dimensions]⟩,
   ⟨reading% Bible.JobPetition.seaAsMeasure, []⟩,
   ⟨reading% Bible.JobPetition.seaAsMeasure, []⟩,
@@ -418,7 +422,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.JobPetition.scentOfWater, [reading% Bible.JobSpeeches.untilBoundary]⟩,
   ⟨reading% Bible.JobPetition.scentOfWater, [reading% Bible.JobSpeeches.untilBoundary]⟩,
   ⟨reading% Bible.JobPetition.scentOfWater, [reading% Bible.JobSpeeches.untilBoundary]⟩,
-  ⟨reading% Bible.JobPetition.countAndForgive, [reading% Bible.JobPetition.scentOfWater, reading% Bible.JobReplies.sameWitness]⟩,
+  ⟨reading% Bible.DescentAndReturn.hope, [reading% Bible.JobPetition.countAndForgive, reading% Bible.JobPetition.scentOfWater, reading% Bible.JobReplies.sameWitness]⟩,
   ⟨reading% Bible.JobPetition.countAndForgive, [reading% Bible.JobPetition.scentOfWater, reading% Bible.JobReplies.sameWitness]⟩,
   ⟨reading% Bible.JobPetition.countAndForgive, [reading% Bible.JobPetition.scentOfWater, reading% Bible.JobReplies.sameWitness]⟩,
   ⟨reading% Bible.JobPetition.countAndForgive, []⟩,
@@ -507,10 +511,10 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.JobPetition.responseOfTheJust, []⟩,
   ⟨reading% Bible.JobPetition.expectation, []⟩,
   ⟨reading% Bible.JobPetition.expectation, []⟩,
+  ⟨reading% Bible.DescentAndReturn.hope, [reading% Bible.JobPetition.expectation]⟩,
   ⟨reading% Bible.JobPetition.expectation, []⟩,
   ⟨reading% Bible.JobPetition.expectation, []⟩,
-  ⟨reading% Bible.JobPetition.expectation, []⟩,
-  ⟨reading% Bible.JobPetition.expectation, []⟩
+  ⟨reading% Bible.DescentAndReturn.hope, [reading% Bible.JobPetition.expectation]⟩
 ]
 
 def chapter18 : Array Bundle := #[
@@ -614,7 +618,7 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.JobReplies.families, [reading% Bible.JobReplies.howLong]⟩,
   ⟨reading% Bible.JobReplies.families, [reading% Bible.JobReplies.howLong]⟩,
   ⟨reading% Bible.JobReplies.families, [reading% Bible.JobReplies.howLong]⟩,
-  ⟨reading% Bible.JobReplies.families, [reading% Bible.JobReplies.howLong]⟩,
+  ⟨reading% Bible.DescentAndReturn.oneDay, [reading% Bible.JobReplies.families, reading% Bible.JobReplies.howLong]⟩,
   ⟨reading% Bible.JobReplies.families, [reading% Bible.JobReplies.sameRefusal]⟩,
   ⟨reading% Bible.JobReplies.families, [reading% Bible.JobReplies.sameRefusal]⟩,
   ⟨reading% Bible.JobReplies.families, [reading% Bible.JobReplies.sameRefusal]⟩,
@@ -710,7 +714,7 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.JobReplies.coverOfDarkness, [reading% Bible.SongPsalmAgreements.stories]⟩,
   ⟨reading% Bible.JobReplies.coverOfDarkness, []⟩,
   ⟨reading% Bible.JobAgreements.delay, [reading% Bible.JobAgreements.response, reading% Bible.JobReplies.timeForRepentance, reading% Bible.JobSpeeches.thaw]⟩,
-  ⟨reading% Bible.JobReplies.timeForRepentance, [reading% Bible.JobSpeeches.thaw]⟩,
+  ⟨reading% Bible.DescentAndReturn.images, [reading% Bible.JobReplies.timeForRepentance, reading% Bible.JobSpeeches.thaw]⟩,
   ⟨reading% Bible.JobReplies.timeForRepentance, []⟩,
   ⟨reading% Bible.JobReplies.timeForRepentance, []⟩,
   ⟨reading% Bible.JobReplies.timeForRepentance, []⟩,
@@ -734,13 +738,13 @@ def chapter26 : Array Bundle := #[
   ⟨reading% Bible.JobReplies.usefulAid, []⟩,
   ⟨reading% Bible.JobReplies.usefulAid, []⟩,
   ⟨reading% Bible.JobReplies.hiddenAndExposed, [reading% Bible.JobSpeeches.cloud]⟩,
-  ⟨reading% Bible.JobReplies.hiddenAndExposed, []⟩,
+  ⟨reading% Bible.DescentAndReturn.destruction, [reading% Bible.DescentAndReturn.forms, reading% Bible.JobReplies.hiddenAndExposed]⟩,
   ⟨reading% Bible.JobReplies.hiddenAndExposed, []⟩,
   ⟨reading% Bible.JobReplies.hiddenAndExposed, [reading% Bible.JobReplies.dropAndThunder, reading% Bible.JobSpeeches.cloud]⟩,
   ⟨reading% Bible.JobReplies.hiddenAndExposed, [reading% Bible.JobReplies.dropAndThunder, reading% Bible.JobSpeeches.cloud]⟩,
   ⟨reading% Bible.JobReplies.hiddenAndExposed, [reading% Bible.JobReplies.dropAndThunder, reading% Bible.JobSpeeches.cloud]⟩,
   ⟨reading% Bible.JobReplies.dropAndThunder, []⟩,
-  ⟨reading% Bible.JobAgreements.sea, [reading% Bible.JobReplies.dropAndThunder]⟩,
+  ⟨reading% Bible.JobAgreements.sea, [reading% Bible.JobReplies.dropAndThunder, reading% Bible.LeviathanInJob.proudOne, reading% Bible.LeviathanInJob.distinctVerbs]⟩,
   ⟨reading% Bible.JobReplies.dropAndThunder, []⟩,
   ⟨reading% Bible.JobReplies.dropAndThunder, []⟩
 ]
@@ -793,7 +797,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.JobReplies.priceList, []⟩,
   ⟨reading% Bible.JobReplies.unseenPath, [reading% Bible.JobReplies.twoAnswers]⟩,
   ⟨reading% Bible.JobReplies.unseenPath, [reading% Bible.JobReplies.twoAnswers]⟩,
-  ⟨reading% Bible.JobReplies.unseenPath, [reading% Bible.JobReplies.twoAnswers]⟩,
+  ⟨reading% Bible.DescentAndReturn.destruction, [reading% Bible.DescentAndReturn.forms, reading% Bible.JobReplies.unseenPath, reading% Bible.JobReplies.twoAnswers]⟩,
   ⟨reading% Bible.JobAgreements.destination, [reading% Bible.JobReplies.twoAnswers, reading% Bible.JobSpeeches.measure]⟩,
   ⟨reading% Bible.JobReplies.twoAnswers, [reading% Bible.JobSpeeches.measure]⟩,
   ⟨reading% Bible.JobReplies.twoAnswers, [reading% Bible.JobSpeeches.measure]⟩,
@@ -876,7 +880,7 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.JobDefence.oathOrReport, [reading% Bible.JudgesAgreements.grinding]⟩,
   ⟨reading% Bible.JobDefence.oathOrReport, [reading% Bible.JudgesAgreements.grinding]⟩,
   ⟨reading% Bible.JobDefence.oathOrReport, []⟩,
-  ⟨reading% Bible.JobDefence.oathOrReport, []⟩,
+  ⟨reading% Bible.DescentAndReturn.destruction, [reading% Bible.DescentAndReturn.forms, reading% Bible.JobDefence.oathOrReport]⟩,
   ⟨reading% Bible.JobDefence.sharedMaker, []⟩,
   ⟨reading% Bible.JobDefence.sharedMaker, []⟩,
   ⟨reading% Bible.JobDefence.sharedMaker, []⟩,
@@ -950,19 +954,19 @@ def chapter33 : Array Bundle := #[
   ⟨reading% Bible.JobDefence.twoModes, []⟩,
   ⟨reading% Bible.JobDefence.twoModes, []⟩,
   ⟨reading% Bible.JobDefence.twoModes, []⟩,
-  ⟨reading% Bible.JobDefence.twoModes, []⟩,
+  ⟨reading% Bible.DescentAndReturn.pit, [reading% Bible.JobDefence.twoModes]⟩,
   ⟨reading% Bible.JobDefence.twoModes, [reading% Bible.JobDefence.intercessor]⟩,
   ⟨reading% Bible.JobDefence.twoModes, [reading% Bible.JobDefence.intercessor]⟩,
   ⟨reading% Bible.JobDefence.twoModes, [reading% Bible.JobDefence.intercessor]⟩,
-  ⟨reading% Bible.JobDefence.twoModes, [reading% Bible.JobDefence.intercessor]⟩,
+  ⟨reading% Bible.DescentAndReturn.pit, [reading% Bible.JobDefence.twoModes, reading% Bible.JobDefence.intercessor]⟩,
+  ⟨reading% Bible.JobDefence.intercessor, []⟩,
+  ⟨reading% Bible.DescentAndReturn.pit, [reading% Bible.JobDefence.intercessor]⟩,
   ⟨reading% Bible.JobDefence.intercessor, []⟩,
   ⟨reading% Bible.JobDefence.intercessor, []⟩,
   ⟨reading% Bible.JobDefence.intercessor, []⟩,
-  ⟨reading% Bible.JobDefence.intercessor, []⟩,
-  ⟨reading% Bible.JobDefence.intercessor, []⟩,
-  ⟨reading% Bible.JobDefence.intercessor, []⟩,
+  ⟨reading% Bible.DescentAndReturn.pit, [reading% Bible.JobDefence.intercessor]⟩,
   ⟨reading% Bible.JobDefence.threeInterventions, []⟩,
-  ⟨reading% Bible.JobDefence.threeInterventions, []⟩,
+  ⟨reading% Bible.DescentAndReturn.pit, [reading% Bible.JobDefence.threeInterventions]⟩,
   ⟨reading% Bible.JobDefence.permissionToReply, []⟩,
   ⟨reading% Bible.JobDefence.permissionToReply, []⟩,
   ⟨reading% Bible.JobDefence.permissionToReply, []⟩
@@ -1121,8 +1125,8 @@ def chapter38 : Array Bundle := #[
   ⟨reading% Bible.JobCreatures.frost, [reading% Bible.JobWhirlwind.commandOfSky]⟩,
   ⟨reading% Bible.JobCreatures.frost, [reading% Bible.JobWhirlwind.commandOfSky]⟩,
   ⟨reading% Bible.JobCreatures.frost, [reading% Bible.JobWhirlwind.commandOfSky]⟩,
-  ⟨reading% Bible.JobTalmudAgreements.scorpionRiver, [reading% Bible.JobWhirlwind.commandOfSky]⟩,
-  ⟨reading% Bible.JobTalmudAgreements.ashReading, [reading% Bible.JobWhirlwind.commandOfSky]⟩,
+  ⟨reading% Bible.JobTalmudAgreements.scorpionRiver, [reading% Bible.JobWhirlwind.commandOfSky, reading% Bible.SkyAndSea.order, reading% Bible.SkyAndSea.bonds, reading% Bible.SkyAndSea.transitions]⟩,
+  ⟨reading% Bible.JobTalmudAgreements.ashReading, [reading% Bible.JobWhirlwind.commandOfSky, reading% Bible.SkyAndSea.children]⟩,
   ⟨reading% Bible.JobWhirlwind.commandOfSky, [reading% Bible.JobWhirlwind.twoKindsOfKnowledge]⟩,
   ⟨reading% Bible.JobCreatures.questions, [reading% Bible.JobWhirlwind.commandOfSky, reading% Bible.JobWhirlwind.twoKindsOfKnowledge]⟩,
   ⟨reading% Bible.JobTalmudAgreements.heavenlyMessenger, [reading% Bible.JobWhirlwind.commandOfSky, reading% Bible.JobWhirlwind.twoKindsOfKnowledge]⟩,
@@ -1182,7 +1186,7 @@ def chapter40 : Array Bundle := #[
   ⟨reading% Bible.JobCreatures.challenge, [reading% Bible.JobWhirlwind.selfRescue]⟩,
   ⟨reading% Bible.JobCreatures.challenge, [reading% Bible.JobWhirlwind.selfRescue]⟩,
   ⟨reading% Bible.JobCreatures.challenge, [reading% Bible.JobWhirlwind.selfRescue]⟩,
-  ⟨reading% Bible.JobCreatures.habitat, [reading% Bible.JobWhirlwind.riverConfidence]⟩,
+  ⟨reading% Bible.JobCreatures.habitat, [reading% Bible.JobWhirlwind.riverConfidence, reading% Bible.LeviathanInJob.priority]⟩,
   ⟨reading% Bible.JobAgreements.creatures, [reading% Bible.JobCreatures.habitat, reading% Bible.JobWhirlwind.riverConfidence]⟩,
   ⟨reading% Bible.JobCreatures.habitat, [reading% Bible.JobWhirlwind.riverConfidence]⟩,
   ⟨reading% Bible.JobCreatures.habitat, [reading% Bible.JobWhirlwind.riverConfidence]⟩,
@@ -1192,7 +1196,7 @@ def chapter40 : Array Bundle := #[
   ⟨reading% Bible.JobCreatures.habitat, [reading% Bible.JobWhirlwind.riverConfidence]⟩,
   ⟨reading% Bible.JobCreatures.habitat, [reading% Bible.JobCreatures.creatures, reading% Bible.JobWhirlwind.riverConfidence, reading% Bible.JordanPoetry.confidence]⟩,
   ⟨reading% Bible.JobCreatures.creatures, [reading% Bible.JobWhirlwind.riverConfidence]⟩,
-  ⟨reading% Bible.Fishing.dragon, [reading% Bible.JobAgreements.creatures, reading% Bible.JobCreatures.creatures, reading% Bible.JobWhirlwind.wake]⟩,
+  ⟨reading% Bible.Fishing.dragon, [reading% Bible.JobAgreements.creatures, reading% Bible.JobCreatures.creatures, reading% Bible.JobWhirlwind.wake, reading% Bible.LeviathanInJob.priority]⟩,
   ⟨reading% Bible.JobCreatures.creatures, [reading% Bible.JobWhirlwind.wake]⟩,
   ⟨reading% Bible.JobCreatures.creatures, [reading% Bible.JobWhirlwind.wake]⟩,
   ⟨reading% Bible.JobCreatures.creatures, [reading% Bible.JobWhirlwind.wake]⟩,
@@ -1204,30 +1208,30 @@ def chapter40 : Array Bundle := #[
 ]
 
 def chapter41 : Array Bundle := #[
-  ⟨reading% Bible.JobCreatures.creatures, [reading% Bible.JobCreatures.repayment]⟩,
-  ⟨reading% Bible.JobCreatures.repayment, [reading% Bible.RomansOlive.counsel]⟩,
-  ⟨reading% Bible.JobCreatures.repayment, []⟩,
-  ⟨reading% Bible.JobCreatures.joins, []⟩,
-  ⟨reading% Bible.JobCreatures.joins, []⟩,
-  ⟨reading% Bible.JobAgreements.restraint, [reading% Bible.JobAgreements.signs, reading% Bible.JobCreatures.joins]⟩,
-  ⟨reading% Bible.JobCreatures.joins, []⟩,
-  ⟨reading% Bible.JobCreatures.joins, []⟩,
-  ⟨reading% Bible.JobCreatures.pot, []⟩,
-  ⟨reading% Bible.JobCreatures.pot, []⟩,
-  ⟨reading% Bible.JobCreatures.pot, []⟩,
-  ⟨reading% Bible.JobCreatures.pot, []⟩,
-  ⟨reading% Bible.JobCreatures.rivals, []⟩,
-  ⟨reading% Bible.JobCreatures.rivals, []⟩,
-  ⟨reading% Bible.JobCreatures.rivals, []⟩,
-  ⟨reading% Bible.JobCreatures.rivals, []⟩,
+  ⟨reading% Bible.JobCreatures.creatures, [reading% Bible.JobCreatures.repayment, reading% Bible.LeviathanInJob.priority]⟩,
+  ⟨reading% Bible.JobCreatures.repayment, [reading% Bible.LeviathanInJob.priority, reading% Bible.RomansOlive.counsel]⟩,
+  ⟨reading% Bible.JobCreatures.repayment, [reading% Bible.LeviathanInJob.priority, reading% Bible.LeviathanInJob.mouth]⟩,
+  ⟨reading% Bible.JobCreatures.joins, [reading% Bible.LeviathanInJob.mouth]⟩,
+  ⟨reading% Bible.JobCreatures.joins, [reading% Bible.LeviathanInJob.mouth]⟩,
+  ⟨reading% Bible.JobAgreements.restraint, [reading% Bible.JobAgreements.signs, reading% Bible.JobCreatures.joins, reading% Bible.LeviathanInJob.armour, reading% Bible.LeviathanInJob.singleSign, reading% Bible.LeviathanInJob.twoShields]⟩,
+  ⟨reading% Bible.JobCreatures.joins, [reading% Bible.LeviathanInJob.armour, reading% Bible.LeviathanInJob.twoShields]⟩,
+  ⟨reading% Bible.JobCreatures.joins, [reading% Bible.LeviathanInJob.armour, reading% Bible.LeviathanInJob.twoShields]⟩,
+  ⟨reading% Bible.JobCreatures.pot, [reading% Bible.LeviathanInJob.breath]⟩,
+  ⟨reading% Bible.JobCreatures.pot, [reading% Bible.LeviathanInJob.mouth, reading% Bible.LeviathanInJob.breath]⟩,
+  ⟨reading% Bible.JobCreatures.pot, [reading% Bible.LeviathanInJob.breath]⟩,
+  ⟨reading% Bible.JobCreatures.pot, [reading% Bible.LeviathanInJob.mouth, reading% Bible.LeviathanInJob.breath]⟩,
+  ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.LeviathanInJob.heart]⟩,
+  ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.LeviathanInJob.heart]⟩,
+  ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.LeviathanInJob.heart]⟩,
+  ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.LeviathanInJob.heart, reading% Bible.LeviathanInJob.fear]⟩,
   ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.JobWhirlwind.wake]⟩,
   ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.JobWhirlwind.wake]⟩,
   ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.JobWhirlwind.wake]⟩,
   ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.JobWhirlwind.wake]⟩,
-  ⟨reading% Bible.JobAgreements.signs, [reading% Bible.JobCreatures.rivals, reading% Bible.JobWhirlwind.wake]⟩,
-  ⟨reading% Bible.JobAgreements.hunger, [reading% Bible.JobCreatures.pot, reading% Bible.JobWhirlwind.wake]⟩,
+  ⟨reading% Bible.JobAgreements.signs, [reading% Bible.JobCreatures.rivals, reading% Bible.JobWhirlwind.wake, reading% Bible.LeviathanInJob.singleSign]⟩,
+  ⟨reading% Bible.JobAgreements.hunger, [reading% Bible.JobCreatures.pot, reading% Bible.JobWhirlwind.wake, reading% Bible.LeviathanInJob.breath]⟩,
   ⟨reading% Bible.JobAgreements.deep, [reading% Bible.JobCreatures.pot, reading% Bible.JobWhirlwind.wake]⟩,
-  ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.JobWhirlwind.wake]⟩,
+  ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.JobWhirlwind.wake, reading% Bible.LeviathanInJob.fear]⟩,
   ⟨reading% Bible.JobCreatures.rivals, [reading% Bible.JobWhirlwind.wake]⟩
 ]
 

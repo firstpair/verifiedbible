@@ -59,7 +59,7 @@ def chapter2 : Chapter := #[
   ⟨"And it shall come to pass, that whosoever shall call upon the name of the Lord, shall be saved.", [.«lord», .«lord-douay»], []⟩, -- Act.2.21
   ⟨"Ye men of Israel, hear these words: Jesus of Nazareth, a man approved of God among you, by miracles, and wonders, and signs, which God did by him, in the midst of you, as you also know:", [.«god», .«israel», .«israel-douay», .«jesus», .«jesus-douay», .«lord», .«nazareth»], []⟩, -- Act.2.22
   ⟨"This same being delivered up, by the determinate counsel and foreknowledge of God, you by the hands of wicked men have crucified and slain.", [.«god», .«lord»], []⟩, -- Act.2.23
-  ⟨"Whom God hath raised up, having loosed the sorrows of hell, as it was impossible that he should be holden by it.", [.«god», .«lord»], []⟩, -- Act.2.24
+  ⟨"Whom God hath raised up, having loosed the sorrows of hell, as it was impossible that he should be holden by it.", [.«god», .«lord», .«sheol»], []⟩, -- Act.2.24
   ⟨"For David saith concerning him: I foresaw the Lord before my face: because he is at my right hand, that I may not be moved.", [.«david», .«david-douay», .«lord», .«lord-douay»], []⟩, -- Act.2.25
   ⟨"For this my heart hath been glad, and my tongue hath rejoiced: moreover my flesh also shall rest in hope.", [], []⟩, -- Act.2.26
   ⟨"Because thou wilt not leave my soul in hell, nor suffer thy Holy One to see corruption.", [.«sheol»], []⟩, -- Act.2.27

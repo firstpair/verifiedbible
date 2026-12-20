@@ -5,6 +5,7 @@ import Bible.ChroniclesAgreements
 import Bible.Counsellors
 import Bible.DanielAgreements
 import Bible.DanielNames
+import Bible.DescentAndReturn
 import Bible.EstherAgreements
 import Bible.EstherCourt
 import Bible.EstherDream
@@ -12,6 +13,7 @@ import Bible.EstherLetters
 import Bible.EstherSeals
 import Bible.ExodusCovenantAgreements
 import Bible.ExodusSanctuaryAgreements
+import Bible.FeastOfUnleavenedBread
 import Bible.FestivalAgreements
 import Bible.JudgesAgreements
 import Bible.LawAndHistory
@@ -20,6 +22,7 @@ import Bible.NationsAndExiles
 import Bible.PreacherAgreements
 import Bible.ReadingAgreements
 import Bible.RomansAgreements
+import Bible.RoyalAnnals
 import Bible.ShoreBoundaries
 import Bible.Unless
 import Bible.WordsInTwoTongues
@@ -77,7 +80,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.silence, []⟩,
   ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
   ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
-  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩
+  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha, reading% Bible.RoyalAnnals.reading]⟩
 ]
 
 def chapter3 : Array Bundle := #[
@@ -87,7 +90,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
-  ⟨reading% Bible.EstherCourt.interval, [reading% Bible.WordsInTwoTongues.phur]⟩,
+  ⟨reading% Bible.EstherCourt.interval, [reading% Bible.FeastOfUnleavenedBread.season, reading% Bible.WordsInTwoTongues.phur]⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, [reading% Bible.EstherSeals.ring]⟩,
@@ -136,8 +139,8 @@ def chapter5 : Array Bundle := #[
 ]
 
 def chapter6 : Array Bundle := #[
-  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory]⟩,
-  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
+  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory, reading% Bible.RoyalAnnals.reading]⟩,
+  ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha, reading% Bible.RoyalAnnals.reading]⟩,
   ⟨reading% Bible.EstherCourt.recipient, [reading% Bible.EstherDream.memory]⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
   ⟨reading% Bible.EstherCourt.recipient, []⟩,
@@ -222,7 +225,7 @@ def chapter9 : Array Bundle := #[
 
 def chapter10 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.cycle, [reading% Bible.ShoreBoundaries.tribute]⟩,
-  ⟨reading% Bible.EstherCourt.cycle, []⟩,
+  ⟨reading% Bible.EstherCourt.cycle, [reading% Bible.RoyalAnnals.reading]⟩,
   ⟨reading% Bible.EstherCourt.cycle, []⟩,
   ⟨reading% Bible.EstherDream.river, [reading% Bible.EstherDream.order]⟩,
   ⟨reading% Bible.EstherDream.river, [reading% Bible.EstherDream.order]⟩,
@@ -238,7 +241,7 @@ def chapter10 : Array Bundle := #[
 
 def chapter11 : Array Bundle := #[
   ⟨reading% Bible.EstherDream.roles, [reading% Bible.EstherDream.reported]⟩,
-  ⟨reading% Bible.EstherAgreements.years, [reading% Bible.EstherCourt.kin, reading% Bible.EstherDream.order, reading% Bible.EstherSeals.secondName]⟩,
+  ⟨reading% Bible.EstherAgreements.years, [reading% Bible.EstherCourt.kin, reading% Bible.EstherDream.order, reading% Bible.EstherSeals.secondName, reading% Bible.FeastOfUnleavenedBread.season]⟩,
   ⟨reading% Bible.EstherCourt.kin, [reading% Bible.EstherDream.order]⟩,
   ⟨reading% Bible.EstherCourt.kin, [reading% Bible.EstherDream.order]⟩,
   ⟨reading% Bible.EstherDream.river, []⟩,
@@ -255,7 +258,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
   ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.EstherSeals.bagatha]⟩,
   ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
-  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory]⟩,
+  ⟨reading% Bible.EstherAgreements.credit, [reading% Bible.EstherDream.memory, reading% Bible.RoyalAnnals.reading]⟩,
   ⟨reading% Bible.EstherDream.memory, []⟩,
   ⟨reading% Bible.EstherDream.memory, []⟩
 ]
@@ -267,7 +270,7 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.EstherLetters.advice, []⟩,
   ⟨reading% Bible.EstherLetters.advice, []⟩,
   ⟨reading% Bible.EstherLetters.advice, [reading% Bible.EstherLetters.dates]⟩,
-  ⟨reading% Bible.EstherLetters.advice, []⟩,
+  ⟨reading% Bible.DescentAndReturn.oneDay, [reading% Bible.EstherLetters.advice]⟩,
   ⟨reading% Bible.EstherLetters.appeal, []⟩,
   ⟨reading% Bible.EstherLetters.appeal, []⟩,
   ⟨reading% Bible.EstherLetters.appeal, []⟩,

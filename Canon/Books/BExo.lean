@@ -338,12 +338,12 @@ def chapter12 : Chapter := #[
   ⟨"And I will pass through the land of Egypt that night, and will kill every firstborn in the land of Egypt both man and beast: and against all the gods of Egypt I will execute judgments: I am the Lord.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Exo.12.12
   ⟨"And the blood shall be unto you for a sign in the houses where you shall be: and I shall see the blood, and shall pass over you: and the plague shall not be upon you to destroy you, when I shall strike the land of Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Exo.12.13
   ⟨"And this day shall be for a memorial to you: and you shall keep it a feast to the Lord in your generations with an everlasting observance.", [.«lord», .«lord-douay»], []⟩, -- Exo.12.14
-  ⟨"Seven days shall you eat unleavened bread: in the first day there shall be no leaven in your houses: whosoever shall eat any thing leavened, from the first day until the seventh day, that soul shall perish out of Israel.", [.«israel», .«israel-douay»], []⟩, -- Exo.12.15
+  ⟨"Seven days shall you eat unleavened bread: in the first day there shall be no leaven in your houses: whosoever shall eat any thing leavened, from the first day until the seventh day, that soul shall perish out of Israel.", [.«azymes», .«israel», .«israel-douay»], []⟩, -- Exo.12.15
   ⟨"The first day shall be holy and solemn, and the seventh day shall be kept with the like solemnity: you shall do no work in them, except those things that belong to eating.", [], []⟩, -- Exo.12.16
-  ⟨"And you shall observe the feast of the unleavened bread: for in this same day I will bring forth your army out of the land of Egypt, and you shall keep this day in your generations by a perpetual observance.", [.«egypt», .«egypt-douay»], []⟩, -- Exo.12.17
-  ⟨"The first month, the fourteenth day of the month in the evening, you shall eat unleavened bread, until the one and twentieth day of the same month in the evening.", [], []⟩, -- Exo.12.18
+  ⟨"And you shall observe the feast of the unleavened bread: for in this same day I will bring forth your army out of the land of Egypt, and you shall keep this day in your generations by a perpetual observance.", [.«azymes», .«egypt», .«egypt-douay»], []⟩, -- Exo.12.17
+  ⟨"The first month, the fourteenth day of the month in the evening, you shall eat unleavened bread, until the one and twentieth day of the same month in the evening.", [.«azymes»], []⟩, -- Exo.12.18
   ⟨"Seven days there shall not be found any leaven in your houses: he that shall eat leavened bread, his soul shall perish out of the assembly of Israel, whether he be a stranger or born in the land.", [.«israel», .«israel-douay»], []⟩, -- Exo.12.19
-  ⟨"You shall not eat any thing leavened: in all your habitations you shall eat unleavened bread.", [], []⟩, -- Exo.12.20
+  ⟨"You shall not eat any thing leavened: in all your habitations you shall eat unleavened bread.", [.«azymes»], []⟩, -- Exo.12.20
   ⟨"And Moses called all the ancients of the children of Israel, and said to them: Go take a lamb by your families, and sacrifice the Phase.", [.«israel», .«israel-douay», .«moses», .«moses-douay», .«passover»], []⟩, -- Exo.12.21
   ⟨"And dip a bunch of hyssop in the blood that is at the door, and sprinkle the transom of the door therewith, and both the door cheeks: let none of you go out of the door of his house till morning.", [], []⟩, -- Exo.12.22
   ⟨"For the Lord will pass through striking the Egyptians: and when he shall see the blood on the transom, and on both the posts, he will pass over the door of the house, and not suffer the destroyer to come into your houses and to hurt you.", [.«egypt», .«egyptians», .«lord», .«lord-douay»], []⟩, -- Exo.12.23
@@ -383,8 +383,8 @@ def chapter13 : Chapter := #[
   ⟨"And Moses said to the people: Remember this day in which you came forth out of Egypt, and out of the house of bondage, for with a strong hand hath the Lord brought you forth out of this place: that you eat no leavened bread.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.13.3
   ⟨"This day you go forth in the month of new corn.", [.«abib»], []⟩, -- Exo.13.4
   ⟨"And when the Lord shall have brought thee into the land of the Chanaanite, and the Hethite, and the Amorrhite, and the Hevite, and the Jebusite, which he swore to thy fathers that he would give thee, a land that floweth with milk and honey, thou shalt celebrate this manner of sacred rites in this month.", [.«amorites», .«amorrhite», .«canaan», .«chanaanite», .«heth», .«hethite», .«hevite», .«hivites», .«jebusites», .«lord», .«lord-douay»], []⟩, -- Exo.13.5
-  ⟨"Seven days shalt thou eat unleavened bread: and on the seventh day shall be the solemnity of the Lord.", [.«lord», .«lord-douay»], []⟩, -- Exo.13.6
-  ⟨"Unleavened bread shall you eat seven days: there shall not be seen any thing leavened with thee, nor in all thy coasts.", [], []⟩, -- Exo.13.7
+  ⟨"Seven days shalt thou eat unleavened bread: and on the seventh day shall be the solemnity of the Lord.", [.«azymes», .«lord», .«lord-douay»], []⟩, -- Exo.13.6
+  ⟨"Unleavened bread shall you eat seven days: there shall not be seen any thing leavened with thee, nor in all thy coasts.", [.«azymes»], []⟩, -- Exo.13.7
   ⟨"And thou shalt tell thy son in that day, saying: This is what the Lord did to me when I came forth out of Egypt.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Exo.13.8
   ⟨"And it shall be as a sign in thy hand, and as a memorial before thy eyes: and that the law of the Lord be always in thy mouth, for with a strong hand the Lord hath brought thee out of the land of Egypt.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay»], []⟩, -- Exo.13.9
   ⟨"Thou shalt keep this observance at the set time from days to days.", [], []⟩, -- Exo.13.10
@@ -496,7 +496,7 @@ def chapter16 : Chapter := #[
   ⟨"And the seventh day came: and some of the people going forth to gather, found none.", [], []⟩, -- Exo.16.27
   ⟨"And the Lord said to Moses: How long will you refuse to keep my commandments, and my law?", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.16.28
   ⟨"See that the Lord hath given you the sabbath, and for this reason on the sixth day he giveth you a double provision: let each man stay at home, and let none go forth out of his place the seventh day.", [.«lord», .«lord-douay», .«sabbath»], []⟩, -- Exo.16.29
-  ⟨"And the people kept the sabbath on the seventh day.", [], []⟩, -- Exo.16.30
+  ⟨"And the people kept the sabbath on the seventh day.", [.«sabbath»], []⟩, -- Exo.16.30
   ⟨"And the house of Israel called the name thereof Manna: and it was like coriander seed white, and the taste thereof like to flour with honey.", [.«israel», .«israel-douay»], []⟩, -- Exo.16.31
   ⟨"And Moses said: This is the word, which the Lord hath commanded: Fill a gomor of it, and let it be kept unto generations to come hereafter, that they may know the bread, wherewith I fed you in the wilderness, when you were brought forth out of the land of Egypt.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.16.32
   ⟨"And Moses said to Aaron: Take a vessel, and put manna into it, as much as a gomor can hold: and lay it up before the Lord to keep unto your generations,", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.16.33
@@ -699,7 +699,7 @@ def chapter23 : Chapter := #[
   ⟨"Six days thou shalt work: the seventh day thou shalt cease, that thy ox and thy ass may rest: and the son of thy handmaid and the stranger may be refreshed.", [], []⟩, -- Exo.23.12
   ⟨"Keep all things that I have said to you. And by the name of strange gods you shall not swear, neither shall it be heard out of your mouth.", [], []⟩, -- Exo.23.13
   ⟨"Three times every year you shall celebrate feasts to me.", [], []⟩, -- Exo.23.14
-  ⟨"Thou shalt keep the feast of unleavened bread. Seven days shalt thou eat unleavened bread, as I commanded thee, in the time of the month of new corn, when thou didst come forth out of Egypt: thou shalt not appear empty before me.", [.«abib», .«egypt», .«egypt-douay»], []⟩, -- Exo.23.15
+  ⟨"Thou shalt keep the feast of unleavened bread. Seven days shalt thou eat unleavened bread, as I commanded thee, in the time of the month of new corn, when thou didst come forth out of Egypt: thou shalt not appear empty before me.", [.«abib», .«azymes», .«egypt», .«egypt-douay»], []⟩, -- Exo.23.15
   ⟨"And the feast of the harvest of the firstfruits of thy work, whatsoever thou hast sown in the field. The feast also in the end of the year, when thou hast gathered in all thy corn out of the field.", [], []⟩, -- Exo.23.16
   ⟨"Thrice a year shall all thy males appear before the Lord thy God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.23.17
   ⟨"Thou shalt not sacrifice the blood of my victim upon leaven, neither shall the fat of my solemnity remain until the morning.", [], []⟩, -- Exo.23.18
@@ -1087,7 +1087,7 @@ def chapter34 : Chapter := #[
   ⟨"Make no covenant with the men of those countries lest, when they have committed fornication with their gods, and have adored their idols, some one call thee to eat of the things sacrificed.", [], []⟩, -- Exo.34.15
   ⟨"Neither shalt thou take of their daughters a wife for thy son, lest after they themselves have committed fornication, they make thy sons also to commit fornication with their gods.", [], []⟩, -- Exo.34.16
   ⟨"Thou shalt not make to thyself any molten gods.", [], []⟩, -- Exo.34.17
-  ⟨"Thou shalt keep the feast of the unleavened bread. Seven days shalt thou eat unleavened bread, as I commanded thee in the time of the month of the new corn: for in the month of the springtime thou camest out from Egypt.", [.«abib», .«egypt», .«egypt-douay»], []⟩, -- Exo.34.18
+  ⟨"Thou shalt keep the feast of the unleavened bread. Seven days shalt thou eat unleavened bread, as I commanded thee in the time of the month of the new corn: for in the month of the springtime thou camest out from Egypt.", [.«abib», .«azymes», .«egypt», .«egypt-douay»], []⟩, -- Exo.34.18
   ⟨"All of the male kind, that openeth the womb, shall be mine. Of all beasts, both of oxen and of sheep, it shall be mine.", [], []⟩, -- Exo.34.19
   ⟨"The firstling of an ass thou shalt redeem with a sheep: but if thou wilt not give a price for it, it shall be slain. The firstborn of thy sons thou shalt redeem: neither shalt thou appear before me empty.", [], []⟩, -- Exo.34.20
   ⟨"Six days shalt thou work, the seventh day thou shalt cease to plough, and to reap.", [], []⟩, -- Exo.34.21

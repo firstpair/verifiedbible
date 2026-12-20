@@ -19,8 +19,8 @@ def chapter1 : Chapter := #[
   ⟨"Hear the word of the Lord, ye rulers of Sodom, give ear to the law of our God, ye people of Gomorrha.", [.«god», .«gomorrah», .«lord», .«lord-douay», .«sodom»], []⟩, -- Isa.1.10
   ⟨"To what purpose do you offer me the multitude of your victims, saith the Lord? I am full, I desire not holocausts of rams, and fat of fatlings, and blood of calves, and lambs, and buck goats.", [.«lord», .«lord-douay»], []⟩, -- Isa.1.11
   ⟨"When you came to appear before me, who required these things at your hands, that you should walk in my courts?", [], []⟩, -- Isa.1.12
-  ⟨"Offer sacrifice no more in vain: incense is an abomination to me. The new moons, and the sabbaths, and other festivals I will not abide, your assemblies are wicked.", [.«sabbath»], []⟩, -- Isa.1.13
-  ⟨"My soul hateth your new moons, and your solemnities: they are become troublesome to me, I am weary of bearing them.", [], []⟩, -- Isa.1.14
+  ⟨"Offer sacrifice no more in vain: incense is an abomination to me. The new moons, and the sabbaths, and other festivals I will not abide, your assemblies are wicked.", [.«new-moon», .«sabbath»], []⟩, -- Isa.1.13
+  ⟨"My soul hateth your new moons, and your solemnities: they are become troublesome to me, I am weary of bearing them.", [.«new-moon»], []⟩, -- Isa.1.14
   ⟨"And when you stretch forth your hands, I will turn away my eyes from you: and when you multiply prayer, I will not hear: for your hands are full of blood.", [], []⟩, -- Isa.1.15
   ⟨"Wash yourselves, be clean, take away the evil of your devices from my eyes: cease to do perversely,", [], [.«Water in Isaiah»]⟩, -- Isa.1.16
   ⟨"Learn to do well: seek judgment, relieve the oppressed, judge for the fatherless, defend the widow.", [], []⟩, -- Isa.1.17

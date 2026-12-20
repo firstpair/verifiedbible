@@ -5,6 +5,7 @@ import Bible.AmosAgreements
 import Bible.BirthrightAgreements
 import Bible.Comparisons
 import Bible.DawnAgreements
+import Bible.DescentAndReturn
 import Bible.DoveAgreements
 import Bible.EzekielTalmudAgreements
 import Bible.FinalPsalmAgreements
@@ -76,7 +77,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ProverbsCounsel.despising, [reading% Bible.ProverbsInstructionAgreements.escort]⟩,
   ⟨reading% Bible.ProverbsCounsel.purse, []⟩,
   ⟨reading% Bible.ProverbsCounsel.purse, []⟩,
-  ⟨reading% Bible.ProverbsCounsel.purse, []⟩,
+  ⟨reading% Bible.DescentAndReturn.paths, [reading% Bible.ProverbsCounsel.purse]⟩,
   ⟨reading% Bible.ProverbsCounsel.purse, []⟩,
   ⟨reading% Bible.ProverbsCounsel.purse, []⟩,
   ⟨reading% Bible.ProverbsCounsel.purse, []⟩,
@@ -118,7 +119,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.ProverbsCounsel.darkWays, []⟩,
   ⟨reading% Bible.ProverbsCounsel.divergingPaths, []⟩,
   ⟨reading% Bible.ProverbsCounsel.divergingPaths, []⟩,
-  ⟨reading% Bible.ProverbsCounsel.divergingPaths, []⟩,
+  ⟨reading% Bible.DescentAndReturn.paths, [reading% Bible.ProverbsCounsel.divergingPaths]⟩,
   ⟨reading% Bible.ProverbsCounsel.divergingPaths, [reading% Bible.ProverbsInstructionAgreements.pathsOfLife]⟩,
   ⟨reading% Bible.ProverbsCounsel.divergingPaths, [reading% Bible.ProverbsCounsel.remain]⟩,
   ⟨reading% Bible.ProverbsCounsel.remain, []⟩,
@@ -198,7 +199,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.ProverbsCounsel.honey, []⟩,
   ⟨reading% Bible.ProverbsCounsel.honey, []⟩,
   ⟨reading% Bible.ProverbsCounsel.honey, []⟩,
-  ⟨reading% Bible.ProverbsCounsel.honey, []⟩,
+  ⟨reading% Bible.DescentAndReturn.paths, [reading% Bible.ProverbsCounsel.honey]⟩,
   ⟨reading% Bible.ProverbsCounsel.honey, []⟩,
   ⟨reading% Bible.ProverbsCounsel.labour, []⟩,
   ⟨reading% Bible.ProverbsCounsel.labour, []⟩,
@@ -284,7 +285,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.ProverbsInvitations.unseenDanger, []⟩,
   ⟨reading% Bible.ProverbsInvitations.unseenDanger, []⟩,
   ⟨reading% Bible.ProverbsInstructionAgreements.rashRulings, [reading% Bible.ProverbsInvitations.unseenDanger]⟩,
-  ⟨reading% Bible.ProverbsInvitations.unseenDanger, []⟩
+  ⟨reading% Bible.DescentAndReturn.paths, [reading% Bible.ProverbsInvitations.unseenDanger]⟩
 ]
 
 def chapter8 : Array Bundle := #[
@@ -344,7 +345,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.ProverbsInvitations.twoHouses, []⟩,
   ⟨reading% Bible.ProverbsInvitations.twoHouses, []⟩,
   ⟨reading% Bible.ProverbsInvitations.twoHouses, [reading% Bible.WellsOfWisdom.stolen]⟩,
-  ⟨reading% Bible.ProverbsInvitations.twoHouses, [reading% Bible.WellsOfWisdom.stolen]⟩
+  ⟨reading% Bible.DescentAndReturn.paths, [reading% Bible.ProverbsInvitations.twoHouses, reading% Bible.WellsOfWisdom.stolen]⟩
 ]
 
 def chapter10 : Array Bundle := #[
@@ -524,7 +525,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.ProverbsSpeechAndRule.petition, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.petition, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.deliberateHearing, []⟩,
-  ⟨reading% Bible.Comparisons.hearts, [reading% Bible.ProverbsSpeechAndRule.unseenThought]⟩,
+  ⟨reading% Bible.Comparisons.hearts, [reading% Bible.DescentAndReturn.destruction, reading% Bible.DescentAndReturn.forms, reading% Bible.ProverbsSpeechAndRule.unseenThought]⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.deliberateHearing, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.dinner, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.knowledgeInMotion, []⟩,
@@ -537,7 +538,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.ProverbsSpeechAndRule.straightSteps, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.counsellors, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.knowledgeInMotion, []⟩,
-  ⟨reading% Bible.ProverbsSpeechAndRule.straightSteps, []⟩,
+  ⟨reading% Bible.DescentAndReturn.escape, [reading% Bible.ProverbsSpeechAndRule.straightSteps]⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.boundaries, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.unseenThought, []⟩,
   ⟨reading% Bible.ProverbsSpeechAndRule.boundaries, []⟩,
@@ -788,7 +789,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.ProverbsNeighbours.fieldBoundary, []⟩,
   ⟨reading% Bible.ProverbsNeighbours.receptiveEar, []⟩,
   ⟨reading% Bible.ProverbsNeighbours.receptiveEar, []⟩,
-  ⟨reading% Bible.ProverbsNeighbours.receptiveEar, []⟩,
+  ⟨reading% Bible.DescentAndReturn.escape, [reading% Bible.ProverbsNeighbours.receptiveEar]⟩,
   ⟨reading% Bible.ProverbsJudgmentAgreements.heart, [reading% Bible.ProverbsJudgmentAgreements.openingWords, reading% Bible.ProverbsNeighbours.receptiveEar]⟩,
   ⟨reading% Bible.ProverbsNeighbours.receptiveEar, []⟩,
   ⟨reading% Bible.DawnAgreements.personal, [reading% Bible.ProverbsNeighbours.twoProspects]⟩,
@@ -931,7 +932,7 @@ def chapter27 : Array Bundle := #[
   ⟨reading% Bible.ProverbsRulersAndFriends.neighbourNear, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.flockBudget, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.testAndChange, [reading% Bible.WaterReadings.mirror]⟩,
-  ⟨reading% Bible.ProverbsRulersAndFriends.appetite, []⟩,
+  ⟨reading% Bible.DescentAndReturn.destruction, [reading% Bible.DescentAndReturn.forms, reading% Bible.DescentAndReturn.thirst, reading% Bible.ProverbsRulersAndFriends.appetite]⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.testAndChange, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.testAndChange, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.flockBudget, []⟩,
@@ -1017,8 +1018,8 @@ def chapter30 : Array Bundle := #[
   ⟨reading% Bible.ProverbsClosingSayings.selfApproval, []⟩,
   ⟨reading% Bible.ProverbsClosingSayings.selfApproval, []⟩,
   ⟨reading% Bible.ProverbsClosingSayings.selfApproval, []⟩,
-  ⟨reading% Bible.ProverbsClosingSayings.orderedWays, [reading% Bible.ProverbsInstructionAgreements.pathsOfLife]⟩,
-  ⟨reading% Bible.ProverbsClosingSayings.orderedWays, [reading% Bible.WellsOfWisdom.enough]⟩,
+  ⟨reading% Bible.DescentAndReturn.thirst, [reading% Bible.ProverbsClosingSayings.orderedWays, reading% Bible.ProverbsInstructionAgreements.pathsOfLife]⟩,
+  ⟨reading% Bible.DescentAndReturn.thirst, [reading% Bible.ProverbsClosingSayings.orderedWays, reading% Bible.WellsOfWisdom.enough]⟩,
   ⟨reading% Bible.ProverbsClosingSayings.selfApproval, [reading% Bible.WellsOfWisdom.enough]⟩,
   ⟨reading% Bible.Fleets.fourWays, [reading% Bible.ProverbsClosingSayings.orderedWays]⟩,
   ⟨reading% Bible.Fleets.fourWays, [reading% Bible.ProverbsClosingSayings.orderedWays]⟩,

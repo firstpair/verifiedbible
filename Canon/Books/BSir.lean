@@ -297,7 +297,7 @@ def chapter9 : Chapter := #[
   ⟨"Forsake not an old friend, for the new will not be like to him.", [], []⟩, -- Sir.9.14
   ⟨"A new friend is as new wine: it shall grow old, and thou shalt drink it with pleasure.", [], []⟩, -- Sir.9.15
   ⟨"Envy not the glory and riches of a sinner: for thou knowest not what his ruin shall be.", [], []⟩, -- Sir.9.16
-  ⟨"Be not pleased with the wrong done by the unjust, knowing that even to hell the wicked shall not please.", [], []⟩, -- Sir.9.17
+  ⟨"Be not pleased with the wrong done by the unjust, knowing that even to hell the wicked shall not please.", [.«sheol»], []⟩, -- Sir.9.17
   ⟨"Keep thee far from the man that hath power to kill, so thou shalt not suspect the fear of death.", [], []⟩, -- Sir.9.18
   ⟨"And if thou come to him, commit no fault, lest he take away thy life.", [], []⟩, -- Sir.9.19
   ⟨"Know it to be a communication with death: for thou art going in the midst of snares, and walking upon the arms of them that are grieved:", [], []⟩, -- Sir.9.20
@@ -453,12 +453,12 @@ def chapter14 : Chapter := #[
   ⟨"The eye of the covetous man is insatiable in his portion of iniquity: he will not be satisfied till he consume his own soul, drying it up.", [], []⟩, -- Sir.14.9
   ⟨"An evil eye is towards evil things: and he shall not have his fill of bread, but shall be needy and pensive at his own table.", [], []⟩, -- Sir.14.10
   ⟨"My son, if thou have any thing, do good to thyself, and offer to God worthy offerings.", [.«god», .«lord»], []⟩, -- Sir.14.11
-  ⟨"Remember that death is not slow, and that the covenant of hell hath been shewn to thee: for the covenant of this world shall surely die.", [], []⟩, -- Sir.14.12
+  ⟨"Remember that death is not slow, and that the covenant of hell hath been shewn to thee: for the covenant of this world shall surely die.", [.«sheol»], []⟩, -- Sir.14.12
   ⟨"Do good to thy friend before thou die, and according to thy ability, stretching out thy hand give to the poor.", [], []⟩, -- Sir.14.13
   ⟨"Defraud not thyself of the good day, and let not the part of a good gift overpass thee.", [], []⟩, -- Sir.14.14
   ⟨"Shalt thou not leave to others to divide by lot thy sorrows and labours?", [], []⟩, -- Sir.14.15
   ⟨"Give and take, and justify thy soul.", [], []⟩, -- Sir.14.16
-  ⟨"Before thy death work justice: for in hell there is no finding food.", [], []⟩, -- Sir.14.17
+  ⟨"Before thy death work justice: for in hell there is no finding food.", [.«sheol»], []⟩, -- Sir.14.17
   ⟨"All flesh shall fade as grass, and as the leaf that springeth out on a green tree.", [], []⟩, -- Sir.14.18
   ⟨"Some grow, and some fall off: so is the generation of flesh and blood, one cometh to an end, and another is born.", [], []⟩, -- Sir.14.19
   ⟨"Every work that is corruptible shall fail in the end: and the worker thereof shall go with it.", [], []⟩, -- Sir.14.20
@@ -678,7 +678,7 @@ def chapter21 : Chapter := #[
   ⟨"He that is mighty by a bold tongue is known afar off, but a wise man knoweth to slip by him.", [], []⟩, -- Sir.21.8
   ⟨"He that buildeth his house at other men’s charges, is as he that gathereth himself stones to build in the winter.", [], []⟩, -- Sir.21.9
   ⟨"The congregation of sinners is like tow heaped together, and the end of them is a flame of fire.", [], []⟩, -- Sir.21.10
-  ⟨"The way of sinners is made plain with stones, and in their end is hell, and darkness, and pains.", [], []⟩, -- Sir.21.11
+  ⟨"The way of sinners is made plain with stones, and in their end is hell, and darkness, and pains.", [.«sheol»], []⟩, -- Sir.21.11
   ⟨"He that keepeth justice shall get the understanding thereof.", [], []⟩, -- Sir.21.12
   ⟨"The perfection of the fear of God is wisdom and understanding.", [.«god», .«lord»], []⟩, -- Sir.21.13
   ⟨"He that is not wise in good, will not be taught.", [], []⟩, -- Sir.21.14
@@ -697,7 +697,7 @@ def chapter21 : Chapter := #[
   ⟨"It is the folly of a man to hearken at the door: and a wise man will be grieved with the disgrace.", [], []⟩, -- Sir.21.27
   ⟨"The lips of the unwise will be telling foolish things but the words of the wise shall be weighed in a balance.", [], []⟩, -- Sir.21.28
   ⟨"The heart of fools is in their mouth: and the mouth of wise men is in their heart.", [], []⟩, -- Sir.21.29
-  ⟨"While the ungodly curseth the devil, he curseth his own soul.", [], []⟩, -- Sir.21.30
+  ⟨"While the ungodly curseth the devil, he curseth his own soul.", [.«satan»], []⟩, -- Sir.21.30
   ⟨"The talebearer shall defile his own soul, and shall be hated by all: and he that shall abide with him shall be hateful: the silent and wise man shall be honoured.", [], []⟩ -- Sir.21.31
 ]
 
@@ -959,7 +959,7 @@ def chapter28 : Chapter := #[
   ⟨"Many have fallen by the edge of the sword, but not so many as have perished by their own tongue.", [], []⟩, -- Sir.28.22
   ⟨"Blessed is he that is defended from a wicked tongue, that hath not passed into the wrath thereof, and that hath not drawn the yoke thereof, and hath not been bound in its bands.", [], []⟩, -- Sir.28.23
   ⟨"For its yoke is a yoke of iron: and its bands are bands of brass.", [], []⟩, -- Sir.28.24
-  ⟨"The death thereof is a most evil death: and hell is preferable to it.", [], []⟩, -- Sir.28.25
+  ⟨"The death thereof is a most evil death: and hell is preferable to it.", [.«sheol»], []⟩, -- Sir.28.25
   ⟨"Its continuance shall not be for a long time, but it shall possess the ways of the unjust: and the just shall not be burnt with its flame.", [], []⟩, -- Sir.28.26
   ⟨"They that forsake God shall fall into it, and it shall burn in them, and shall not be quenched, and it shall be sent upon them as a lion, and as a leopard it shall tear them.", [.«god», .«lord»], []⟩, -- Sir.28.27
   ⟨"Hedge in thy ears with thorns, hear not a wicked tongue, and make doors and bars to thy mouth.", [], []⟩, -- Sir.28.28
@@ -1716,9 +1716,9 @@ def chapter51 : Chapter := #[
   ⟨"And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour.", [], []⟩, -- Sir.51.4
   ⟨"Out of the hands of them that sought my life, and from the gates of afflictions, which compassed me about:", [], []⟩, -- Sir.51.5
   ⟨"From the oppression of the flame which surrounded me, and in the midst of the fire I was not burnt.", [], []⟩, -- Sir.51.6
-  ⟨"From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue:", [], []⟩, -- Sir.51.7
+  ⟨"From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue:", [.«sheol»], []⟩, -- Sir.51.7
   ⟨"My soul shall praise the Lord even to death.", [.«lord», .«lord-douay»], []⟩, -- Sir.51.8
-  ⟨"And my life was drawing near to hell beneath.", [], []⟩, -- Sir.51.9
+  ⟨"And my life was drawing near to hell beneath.", [.«sheol»], []⟩, -- Sir.51.9
   ⟨"They compassed me on every side, and there was no one that would help me. I looked for the succour of men, and there was none.", [], []⟩, -- Sir.51.10
   ⟨"I remembered thy mercy, O Lord, and thy works, which are from the beginning of the world.", [.«lord», .«lord-douay»], []⟩, -- Sir.51.11
   ⟨"How thou deliverest them that wait for thee, O Lord, and savest them out of the hands of the nations.", [.«lord», .«lord-douay»], []⟩, -- Sir.51.12

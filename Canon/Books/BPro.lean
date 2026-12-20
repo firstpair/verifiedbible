@@ -60,7 +60,7 @@ def chapter2 : Chapter := #[
   ⟨"Whose ways are perverse, and their steps infamous.", [], []⟩, -- Pro.2.15
   ⟨"That thou mayst be delivered from the strange woman, and from the stranger, who softeneth her words:", [], []⟩, -- Pro.2.16
   ⟨"And forsaketh the guide of her youth,", [], []⟩, -- Pro.2.17
-  ⟨"And hath forgotten the covenant of her God: for her house inclineth unto death, and her paths to hell.", [.«god», .«lord»], []⟩, -- Pro.2.18
+  ⟨"And hath forgotten the covenant of her God: for her house inclineth unto death, and her paths to hell.", [.«god», .«lord», .«sheol»], []⟩, -- Pro.2.18
   ⟨"None that go in unto her shall return again, neither shall they take hold of the paths of life,", [], []⟩, -- Pro.2.19
   ⟨"That thou mayst walk in a good way: and mayst keep the paths of the just.", [], []⟩, -- Pro.2.20
   ⟨"For they that are upright shall dwell in the earth, and the simple shall continue in it.", [], []⟩, -- Pro.2.21

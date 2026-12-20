@@ -13,4 +13,9 @@ namespace Bible.Concordance.Pages
 
 def X0 : List Profile := [Profiles.«xanthicus»]
 
+set_option maxRecDepth 4096
+set_option maxHeartbeats 1500000
+
+theorem X0_subjects : X0.all bearerSubjects = true := by decide
+
 end Bible.Concordance.Pages

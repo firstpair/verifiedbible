@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BJas
 import Bible.Conditions
+import Bible.GreekWordsForTheDepths
 import Bible.James
 import Bible.JamesAgreements
 import Bible.JamesExamples
@@ -11,6 +12,7 @@ import Bible.Letters
 import Bible.LukeSynagogue
 import Bible.Neighbour
 import Bible.SeaJourneys
+import Bible.TemptationAndAccusation
 import Bible.WaterWitnesses
 import Bible.WordsOverWater
 
@@ -84,7 +86,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.WaterWitnesses.rudder]⟩,
   ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.LetterReadings.winds, reading% Bible.LetterReadings.helm, reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder, reading% Bible.WordsOverWater.fire]⟩,
   ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder, reading% Bible.WordsOverWater.fire]⟩,
-  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.WaterWitnesses.rudder, reading% Bible.WordsOverWater.fire]⟩,
+  ⟨reading% Bible.GreekWordsForTheDepths.tartarus, [reading% Bible.JamesSpeech.helm, reading% Bible.WaterWitnesses.rudder, reading% Bible.WordsOverWater.fire]⟩,
   ⟨reading% Bible.JamesSpeech.taming, []⟩,
   ⟨reading% Bible.JamesSpeech.taming, []⟩,
   ⟨reading% Bible.JamesSpeech.spring, []⟩,
@@ -106,7 +108,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.JamesSpeech.allegiance, []⟩,
   ⟨reading% Bible.JamesSpeech.allegiance, []⟩,
   ⟨reading% Bible.JamesAgreements.response, [reading% Bible.JamesAgreements.divisions, reading% Bible.JamesAgreements.assistance, reading% Bible.JamesAgreements.greaterHelp, reading% Bible.JamesSpeech.allegiance, reading% Bible.JamesSpeech.approach]⟩,
-  ⟨reading% Bible.JamesSpeech.approach, []⟩,
+  ⟨reading% Bible.JamesSpeech.approach, [reading% Bible.TemptationAndAccusation.resist]⟩,
   ⟨reading% Bible.JamesAgreements.response, [reading% Bible.JamesAgreements.assistance, reading% Bible.JamesSpeech.approach]⟩,
   ⟨reading% Bible.JamesSpeech.approach, []⟩,
   ⟨reading% Bible.JamesSpeech.approach, []⟩,

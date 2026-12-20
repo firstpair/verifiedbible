@@ -14,11 +14,13 @@ import Bible.BeyondJordan
 import Bible.Birthright
 import Bible.BirthrightAgreements
 import Bible.BlessingsAndReturn
+import Bible.BoothsAndDedication
 import Bible.BorderStreams
 import Bible.Comparisons
 import Bible.Conditions
 import Bible.CypressAndCedar
 import Bible.DawnAgreements
+import Bible.DescentAndReturn
 import Bible.DeuAgreements
 import Bible.DeuWaters
 import Bible.DeuteronomyBlessing
@@ -36,7 +38,9 @@ import Bible.ExodusJudgments
 import Bible.ExodusLawAgreements
 import Bible.ExodusSanctuaryAgreements
 import Bible.ExodusWaters
+import Bible.FeastOfUnleavenedBread
 import Bible.FestivalAgreements
+import Bible.FirstAndSecondPassover
 import Bible.FirstCorinthRights
 import Bible.FirstFruitsAgreements
 import Bible.Fishing
@@ -115,6 +119,7 @@ import Bible.SeaCrossings
 import Bible.SecondCorinthAgreements
 import Bible.SecondCorinthBoasting
 import Bible.SecondCorinthExamination
+import Bible.SeventhDayAndYear
 import Bible.ShipAccounts
 import Bible.ShoreBoundaries
 import Bible.SongOfMosesAgreements
@@ -124,9 +129,11 @@ import Bible.TempleAgreements
 import Bible.TorahAgreements
 import Bible.TwoKingsSamaria
 import Bible.TwoSamuelAgreements
+import Bible.UrimAndThummim
 import Bible.WaterAndBorders
 import Bible.WildernessAgreements
 import Bible.WitnessAgreements
+import Bible.WordsForWrongdoing
 import Bible.WordsInThePsalms
 
 namespace Bible.Register.BDeu
@@ -319,10 +326,10 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.DeuWaters.domains, [reading% Bible.DeuteronomyCommand.sixDays]⟩,
   ⟨reading% Bible.DeuteronomyCommand.sixDays, []⟩,
   ⟨reading% Bible.DeuteronomyCommand.sixDays, []⟩,
-  ⟨reading% Bible.Agreements.at_marah, [reading% Bible.DeuteronomyCommand.sixDays]⟩,
-  ⟨reading% Bible.DeuteronomyCommand.sixDays, []⟩,
-  ⟨reading% Bible.BeforeJordan.rest, [reading% Bible.DeuteronomyCommand.sixDays]⟩,
-  ⟨reading% Bible.BeforeJordan.rest, [reading% Bible.DeuteronomyCommand.sixDays]⟩,
+  ⟨reading% Bible.Agreements.at_marah, [reading% Bible.DeuteronomyCommand.sixDays, reading% Bible.SeventhDayAndYear.twoReasons]⟩,
+  ⟨reading% Bible.DeuteronomyCommand.sixDays, [reading% Bible.SeventhDayAndYear.twoReasons]⟩,
+  ⟨reading% Bible.BeforeJordan.rest, [reading% Bible.DeuteronomyCommand.sixDays, reading% Bible.SeventhDayAndYear.twoReasons]⟩,
+  ⟨reading% Bible.BeforeJordan.rest, [reading% Bible.DeuteronomyCommand.sixDays, reading% Bible.SeventhDayAndYear.twoReasons]⟩,
   ⟨reading% Bible.Agreements.at_marah, [reading% Bible.NeighbourAgreements.reward]⟩,
   ⟨reading% Bible.DeuteronomyCommand.lastFive, []⟩,
   ⟨reading% Bible.DeuteronomyCommand.lastFive, []⟩,
@@ -563,7 +570,7 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.DutiesOfIsrael.hearing, [reading% Bible.Inquiry.purpose]⟩,
   ⟨reading% Bible.DutiesOfIsrael.hearing, [reading% Bible.Inquiry.purpose]⟩,
   ⟨reading% Bible.Inquiry.report, [reading% Bible.InquiryAgreements.questions]⟩,
-  ⟨reading% Bible.Inquiry.report, [reading% Bible.InquiryAgreements.sharedWord, reading% Bible.InquiryAgreements.questions]⟩,
+  ⟨reading% Bible.Inquiry.report, [reading% Bible.InquiryAgreements.sharedWord, reading% Bible.InquiryAgreements.questions, reading% Bible.WordsForWrongdoing.plural]⟩,
   ⟨reading% Bible.Inquiry.report, [reading% Bible.Inquiry.exceptionToAll, reading% Bible.InquiryAgreements.questions]⟩,
   ⟨reading% Bible.FestivalAgreements.sword, [reading% Bible.Inquiry.exceptionToAll, reading% Bible.InquiryAgreements.property]⟩,
   ⟨reading% Bible.Inquiry.exceptionToAll, [reading% Bible.Inquiry.nothing, reading% Bible.InquiryAgreements.sacred, reading% Bible.InquiryAgreements.mezuzah, reading% Bible.InquiryAgreements.garden]⟩,
@@ -630,22 +637,22 @@ def chapter15 : Array Bundle := #[
 ]
 
 def chapter16 : Array Bundle := #[
-  ⟨reading% Bible.DeuteronomyStatutes.notInCities, [reading% Bible.ReleaseAgreements.nisan, reading% Bible.ReleaseAgreements.springBoundary]⟩,
-  ⟨reading% Bible.DeuteronomyStatutes.notInCities, []⟩,
+  ⟨reading% Bible.DeuteronomyStatutes.notInCities, [reading% Bible.FeastOfUnleavenedBread.season, reading% Bible.FirstAndSecondPassover.departure, reading% Bible.ReleaseAgreements.nisan, reading% Bible.ReleaseAgreements.springBoundary]⟩,
+  ⟨reading% Bible.DeuteronomyStatutes.notInCities, [reading% Bible.FirstAndSecondPassover.place]⟩,
   ⟨reading% Bible.DeuWaters.deadlines, [reading% Bible.DeuteronomyStatutes.notInCities, reading% Bible.ExodusAgreements.duration, reading% Bible.ExodusAgreements.grain]⟩,
   ⟨reading% Bible.DeuWaters.deadlines, [reading% Bible.DeuteronomyStatutes.notInCities, reading% Bible.ExodusSanctuaryAgreements.benTema]⟩,
-  ⟨reading% Bible.DeuteronomyStatutes.notInCities, []⟩,
-  ⟨reading% Bible.DeuteronomyStatutes.notInCities, []⟩,
+  ⟨reading% Bible.DeuteronomyStatutes.notInCities, [reading% Bible.FirstAndSecondPassover.place]⟩,
+  ⟨reading% Bible.DeuteronomyStatutes.notInCities, [reading% Bible.FirstAndSecondPassover.place]⟩,
   ⟨reading% Bible.ReleaseAgreements.lodging, [reading% Bible.ReleaseAgreements.exemption]⟩,
-  ⟨reading% Bible.ReleaseAgreements.lodging, [reading% Bible.ReleaseAgreements.exemption, reading% Bible.ReleaseAgreements.firstNight]⟩,
-  ⟨reading% Bible.ReleaseAgreements.completeWeeks, []⟩,
+  ⟨reading% Bible.FeastOfUnleavenedBread.inside, [reading% Bible.FeastOfUnleavenedBread.sixAndOne, reading% Bible.ReleaseAgreements.lodging, reading% Bible.ReleaseAgreements.exemption, reading% Bible.ReleaseAgreements.firstNight]⟩,
+  ⟨reading% Bible.FeastOfUnleavenedBread.weeks, [reading% Bible.ReleaseAgreements.completeWeeks]⟩,
+  ⟨reading% Bible.DeuteronomyStatutes.feastWith, [reading% Bible.FeastOfUnleavenedBread.weeks]⟩,
   ⟨reading% Bible.DeuteronomyStatutes.feastWith, []⟩,
   ⟨reading% Bible.DeuteronomyStatutes.feastWith, []⟩,
-  ⟨reading% Bible.DeuteronomyStatutes.feastWith, []⟩,
-  ⟨reading% Bible.DeuteronomyStatutes.feastWith, [reading% Bible.ReleaseAgreements.gathering, reading% Bible.ReleaseAgreements.pastWater, reading% Bible.ReleaseAgreements.winepress]⟩,
+  ⟨reading% Bible.BoothsAndDedication.season, [reading% Bible.BoothsAndDedication.materials, reading% Bible.DeuteronomyStatutes.feastWith, reading% Bible.ReleaseAgreements.gathering, reading% Bible.ReleaseAgreements.pastWater, reading% Bible.ReleaseAgreements.winepress]⟩,
   ⟨reading% Bible.DeuteronomyStatutes.feastWith, [reading% Bible.ExodusSanctuaryAgreements.joy]⟩,
   ⟨reading% Bible.DeuteronomyStatutes.feastWith, [reading% Bible.ReleaseAgreements.festivalNight]⟩,
-  ⟨reading% Bible.DeuteronomyStatutes.threeTimes, []⟩,
+  ⟨reading% Bible.DeuteronomyStatutes.threeTimes, [reading% Bible.FeastOfUnleavenedBread.three]⟩,
   ⟨reading% Bible.ReleaseAgreements.pilgrim, []⟩,
   ⟨reading% Bible.OpenHand.gift, []⟩,
   ⟨reading% Bible.OpenHand.gift, []⟩,
@@ -1070,7 +1077,7 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyBlessing.notForsake, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.notForsake, []⟩,
   ⟨reading% Bible.BirthrightAgreements.turns, [reading% Bible.DeuteronomyBlessing.seventhYear]⟩,
-  ⟨reading% Bible.DeuteronomyBlessing.seventhYear, []⟩,
+  ⟨reading% Bible.BoothsAndDedication.reading, [reading% Bible.DeuteronomyBlessing.seventhYear]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.seventhYear, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.seventhYear, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.seventhYear, [reading% Bible.JordanLaw.duration]⟩,
@@ -1115,7 +1122,7 @@ def chapter32 : Array Bundle := #[
   ⟨reading% Bible.BlessingsAndReturn.consolation, [reading% Bible.LastAssembly.restraint]⟩,
   ⟨reading% Bible.LastAssembly.restraint, []⟩,
   ⟨reading% Bible.EarlyPsalmAgreements.foolish, [reading% Bible.RomansAgreements.nation, reading% Bible.RomansHearing.voices]⟩,
-  ⟨reading% Bible.DeuteronomyBlessing.arrows, []⟩,
+  ⟨reading% Bible.DescentAndReturn.images, [reading% Bible.DeuteronomyBlessing.arrows]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.arrows, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.arrows, []⟩,
   ⟨reading% Bible.SongOfMosesAgreements.chambers, []⟩,
@@ -1156,7 +1163,7 @@ def chapter33 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyBlessing.blessesBeforeDeath, []⟩,
   ⟨reading% Bible.BeyondJordan.divisions, [reading% Bible.SongOfMosesAgreements.admission, reading% Bible.SongOfMosesAgreements.release, reading% Bible.SongOfMosesAgreements.worlds]⟩,
   ⟨reading% Bible.BeyondJordan.divisions, [reading% Bible.SongOfMosesAgreements.brothers]⟩,
-  ⟨reading% Bible.BeyondJordan.divisions, [reading% Bible.DeuWaters.subjects, reading% Bible.DeuteronomyBlessing.leviDuties]⟩,
+  ⟨reading% Bible.BeyondJordan.divisions, [reading% Bible.DeuWaters.subjects, reading% Bible.DeuteronomyBlessing.leviDuties, reading% Bible.UrimAndThummim.blessing]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.leviDuties, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.leviDuties, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.leviDuties, []⟩,

@@ -6,6 +6,7 @@ import Bible.GospelReadings
 import Bible.LetterReadings
 import Bible.Letters
 import Bible.ShortLetters
+import Bible.TemptationAndAccusation
 import Bible.TimothyCharges
 
 namespace Bible.Register.B2Ti
@@ -60,7 +61,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.TimothyCharges.vessels, []⟩,
   ⟨reading% Bible.ShortLetters.gentle, [reading% Bible.TimothyCharges.vessels]⟩,
   ⟨reading% Bible.ShortLetters.gentle, [reading% Bible.TimothyCharges.vessels]⟩,
-  ⟨reading% Bible.TimothyCharges.vessels, []⟩
+  ⟨reading% Bible.TemptationAndAccusation.snare, [reading% Bible.TimothyCharges.vessels]⟩
 ]
 
 def chapter3 : Array Bundle := #[

@@ -685,7 +685,7 @@ def chapter36 : Chapter := #[
 ]
 
 def chapter37 : Chapter := #[
-  ⟨"A psalm for David, for a remembrance of the sabbath.", [.«david», .«david-douay»], []⟩, -- Psa.37.1
+  ⟨"A psalm for David, for a remembrance of the sabbath.", [.«david», .«david-douay», .«sabbath»], []⟩, -- Psa.37.1
   ⟨"Rebuke me not, O Lord, in thy indignation; nor chastise me in thy wrath.", [.«lord», .«lord-douay»], []⟩, -- Psa.37.2
   ⟨"For thy arrows are fastened in me: and thy hand hath been strong upon me.", [], []⟩, -- Psa.37.3
   ⟨"There is no health in my flesh, because of thy wrath: there is no peace for my bones, because of my sins.", [], []⟩, -- Psa.37.4
@@ -1581,7 +1581,7 @@ def chapter80 : Chapter := #[
   ⟨"Unto the end, for the winepresses, a psalm for Asaph himself.", [.«asaph», .«gittith»], []⟩, -- Psa.80.1
   ⟨"Rejoice to God our helper: sing aloud to the God of Jacob.", [.«god», .«israel», .«jacob-douay», .«lord»], []⟩, -- Psa.80.2
   ⟨"Take a psalm, and bring hither the timbrel: the pleasant psaltery with the harp.", [], []⟩, -- Psa.80.3
-  ⟨"Blow up the trumpet on the new moon, on the noted day of your solemnity.", [], []⟩, -- Psa.80.4
+  ⟨"Blow up the trumpet on the new moon, on the noted day of your solemnity.", [.«new-moon»], []⟩, -- Psa.80.4
   ⟨"For it is a commandment in Israel, and a judgment to the God of Jacob.", [.«god», .«israel», .«israel-douay», .«jacob-douay», .«lord»], []⟩, -- Psa.80.5
   ⟨"He ordained it for a testimony in Joseph, when he came out of the land of Egypt: he heard a tongue which he knew not.", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay»], []⟩, -- Psa.80.6
   ⟨"He removed his back from the burdens: his hands had served in baskets.", [], []⟩, -- Psa.80.7
@@ -1811,7 +1811,7 @@ def chapter90 : Chapter := #[
 ]
 
 def chapter91 : Chapter := #[
-  ⟨"A psalm of a canticle on the sabbath day.", [], []⟩, -- Psa.91.1
+  ⟨"A psalm of a canticle on the sabbath day.", [.«sabbath»], []⟩, -- Psa.91.1
   ⟨"It is good to give praise to the Lord: and to sing to thy name, O most High.", [.«lord», .«lord-douay»], []⟩, -- Psa.91.2
   ⟨"To shew forth thy mercy in the morning, and thy truth in the night:", [], []⟩, -- Psa.91.3
   ⟨"Upon an instrument of ten strings, upon the psaltery: with a canticle upon the harp.", [], []⟩, -- Psa.91.4
@@ -1854,7 +1854,7 @@ def chapter93 : Chapter := #[
   ⟨"For the Lord will not cast off his people: neither will he forsake his own inheritance.", [.«lord», .«lord-douay»], []⟩, -- Psa.93.14
   ⟨"Until justice be turned into judgment: and they that are near it are all the upright in heart.", [], []⟩, -- Psa.93.15
   ⟨"Who shall rise up for me against the evildoers? or who shall stand with me against the workers of iniquity?", [], []⟩, -- Psa.93.16
-  ⟨"Unless the Lord had been my helper, my soul had almost dwelt in hell.", [.«lord», .«lord-douay»], []⟩, -- Psa.93.17
+  ⟨"Unless the Lord had been my helper, my soul had almost dwelt in hell.", [.«lord», .«lord-douay», .«sheol»], []⟩, -- Psa.93.17
   ⟨"If I said: My foot is moved: thy mercy, O Lord, assisted me.", [.«lord», .«lord-douay»], []⟩, -- Psa.93.18
   ⟨"According to the multitude of my sorrows in my heart, thy comforts have given joy to my soul.", [], []⟩, -- Psa.93.19
   ⟨"Doth the seat of iniquity stick to thee, who framest labour in commandment?", [], []⟩, -- Psa.93.20
@@ -2315,7 +2315,7 @@ def chapter113 : Chapter := #[
   ⟨"May the Lord add blessings upon you: upon you, and upon your children.", [.«lord», .«lord-douay»], []⟩, -- Psa.113.22
   ⟨"Blessed be you of the Lord, who made heaven and earth.", [.«lord», .«lord-douay»], []⟩, -- Psa.113.23
   ⟨"The heaven of heaven is the Lord’s: but the earth he has given to the children of men.", [.«lord», .«lord-douay»], []⟩, -- Psa.113.24
-  ⟨"The dead shall not praise thee, O Lord: nor any of them that go down to hell.", [.«lord», .«lord-douay»], []⟩, -- Psa.113.25
+  ⟨"The dead shall not praise thee, O Lord: nor any of them that go down to hell.", [.«lord», .«lord-douay», .«sheol»], []⟩, -- Psa.113.25
   ⟨"But we that live bless the Lord: from this time now and for ever.", [.«lord», .«lord-douay»], []⟩ -- Psa.113.26
 ]
 

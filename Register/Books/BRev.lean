@@ -29,6 +29,8 @@ import Bible.Conditions
 import Bible.Euphrates
 import Bible.EzekielCity
 import Bible.GospelReadings
+import Bible.GreekWordsForTheDepths
+import Bible.LambAndBeasts
 import Bible.Letters
 import Bible.Markets
 import Bible.Patmos
@@ -37,6 +39,7 @@ import Bible.SeaJourneys
 import Bible.SeaPassages
 import Bible.SecondCorinthRevelations
 import Bible.StormReadings
+import Bible.TemptationAndAccusation
 import Bible.TradeRoutes
 import Bible.WaterWitnesses
 import Bible.WordsInTwoTongues
@@ -64,7 +67,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseOpening.signs, [reading% Bible.ApocalypseOpening.likeness, reading% Bible.Patmos.voices]⟩,
   ⟨reading% Bible.ApocalypseOpening.signs, [reading% Bible.ApocalypseOpening.likeness]⟩,
   ⟨reading% Bible.ApocalypseOpening.ends, [reading% Bible.ApocalypseOpening.living]⟩,
-  ⟨reading% Bible.ApocalypseOpening.living, []⟩,
+  ⟨reading% Bible.ApocalypseOpening.living, [reading% Bible.GreekWordsForTheDepths.death]⟩,
   ⟨reading% Bible.ApocalypseOpening.writing, [reading% Bible.RevelationWarnings.record]⟩,
   ⟨reading% Bible.ApocalypseOpening.signs, [reading% Bible.ApocalypseOpening.writing]⟩
 ]
@@ -78,11 +81,11 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseLetters.teaching, []⟩,
   ⟨reading% Bible.ApocalypseLetters.hearers, [reading% Bible.ApocalypseRiver.tree, reading% Bible.SecondCorinthRevelations.paradise]⟩,
   ⟨reading% Bible.ApocalypseLetters.smyrna, [reading% Bible.ApocalypseOpening.dispatch, reading% Bible.Patmos.addresses]⟩,
-  ⟨reading% Bible.ApocalypseLetters.smyrna, [reading% Bible.ApocalypseLetters.claim]⟩,
-  ⟨reading% Bible.ApocalypseLetters.trial, []⟩,
+  ⟨reading% Bible.ApocalypseLetters.smyrna, [reading% Bible.ApocalypseLetters.claim, reading% Bible.TemptationAndAccusation.cities]⟩,
+  ⟨reading% Bible.ApocalypseLetters.trial, [reading% Bible.TemptationAndAccusation.cities]⟩,
   ⟨reading% Bible.ApocalypseLetters.hearers, [reading% Bible.ApocalypseLetters.trial]⟩,
   ⟨reading% Bible.ApocalypseLetters.antipas, [reading% Bible.ApocalypseOpening.dispatch, reading% Bible.Patmos.addresses, reading% Bible.RevelationWarnings.adherents]⟩,
-  ⟨reading% Bible.ApocalypseLetters.antipas, []⟩,
+  ⟨reading% Bible.ApocalypseLetters.antipas, [reading% Bible.TemptationAndAccusation.cities]⟩,
   ⟨reading% Bible.ApocalypseAgreements.shittim, [reading% Bible.ApocalypseLetters.teaching, reading% Bible.ApocalypseLetters.balaam, reading% Bible.RevelationWarnings.adherents]⟩,
   ⟨reading% Bible.ApocalypseLetters.teaching, [reading% Bible.ApocalypseLetters.balaam, reading% Bible.RevelationWarnings.adherents]⟩,
   ⟨reading% Bible.ApocalypseLetters.balaam, [reading% Bible.ApocalypseLetters.counter, reading% Bible.RevelationWarnings.adherents]⟩,
@@ -93,7 +96,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseLetters.growth, [reading% Bible.ApocalypseLetters.burden, reading% Bible.RevelationWarnings.associates]⟩,
   ⟨reading% Bible.ApocalypseLetters.burden, [reading% Bible.RevelationWarnings.associates]⟩,
   ⟨reading% Bible.ApocalypseLetters.burden, [reading% Bible.ApocalypseReadings.address]⟩,
-  ⟨reading% Bible.ApocalypseLetters.burden, [reading% Bible.ApocalypseReadings.address]⟩,
+  ⟨reading% Bible.ApocalypseLetters.burden, [reading% Bible.ApocalypseReadings.address, reading% Bible.TemptationAndAccusation.cities]⟩,
   ⟨reading% Bible.ApocalypseLetters.burden, [reading% Bible.ApocalypseLetters.authority]⟩,
   ⟨reading% Bible.ApocalypseLetters.authority, []⟩,
   ⟨reading% Bible.ApocalypseLetters.authority, [reading% Bible.ApocalypseReadings.gift]⟩,
@@ -110,7 +113,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseDoors.names, []⟩,
   ⟨reading% Bible.ApocalypseDoors.key, [reading% Bible.ApocalypseOpening.dispatch, reading% Bible.Patmos.addresses, reading% Bible.RevelationWarnings.door]⟩,
   ⟨reading% Bible.ApocalypseDoors.key, [reading% Bible.ApocalypseDoors.patience, reading% Bible.RevelationWarnings.door]⟩,
-  ⟨reading% Bible.ApocalypseDoors.patience, [reading% Bible.ApocalypseLetters.claim]⟩,
+  ⟨reading% Bible.ApocalypseDoors.patience, [reading% Bible.ApocalypseLetters.claim, reading% Bible.TemptationAndAccusation.cities]⟩,
   ⟨reading% Bible.ApocalypseDoors.patience, [reading% Bible.RevelationWarnings.door]⟩,
   ⟨reading% Bible.ApocalypseDoors.patience, []⟩,
   ⟨reading% Bible.ApocalypseDoors.inscription, []⟩,
@@ -158,18 +161,18 @@ def chapter5 : Array Bundle := #[
 ]
 
 def chapter6 : Array Bundle := #[
-  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.interval]⟩,
+  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.interval, reading% Bible.LambAndBeasts.calls]⟩,
   ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.price, reading% Bible.ApocalypseSeals.interval]⟩,
+  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.price, reading% Bible.ApocalypseSeals.interval, reading% Bible.LambAndBeasts.calls]⟩,
   ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.price, reading% Bible.ApocalypseSeals.interval]⟩,
+  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.price, reading% Bible.ApocalypseSeals.interval, reading% Bible.LambAndBeasts.calls]⟩,
   ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.price, reading% Bible.ApocalypseSeals.interval]⟩,
-  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.price, reading% Bible.ApocalypseSeals.interval]⟩,
-  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.price, reading% Bible.ApocalypseSeals.interval]⟩,
-  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.companion, reading% Bible.ApocalypseSeals.interval]⟩,
+  ⟨reading% Bible.ApocalypseSeals.riders, [reading% Bible.ApocalypseSeals.companion, reading% Bible.ApocalypseSeals.interval, reading% Bible.LambAndBeasts.calls]⟩,
   ⟨reading% Bible.ApocalypseReadings.parts, [reading% Bible.ApocalypseSeals.riders, reading% Bible.ApocalypseSeals.companion, reading% Bible.ApocalypseSeals.interval]⟩,
+  ⟨reading% Bible.ApocalypseAgreements.altar, [reading% Bible.ApocalypseSeals.waiting, reading% Bible.ApocalypseSeals.interval, reading% Bible.LambAndBeasts.calls]⟩,
   ⟨reading% Bible.ApocalypseAgreements.altar, [reading% Bible.ApocalypseSeals.waiting, reading% Bible.ApocalypseSeals.interval]⟩,
   ⟨reading% Bible.ApocalypseAgreements.altar, [reading% Bible.ApocalypseSeals.waiting, reading% Bible.ApocalypseSeals.interval]⟩,
-  ⟨reading% Bible.ApocalypseAgreements.altar, [reading% Bible.ApocalypseSeals.waiting, reading% Bible.ApocalypseSeals.interval]⟩,
-  ⟨reading% Bible.ApocalypseSeals.island, [reading% Bible.ApocalypseSeals.interval]⟩,
+  ⟨reading% Bible.ApocalypseSeals.island, [reading% Bible.ApocalypseSeals.interval, reading% Bible.LambAndBeasts.calls]⟩,
   ⟨reading% Bible.ApocalypseSeals.island, [reading% Bible.ApocalypseSeals.interval, reading% Bible.Patmos.islands, reading% Bible.StormReadings.figs]⟩,
   ⟨reading% Bible.ApocalypseSeals.island, [reading% Bible.ApocalypseSeals.interval, reading% Bible.Patmos.islands]⟩,
   ⟨reading% Bible.ApocalypseSeals.shelter, [reading% Bible.ApocalypseSeals.interval]⟩,
@@ -186,19 +189,19 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseReadings.signed, [reading% Bible.ApocalypseTribes.names, reading% Bible.ApocalypseTribes.lastRow, reading% Bible.EzekielCity.sealedNames, reading% Bible.EzekielCity.sameCount, reading% Bible.Patmos.sealed]⟩,
   ⟨reading% Bible.ApocalypseReadings.signed, [reading% Bible.ApocalypseTribes.names, reading% Bible.ApocalypseTribes.lastRow, reading% Bible.EzekielCity.sealedNames, reading% Bible.EzekielCity.sameCount, reading% Bible.Patmos.sealed]⟩,
   ⟨reading% Bible.ApocalypseReadings.signed, [reading% Bible.ApocalypseTribes.names, reading% Bible.ApocalypseTribes.lastRow, reading% Bible.EzekielCity.sealedNames, reading% Bible.EzekielCity.sameCount, reading% Bible.Patmos.sealed]⟩,
-  ⟨reading% Bible.ApocalypseTribes.multitude, []⟩,
-  ⟨reading% Bible.ApocalypseTribes.multitude, [reading% Bible.ApocalypseTribes.elder]⟩,
+  ⟨reading% Bible.ApocalypseTribes.multitude, [reading% Bible.LambAndBeasts.inSight]⟩,
+  ⟨reading% Bible.ApocalypseTribes.multitude, [reading% Bible.ApocalypseTribes.elder, reading% Bible.LambAndBeasts.inSight]⟩,
   ⟨reading% Bible.ApocalypseTribes.elder, []⟩,
   ⟨reading% Bible.ApocalypseTribes.elder, [reading% Bible.ApocalypseTribes.service]⟩,
   ⟨reading% Bible.ApocalypseTribes.elder, [reading% Bible.ApocalypseTribes.service, reading% Bible.ApocalypseTribes.fountains, reading% Bible.RevelationWarnings.throne]⟩,
-  ⟨reading% Bible.ApocalypseTribes.elder, [reading% Bible.ApocalypseTribes.service, reading% Bible.ApocalypseTribes.fountains, reading% Bible.RevelationWarnings.throne]⟩,
+  ⟨reading% Bible.ApocalypseTribes.elder, [reading% Bible.ApocalypseTribes.service, reading% Bible.ApocalypseTribes.fountains, reading% Bible.LambAndBeasts.blood, reading% Bible.LambAndBeasts.tree, reading% Bible.RevelationWarnings.throne]⟩,
   ⟨reading% Bible.ApocalypseTribes.service, [reading% Bible.ApocalypseTribes.fountains, reading% Bible.RevelationWarnings.throne]⟩,
   ⟨reading% Bible.ApocalypseAgreements.heat, [reading% Bible.ApocalypseTribes.fountains, reading% Bible.Patmos.springs]⟩,
   ⟨reading% Bible.ApocalypseAgreements.heat, [reading% Bible.ApocalypseTribes.fountains, reading% Bible.Patmos.springs]⟩
 ]
 
 def chapter8 : Array Bundle := #[
-  ⟨reading% Bible.ApocalypseSeals.interval, [reading% Bible.ApocalypseTrumpets.preparation]⟩,
+  ⟨reading% Bible.ApocalypseSeals.interval, [reading% Bible.ApocalypseTrumpets.preparation, reading% Bible.LambAndBeasts.calls]⟩,
   ⟨reading% Bible.ApocalypseSeals.interval, [reading% Bible.ApocalypseTrumpets.preparation]⟩,
   ⟨reading% Bible.ApocalypseTrumpets.preparation, []⟩,
   ⟨reading% Bible.ApocalypseTrumpets.preparation, []⟩,
@@ -282,15 +285,15 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseDragon.nourishment, []⟩,
   ⟨reading% Bible.ApocalypseAgreements.angels, [reading% Bible.ApocalypseDragon.michael]⟩,
   ⟨reading% Bible.ApocalypseDragon.michael, []⟩,
-  ⟨reading% Bible.Apocalypse.shortTime, [reading% Bible.ApocalypseDragon.michael, reading% Bible.ApocalypseDragon.accuser]⟩,
+  ⟨reading% Bible.Apocalypse.shortTime, [reading% Bible.ApocalypseDragon.michael, reading% Bible.ApocalypseDragon.accuser, reading% Bible.TemptationAndAccusation.river]⟩,
   ⟨reading% Bible.ApocalypseDragon.accuser, [reading% Bible.RevelationWarnings.announcements]⟩,
-  ⟨reading% Bible.ApocalypseDragon.accuser, []⟩,
+  ⟨reading% Bible.ApocalypseDragon.accuser, [reading% Bible.LambAndBeasts.blood]⟩,
   ⟨reading% Bible.Apocalypse.shortTime, [reading% Bible.ApocalypseDragon.accuser]⟩,
   ⟨reading% Bible.Apocalypse.shortTime, [reading% Bible.ApocalypseDragon.target, reading% Bible.ApocalypseDragon.waters]⟩,
-  ⟨reading% Bible.Apocalypse.shortTime, [reading% Bible.ApocalypseDragon.nourishment, reading% Bible.ApocalypseDragon.waters]⟩,
-  ⟨reading% Bible.Apocalypse.river, [reading% Bible.ApocalypseDragon.waters, reading% Bible.ApocalypseReadings.flood]⟩,
-  ⟨reading% Bible.Apocalypse.river, [reading% Bible.ApocalypseDragon.waters, reading% Bible.ApocalypseDragon.remnant, reading% Bible.ApocalypseReadings.flood]⟩,
-  ⟨reading% Bible.Apocalypse.river, [reading% Bible.ApocalypseDragon.remnant]⟩,
+  ⟨reading% Bible.Apocalypse.shortTime, [reading% Bible.ApocalypseDragon.nourishment, reading% Bible.ApocalypseDragon.waters, reading% Bible.TemptationAndAccusation.river]⟩,
+  ⟨reading% Bible.Apocalypse.river, [reading% Bible.ApocalypseDragon.waters, reading% Bible.ApocalypseReadings.flood, reading% Bible.TemptationAndAccusation.river]⟩,
+  ⟨reading% Bible.Apocalypse.river, [reading% Bible.ApocalypseDragon.waters, reading% Bible.ApocalypseDragon.remnant, reading% Bible.ApocalypseReadings.flood, reading% Bible.TemptationAndAccusation.river]⟩,
+  ⟨reading% Bible.Apocalypse.river, [reading% Bible.ApocalypseDragon.remnant, reading% Bible.TemptationAndAccusation.river]⟩,
   ⟨reading% Bible.Apocalypse.shore, [reading% Bible.ApocalypseBeasts.diadems, reading% Bible.ApocalypseDragon.remnant, reading% Bible.ApocalypseReadings.sand]⟩
 ]
 
@@ -305,14 +308,14 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseBeasts.book, []⟩,
   ⟨reading% Bible.ApocalypseBeasts.book, [reading% Bible.ApocalypseBeasts.reciprocity, reading% Bible.RevelationWarnings.signs]⟩,
   ⟨reading% Bible.ApocalypseBeasts.reciprocity, []⟩,
-  ⟨reading% Bible.ApocalypseBeasts.image, []⟩,
-  ⟨reading% Bible.ApocalypseBeasts.image, []⟩,
+  ⟨reading% Bible.ApocalypseBeasts.image, [reading% Bible.LambAndBeasts.image]⟩,
+  ⟨reading% Bible.ApocalypseBeasts.image, [reading% Bible.LambAndBeasts.image]⟩,
   ⟨reading% Bible.ApocalypseBeasts.image, [reading% Bible.RevelationWarnings.signs]⟩,
-  ⟨reading% Bible.ApocalypseBeasts.image, [reading% Bible.ApocalypseBeasts.imageVoice, reading% Bible.RevelationWarnings.signs]⟩,
-  ⟨reading% Bible.ApocalypseBeasts.imageVoice, []⟩,
-  ⟨reading% Bible.ApocalypseBeasts.imageVoice, [reading% Bible.ApocalypseBeasts.trade, reading% Bible.ApocalypseVials.wound]⟩,
-  ⟨reading% Bible.ApocalypseBeasts.trade, [reading% Bible.ApocalypseBeasts.number, reading% Bible.ApocalypseVials.wound]⟩,
-  ⟨reading% Bible.ApocalypseBeasts.number, []⟩
+  ⟨reading% Bible.ApocalypseBeasts.image, [reading% Bible.ApocalypseBeasts.imageVoice, reading% Bible.LambAndBeasts.image, reading% Bible.RevelationWarnings.signs]⟩,
+  ⟨reading% Bible.ApocalypseBeasts.imageVoice, [reading% Bible.LambAndBeasts.image]⟩,
+  ⟨reading% Bible.ApocalypseBeasts.imageVoice, [reading% Bible.ApocalypseBeasts.trade, reading% Bible.ApocalypseVials.wound, reading% Bible.LambAndBeasts.trading]⟩,
+  ⟨reading% Bible.ApocalypseBeasts.trade, [reading% Bible.ApocalypseBeasts.number, reading% Bible.ApocalypseVials.wound, reading% Bible.LambAndBeasts.trading, reading% Bible.LambAndBeasts.number]⟩,
+  ⟨reading% Bible.ApocalypseBeasts.number, [reading% Bible.LambAndBeasts.number]⟩
 ]
 
 def chapter14 : Array Bundle := #[
@@ -325,7 +328,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.Apocalypse.creator, [reading% Bible.ApocalypseBook.oath, reading% Bible.ApocalypseHarvest.worship]⟩,
   ⟨reading% Bible.ApocalypseHarvest.worship, [reading% Bible.ApocalypseHarvest.repetition]⟩,
   ⟨reading% Bible.ApocalypseHarvest.rest, [reading% Bible.RevelationWarnings.mark]⟩,
-  ⟨reading% Bible.ApocalypseHarvest.rest, [reading% Bible.RevelationWarnings.mark]⟩,
+  ⟨reading% Bible.ApocalypseHarvest.rest, [reading% Bible.LambAndBeasts.inSight, reading% Bible.RevelationWarnings.mark]⟩,
   ⟨reading% Bible.ApocalypseHarvest.rest, []⟩,
   ⟨reading% Bible.ApocalypseHarvest.rest, []⟩,
   ⟨reading% Bible.ApocalypseHarvest.rest, []⟩,
@@ -422,15 +425,15 @@ def chapter18 : Array Bundle := #[
 ]
 
 def chapter19 : Array Bundle := #[
+  ⟨reading% Bible.ApocalypseRider.alleluia, [reading% Bible.LambAndBeasts.waters]⟩,
   ⟨reading% Bible.ApocalypseRider.alleluia, []⟩,
+  ⟨reading% Bible.ApocalypseRider.alleluia, [reading% Bible.LambAndBeasts.waters]⟩,
+  ⟨reading% Bible.ApocalypseRider.alleluia, [reading% Bible.LambAndBeasts.waters]⟩,
   ⟨reading% Bible.ApocalypseRider.alleluia, []⟩,
-  ⟨reading% Bible.ApocalypseRider.alleluia, []⟩,
-  ⟨reading% Bible.ApocalypseRider.alleluia, []⟩,
-  ⟨reading% Bible.ApocalypseRider.alleluia, []⟩,
-  ⟨reading% Bible.ApocalypseRider.alleluia, [reading% Bible.Patmos.voices]⟩,
+  ⟨reading% Bible.ApocalypseRider.alleluia, [reading% Bible.LambAndBeasts.waters, reading% Bible.Patmos.voices]⟩,
+  ⟨reading% Bible.ApocalypseRider.linen, [reading% Bible.LambAndBeasts.bride]⟩,
   ⟨reading% Bible.ApocalypseRider.linen, []⟩,
-  ⟨reading% Bible.ApocalypseRider.linen, []⟩,
-  ⟨reading% Bible.ApocalypseRider.linen, [reading% Bible.ApocalypseRider.servant]⟩,
+  ⟨reading% Bible.ApocalypseRider.linen, [reading% Bible.ApocalypseRider.servant, reading% Bible.LambAndBeasts.bride]⟩,
   ⟨reading% Bible.ApocalypseRider.servant, []⟩,
   ⟨reading% Bible.ApocalypseRider.names, []⟩,
   ⟨reading% Bible.ApocalypseRider.names, []⟩,
@@ -472,8 +475,8 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.Apocalypse.waterOfLife, [reading% Bible.ApocalypseCity.invitation, reading% Bible.ApocalypseOpening.ends]⟩,
   ⟨reading% Bible.Apocalypse.waterOfLife, [reading% Bible.ApocalypseCity.invitation]⟩,
   ⟨reading% Bible.Apocalypse.pool, [reading% Bible.Apocalypse.waterOfLife, reading% Bible.ApocalypseCity.invitation]⟩,
-  ⟨reading% Bible.ApocalypseCity.bride, []⟩,
-  ⟨reading% Bible.ApocalypseCity.bride, []⟩,
+  ⟨reading% Bible.ApocalypseCity.bride, [reading% Bible.LambAndBeasts.bride]⟩,
+  ⟨reading% Bible.ApocalypseCity.bride, [reading% Bible.LambAndBeasts.bride]⟩,
   ⟨reading% Bible.ApocalypseCity.bride, []⟩,
   ⟨reading% Bible.Apocalypse.gates, [reading% Bible.ApocalypseAgreements.tribes, reading% Bible.ApocalypseCity.gates]⟩,
   ⟨reading% Bible.Apocalypse.gates, [reading% Bible.ApocalypseAgreements.tribes, reading% Bible.ApocalypseCity.gates]⟩,
@@ -494,8 +497,8 @@ def chapter21 : Array Bundle := #[
 ]
 
 def chapter22 : Array Bundle := #[
-  ⟨reading% Bible.Apocalypse.newCity, [reading% Bible.ApocalypseAgreements.banks, reading% Bible.ApocalypseAgreements.boats, reading% Bible.ApocalypseCity.city, reading% Bible.ApocalypseReadings.waters, reading% Bible.ApocalypseRiver.tree, reading% Bible.ApocalypseRiver.fruit, reading% Bible.ApocalypseTribes.fountains, reading% Bible.SeaJourneys.fruit, reading% Bible.WaterWitnesses.light]⟩,
-  ⟨reading% Bible.Apocalypse.newCity, [reading% Bible.ApocalypseAgreements.banks, reading% Bible.ApocalypseAgreements.boats, reading% Bible.ApocalypseCity.city, reading% Bible.ApocalypseReadings.waters, reading% Bible.ApocalypseRiver.tree, reading% Bible.ApocalypseRiver.fruit, reading% Bible.SeaJourneys.fruit, reading% Bible.WaterWitnesses.light]⟩,
+  ⟨reading% Bible.Apocalypse.newCity, [reading% Bible.ApocalypseAgreements.banks, reading% Bible.ApocalypseAgreements.boats, reading% Bible.ApocalypseCity.city, reading% Bible.ApocalypseReadings.waters, reading% Bible.ApocalypseRiver.tree, reading% Bible.ApocalypseRiver.fruit, reading% Bible.ApocalypseTribes.fountains, reading% Bible.LambAndBeasts.tree, reading% Bible.SeaJourneys.fruit, reading% Bible.WaterWitnesses.light]⟩,
+  ⟨reading% Bible.Apocalypse.newCity, [reading% Bible.ApocalypseAgreements.banks, reading% Bible.ApocalypseAgreements.boats, reading% Bible.ApocalypseCity.city, reading% Bible.ApocalypseReadings.waters, reading% Bible.ApocalypseRiver.tree, reading% Bible.ApocalypseRiver.fruit, reading% Bible.LambAndBeasts.tree, reading% Bible.SeaJourneys.fruit, reading% Bible.WaterWitnesses.light]⟩,
   ⟨reading% Bible.ApocalypseRiver.fruit, [reading% Bible.ApocalypseRiver.service, reading% Bible.WaterWitnesses.light]⟩,
   ⟨reading% Bible.ApocalypseRiver.service, [reading% Bible.WaterWitnesses.light]⟩,
   ⟨reading% Bible.ApocalypseCity.light, [reading% Bible.ApocalypseRiver.service, reading% Bible.WaterWitnesses.light]⟩,
@@ -507,7 +510,7 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseRiver.recompense, []⟩,
   ⟨reading% Bible.ApocalypseRiver.recompense, []⟩,
   ⟨reading% Bible.ApocalypseOpening.ends, [reading% Bible.ApocalypseRiver.recompense]⟩,
-  ⟨reading% Bible.ApocalypseReadings.robes, [reading% Bible.ApocalypseRiver.tree, reading% Bible.ApocalypseRiver.access]⟩,
+  ⟨reading% Bible.ApocalypseReadings.robes, [reading% Bible.ApocalypseRiver.tree, reading% Bible.ApocalypseRiver.access, reading% Bible.LambAndBeasts.blood, reading% Bible.LambAndBeasts.tree]⟩,
   ⟨reading% Bible.ApocalypseRiver.access, []⟩,
   ⟨reading% Bible.ApocalypseAgreements.thirst, [reading% Bible.ApocalypseRiver.come, reading% Bible.ApocalypseRiver.close, reading% Bible.ApocalypseThrone.root]⟩,
   ⟨reading% Bible.Apocalypse.waterOfLife, [reading% Bible.ApocalypseAgreements.thirst, reading% Bible.ApocalypseCity.invitation, reading% Bible.ApocalypseRiver.come]⟩,

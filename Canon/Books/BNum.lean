@@ -1077,7 +1077,7 @@ def chapter28 : Chapter := #[
   ⟨"And these shall be the libations of wine that are to be poured out for every victim: Half a hin for every calf, a third for a ram, and a fourth for a lamb. This shall be the holocaust for every month, as they succeed one another in the course of the year.", [], []⟩, -- Num.28.14
   ⟨"A buck goat also shall be offered to the Lord for a sin offering over and above the perpetual holocaust with its libations.", [.«lord», .«lord-douay»], []⟩, -- Num.28.15
   ⟨"And in the first month, on the fourteenth day of the month, shall be the phase of the Lord,", [.«lord», .«lord-douay», .«passover»], []⟩, -- Num.28.16
-  ⟨"And on the fifteenth day the solemn feast: seven days shall they eat unleavened bread.", [], []⟩, -- Num.28.17
+  ⟨"And on the fifteenth day the solemn feast: seven days shall they eat unleavened bread.", [.«azymes»], []⟩, -- Num.28.17
   ⟨"And the first day of them shall be venerable and holy: you shall not do any servile work therein.", [], []⟩, -- Num.28.18
   ⟨"And you shall offer a burnt sacrifice a holocaust to the Lord, two calves of the herd, one ram, seven lambs of a year old, without blemish:", [.«lord», .«lord-douay»], []⟩, -- Num.28.19
   ⟨"And for the sacrifices of every one three tenths of flour which shall be tempered with oil to every calf, and two tenths to every ram,", [], []⟩, -- Num.28.20

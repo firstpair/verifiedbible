@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.B2Pe
 import Bible.CatholicLetters
 import Bible.GospelReadings
+import Bible.GreekWordsForTheDepths
 import Bible.LetterReadings
 import Bible.LetterWaters
 import Bible.Letters
@@ -44,7 +45,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.CatholicLetters.denying, []⟩,
   ⟨reading% Bible.CatholicLetters.denying, []⟩,
   ⟨reading% Bible.CatholicLetters.denying, []⟩,
-  ⟨reading% Bible.CatholicLetters.eighth, [reading% Bible.ShortLetters.witnesses]⟩,
+  ⟨reading% Bible.CatholicLetters.eighth, [reading% Bible.GreekWordsForTheDepths.tartarus, reading% Bible.ShortLetters.witnesses]⟩,
   ⟨reading% Bible.CatholicLetters.eighth, [reading% Bible.LetterReadings.ark, reading% Bible.Letters.possible, reading% Bible.ShortLetters.witnesses, reading% Bible.ShortLetters.eighth, reading% Bible.StormWitnesses.remnant]⟩,
   ⟨reading% Bible.CatholicLetters.eighth, [reading% Bible.ShortLetters.witnesses]⟩,
   ⟨reading% Bible.CatholicLetters.eighth, [reading% Bible.Letters.possible, reading% Bible.ShortLetters.witnesses]⟩,

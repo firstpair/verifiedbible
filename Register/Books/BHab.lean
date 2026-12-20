@@ -4,11 +4,13 @@ import Canon.Books.BHab
 import Bible.CoastAgreements
 import Bible.Fishing
 import Bible.Galatians
+import Bible.GatesAndDepths
 import Bible.Habakkuk
 import Bible.HabakkukVoices
 import Bible.MarineAgreements
 import Bible.MicahAgreements
 import Bible.PausesInThePsalms
+import Bible.PrayerHeadings
 import Bible.PropheticWaters
 import Bible.StormProphets
 import Bible.Wisdom
@@ -43,7 +45,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Habakkuk.watch, []⟩,
   ⟨reading% Bible.Habakkuk.watch, [reading% Bible.Wisdom.delay]⟩,
   ⟨reading% Bible.Galatians.live, [reading% Bible.Habakkuk.appetite]⟩,
-  ⟨reading% Bible.CoastAgreements.welcome, [reading% Bible.Habakkuk.appetite]⟩,
+  ⟨reading% Bible.CoastAgreements.welcome, [reading% Bible.GatesAndDepths.appetite, reading% Bible.Habakkuk.appetite]⟩,
   ⟨reading% Bible.Habakkuk.repayment, []⟩,
   ⟨reading% Bible.Habakkuk.repayment, []⟩,
   ⟨reading% Bible.Habakkuk.repayment, []⟩,
@@ -62,7 +64,7 @@ def chapter2 : Array Bundle := #[
 ]
 
 def chapter3 : Array Bundle := #[
-  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.voices, reading% Bible.HabakkukVoices.south]⟩,
+  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.voices, reading% Bible.HabakkukVoices.south, reading% Bible.PrayerHeadings.position]⟩,
   ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.voices, reading% Bible.HabakkukVoices.south]⟩,
   ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.south, reading% Bible.PausesInThePsalms.rivers, reading% Bible.PausesInThePsalms.continuations]⟩,
   ⟨reading% Bible.Habakkuk.trembling, []⟩,

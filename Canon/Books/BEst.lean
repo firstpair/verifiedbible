@@ -54,7 +54,7 @@ def chapter2 : Chapter := #[
   ⟨"Neither had Esther as yet declared her country and people, according to his commandment. For whatsoever he commanded, Esther observed: and she did all things in the same manner as she was wont at that time when he brought her up a little one.", [.«esther», .«mordecai»], []⟩, -- Est.2.20
   ⟨"At that time, therefore, when Mardochai abode at the king’s gate, Bagathan and Thares, two of the king’s eunuchs, who were porters, and presided in the first entry of the palace, were angry: and they designed to rise up against the king, and to kill him.", [.«ahasuerus», .«bagathan», .«bigthan», .«mardochai», .«mordecai», .«teresh», .«thares»], []⟩, -- Est.2.21
   ⟨"And Mardochai had notice of it, and immediately he told it to queen Esther: and she to the king in Mardochai’s name, who had reported the thing unto her.", [.«esther», .«mardochai», .«mordecai»], []⟩, -- Est.2.22
-  ⟨"It was inquired into, and found out: and they were both hanged on a gibbet. And it was put in the histories, and recorded in the chronicles before the king.", [], []⟩ -- Est.2.23
+  ⟨"It was inquired into, and found out: and they were both hanged on a gibbet. And it was put in the histories, and recorded in the chronicles before the king.", [.«chronicles»], []⟩ -- Est.2.23
 ]
 
 def chapter3 : Chapter := #[
@@ -113,8 +113,8 @@ def chapter5 : Chapter := #[
 ]
 
 def chapter6 : Chapter := #[
-  ⟨"That night the king passed without sleep, and he commanded the histories and chronicles of former times to be brought him. And when they were reading them before him,", [], []⟩, -- Est.6.1
-  ⟨"They came to that place where it was written, how Mardochai had discovered the treason of Bagathan and Thares the eunuchs, who sought to kill king Assuerus.", [.«ahasuerus», .«assuerus», .«bagathan», .«bigthan», .«mardochai», .«mordecai», .«teresh», .«thares»], []⟩, -- Est.6.2
+  ⟨"That night the king passed without sleep, and he commanded the histories and chronicles of former times to be brought him. And when they were reading them before him,", [.«chronicles»], []⟩, -- Est.6.1
+  ⟨"They came to that place where it was written, how Mardochai had discovered the treason of Bagathan and Thares the eunuchs, who sought to kill king Assuerus.", [.«ahasuerus», .«assuerus», .«bagathan», .«bigthan», .«chronicles», .«mardochai», .«mordecai», .«teresh», .«thares»], []⟩, -- Est.6.2
   ⟨"And when the king heard this, he said: What honour and reward hath Mardochai received for this fidelity? His servants and ministers said to him: He hath received no reward at all.", [.«mardochai», .«mordecai»], []⟩, -- Est.6.3
   ⟨"And the king said immediately: Who is in the court? for Aman was coming in to the inner court of the king’s house, to speak to the king, that he might order Mardochai to be hanged upon the gibbet which was prepared for him.", [.«aman», .«haman», .«mardochai», .«mordecai»], []⟩, -- Est.6.4
   ⟨"The servants answered: Aman standeth in the court, and the king said: Let him come in.", [.«aman», .«haman»], []⟩, -- Est.6.5
@@ -232,7 +232,7 @@ def chapter12 : Chapter := #[
   ⟨"And he abode at that time in the king’s court with Bagatha and Thara the king’s eunuchs, who were porters of the palace.", [.«bagatha», .«bigthan», .«teresh»], []⟩, -- Est.12.1
   ⟨"And when he understood their designs, and had diligently searched into their projects, he learned that they went about to lay violent hands on king Artaxerxes, and he told the king thereof.", [.«artaxerxes-esther»], []⟩, -- Est.12.2
   ⟨"Then the king had them both examined, and after they had confessed, commanded them to be put to death.", [], []⟩, -- Est.12.3
-  ⟨"But the king made a record of what was done: and Mardochai also committed the memory of the thing to writing.", [.«mardochai», .«mordecai»], []⟩, -- Est.12.4
+  ⟨"But the king made a record of what was done: and Mardochai also committed the memory of the thing to writing.", [.«chronicles», .«mardochai», .«mordecai»], []⟩, -- Est.12.4
   ⟨"And the king commanded him, to abide in the court of the palace, and gave him presents for the information.", [], []⟩, -- Est.12.5
   ⟨"But Aman the son of Amadathi the Bugite was in great honour with the king, and sought to hurt Mardochai and his people, because of the two eunuchs of the king who were put to death.", [.«amadathi», .«aman», .«bugite», .«haman», .«hammedatha», .«mardochai», .«mordecai»], []⟩ -- Est.12.6
 ]
@@ -244,7 +244,7 @@ def chapter13 : Chapter := #[
   ⟨"Told me that there was a people scattered through the whole world, which used new laws, and acted against the customs of all nations, despised the commandments of kings, and violated by their opposition the concord of all nations.", [], []⟩, -- Est.13.4
   ⟨"Wherefore having learned this, and seeing one nation in opposition to all mankind using perverse laws, and going against our commandments, and disturbing the peace and concord of the provinces subject to us,", [], []⟩, -- Est.13.5
   ⟨"We have commanded that all whom Aman shall mark out, who is chief over all the provinces, and second after the king, and whom we honour as a father, shall be utterly destroyed by their enemies, with their wives and children, and that none shall have pity on them, on the fourteenth day of the twelfth month Adar of this present year:", [.«adar», .«adar-douay», .«aman», .«haman»], []⟩, -- Est.13.6
-  ⟨"That these wicked men going down to hell in one day, may restore to our empire the peace which they had disturbed.", [], []⟩, -- Est.13.7
+  ⟨"That these wicked men going down to hell in one day, may restore to our empire the peace which they had disturbed.", [.«sheol»], []⟩, -- Est.13.7
   ⟨"But Mardochai besought the Lord, remembering all his works,", [.«lord», .«lord-douay», .«mardochai», .«mordecai»], []⟩, -- Est.13.8
   ⟨"And said: O Lord, Lord, almighty king, for all things are in thy power, and there is none that can resist thy will, if thou determine to save Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Est.13.9
   ⟨"Thou hast made heaven and earth, and all things that are under the cope of heaven.", [], []⟩, -- Est.13.10

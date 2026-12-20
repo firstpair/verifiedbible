@@ -4,12 +4,16 @@ import Canon.Books.BHos
 import Bible.AlternativeAgreements
 import Bible.AmosAddresses
 import Bible.ApocalypseAgreements
+import Bible.BoothsAndDedication
 import Bible.CampsAndKin
 import Bible.Conclusions
 import Bible.Conditions
 import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthChange
 import Bible.FirstCorinthReadings
+import Bible.GatesAndDepths
+import Bible.GreekWordsForTheDepths
+import Bible.HiddenImages
 import Bible.HoseaAgreements
 import Bible.HoseaHouses
 import Bible.HoseaReadings
@@ -18,9 +22,11 @@ import Bible.MarineAgreements
 import Bible.NamedOfferings
 import Bible.NamesAtWater
 import Bible.NamesInTheOracles
+import Bible.NewMoonAndSabbath
 import Bible.PropheticWaters
 import Bible.Readings
 import Bible.RomansRemnant
+import Bible.SignAndSanctuary
 import Bible.SongAgreements
 import Bible.StormProphets
 import Bible.WaterReadings
@@ -56,7 +62,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.HoseaReadings.path, [reading% Bible.NamesInTheOracles.remembered]⟩,
   ⟨reading% Bible.HoseaAgreements.grain, []⟩,
   ⟨reading% Bible.HoseaSigns.rewards, []⟩,
-  ⟨reading% Bible.HoseaAgreements.joy, [reading% Bible.HoseaAgreements.source, reading% Bible.HoseaSigns.rewards]⟩,
+  ⟨reading% Bible.HoseaAgreements.joy, [reading% Bible.HoseaAgreements.source, reading% Bible.HoseaSigns.rewards, reading% Bible.NewMoonAndSabbath.joy, reading% Bible.SignAndSanctuary.times]⟩,
   ⟨reading% Bible.HoseaSigns.rewards, []⟩,
   ⟨reading% Bible.HoseaSigns.rewards, [reading% Bible.NamesInTheOracles.remembered]⟩,
   ⟨reading% Bible.HoseaReadings.wilderness, []⟩,
@@ -76,7 +82,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaSigns.waiting]⟩,
   ⟨reading% Bible.HoseaAgreements.fifteen, [reading% Bible.HoseaSigns.waiting]⟩,
   ⟨reading% Bible.HoseaSigns.waiting, []⟩,
-  ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaSigns.waiting]⟩,
+  ⟨reading% Bible.HiddenImages.withoutBoth, [reading% Bible.HoseaHouses.door, reading% Bible.HoseaSigns.waiting]⟩,
   ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaSigns.waiting]⟩
 ]
 
@@ -232,7 +238,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.HoseaReadings.returnCall, []⟩,
   ⟨reading% Bible.HoseaAgreements.merchant, [reading% Bible.HoseaHouses.memory, reading% Bible.SongAgreements.feast]⟩,
   ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.gain]⟩,
-  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.gain]⟩,
+  ⟨reading% Bible.BoothsAndDedication.reading, [reading% Bible.HoseaHouses.memory, reading% Bible.HoseaSigns.gain]⟩,
   ⟨reading% Bible.HoseaSigns.gain, []⟩,
   ⟨reading% Bible.AlternativeAgreements.weight, [reading% Bible.Conditions.offering, reading% Bible.HoseaHouses.memory]⟩,
   ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.journeys]⟩,
@@ -254,7 +260,7 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.HoseaSigns.rescue, []⟩,
   ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.rescue]⟩,
   ⟨reading% Bible.HoseaSigns.rescue, []⟩,
-  ⟨reading% Bible.FirstCorinthAgreements.redemption, [reading% Bible.FirstCorinthChange.victory, reading% Bible.FirstCorinthReadings.victory, reading% Bible.HoseaAgreements.family, reading% Bible.HoseaAgreements.home]⟩,
+  ⟨reading% Bible.FirstCorinthAgreements.redemption, [reading% Bible.FirstCorinthChange.victory, reading% Bible.FirstCorinthReadings.victory, reading% Bible.GatesAndDepths.replacement, reading% Bible.GreekWordsForTheDepths.victory, reading% Bible.HoseaAgreements.family, reading% Bible.HoseaAgreements.home]⟩,
   ⟨reading% Bible.PropheticWaters.channels, []⟩
 ]
 

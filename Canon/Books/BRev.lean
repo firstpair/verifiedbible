@@ -394,10 +394,10 @@ def chapter19 : Chapter := #[
   ⟨"And I fell down before his feet, to adore him. And he saith to me: See thou do it not: I am thy fellow servant, and of thy brethren, who have the testimony of Jesus. Adore God. For the testimony of Jesus is the spirit of prophecy.", [.«god», .«jesus», .«jesus-douay», .«lord»], []⟩, -- Rev.19.10
   ⟨"And I saw heaven opened, and behold a white horse; and he that sat upon him was called faithful and true, and with justice doth he judge and fight.", [.«word-of-god»], []⟩, -- Rev.19.11
   ⟨"And his eyes were as a flame of fire, and on his head were many diadems, and he had a name written, which no man knoweth but himself.", [], []⟩, -- Rev.19.12
-  ⟨"And he was clothed with a garment sprinkled with blood; and his name is called, THE WORD OF GOD.", [.«word-of-god»], []⟩, -- Rev.19.13
+  ⟨"And he was clothed with a garment sprinkled with blood; and his name is called, THE WORD OF GOD.", [.«lord», .«word-of-god»], []⟩, -- Rev.19.13
   ⟨"And the armies that are in heaven followed him on white horses, clothed in fine linen, white and clean.", [], []⟩, -- Rev.19.14
   ⟨"And out of his mouth proceedeth a sharp two edged sword; that with it he may strike the nations. And he shall rule them with a rod of iron; and he treadeth the winepress of the fierceness of the wrath of God the Almighty.", [.«almighty», .«god», .«lord»], []⟩, -- Rev.19.15
-  ⟨"And he hath on his garment, and on his thigh written: KING OF KINGS, AND LORD OF LORDS.", [.«word-of-god»], []⟩, -- Rev.19.16
+  ⟨"And he hath on his garment, and on his thigh written: KING OF KINGS, AND LORD OF LORDS.", [.«lord», .«word-of-god»], []⟩, -- Rev.19.16
   ⟨"And I saw an angel standing in the sun, and he cried with a loud voice, saying to all the birds that did fly through the midst of heaven: Come, gather yourselves together to the great supper of God:", [.«god», .«lord»], []⟩, -- Rev.19.17
   ⟨"That you may eat the flesh of kings, and the flesh of tribunes, and the flesh of mighty men, and the flesh of horses, and of them that sit on them, and the flesh of all freemen and bondmen, and of little and of great.", [], []⟩, -- Rev.19.18
   ⟨"And I saw the beast, and the kings of the earth, and their armies gathered together to make war with him that sat upon the horse, and with his army.", [], []⟩, -- Rev.19.19
