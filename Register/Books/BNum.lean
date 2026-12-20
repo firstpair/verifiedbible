@@ -45,6 +45,7 @@ import Bible.HebrewsPriesthood
 import Bible.HorebAgreements
 import Bible.InaugurationAgreements
 import Bible.InspectionAgreements
+import Bible.IsaiahInDiscussion
 import Bible.Itinerary
 import Bible.JohnAgreements
 import Bible.JohnEnnon
@@ -957,7 +958,7 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
   ⟨reading% Bible.NumbersInheritance.balakFears, []⟩,
-  ⟨reading% Bible.BalaamAgreements.path, [reading% Bible.NumbersInheritance.balakFears]⟩,
+  ⟨reading% Bible.BalaamAgreements.path, [reading% Bible.IsaiahInDiscussion.road, reading% Bible.NumbersInheritance.balakFears]⟩,
   ⟨reading% Bible.NumbersInheritance.fixedWord, []⟩,
   ⟨reading% Bible.NumbersInheritance.fixedWord, []⟩,
   ⟨reading% Bible.NumbersInheritance.fixedWord, []⟩,
@@ -965,7 +966,7 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.NumbersInheritance.fixedWord, []⟩,
   ⟨reading% Bible.NumbersInheritance.fixedWord, []⟩,
   ⟨reading% Bible.NumbersInheritance.fixedWord, []⟩,
-  ⟨reading% Bible.BalaamAgreements.path, [reading% Bible.NumbersInheritance.fixedWord]⟩,
+  ⟨reading% Bible.BalaamAgreements.path, [reading% Bible.IsaiahInDiscussion.road, reading% Bible.NumbersInheritance.fixedWord]⟩,
   ⟨reading% Bible.NumbersInheritance.fixedWord, [reading% Bible.SpringAgreements.early]⟩,
   ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,
   ⟨reading% Bible.NumbersInheritance.threeStrikes, []⟩,

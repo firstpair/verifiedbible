@@ -45,6 +45,7 @@ import Bible.FloodAndSign
 import Bible.FourRivers
 import Bible.GalatianWitnesses
 import Bible.Galatians
+import Bible.GardenAndFlood
 import Bible.GenesisAbram
 import Bible.GenesisBeginningsAgreements
 import Bible.GenesisCreation
@@ -134,6 +135,7 @@ import Bible.WaterRoad
 import Bible.Waters
 import Bible.WellAgreements
 import Bible.WildernessAgreements
+import Bible.WisdomAndGifts
 import Bible.WisdomAndMemory
 import Bible.WisdomAtTheSea
 import Bible.WisdomVoyage
@@ -185,7 +187,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.GenesisWells.spring, []⟩,
   ⟨reading% Bible.GenesisWells.spring, [reading% Bible.WellAgreements.season, reading% Bible.WellAgreements.cover, reading% Bible.WellAgreements.rain]⟩,
   ⟨reading% Bible.AmosAgreements.verbs, [reading% Bible.FirstCorinthAgreements.ship, reading% Bible.FirstCorinthAgreements.soul, reading% Bible.FirstCorinthChange.twoAdams, reading% Bible.FirstCorinthReadings.written, reading% Bible.GenesisWells.spring, reading% Bible.MarineAgreements.formation, reading% Bible.WellAgreements.life, reading% Bible.WisdomAndMemory.firstFamily]⟩,
-  ⟨reading% Bible.GenesisCreation.twoTrees, [reading% Bible.GenesisHeadwaters.regions]⟩,
+  ⟨reading% Bible.GardenAndFlood.garden, [reading% Bible.GenesisCreation.twoTrees, reading% Bible.GenesisHeadwaters.regions]⟩,
   ⟨reading% Bible.GenesisCreation.twoTrees, [reading% Bible.GenesisHeadwaters.regions]⟩,
   ⟨reading% Bible.FourRivers.heads, [reading% Bible.FourRivers.wisdom, reading% Bible.GenesisHeadwaters.regions]⟩,
   ⟨reading% Bible.FourRivers.heads, [reading% Bible.FourRivers.wisdom, reading% Bible.FourRivers.order, reading% Bible.GenesisHeadwaters.regions, reading% Bible.SirachWaters.seasonsInOrder]⟩,
@@ -199,7 +201,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.GenesisCreation.noHelper, []⟩,
   ⟨reading% Bible.GenesisCreation.noHelper, []⟩,
   ⟨reading% Bible.FirstCorinthAssembly.origin, [reading% Bible.GenesisBeginningsAgreements.difference, reading% Bible.GenesisCreation.boneOfMyBones]⟩,
-  ⟨reading% Bible.FirstCorinthAssembly.origin, [reading% Bible.GenesisCreation.boneOfMyBones]⟩,
+  ⟨reading% Bible.FirstCorinthAssembly.origin, [reading% Bible.GardenAndFlood.faces, reading% Bible.GenesisCreation.boneOfMyBones]⟩,
   ⟨reading% Bible.FirstCorinthAssembly.origin, [reading% Bible.GenesisCreation.boneOfMyBones]⟩,
   ⟨reading% Bible.EphesianWitnesses.oneFlesh, [reading% Bible.Ephesians.oneFlesh, reading% Bible.FirstCorinthAgreements.oneFlesh, reading% Bible.FirstCorinthAgreements.cleaving, reading% Bible.FirstCorinthBody.union, reading% Bible.GenesisBeginningsAgreements.leave, reading% Bible.GenesisBeginningsAgreements.exclusions, reading% Bible.GenesisBeginningsAgreements.rejoinder, reading% Bible.MarkAgreements.cleave, reading% Bible.MarkRoad.union, reading% Bible.MatthewAgreements.counts]⟩,
   ⟨reading% Bible.GenesisCreation.notAshamed, []⟩
@@ -214,8 +216,8 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.GenesisCreation.oneNotAll, [reading% Bible.SirachSpeech.firstWoman]⟩,
   ⟨reading% Bible.GenesisBeginningsAgreements.fig, [reading% Bible.GenesisBeginningsAgreements.wheat, reading% Bible.GenesisCreation.notAshamed]⟩,
   ⟨reading% Bible.GenesisCreation.notAshamed, [reading% Bible.GenesisCreation.chainOfBlame, reading% Bible.JobDefence.nameOrComparison]⟩,
-  ⟨reading% Bible.GenesisCreation.chainOfBlame, [reading% Bible.GenesisCreation.reversed, reading% Bible.JobDefence.nameOrComparison]⟩,
-  ⟨reading% Bible.GenesisCreation.chainOfBlame, [reading% Bible.GenesisCreation.reversed, reading% Bible.JobDefence.nameOrComparison]⟩,
+  ⟨reading% Bible.GardenAndFlood.address, [reading% Bible.GenesisCreation.chainOfBlame, reading% Bible.GenesisCreation.reversed, reading% Bible.JobDefence.nameOrComparison]⟩,
+  ⟨reading% Bible.GardenAndFlood.address, [reading% Bible.GenesisCreation.chainOfBlame, reading% Bible.GenesisCreation.reversed, reading% Bible.JobDefence.nameOrComparison]⟩,
   ⟨reading% Bible.GenesisCreation.chainOfBlame, [reading% Bible.GenesisCreation.reversed]⟩,
   ⟨reading% Bible.GenesisCreation.chainOfBlame, [reading% Bible.GenesisCreation.reversed]⟩,
   ⟨reading% Bible.GenesisCreation.chainOfBlame, [reading% Bible.GenesisCreation.reversed, reading% Bible.SecondCorinthBoasting.betrothal]⟩,
@@ -301,15 +303,15 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.GenesisFlood.ofAllWhichTheyChose, []⟩,
   ⟨reading% Bible.GenesisBeginningsAgreements.erased, [reading% Bible.GenesisBeginningsAgreements.afflict, reading% Bible.GenesisBeginningsAgreements.moshe, reading% Bible.GenesisBeginningsAgreements.beshagam, reading% Bible.IsaiahTalmudOne.floodTwice]⟩,
   ⟨reading% Bible.GenesisFlood.ofAllWhichTheyChose, []⟩,
-  ⟨reading% Bible.Covenant.inclination, [reading% Bible.GenesisBeginningsAgreements.aspects]⟩,
-  ⟨reading% Bible.GenesisJosephAgreements.comforted, []⟩,
+  ⟨reading% Bible.Covenant.inclination, [reading% Bible.GardenAndFlood.great, reading% Bible.GenesisBeginningsAgreements.aspects]⟩,
+  ⟨reading% Bible.GardenAndFlood.relenting, [reading% Bible.GenesisJosephAgreements.comforted]⟩,
   ⟨reading% Bible.GenesisBeginningsAgreements.noah, [reading% Bible.GenesisBeginningsAgreements.nothingLeft]⟩,
   ⟨reading% Bible.GenesisBeginningsAgreements.noah, [reading% Bible.GenesisFlood.oneJust]⟩,
   ⟨reading% Bible.GenesisFlood.oneJust, []⟩,
   ⟨reading% Bible.GenesisFlood.oneJust, []⟩,
   ⟨reading% Bible.GenesisFlood.oneJust, []⟩,
   ⟨reading% Bible.BalaamAgreements.corruption, [reading% Bible.GenesisBeginningsAgreements.robbery, reading% Bible.GenesisBeginningsAgreements.places, reading% Bible.Offerings.corruption]⟩,
-  ⟨reading% Bible.Covenant.inclination, [reading% Bible.FloodAndSign.sealed, reading% Bible.GenesisBeginningsAgreements.robbery, reading% Bible.GenesisHeadwaters.people, reading% Bible.StormWitnesses.altar]⟩,
+  ⟨reading% Bible.Covenant.inclination, [reading% Bible.FloodAndSign.sealed, reading% Bible.GardenAndFlood.great, reading% Bible.GenesisBeginningsAgreements.robbery, reading% Bible.GenesisHeadwaters.people, reading% Bible.StormWitnesses.altar]⟩,
   ⟨reading% Bible.ArkAndShore.obedience, [reading% Bible.GenesisHeadwaters.people]⟩,
   ⟨reading% Bible.GenesisHeadwaters.people, [reading% Bible.Voyages.ark_decks]⟩,
   ⟨reading% Bible.GenesisHeadwaters.people, [reading% Bible.Voyages.ark_decks]⟩,
@@ -332,7 +334,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.Agreements.classification, [reading% Bible.GenesisHeadwaters.people]⟩,
   ⟨reading% Bible.Agreements.classification, [reading% Bible.Agreements.family, reading% Bible.GenesisHeadwaters.people, reading% Bible.ShipAccounts.pairs]⟩,
   ⟨reading% Bible.ArkAndShore.rain, []⟩,
-  ⟨reading% Bible.Agreements.calendars, [reading% Bible.GenesisCreation.methuselahFlood, reading% Bible.GenesisHeadwaters.people, reading% Bible.GenesisHeadwaters.landfall]⟩,
+  ⟨reading% Bible.Agreements.calendars, [reading% Bible.GardenAndFlood.great, reading% Bible.GenesisCreation.methuselahFlood, reading% Bible.GenesisHeadwaters.people, reading% Bible.GenesisHeadwaters.landfall]⟩,
   ⟨reading% Bible.ArkAndShore.rain, []⟩,
   ⟨reading% Bible.Agreements.two_shifts, [reading% Bible.GenesisHeadwaters.people, reading% Bible.LetterWaters.figure, reading% Bible.Letters.household, reading% Bible.LukeReturn.days, reading% Bible.ShipAccounts.eight, reading% Bible.ShipNames.brothers, reading% Bible.ShortLetters.eighth]⟩,
   ⟨reading% Bible.ArkAndShore.pairs, [reading% Bible.GenesisHeadwaters.people]⟩,
@@ -490,10 +492,10 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
   ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
   ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
+  ⟨reading% Bible.GardenAndFlood.house, [reading% Bible.GenesisAbram.restored, reading% Bible.GenesisJacob.secondTime]⟩,
   ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
-  ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
-  ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
-  ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
+  ⟨reading% Bible.GardenAndFlood.house, [reading% Bible.GenesisAbram.restored, reading% Bible.GenesisJacob.secondTime]⟩,
+  ⟨reading% Bible.GardenAndFlood.house, [reading% Bible.GenesisAbram.restored, reading% Bible.GenesisJacob.secondTime]⟩,
   ⟨reading% Bible.GenesisAbram.restored, [reading% Bible.GenesisJacob.secondTime]⟩,
   ⟨reading% Bible.GenesisAbram.restored, []⟩
 ]
@@ -538,7 +540,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.GenesisAbram.threeHundredEighteen, [reading% Bible.GenesisPlains.meeting]⟩,
   ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.GenesisPlains.meeting]⟩,
   ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.GenesisPlains.meeting, reading% Bible.GenesisReturn.hundredLambs, reading% Bible.HebrewsPriesthood.salem]⟩,
-  ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.HebrewsPriesthood.salem]⟩,
+  ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.HebrewsPriesthood.salem, reading% Bible.WisdomAndGifts.acquisitions]⟩,
   ⟨reading% Bible.GenesisAbram.tithe, [reading% Bible.HebrewsPriesthood.salem]⟩,
   ⟨reading% Bible.GenesisAbram.keptNothing, []⟩,
   ⟨reading% Bible.GenesisAbram.keptNothing, []⟩,

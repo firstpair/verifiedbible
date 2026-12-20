@@ -14,6 +14,7 @@ import Bible.ArkAndShore
 import Bible.AtonementAgreements
 import Bible.BalaamAgreements
 import Bible.BirthrightAgreements
+import Bible.BlessingsAndReturn
 import Bible.BreadAndBasin
 import Bible.ChroniclesAgreements
 import Bible.CoastalLetters
@@ -46,6 +47,7 @@ import Bible.FirstCorinthSea
 import Bible.FirstFruitsAgreements
 import Bible.Fishing
 import Bible.FishingAccounts
+import Bible.GardenAndFlood
 import Bible.GateAgreements
 import Bible.Gates
 import Bible.GenesisBeginningsAgreements
@@ -111,9 +113,11 @@ import Bible.WaterRoad
 import Bible.Waters
 import Bible.WellAgreements
 import Bible.WildernessAgreements
+import Bible.WisdomAndGifts
 import Bible.WisdomAndMemory
 import Bible.WisdomAtTheSea
 import Bible.WisdomVoyage
+import Bible.WordsInThePsalms
 
 namespace Bible.Register.BExo
 
@@ -566,7 +570,7 @@ def chapter15 : Array Bundle := #[
   ⟨reading% Bible.RedSea.future, [reading% Bible.TorahAgreements.dwelling]⟩,
   ⟨reading% Bible.RedSea.future, [reading% Bible.SeaCrossings.listeners]⟩,
   ⟨reading% Bible.RedSea.future, [reading% Bible.SeaCrossings.listeners]⟩,
-  ⟨reading% Bible.CrossingAgreements.possession, [reading% Bible.RedSea.future]⟩,
+  ⟨reading% Bible.CrossingAgreements.possession, [reading% Bible.RedSea.future, reading% Bible.WisdomAndGifts.acquisitions]⟩,
   ⟨reading% Bible.CrossingAgreements.hands, [reading% Bible.RedSea.future]⟩,
   ⟨reading% Bible.RedSea.future, []⟩,
   ⟨reading% Bible.SeaCrossings.reprise, [reading% Bible.StormWitnesses.song, reading% Bible.Waters.two_paths]⟩,
@@ -584,7 +588,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.ExodusSinai.oneMonth, []⟩,
   ⟨reading% Bible.ExodusSinai.oneMonth, []⟩,
   ⟨reading% Bible.ExodusSinai.oneMonth, []⟩,
-  ⟨reading% Bible.BreadAndBasin.manna, [reading% Bible.FirstCorinthAgreements.bread, reading% Bible.FirstCorinthSea.rock, reading% Bible.JohnAgreements.manna, reading% Bible.JohnAgreements.bread, reading% Bible.WellAgreements.water]⟩,
+  ⟨reading% Bible.BlessingsAndReturn.rainAndBread, [reading% Bible.BreadAndBasin.manna, reading% Bible.FirstCorinthAgreements.bread, reading% Bible.FirstCorinthSea.rock, reading% Bible.JohnAgreements.manna, reading% Bible.JohnAgreements.bread, reading% Bible.WellAgreements.water]⟩,
   ⟨reading% Bible.ExodusLawAgreements.prepare, []⟩,
   ⟨reading% Bible.ExodusSinai.murmuring, []⟩,
   ⟨reading% Bible.ExodusSinai.murmuring, []⟩,
@@ -688,7 +692,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.CovenantAtSinai.voice, [reading% Bible.ExodusLawAgreements.basin, reading% Bible.ExodusLawAgreements.buried, reading% Bible.ExodusSinai.thirdDay]⟩,
   ⟨reading% Bible.CovenantAtSinai.voice, [reading% Bible.ExodusSinai.thirdDay]⟩,
   ⟨reading% Bible.CovenantAtSinai.voice, [reading% Bible.ExodusLawAgreements.hebrew, reading% Bible.ExodusLawAgreements.appointed, reading% Bible.FirstFruitsAgreements.voice, reading% Bible.RainPsalmAgreements.song]⟩,
-  ⟨reading% Bible.ExodusSinai.limits, []⟩,
+  ⟨reading% Bible.ExodusSinai.limits, [reading% Bible.GardenAndFlood.summit]⟩,
   ⟨reading% Bible.ExodusSinai.limits, []⟩,
   ⟨reading% Bible.ExodusSinai.limits, []⟩,
   ⟨reading% Bible.ExodusSinai.limits, []⟩,
@@ -698,8 +702,8 @@ def chapter19 : Array Bundle := #[
 
 def chapter20 : Array Bundle := #[
   ⟨reading% Bible.ExodusSinai.decalogue, []⟩,
-  ⟨reading% Bible.ExodusSinai.decalogue, []⟩,
-  ⟨reading% Bible.ExodusSinai.decalogue, []⟩,
+  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.WordsInThePsalms.kings]⟩,
+  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.WordsInThePsalms.kings]⟩,
   ⟨reading% Bible.DeuWaters.domains, [reading% Bible.ExodusSinai.decalogue, reading% Bible.ExodusWaters.likeness]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.likeness]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, []⟩,
@@ -708,7 +712,7 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.ExodusWaters.seventh]⟩,
-  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.HolinessAgreements.sharedTerm, reading% Bible.LukeAgreements.honour, reading% Bible.LukeReturn.ruler, reading% Bible.MarkAgreements.parents, reading% Bible.MatthewAgreements.honour]⟩,
+  ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.HolinessAgreements.sharedTerm, reading% Bible.LukeAgreements.honour, reading% Bible.LukeReturn.ruler, reading% Bible.MarkAgreements.parents, reading% Bible.MatthewAgreements.honour, reading% Bible.WordsInThePsalms.kings]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.LukeReturn.ruler, reading% Bible.RomansDebts.sequence]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.LukeReturn.ruler, reading% Bible.RomansDebts.sequence]⟩,
   ⟨reading% Bible.ExodusSinai.decalogue, [reading% Bible.LukeReturn.ruler, reading% Bible.RomansDebts.sequence]⟩,
@@ -1133,7 +1137,7 @@ def chapter32 : Array Bundle := #[
   ⟨reading% Bible.ExodusCalf.plea, []⟩,
   ⟨reading% Bible.ExodusCalf.plea, []⟩,
   ⟨reading% Bible.ExodusCalf.plea, []⟩,
-  ⟨reading% Bible.ExodusCalf.plea, []⟩,
+  ⟨reading% Bible.ExodusCalf.plea, [reading% Bible.GardenAndFlood.relenting]⟩,
   ⟨reading% Bible.CovenantAtSinai.sides, [reading% Bible.ExodusSanctuaryAgreements.zeh, reading% Bible.ExodusSanctuaryAgreements.badNews]⟩,
   ⟨reading% Bible.CovenantAtSinai.sides, [reading% Bible.ExodusCalf.singers]⟩,
   ⟨reading% Bible.ExodusCalf.singers, []⟩,
@@ -1251,8 +1255,8 @@ def chapter35 : Array Bundle := #[
   ⟨reading% Bible.ExodusBuilding.givers, [reading% Bible.ExodusSanctuaryAgreements.stones]⟩,
   ⟨reading% Bible.ExodusBuilding.givers, []⟩,
   ⟨reading% Bible.ExodusBuilding.givers, []⟩,
-  ⟨reading% Bible.CovenantAtSinai.letters, [reading% Bible.ExodusBuilding.sameBuilders]⟩,
-  ⟨reading% Bible.CovenantAtSinai.letters, [reading% Bible.ExodusBuilding.sameBuilders]⟩,
+  ⟨reading% Bible.CovenantAtSinai.letters, [reading% Bible.ExodusBuilding.sameBuilders, reading% Bible.WisdomAndGifts.threeGifts]⟩,
+  ⟨reading% Bible.CovenantAtSinai.letters, [reading% Bible.ExodusBuilding.sameBuilders, reading% Bible.WisdomAndGifts.threeGifts]⟩,
   ⟨reading% Bible.CovenantAtSinai.letters, [reading% Bible.ExodusBuilding.sameBuilders]⟩,
   ⟨reading% Bible.CovenantAtSinai.letters, [reading% Bible.ExodusBuilding.sameBuilders]⟩,
   ⟨reading% Bible.CovenantAtSinai.letters, [reading% Bible.ExodusBuilding.sameBuilders]⟩,

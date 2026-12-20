@@ -60,6 +60,7 @@ import Bible.TwoKingsExile
 import Bible.Watering
 import Bible.WildernessAgreements
 import Bible.Wisdom
+import Bible.WordsOfLament
 
 namespace Bible.Register.BJer
 
@@ -331,8 +332,8 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.JeremiahGate.arrow, []⟩,
   ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahTalmudAgreements.dreamOmen]⟩,
   ⟨reading% Bible.JeremiahGate.waste, []⟩,
-  ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahTalmudAgreements.blessingExplained, reading% Bible.JeremiahTalmudAgreements.wiseToDeclare]⟩,
-  ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahGate.teachers]⟩,
+  ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahTalmudAgreements.blessingExplained, reading% Bible.JeremiahTalmudAgreements.wiseToDeclare, reading% Bible.WordsOfLament.beforeStudy]⟩,
+  ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahGate.teachers, reading% Bible.WordsOfLament.beforeStudy]⟩,
   ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahGate.teachers]⟩,
   ⟨reading% Bible.JeremiahGate.teachers, [reading% Bible.JeremiahWaters.gall]⟩,
   ⟨reading% Bible.JeremiahGate.teachers, []⟩,
@@ -350,7 +351,7 @@ def chapter9 : Array Bundle := #[
 
 def chapter10 : Array Bundle := #[
   ⟨reading% Bible.JeremiahGate.carried, []⟩,
-  ⟨reading% Bible.JeremiahGate.carried, []⟩,
+  ⟨reading% Bible.JeremiahGate.carried, [reading% Bible.WordsOfLament.signs]⟩,
   ⟨reading% Bible.JeremiahGate.carried, []⟩,
   ⟨reading% Bible.JeremiahGate.carried, []⟩,
   ⟨reading% Bible.JeremiahGate.carried, []⟩,

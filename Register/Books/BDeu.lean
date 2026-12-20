@@ -13,6 +13,7 @@ import Bible.BeforeJordan
 import Bible.BeyondJordan
 import Bible.Birthright
 import Bible.BirthrightAgreements
+import Bible.BlessingsAndReturn
 import Bible.BorderStreams
 import Bible.Comparisons
 import Bible.Conditions
@@ -88,6 +89,7 @@ import Bible.OpenHand
 import Bible.Parallels
 import Bible.PeaceAgreements
 import Bible.PledgeAgreements
+import Bible.PrayerInThePsalms
 import Bible.PreacherAgreements
 import Bible.PriestlyAgreements
 import Bible.PropheticWaters
@@ -122,6 +124,7 @@ import Bible.TwoSamuelAgreements
 import Bible.WaterAndBorders
 import Bible.WildernessAgreements
 import Bible.WitnessAgreements
+import Bible.WordsInThePsalms
 
 namespace Bible.Register.BDeu
 
@@ -404,7 +407,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.DeuWaters.wilderness, [reading% Bible.HorebAgreements.meal]⟩,
   ⟨reading% Bible.HorebAgreements.meal, []⟩,
   ⟨reading% Bible.HorebAgreements.meal, [reading% Bible.PreacherAgreements.builders]⟩,
-  ⟨reading% Bible.BeforeJordan.abundance, [reading% Bible.HorebAgreements.meal, reading% Bible.HorebAgreements.olive, reading% Bible.HorebAgreements.invitation, reading% Bible.RomansAgreements.thanksgiving]⟩,
+  ⟨reading% Bible.BeforeJordan.abundance, [reading% Bible.BlessingsAndReturn.whenToBless, reading% Bible.HorebAgreements.meal, reading% Bible.HorebAgreements.olive, reading% Bible.HorebAgreements.invitation, reading% Bible.RomansAgreements.thanksgiving]⟩,
   ⟨reading% Bible.DeuWaters.wilderness, []⟩,
   ⟨reading% Bible.BeforeJordan.abundance, []⟩,
   ⟨reading% Bible.BeforeJordan.abundance, []⟩,
@@ -666,8 +669,8 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.ReleaseAgreements.judge, [reading% Bible.ReleaseAgreements.herod]⟩,
   ⟨reading% Bible.HarvestAndRain.voyage, []⟩,
   ⟨reading% Bible.ReleaseAgreements.heart, []⟩,
-  ⟨reading% Bible.DutiesOfIsrael.king, [reading% Bible.OpenHand.royalReading]⟩,
-  ⟨reading% Bible.DutiesOfIsrael.king, [reading% Bible.OpenHand.royalReading, reading% Bible.ReleaseAgreements.scroll]⟩,
+  ⟨reading% Bible.DutiesOfIsrael.king, [reading% Bible.OpenHand.royalReading, reading% Bible.PrayerInThePsalms.scroll]⟩,
+  ⟨reading% Bible.DutiesOfIsrael.king, [reading% Bible.OpenHand.royalReading, reading% Bible.PrayerInThePsalms.scroll, reading% Bible.ReleaseAgreements.scroll]⟩,
   ⟨reading% Bible.DutiesOfIsrael.king, [reading% Bible.OpenHand.royalReading, reading% Bible.RestitutionAgreements.succession]⟩
 ]
 
@@ -940,7 +943,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyBlessing.sevenWays, [reading% Bible.HarvestAndRain.promises]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.sevenWays, [reading% Bible.FirstFruitsAgreements.paired, reading% Bible.FirstFruitsAgreements.prayer, reading% Bible.FirstFruitsAgreements.thread, reading% Bible.FirstFruitsAgreements.rewards, reading% Bible.FirstFruitsAgreements.mentions, reading% Bible.HallelAgreements.honor]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.sevenWays, []⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.rain, [reading% Bible.HarvestAndRain.season]⟩,
+  ⟨reading% Bible.BlessingsAndReturn.rainAndBread, [reading% Bible.GateAndGiftAgreements.rain, reading% Bible.HarvestAndRain.season]⟩,
   ⟨reading% Bible.HarvestAndRain.promises, []⟩,
   ⟨reading% Bible.HarvestAndRain.promises, []⟩,
   ⟨reading% Bible.HarvestAndRain.list, []⟩,
@@ -975,7 +978,7 @@ def chapter28 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyBlessing.headAndTail, []⟩,
   ⟨reading% Bible.HarvestAndRain.list, [reading% Bible.HarvestAndRain.remnant]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.fromAfar, []⟩,
-  ⟨reading% Bible.DeuteronomyBlessing.fromAfar, [reading% Bible.HarvestAndRain.thirst, reading% Bible.RainAndTitheAgreements.song]⟩,
+  ⟨reading% Bible.DeuteronomyBlessing.fromAfar, [reading% Bible.HarvestAndRain.thirst, reading% Bible.RainAndTitheAgreements.song, reading% Bible.WordsInThePsalms.joy]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.fromAfar, [reading% Bible.HarvestAndRain.thirst]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.fromAfar, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.fromAfar, []⟩,
@@ -1034,7 +1037,7 @@ def chapter29 : Array Bundle := #[
 def chapter30 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyBlessing.cursesTurned, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.cursesTurned, [reading% Bible.LastAssembly.distance]⟩,
-  ⟨reading% Bible.DeuteronomyBlessing.cursesTurned, [reading% Bible.LastAssembly.distance]⟩,
+  ⟨reading% Bible.BlessingsAndReturn.returnFromExile, [reading% Bible.DeuteronomyBlessing.cursesTurned, reading% Bible.LastAssembly.distance]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.cursesTurned, [reading% Bible.LastAssembly.distance]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.cursesTurned, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.cursesTurned, []⟩,
@@ -1070,7 +1073,7 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyBlessing.seventhYear, [reading% Bible.JordanLaw.duration]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.foretold, [reading% Bible.SongOfMosesAgreements.days]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.foretold, []⟩,
-  ⟨reading% Bible.DeuteronomyBlessing.foretold, []⟩,
+  ⟨reading% Bible.BlessingsAndReturn.rising, [reading% Bible.DeuteronomyBlessing.foretold]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.foretold, [reading% Bible.GenesisBeginningsAgreements.moshe, reading% Bible.SongOfMosesAgreements.troubles]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.foretold, [reading% Bible.SongOfMosesAgreements.esther, reading% Bible.SongOfMosesAgreements.dream, reading% Bible.TwoSamuelAgreements.gematria]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.foretold, [reading% Bible.LastAssembly.song]⟩,
@@ -1090,7 +1093,7 @@ def chapter31 : Array Bundle := #[
 def chapter32 : Array Bundle := #[
   ⟨reading% Bible.LastAssembly.response, []⟩,
   ⟨reading% Bible.BirthrightAgreements.rain, [reading% Bible.LastAssembly.response, reading% Bible.LastAssembly.dew]⟩,
-  ⟨reading% Bible.LastAssembly.response, []⟩,
+  ⟨reading% Bible.BlessingsAndReturn.whenToBless, [reading% Bible.LastAssembly.response]⟩,
   ⟨reading% Bible.SongOfMosesAgreements.faithfulness, [reading% Bible.SongOfMosesAgreements.citations]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.threeVerbs, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.threeVerbs, []⟩,
@@ -1106,7 +1109,7 @@ def chapter32 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyBlessing.newGods, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.newGods, []⟩,
   ⟨reading% Bible.DeuteronomyBlessing.newGods, []⟩,
-  ⟨reading% Bible.LastAssembly.restraint, []⟩,
+  ⟨reading% Bible.BlessingsAndReturn.consolation, [reading% Bible.LastAssembly.restraint]⟩,
   ⟨reading% Bible.LastAssembly.restraint, []⟩,
   ⟨reading% Bible.EarlyPsalmAgreements.foolish, [reading% Bible.RomansAgreements.nation, reading% Bible.RomansHearing.voices]⟩,
   ⟨reading% Bible.DeuteronomyBlessing.arrows, []⟩,

@@ -15,6 +15,7 @@ import Bible.GenesisBeginningsAgreements
 import Bible.GenesisPatriarchsAgreements
 import Bible.HallelAgreements
 import Bible.HoseaAgreements
+import Bible.IsaiahInDiscussion
 import Bible.JamesExamples
 import Bible.JamesSpeech
 import Bible.JobAgreements
@@ -46,6 +47,7 @@ import Bible.StormWitnesses
 import Bible.TwoSamuelAgreements
 import Bible.WildernessAgreements
 import Bible.Wisdom
+import Bible.WisdomAndGifts
 
 namespace Bible.Register.BJob
 
@@ -62,9 +64,9 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.JobTrials.limits, []⟩,
   ⟨reading% Bible.JobTalmudAgreements.praise, [reading% Bible.JobTalmudAgreements.loveService, reading% Bible.JobTrials.unchangedAssessment, reading% Bible.JobTrials.limits]⟩,
   ⟨reading% Bible.JobTalmudAgreements.blessing, [reading% Bible.JobTalmudAgreements.blessingWitness, reading% Bible.JobTrials.limits, reading% Bible.JobTrials.secondTest]⟩,
-  ⟨reading% Bible.JobReplies.hedge, [reading% Bible.JobTalmudAgreements.goatsAndLimit, reading% Bible.JobTalmudAgreements.goatsBreach, reading% Bible.JobTrials.limits, reading% Bible.JobTrials.secondTest]⟩,
-  ⟨reading% Bible.JobTalmudAgreements.goatsAndLimit, [reading% Bible.JobTrials.limits, reading% Bible.JobTrials.secondTest]⟩,
-  ⟨reading% Bible.JobTrials.limits, []⟩,
+  ⟨reading% Bible.JobReplies.hedge, [reading% Bible.JobTalmudAgreements.goatsAndLimit, reading% Bible.JobTalmudAgreements.goatsBreach, reading% Bible.JobTrials.limits, reading% Bible.JobTrials.secondTest, reading% Bible.WisdomAndGifts.herd]⟩,
+  ⟨reading% Bible.JobTalmudAgreements.goatsAndLimit, [reading% Bible.JobTrials.limits, reading% Bible.JobTrials.secondTest, reading% Bible.WisdomAndGifts.herd]⟩,
+  ⟨reading% Bible.JobTrials.limits, [reading% Bible.WisdomAndGifts.herd]⟩,
   ⟨reading% Bible.JobTalmudAgreements.goatsAndLimit, [reading% Bible.JobTrials.reports]⟩,
   ⟨reading% Bible.JobTrials.reports, []⟩,
   ⟨reading% Bible.JobTalmudAgreements.afterMoses, [reading% Bible.JobTalmudAgreements.shepherdRaid, reading% Bible.JobTrials.reports, reading% Bible.StormWisdom.messengers]⟩,
@@ -1030,7 +1032,7 @@ def chapter36 : Array Bundle := #[
   ⟨reading% Bible.JobDefence.greatAndPoor, []⟩,
   ⟨reading% Bible.JobDefence.greatAndPoor, []⟩,
   ⟨reading% Bible.JobDefence.greatAndPoor, []⟩,
-  ⟨reading% Bible.JobDefence.greatAndPoor, [reading% Bible.SongPsalmAgreements.communal]⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.favour, [reading% Bible.JobDefence.greatAndPoor, reading% Bible.SongPsalmAgreements.communal]⟩,
   ⟨reading% Bible.JobDefence.greatAndPoor, []⟩,
   ⟨reading% Bible.JobDefence.greatAndPoor, []⟩,
   ⟨reading% Bible.JobDefence.hearingAndDoing, [reading% Bible.OneSamuelAgreements.silence]⟩,

@@ -21,6 +21,7 @@ import Bible.Fleets
 import Bible.FourRivers
 import Bible.Gates
 import Bible.HarbourRoutes
+import Bible.IsaiahInDiscussion
 import Bible.JordanHistory
 import Bible.KingsAtSea
 import Bible.KingsWaters
@@ -47,6 +48,7 @@ import Bible.TwoChroniclesOzias
 import Bible.TwoChroniclesSolomon
 import Bible.TwoKingsExile
 import Bible.VowAgreements
+import Bible.WordsOfLament
 
 namespace Bible.Register.B2Ch
 
@@ -950,9 +952,9 @@ def chapter35 : Array Bundle := #[
   ⟨reading% Bible.Euphrates.place, [reading% Bible.MegiddoLament.twoKings, reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
   ⟨reading% Bible.MegiddoLament.journeys, [reading% Bible.TempleAgreements.message, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
   ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TempleAgreements.message, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo]⟩,
-  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo]⟩,
-  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo]⟩,
-  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo, reading% Bible.WordsOfLament.dyingKing]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.TwoKingsExile.mageddo, reading% Bible.WordsOfLament.dyingKing]⟩,
+  ⟨reading% Bible.MegiddoLament.twoKings, [reading% Bible.MegiddoLament.journeys, reading% Bible.MegiddoLament.singers, reading% Bible.TwoChroniclesCaptivity.nechao, reading% Bible.WordsOfLament.dyingKing]⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.nechao, []⟩
 ]
@@ -980,7 +982,7 @@ def chapter36 : Array Bundle := #[
   ⟨reading% Bible.TwoChroniclesCaptivity.seventy, []⟩,
   ⟨reading% Bible.TwoChroniclesCaptivity.seventy, []⟩,
   ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
-  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.TwoChroniclesCaptivity.cyrus]⟩
+  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.IsaiahInDiscussion.commission, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

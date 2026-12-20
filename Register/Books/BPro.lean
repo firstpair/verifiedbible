@@ -14,6 +14,7 @@ import Bible.GenesisJosephAgreements
 import Bible.HallelAgreements
 import Bible.HolinessAgreements
 import Bible.HoseaAgreements
+import Bible.IsaiahInDiscussion
 import Bible.IsaiahTalmudOne
 import Bible.IsaiahTalmudTwo
 import Bible.JamesAgreements
@@ -55,6 +56,7 @@ import Bible.VowAgreements
 import Bible.WaterReadings
 import Bible.WellsOfWisdom
 import Bible.Wisdom
+import Bible.WisdomAndGifts
 
 namespace Bible.Register.BPro
 
@@ -100,10 +102,10 @@ def chapter1 : Array Bundle := #[
 def chapter2 : Array Bundle := #[
   ⟨reading% Bible.ProverbsCounsel.treasure, []⟩,
   ⟨reading% Bible.ProverbsCounsel.treasure, []⟩,
-  ⟨reading% Bible.ProverbsCounsel.treasure, [reading% Bible.SongOfMosesAgreements.signs]⟩,
-  ⟨reading% Bible.ProverbsCounsel.treasure, []⟩,
-  ⟨reading% Bible.ProverbsCounsel.treasure, []⟩,
-  ⟨reading% Bible.ProverbsCounsel.treasure, [reading% Bible.ProverbsCounsel.keepingPaths]⟩,
+  ⟨reading% Bible.ProverbsCounsel.treasure, [reading% Bible.SongOfMosesAgreements.signs, reading% Bible.WisdomAndGifts.seeking]⟩,
+  ⟨reading% Bible.ProverbsCounsel.treasure, [reading% Bible.WisdomAndGifts.seeking]⟩,
+  ⟨reading% Bible.ProverbsCounsel.treasure, [reading% Bible.WisdomAndGifts.seeking]⟩,
+  ⟨reading% Bible.ProverbsCounsel.treasure, [reading% Bible.ProverbsCounsel.keepingPaths, reading% Bible.WisdomAndGifts.seeking]⟩,
   ⟨reading% Bible.ProverbsCounsel.keepingPaths, []⟩,
   ⟨reading% Bible.ProverbsCounsel.keepingPaths, []⟩,
   ⟨reading% Bible.ProverbsCounsel.keepingPaths, []⟩,
@@ -141,8 +143,8 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.ProverbsCounsel.twoHands, []⟩,
   ⟨reading% Bible.ProverbsCounsel.twoHands, []⟩,
   ⟨reading% Bible.BirthrightAgreements.rain, [reading% Bible.ProverbsCounsel.twoHands, reading% Bible.ProverbsInstructionAgreements.scholar]⟩,
-  ⟨reading% Bible.ProverbsCounsel.foundations, []⟩,
-  ⟨reading% Bible.ProverbsCounsel.foundations, [reading% Bible.ProverbsInstructionAgreements.letters]⟩,
+  ⟨reading% Bible.ProverbsCounsel.foundations, [reading% Bible.WisdomAndGifts.threeGifts]⟩,
+  ⟨reading% Bible.ProverbsCounsel.foundations, [reading% Bible.ProverbsInstructionAgreements.letters, reading% Bible.WisdomAndGifts.threeGifts]⟩,
   ⟨reading% Bible.ProverbsCounsel.rest, []⟩,
   ⟨reading% Bible.ProverbsCounsel.rest, []⟩,
   ⟨reading% Bible.ProverbsCounsel.rest, []⟩,
@@ -156,7 +158,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.ProverbsCounsel.esteem, []⟩,
   ⟨reading% Bible.ProverbsCounsel.esteem, []⟩,
   ⟨reading% Bible.ProverbsCounsel.esteem, []⟩,
-  ⟨reading% Bible.JamesAgreements.response, [reading% Bible.JamesAgreements.divisions, reading% Bible.JamesAgreements.assistance, reading% Bible.JamesAgreements.greaterHelp, reading% Bible.JamesSpeech.approach, reading% Bible.ProverbsCounsel.esteem]⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.road, [reading% Bible.JamesAgreements.response, reading% Bible.JamesAgreements.divisions, reading% Bible.JamesAgreements.assistance, reading% Bible.JamesAgreements.greaterHelp, reading% Bible.JamesSpeech.approach, reading% Bible.ProverbsCounsel.esteem]⟩,
   ⟨reading% Bible.ProverbsCounsel.esteem, []⟩
 ]
 
@@ -306,7 +308,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.ProverbsInvitations.earlySearch, []⟩,
   ⟨reading% Bible.ProverbsInvitations.earlySearch, []⟩,
   ⟨reading% Bible.ProverbsInvitations.earlySearch, []⟩,
-  ⟨reading% Bible.ProverbsInvitations.beforeHills, []⟩,
+  ⟨reading% Bible.ProverbsInvitations.beforeHills, [reading% Bible.WisdomAndGifts.acquisitions]⟩,
   ⟨reading% Bible.ProverbsInvitations.beforeHills, []⟩,
   ⟨reading% Bible.ProverbsInvitations.beforeHills, [reading% Bible.WellsOfWisdom.beginnings]⟩,
   ⟨reading% Bible.ProverbsInvitations.beforeHills, []⟩,

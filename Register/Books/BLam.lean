@@ -9,9 +9,12 @@ import Bible.LamentVoices
 import Bible.Lamentations
 import Bible.MarineAgreements
 import Bible.Parallels
+import Bible.PrayerInThePsalms
 import Bible.PropheticWaters
 import Bible.WaterReadings
 import Bible.Wisdom
+import Bible.WordsInThePsalms
+import Bible.WordsOfLament
 
 namespace Bible.Register.BLam
 
@@ -28,15 +31,15 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
   ⟨reading% Bible.Lamentations.confession, []⟩,
   ⟨reading% Bible.Lamentations.comfort, []⟩,
-  ⟨reading% Bible.CityInLament.entry, [reading% Bible.LamentAgreements.gloss]⟩,
+  ⟨reading% Bible.CityInLament.entry, [reading% Bible.LamentAgreements.gloss, reading% Bible.WordsOfLament.twoGlosses]⟩,
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
   ⟨reading% Bible.Lamentations.sea, []⟩,
   ⟨reading% Bible.LamentAgreements.cities, []⟩,
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
   ⟨reading% Bible.CityInLament.hands, [reading% Bible.Lamentations.comfort, reading% Bible.WaterReadings.comfort]⟩,
-  ⟨reading% Bible.CityInLament.hands, [reading% Bible.GateAndGiftAgreements.blessings]⟩,
-  ⟨reading% Bible.LamentVoices.shelter, []⟩,
+  ⟨reading% Bible.CityInLament.hands, [reading% Bible.GateAndGiftAgreements.blessings, reading% Bible.WordsOfLament.twoGlosses]⟩,
+  ⟨reading% Bible.LamentVoices.shelter, [reading% Bible.WordsOfLament.dyingKing]⟩,
   ⟨reading% Bible.LamentVoices.shelter, []⟩,
   ⟨reading% Bible.LamentVoices.shelter, []⟩,
   ⟨reading% Bible.LamentVoices.listeners, []⟩,
@@ -76,7 +79,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.LamentVoices.opening, []⟩,
   ⟨reading% Bible.LamentAgreements.learning, [reading% Bible.LamentVoices.opening]⟩,
   ⟨reading% Bible.LamentVoices.opening, []⟩,
-  ⟨reading% Bible.LamentAgreements.tears, [reading% Bible.LamentVoices.opening]⟩,
+  ⟨reading% Bible.LamentAgreements.tears, [reading% Bible.LamentVoices.opening, reading% Bible.PrayerInThePsalms.tears]⟩,
   ⟨reading% Bible.LamentVoices.opening, []⟩,
   ⟨reading% Bible.LamentVoices.arrows, []⟩,
   ⟨reading% Bible.LamentVoices.arrows, []⟩,
@@ -91,7 +94,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.LamentVoices.memory, []⟩,
   ⟨reading% Bible.LamentVoices.memory, [reading% Bible.Lamentations.waiting]⟩,
   ⟨reading% Bible.Lamentations.waiting, [reading% Bible.Wisdom.compassion]⟩,
-  ⟨reading% Bible.Lamentations.waiting, [reading% Bible.Parallels.mornings, reading% Bible.Wisdom.compassion]⟩,
+  ⟨reading% Bible.Lamentations.waiting, [reading% Bible.Parallels.mornings, reading% Bible.Wisdom.compassion, reading% Bible.WordsInThePsalms.angels]⟩,
   ⟨reading% Bible.Lamentations.waiting, []⟩,
   ⟨reading% Bible.LamentVoices.waiting, []⟩,
   ⟨reading% Bible.LamentVoices.waiting, []⟩,
@@ -157,7 +160,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.LamentVoices.watch, []⟩,
   ⟨reading% Bible.LamentVoices.pursuit, []⟩,
   ⟨reading% Bible.LamentVoices.pursuit, []⟩,
-  ⟨reading% Bible.CityInLament.lips, [reading% Bible.LamentAgreements.lips]⟩,
+  ⟨reading% Bible.CityInLament.lips, [reading% Bible.LamentAgreements.lips, reading% Bible.WordsOfLament.dyingKing]⟩,
   ⟨reading% Bible.LamentVoices.cup, []⟩,
   ⟨reading% Bible.CityInLament.prayer, [reading% Bible.LamentVoices.cup]⟩
 ]

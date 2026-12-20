@@ -6,6 +6,7 @@ import Bible.AdventAgreements
 import Bible.Agreements
 import Bible.BalaamAgreements
 import Bible.BesorShares
+import Bible.BlessingsAndReturn
 import Bible.BrookCrossings
 import Bible.ChroniclesAgreements
 import Bible.Comparisons
@@ -32,6 +33,7 @@ import Bible.OneSamuelKingdom
 import Bible.OneSamuelSaul
 import Bible.OneSamuelShiloh
 import Bible.Parallels
+import Bible.PrayerInThePsalms
 import Bible.PreacherAgreements
 import Bible.Readings
 import Bible.RoyalAgreements
@@ -57,7 +59,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.HouseOfEli.voice, [reading% Bible.OneSamuelShiloh.betterThanTen]⟩,
   ⟨reading% Bible.HouseOfEli.voice, [reading% Bible.OneSamuelShiloh.betterThanTen]⟩,
   ⟨reading% Bible.HouseOfEli.voice, [reading% Bible.OneSamuelShiloh.vow]⟩,
-  ⟨reading% Bible.HouseOfEli.voice, [reading% Bible.OneSamuelShiloh.vow]⟩,
+  ⟨reading% Bible.HouseOfEli.voice, [reading% Bible.OneSamuelShiloh.vow, reading% Bible.PrayerInThePsalms.rejoicing]⟩,
   ⟨reading% Bible.JudgesAgreements.bama, [reading% Bible.OneSamuelShiloh.vow]⟩,
   ⟨reading% Bible.OneSamuelShiloh.vow, []⟩,
   ⟨reading% Bible.AdventAgreements.lips, [reading% Bible.OneSamuelShiloh.vow]⟩,
@@ -105,7 +107,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.HouseOfEli.hearing, [reading% Bible.OneSamuelAgreements.badReport, reading% Bible.OneSamuelShiloh.noIntercessor]⟩,
   ⟨reading% Bible.HouseOfEli.hearing, [reading% Bible.OneSamuelShiloh.noIntercessor]⟩,
   ⟨reading% Bible.HouseOfEli.hearing, [reading% Bible.OneSamuelShiloh.noIntercessor]⟩,
-  ⟨reading% Bible.HouseOfEli.honour, [reading% Bible.OneSamuelShiloh.glorify]⟩,
+  ⟨reading% Bible.BlessingsAndReturn.returnFromExile, [reading% Bible.HouseOfEli.honour, reading% Bible.OneSamuelShiloh.glorify]⟩,
   ⟨reading% Bible.HouseOfEli.honour, [reading% Bible.OneSamuelShiloh.glorify]⟩,
   ⟨reading% Bible.HouseOfEli.honour, [reading% Bible.OneSamuelShiloh.glorify]⟩,
   ⟨reading% Bible.HouseOfEli.honour, [reading% Bible.OneSamuelShiloh.glorify]⟩,

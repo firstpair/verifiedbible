@@ -705,3 +705,10 @@ import Bible.RecordsAndPrayers
 import Bible.TempleLots
 import Bible.ChronicleParallels
 import Bible.TempleWaters
+import Bible.PrayerInThePsalms
+import Bible.WordsInThePsalms
+import Bible.GardenAndFlood
+import Bible.BlessingsAndReturn
+import Bible.WisdomAndGifts
+import Bible.IsaiahInDiscussion
+import Bible.WordsOfLament

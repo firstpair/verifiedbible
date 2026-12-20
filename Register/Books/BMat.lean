@@ -46,6 +46,7 @@ import Bible.MatthewTwelve
 import Bible.MatthewVineyard
 import Bible.MatthewWatch
 import Bible.Neighbour
+import Bible.PrayerInThePsalms
 import Bible.SeaJourneys
 import Bible.ShipAccounts
 import Bible.ShipNames
@@ -64,7 +65,7 @@ set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
   ⟨reading% Bible.MatthewBirth.firstNames, [reading% Bible.MatthewBirth.fourteens]⟩,
-  ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.fourteens]⟩,
+  ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.fourteens, reading% Bible.PrayerInThePsalms.jacob]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.fourteens]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.fourteens, reading% Bible.TobiasRoutes.naasson]⟩,
   ⟨reading% Bible.LukeDescent.common, [reading% Bible.MatthewBirth.firstNames, reading% Bible.MatthewBirth.mothers, reading% Bible.MatthewBirth.fourteens]⟩,
@@ -78,7 +79,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.MatthewBirth.postExile, [reading% Bible.MatthewBirth.fourteens]⟩,
   ⟨reading% Bible.MatthewBirth.postExile, [reading% Bible.MatthewBirth.fourteens]⟩,
   ⟨reading% Bible.LukeDescent.joseph, [reading% Bible.MatthewBirth.postExile, reading% Bible.MatthewBirth.fourteens]⟩,
-  ⟨reading% Bible.LukeDescent.joseph, [reading% Bible.MatthewBirth.postExile, reading% Bible.MatthewBirth.fourteens]⟩,
+  ⟨reading% Bible.LukeDescent.joseph, [reading% Bible.MatthewBirth.postExile, reading% Bible.MatthewBirth.fourteens, reading% Bible.PrayerInThePsalms.jacob]⟩,
   ⟨reading% Bible.MatthewBirth.fourteens, []⟩,
   ⟨reading% Bible.MatthewBirth.instructions, []⟩,
   ⟨reading% Bible.Advent.changeOfPlan, [reading% Bible.MatthewBirth.instructions]⟩,

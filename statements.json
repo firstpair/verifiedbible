@@ -27711,6 +27711,140 @@
     "axioms": []
   },
   {
+    "theorem": "Bible.BlessingsAndReturn.whenToBless",
+    "people": [],
+    "refs": [
+      "Deu.32.3",
+      "Deu.8.10"
+    ],
+    "title": "Which way round do the two explicit blessings go?",
+    "note": "Berakhot 21a reads the invocation before Torah study and the blessing after a meal as the two explicit cases. Exchanging the two times changes both to cases requiring inference.",
+    "proof": "theorem whenToBless (studyAfter mealAfter : Bool) :\n    (BlessingBeforeAndAfter.explicitVerse false studyAfter = true ∧\n      BlessingBeforeAndAfter.explicitVerse true mealAfter = true) ↔\n    (BlessingBeforeAndAfter.explicitVerse false mealAfter = false ∧\n      BlessingBeforeAndAfter.explicitVerse true studyAfter = false) := by\n  rw [(BlessingBeforeAndAfter.textualCase _).2,(BlessingBeforeAndAfter.consequence _ _).2,\n      (BlessingBeforeAndAfter.consequence _ _).2]\n  cases studyAfter <;> cases mealAfter <;> decide",
+    "type": "(studyAfter mealAfter : Bool) :\n    (BlessingBeforeAndAfter.explicitVerse false studyAfter = true ∧\n      BlessingBeforeAndAfter.explicitVerse true mealAfter = true) ↔\n    (BlessingBeforeAndAfter.explicitVerse false mealAfter = false ∧\n      BlessingBeforeAndAfter.explicitVerse true studyAfter = false)",
+    "direct": [],
+    "links": [
+      "Talmud.BlessingBeforeAndAfter.consequence",
+      "Talmud.BlessingBeforeAndAfter.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BlessingsAndReturn.lean#L14",
+    "inputs": [
+      "studyAfter",
+      "mealAfter"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "00",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.BlessingsAndReturn.consolation",
+    "people": [],
+    "refs": [
+      "Deu.32.19"
+    ],
+    "title": "On what day does the visitor offer the verse about sons and daughters?",
+    "note": "The visit in Ketubot 8b follows the day of the child’s death. Counting that as day one fixes the day of the address. The two words are taken from the quotation in the address. The check concerns the occasion and words of the speech.",
+    "proof": "theorem consolation (day : Nat)\n    (kin : List String) :\n    ((day = 1 + 1 ∧ 1 < day) ∧ (ComfortingOnTheSecondDay.paragraph4.drop 49).take 2 = kin) ↔\n    day = 2 ∧ kin = [\"בניו\",\"ובנותיו\"] := by\n  have w : (ComfortingOnTheSecondDay.paragraph4.drop 49).take 2 = [\"בניו\",\"ובנותיו\"] := rfl\n  rw [w]\n  constructor\n  · exact fun h => ⟨((ComfortingOnTheSecondDay.textualCase 1 day).2 rfl h.1.1).1,h.2.symm⟩\n  · rintro ⟨rfl,rfl⟩\n    exact ⟨⟨rfl,((ComfortingOnTheSecondDay.textualCase 1 2).2 rfl rfl).2⟩,rfl⟩",
+    "type": "(day : Nat)\n    (kin : List String) :\n    ((day = 1 + 1 ∧ 1 < day) ∧ (ComfortingOnTheSecondDay.paragraph4.drop 49).take 2 = kin) ↔\n    day = 2 ∧ kin = [\"בניו\",\"ובנותיו\"]",
+    "direct": [],
+    "links": [
+      "Talmud.ComfortingOnTheSecondDay.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BlessingsAndReturn.lean#L25",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BlessingsAndReturn.returnFromExile",
+    "people": [
+      "egypt",
+      "babylon"
+    ],
+    "refs": [
+      "Deu.30.3",
+      "1Sa.2.27",
+      "Isa.43.14"
+    ],
+    "title": "Which reading of the verb supports a return together from both exiles?",
+    "note": "Megillah 29a cites Egypt and Babylon before it asks whether the Presence returns with Israel. Its contrast between ושב and והשיב fixes the required verb. If presence accompanied each exile, the model distinguishes the two forms even where the English has “bring back”.",
+    "proof": "theorem returnFromExile (form : String)\n    (went : Catalog.Entry → Bool)\n    (egypt : went Catalog.egypt = true)\n    (babylon : went Catalog.babylon = true) :\n    ((∀ land ∈ [Catalog.egypt,Catalog.babylon],\n          PresenceExiledWithIsrael.returnsWithThem (decide (form = \"ושב\")) (went land) = true) ∧\n      form ≠ \"והשיב\") ↔ form = \"ושב\" := by\n  simp only [List.forall_mem_cons,List.not_mem_nil,false_implies,egypt,babylon,\n      (PresenceExiledWithIsrael.consequence _).2,decide_eq_true_eq]\n  exact ⟨fun h => h.1.1,by rintro rfl; exact ⟨⟨rfl,rfl,fun _ => trivial⟩,by decide⟩⟩",
+    "type": "(form : String)\n    (went : Catalog.Entry → Bool)\n    (egypt : went Catalog.egypt = true)\n    (babylon : went Catalog.babylon = true) :\n    ((∀ land ∈ [Catalog.egypt,Catalog.babylon],\n          PresenceExiledWithIsrael.returnsWithThem (decide (form = \"ושב\")) (went land) = true) ∧\n      form ≠ \"והשיב\") ↔ form = \"ושב\"",
+    "direct": [
+      "egypt",
+      "babylon"
+    ],
+    "links": [
+      "Talmud.PresenceExiledWithIsrael.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BlessingsAndReturn.lean#L38",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.BlessingsAndReturn.rainAndBread",
+    "people": [
+      "moses"
+    ],
+    "refs": [
+      "Deu.28.12",
+      "Exo.16.4"
+    ],
+    "title": "When does the singular request for rain give a different result from the plural promise of bread?",
+    "note": "Taanit 9a sets the singular לך beside the plural לכם in the promise to Moses. Allow requests by one person, by a group, by both or by neither. The two answers in this reading diverge only for the solitary request.",
+    "proof": "theorem rainAndBread (one many : Bool) :\n    RainForOneSustenanceForMany.rainGranted one many ≠ RainForOneSustenanceForMany.sustenanceGranted one many ↔\n    one = true ∧ many = false := by\n  cases one <;> cases many\n  · rw [(RainForOneSustenanceForMany.consequence false).2]\n    decide\n  · decide\n  · rw [(RainForOneSustenanceForMany.textualCase false).2,(RainForOneSustenanceForMany.consequence true).2]\n    decide\n  · rw [(RainForOneSustenanceForMany.textualCase true).2]\n    decide",
+    "type": "(one many : Bool) :\n    RainForOneSustenanceForMany.rainGranted one many ≠ RainForOneSustenanceForMany.sustenanceGranted one many ↔\n    one = true ∧ many = false",
+    "direct": [],
+    "links": [
+      "Talmud.RainForOneSustenanceForMany.consequence",
+      "Talmud.RainForOneSustenanceForMany.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BlessingsAndReturn.lean#L51",
+    "inputs": [
+      "one",
+      "many"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "11",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.BlessingsAndReturn.rising",
+    "people": [
+      "moses"
+    ],
+    "refs": [
+      "Deu.31.16"
+    ],
+    "title": "Which reading lets the word “rise” serve as evidence about Moses?",
+    "note": "The Douay text attaches rising to the people. Sanhedrin 90b considers its attachment to Moses and the objection that the people could be the subject. Even if Moses is a possible subject, the argument from this word succeeds only if the alternative is excluded.",
+    "proof": "theorem rising (possible : Talmud.Person → Bool)\n    (people : Bool) :\n    (ResurrectionFromTorahProphetsWritings.inPassage Catalog.moses = true ∧\n      ResurrectionFromTorahProphetsWritings.proves (possible Catalog.moses) people = true) ↔\n    possible Catalog.moses = true ∧ people = false := by\n  have h := ResurrectionFromTorahProphetsWritings.consequence (possible Catalog.moses)\n  have m : ResurrectionFromTorahProphetsWritings.inPassage Catalog.moses = true := h.1.2.1\n  rw [m]\n  cases people\n  · cases possible Catalog.moses <;> decide\n  · rw [h.2]\n    simp",
+    "type": "(possible : Talmud.Person → Bool)\n    (people : Bool) :\n    (ResurrectionFromTorahProphetsWritings.inPassage Catalog.moses = true ∧\n      ResurrectionFromTorahProphetsWritings.proves (possible Catalog.moses) people = true) ↔\n    possible Catalog.moses = true ∧ people = false",
+    "direct": [
+      "moses"
+    ],
+    "links": [
+      "Talmud.ResurrectionFromTorahProphetsWritings.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/BlessingsAndReturn.lean#L65",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
     "theorem": "Bible.BorderStreams.years",
     "people": [
       "zered"
@@ -88969,6 +89103,189 @@
     ]
   },
   {
+    "theorem": "Bible.GardenAndFlood.address",
+    "people": [
+      "adam"
+    ],
+    "refs": [
+      "Gen.3.9",
+      "Gen.3.10"
+    ],
+    "title": "Who both receives the question and is the subject of Rav’s comment?",
+    "note": "The reply in the first person follows the call to Adam. Sanhedrin 38b attributes an interpretation of the question to Rav. The check identifies the addressee and the subject of the comment without making the interpretation a premise of the Bible text.",
+    "proof": "theorem address (person : Talmud.Person)\n    (reply : Talmud.Person → Bool)\n    (answered : reply Catalog.adam = true) :\n    (AdamShownTheGenerations.saidAbout Talmud.Catalog.rav = some person ∧ reply person = true) ↔ person = Catalog.adam := by\n  have h : AdamShownTheGenerations.saidAbout Talmud.Catalog.rav = some Catalog.adam := AdamShownTheGenerations.consequence.2\n  rw [h,Option.some.injEq]\n  exact ⟨fun h => h.1.symm,by rintro rfl; exact ⟨rfl,answered⟩⟩",
+    "type": "(person : Talmud.Person)\n    (reply : Talmud.Person → Bool)\n    (answered : reply Catalog.adam = true) :\n    (AdamShownTheGenerations.saidAbout Talmud.Catalog.rav = some person ∧ reply person = true) ↔ person = Catalog.adam",
+    "direct": [
+      "adam"
+    ],
+    "links": [
+      "Talmud.AdamShownTheGenerations.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/GardenAndFlood.lean#L16",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.GardenAndFlood.faces",
+    "people": [
+      "adam"
+    ],
+    "refs": [
+      "Gen.2.22",
+      "Psa.138.5"
+    ],
+    "title": "How does the reading of the two sides of Adam constrain the count of faces?",
+    "note": "Eruvin 18a connects the psalm’s Hebrew words for behind and before with one reading of the formation of woman. If both sides have a face and the total is two, neither side can have two. The competing reading of the rib is left open.",
+    "proof": "theorem faces (front back : Nat)\n    (seen : 0 < front ∧ 0 < back) :\n    (DoubleFruitAndDoubleFace.inPassage Catalog.adam = true ∧ front + back = 2) ↔ front = 1 ∧ back = 1 := by\n  have h := DoubleFruitAndDoubleFace.consequence front back\n  constructor\n  · rintro ⟨_,e⟩\n    omega\n  · exact fun ⟨f,b⟩ => ⟨h.1.2.2.2.1,h.2 f b⟩",
+    "type": "(front back : Nat)\n    (seen : 0 < front ∧ 0 < back) :\n    (DoubleFruitAndDoubleFace.inPassage Catalog.adam = true ∧ front + back = 2) ↔ front = 1 ∧ back = 1",
+    "direct": [
+      "adam"
+    ],
+    "links": [
+      "Talmud.DoubleFruitAndDoubleFace.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/GardenAndFlood.lean#L26",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.GardenAndFlood.garden",
+    "people": [
+      "eden"
+    ],
+    "refs": [
+      "Gen.2.8"
+    ],
+    "title": "Where does Eden fall among the five things listed before creation?",
+    "note": "Nedarim 39b begins this group of five citations with the garden and ends with the name of the Messiah. The three slots in between exclude a second endpoint. The order is the order of the quotations.",
+    "proof": "theorem garden (place : Catalog.Entry)\n    (label : Catalog.Entry → String)\n    (garden : label Catalog.eden = \"גן עדן\")\n    (unique : ∀ p, label p = label Catalog.eden → p = Catalog.eden)\n    (n : Nat) :\n    (FiveCreatedBeforeTheWorld.createdFirst.head? = some (label place) ∧\n      FiveCreatedBeforeTheWorld.createdFirst.getLast? ≠ some (label place) ∧\n      FiveCreatedBeforeTheWorld.createdFirst.length = n + 2) ↔ place = Catalog.eden ∧ n = 3 := by\n  rw [FiveCreatedBeforeTheWorld.textualCase.2.1,FiveCreatedBeforeTheWorld.textualCase.2.2,\n      FiveCreatedBeforeTheWorld.consequence.2.1,Option.some.injEq]\n  constructor\n  · rintro ⟨a,_,b⟩\n    exact ⟨unique _ (a.symm.trans garden.symm),by omega⟩\n  · rintro ⟨rfl,rfl⟩\n    rw [garden]\n    decide",
+    "type": "(place : Catalog.Entry)\n    (label : Catalog.Entry → String)\n    (garden : label Catalog.eden = \"גן עדן\")\n    (unique : ∀ p, label p = label Catalog.eden → p = Catalog.eden)\n    (n : Nat) :\n    (FiveCreatedBeforeTheWorld.createdFirst.head? = some (label place) ∧\n      FiveCreatedBeforeTheWorld.createdFirst.getLast? ≠ some (label place) ∧\n      FiveCreatedBeforeTheWorld.createdFirst.length = n + 2) ↔ place = Catalog.eden ∧ n = 3",
+    "direct": [
+      "eden"
+    ],
+    "links": [
+      "Talmud.FiveCreatedBeforeTheWorld.consequence",
+      "Talmud.FiveCreatedBeforeTheWorld.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/GardenAndFlood.lean#L37",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.GardenAndFlood.great",
+    "people": [
+      "noah"
+    ],
+    "refs": [
+      "Gen.6.5",
+      "Gen.6.13",
+      "Gen.7.11"
+    ],
+    "title": "Which word connects the great wickedness with the great deep, and what seals the sentence?",
+    "note": "Sanhedrin 108a takes the word רבה from the account of wrongdoing and repeats it in the citation of the flood. In the same discussion robbery seals the sentence. The two occurrences of the word remain in place whether or not the other offences are counted.",
+    "proof": "theorem great (word : String)\n    (theft : Bool) :\n    (FloodGenerationSealed.paragraph10[17]? = some word ∧\n      FloodGenerationSealed.paragraph10[29]? = some word ∧\n      ∀ other, FloodGenerationSealed.sealed other theft = true) ↔\n    word = \"רבה\" ∧ theft = true := by\n  have a : FloodGenerationSealed.paragraph10[17]? = some \"רבה\" := rfl\n  have b : FloodGenerationSealed.paragraph10[29]? = some \"רבה\" := rfl\n  simp only [a,b,Option.some.injEq,(FloodGenerationSealed.consequence _ _).2]\n  simp [eq_comm]",
+    "type": "(word : String)\n    (theft : Bool) :\n    (FloodGenerationSealed.paragraph10[17]? = some word ∧\n      FloodGenerationSealed.paragraph10[29]? = some word ∧\n      ∀ other, FloodGenerationSealed.sealed other theft = true) ↔\n    word = \"רבה\" ∧ theft = true",
+    "direct": [],
+    "links": [
+      "Talmud.FloodGenerationSealed.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/GardenAndFlood.lean#L56",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.GardenAndFlood.house",
+    "people": [
+      "pharaoh-h6547g",
+      "sarah",
+      "abraham",
+      "pharaoh"
+    ],
+    "refs": [
+      "Gen.12.17",
+      "Gen.12.15",
+      "Gen.12.18"
+    ],
+    "title": "Which household illustrates the third of the three cases of affliction?",
+    "note": "Arakhin 16a places Pharao’s house under the heading of forbidden relations. With the other two grounds absent, that heading is decisive in its model. The episode concerns Sarai, Abram’s wife. The title Pharao alone cannot identify the king of the Exodus.",
+    "proof": "theorem house (king wife husband : Talmud.Person)\n    (relation : Bool)\n    (record : Talmud.Person → Option (Talmud.Person × Talmud.Person))\n    (told : record Catalog.«pharaoh-h6547g» = some (Catalog.sarah,Catalog.abraham)) :\n    ((king = Catalog.«pharaoh-h6547g» ∧ king ≠ Catalog.pharaoh) ∧ record king = some (wife,husband) ∧\n      SinsThatBringLeprosy.leprosyFor false false relation = true) ↔\n    king = Catalog.«pharaoh-h6547g» ∧ wife = Catalog.sarah ∧ husband = Catalog.abraham ∧ relation = true := by\n  have rel : SinsThatBringLeprosy.leprosyFor false false relation = true ↔ relation = true := by\n    cases relation\n    · rw [((SinsThatBringLeprosy.textualCase false false false).2.mpr ⟨rfl,rfl,rfl⟩)]\n    · rw [(SinsThatBringLeprosy.consequence false false).2]\n  rw [rel]\n  constructor\n  · rintro ⟨⟨rfl,_⟩,e,r⟩\n    rw [told,Option.some.injEq,Prod.mk.injEq] at e\n    exact ⟨rfl,e.1.symm,e.2.symm,r⟩\n  · rintro ⟨rfl,rfl,rfl,r⟩\n    exact ⟨⟨rfl,by decide⟩,told,r⟩",
+    "type": "(king wife husband : Talmud.Person)\n    (relation : Bool)\n    (record : Talmud.Person → Option (Talmud.Person × Talmud.Person))\n    (told : record Catalog.«pharaoh-h6547g» = some (Catalog.sarah,Catalog.abraham)) :\n    ((king = Catalog.«pharaoh-h6547g» ∧ king ≠ Catalog.pharaoh) ∧ record king = some (wife,husband) ∧\n      SinsThatBringLeprosy.leprosyFor false false relation = true) ↔\n    king = Catalog.«pharaoh-h6547g» ∧ wife = Catalog.sarah ∧ husband = Catalog.abraham ∧ relation = true",
+    "direct": [
+      "pharaoh-h6547g",
+      "sarah",
+      "abraham",
+      "pharaoh"
+    ],
+    "links": [
+      "Talmud.SinsThatBringLeprosy.consequence",
+      "Talmud.SinsThatBringLeprosy.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/GardenAndFlood.lean#L69",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.GardenAndFlood.relenting",
+    "people": [],
+    "refs": [
+      "Gen.6.6",
+      "Exo.32.14"
+    ],
+    "title": "When do the two readings of the same verb give different answers?",
+    "note": "Sanhedrin 108a compares the verb וינחם in Genesis and Exodus. Rav Dimi’s reading approves the preparation of graves. The second reading draws on the relenting in Exodus. The answers in this model differ precisely when the graves have been prepared.",
+    "proof": "theorem relenting (graves : Bool) :\n    (GodRegretsOrIsComforted.paragraph15[3]? = GodRegretsOrIsComforted.paragraph16[17]? ∧\n      GodRegretsOrIsComforted.approves true graves ≠ GodRegretsOrIsComforted.approves false graves) ↔\n    graves = true := by\n  rw [(GodRegretsOrIsComforted.textualCase graves).2,(GodRegretsOrIsComforted.consequence graves).2]\n  cases graves <;> decide",
+    "type": "(graves : Bool) :\n    (GodRegretsOrIsComforted.paragraph15[3]? = GodRegretsOrIsComforted.paragraph16[17]? ∧\n      GodRegretsOrIsComforted.approves true graves ≠ GodRegretsOrIsComforted.approves false graves) ↔\n    graves = true",
+    "direct": [],
+    "links": [
+      "Talmud.GodRegretsOrIsComforted.consequence",
+      "Talmud.GodRegretsOrIsComforted.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/GardenAndFlood.lean#L90",
+    "inputs": [
+      "graves"
+    ],
+    "truthRows": [
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.GardenAndFlood.summit",
+    "people": [
+      "moses",
+      "sinai"
+    ],
+    "refs": [
+      "Exo.19.20"
+    ],
+    "title": "Does Moses ascending Sinai put both parties on the same side of the boundary?",
+    "note": "Sukkah 5a reads descent and ascent with a boundary at ten handbreadths. Of the two sample heights nine and eleven, only one assignment respects the two domains. The heights illustrate the reading and give no measurement of the mountain.",
+    "proof": "theorem summit (called : Talmud.Person → Catalog.Entry → Nat)\n    (human divine : Nat)\n    (summit : called Catalog.moses Catalog.sinai = human)\n    (examples : (human = 9 ∧ divine = 11) ∨ (human = 11 ∧ divine = 9)) :\n    (PresenceAboveTenHandbreadths.divineRealm true divine = true ∧\n      PresenceAboveTenHandbreadths.divineRealm false (called Catalog.moses Catalog.sinai) = true) ↔ human < divine := by\n  rw [summit]\n  rcases examples with ⟨rfl,rfl⟩ | ⟨rfl,rfl⟩\n  · rw [PresenceAboveTenHandbreadths.consequence.2.1,PresenceAboveTenHandbreadths.textualCase.2.2.2]\n    decide\n  · rw [PresenceAboveTenHandbreadths.textualCase.2.2.1,PresenceAboveTenHandbreadths.consequence.2.2]\n    decide",
+    "type": "(called : Talmud.Person → Catalog.Entry → Nat)\n    (human divine : Nat)\n    (summit : called Catalog.moses Catalog.sinai = human)\n    (examples : (human = 9 ∧ divine = 11) ∨ (human = 11 ∧ divine = 9)) :\n    (PresenceAboveTenHandbreadths.divineRealm true divine = true ∧\n      PresenceAboveTenHandbreadths.divineRealm false (called Catalog.moses Catalog.sinai) = true) ↔ human < divine",
+    "direct": [
+      "moses",
+      "sinai"
+    ],
+    "links": [
+      "Talmud.PresenceAboveTenHandbreadths.consequence",
+      "Talmud.PresenceAboveTenHandbreadths.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/GardenAndFlood.lean#L99",
+    "axioms": []
+  },
+  {
     "theorem": "Bible.GateAgreements.blessing",
     "people": [
       "ezra",
@@ -119659,6 +119976,175 @@
     "links": [],
     "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahGlory.lean#L259",
     "axioms": []
+  },
+  {
+    "theorem": "Bible.IsaiahInDiscussion.commission",
+    "people": [
+      "cyrus"
+    ],
+    "refs": [
+      "Isa.45.1",
+      "Ezr.1.2",
+      "Ezr.1.3",
+      "2Ch.36.23"
+    ],
+    "title": "Which part of the commission to Cyrus gives rise to the complaint?",
+    "note": "Megillah 12a distinguishes gathering the exiles from inviting them to go up. Granting the building of the house for the sake of the question, the two tasks remain incomplete precisely in the case that occasions the complaint.",
+    "proof": "theorem commission (builds gathers : Talmud.Person → Bool)\n    (granted : builds Catalog.cyrus = true) :\n    (CyrusAndTheAscentFromExile.inPassage Catalog.cyrus = true ∧\n      CyrusAndTheAscentFromExile.fulfilled (builds Catalog.cyrus) (gathers Catalog.cyrus) ≠ true) ↔\n    CyrusAndTheAscentFromExile.complaint true (gathers Catalog.cyrus) = true := by\n  have h := CyrusAndTheAscentFromExile.textualCase (builds Catalog.cyrus) (gathers Catalog.cyrus)\n  have c : CyrusAndTheAscentFromExile.inPassage Catalog.cyrus = true := h.1.2.1\n  rw [c,Ne,h.2,granted,(CyrusAndTheAscentFromExile.consequence _).2]\n  cases gathers Catalog.cyrus <;> decide",
+    "type": "(builds gathers : Talmud.Person → Bool)\n    (granted : builds Catalog.cyrus = true) :\n    (CyrusAndTheAscentFromExile.inPassage Catalog.cyrus = true ∧\n      CyrusAndTheAscentFromExile.fulfilled (builds Catalog.cyrus) (gathers Catalog.cyrus) ≠ true) ↔\n    CyrusAndTheAscentFromExile.complaint true (gathers Catalog.cyrus) = true",
+    "direct": [
+      "cyrus"
+    ],
+    "links": [
+      "Talmud.CyrusAndTheAscentFromExile.consequence",
+      "Talmud.CyrusAndTheAscentFromExile.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahInDiscussion.lean#L16",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.IsaiahInDiscussion.scent",
+    "people": [
+      "jerusalem"
+    ],
+    "refs": [
+      "Isa.3.16",
+      "Isa.3.17",
+      "Isa.3.24"
+    ],
+    "title": "Do the walk and the reversal of fragrance test the same detail of the passage?",
+    "note": "Shabbat 62b gives an interpretation of the bearing of the daughters of Sion and another of the change where perfume was applied. With pride and the application of perfume assumed, the two tests disagree exactly when the upright gait and the decay differ.",
+    "proof": "theorem scent (walked decay : Catalog.Entry → Bool) :\n    DaughtersOfZionAndTheirPunishment.punished true (walked Catalog.jerusalem) ≠ DaughtersOfZionAndTheirPunishment.samePlace true (decay Catalog.jerusalem) ↔\n    walked Catalog.jerusalem ≠ decay Catalog.jerusalem := by\n  rw [(DaughtersOfZionAndTheirPunishment.textualCase _).2,(DaughtersOfZionAndTheirPunishment.consequence _).2]",
+    "type": "(walked decay : Catalog.Entry → Bool) :\n    DaughtersOfZionAndTheirPunishment.punished true (walked Catalog.jerusalem) ≠ DaughtersOfZionAndTheirPunishment.samePlace true (decay Catalog.jerusalem) ↔\n    walked Catalog.jerusalem ≠ decay Catalog.jerusalem",
+    "direct": [
+      "jerusalem"
+    ],
+    "links": [
+      "Talmud.DaughtersOfZionAndTheirPunishment.consequence",
+      "Talmud.DaughtersOfZionAndTheirPunishment.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahInDiscussion.lean#L28",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.IsaiahInDiscussion.footstool",
+    "people": [],
+    "refs": [
+      "Isa.66.1"
+    ],
+    "title": "Which explanation of the earthquake refers to the feet beneath the throne?",
+    "note": "Berakhot 59a records four explanations. In order, their key phrases begin at words 5, 22, 34 and 52. The last, attributed to Rav Aḥa bar Yaakov, leads into Isaiah’s image of the footstool. Positions in the Lean list start at zero.",
+    "proof": "theorem footstool (i start : Nat)\n    (candidate : i < 4)\n    (ordered : [4,21,33,51][i]? = some start) :\n    (EarthquakeExplanations.words.drop start).take 6 = [\"דוחק\",\"את\",\"רגליו\",\"תחת\",\"כסא\",\"הכבוד\"] ↔ i = 3 := by\n  have h := EarthquakeExplanations.consequence i\n  rcases h.2 candidate with rfl | rfl | rfl | rfl\n  · have : start = 4 := (Option.some.inj ordered).symm\n    rw [this]\n    decide\n  · have : start = 21 := (Option.some.inj ordered).symm\n    rw [this]\n    decide\n  · have : start = 33 := (Option.some.inj ordered).symm\n    rw [this]\n    decide\n  · have : start = 51 := (Option.some.inj ordered).symm\n    rw [this,h.1.2.2.2]\n    decide",
+    "type": "(i start : Nat)\n    (candidate : i < 4)\n    (ordered : [4,21,33,51][i]? = some start) :\n    (EarthquakeExplanations.words.drop start).take 6 = [\"דוחק\",\"את\",\"רגליו\",\"תחת\",\"כסא\",\"הכבוד\"] ↔ i = 3",
+    "direct": [],
+    "links": [
+      "Talmud.EarthquakeExplanations.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahInDiscussion.lean#L35",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.IsaiahInDiscussion.seaAndCity",
+    "people": [
+      "jonah",
+      "jerusalem"
+    ],
+    "refs": [
+      "Isa.31.9",
+      "Jon.2.2",
+      "Jon.2.3"
+    ],
+    "title": "Does the sea in the prayer of Jonas have to be identified with Jerusalem?",
+    "note": "Eruvin 19a uses the cry from the fish for the sea, then the furnace in Isaiah for Jerusalem. Either location suffices for the model of an entrance. If the two locations are kept separate, success requires exactly one of the two marks.",
+    "proof": "theorem seaAndCity (atSea : Talmud.Person → Bool)\n    (inCity : Catalog.Entry → Bool)\n    (apart : ¬ (atSea Catalog.jonah = true ∧ inCity Catalog.jerusalem = true)) :\n    EntranceToGehennaInJerusalem.isEntrance (atSea Catalog.jonah) (inCity Catalog.jerusalem) = true ↔\n    atSea Catalog.jonah ≠ inCity Catalog.jerusalem := by\n  cases s : atSea Catalog.jonah <;> cases c : inCity Catalog.jerusalem\n  · rw [EntranceToGehennaInJerusalem.textualCase.2.2]\n    decide\n  · rw [EntranceToGehennaInJerusalem.consequence.2.2]\n    decide\n  · rw [EntranceToGehennaInJerusalem.textualCase.2.1]\n    decide\n  · exact (apart ⟨s,c⟩).elim",
+    "type": "(atSea : Talmud.Person → Bool)\n    (inCity : Catalog.Entry → Bool)\n    (apart : ¬ (atSea Catalog.jonah = true ∧ inCity Catalog.jerusalem = true)) :\n    EntranceToGehennaInJerusalem.isEntrance (atSea Catalog.jonah) (inCity Catalog.jerusalem) = true ↔\n    atSea Catalog.jonah ≠ inCity Catalog.jerusalem",
+    "direct": [
+      "jonah",
+      "jerusalem"
+    ],
+    "links": [
+      "Talmud.EntranceToGehennaInJerusalem.consequence",
+      "Talmud.EntranceToGehennaInJerusalem.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahInDiscussion.lean#L56",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.IsaiahInDiscussion.greatHouse",
+    "people": [
+      "elisha"
+    ],
+    "refs": [
+      "2Ki.25.9",
+      "Isa.42.21",
+      "2Ki.8.4"
+    ],
+    "title": "Which of the two readings of the great house fits a change from synagogue to study hall?",
+    "note": "Megillah 27a uses magnifying the law for the study reading and the great deeds of Eliseus for the prayer reading. Its discussion assigns the former view to Rabbi Yehoshua ben Levi. Restrict the alternatives to those two uses and apply the stated rule for a synagogue.",
+    "proof": "theorem greatHouse (study prayer : Bool)\n    (choice : GreatHouseOfTorahOrPrayer.disputeShape study prayer = true) :\n    (GreatHouseOfTorahOrPrayer.inPassage Catalog.elisha = true ∧\n      GreatHouseOfTorahOrPrayer.mayConvert true study = true) ↔ prayer = false := by\n  have h := GreatHouseOfTorahOrPrayer.consequence prayer\n  have e : GreatHouseOfTorahOrPrayer.inPassage Catalog.elisha = true := h.1.2.2.2.1\n  rw [e]\n  cases study <;> cases prayer\n  · rw [(GreatHouseOfTorahOrPrayer.textualCase false).2.2] at choice\n    contradiction\n  · rw [h.2.2.1]\n    decide\n  · rw [h.2.1]\n    decide\n  · rw [(GreatHouseOfTorahOrPrayer.textualCase true).2.2] at choice\n    contradiction",
+    "type": "(study prayer : Bool)\n    (choice : GreatHouseOfTorahOrPrayer.disputeShape study prayer = true) :\n    (GreatHouseOfTorahOrPrayer.inPassage Catalog.elisha = true ∧\n      GreatHouseOfTorahOrPrayer.mayConvert true study = true) ↔ prayer = false",
+    "direct": [
+      "elisha"
+    ],
+    "links": [
+      "Talmud.GreatHouseOfTorahOrPrayer.consequence",
+      "Talmud.GreatHouseOfTorahOrPrayer.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahInDiscussion.lean#L72",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.IsaiahInDiscussion.road",
+    "people": [
+      "balaam"
+    ],
+    "refs": [
+      "Isa.48.17",
+      "Num.22.12",
+      "Num.22.20",
+      "Pro.3.34"
+    ],
+    "title": "When does the answer to Balaam’s request change?",
+    "note": "Makkot 10b cites Balaam, the promise of guidance in Isaiah, and the verse on scorners in Proverbs. In the model the first answer is negative. Permission first appears at request two and persists, so just one pair of consecutive requests records the change.",
+    "proof": "theorem road (request : Talmud.Person → Nat)\n    (n : Nat)\n    (first : 1 ≤ n)\n    (asked : request Catalog.balaam = n) :\n    (LedOnThePathHeWants.allowed (request Catalog.balaam) false = false ∧\n      LedOnThePathHeWants.allowed (n+1) false = true) ↔ n = 1 := by\n  rw [asked]\n  constructor\n  · intro h\n    by_cases hn : n = 1\n    · exact hn\n    have h2 : 2 ≤ n := by omega\n    simp [LedOnThePathHeWants.allowed,h2] at h\n  · rintro rfl\n    exact LedOnThePathHeWants.consequence.2",
+    "type": "(request : Talmud.Person → Nat)\n    (n : Nat)\n    (first : 1 ≤ n)\n    (asked : request Catalog.balaam = n) :\n    (LedOnThePathHeWants.allowed (request Catalog.balaam) false = false ∧\n      LedOnThePathHeWants.allowed (n+1) false = true) ↔ n = 1",
+    "direct": [
+      "balaam"
+    ],
+    "links": [
+      "Talmud.LedOnThePathHeWants.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahInDiscussion.lean#L91",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.IsaiahInDiscussion.favour",
+    "people": [],
+    "refs": [
+      "Isa.49.8",
+      "Job.36.5"
+    ],
+    "title": "When can the two signs of a favourable hearing differ?",
+    "note": "Berakhot 8a quotes the acceptable time in Isaiah and the verse in Job about the mighty. One test uses the time and the other the congregation. If no prayer is offered, neither test can distinguish the two circumstances.",
+    "proof": "theorem favour (prays favourable communal : Bool) :\n    (TimeOfFavourForPrayer.answered prays favourable = true ↔\n      TimeOfFavourForPrayer.notRejected communal prays = true) ↔\n    prays = false ∨ favourable = communal := by\n  rw [(TimeOfFavourForPrayer.textualCase _ _).2,(TimeOfFavourForPrayer.consequence _ _).2]\n  cases prays <;> cases favourable <;> cases communal <;> decide",
+    "type": "(prays favourable communal : Bool) :\n    (TimeOfFavourForPrayer.answered prays favourable = true ↔\n      TimeOfFavourForPrayer.notRejected communal prays = true) ↔\n    prays = false ∨ favourable = communal",
+    "direct": [],
+    "links": [
+      "Talmud.TimeOfFavourForPrayer.consequence",
+      "Talmud.TimeOfFavourForPrayer.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/IsaiahInDiscussion.lean#L109",
+    "axioms": [
+      "propext"
+    ]
   },
   {
     "theorem": "Bible.IsaiahInvitation.price",
@@ -259022,6 +259508,238 @@
     "axioms": []
   },
   {
+    "theorem": "Bible.PrayerInThePsalms.study",
+    "people": [
+      "david"
+    ],
+    "refs": [
+      "Psa.25.1",
+      "Psa.25.8"
+    ],
+    "title": "Which activity changes place after Abaye hears David’s verse about the house?",
+    "note": "Megillah 29a distinguishes study from prayer. Abaye already prayed at the synagogue. Hearing the verse marks the transition in where he studied. In the model a change from no synagogue study to synagogue study selects the two stages in that order.",
+    "proof": "theorem study (early late : Bool) :\n    (AbayeStudyPlace.inPassage Catalog.david = true ∧\n      AbayeStudyPlace.studiesInSynagogue early ≠ true ∧\n      AbayeStudyPlace.studiesInSynagogue late = true) ↔ early = false ∧ late = true := by\n  have a := AbayeStudyPlace.consequence early\n  have b := AbayeStudyPlace.consequence late\n  have d : AbayeStudyPlace.inPassage Catalog.david = true := a.1.2.2.2.1\n  rw [d,b.2,Ne,a.2]\n  cases early <;> cases late <;> decide",
+    "type": "(early late : Bool) :\n    (AbayeStudyPlace.inPassage Catalog.david = true ∧\n      AbayeStudyPlace.studiesInSynagogue early ≠ true ∧\n      AbayeStudyPlace.studiesInSynagogue late = true) ↔ early = false ∧ late = true",
+    "direct": [
+      "david"
+    ],
+    "links": [
+      "Talmud.AbayeStudyPlace.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L18",
+    "inputs": [
+      "early",
+      "late"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "00",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.PrayerInThePsalms.tears",
+    "people": [],
+    "refs": [
+      "Psa.38.13",
+      "Lam.3.8"
+    ],
+    "title": "Which four words of the plea are shared in the two discussions of the gates of tears?",
+    "note": "Both Berakhot 32b and Bava Metzia 59a end the citation with the plea for attention to tears. The discussion uses a singular noun for a tear in one account and a plural in the other. The four words in the psalm remain identical. The negation before the third occurrence of the verb belongs to the gates of tears.",
+    "proof": "theorem tears (q : List String) :\n    ((ElazarGatesOfTears.words.drop 36).take 4 = q ∧\n      (EleazarGatesOfTears.words.drop 36).take 4 = q ∧\n      (ElazarGatesOfTears.words.drop 23).take 4 ≠ (EleazarGatesOfTears.words.drop 23).take 4) ↔\n    q = [\"אל\",\"דמעתי\",\"אל\",\"תחרש\"] := by\n  rw [ElazarGatesOfTears.consequence.1.2.2,EleazarGatesOfTears.consequence.1.2.2.2,\n      ElazarGatesOfTears.textualCase.1.2.2.2,EleazarGatesOfTears.textualCase.1.2.2]\n  exact ⟨fun h => h.1.symm,fun h => ⟨h.symm,h.symm,by decide⟩⟩",
+    "type": "(q : List String) :\n    ((ElazarGatesOfTears.words.drop 36).take 4 = q ∧\n      (EleazarGatesOfTears.words.drop 36).take 4 = q ∧\n      (ElazarGatesOfTears.words.drop 23).take 4 ≠ (EleazarGatesOfTears.words.drop 23).take 4) ↔\n    q = [\"אל\",\"דמעתי\",\"אל\",\"תחרש\"]",
+    "direct": [],
+    "links": [
+      "Talmud.ElazarGatesOfTears.consequence",
+      "Talmud.ElazarGatesOfTears.textualCase",
+      "Talmud.EleazarGatesOfTears.consequence",
+      "Talmud.EleazarGatesOfTears.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L30",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.PrayerInThePsalms.jacob",
+    "people": [
+      "abraham",
+      "isaac",
+      "israel",
+      "jacob"
+    ],
+    "refs": [
+      "Psa.19.2",
+      "Mat.1.2",
+      "Mat.1.16"
+    ],
+    "title": "Whose name does the psalm invoke on the day of trouble?",
+    "note": "Berakhot 64a contrasts Jacob with Abraham and Isaac in this petition. Matthew’s genealogy names two Jacobs. The first, Isaac’s son, is the patriarch indexed as Israel. The other is Joseph’s father. Filtering the four candidates by the Talmud reading returns the first Jacob alone.",
+    "proof": "theorem jacob (chosen : List Talmud.Person) :\n    [Catalog.abraham,Catalog.isaac,Catalog.israel,Catalog.jacob].filter GodOfJacobAndTheBeam.invoked = chosen ↔ chosen = [Catalog.israel] := by\n  have i : GodOfJacobAndTheBeam.invoked Catalog.israel = true := GodOfJacobAndTheBeam.textualCase.2.1\n  have a : GodOfJacobAndTheBeam.invoked Catalog.abraham = false := GodOfJacobAndTheBeam.textualCase.2.2\n  have h : GodOfJacobAndTheBeam.invoked Catalog.isaac = false := by decide\n  have j : GodOfJacobAndTheBeam.invoked Catalog.jacob = false := by decide\n  simp [a,i,h,j,eq_comm]",
+    "type": "(chosen : List Talmud.Person) :\n    [Catalog.abraham,Catalog.isaac,Catalog.israel,Catalog.jacob].filter GodOfJacobAndTheBeam.invoked = chosen ↔ chosen = [Catalog.israel]",
+    "direct": [
+      "abraham",
+      "isaac",
+      "israel",
+      "jacob"
+    ],
+    "links": [
+      "Talmud.GodOfJacobAndTheBeam.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L41",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.PrayerInThePsalms.rejoicing",
+    "people": [
+      "hannah"
+    ],
+    "refs": [
+      "Psa.2.11",
+      "1Sa.1.10"
+    ],
+    "title": "Which proposed rule for approaching prayer survives both objections?",
+    "note": "Berakhot 30b considers whether the example is exceptional, as with Anna’s grief, or whether the verse admits an alternative plain reading. In the two-flag model the final appeal to rejoicing with trembling succeeds exactly when both objections are absent.",
+    "proof": "theorem rejoicing (special other : Bool) :\n    GravityBeforePrayerProofTexts.provesGravity special other = true ↔\n    special = false ∧ other = false := by\n  cases special with\n  | true => rw [(GravityBeforePrayerProofTexts.textualCase other).2]\n            simp\n  | false => cases other\n             · rw [GravityBeforePrayerProofTexts.consequence.2.2]\n               decide\n             · rw [GravityBeforePrayerProofTexts.consequence.2.1]\n               decide",
+    "type": "(special other : Bool) :\n    GravityBeforePrayerProofTexts.provesGravity special other = true ↔\n    special = false ∧ other = false",
+    "direct": [],
+    "links": [
+      "Talmud.GravityBeforePrayerProofTexts.consequence",
+      "Talmud.GravityBeforePrayerProofTexts.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L51",
+    "inputs": [
+      "special",
+      "other"
+    ],
+    "truthRows": [
+      "11",
+      "00",
+      "00",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.PrayerInThePsalms.flight",
+    "people": [
+      "david",
+      "absalom"
+    ],
+    "refs": [
+      "Psa.3.1",
+      "Psa.3.2"
+    ],
+    "title": "Whose flight frames the complaint about many enemies?",
+    "note": "The heading names David and Absalom. Berakhot 7b asks why the flight is called a psalm where one might expect a lament. The model’s code two is the expected lament. The direction of the flight and that expectation do not change the printed heading.",
+    "proof": "theorem flight (traveller pursuer : Talmud.Person)\n    (reported : Nat)\n    (heading : reported = 1) :\n    (traveller ∈ [Catalog.david,Catalog.absalom] ∧ PsalmOfFlightNotLament.fledFrom traveller = some pursuer ∧\n      PsalmOfFlightNotLament.expectedTitle true ≠ reported) ↔ traveller = Catalog.david ∧ pursuer = Catalog.absalom := by\n  have d : PsalmOfFlightNotLament.fledFrom Catalog.david = some Catalog.absalom := PsalmOfFlightNotLament.textualCase.2\n  have a : PsalmOfFlightNotLament.fledFrom Catalog.absalom = none := PsalmOfFlightNotLament.consequence.2.2.2\n  rw [heading]\n  constructor\n  · rintro ⟨h,e,_⟩\n    simp only [List.mem_cons,List.not_mem_nil,or_false] at h\n    rcases h with rfl | rfl\n    · rw [d] at e\n      exact ⟨rfl,(Option.some.inj e).symm⟩\n    · rw [a] at e\n      contradiction\n  · rintro ⟨rfl,rfl⟩\n    exact ⟨by simp,d,PsalmOfFlightNotLament.consequence.2.2.1⟩",
+    "type": "(traveller pursuer : Talmud.Person)\n    (reported : Nat)\n    (heading : reported = 1) :\n    (traveller ∈ [Catalog.david,Catalog.absalom] ∧ PsalmOfFlightNotLament.fledFrom traveller = some pursuer ∧\n      PsalmOfFlightNotLament.expectedTitle true ≠ reported) ↔ traveller = Catalog.david ∧ pursuer = Catalog.absalom",
+    "direct": [
+      "david",
+      "absalom"
+    ],
+    "links": [
+      "Talmud.PsalmOfFlightNotLament.consequence",
+      "Talmud.PsalmOfFlightNotLament.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L65",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.PrayerInThePsalms.peace",
+    "people": [
+      "jerusalem"
+    ],
+    "refs": [
+      "Psa.118.165",
+      "Psa.121.6",
+      "Psa.121.7",
+      "Psa.121.8",
+      "Psa.121.9",
+      "Psa.28.11"
+    ],
+    "title": "Which place does the petition for the house hold in the five citations on peace?",
+    "note": "The discussion in Berakhot 64a quotes three adjacent verses for Jerusalem after the verse on love of the law, then ends with the blessing of peace. The petition for the house is fourth. Removing that entry leaves only four citation slots.",
+    "proof": "theorem peace (refs : Catalog.Entry → List (Nat × Nat))\n    (order : refs Catalog.jerusalem = [(118,165),(121,7),(121,8),(121,9),(28,11)])\n    (n : Nat) :\n    (n = ScholarsBuildPeace.versesOfPeace 1 1 1 1 1 ∧ (refs Catalog.jerusalem)[n-2]? = some (121,9)) ↔\n    n = ((refs Catalog.jerusalem).erase (121,9)).length + 1 := by\n  rw [order,(ScholarsBuildPeace.consequence 1 1 1 1 1).2 rfl rfl rfl rfl rfl]\n  change (n = 5 ∧ _) ↔ n = 5\n  constructor\n  · exact And.left\n  · rintro rfl\n    exact ⟨rfl,by decide⟩",
+    "type": "(refs : Catalog.Entry → List (Nat × Nat))\n    (order : refs Catalog.jerusalem = [(118,165),(121,7),(121,8),(121,9),(28,11)])\n    (n : Nat) :\n    (n = ScholarsBuildPeace.versesOfPeace 1 1 1 1 1 ∧ (refs Catalog.jerusalem)[n-2]? = some (121,9)) ↔\n    n = ((refs Catalog.jerusalem).erase (121,9)).length + 1",
+    "direct": [
+      "jerusalem"
+    ],
+    "links": [
+      "Talmud.ScholarsBuildPeace.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L86",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.PrayerInThePsalms.scroll",
+    "people": [
+      "tribe-levi"
+    ],
+    "refs": [
+      "Psa.15.8",
+      "Deu.17.18",
+      "Deu.17.19"
+    ],
+    "title": "Can the command to keep the scroll near the king permit carrying it everywhere?",
+    "note": "Sanhedrin 21b appeals to the psalm’s expression of constant presence. The same passage excepts a bathhouse and a privy. In a list of proposed stops, permission at every stop is equivalent to the absence of both exceptions at each one.",
+    "proof": "theorem scroll (route : List (Bool × Bool)) :\n    (∀ stop ∈ route, ScrollPlacesAndScripts.mayCarry stop.1 stop.2 = true) ↔\n    ¬ ∃ stop ∈ route, stop.1 = true ∨ stop.2 = true := by\n  simp only [(ScrollPlacesAndScripts.textualCase _ _).2]\n  simp",
+    "type": "(route : List (Bool × Bool)) :\n    (∀ stop ∈ route, ScrollPlacesAndScripts.mayCarry stop.1 stop.2 = true) ↔\n    ¬ ∃ stop ∈ route, stop.1 = true ∨ stop.2 = true",
+    "direct": [],
+    "links": [
+      "Talmud.ScrollPlacesAndScripts.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L100",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.PrayerInThePsalms.morning",
+    "people": [],
+    "refs": [
+      "Psa.5.4",
+      "Psa.5.5"
+    ],
+    "title": "Does counting two guarded prayers tell us which was added?",
+    "note": "Berakhot 6b adds evening in one teaching and morning in the other. With afternoon included, the count is two precisely when exactly one of the other two is selected. The morning quotation extends across the Douay verse division.",
+    "proof": "theorem morning (evening morning : Bool) :\n    VigilanceInEveningAndMorning.guarded true evening morning = 2 ↔ evening ≠ morning := by\n  cases evening <;> cases morning\n  · decide\n  · rw [VigilanceInEveningAndMorning.consequence.2]\n    decide\n  · rw [VigilanceInEveningAndMorning.textualCase.2]\n    decide\n  · decide",
+    "type": "(evening morning : Bool) :\n    VigilanceInEveningAndMorning.guarded true evening morning = 2 ↔ evening ≠ morning",
+    "direct": [],
+    "links": [
+      "Talmud.VigilanceInEveningAndMorning.consequence",
+      "Talmud.VigilanceInEveningAndMorning.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/PrayerInThePsalms.lean#L108",
+    "inputs": [
+      "evening",
+      "morning"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "11",
+      "00"
+    ],
+    "axioms": []
+  },
+  {
     "theorem": "Bible.PrayersAndKings.city",
     "people": [
       "solomon",
@@ -354184,6 +354902,129 @@
     "axioms": []
   },
   {
+    "theorem": "Bible.WisdomAndGifts.threeGifts",
+    "people": [
+      "bezalel"
+    ],
+    "refs": [
+      "Pro.3.19",
+      "Pro.3.20",
+      "Exo.35.30",
+      "Exo.35.31"
+    ],
+    "title": "Which of the three gifts of Beseleel is supplied by the verse about the depths?",
+    "note": "Berakhot 55a traces wisdom and understanding to the earth and heavens. The next Hebrew verse starts with בדעתו, “by his knowledge”. The Douay text repeats “wisdom” here. In the three-gift reading, the third gift is still required when the first two are present.",
+    "proof": "theorem threeGifts (wisdom understanding knowledge : Bool) :\n    (BezalelJoinedTheLetters.inPassage Catalog.bezalel = true ∧\n      BezalelJoinedTheLetters.words[42]? = some \"בדעתו\" ∧\n      BezalelJoinedTheLetters.joinsLetters wisdom understanding knowledge = true) ↔\n    wisdom = true ∧ understanding = true ∧ knowledge = true := by\n  have b : BezalelJoinedTheLetters.inPassage Catalog.bezalel = true := (BezalelJoinedTheLetters.consequence knowledge).1.2.2.1\n  have k : BezalelJoinedTheLetters.words[42]? = some \"בדעתו\" := rfl\n  rw [b,k]\n  cases knowledge\n  · rw [(BezalelJoinedTheLetters.textualCase _ _).2]\n    simp\n  · cases wisdom <;> cases understanding\n    · decide\n    · decide\n    · decide\n    · rw [(BezalelJoinedTheLetters.consequence true).2]\n      decide",
+    "type": "(wisdom understanding knowledge : Bool) :\n    (BezalelJoinedTheLetters.inPassage Catalog.bezalel = true ∧\n      BezalelJoinedTheLetters.words[42]? = some \"בדעתו\" ∧\n      BezalelJoinedTheLetters.joinsLetters wisdom understanding knowledge = true) ↔\n    wisdom = true ∧ understanding = true ∧ knowledge = true",
+    "direct": [
+      "bezalel"
+    ],
+    "links": [
+      "Talmud.BezalelJoinedTheLetters.consequence",
+      "Talmud.BezalelJoinedTheLetters.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WisdomAndGifts.lean#L14",
+    "inputs": [
+      "wisdom",
+      "understanding",
+      "knowledge"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "00",
+      "00",
+      "00",
+      "00",
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.WisdomAndGifts.acquisitions",
+    "people": [],
+    "refs": [
+      "Pro.8.22",
+      "Gen.14.19",
+      "Psa.77.54",
+      "Exo.15.16"
+    ],
+    "title": "How can heaven and earth both occur in a list of four acquisitions?",
+    "note": "Pesachim 87b counts the Torah, the pair heaven and earth, the sanctuary and Israel. Once the other three entries are counted, the count of four forces the pair to occupy one slot. The Torah citation matches the one used to put Torah before creation in Nedarim 39b.",
+    "proof": "theorem acquisitions (pair : Nat)\n    (q : List String) :\n    (FourAcquisitions.acquisitions 1 pair 1 1 = 4 ∧\n      (FourAcquisitions.paragraph6.drop 7).take 4 = q ∧\n      (TorahAndRepentanceBeforeTheWorld.words.drop 5).take 4 = q) ↔\n    pair = 1 ∧ q = [\"ה'\",\"קנני\",\"ראשית\",\"דרכו\"] := by\n  have e : (FourAcquisitions.paragraph6.drop 7).take 4 = [\"ה'\",\"קנני\",\"ראשית\",\"דרכו\"] := rfl\n  rw [e,(TorahAndRepentanceBeforeTheWorld.textualCase true).1]\n  constructor\n  · rintro ⟨n,_,h⟩\n    unfold FourAcquisitions.acquisitions at n\n    exact ⟨by omega,h.symm⟩\n  · rintro ⟨rfl,rfl⟩\n    exact ⟨FourAcquisitions.consequence.2,rfl,rfl⟩",
+    "type": "(pair : Nat)\n    (q : List String) :\n    (FourAcquisitions.acquisitions 1 pair 1 1 = 4 ∧\n      (FourAcquisitions.paragraph6.drop 7).take 4 = q ∧\n      (TorahAndRepentanceBeforeTheWorld.words.drop 5).take 4 = q) ↔\n    pair = 1 ∧ q = [\"ה'\",\"קנני\",\"ראשית\",\"דרכו\"]",
+    "direct": [],
+    "links": [
+      "Talmud.FourAcquisitions.consequence",
+      "Talmud.TorahAndRepentanceBeforeTheWorld.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WisdomAndGifts.lean#L34",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.WisdomAndGifts.herd",
+    "people": [
+      "job"
+    ],
+    "refs": [
+      "Job.1.10",
+      "Job.1.11",
+      "Job.1.12"
+    ],
+    "title": "Does the exception made for Job’s body extend to his herd?",
+    "note": "The permission in the first trial concerns Job’s property and expressly spares his person. Bava Batra 15b tells an extraordinary story about his goats and wolves. Whether or not that reversal holds, it does not change the permission concerning the herd.",
+    "proof": "theorem herd (reversal body : Bool) :\n    (JobsGoatsKillWolves.inPassage Catalog.job = true ∧\n      JobsGoatsKillWolves.satanMayTouch true body = true ∧\n      JobsGoatsKillWolves.goatsKillWolves true reversal = true) ↔\n    body = false ∧ reversal = true := by\n  have h := JobsGoatsKillWolves.textualCase reversal\n  have j : JobsGoatsKillWolves.inPassage Catalog.job = true := h.1.2.1\n  rw [j,h.2.1]\n  cases body\n  · rw [(JobsGoatsKillWolves.consequence true).2.2]\n    simp\n  · rw [(JobsGoatsKillWolves.consequence true).2.1]\n    simp",
+    "type": "(reversal body : Bool) :\n    (JobsGoatsKillWolves.inPassage Catalog.job = true ∧\n      JobsGoatsKillWolves.satanMayTouch true body = true ∧\n      JobsGoatsKillWolves.goatsKillWolves true reversal = true) ↔\n    body = false ∧ reversal = true",
+    "direct": [
+      "job"
+    ],
+    "links": [
+      "Talmud.JobsGoatsKillWolves.consequence",
+      "Talmud.JobsGoatsKillWolves.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WisdomAndGifts.lean#L51",
+    "inputs": [
+      "reversal",
+      "body"
+    ],
+    "truthRows": [
+      "00",
+      "00",
+      "11",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.WisdomAndGifts.seeking",
+    "people": [],
+    "refs": [
+      "Pro.2.3",
+      "Pro.2.4",
+      "Pro.2.5",
+      "Pro.2.6"
+    ],
+    "title": "Can either asking or seeking alone yield wisdom in the discussion of this verse?",
+    "note": "The passage moves from calling for wisdom and digging for treasure to the Lord who gives wisdom. Niddah 70b uses the king’s table to explain the need for prayer alongside effort. Among proposed pairs of actions the model accepts exactly those with both.",
+    "proof": "theorem seeking (plans : List (Bool × Bool)) :\n    (∃ p ∈ plans, WisdomWealthAndPrayer.attains p.1 p.2 = true) ↔ (true,true) ∈ plans := by\n  constructor\n  · rintro ⟨⟨e,p⟩,m,h⟩\n    change WisdomWealthAndPrayer.attains e p = true at h\n    cases p\n    · rw [(WisdomWealthAndPrayer.textualCase e).2] at h\n      contradiction\n    · cases e\n      · rw [(WisdomWealthAndPrayer.consequence true).2.1] at h\n        contradiction\n      · exact m\n  · exact fun h => ⟨(true,true),h,(WisdomWealthAndPrayer.consequence true).2.2⟩",
+    "type": "(plans : List (Bool × Bool)) :\n    (∃ p ∈ plans, WisdomWealthAndPrayer.attains p.1 p.2 = true) ↔ (true,true) ∈ plans",
+    "direct": [],
+    "links": [
+      "Talmud.WisdomWealthAndPrayer.consequence",
+      "Talmud.WisdomWealthAndPrayer.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WisdomAndGifts.lean#L67",
+    "axioms": []
+  },
+  {
     "theorem": "Bible.WisdomAndJustice.fitnessToJudge",
     "people": [],
     "refs": [
@@ -356799,6 +357640,321 @@
       "11"
     ],
     "axioms": []
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.angels",
+    "people": [],
+    "refs": [
+      "Psa.32.6",
+      "Lam.3.23"
+    ],
+    "title": "Does one company each morning give the same count as one angel per utterance?",
+    "note": "Chagigah 14a sets the daily creation from the river of fire beside creation by utterance in the psalm. In the first model the number of companies equals the number of days. In the second the number of angels equals the number of utterances. Equality of the two numerical counts therefore requires equal inputs. This compares counts without equating a company to an angel.",
+    "proof": "theorem angels (companies days angels utterances : Nat)\n    (daily : companies = days * 1)\n    (spoken : angels = utterances) : companies = angels ↔ days = utterances := by\n  rw [(AngelsFromTheRiver.textualCase companies days).2 daily,spoken]",
+    "type": "(companies days angels utterances : Nat)\n    (daily : companies = days * 1)\n    (spoken : angels = utterances) : companies = angels ↔ days = utterances",
+    "direct": [],
+    "links": [
+      "Talmud.AngelsFromTheRiver.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L18",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.covenant",
+    "people": [],
+    "refs": [
+      "Psa.24.14"
+    ],
+    "title": "Which third explanation is added to experience and a teacher’s report?",
+    "note": "Sotah 10a uses the psalm’s promise to those who fear God as a third explanation for the reported knowledge. Counting one slot for experience and one for a teacher, the total reaches three precisely when the appeal to the verse contributes one. The count leaves the alternatives open.",
+    "proof": "theorem covenant (experience teacher verse : Nat)\n    (a : experience = 1)\n    (b : teacher = 1) : experience + teacher + verse = 3 ↔ verse = 1 := by\n  exact ⟨fun h => by omega,(AsaAndTheConscripts.textualCase experience teacher verse).2 a b⟩",
+    "type": "(experience teacher verse : Nat)\n    (a : experience = 1)\n    (b : teacher = 1) : experience + teacher + verse = 3 ↔ verse = 1",
+    "direct": [],
+    "links": [
+      "Talmud.AsaAndTheConscripts.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L25",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.watch",
+    "people": [
+      "jerusalem"
+    ],
+    "refs": [
+      "Psa.131.13",
+      "Psa.101.14",
+      "Psa.146.2",
+      "Isa.62.6",
+      "Isa.62.7"
+    ],
+    "title": "Where does the answer about earlier times occur in the watchmen’s discussion?",
+    "note": "Menachot 87a gives the petition for mercy on Sion before the rebuilding of Jerusalem. The answer for the earlier period comes after both in the discussion. The three offsets are therefore ordered by their positions in the text, independently of the periods they describe.",
+    "proof": "theorem watch (answers : Catalog.Entry → List Nat)\n    (responses : answers Catalog.jerusalem = [JerusalemWatchmenAnswers.mercy,JerusalemWatchmenAnswers.rebuilding,JerusalemWatchmenAnswers.earlier])\n    (i : Nat) :\n    (i ∈ answers Catalog.jerusalem ∧ JerusalemWatchmenAnswers.rebuilding < i) ↔ i = JerusalemWatchmenAnswers.earlier := by\n  have h := JerusalemWatchmenAnswers.textualCase.2\n  have k := JerusalemWatchmenAnswers.consequence.2.2\n  rw [responses]\n  simp only [List.mem_cons,List.not_mem_nil,or_false]\n  omega",
+    "type": "(answers : Catalog.Entry → List Nat)\n    (responses : answers Catalog.jerusalem = [JerusalemWatchmenAnswers.mercy,JerusalemWatchmenAnswers.rebuilding,JerusalemWatchmenAnswers.earlier])\n    (i : Nat) :\n    (i ∈ answers Catalog.jerusalem ∧ JerusalemWatchmenAnswers.rebuilding < i) ↔ i = JerusalemWatchmenAnswers.earlier",
+    "direct": [
+      "jerusalem"
+    ],
+    "links": [
+      "Talmud.JerusalemWatchmenAnswers.consequence",
+      "Talmud.JerusalemWatchmenAnswers.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L32",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.song",
+    "people": [],
+    "refs": [
+      "Psa.41.9"
+    ],
+    "title": "Under which conditions does the night song distinguish the night from the day?",
+    "note": "Chagigah 12b reads the canticle at night as the song of the angels of Maon, silent by day. Comparing the night setting with its opposite, exactly one has song if and only if this angelic choir is selected.",
+    "proof": "theorem song (night choir : Bool) :\n    MichaelOffersInZevul.sings night choir ≠ MichaelOffersInZevul.sings (!night) choir ↔ choir = true := by\n  have a := (MichaelOffersInZevul.consequence night).2\n  have b := (MichaelOffersInZevul.consequence (!night)).2\n  cases choir\n  · rw [a.2,b.2]\n    decide\n  · rw [a.1,b.1]\n    cases night <;> decide",
+    "type": "(night choir : Bool) :\n    MichaelOffersInZevul.sings night choir ≠ MichaelOffersInZevul.sings (!night) choir ↔ choir = true",
+    "direct": [],
+    "links": [
+      "Talmud.MichaelOffersInZevul.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L44",
+    "inputs": [
+      "night",
+      "choir"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "00",
+      "11"
+    ],
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.kings",
+    "people": [],
+    "refs": [
+      "Psa.137.4",
+      "Exo.20.2",
+      "Exo.20.3",
+      "Exo.20.12"
+    ],
+    "title": "What changes the kings’ judgment about the first words?",
+    "note": "Kiddushin 31a relates the plural “words” to the command to honour parents. The model accepts the first words exactly when the command about parents is included and the exclusive self-honour reading is abandoned.",
+    "proof": "theorem kings (selfOnly parents : Bool) :\n    NationsConcededTheFirstWords.nationsConcede selfOnly parents = true ↔\n    parents = true ∧ selfOnly = false := by\n  cases selfOnly\n  · cases parents\n    · rw [(NationsConcededTheFirstWords.consequence false).2.2]\n      decide\n    · rw [(NationsConcededTheFirstWords.consequence false).2.1]\n      decide\n  · rw [(NationsConcededTheFirstWords.textualCase parents).2.1]\n    simp",
+    "type": "(selfOnly parents : Bool) :\n    NationsConcededTheFirstWords.nationsConcede selfOnly parents = true ↔\n    parents = true ∧ selfOnly = false",
+    "direct": [],
+    "links": [
+      "Talmud.NationsConcededTheFirstWords.consequence",
+      "Talmud.NationsConcededTheFirstWords.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L56",
+    "inputs": [
+      "selfOnly",
+      "parents"
+    ],
+    "truthRows": [
+      "00",
+      "11",
+      "00",
+      "00"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.joy",
+    "people": [],
+    "refs": [
+      "Psa.18.9",
+      "Deu.28.47"
+    ],
+    "title": "Is rejoicing the heart alone enough for the proposed identification of service with song?",
+    "note": "Arakhin 11a objects that the precepts too rejoice the heart. Its answer requires the second expression about goodness of heart. Holding joy fixed, the model’s reading of service with joy and a good heart turns exactly on that additional condition.",
+    "proof": "theorem joy (goodHeart : Bool) :\n    SongAsServiceInTheName.joyfulService true goodHeart = true ↔ goodHeart = true := by\n  rw [(SongAsServiceInTheName.consequence true goodHeart).2]\n  simp",
+    "type": "(goodHeart : Bool) :\n    SongAsServiceInTheName.joyfulService true goodHeart = true ↔ goodHeart = true",
+    "direct": [],
+    "links": [
+      "Talmud.SongAsServiceInTheName.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L70",
+    "inputs": [
+      "goodHeart"
+    ],
+    "truthRows": [
+      "00",
+      "11"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.way",
+    "people": [],
+    "refs": [
+      "Psa.24.8"
+    ],
+    "title": "Does guidance on the way distinguish the righteous from sinners in this reading?",
+    "note": "Makkot 10b begins with the psalm about guiding sinners, then argues all the more for the righteous. For a list of travellers, guidance for every member is equivalent in the imported model to each member falling under at least one of the two descriptions.",
+    "proof": "theorem way (travellers : List (Bool × Bool)) :\n    (∀ p ∈ travellers, TwoKillersAtOneInn.guided p.1 p.2 = true) ↔\n    (∀ p ∈ travellers, p.1 = true ∨ p.2 = true) := by\n  constructor\n  · intro h p hp\n    simpa [TwoKillersAtOneInn.guided] using h p hp\n  · intro h p hp\n    rcases h p hp with a | b\n    · rw [a]\n      exact (TwoKillersAtOneInn.textualCase p.1 p.2).2.1\n    · rw [b]\n      exact (TwoKillersAtOneInn.textualCase p.1 p.2).2.2",
+    "type": "(travellers : List (Bool × Bool)) :\n    (∀ p ∈ travellers, TwoKillersAtOneInn.guided p.1 p.2 = true) ↔\n    (∀ p ∈ travellers, p.1 = true ∨ p.2 = true)",
+    "direct": [],
+    "links": [
+      "Talmud.TwoKillersAtOneInn.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L77",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.faithful",
+    "people": [],
+    "refs": [
+      "Psa.11.2",
+      "Isa.24.9"
+    ],
+    "title": "Which of the three losses includes people of faith in the list?",
+    "note": "Sotah 48a cites the cry about the disappearance of the faithful in the group attached to the destruction of the Temple. Restricting the event code to the three documented cases singles out the third. The first group concerns song and the second concerns Urim and Thummim.",
+    "proof": "theorem faithful (event : Nat)\n    (bound : event < 3) :\n    \"אנשי אמנה\" ∈ WhatCeasedWithTheSanhedrinAndTheTemple.ceasedWith event ↔ event = 2 := by\n  have h : event = 0 ∨ event = 1 ∨ event = 2 := by omega\n  rcases h with rfl | rfl | rfl\n  · rw [WhatCeasedWithTheSanhedrinAndTheTemple.textualCase.2]\n    decide\n  · rw [WhatCeasedWithTheSanhedrinAndTheTemple.consequence.2.1]\n    decide\n  · decide",
+    "type": "(event : Nat)\n    (bound : event < 3) :\n    \"אנשי אמנה\" ∈ WhatCeasedWithTheSanhedrinAndTheTemple.ceasedWith event ↔ event = 2",
+    "direct": [],
+    "links": [
+      "Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.consequence",
+      "Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L92",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsInThePsalms.burden",
+    "people": [],
+    "refs": [
+      "Psa.54.23",
+      "Isa.14.23"
+    ],
+    "title": "Which word in the four examples is explained by a traveller?",
+    "note": "Rosh Hashanah 26b reports three terms clarified by the maidservant and the psalm’s word for a burden by an Arab traveller. The latter account concerns a load carried on a journey. Only the fourth term has a different source from the word for the broom in Isaias.",
+    "proof": "theorem burden (word : Nat)\n    (bound : word < 4) :\n    WordsLearnedFromTheMaidservant.source word ≠ WordsLearnedFromTheMaidservant.source 2 ↔ word = 3 := by\n  obtain ⟨a,b,c⟩ := WordsLearnedFromTheMaidservant.textualCase.2\n  have h : word = 0 ∨ word = 1 ∨ word = 2 ∨ word = 3 := by omega\n  rcases h with rfl | rfl | rfl | rfl\n  · rw [a,c]\n    decide\n  · rw [b,c]\n    decide\n  · rw [c]\n    decide\n  · rw [WordsLearnedFromTheMaidservant.consequence.2,c]\n    decide",
+    "type": "(word : Nat)\n    (bound : word < 4) :\n    WordsLearnedFromTheMaidservant.source word ≠ WordsLearnedFromTheMaidservant.source 2 ↔ word = 3",
+    "direct": [],
+    "links": [
+      "Talmud.WordsLearnedFromTheMaidservant.consequence",
+      "Talmud.WordsLearnedFromTheMaidservant.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsInThePsalms.lean#L105",
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsOfLament.signs",
+    "people": [
+      "gentile"
+    ],
+    "refs": [
+      "Jer.10.2"
+    ],
+    "title": "Does exchanging the two times of the eclipse change the warning about the nations?",
+    "note": "Sukkah 29a records two orders for interpreting an eclipse. In the order modelled here, delay belongs to the entry and haste to the exit. Reversing the time reverses the answer about delay, while the noun for the nations remains the same in both clauses of the quotation.",
+    "proof": "theorem signs (entry : Bool)\n    (noun : String) :\n    (EclipseOmens.paragraph12[38]? = some noun ∧ EclipseOmens.paragraph12[47]? = some noun ∧\n      EclipseOmens.slow entry = true ∧ EclipseOmens.slow (!entry) ≠ true) ↔\n    noun = \"הגוים\" ∧ entry = true := by\n  have a : EclipseOmens.paragraph12[38]? = some \"הגוים\" := rfl\n  have b : EclipseOmens.paragraph12[47]? = some \"הגוים\" := rfl\n  rw [a,b,Option.some.injEq,(EclipseOmens.textualCase entry).2,Ne,(EclipseOmens.textualCase (!entry)).2]\n  cases entry <;> simp [eq_comm]",
+    "type": "(entry : Bool)\n    (noun : String) :\n    (EclipseOmens.paragraph12[38]? = some noun ∧ EclipseOmens.paragraph12[47]? = some noun ∧\n      EclipseOmens.slow entry = true ∧ EclipseOmens.slow (!entry) ≠ true) ↔\n    noun = \"הגוים\" ∧ entry = true",
+    "direct": [],
+    "links": [
+      "Talmud.EclipseOmens.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsOfLament.lean#L14",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsOfLament.dyingKing",
+    "people": [
+      "jeremiah",
+      "josiah"
+    ],
+    "refs": [
+      "Lam.1.18",
+      "Lam.4.20",
+      "2Ch.35.23",
+      "2Ch.35.24",
+      "2Ch.35.25"
+    ],
+    "title": "Which of the two laments does Jeremias hear before speaking over Josias?",
+    "note": "The account in Taanit 22b puts the confession of justice on the lips of the dying king. Jeremias then begins the lament about the breath of our mouth. The order of the words is taken from the Talmud passage. Chronicles records the wound, death and lamentation.",
+    "proof": "theorem dyingKing (complaint : Talmud.Person → Bool)\n    (heard : List String) :\n    (JeremiahAndTheWolves.inPassage Catalog.jeremiah = true ∧\n      (JeremiahAndTheWolves.words.drop 29).take 6 = heard ∧\n      heard ≠ (JeremiahAndTheWolves.words.drop 42).take 4 ∧\n      JeremiahAndTheWolves.justifiesJudgment true (complaint Catalog.josiah) = true) ↔\n    heard = [\"צדיק\",\"הוא\",\"ה'\",\"כי\",\"פיהו\",\"מריתי\"] ∧ complaint Catalog.josiah = false := by\n  have h := JeremiahAndTheWolves.textualCase (complaint Catalog.josiah)\n  have j : JeremiahAndTheWolves.inPassage Catalog.jeremiah = true := h.1.1\n  rw [j,h.1.2.2.2,h.2]\n  constructor\n  · rintro ⟨_,a,_,b⟩\n    exact ⟨a.symm,by simpa using b⟩\n  · rintro ⟨rfl,e⟩\n    rw [e]\n    exact ⟨rfl,rfl,by decide,rfl⟩",
+    "type": "(complaint : Talmud.Person → Bool)\n    (heard : List String) :\n    (JeremiahAndTheWolves.inPassage Catalog.jeremiah = true ∧\n      (JeremiahAndTheWolves.words.drop 29).take 6 = heard ∧\n      heard ≠ (JeremiahAndTheWolves.words.drop 42).take 4 ∧\n      JeremiahAndTheWolves.justifiesJudgment true (complaint Catalog.josiah) = true) ↔\n    heard = [\"צדיק\",\"הוא\",\"ה'\",\"כי\",\"פיהו\",\"מריתי\"] ∧ complaint Catalog.josiah = false",
+    "direct": [
+      "jeremiah",
+      "josiah"
+    ],
+    "links": [
+      "Talmud.JeremiahAndTheWolves.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsOfLament.lean#L26",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "theorem": "Bible.WordsOfLament.beforeStudy",
+    "people": [],
+    "refs": [
+      "Jer.9.12",
+      "Jer.9.13"
+    ],
+    "title": "Which response to the question about the ruined land occurs in both discussions?",
+    "note": "Nedarim 81a distinguishes the question to the sages and prophets from the answer in the next verse. Bava Metzia 85b also relates it to the omission of a blessing before study. Even if both human attempts are allowed to vary, the explanation in these models requires the divine answer and the omission.",
+    "proof": "theorem beforeStudy (answer blessed : Bool) :\n    (∀ sages prophets, TorahBlessingExplanation.explained sages prophets answer = true ∧\n      TorahBlessingAndHumility.blessedFirst blessed = false) ↔ answer = true ∧ blessed = false := by\n  constructor\n  · intro h\n    exact ⟨(TorahBlessingExplanation.consequence false false answer).2.mp (h false false).1,\n      (TorahBlessingAndHumility.textualCase blessed).2.mp (h false false).2⟩\n  · rintro ⟨a,b⟩ s p\n    exact ⟨(TorahBlessingExplanation.consequence s p answer).2.mpr a,\n      (TorahBlessingAndHumility.textualCase blessed).2.mpr b⟩",
+    "type": "(answer blessed : Bool) :\n    (∀ sages prophets, TorahBlessingExplanation.explained sages prophets answer = true ∧\n      TorahBlessingAndHumility.blessedFirst blessed = false) ↔ answer = true ∧ blessed = false",
+    "direct": [],
+    "links": [
+      "Talmud.TorahBlessingAndHumility.textualCase",
+      "Talmud.TorahBlessingExplanation.consequence"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsOfLament.lean#L45",
+    "axioms": []
+  },
+  {
+    "theorem": "Bible.WordsOfLament.twoGlosses",
+    "people": [
+      "israel"
+    ],
+    "refs": [
+      "Lam.1.10",
+      "Lam.1.17"
+    ],
+    "title": "Whose example follows the quotation about the enemies around Jacob?",
+    "note": "Yevamot 16b first discusses what the enemy reached for in the sanctuary. The later quotation names Jacob. Taking the speakers in the two parts separately puts Rabbi Yonatan before that second quotation and leaves Rav as the sole author of the example after it.",
+    "proof": "theorem twoGlosses (before after : Talmud.Person) :\n    (TwoLamentationsGlosses.inPassage Catalog.israel = true ∧\n      (TwoLamentationsGlosses.readings.filter fun x => x.2 < 30).map Prod.fst = [before] ∧\n      (TwoLamentationsGlosses.readings.filter fun x => x.2 > 56).map Prod.fst = [after]) ↔\n    before = Talmud.Catalog.«rabbi-yonatan» ∧ after = Talmud.Catalog.rav := by\n  have j : TwoLamentationsGlosses.inPassage Catalog.israel = true := TwoLamentationsGlosses.textualCase.1.2.2.2.1\n  rw [j,TwoLamentationsGlosses.consequence.2.1,TwoLamentationsGlosses.textualCase.2]\n  simp [eq_comm]",
+    "type": "(before after : Talmud.Person) :\n    (TwoLamentationsGlosses.inPassage Catalog.israel = true ∧\n      (TwoLamentationsGlosses.readings.filter fun x => x.2 < 30).map Prod.fst = [before] ∧\n      (TwoLamentationsGlosses.readings.filter fun x => x.2 > 56).map Prod.fst = [after]) ↔\n    before = Talmud.Catalog.«rabbi-yonatan» ∧ after = Talmud.Catalog.rav",
+    "direct": [
+      "israel"
+    ],
+    "links": [
+      "Talmud.TwoLamentationsGlosses.consequence",
+      "Talmud.TwoLamentationsGlosses.textualCase"
+    ],
+    "url": "https://github.com/firstpair/verifiedbible/blob/main/Bible/WordsOfLament.lean#L58",
+    "axioms": [
+      "propext"
+    ]
   },
   {
     "theorem": "Bible.Zechariah.fast",

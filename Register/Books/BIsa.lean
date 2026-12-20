@@ -9,6 +9,7 @@ import Bible.ActsStephen
 import Bible.AmosAgreements
 import Bible.ApocalypseAgreements
 import Bible.BalaamAgreements
+import Bible.BlessingsAndReturn
 import Bible.BorderStreams
 import Bible.BreadAndBasin
 import Bible.Comparisons
@@ -42,6 +43,7 @@ import Bible.IsaiahAgreements
 import Bible.IsaiahCity
 import Bible.IsaiahCoasts
 import Bible.IsaiahGlory
+import Bible.IsaiahInDiscussion
 import Bible.IsaiahInvitation
 import Bible.IsaiahIslands
 import Bible.IsaiahPools
@@ -106,6 +108,7 @@ import Bible.Unless
 import Bible.WaterWitnesses
 import Bible.Waters
 import Bible.Wisdom
+import Bible.WordsInThePsalms
 
 namespace Bible.Register.BIsa
 
@@ -187,15 +190,15 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.IsaiahVision.elders, []⟩,
   ⟨reading% Bible.IsaiahVision.elders, []⟩,
   ⟨reading% Bible.IsaiahVision.elders, []⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.scent, [reading% Bible.IsaiahVision.ornaments]⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.scent, [reading% Bible.IsaiahVision.ornaments]⟩,
   ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
   ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
   ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
   ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
   ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
   ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
-  ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
-  ⟨reading% Bible.IsaiahVision.ornaments, []⟩,
-  ⟨reading% Bible.IsaiahTalmudOne.zionDaughters, [reading% Bible.IsaiahVision.ornaments]⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.scent, [reading% Bible.IsaiahTalmudOne.zionDaughters, reading% Bible.IsaiahVision.ornaments]⟩,
   ⟨reading% Bible.IsaiahVision.bereavement, []⟩,
   ⟨reading% Bible.IsaiahTalmudOne.groundPotBack, [reading% Bible.IsaiahVision.bereavement]⟩
 ]
@@ -448,7 +451,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.IsaiahRemnant.burial, [reading% Bible.IsaiahRemnant.succession]⟩,
   ⟨reading% Bible.IsaiahRemnant.succession, []⟩,
   ⟨reading% Bible.IsaiahRemnant.succession, []⟩,
-  ⟨reading% Bible.IsaiahAgreements.dust, [reading% Bible.IsaiahAgreements.broom, reading% Bible.IsaiahRemnant.succession]⟩,
+  ⟨reading% Bible.IsaiahAgreements.dust, [reading% Bible.IsaiahAgreements.broom, reading% Bible.IsaiahRemnant.succession, reading% Bible.WordsInThePsalms.burden]⟩,
   ⟨reading% Bible.IsaiahRemnant.oath, []⟩,
   ⟨reading% Bible.IsaiahRemnant.oath, []⟩,
   ⟨reading% Bible.IsaiahRemnant.oath, []⟩,
@@ -631,7 +634,7 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.IsaiahCity.few, []⟩,
   ⟨reading% Bible.IsaiahCity.streets, []⟩,
   ⟨reading% Bible.IsaiahCity.streets, []⟩,
-  ⟨reading% Bible.HoseaAgreements.song, [reading% Bible.IsaiahCity.streets, reading% Bible.IsaiahTalmudOne.sanhedrinCeased]⟩,
+  ⟨reading% Bible.HoseaAgreements.song, [reading% Bible.IsaiahCity.streets, reading% Bible.IsaiahTalmudOne.sanhedrinCeased, reading% Bible.WordsInThePsalms.faithful]⟩,
   ⟨reading% Bible.IsaiahCity.streets, []⟩,
   ⟨reading% Bible.IsaiahCity.streets, []⟩,
   ⟨reading% Bible.IsaiahCity.streets, []⟩,
@@ -807,7 +810,7 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.IsaiahCity.sword, []⟩,
   ⟨reading% Bible.IsaiahCity.sword, []⟩,
   ⟨reading% Bible.IsaiahCity.sword, []⟩,
-  ⟨reading% Bible.IsaiahCity.sword, []⟩
+  ⟨reading% Bible.IsaiahCity.sword, [reading% Bible.IsaiahInDiscussion.seaAndCity]⟩
 ]
 
 def chapter32 : Array Bundle := #[
@@ -1082,7 +1085,7 @@ def chapter42 : Array Bundle := #[
   ⟨reading% Bible.IsaiahWitnesses.observing, []⟩,
   ⟨reading% Bible.IsaiahWitnesses.observing, []⟩,
   ⟨reading% Bible.IsaiahWitnesses.observing, []⟩,
-  ⟨reading% Bible.IsaiahWitnesses.observing, [reading% Bible.OneSamuelAgreements.scales]⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.greatHouse, [reading% Bible.IsaiahWitnesses.observing, reading% Bible.OneSamuelAgreements.scales]⟩,
   ⟨reading% Bible.IsaiahWitnesses.spoiled, []⟩,
   ⟨reading% Bible.IsaiahWitnesses.spoiled, []⟩,
   ⟨reading% Bible.IsaiahWitnesses.spoiled, []⟩,
@@ -1103,7 +1106,7 @@ def chapter43 : Array Bundle := #[
   ⟨reading% Bible.IsaiahWitnesses.witness, []⟩,
   ⟨reading% Bible.IsaiahWitnesses.witness, [reading% Bible.MicahAgreements.witnesses]⟩,
   ⟨reading% Bible.IsaiahWitnesses.witness, []⟩,
-  ⟨reading% Bible.IsaiahWitnesses.ships, [reading% Bible.ShipAccounts.home, reading% Bible.ShipAgreements.exiles, reading% Bible.ShipNames.prestige]⟩,
+  ⟨reading% Bible.BlessingsAndReturn.returnFromExile, [reading% Bible.IsaiahWitnesses.ships, reading% Bible.ShipAccounts.home, reading% Bible.ShipAgreements.exiles, reading% Bible.ShipNames.prestige]⟩,
   ⟨reading% Bible.IsaiahWitnesses.ships, []⟩,
   ⟨reading% Bible.IsaiahIslands.precedents, [reading% Bible.IsaiahIslands.newPath, reading% Bible.IsaiahWitnesses.ships, reading% Bible.IsaiahWitnesses.twoWays]⟩,
   ⟨reading% Bible.IsaiahWitnesses.ships, [reading% Bible.IsaiahWitnesses.twoWays]⟩,
@@ -1152,7 +1155,7 @@ def chapter44 : Array Bundle := #[
 ]
 
 def chapter45 : Array Bundle := #[
-  ⟨reading% Bible.IsaiahWitnesses.called, []⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.commission, [reading% Bible.IsaiahWitnesses.called]⟩,
   ⟨reading% Bible.IsaiahWitnesses.called, []⟩,
   ⟨reading% Bible.IsaiahWitnesses.called, []⟩,
   ⟨reading% Bible.IsaiahWitnesses.called, []⟩,
@@ -1230,7 +1233,7 @@ def chapter48 : Array Bundle := #[
   ⟨reading% Bible.IsaiahReturn.commission, []⟩,
   ⟨reading% Bible.IsaiahReturn.commission, []⟩,
   ⟨reading% Bible.IsaiahReturn.commission, []⟩,
-  ⟨reading% Bible.IsaiahReturn.commission, [reading% Bible.IsaiahReturn.river]⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.road, [reading% Bible.IsaiahReturn.commission, reading% Bible.IsaiahReturn.river]⟩,
   ⟨reading% Bible.IsaiahAgreements.wait, [reading% Bible.IsaiahIslands.peace, reading% Bible.IsaiahReturn.river]⟩,
   ⟨reading% Bible.IsaiahReturn.river, []⟩,
   ⟨reading% Bible.IsaiahReturn.rock, []⟩,
@@ -1246,7 +1249,7 @@ def chapter49 : Array Bundle := #[
   ⟨reading% Bible.IsaiahReturn.servant, []⟩,
   ⟨reading% Bible.ActsPisidia.light, [reading% Bible.IsaiahReturn.servant]⟩,
   ⟨reading% Bible.IsaiahReturn.prisoners, []⟩,
-  ⟨reading% Bible.HoseaAgreements.appointed, [reading% Bible.IsaiahReturn.prisoners, reading% Bible.SecondCorinthAgreements.occasion, reading% Bible.SecondCorinthMinistry.nowTime]⟩,
+  ⟨reading% Bible.HoseaAgreements.appointed, [reading% Bible.IsaiahInDiscussion.favour, reading% Bible.IsaiahReturn.prisoners, reading% Bible.SecondCorinthAgreements.occasion, reading% Bible.SecondCorinthMinistry.nowTime]⟩,
   ⟨reading% Bible.IsaiahReturn.prisoners, []⟩,
   ⟨reading% Bible.ApocalypseAgreements.heat, [reading% Bible.IsaiahAgreements.meal, reading% Bible.IsaiahAgreements.seasons, reading% Bible.IsaiahIslands.directions, reading% Bible.IsaiahReturn.prisoners, reading% Bible.IsaiahReturn.south]⟩,
   ⟨reading% Bible.IsaiahReturn.south, []⟩,
@@ -1501,8 +1504,8 @@ def chapter62 : Array Bundle := #[
   ⟨reading% Bible.IsaiahGlory.names, []⟩,
   ⟨reading% Bible.IsaiahGlory.names, []⟩,
   ⟨reading% Bible.IsaiahGlory.names, []⟩,
-  ⟨reading% Bible.IsaiahGlory.watch, []⟩,
-  ⟨reading% Bible.IsaiahGlory.watch, []⟩,
+  ⟨reading% Bible.IsaiahGlory.watch, [reading% Bible.WordsInThePsalms.watch]⟩,
+  ⟨reading% Bible.IsaiahGlory.watch, [reading% Bible.WordsInThePsalms.watch]⟩,
   ⟨reading% Bible.IsaiahGlory.vintage, []⟩,
   ⟨reading% Bible.IsaiahGlory.vintage, []⟩,
   ⟨reading% Bible.IsaiahGlory.sought, []⟩,
@@ -1576,7 +1579,7 @@ def chapter65 : Array Bundle := #[
 ]
 
 def chapter66 : Array Bundle := #[
-  ⟨reading% Bible.ActsStephen.house, [reading% Bible.IsaiahGlory.house]⟩,
+  ⟨reading% Bible.ActsStephen.house, [reading% Bible.IsaiahGlory.house, reading% Bible.IsaiahInDiscussion.footstool]⟩,
   ⟨reading% Bible.ActsStephen.house, [reading% Bible.IsaiahGlory.house]⟩,
   ⟨reading% Bible.IsaiahGlory.house, []⟩,
   ⟨reading% Bible.IsaiahGlory.house, []⟩,

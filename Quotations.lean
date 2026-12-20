@@ -2504,6 +2504,12 @@ those of the respective Talmud models, not independent biblical claims. -/
 namespace Bible.Quotations
 private def holds {P : Prop} (_ : P) : Prop := P
 
+/-- Check the two written forms independently, just before the exact words. -/
+private def afterAbbreviation (verse source : List String) (vi si : Nat)
+    (initial : List String) : Prop :=
+  (verse.drop vi).take (initial.length + 1) = initial ++ ["יהוה"] ∧
+  (source.drop si).take (initial.length + 1) = initial ++ ["ה'"]
+
 private def verse_1Ch_1_27 : List String := ["אברם", "הוא", "אברהם"]
 
 theorem shared_ContinuityInTheThreeVerses_words_5 (q : List String) :
@@ -2539,6 +2545,14 @@ theorem shared_SongFromServiceThatNeedsService_paragraph16_8 (q : List String) :
     (Talmud.SongFromServiceThatNeedsService.paragraph16.drop 8).take 3 = q ∧
     holds (@Talmud.SongFromServiceThatNeedsService.textualCase) ∧ holds (@Talmud.SongFromServiceThatNeedsService.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SongFromServiceThatNeedsService.textualCase, @Talmud.SongFromServiceThatNeedsService.consequence⟩, fun h => h.1⟩
+
+private def verse_1Ch_16_36 : List String := ["ברוך", "יהוה", "אלהי", "ישראל", "מן", "העולם", "ועד", "העלם", "ויאמרו", "כל", "העם", "אמן", "והלל", "ליהוה"]
+
+theorem shared_EzraMagnifiesTheName_words_29 (q : List String) :
+    (verse_1Ch_16_36.drop 2).take 5 = q ↔
+    (Talmud.EzraMagnifiesTheName.words.drop 29).take 5 = q ∧
+    afterAbbreviation verse_1Ch_16_36 Talmud.EzraMagnifiesTheName.words 0 27 ["ברוך"] ∧ holds (@Talmud.EzraMagnifiesTheName.textualCase) ∧ holds (@Talmud.EzraMagnifiesTheName.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.EzraMagnifiesTheName.textualCase, @Talmud.EzraMagnifiesTheName.consequence⟩, fun h => h.1⟩
 
 private def verse_1Ch_17_21 : List String := ["ומי", "כעמך", "ישראל", "גוי", "אחד", "בארץ", "אשר", "הלך", "האלהים", "לפדות", "לו", "עם", "לשום", "לך", "שם", "גדלות", "ונראות", "לגרש", "מפני", "עמך", "אשר", "פדית", "ממצרים", "גוים"]
 
@@ -2736,6 +2750,20 @@ theorem shared_PharaohsAstrologersAndJeroboam_paragraph11_11 (q : List String) :
     holds (@Talmud.PharaohsAstrologersAndJeroboam.textualCase) ∧ holds (@Talmud.PharaohsAstrologersAndJeroboam.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.PharaohsAstrologersAndJeroboam.textualCase, @Talmud.PharaohsAstrologersAndJeroboam.consequence⟩, fun h => h.1⟩
 
+private def verse_1Ki_14_15 : List String := ["והכה", "יהוה", "את", "ישראל", "כאשר", "ינוד", "הקנה", "במים", "ונתש", "את", "ישראל", "מעל", "האדמה", "הטובה", "הזאת", "אשר", "נתן", "לאבותיהם", "וזרם", "מעבר", "לנהר", "יען", "אשר", "עשו", "את", "אשריהם", "מכעיסים", "את", "יהוה"]
+
+theorem shared_AhijahsCurseAndBalaamsBlessing_words_6 (q : List String) :
+    (verse_1Ki_14_15.drop 2).take 6 = q ↔
+    (Talmud.AhijahsCurseAndBalaamsBlessing.words.drop 6).take 6 = q ∧
+    afterAbbreviation verse_1Ki_14_15 Talmud.AhijahsCurseAndBalaamsBlessing.words 0 4 ["והכה"] ∧ holds (@Talmud.AhijahsCurseAndBalaamsBlessing.textualCase) ∧ holds (@Talmud.AhijahsCurseAndBalaamsBlessing.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.AhijahsCurseAndBalaamsBlessing.textualCase, @Talmud.AhijahsCurseAndBalaamsBlessing.consequence⟩, fun h => h.1⟩
+
+theorem shared_AhijahsCurseBetterThanBalaamsBlessing_words_42 (q : List String) :
+    (verse_1Ki_14_15.drop 2).take 6 = q ↔
+    (Talmud.AhijahsCurseBetterThanBalaamsBlessing.words.drop 42).take 6 = q ∧
+    afterAbbreviation verse_1Ki_14_15 Talmud.AhijahsCurseBetterThanBalaamsBlessing.words 0 40 ["והכה"] ∧ holds (@Talmud.AhijahsCurseBetterThanBalaamsBlessing.textualCase) ∧ holds (@Talmud.AhijahsCurseBetterThanBalaamsBlessing.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.AhijahsCurseBetterThanBalaamsBlessing.textualCase, @Talmud.AhijahsCurseBetterThanBalaamsBlessing.consequence⟩, fun h => h.1⟩
+
 private def verse_1Ki_15_18 : List String := ["ויקח", "אסא", "את", "כל", "הכסף", "והזהב", "הנותרים", "באוצרות", "בית", "יהוה", "ואת", "אוצרות", "בית", "מלך", "המלך", "ויתנם", "ביד", "עבדיו", "וישלחם", "המלך", "אסא", "אל", "בן", "הדד", "בן", "טברמן", "בן", "חזיון", "מלך", "ארם", "הישב", "בדמשק", "לאמר"]
 
 theorem shared_AsaLetterLineage_words_24 (q : List String) :
@@ -2827,6 +2855,14 @@ theorem shared_SixFiresAndTheSmoke_paragraph9_19 (q : List String) :
     (Talmud.SixFiresAndTheSmoke.paragraph9.drop 19).take 5 = q ∧
     holds (@Talmud.SixFiresAndTheSmoke.textualCase) ∧ holds (@Talmud.SixFiresAndTheSmoke.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SixFiresAndTheSmoke.textualCase, @Talmud.SixFiresAndTheSmoke.consequence⟩, fun h => h.1⟩
+
+private def verse_1Ki_18_46 : List String := ["ויד", "יהוה", "היתה", "אל", "אליהו", "וישנס", "מתניו", "וירץ", "לפני", "אחאב", "עד", "באכה", "יזרעאלה"]
+
+theorem shared_ShushanGateAndTheFearOfKingship_paragraph12_11 (q : List String) :
+    (verse_1Ki_18_46.drop 2).take 10 = q ↔
+    (Talmud.ShushanGateAndTheFearOfKingship.paragraph12.drop 11).take 10 = q ∧
+    afterAbbreviation verse_1Ki_18_46 Talmud.ShushanGateAndTheFearOfKingship.paragraph12 0 9 ["ויד"] ∧ holds (@Talmud.ShushanGateAndTheFearOfKingship.textualCase) ∧ holds (@Talmud.ShushanGateAndTheFearOfKingship.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.ShushanGateAndTheFearOfKingship.textualCase, @Talmud.ShushanGateAndTheFearOfKingship.consequence⟩, fun h => h.1⟩
 
 private def verse_1Ki_19_11 : List String := ["ויאמר", "צא", "ועמדת", "בהר", "לפני", "יהוה", "והנה", "יהוה", "עבר", "ורוח", "גדולה", "וחזק", "מפרק", "הרים", "ומשבר", "סלעים", "לפני", "יהוה", "לא", "ברוח", "יהוה", "ואחר", "הרוח", "רעש", "לא", "ברעש", "יהוה"]
 
@@ -3053,6 +3089,14 @@ theorem shared_FacingJerusalemAndPrayingEarly_paragraph9_74 (q : List String) :
     (Talmud.FacingJerusalemAndPrayingEarly.paragraph9.drop 74).take 4 = q ∧
     holds (@Talmud.FacingJerusalemAndPrayingEarly.textualCase) ∧ holds (@Talmud.FacingJerusalemAndPrayingEarly.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.FacingJerusalemAndPrayingEarly.textualCase, @Talmud.FacingJerusalemAndPrayingEarly.consequence⟩, fun h => h.1⟩
+
+private def verse_1Ki_8_44 : List String := ["כי", "יצא", "עמך", "למלחמה", "על", "איבו", "בדרך", "אשר", "תשלחם", "והתפללו", "אל", "יהוה", "דרך", "העיר", "אשר", "בחרת", "בה", "והבית", "אשר", "בנתי", "לשמך"]
+
+theorem shared_FacingJerusalemAndPrayingEarly_paragraph9_35 (q : List String) :
+    (verse_1Ki_8_44.drop 12).take 4 = q ↔
+    (Talmud.FacingJerusalemAndPrayingEarly.paragraph9.drop 35).take 4 = q ∧
+    afterAbbreviation verse_1Ki_8_44 Talmud.FacingJerusalemAndPrayingEarly.paragraph9 9 32 ["והתפללו", "אל"] ∧ holds (@Talmud.FacingJerusalemAndPrayingEarly.textualCase) ∧ holds (@Talmud.FacingJerusalemAndPrayingEarly.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.FacingJerusalemAndPrayingEarly.textualCase, @Talmud.FacingJerusalemAndPrayingEarly.consequence⟩, fun h => h.1⟩
 
 private def verse_1Ki_8_48 : List String := ["ושבו", "אליך", "בכל", "לבבם", "ובכל", "נפשם", "בארץ", "איביהם", "אשר", "שבו", "אתם", "והתפללו", "אליך", "דרך", "ארצם", "אשר", "נתתה", "לאבותם", "העיר", "אשר", "בחרת", "והבית", "אשר", "בנית", "בניתי", "לשמך"]
 
@@ -3568,6 +3612,14 @@ theorem shared_ManassehReignedFiftyFive_words_21 (q : List String) :
     holds (@Talmud.ManassehReignedFiftyFive.textualCase) ∧ holds (@Talmud.ManassehReignedFiftyFive.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ManassehReignedFiftyFive.textualCase, @Talmud.ManassehReignedFiftyFive.consequence⟩, fun h => h.1⟩
 
+private def verse_2Ch_33_10 : List String := ["וידבר", "יהוה", "אל", "מנשה", "ואל", "עמו", "ולא", "הקשיבו"]
+
+theorem shared_HezekiahTeachingManasseh_words_49 (q : List String) :
+    (verse_2Ch_33_10.drop 2).take 6 = q ↔
+    (Talmud.HezekiahTeachingManasseh.words.drop 49).take 6 = q ∧
+    afterAbbreviation verse_2Ch_33_10 Talmud.HezekiahTeachingManasseh.words 0 47 ["וידבר"] ∧ holds (@Talmud.HezekiahTeachingManasseh.textualCase) ∧ holds (@Talmud.HezekiahTeachingManasseh.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.HezekiahTeachingManasseh.textualCase, @Talmud.HezekiahTeachingManasseh.consequence⟩, fun h => h.1⟩
+
 private def verse_2Ch_33_23 : List String := ["ולא", "נכנע", "מלפני", "יהוה", "כהכנע", "מנשה", "אביו", "כי", "הוא", "אמון", "הרבה", "אשמה"]
 
 theorem shared_AmonAndJehoiakimProvocations_paragraph11_10 (q : List String) :
@@ -3607,6 +3659,14 @@ theorem shared_FacingJerusalemAndPrayingEarly_paragraph9_54 (q : List String) :
     (Talmud.FacingJerusalemAndPrayingEarly.paragraph9.drop 54).take 4 = q ∧
     holds (@Talmud.FacingJerusalemAndPrayingEarly.textualCase) ∧ holds (@Talmud.FacingJerusalemAndPrayingEarly.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.FacingJerusalemAndPrayingEarly.textualCase, @Talmud.FacingJerusalemAndPrayingEarly.consequence⟩, fun h => h.1⟩
+
+private def verse_2Ch_6_42 : List String := ["יהוה", "אלהים", "אל", "תשב", "פני", "משיחיך", "זכרה", "לחסדי", "דויד", "עבדך"]
+
+theorem shared_SolomonsAppealForDavidsSake_words_85 (q : List String) :
+    (verse_2Ch_6_42.drop 1).take 4 = q ↔
+    (Talmud.SolomonsAppealForDavidsSake.words.drop 85).take 4 = q ∧
+    afterAbbreviation verse_2Ch_6_42 Talmud.SolomonsAppealForDavidsSake.words 0 84 [] ∧ holds (@Talmud.SolomonsAppealForDavidsSake.textualCase) ∧ holds (@Talmud.SolomonsAppealForDavidsSake.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.SolomonsAppealForDavidsSake.textualCase, @Talmud.SolomonsAppealForDavidsSake.consequence⟩, fun h => h.1⟩
 
 private def verse_2Ki_10_22 : List String := ["ויאמר", "לאשר", "על", "המלתחה", "הוצא", "לבוש", "לכל", "עבדי", "הבעל", "ויצא", "להם", "המלבוש"]
 
@@ -3663,6 +3723,14 @@ theorem shared_SalamanderSavedHezekiah_paragraph16_34 (q : List String) :
     (Talmud.SalamanderSavedHezekiah.paragraph16.drop 34).take 4 = q ∧
     holds (@Talmud.SalamanderSavedHezekiah.textualCase) ∧ holds (@Talmud.SalamanderSavedHezekiah.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SalamanderSavedHezekiah.textualCase, @Talmud.SalamanderSavedHezekiah.consequence⟩, fun h => h.1⟩
+
+private def verse_2Ki_18_25 : List String := ["עתה", "המבלעדי", "יהוה", "עליתי", "על", "המקום", "הזה", "להשחתו", "יהוה", "אמר", "אלי", "עלה", "על", "הארץ", "הזאת", "והשחיתה"]
+
+theorem shared_DespisingTheWatersOfShiloah_paragraph4_13 (q : List String) :
+    (verse_2Ki_18_25.drop 3).take 4 = q ↔
+    (Talmud.DespisingTheWatersOfShiloah.paragraph4.drop 13).take 4 = q ∧
+    afterAbbreviation verse_2Ki_18_25 Talmud.DespisingTheWatersOfShiloah.paragraph4 0 10 ["עתה", "המבלעדי"] ∧ holds (@Talmud.DespisingTheWatersOfShiloah.textualCase) ∧ holds (@Talmud.DespisingTheWatersOfShiloah.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.DespisingTheWatersOfShiloah.textualCase, @Talmud.DespisingTheWatersOfShiloah.consequence⟩, fun h => h.1⟩
 
 private def verse_2Ki_18_4 : List String := ["הוא", "הסיר", "את", "הבמות", "ושבר", "את", "המצבת", "וכרת", "את", "האשרה", "וכתת", "נחש", "הנחשת", "אשר", "עשה", "משה", "כי", "עד", "הימים", "ההמה", "היו", "בני", "ישראל", "מקטרים", "לו", "ויקרא", "לו", "נחשתן"]
 
@@ -6522,6 +6590,12 @@ theorem shared_EarPegReading_paragraph14_8 (q : List String) :
 
 private def verse_Deu_23_15 : List String := ["כי", "יהוה", "אלהיך", "מתהלך", "בקרב", "מחנך", "להצילך", "ולתת", "איביך", "לפניך", "והיה", "מחניך", "קדוש", "ולא", "יראה", "בך", "ערות", "דבר", "ושב", "מאחריך"]
 
+theorem shared_PresenceBeforeSin_paragraph12_20 (q : List String) :
+    (verse_Deu_23_15.drop 2).take 3 = q ↔
+    (Talmud.PresenceBeforeSin.paragraph12.drop 20).take 3 = q ∧
+    afterAbbreviation verse_Deu_23_15 Talmud.PresenceBeforeSin.paragraph12 0 18 ["כי"] ∧ holds (@Talmud.PresenceBeforeSin.textualCase) ∧ holds (@Talmud.PresenceBeforeSin.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.PresenceBeforeSin.textualCase, @Talmud.PresenceBeforeSin.consequence⟩, fun h => h.1⟩
+
 theorem shared_PresenceBeforeSin_paragraph12_33 (q : List String) :
     (verse_Deu_23_15.drop 13).take 7 = q ↔
     (Talmud.PresenceBeforeSin.paragraph12.drop 33).take 7 = q ∧
@@ -7180,6 +7254,12 @@ theorem shared_TwoVersesTwoTefillinDetails_words_3 (q : List String) :
 
 private def verse_Deu_28_12 : List String := ["יפתח", "יהוה", "לך", "את", "אוצרו", "הטוב", "את", "השמים", "לתת", "מטר", "ארצך", "בעתו", "ולברך", "את", "כל", "מעשה", "ידך", "והלוית", "גוים", "רבים", "ואתה", "לא", "תלוה"]
 
+theorem shared_RainForOneSustenanceForMany_words_17 (q : List String) :
+    (verse_Deu_28_12.drop 2).take 4 = q ↔
+    (Talmud.RainForOneSustenanceForMany.words.drop 17).take 4 = q ∧
+    afterAbbreviation verse_Deu_28_12 Talmud.RainForOneSustenanceForMany.words 0 15 ["יפתח"] ∧ holds (@Talmud.RainForOneSustenanceForMany.textualCase) ∧ holds (@Talmud.RainForOneSustenanceForMany.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.RainForOneSustenanceForMany.textualCase, @Talmud.RainForOneSustenanceForMany.consequence⟩, fun h => h.1⟩
+
 theorem shared_SabbathSunAndRainBlessing_words_33 (q : List String) :
     (verse_Deu_28_12.drop 8).take 8 = q ↔
     (Talmud.SabbathSunAndRainBlessing.words.drop 33).take 8 = q ∧
@@ -7332,6 +7412,14 @@ theorem shared_FourDeedsAndPursuit_paragraph6_30 (q : List String) :
     holds (@Talmud.FourDeedsAndPursuit.textualCase) ∧ holds (@Talmud.FourDeedsAndPursuit.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.FourDeedsAndPursuit.textualCase, @Talmud.FourDeedsAndPursuit.consequence⟩, fun h => h.1⟩
 
+private def verse_Deu_30_3 : List String := ["ושב", "יהוה", "אלהיך", "את", "שבותך", "ורחמך", "ושב", "וקבצך", "מכל", "העמים", "אשר", "הפיצך", "יהוה", "אלהיך", "שמה"]
+
+theorem shared_PresenceExiledWithIsrael_words_56 (q : List String) :
+    (verse_Deu_30_3.drop 2).take 3 = q ↔
+    (Talmud.PresenceExiledWithIsrael.words.drop 56).take 3 = q ∧
+    afterAbbreviation verse_Deu_30_3 Talmud.PresenceExiledWithIsrael.words 0 54 ["ושב"] ∧ holds (@Talmud.PresenceExiledWithIsrael.textualCase) ∧ holds (@Talmud.PresenceExiledWithIsrael.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.PresenceExiledWithIsrael.textualCase, @Talmud.PresenceExiledWithIsrael.consequence⟩, fun h => h.1⟩
+
 private def verse_Deu_31_14 : List String := ["ויאמר", "יהוה", "אל", "משה", "הן", "קרבו", "ימיך", "למות", "קרא", "את", "יהושע", "והתיצבו", "באהל", "מועד", "ואצונו", "וילך", "משה", "ויהושע", "ויתיצבו", "באהל", "מועד"]
 
 theorem shared_DaysAndYearsOfDeath_paragraph7_7 (q : List String) :
@@ -7339,6 +7427,14 @@ theorem shared_DaysAndYearsOfDeath_paragraph7_7 (q : List String) :
     (Talmud.DaysAndYearsOfDeath.paragraph7.drop 7).take 4 = q ∧
     holds (@Talmud.DaysAndYearsOfDeath.textualCase) ∧ holds (@Talmud.DaysAndYearsOfDeath.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.DaysAndYearsOfDeath.textualCase, @Talmud.DaysAndYearsOfDeath.consequence⟩, fun h => h.1⟩
+
+private def verse_Deu_31_16 : List String := ["ויאמר", "יהוה", "אל", "משה", "הנך", "שכב", "עם", "אבתיך", "וקם", "העם", "הזה", "וזנה", "אחרי", "אלהי", "נכר", "הארץ", "אשר", "הוא", "בא", "שמה", "בקרבו", "ועזבני", "והפר", "את", "בריתי", "אשר", "כרתי", "אתו"]
+
+theorem shared_ResurrectionFromTorahProphetsWritings_paragraph9_8 (q : List String) :
+    (verse_Deu_31_16.drop 2).take 3 = q ↔
+    (Talmud.ResurrectionFromTorahProphetsWritings.paragraph9.drop 8).take 3 = q ∧
+    afterAbbreviation verse_Deu_31_16 Talmud.ResurrectionFromTorahProphetsWritings.paragraph9 0 6 ["ויאמר"] ∧ holds (@Talmud.ResurrectionFromTorahProphetsWritings.textualCase) ∧ holds (@Talmud.ResurrectionFromTorahProphetsWritings.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.ResurrectionFromTorahProphetsWritings.textualCase, @Talmud.ResurrectionFromTorahProphetsWritings.consequence⟩, fun h => h.1⟩
 
 private def verse_Deu_31_17 : List String := ["וחרה", "אפי", "בו", "ביום", "ההוא", "ועזבתים", "והסתרתי", "פני", "מהם", "והיה", "לאכל", "ומצאהו", "רעות", "רבות", "וצרות", "ואמר", "ביום", "ההוא", "הלא", "על", "כי", "אין", "אלהי", "בקרבי", "מצאוני", "הרעות", "האלה"]
 
@@ -7404,6 +7500,14 @@ theorem shared_SilverMultipliedAndGoldForBaal_words_7 (q : List String) :
     holds (@Talmud.SilverMultipliedAndGoldForBaal.textualCase) ∧ holds (@Talmud.SilverMultipliedAndGoldForBaal.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SilverMultipliedAndGoldForBaal.textualCase, @Talmud.SilverMultipliedAndGoldForBaal.consequence⟩, fun h => h.1⟩
 
+private def verse_Deu_32_19 : List String := ["וירא", "יהוה", "וינאץ", "מכעס", "בניו", "ובנתיו"]
+
+theorem shared_ComfortingOnTheSecondDay_paragraph4_47 (q : List String) :
+    (verse_Deu_32_19.drop 2).take 3 = q ↔
+    (Talmud.ComfortingOnTheSecondDay.paragraph4.drop 47).take 3 = q ∧
+    afterAbbreviation verse_Deu_32_19 Talmud.ComfortingOnTheSecondDay.paragraph4 0 45 ["וירא"] ∧ holds (@Talmud.ComfortingOnTheSecondDay.textualCase) ∧ holds (@Talmud.ComfortingOnTheSecondDay.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.ComfortingOnTheSecondDay.textualCase, @Talmud.ComfortingOnTheSecondDay.consequence⟩, fun h => h.1⟩
+
 private def verse_Deu_32_21 : List String := ["הם", "קנאוני", "בלא", "אל", "כעסוני", "בהבליהם", "ואני", "אקניאם", "בלא", "עם", "בגוי", "נבל", "אכעיסם"]
 
 theorem shared_TwoReadingsOfTheFoolishNation_words_21 (q : List String) :
@@ -7419,6 +7523,14 @@ theorem shared_PlagueInTheCityGatherYourFeet_paragraph2_29 (q : List String) :
     (Talmud.PlagueInTheCityGatherYourFeet.paragraph2.drop 29).take 5 = q ∧
     holds (@Talmud.PlagueInTheCityGatherYourFeet.textualCase) ∧ holds (@Talmud.PlagueInTheCityGatherYourFeet.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.PlagueInTheCityGatherYourFeet.textualCase, @Talmud.PlagueInTheCityGatherYourFeet.consequence⟩, fun h => h.1⟩
+
+private def verse_Deu_32_3 : List String := ["כי", "שם", "יהוה", "אקרא", "הבו", "גדל", "לאלהינו"]
+
+theorem shared_BlessingBeforeAndAfter_paragraph4_13 (q : List String) :
+    (verse_Deu_32_3.drop 3).take 4 = q ↔
+    (Talmud.BlessingBeforeAndAfter.paragraph4.drop 13).take 4 = q ∧
+    afterAbbreviation verse_Deu_32_3 Talmud.BlessingBeforeAndAfter.paragraph4 0 10 ["כי", "שם"] ∧ holds (@Talmud.BlessingBeforeAndAfter.textualCase) ∧ holds (@Talmud.BlessingBeforeAndAfter.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.BlessingBeforeAndAfter.textualCase, @Talmud.BlessingBeforeAndAfter.consequence⟩, fun h => h.1⟩
 
 private def verse_Deu_32_30 : List String := ["איכה", "ירדף", "אחד", "אלף", "ושנים", "יניסו", "רבבה", "אם", "לא", "כי", "צורם", "מכרם", "ויהוה", "הסגירם"]
 
@@ -9120,6 +9232,14 @@ theorem shared_WarPriestSpeaksInHebrew_paragraph12_12 (q : List String) :
     holds (@Talmud.WarPriestSpeaksInHebrew.textualCase) ∧ holds (@Talmud.WarPriestSpeaksInHebrew.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.WarPriestSpeaksInHebrew.textualCase, @Talmud.WarPriestSpeaksInHebrew.consequence⟩, fun h => h.1⟩
 
+private def verse_Exo_19_20 : List String := ["וירד", "יהוה", "על", "הר", "סיני", "אל", "ראש", "ההר", "ויקרא", "יהוה", "למשה", "אל", "ראש", "ההר", "ויעל", "משה"]
+
+theorem shared_PresenceAboveTenHandbreadths_paragraph2_10 (q : List String) :
+    (verse_Exo_19_20.drop 2).take 3 = q ↔
+    (Talmud.PresenceAboveTenHandbreadths.paragraph2.drop 10).take 3 = q ∧
+    afterAbbreviation verse_Exo_19_20 Talmud.PresenceAboveTenHandbreadths.paragraph2 0 8 ["וירד"] ∧ holds (@Talmud.PresenceAboveTenHandbreadths.textualCase) ∧ holds (@Talmud.PresenceAboveTenHandbreadths.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.PresenceAboveTenHandbreadths.textualCase, @Talmud.PresenceAboveTenHandbreadths.consequence⟩, fun h => h.1⟩
+
 private def verse_Exo_19_3 : List String := ["ומשה", "עלה", "אל", "האלהים", "ויקרא", "אליו", "יהוה", "מן", "ההר", "לאמר", "כה", "תאמר", "לבית", "יעקב", "ותגיד", "לבני", "ישראל"]
 
 theorem shared_EzraWorthyToGiveTorah_paragraph24_22 (q : List String) :
@@ -10098,6 +10218,14 @@ theorem shared_EldersInEveryAge_paragraph7_8 (q : List String) :
     holds (@Talmud.EldersInEveryAge.textualCase) ∧ holds (@Talmud.EldersInEveryAge.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.EldersInEveryAge.textualCase, @Talmud.EldersInEveryAge.consequence⟩, fun h => h.1⟩
 
+private def verse_Exo_3_4 : List String := ["וירא", "יהוה", "כי", "סר", "לראות", "ויקרא", "אליו", "אלהים", "מתוך", "הסנה", "ויאמר", "משה", "משה", "ויאמר", "הנני"]
+
+theorem shared_AhaExodusRedistribution_paragraph3_37 (q : List String) :
+    (verse_Exo_3_4.drop 2).take 3 = q ↔
+    (Talmud.AhaExodusRedistribution.paragraph3.drop 37).take 3 = q ∧
+    afterAbbreviation verse_Exo_3_4 Talmud.AhaExodusRedistribution.paragraph3 0 35 ["וירא"] ∧ holds (@Talmud.AhaExodusRedistribution.textualCase) ∧ holds (@Talmud.AhaExodusRedistribution.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.AhaExodusRedistribution.textualCase, @Talmud.AhaExodusRedistribution.consequence⟩, fun h => h.1⟩
+
 private def verse_Exo_3_5 : List String := ["ויאמר", "אל", "תקרב", "הלם", "של", "נעליך", "מעל", "רגליך", "כי", "המקום", "אשר", "אתה", "עומד", "עליו", "אדמת", "קדש", "הוא"]
 
 theorem shared_AhaExodusRedistribution_paragraph4_11 (q : List String) :
@@ -10265,6 +10393,14 @@ theorem shared_ShabbatGivenInPrivateAndTheExtraSoul_paragraph10_25 (q : List Str
     (Talmud.ShabbatGivenInPrivateAndTheExtraSoul.paragraph10.drop 25).take 5 = q ∧
     holds (@Talmud.ShabbatGivenInPrivateAndTheExtraSoul.textualCase) ∧ holds (@Talmud.ShabbatGivenInPrivateAndTheExtraSoul.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ShabbatGivenInPrivateAndTheExtraSoul.textualCase, @Talmud.ShabbatGivenInPrivateAndTheExtraSoul.consequence⟩, fun h => h.1⟩
+
+private def verse_Exo_32_14 : List String := ["וינחם", "יהוה", "על", "הרעה", "אשר", "דבר", "לעשות", "לעמו"]
+
+theorem shared_GodRegretsOrIsComforted_paragraph16_19 (q : List String) :
+    (verse_Exo_32_14.drop 2).take 6 = q ↔
+    (Talmud.GodRegretsOrIsComforted.paragraph16.drop 19).take 6 = q ∧
+    afterAbbreviation verse_Exo_32_14 Talmud.GodRegretsOrIsComforted.paragraph16 0 17 ["וינחם"] ∧ holds (@Talmud.GodRegretsOrIsComforted.textualCase) ∧ holds (@Talmud.GodRegretsOrIsComforted.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.GodRegretsOrIsComforted.textualCase, @Talmud.GodRegretsOrIsComforted.consequence⟩, fun h => h.1⟩
 
 private def verse_Exo_32_15 : List String := ["ויפן", "וירד", "משה", "מן", "ההר", "ושני", "לחת", "העדת", "בידו", "לחת", "כתבים", "משני", "עבריהם", "מזה", "ומזה", "הם", "כתבים"]
 
@@ -10521,6 +10657,14 @@ theorem shared_RidingAndSittingInCleanSpeech_paragraph14_25 (q : List String) :
     (Talmud.RidingAndSittingInCleanSpeech.paragraph14.drop 25).take 6 = q ∧
     holds (@Talmud.RidingAndSittingInCleanSpeech.textualCase) ∧ holds (@Talmud.RidingAndSittingInCleanSpeech.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.RidingAndSittingInCleanSpeech.textualCase, @Talmud.RidingAndSittingInCleanSpeech.consequence⟩, fun h => h.1⟩
+
+private def verse_Exo_4_6 : List String := ["ויאמר", "יהוה", "לו", "עוד", "הבא", "נא", "ידך", "בחיקך", "ויבא", "ידו", "בחיקו", "ויוצאה", "והנה", "ידו", "מצרעת", "כשלג"]
+
+theorem shared_SuspectingTheInnocent_paragraph5_36 (q : List String) :
+    (verse_Exo_4_6.drop 2).take 6 = q ↔
+    (Talmud.SuspectingTheInnocent.paragraph5.drop 36).take 6 = q ∧
+    afterAbbreviation verse_Exo_4_6 Talmud.SuspectingTheInnocent.paragraph5 0 34 ["ויאמר"] ∧ holds (@Talmud.SuspectingTheInnocent.textualCase) ∧ holds (@Talmud.SuspectingTheInnocent.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.SuspectingTheInnocent.textualCase, @Talmud.SuspectingTheInnocent.consequence⟩, fun h => h.1⟩
 
 private def verse_Exo_40_17 : List String := ["ויהי", "בחדש", "הראשון", "בשנה", "השנית", "באחד", "לחדש", "הוקם", "המשכן"]
 
@@ -11706,6 +11850,14 @@ theorem shared_ThreeFactionsOfTheTower_paragraph5_50 (q : List String) :
     holds (@Talmud.ThreeFactionsOfTheTower.textualCase) ∧ holds (@Talmud.ThreeFactionsOfTheTower.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ThreeFactionsOfTheTower.textualCase, @Talmud.ThreeFactionsOfTheTower.consequence⟩, fun h => h.1⟩
 
+private def verse_Gen_12_1 : List String := ["ויאמר", "יהוה", "אל", "אברם", "לך", "לך", "מארצך", "וממולדתך", "ומבית", "אביך", "אל", "הארץ", "אשר", "אראך"]
+
+theorem shared_FourThingsTearUpTheDecree_paragraph7_10 (q : List String) :
+    (verse_Gen_12_1.drop 2).take 5 = q ↔
+    (Talmud.FourThingsTearUpTheDecree.paragraph7.drop 10).take 5 = q ∧
+    afterAbbreviation verse_Gen_12_1 Talmud.FourThingsTearUpTheDecree.paragraph7 0 8 ["ויאמר"] ∧ holds (@Talmud.FourThingsTearUpTheDecree.textualCase) ∧ holds (@Talmud.FourThingsTearUpTheDecree.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.FourThingsTearUpTheDecree.textualCase, @Talmud.FourThingsTearUpTheDecree.consequence⟩, fun h => h.1⟩
+
 private def verse_Gen_12_10 : List String := ["ויהי", "רעב", "בארץ", "וירד", "אברם", "מצרימה", "לגור", "שם", "כי", "כבד", "הרעב", "בארץ"]
 
 theorem shared_WindowsClosedInThePlague_paragraph6_9 (q : List String) :
@@ -11721,6 +11873,14 @@ theorem shared_JobAndAbrahamRestraint_paragraph15_67 (q : List String) :
     (Talmud.JobAndAbrahamRestraint.paragraph15.drop 67).take 8 = q ∧
     holds (@Talmud.JobAndAbrahamRestraint.textualCase) ∧ holds (@Talmud.JobAndAbrahamRestraint.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.JobAndAbrahamRestraint.textualCase, @Talmud.JobAndAbrahamRestraint.consequence⟩, fun h => h.1⟩
+
+private def verse_Gen_12_17 : List String := ["וינגע", "יהוה", "את", "פרעה", "נגעים", "גדלים", "ואת", "ביתו", "על", "דבר", "שרי", "אשת", "אברם"]
+
+theorem shared_SinsThatBringLeprosy_paragraph9_9 (q : List String) :
+    (verse_Gen_12_17.drop 2).take 3 = q ↔
+    (Talmud.SinsThatBringLeprosy.paragraph9.drop 9).take 3 = q ∧
+    afterAbbreviation verse_Gen_12_17 Talmud.SinsThatBringLeprosy.paragraph9 0 7 ["וינגע"] ∧ holds (@Talmud.SinsThatBringLeprosy.textualCase) ∧ holds (@Talmud.SinsThatBringLeprosy.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.SinsThatBringLeprosy.textualCase, @Talmud.SinsThatBringLeprosy.consequence⟩, fun h => h.1⟩
 
 private def verse_Gen_12_2 : List String := ["ואעשך", "לגוי", "גדול", "ואברכך", "ואגדלה", "שמך", "והיה", "ברכה"]
 
@@ -11964,6 +12124,14 @@ theorem shared_WithoutAWife_paragraph13_42 (q : List String) :
     holds (@Talmud.WithoutAWife.textualCase) ∧ holds (@Talmud.WithoutAWife.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.WithoutAWife.textualCase, @Talmud.WithoutAWife.consequence⟩, fun h => h.1⟩
 
+private def verse_Gen_2_22 : List String := ["ויבן", "יהוה", "אלהים", "את", "הצלע", "אשר", "לקח", "מן", "האדם", "לאשה", "ויבאה", "אל", "האדם"]
+
+theorem shared_DoubleFruitAndDoubleFace_paragraph15_24 (q : List String) :
+    (verse_Gen_2_22.drop 2).take 3 = q ↔
+    (Talmud.DoubleFruitAndDoubleFace.paragraph15.drop 24).take 3 = q ∧
+    afterAbbreviation verse_Gen_2_22 Talmud.DoubleFruitAndDoubleFace.paragraph15 0 22 ["ויבן"] ∧ holds (@Talmud.DoubleFruitAndDoubleFace.textualCase) ∧ holds (@Talmud.DoubleFruitAndDoubleFace.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.DoubleFruitAndDoubleFace.textualCase, @Talmud.DoubleFruitAndDoubleFace.consequence⟩, fun h => h.1⟩
+
 private def verse_Gen_2_24 : List String := ["על", "כן", "יעזב", "איש", "את", "אביו", "ואת", "אמו", "ודבק", "באשתו", "והיו", "לבשר", "אחד"]
 
 theorem shared_CleaveExclusions_paragraph8_16 (q : List String) :
@@ -12019,6 +12187,14 @@ theorem shared_IndividualWhoAfflictsHimself_paragraph11_29 (q : List String) :
     (Talmud.IndividualWhoAfflictsHimself.paragraph11.drop 29).take 4 = q ∧
     holds (@Talmud.IndividualWhoAfflictsHimself.textualCase) ∧ holds (@Talmud.IndividualWhoAfflictsHimself.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.IndividualWhoAfflictsHimself.textualCase, @Talmud.IndividualWhoAfflictsHimself.consequence⟩, fun h => h.1⟩
+
+private def verse_Gen_2_8 : List String := ["ויטע", "יהוה", "אלהים", "גן", "בעדן", "מקדם", "וישם", "שם", "את", "האדם", "אשר", "יצר"]
+
+theorem shared_FiveCreatedBeforeTheWorld_paragraph7_8 (q : List String) :
+    (verse_Gen_2_8.drop 2).take 4 = q ↔
+    (Talmud.FiveCreatedBeforeTheWorld.paragraph7.drop 8).take 4 = q ∧
+    afterAbbreviation verse_Gen_2_8 Talmud.FiveCreatedBeforeTheWorld.paragraph7 0 6 ["ויטע"] ∧ holds (@Talmud.FiveCreatedBeforeTheWorld.textualCase) ∧ holds (@Talmud.FiveCreatedBeforeTheWorld.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.FiveCreatedBeforeTheWorld.textualCase, @Talmud.FiveCreatedBeforeTheWorld.consequence⟩, fun h => h.1⟩
 
 private def verse_Gen_20_16 : List String := ["ולשרה", "אמר", "הנה", "נתתי", "אלף", "כסף", "לאחיך", "הנה", "הוא", "לך", "כסות", "עינים", "לכל", "אשר", "אתך", "ואת", "כל", "ונכחת"]
 
@@ -12523,6 +12699,14 @@ theorem shared_WhatTreeWasIt_words_36 (q : List String) :
     (Talmud.WhatTreeWasIt.words.drop 36).take 3 = q ∧
     holds (@Talmud.WhatTreeWasIt.textualCase) ∧ holds (@Talmud.WhatTreeWasIt.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.WhatTreeWasIt.textualCase, @Talmud.WhatTreeWasIt.consequence⟩, fun h => h.1⟩
+
+private def verse_Gen_3_9 : List String := ["ויקרא", "יהוה", "אלהים", "אל", "האדם", "ויאמר", "לו", "איכה"]
+
+theorem shared_AdamShownTheGenerations_paragraph11_15 (q : List String) :
+    (verse_Gen_3_9.drop 2).take 6 = q ↔
+    (Talmud.AdamShownTheGenerations.paragraph11.drop 15).take 6 = q ∧
+    afterAbbreviation verse_Gen_3_9 Talmud.AdamShownTheGenerations.paragraph11 0 13 ["ויקרא"] ∧ holds (@Talmud.AdamShownTheGenerations.textualCase) ∧ holds (@Talmud.AdamShownTheGenerations.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.AdamShownTheGenerations.textualCase, @Talmud.AdamShownTheGenerations.consequence⟩, fun h => h.1⟩
 
 private def verse_Gen_30_14 : List String := ["וילך", "ראובן", "בימי", "קציר", "חטים", "וימצא", "דודאים", "בשדה", "ויבא", "אתם", "אל", "לאה", "אמו", "ותאמר", "רחל", "אל", "לאה", "תני", "נא", "לי", "מדודאי", "בנך"]
 
@@ -13210,11 +13394,25 @@ theorem shared_MosesInTheTorah_words_26 (q : List String) :
 
 private def verse_Gen_6_5 : List String := ["וירא", "יהוה", "כי", "רבה", "רעת", "האדם", "בארץ", "וכל", "יצר", "מחשבת", "לבו", "רק", "רע", "כל", "היום"]
 
+theorem shared_FloodGenerationSealed_paragraph10_16 (q : List String) :
+    (verse_Gen_6_5.drop 2).take 4 = q ↔
+    (Talmud.FloodGenerationSealed.paragraph10.drop 16).take 4 = q ∧
+    afterAbbreviation verse_Gen_6_5 Talmud.FloodGenerationSealed.paragraph10 0 14 ["וירא"] ∧ holds (@Talmud.FloodGenerationSealed.textualCase) ∧ holds (@Talmud.FloodGenerationSealed.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.FloodGenerationSealed.textualCase, @Talmud.FloodGenerationSealed.consequence⟩, fun h => h.1⟩
+
 theorem shared_SatanInclinationAndAngelOfDeath_words_29 (q : List String) :
     (verse_Gen_6_5.drop 11).take 4 = q ↔
     (Talmud.SatanInclinationAndAngelOfDeath.words.drop 29).take 4 = q ∧
     holds (@Talmud.SatanInclinationAndAngelOfDeath.textualCase) ∧ holds (@Talmud.SatanInclinationAndAngelOfDeath.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SatanInclinationAndAngelOfDeath.textualCase, @Talmud.SatanInclinationAndAngelOfDeath.consequence⟩, fun h => h.1⟩
+
+private def verse_Gen_6_6 : List String := ["וינחם", "יהוה", "כי", "עשה", "את", "האדם", "בארץ", "ויתעצב", "אל", "לבו"]
+
+theorem shared_GodRegretsOrIsComforted_paragraph15_5 (q : List String) :
+    (verse_Gen_6_6.drop 2).take 5 = q ↔
+    (Talmud.GodRegretsOrIsComforted.paragraph15.drop 5).take 5 = q ∧
+    afterAbbreviation verse_Gen_6_6 Talmud.GodRegretsOrIsComforted.paragraph15 0 3 ["וינחם"] ∧ holds (@Talmud.GodRegretsOrIsComforted.textualCase) ∧ holds (@Talmud.GodRegretsOrIsComforted.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.GodRegretsOrIsComforted.textualCase, @Talmud.GodRegretsOrIsComforted.consequence⟩, fun h => h.1⟩
 
 private def verse_Gen_6_7 : List String := ["ויאמר", "יהוה", "אמחה", "את", "האדם", "אשר", "בראתי", "מעל", "פני", "האדמה", "מאדם", "עד", "בהמה", "עד", "רמש", "ועד", "עוף", "השמים", "כי", "נחמתי", "כי", "עשיתם"]
 
@@ -14154,6 +14352,14 @@ theorem shared_BlessingOfTheRighteousCurseOfTheWicked_paragraph11_48 (q : List S
     holds (@Talmud.BlessingOfTheRighteousCurseOfTheWicked.textualCase) ∧ holds (@Talmud.BlessingOfTheRighteousCurseOfTheWicked.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.BlessingOfTheRighteousCurseOfTheWicked.textualCase, @Talmud.BlessingOfTheRighteousCurseOfTheWicked.consequence⟩, fun h => h.1⟩
 
+private def verse_Isa_3_16 : List String := ["ויאמר", "יהוה", "יען", "כי", "גבהו", "בנות", "ציון", "ותלכנה", "נטוות", "נטויות", "גרון", "ומשקרות", "עינים", "הלוך", "וטפף", "תלכנה", "וברגליהם", "תעכסנה"]
+
+theorem shared_DaughtersOfZionAndTheirPunishment_paragraph19_12 (q : List String) :
+    (verse_Isa_3_16.drop 2).take 5 = q ↔
+    (Talmud.DaughtersOfZionAndTheirPunishment.paragraph19.drop 12).take 5 = q ∧
+    afterAbbreviation verse_Isa_3_16 Talmud.DaughtersOfZionAndTheirPunishment.paragraph19 0 10 ["ויאמר"] ∧ holds (@Talmud.DaughtersOfZionAndTheirPunishment.textualCase) ∧ holds (@Talmud.DaughtersOfZionAndTheirPunishment.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.DaughtersOfZionAndTheirPunishment.textualCase, @Talmud.DaughtersOfZionAndTheirPunishment.consequence⟩, fun h => h.1⟩
+
 private def verse_Isa_3_24 : List String := ["והיה", "תחת", "בשם", "מק", "יהיה", "ותחת", "חגורה", "נקפה", "ותחת", "מעשה", "מקשה", "קרחה", "ותחת", "פתיגיל", "מחגרת", "שק", "כי", "תחת", "יפי"]
 
 theorem shared_DaughtersOfZionAndTheirPunishment_paragraph20_24 (q : List String) :
@@ -14277,6 +14483,14 @@ theorem shared_PeaceDreams_words_24 (q : List String) :
     (Talmud.PeaceDreams.words.drop 24).take 4 = q ∧
     holds (@Talmud.PeaceDreams.announced) ∧ holds (@Talmud.PeaceDreams.order) := by
   exact ⟨fun h => ⟨h, @Talmud.PeaceDreams.announced, @Talmud.PeaceDreams.order⟩, fun h => h.1⟩
+
+private def verse_Isa_31_9 : List String := ["וסלעו", "ממגור", "יעבור", "וחתו", "מנס", "שריו", "נאם", "יהוה", "אשר", "אור", "לו", "בציון", "ותנור", "לו", "בירושלם"]
+
+theorem shared_EntranceToGehennaInJerusalem_paragraph14_7 (q : List String) :
+    (verse_Isa_31_9.drop 8).take 6 = q ↔
+    (Talmud.EntranceToGehennaInJerusalem.paragraph14.drop 7).take 6 = q ∧
+    afterAbbreviation verse_Isa_31_9 Talmud.EntranceToGehennaInJerusalem.paragraph14 6 5 ["נאם"] ∧ holds (@Talmud.EntranceToGehennaInJerusalem.textualCase) ∧ holds (@Talmud.EntranceToGehennaInJerusalem.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.EntranceToGehennaInJerusalem.textualCase, @Talmud.EntranceToGehennaInJerusalem.consequence⟩, fun h => h.1⟩
 
 private def verse_Isa_32_17 : List String := ["והיה", "מעשה", "הצדקה", "שלום", "ועבדת", "הצדקה", "השקט", "ובטח", "עד", "עולם"]
 
@@ -14446,6 +14660,12 @@ theorem shared_FinsAndScales_paragraph17_16 (q : List String) :
     holds (@Talmud.FinsAndScales.textualCase) ∧ holds (@Talmud.FinsAndScales.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.FinsAndScales.textualCase, @Talmud.FinsAndScales.consequence⟩, fun h => h.1⟩
 
+theorem shared_GreatHouseOfTorahOrPrayer_paragraph3_7 (q : List String) :
+    (verse_Isa_42_21.drop 1).take 6 = q ↔
+    (Talmud.GreatHouseOfTorahOrPrayer.paragraph3.drop 7).take 6 = q ∧
+    afterAbbreviation verse_Isa_42_21 Talmud.GreatHouseOfTorahOrPrayer.paragraph3 0 6 [] ∧ holds (@Talmud.GreatHouseOfTorahOrPrayer.textualCase) ∧ holds (@Talmud.GreatHouseOfTorahOrPrayer.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.GreatHouseOfTorahOrPrayer.textualCase, @Talmud.GreatHouseOfTorahOrPrayer.consequence⟩, fun h => h.1⟩
+
 private def verse_Isa_42_5 : List String := ["כה", "אמר", "האל", "יהוה", "בורא", "השמים", "ונוטיהם", "רקע", "הארץ", "וצאצאיה", "נתן", "נשמה", "לעם", "עליה", "ורוח", "להלכים", "בה"]
 
 theorem shared_LightOrLightsOfTheFire_paragraph29_20 (q : List String) :
@@ -14517,6 +14737,14 @@ theorem shared_BarrelOfHoneyAndTheSnake_paragraph2_27 (q : List String) :
     (Talmud.BarrelOfHoneyAndTheSnake.paragraph2.drop 27).take 4 = q ∧
     holds (@Talmud.BarrelOfHoneyAndTheSnake.textualCase) ∧ holds (@Talmud.BarrelOfHoneyAndTheSnake.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.BarrelOfHoneyAndTheSnake.textualCase, @Talmud.BarrelOfHoneyAndTheSnake.consequence⟩, fun h => h.1⟩
+
+private def verse_Isa_45_1 : List String := ["כה", "אמר", "יהוה", "למשיחו", "לכורש", "אשר", "החזקתי", "בימינו", "לרד", "לפניו", "גוים", "ומתני", "מלכים", "אפתח", "לפתח", "לפניו", "דלתים", "ושערים", "לא", "יסגרו"]
+
+theorem shared_CyrusAndTheAscentFromExile_words_14 (q : List String) :
+    (verse_Isa_45_1.drop 3).take 5 = q ↔
+    (Talmud.CyrusAndTheAscentFromExile.words.drop 14).take 5 = q ∧
+    afterAbbreviation verse_Isa_45_1 Talmud.CyrusAndTheAscentFromExile.words 0 11 ["כה", "אמר"] ∧ holds (@Talmud.CyrusAndTheAscentFromExile.textualCase) ∧ holds (@Talmud.CyrusAndTheAscentFromExile.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.CyrusAndTheAscentFromExile.textualCase, @Talmud.CyrusAndTheAscentFromExile.consequence⟩, fun h => h.1⟩
 
 private def verse_Isa_45_18 : List String := ["כי", "כה", "אמר", "יהוה", "בורא", "השמים", "הוא", "האלהים", "יצר", "הארץ", "ועשה", "הוא", "כוננה", "לא", "תהו", "בראה", "לשבת", "יצרה", "אני", "יהוה", "ואין", "עוד"]
 
@@ -14594,6 +14822,14 @@ theorem shared_YadMeansTheLeftHand_words_16 (q : List String) :
     holds (@Talmud.YadMeansTheLeftHand.textualCase) ∧ holds (@Talmud.YadMeansTheLeftHand.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.YadMeansTheLeftHand.textualCase, @Talmud.YadMeansTheLeftHand.consequence⟩, fun h => h.1⟩
 
+private def verse_Isa_48_17 : List String := ["כה", "אמר", "יהוה", "גאלך", "קדוש", "ישראל", "אני", "יהוה", "אלהיך", "מלמדך", "להועיל", "מדריכך", "בדרך", "תלך"]
+
+theorem shared_LedOnThePathHeWants_paragraph6_24 (q : List String) :
+    (verse_Isa_48_17.drop 8).take 5 = q ↔
+    (Talmud.LedOnThePathHeWants.paragraph6.drop 24).take 5 = q ∧
+    afterAbbreviation verse_Isa_48_17 Talmud.LedOnThePathHeWants.paragraph6 6 22 ["אני"] ∧ holds (@Talmud.LedOnThePathHeWants.textualCase) ∧ holds (@Talmud.LedOnThePathHeWants.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.LedOnThePathHeWants.textualCase, @Talmud.LedOnThePathHeWants.consequence⟩, fun h => h.1⟩
+
 private def verse_Isa_48_18 : List String := ["לוא", "הקשבת", "למצותי", "ויהי", "כנהר", "שלומך", "וצדקתך", "כגלי", "הים"]
 
 theorem shared_BlessingsOfTheWaiterAndTheDemons_paragraph1_12 (q : List String) :
@@ -14651,6 +14887,12 @@ theorem shared_PilgrimageBannedAndAnOrdainedTime_paragraph5_16 (q : List String)
     (Talmud.PilgrimageBannedAndAnOrdainedTime.paragraph5.drop 16).take 3 = q ∧
     holds (@Talmud.PilgrimageBannedAndAnOrdainedTime.textualCase) ∧ holds (@Talmud.PilgrimageBannedAndAnOrdainedTime.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.PilgrimageBannedAndAnOrdainedTime.textualCase, @Talmud.PilgrimageBannedAndAnOrdainedTime.consequence⟩, fun h => h.1⟩
+
+theorem shared_TimeOfFavourForPrayer_paragraph2_12 (q : List String) :
+    (verse_Isa_49_8.drop 3).take 3 = q ↔
+    (Talmud.TimeOfFavourForPrayer.paragraph2.drop 12).take 3 = q ∧
+    afterAbbreviation verse_Isa_49_8 Talmud.TimeOfFavourForPrayer.paragraph2 0 9 ["כה", "אמר"] ∧ holds (@Talmud.TimeOfFavourForPrayer.textualCase) ∧ holds (@Talmud.TimeOfFavourForPrayer.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.TimeOfFavourForPrayer.textualCase, @Talmud.TimeOfFavourForPrayer.consequence⟩, fun h => h.1⟩
 
 private def verse_Isa_5_1 : List String := ["אשירה", "נא", "לידידי", "שירת", "דודי", "לכרמו", "כרם", "היה", "לידידי", "בקרן", "בן", "שמן"]
 
@@ -15102,6 +15344,14 @@ theorem shared_WorryInAMansHeart_paragraph3_3 (q : List String) :
     holds (@Talmud.WorryInAMansHeart.textualCase) ∧ holds (@Talmud.WorryInAMansHeart.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.WorryInAMansHeart.textualCase, @Talmud.WorryInAMansHeart.consequence⟩, fun h => h.1⟩
 
+private def verse_Isa_66_1 : List String := ["כה", "אמר", "יהוה", "השמים", "כסאי", "והארץ", "הדם", "רגלי", "אי", "זה", "בית", "אשר", "תבנו", "לי", "ואי", "זה", "מקום", "מנוחתי"]
+
+theorem shared_EarthquakeExplanations_words_64 (q : List String) :
+    (verse_Isa_66_1.drop 3).take 3 = q ↔
+    (Talmud.EarthquakeExplanations.words.drop 64).take 3 = q ∧
+    afterAbbreviation verse_Isa_66_1 Talmud.EarthquakeExplanations.words 0 61 ["כה", "אמר"] ∧ holds (@Talmud.EarthquakeExplanations.textualCase) ∧ holds (@Talmud.EarthquakeExplanations.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.EarthquakeExplanations.textualCase, @Talmud.EarthquakeExplanations.consequence⟩, fun h => h.1⟩
+
 private def verse_Isa_66_10 : List String := ["שמחו", "את", "ירושלם", "וגילו", "בה", "כל", "אהביה", "שישו", "אתה", "משוש", "כל", "המתאבלים", "עליה"]
 
 theorem shared_WorkOnTheNinthOfAv_paragraph4_17 (q : List String) :
@@ -15537,6 +15787,14 @@ theorem shared_TwoEvilsAgainstTwentyFour_paragraph13_40 (q : List String) :
     (Talmud.TwoEvilsAgainstTwentyFour.paragraph13.drop 40).take 3 = q ∧
     holds (@Talmud.TwoEvilsAgainstTwentyFour.textualCase) ∧ holds (@Talmud.TwoEvilsAgainstTwentyFour.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.TwoEvilsAgainstTwentyFour.textualCase, @Talmud.TwoEvilsAgainstTwentyFour.consequence⟩, fun h => h.1⟩
+
+private def verse_Jer_10_2 : List String := ["כה", "אמר", "יהוה", "אל", "דרך", "הגוים", "אל", "תלמדו", "ומאתות", "השמים", "אל", "תחתו", "כי", "יחתו", "הגוים", "מהמה"]
+
+theorem shared_EclipseOmens_paragraph12_36 (q : List String) :
+    (verse_Jer_10_2.drop 3).take 5 = q ↔
+    (Talmud.EclipseOmens.paragraph12.drop 36).take 5 = q ∧
+    afterAbbreviation verse_Jer_10_2 Talmud.EclipseOmens.paragraph12 0 33 ["כה", "אמר"] ∧ holds (@Talmud.EclipseOmens.textualCase) ∧ holds (@Talmud.EclipseOmens.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.EclipseOmens.textualCase, @Talmud.EclipseOmens.consequence⟩, fun h => h.1⟩
 
 private def verse_Jer_10_8 : List String := ["ובאחת", "יבערו", "ויכסלו", "מוסר", "הבלים", "עץ", "הוא"]
 
@@ -16220,6 +16478,20 @@ theorem shared_WhoIsTheWiseManToDeclare_words_10 (q : List String) :
     holds (@Talmud.WhoIsTheWiseManToDeclare.textualCase) ∧ holds (@Talmud.WhoIsTheWiseManToDeclare.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.WhoIsTheWiseManToDeclare.textualCase, @Talmud.WhoIsTheWiseManToDeclare.consequence⟩, fun h => h.1⟩
 
+private def verse_Jer_9_12 : List String := ["ויאמר", "יהוה", "על", "עזבם", "את", "תורתי", "אשר", "נתתי", "לפניהם", "ולא", "שמעו", "בקולי", "ולא", "הלכו", "בה"]
+
+theorem shared_TorahBlessingAndHumility_paragraph1_18 (q : List String) :
+    (verse_Jer_9_12.drop 2).take 7 = q ↔
+    (Talmud.TorahBlessingAndHumility.paragraph1.drop 18).take 7 = q ∧
+    afterAbbreviation verse_Jer_9_12 Talmud.TorahBlessingAndHumility.paragraph1 0 16 ["ויאמר"] ∧ holds (@Talmud.TorahBlessingAndHumility.textualCase) ∧ holds (@Talmud.TorahBlessingAndHumility.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.TorahBlessingAndHumility.textualCase, @Talmud.TorahBlessingAndHumility.consequence⟩, fun h => h.1⟩
+
+theorem shared_TorahBlessingExplanation_paragraph5_10 (q : List String) :
+    (verse_Jer_9_12.drop 2).take 4 = q ↔
+    (Talmud.TorahBlessingExplanation.paragraph5.drop 10).take 4 = q ∧
+    afterAbbreviation verse_Jer_9_12 Talmud.TorahBlessingExplanation.paragraph5 0 8 ["ויאמר"] ∧ holds (@Talmud.TorahBlessingExplanation.textualCase) ∧ holds (@Talmud.TorahBlessingExplanation.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.TorahBlessingExplanation.textualCase, @Talmud.TorahBlessingExplanation.consequence⟩, fun h => h.1⟩
+
 private def verse_Jer_9_20 : List String := ["כי", "עלה", "מות", "בחלונינו", "בא", "בארמנותינו", "להכרית", "עולל", "מחוץ", "בחורים", "מרחבות"]
 
 theorem shared_WindowsClosedInThePlague_paragraph5_10 (q : List String) :
@@ -16251,6 +16523,14 @@ theorem shared_JobsGoatsKillWolves_paragraph17_3 (q : List String) :
     (Talmud.JobsGoatsKillWolves.paragraph17.drop 3).take 13 = q ∧
     holds (@Talmud.JobsGoatsKillWolves.textualCase) ∧ holds (@Talmud.JobsGoatsKillWolves.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.JobsGoatsKillWolves.textualCase, @Talmud.JobsGoatsKillWolves.consequence⟩, fun h => h.1⟩
+
+private def verse_Job_1_12 : List String := ["ויאמר", "יהוה", "אל", "השטן", "הנה", "כל", "אשר", "לו", "בידך", "רק", "אליו", "אל", "תשלח", "ידך", "ויצא", "השטן", "מעם", "פני", "יהוה"]
+
+theorem shared_JobsGoatsKillWolves_paragraph17_21 (q : List String) :
+    (verse_Job_1_12.drop 2).take 12 = q ↔
+    (Talmud.JobsGoatsKillWolves.paragraph17.drop 21).take 12 = q ∧
+    afterAbbreviation verse_Job_1_12 Talmud.JobsGoatsKillWolves.paragraph17 0 19 ["ויאמר"] ∧ holds (@Talmud.JobsGoatsKillWolves.textualCase) ∧ holds (@Talmud.JobsGoatsKillWolves.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.JobsGoatsKillWolves.textualCase, @Talmud.JobsGoatsKillWolves.consequence⟩, fun h => h.1⟩
 
 private def verse_Job_1_13 : List String := ["ויהי", "היום", "ובניו", "ובנתיו", "אכלים", "ושתים", "יין", "בבית", "אחיהם", "הבכור"]
 
@@ -17078,6 +17358,14 @@ theorem shared_YasharAsTheBookOfPatriarchs_paragraph2_21 (q : List String) :
     holds (@Talmud.YasharAsTheBookOfPatriarchs.textualCase) ∧ holds (@Talmud.YasharAsTheBookOfPatriarchs.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.YasharAsTheBookOfPatriarchs.textualCase, @Talmud.YasharAsTheBookOfPatriarchs.consequence⟩, fun h => h.1⟩
 
+private def verse_Jos_11_15 : List String := ["כאשר", "צוה", "יהוה", "את", "משה", "עבדו", "כן", "צוה", "משה", "את", "יהושע", "וכן", "עשה", "יהושע", "לא", "הסיר", "דבר", "מכל", "אשר", "צוה", "יהוה", "את", "משה"]
+
+theorem shared_SixtyMilFromTheJordan_paragraph17_13 (q : List String) :
+    (verse_Jos_11_15.drop 3).take 17 = q ↔
+    (Talmud.SixtyMilFromTheJordan.paragraph17.drop 13).take 17 = q ∧
+    afterAbbreviation verse_Jos_11_15 Talmud.SixtyMilFromTheJordan.paragraph17 0 10 ["כאשר", "צוה"] ∧ holds (@Talmud.SixtyMilFromTheJordan.textualCase) ∧ holds (@Talmud.SixtyMilFromTheJordan.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.SixtyMilFromTheJordan.textualCase, @Talmud.SixtyMilFromTheJordan.consequence⟩, fun h => h.1⟩
+
 private def verse_Jos_11_6 : List String := ["ויאמר", "יהוה", "אל", "יהושע", "אל", "תירא", "מפניהם", "כי", "מחר", "כעת", "הזאת", "אנכי", "נתן", "את", "כלם", "חללים", "לפני", "ישראל", "את", "סוסיהם", "תעקר", "ואת", "מרכבתיהם", "תשרף", "באש"]
 
 theorem shared_HamstringingAndSuffering_words_16 (q : List String) :
@@ -17305,6 +17593,20 @@ theorem shared_ThreeReadingsForBlessing_paragraph10_3 (q : List String) :
     (Talmud.ThreeReadingsForBlessing.paragraph10.drop 3).take 4 = q ∧
     holds (@Talmud.ThreeReadingsForBlessing.textualCase) ∧ holds (@Talmud.ThreeReadingsForBlessing.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ThreeReadingsForBlessing.textualCase, @Talmud.ThreeReadingsForBlessing.consequence⟩, fun h => h.1⟩
+
+theorem shared_TwoLamentationsGlosses_paragraph8_5 (q : List String) :
+    (verse_Lam_1_17.drop 8).take 3 = q ↔
+    (Talmud.TwoLamentationsGlosses.paragraph8.drop 5).take 3 = q ∧
+    afterAbbreviation verse_Lam_1_17 Talmud.TwoLamentationsGlosses.paragraph8 6 3 ["צוה"] ∧ holds (@Talmud.TwoLamentationsGlosses.textualCase) ∧ holds (@Talmud.TwoLamentationsGlosses.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.TwoLamentationsGlosses.textualCase, @Talmud.TwoLamentationsGlosses.consequence⟩, fun h => h.1⟩
+
+private def verse_Lam_1_18 : List String := ["צדיק", "הוא", "יהוה", "כי", "פיהו", "מריתי", "שמעו", "נא", "כל", "עמים", "העמים", "וראו", "מכאבי", "בתולתי", "ובחורי", "הלכו", "בשבי"]
+
+theorem shared_JeremiahAndTheWolves_paragraph6_32 (q : List String) :
+    (verse_Lam_1_18.drop 3).take 3 = q ↔
+    (Talmud.JeremiahAndTheWolves.paragraph6.drop 32).take 3 = q ∧
+    afterAbbreviation verse_Lam_1_18 Talmud.JeremiahAndTheWolves.paragraph6 0 29 ["צדיק", "הוא"] ∧ holds (@Talmud.JeremiahAndTheWolves.textualCase) ∧ holds (@Talmud.JeremiahAndTheWolves.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.JeremiahAndTheWolves.textualCase, @Talmud.JeremiahAndTheWolves.consequence⟩, fun h => h.1⟩
 
 private def verse_Lam_1_4 : List String := ["דרכי", "ציון", "אבלות", "מבלי", "באי", "מועד", "כל", "שעריה", "שוממין", "כהניה", "נאנחים", "בתולתיה", "נוגות", "והיא", "מר", "לה"]
 
@@ -24318,6 +24620,14 @@ theorem shared_DreamsOfForbiddenUnions_words_10 (q : List String) :
     holds (@Talmud.DreamsOfForbiddenUnions.textualCase) ∧ holds (@Talmud.DreamsOfForbiddenUnions.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.DreamsOfForbiddenUnions.textualCase, @Talmud.DreamsOfForbiddenUnions.consequence⟩, fun h => h.1⟩
 
+private def verse_Pro_2_6 : List String := ["כי", "יהוה", "יתן", "חכמה", "מפיו", "דעת", "ותבונה"]
+
+theorem shared_WisdomWealthAndPrayer_paragraph10_33 (q : List String) :
+    (verse_Pro_2_6.drop 2).take 5 = q ↔
+    (Talmud.WisdomWealthAndPrayer.paragraph10.drop 33).take 5 = q ∧
+    afterAbbreviation verse_Pro_2_6 Talmud.WisdomWealthAndPrayer.paragraph10 0 31 ["כי"] ∧ holds (@Talmud.WisdomWealthAndPrayer.textualCase) ∧ holds (@Talmud.WisdomWealthAndPrayer.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.WisdomWealthAndPrayer.textualCase, @Talmud.WisdomWealthAndPrayer.consequence⟩, fun h => h.1⟩
+
 private def verse_Pro_20_16 : List String := ["לקח", "בגדו", "כי", "ערב", "זר", "ובעד", "נכרים", "נכריה", "חבלהו"]
 
 theorem shared_GarmentForStrangerSurety_words_8 (q : List String) :
@@ -24772,6 +25082,14 @@ theorem shared_DewForTheWorthyRainForTheUnworthy_paragraph5_18 (q : List String)
     holds (@Talmud.DewForTheWorthyRainForTheUnworthy.textualCase) ∧ holds (@Talmud.DewForTheWorthyRainForTheUnworthy.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.DewForTheWorthyRainForTheUnworthy.textualCase, @Talmud.DewForTheWorthyRainForTheUnworthy.consequence⟩, fun h => h.1⟩
 
+private def verse_Pro_3_19 : List String := ["יהוה", "בחכמה", "יסד", "ארץ", "כונן", "שמים", "בתבונה"]
+
+theorem shared_BezalelJoinedTheLetters_words_32 (q : List String) :
+    (verse_Pro_3_19.drop 1).take 6 = q ↔
+    (Talmud.BezalelJoinedTheLetters.words.drop 32).take 6 = q ∧
+    afterAbbreviation verse_Pro_3_19 Talmud.BezalelJoinedTheLetters.words 0 31 [] ∧ holds (@Talmud.BezalelJoinedTheLetters.textualCase) ∧ holds (@Talmud.BezalelJoinedTheLetters.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.BezalelJoinedTheLetters.textualCase, @Talmud.BezalelJoinedTheLetters.consequence⟩, fun h => h.1⟩
+
 private def verse_Pro_3_20 : List String := ["בדעתו", "תהומות", "נבקעו", "ושחקים", "ירעפו", "טל"]
 
 theorem shared_BezalelJoinedTheLetters_words_42 (q : List String) :
@@ -25049,6 +25367,20 @@ theorem shared_WisdomBringsCunning_paragraph2_8 (q : List String) :
     (Talmud.WisdomBringsCunning.paragraph2.drop 8).take 4 = q ∧
     holds (@Talmud.WisdomBringsCunning.textualCase) ∧ holds (@Talmud.WisdomBringsCunning.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.WisdomBringsCunning.textualCase, @Talmud.WisdomBringsCunning.consequence⟩, fun h => h.1⟩
+
+private def verse_Pro_8_22 : List String := ["יהוה", "קנני", "ראשית", "דרכו", "קדם", "מפעליו", "מאז"]
+
+theorem shared_FourAcquisitions_paragraph6_8 (q : List String) :
+    (verse_Pro_8_22.drop 1).take 3 = q ↔
+    (Talmud.FourAcquisitions.paragraph6.drop 8).take 3 = q ∧
+    afterAbbreviation verse_Pro_8_22 Talmud.FourAcquisitions.paragraph6 0 7 [] ∧ holds (@Talmud.FourAcquisitions.textualCase) ∧ holds (@Talmud.FourAcquisitions.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.FourAcquisitions.textualCase, @Talmud.FourAcquisitions.consequence⟩, fun h => h.1⟩
+
+theorem shared_TorahAndRepentanceBeforeTheWorld_paragraph5_6 (q : List String) :
+    (verse_Pro_8_22.drop 1).take 3 = q ↔
+    (Talmud.TorahAndRepentanceBeforeTheWorld.paragraph5.drop 6).take 3 = q ∧
+    afterAbbreviation verse_Pro_8_22 Talmud.TorahAndRepentanceBeforeTheWorld.paragraph5 0 5 [] ∧ holds (@Talmud.TorahAndRepentanceBeforeTheWorld.textualCase) ∧ holds (@Talmud.TorahAndRepentanceBeforeTheWorld.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.TorahAndRepentanceBeforeTheWorld.textualCase, @Talmud.TorahAndRepentanceBeforeTheWorld.consequence⟩, fun h => h.1⟩
 
 private def verse_Pro_8_36 : List String := ["וחטאי", "חמס", "נפשו", "כל", "משנאי", "אהבו", "מות"]
 
@@ -25572,6 +25904,14 @@ theorem shared_SurroundedByMitzvotDavidAtTheBath_paragraph11_31 (q : List String
     holds (@Talmud.SurroundedByMitzvotDavidAtTheBath.textualCase) ∧ holds (@Talmud.SurroundedByMitzvotDavidAtTheBath.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SurroundedByMitzvotDavidAtTheBath.textualCase, @Talmud.SurroundedByMitzvotDavidAtTheBath.consequence⟩, fun h => h.1⟩
 
+private def verse_Psa_12_2 : List String := ["הושיעה", "יהוה", "כי", "גמר", "חסיד", "כי", "פסו", "אמונים", "מבני", "אדם"]
+
+theorem shared_WhatCeasedWithTheSanhedrinAndTheTemple_paragraph13_22 (q : List String) :
+    (verse_Psa_12_2.drop 2).take 3 = q ↔
+    (Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.paragraph13.drop 22).take 3 = q ∧
+    afterAbbreviation verse_Psa_12_2 Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.paragraph13 0 20 ["הושיעה"] ∧ holds (@Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.textualCase) ∧ holds (@Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.textualCase, @Talmud.WhatCeasedWithTheSanhedrinAndTheTemple.consequence⟩, fun h => h.1⟩
+
 private def verse_Psa_121_4 : List String := ["הנה", "לא", "ינום", "ולא", "יישן", "שומר", "ישראל"]
 
 theorem shared_AwakenersAndStrikersAbolished_paragraph7_38 (q : List String) :
@@ -25611,6 +25951,14 @@ theorem shared_ScholarsBuildPeace_paragraph14_26 (q : List String) :
     (Talmud.ScholarsBuildPeace.paragraph14.drop 26).take 7 = q ∧
     holds (@Talmud.ScholarsBuildPeace.textualCase) ∧ holds (@Talmud.ScholarsBuildPeace.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ScholarsBuildPeace.textualCase, @Talmud.ScholarsBuildPeace.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_122_9 : List String := ["למען", "בית", "יהוה", "אלהינו", "אבקשה", "טוב", "לך"]
+
+theorem shared_ScholarsBuildPeace_paragraph14_39 (q : List String) :
+    (verse_Psa_122_9.drop 3).take 4 = q ↔
+    (Talmud.ScholarsBuildPeace.paragraph14.drop 39).take 4 = q ∧
+    afterAbbreviation verse_Psa_122_9 Talmud.ScholarsBuildPeace.paragraph14 0 36 ["למען", "בית"] ∧ holds (@Talmud.ScholarsBuildPeace.textualCase) ∧ holds (@Talmud.ScholarsBuildPeace.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.ScholarsBuildPeace.textualCase, @Talmud.ScholarsBuildPeace.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_125_3 : List String := ["כי", "לא", "ינוח", "שבט", "הרשע", "על", "גורל", "הצדיקים", "למען", "לא", "ישלחו", "הצדיקים", "בעולתה", "ידיהם"]
 
@@ -25652,6 +26000,14 @@ theorem shared_InfantsBeneathTheField_paragraph8_20 (q : List String) :
     holds (@Talmud.InfantsBeneathTheField.textualCase) ∧ holds (@Talmud.InfantsBeneathTheField.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.InfantsBeneathTheField.textualCase, @Talmud.InfantsBeneathTheField.consequence⟩, fun h => h.1⟩
 
+private def verse_Psa_132_13 : List String := ["כי", "בחר", "יהוה", "בציון", "אוה", "למושב", "לו"]
+
+theorem shared_JerusalemWatchmenAnswers_paragraph19_26 (q : List String) :
+    (verse_Psa_132_13.drop 3).take 3 = q ↔
+    (Talmud.JerusalemWatchmenAnswers.paragraph19.drop 26).take 3 = q ∧
+    afterAbbreviation verse_Psa_132_13 Talmud.JerusalemWatchmenAnswers.paragraph19 0 23 ["כי", "בחר"] ∧ holds (@Talmud.JerusalemWatchmenAnswers.textualCase) ∧ holds (@Talmud.JerusalemWatchmenAnswers.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.JerusalemWatchmenAnswers.textualCase, @Talmud.JerusalemWatchmenAnswers.consequence⟩, fun h => h.1⟩
+
 private def verse_Psa_134_1 : List String := ["שיר", "המעלות", "הנה", "ברכו", "את", "יהוה", "כל", "עבדי", "יהוה", "העמדים", "בבית", "יהוה", "בלילות"]
 
 theorem shared_ScholarsCreditedWithService_paragraph8_3 (q : List String) :
@@ -25681,6 +26037,14 @@ theorem shared_BrainsOnOneStone_words_26 (q : List String) :
     (Talmud.BrainsOnOneStone.words.drop 26).take 6 = q ∧
     holds (@Talmud.BrainsOnOneStone.textualCase) ∧ holds (@Talmud.BrainsOnOneStone.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.BrainsOnOneStone.textualCase, @Talmud.BrainsOnOneStone.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_138_4 : List String := ["יודוך", "יהוה", "כל", "מלכי", "ארץ", "כי", "שמעו", "אמרי", "פיך"]
+
+theorem shared_NationsConcededTheFirstWords_paragraph6_13 (q : List String) :
+    (verse_Psa_138_4.drop 2).take 7 = q ↔
+    (Talmud.NationsConcededTheFirstWords.paragraph6.drop 13).take 7 = q ∧
+    afterAbbreviation verse_Psa_138_4 Talmud.NationsConcededTheFirstWords.paragraph6 0 11 ["יודוך"] ∧ holds (@Talmud.NationsConcededTheFirstWords.textualCase) ∧ holds (@Talmud.NationsConcededTheFirstWords.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.NationsConcededTheFirstWords.textualCase, @Talmud.NationsConcededTheFirstWords.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_139_16 : List String := ["גלמי", "ראו", "עיניך", "ועל", "ספרך", "כלם", "יכתבו", "ימים", "יצרו", "ולא", "ולו", "אחד", "בהם"]
 
@@ -25866,6 +26230,14 @@ theorem shared_ThankfulOnlyToThePatriarchs_paragraph16_19 (q : List String) :
     holds (@Talmud.ThankfulOnlyToThePatriarchs.textualCase) ∧ holds (@Talmud.ThankfulOnlyToThePatriarchs.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ThankfulOnlyToThePatriarchs.textualCase, @Talmud.ThankfulOnlyToThePatriarchs.consequence⟩, fun h => h.1⟩
 
+private def verse_Psa_16_8 : List String := ["שויתי", "יהוה", "לנגדי", "תמיד", "כי", "מימיני", "בל", "אמוט"]
+
+theorem shared_ScrollPlacesAndScripts_paragraph21_16 (q : List String) :
+    (verse_Psa_16_8.drop 2).take 5 = q ↔
+    (Talmud.ScrollPlacesAndScripts.paragraph21.drop 16).take 5 = q ∧
+    afterAbbreviation verse_Psa_16_8 Talmud.ScrollPlacesAndScripts.paragraph21 0 14 ["שויתי"] ∧ holds (@Talmud.ScrollPlacesAndScripts.textualCase) ∧ holds (@Talmud.ScrollPlacesAndScripts.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.ScrollPlacesAndScripts.textualCase, @Talmud.ScrollPlacesAndScripts.consequence⟩, fun h => h.1⟩
+
 private def verse_Psa_17_14 : List String := ["ממתים", "ידך", "יהוה", "ממתים", "מחלד", "חלקם", "בחיים", "וצפינך", "וצפונך", "תמלא", "בטנם", "ישבעו", "בנים", "והניחו", "יתרם", "לעולליהם"]
 
 theorem shared_BedNorthToSouthAndNoMiscarriage_paragraph23_21 (q : List String) :
@@ -25898,6 +26270,14 @@ theorem shared_EarPegReading_paragraph13_4 (q : List String) :
     holds (@Talmud.EarPegReading.textualCase) ∧ holds (@Talmud.EarPegReading.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.EarPegReading.textualCase, @Talmud.EarPegReading.consequence⟩, fun h => h.1⟩
 
+private def verse_Psa_19_9 : List String := ["פקודי", "יהוה", "ישרים", "משמחי", "לב", "מצות", "יהוה", "ברה", "מאירת", "עינים"]
+
+theorem shared_SongAsServiceInTheName_paragraph11_36 (q : List String) :
+    (verse_Psa_19_9.drop 2).take 3 = q ↔
+    (Talmud.SongAsServiceInTheName.paragraph11.drop 36).take 3 = q ∧
+    afterAbbreviation verse_Psa_19_9 Talmud.SongAsServiceInTheName.paragraph11 0 34 ["פקודי"] ∧ holds (@Talmud.SongAsServiceInTheName.textualCase) ∧ holds (@Talmud.SongAsServiceInTheName.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.SongAsServiceInTheName.textualCase, @Talmud.SongAsServiceInTheName.consequence⟩, fun h => h.1⟩
+
 private def verse_Psa_2_1 : List String := ["למה", "רגשו", "גוים", "ולאמים", "יהגו", "ריק"]
 
 theorem shared_PsalmOfFlightNotLament_paragraph11_49 (q : List String) :
@@ -25905,6 +26285,14 @@ theorem shared_PsalmOfFlightNotLament_paragraph11_49 (q : List String) :
     (Talmud.PsalmOfFlightNotLament.paragraph11.drop 49).take 3 = q ∧
     holds (@Talmud.PsalmOfFlightNotLament.textualCase) ∧ holds (@Talmud.PsalmOfFlightNotLament.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.PsalmOfFlightNotLament.textualCase, @Talmud.PsalmOfFlightNotLament.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_2_11 : List String := ["עבדו", "את", "יהוה", "ביראה", "וגילו", "ברעדה"]
+
+theorem shared_GravityBeforePrayerProofTexts_paragraph19_28 (q : List String) :
+    (verse_Psa_2_11.drop 3).take 3 = q ↔
+    (Talmud.GravityBeforePrayerProofTexts.paragraph19.drop 28).take 3 = q ∧
+    afterAbbreviation verse_Psa_2_11 Talmud.GravityBeforePrayerProofTexts.paragraph19 0 25 ["עבדו", "את"] ∧ holds (@Talmud.GravityBeforePrayerProofTexts.textualCase) ∧ holds (@Talmud.GravityBeforePrayerProofTexts.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.GravityBeforePrayerProofTexts.textualCase, @Talmud.GravityBeforePrayerProofTexts.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_2_12 : List String := ["נשקו", "בר", "פן", "יאנף", "ותאבדו", "דרך", "כי", "יבער", "כמעט", "אפו", "אשרי", "כל", "חוסי", "בו"]
 
@@ -25929,6 +26317,14 @@ theorem shared_SpiderThreadAndWagonRope_paragraph6_31 (q : List String) :
     (Talmud.SpiderThreadAndWagonRope.paragraph6.drop 31).take 5 = q ∧
     holds (@Talmud.SpiderThreadAndWagonRope.textualCase) ∧ holds (@Talmud.SpiderThreadAndWagonRope.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SpiderThreadAndWagonRope.textualCase, @Talmud.SpiderThreadAndWagonRope.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_20_2 : List String := ["יענך", "יהוה", "ביום", "צרה", "ישגבך", "שם", "אלהי", "יעקב"]
+
+theorem shared_GodOfJacobAndTheBeam_paragraph6_11 (q : List String) :
+    (verse_Psa_20_2.drop 2).take 6 = q ↔
+    (Talmud.GodOfJacobAndTheBeam.paragraph6.drop 11).take 6 = q ∧
+    afterAbbreviation verse_Psa_20_2 Talmud.GodOfJacobAndTheBeam.paragraph6 0 9 ["יענך"] ∧ holds (@Talmud.GodOfJacobAndTheBeam.textualCase) ∧ holds (@Talmud.GodOfJacobAndTheBeam.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.GodOfJacobAndTheBeam.textualCase, @Talmud.GodOfJacobAndTheBeam.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_21_3 : List String := ["תאות", "לבו", "נתתה", "לו", "וארשת", "שפתיו", "בל", "מנעת", "סלה"]
 
@@ -26002,6 +26398,22 @@ theorem shared_SolomonsAppealForDavidsSake_words_55 (q : List String) :
     holds (@Talmud.SolomonsAppealForDavidsSake.textualCase) ∧ holds (@Talmud.SolomonsAppealForDavidsSake.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.SolomonsAppealForDavidsSake.textualCase, @Talmud.SolomonsAppealForDavidsSake.consequence⟩, fun h => h.1⟩
 
+private def verse_Psa_25_14 : List String := ["סוד", "יהוה", "ליראיו", "ובריתו", "להודיעם"]
+
+theorem shared_AsaAndTheConscripts_paragraph14_54 (q : List String) :
+    (verse_Psa_25_14.drop 2).take 3 = q ↔
+    (Talmud.AsaAndTheConscripts.paragraph14.drop 54).take 3 = q ∧
+    afterAbbreviation verse_Psa_25_14 Talmud.AsaAndTheConscripts.paragraph14 0 52 ["סוד"] ∧ holds (@Talmud.AsaAndTheConscripts.textualCase) ∧ holds (@Talmud.AsaAndTheConscripts.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.AsaAndTheConscripts.textualCase, @Talmud.AsaAndTheConscripts.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_25_8 : List String := ["טוב", "וישר", "יהוה", "על", "כן", "יורה", "חטאים", "בדרך"]
+
+theorem shared_TwoKillersAtOneInn_paragraph2_16 (q : List String) :
+    (verse_Psa_25_8.drop 3).take 5 = q ↔
+    (Talmud.TwoKillersAtOneInn.paragraph2.drop 16).take 5 = q ∧
+    afterAbbreviation verse_Psa_25_8 Talmud.TwoKillersAtOneInn.paragraph2 0 13 ["טוב", "וישר"] ∧ holds (@Talmud.TwoKillersAtOneInn.textualCase) ∧ holds (@Talmud.TwoKillersAtOneInn.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.TwoKillersAtOneInn.textualCase, @Talmud.TwoKillersAtOneInn.consequence⟩, fun h => h.1⟩
+
 private def verse_Psa_26_6 : List String := ["ארחץ", "בנקיון", "כפי", "ואסבבה", "את", "מזבחך", "יהוה"]
 
 theorem shared_WashingAsBuildingAnAltar_paragraph2_28 (q : List String) :
@@ -26010,6 +26422,14 @@ theorem shared_WashingAsBuildingAnAltar_paragraph2_28 (q : List String) :
     holds (@Talmud.WashingAsBuildingAnAltar.textualCase) ∧ holds (@Talmud.WashingAsBuildingAnAltar.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.WashingAsBuildingAnAltar.textualCase, @Talmud.WashingAsBuildingAnAltar.consequence⟩, fun h => h.1⟩
 
+private def verse_Psa_26_8 : List String := ["יהוה", "אהבתי", "מעון", "ביתך", "ומקום", "משכן", "כבודך"]
+
+theorem shared_AbayeStudyPlace_paragraph8_35 (q : List String) :
+    (verse_Psa_26_8.drop 1).take 3 = q ↔
+    (Talmud.AbayeStudyPlace.paragraph8.drop 35).take 3 = q ∧
+    afterAbbreviation verse_Psa_26_8 Talmud.AbayeStudyPlace.paragraph8 0 34 [] ∧ holds (@Talmud.AbayeStudyPlace.textualCase) ∧ holds (@Talmud.AbayeStudyPlace.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.AbayeStudyPlace.textualCase, @Talmud.AbayeStudyPlace.consequence⟩, fun h => h.1⟩
+
 private def verse_Psa_3_1 : List String := ["מזמור", "לדוד", "בברחו", "מפני", "אבשלום", "בנו"]
 
 theorem shared_PsalmOfFlightNotLament_paragraph11_22 (q : List String) :
@@ -26017,6 +26437,14 @@ theorem shared_PsalmOfFlightNotLament_paragraph11_22 (q : List String) :
     (Talmud.PsalmOfFlightNotLament.paragraph11.drop 22).take 6 = q ∧
     holds (@Talmud.PsalmOfFlightNotLament.textualCase) ∧ holds (@Talmud.PsalmOfFlightNotLament.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.PsalmOfFlightNotLament.textualCase, @Talmud.PsalmOfFlightNotLament.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_3_2 : List String := ["יהוה", "מה", "רבו", "צרי", "רבים", "קמים", "עלי"]
+
+theorem shared_PsalmOfFlightNotLament_paragraph11_34 (q : List String) :
+    (verse_Psa_3_2.drop 1).take 6 = q ↔
+    (Talmud.PsalmOfFlightNotLament.paragraph11.drop 34).take 6 = q ∧
+    afterAbbreviation verse_Psa_3_2 Talmud.PsalmOfFlightNotLament.paragraph11 0 33 [] ∧ holds (@Talmud.PsalmOfFlightNotLament.textualCase) ∧ holds (@Talmud.PsalmOfFlightNotLament.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.PsalmOfFlightNotLament.textualCase, @Talmud.PsalmOfFlightNotLament.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_3_8 : List String := ["קומה", "יהוה", "הושיעני", "אלהי", "כי", "הכית", "את", "כל", "איבי", "לחי", "שני", "רשעים", "שברת"]
 
@@ -26057,6 +26485,14 @@ theorem shared_ImpudentWhoSpellsOutHisSin_words_12 (q : List String) :
     (Talmud.ImpudentWhoSpellsOutHisSin.words.drop 12).take 4 = q ∧
     holds (@Talmud.ImpudentWhoSpellsOutHisSin.textualCase) ∧ holds (@Talmud.ImpudentWhoSpellsOutHisSin.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ImpudentWhoSpellsOutHisSin.textualCase, @Talmud.ImpudentWhoSpellsOutHisSin.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_33_6 : List String := ["בדבר", "יהוה", "שמים", "נעשו", "וברוח", "פיו", "כל", "צבאם"]
+
+theorem shared_AngelsFromTheRiver_paragraph3_66 (q : List String) :
+    (verse_Psa_33_6.drop 2).take 6 = q ↔
+    (Talmud.AngelsFromTheRiver.paragraph3.drop 66).take 6 = q ∧
+    afterAbbreviation verse_Psa_33_6 Talmud.AngelsFromTheRiver.paragraph3 0 64 ["בדבר"] ∧ holds (@Talmud.AngelsFromTheRiver.textualCase) ∧ holds (@Talmud.AngelsFromTheRiver.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.AngelsFromTheRiver.textualCase, @Talmud.AngelsFromTheRiver.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_33_9 : List String := ["כי", "הוא", "אמר", "ויהי", "הוא", "צוה", "ויעמד"]
 
@@ -26176,6 +26612,20 @@ theorem shared_ThreeWeakenAndFiveNearDeath_paragraph19_16 (q : List String) :
     holds (@Talmud.ThreeWeakenAndFiveNearDeath.textualCase) ∧ holds (@Talmud.ThreeWeakenAndFiveNearDeath.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.ThreeWeakenAndFiveNearDeath.textualCase, @Talmud.ThreeWeakenAndFiveNearDeath.consequence⟩, fun h => h.1⟩
 
+private def verse_Psa_39_13 : List String := ["שמעה", "תפלתי", "יהוה", "ושועתי", "האזינה", "אל", "דמעתי", "אל", "תחרש", "כי", "גר", "אנכי", "עמך", "תושב", "ככל", "אבותי"]
+
+theorem shared_ElazarGatesOfTears_words_34 (q : List String) :
+    (verse_Psa_39_13.drop 3).take 6 = q ↔
+    (Talmud.ElazarGatesOfTears.words.drop 34).take 6 = q ∧
+    afterAbbreviation verse_Psa_39_13 Talmud.ElazarGatesOfTears.words 0 31 ["שמעה", "תפלתי"] ∧ holds (@Talmud.ElazarGatesOfTears.textualCase) ∧ holds (@Talmud.ElazarGatesOfTears.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.ElazarGatesOfTears.textualCase, @Talmud.ElazarGatesOfTears.consequence⟩, fun h => h.1⟩
+
+theorem shared_EleazarGatesOfTears_words_34 (q : List String) :
+    (verse_Psa_39_13.drop 3).take 6 = q ↔
+    (Talmud.EleazarGatesOfTears.words.drop 34).take 6 = q ∧
+    afterAbbreviation verse_Psa_39_13 Talmud.EleazarGatesOfTears.words 0 31 ["שמעה", "תפלתי"] ∧ holds (@Talmud.EleazarGatesOfTears.textualCase) ∧ holds (@Talmud.EleazarGatesOfTears.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.EleazarGatesOfTears.textualCase, @Talmud.EleazarGatesOfTears.consequence⟩, fun h => h.1⟩
+
 private def verse_Psa_39_2 : List String := ["אמרתי", "אשמרה", "דרכי", "מחטוא", "בלשוני", "אשמרה", "לפי", "מחסום", "בעד", "רשע", "לנגדי"]
 
 theorem shared_SilenceBeforeTheWicked_paragraph6_6 (q : List String) :
@@ -26229,6 +26679,14 @@ theorem shared_DeepCallsToDeepAtTheLibation_paragraph8_20 (q : List String) :
     (Talmud.DeepCallsToDeepAtTheLibation.paragraph8.drop 20).take 6 = q ∧
     holds (@Talmud.DeepCallsToDeepAtTheLibation.textualCase) ∧ holds (@Talmud.DeepCallsToDeepAtTheLibation.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.DeepCallsToDeepAtTheLibation.textualCase, @Talmud.DeepCallsToDeepAtTheLibation.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_42_9 : List String := ["יומם", "יצוה", "יהוה", "חסדו", "ובלילה", "שירה", "שירו", "עמי", "תפלה", "לאל", "חיי"]
+
+theorem shared_MichaelOffersInZevul_paragraph7_22 (q : List String) :
+    (verse_Psa_42_9.drop 3).take 3 = q ↔
+    (Talmud.MichaelOffersInZevul.paragraph7.drop 22).take 3 = q ∧
+    afterAbbreviation verse_Psa_42_9 Talmud.MichaelOffersInZevul.paragraph7 0 19 ["יומם", "יצוה"] ∧ holds (@Talmud.MichaelOffersInZevul.textualCase) ∧ holds (@Talmud.MichaelOffersInZevul.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.MichaelOffersInZevul.textualCase, @Talmud.MichaelOffersInZevul.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_44_24 : List String := ["עורה", "למה", "תישן", "אדני", "הקיצה", "אל", "תזנח", "לנצח"]
 
@@ -26339,6 +26797,14 @@ theorem shared_LoveAndFearInTheDreams_words_29 (q : List String) :
     (Talmud.LoveAndFearInTheDreams.words.drop 29).take 6 = q ∧
     holds (@Talmud.LoveAndFearInTheDreams.textualCase) ∧ holds (@Talmud.LoveAndFearInTheDreams.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.LoveAndFearInTheDreams.textualCase, @Talmud.LoveAndFearInTheDreams.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_5_4 : List String := ["יהוה", "בקר", "תשמע", "קולי", "בקר", "אערך", "לך", "ואצפה"]
+
+theorem shared_VigilanceInEveningAndMorning_words_31 (q : List String) :
+    (verse_Psa_5_4.drop 1).take 6 = q ↔
+    (Talmud.VigilanceInEveningAndMorning.words.drop 31).take 6 = q ∧
+    afterAbbreviation verse_Psa_5_4 Talmud.VigilanceInEveningAndMorning.words 0 30 [] ∧ holds (@Talmud.VigilanceInEveningAndMorning.textualCase) ∧ holds (@Talmud.VigilanceInEveningAndMorning.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.VigilanceInEveningAndMorning.textualCase, @Talmud.VigilanceInEveningAndMorning.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_5_5 : List String := ["כי", "לא", "אל", "חפץ", "רשע", "אתה", "לא", "יגרך", "רע"]
 
@@ -26503,6 +26969,14 @@ theorem shared_DaughterOfTheSonInBenjamin_paragraph5_3 (q : List String) :
     (Talmud.DaughterOfTheSonInBenjamin.paragraph5.drop 3).take 7 = q ∧
     holds (@Talmud.DaughterOfTheSonInBenjamin.textualCase) ∧ holds (@Talmud.DaughterOfTheSonInBenjamin.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.DaughterOfTheSonInBenjamin.textualCase, @Talmud.DaughterOfTheSonInBenjamin.consequence⟩, fun h => h.1⟩
+
+private def verse_Psa_55_23 : List String := ["השלך", "על", "יהוה", "יהבך", "והוא", "יכלכלך", "לא", "יתן", "לעולם", "מוט", "לצדיק"]
+
+theorem shared_WordsLearnedFromTheMaidservant_paragraph6_11 (q : List String) :
+    (verse_Psa_55_23.drop 3).take 3 = q ↔
+    (Talmud.WordsLearnedFromTheMaidservant.paragraph6.drop 11).take 3 = q ∧
+    afterAbbreviation verse_Psa_55_23 Talmud.WordsLearnedFromTheMaidservant.paragraph6 0 8 ["השלך", "על"] ∧ holds (@Talmud.WordsLearnedFromTheMaidservant.textualCase) ∧ holds (@Talmud.WordsLearnedFromTheMaidservant.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.WordsLearnedFromTheMaidservant.textualCase, @Talmud.WordsLearnedFromTheMaidservant.consequence⟩, fun h => h.1⟩
 
 private def verse_Psa_57_9 : List String := ["עורה", "כבודי", "עורה", "הנבל", "וכנור", "אעירה", "שחר"]
 
@@ -27569,6 +28043,14 @@ theorem shared_TwoDryBrandsAndAMoistOne_paragraph16_13 (q : List String) :
     (Talmud.TwoDryBrandsAndAMoistOne.paragraph16.drop 13).take 5 = q ∧
     holds (@Talmud.TwoDryBrandsAndAMoistOne.textualCase) ∧ holds (@Talmud.TwoDryBrandsAndAMoistOne.consequence) := by
   exact ⟨fun h => ⟨h, @Talmud.TwoDryBrandsAndAMoistOne.textualCase, @Talmud.TwoDryBrandsAndAMoistOne.consequence⟩, fun h => h.1⟩
+
+private def verse_Zec_3_2 : List String := ["ויאמר", "יהוה", "אל", "השטן", "יגער", "יהוה", "בך", "השטן", "ויגער", "יהוה", "בך", "הבחר", "בירושלם", "הלוא", "זה", "אוד", "מצל", "מאש"]
+
+theorem shared_TwoDryBrandsAndAMoistOne_paragraph16_29 (q : List String) :
+    (verse_Zec_3_2.drop 2).take 3 = q ↔
+    (Talmud.TwoDryBrandsAndAMoistOne.paragraph16.drop 29).take 3 = q ∧
+    afterAbbreviation verse_Zec_3_2 Talmud.TwoDryBrandsAndAMoistOne.paragraph16 0 27 ["ויאמר"] ∧ holds (@Talmud.TwoDryBrandsAndAMoistOne.textualCase) ∧ holds (@Talmud.TwoDryBrandsAndAMoistOne.consequence) := by
+  exact ⟨fun h => ⟨h, ⟨rfl, rfl⟩, @Talmud.TwoDryBrandsAndAMoistOne.textualCase, @Talmud.TwoDryBrandsAndAMoistOne.consequence⟩, fun h => h.1⟩
 
 private def verse_Zec_5_2 : List String := ["ויאמר", "אלי", "מה", "אתה", "ראה", "ואמר", "אני", "ראה", "מגלה", "עפה", "ארכה", "עשרים", "באמה", "ורחבה", "עשר", "באמה"]
 

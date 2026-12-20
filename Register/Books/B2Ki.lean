@@ -13,6 +13,7 @@ import Bible.EzekielSisters
 import Bible.FestivalAgreements
 import Bible.FourRivers
 import Bible.HoseaAgreements
+import Bible.IsaiahInDiscussion
 import Bible.IsaiahPools
 import Bible.IsaiahRoad
 import Bible.JordanAgreements
@@ -274,7 +275,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsJehu.restored, []⟩,
   ⟨reading% Bible.TwoKingsJehu.restored, []⟩,
   ⟨reading% Bible.TwoKingsJehu.restored, []⟩,
-  ⟨reading% Bible.TwoKingsJehu.restored, []⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.greatHouse, [reading% Bible.TwoKingsJehu.restored]⟩,
   ⟨reading% Bible.TwoKingsJehu.restored, []⟩,
   ⟨reading% Bible.TwoKingsJehu.restored, []⟩,
   ⟨reading% Bible.TwoKingsJehu.fortyCamels, []⟩,
@@ -825,7 +826,7 @@ def chapter25 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.blinded, []⟩,
   ⟨reading% Bible.JudgesAgreements.rebelled, [reading% Bible.TwoKingsExile.blinded]⟩,
   ⟨reading% Bible.TwoKingsExile.left, []⟩,
-  ⟨reading% Bible.TwoKingsAgreements.greatHouse, [reading% Bible.TwoKingsExile.left]⟩,
+  ⟨reading% Bible.IsaiahInDiscussion.greatHouse, [reading% Bible.TwoKingsAgreements.greatHouse, reading% Bible.TwoKingsExile.left]⟩,
   ⟨reading% Bible.TwoKingsExile.left, []⟩,
   ⟨reading% Bible.TwoKingsExile.left, []⟩,
   ⟨reading% Bible.TwoKingsExile.left, []⟩,

@@ -10,6 +10,7 @@ import Bible.EzraReturn
 import Bible.EzraScribe
 import Bible.Gates
 import Bible.HebrewsPriesthood
+import Bible.IsaiahInDiscussion
 import Bible.LawAndHistory
 import Bible.Parallels
 import Bible.Readings
@@ -28,8 +29,8 @@ set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
-  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
-  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.ReturnAgreements.gathering, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
+  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.IsaiahInDiscussion.commission, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
+  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.IsaiahInDiscussion.commission, reading% Bible.ReturnAgreements.gathering, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
   ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp]⟩,
   ⟨reading% Bible.EzraReturn.raised, []⟩,
   ⟨reading% Bible.EzraReturn.raised, []⟩,
