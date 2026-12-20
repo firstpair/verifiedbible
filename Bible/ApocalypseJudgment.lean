@@ -19,10 +19,12 @@ theorem first (share priest second : Nat → Prop)
   exact ⟨fun p h => (promise p h).2,fun p d h => (promise p h).1 d⟩
 
 /-! Rev.20.7 Ezk.38.2 Gen.10.2 | gog magog magog-h4031g japheth | Which Magog is paired with Gog in the index of the gathering?
-Genesis names a son of Japheth. Ezekiel names the land of Magog in the address to Gog. Revelation uses the pair of names in the gathering of the nations. The index follows the Ezekiel pairing and keeps the genealogical person separate. The comparison makes no claim that the later gathering took place at a particular site. -/
+Genesis names a son of Japheth. Ezekiel names the land of Magog in the address to Gog. Revelation uses the pair of names in the gathering of the nations. The land and the son have the same identifier text across the two catalogs. Keep the person and place tags when comparing the pair, so that the gathering cannot be used to identify the genealogical person by spelling alone. -/
 theorem gog :
-    let pair := [Catalog.gog.slug,Catalog.magog.slug]
-  pair.Nodup ∧ Catalog.magog.kind = Catalog.Kind.place ∧ Catalog.«magog-h4031g».slug ∉ pair ∧ Catalog.gog ≠ Catalog.«magog-h4031g» := by
+    let pair : List (Sum Talmud.Person Catalog.Entry) := [.inl Catalog.gog, .inr Catalog.magog]
+    pair.Nodup ∧ Catalog.magog.kind = Catalog.Kind.place ∧
+    Catalog.«magog-h4031g».slug = Catalog.magog.slug ∧
+    .inl Catalog.«magog-h4031g» ∉ pair ∧ Catalog.gog ≠ Catalog.«magog-h4031g» := by
   decide
 
 /-! Rev.20.7 Rev.20.8 Rev.20.9 | gog magog | Does the image of sand promise victory to the gathered nations?

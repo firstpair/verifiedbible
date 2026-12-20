@@ -59,6 +59,7 @@ import Bible.HoseaAgreements
 import Bible.IsaiahTalmudOne
 import Bible.JohnAgreements
 import Bible.JohnPavement
+import Bible.JosephHouse
 import Bible.JubileeAgreements
 import Bible.JudgesAgreements
 import Bible.LawAndHistory
@@ -268,8 +269,8 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.ExodusBondage.twice, []⟩,
   ⟨reading% Bible.ExodusBondage.twice, []⟩,
   ⟨reading% Bible.ExodusBondage.twice, []⟩,
-  ⟨reading% Bible.ExodusBondage.genealogy, []⟩,
-  ⟨reading% Bible.ExodusBondage.genealogy, []⟩,
+  ⟨reading% Bible.ExodusBondage.genealogy, [reading% Bible.JosephHouse.shaul]⟩,
+  ⟨reading% Bible.ExodusBondage.genealogy, [reading% Bible.JosephHouse.shaul]⟩,
   ⟨reading% Bible.ExodusBondage.genealogy, [reading% Bible.ExodusBondage.threeLives]⟩,
   ⟨reading% Bible.ExodusBondage.grandsons, []⟩,
   ⟨reading% Bible.ExodusBondage.threeLives, [reading% Bible.ExodusBondage.grandsons]⟩,

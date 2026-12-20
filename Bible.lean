@@ -668,3 +668,9 @@ import Bible.MegiddoLament
 import Bible.EstherSeals
 import Bible.Counsellors
 import Bible.DanielNames
+import Bible.GenesisHeadwaters
+import Bible.GenesisPlains
+import Bible.JacobKin
+import Bible.CampsAndKin
+import Bible.SeirFamilies
+import Bible.JosephHouse

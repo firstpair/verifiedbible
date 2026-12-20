@@ -235,11 +235,11 @@ theorem gardens (claimsClean judged : Nat → Prop)
   grind
 
 /-! Isa.66.18 Isa.66.19 | gentile africa lydia-region italy greece tarshish libya lud tubal | Which destination key agrees across both lists sent to the Gentiles?
-The English, Italian and Latin editions give sea, Africa, Lydia, Italy and Greece before the distant islands. The Hebrew and Russian lists use Tharsis, Pul, Lud, Tubal and Javan. Comparing the five directory slots gives exactly one equal key, Greece in the last slot. The Hebrew Lud has a person key with a Bible prefix. The positional comparison makes no claim of geographical identity for the other pairs. -/
+The English, Italian and Latin editions give sea, Africa, Lydia, Italy and Greece before the distant islands. The Hebrew and Russian lists use Tharsis, Pul, Lud, Tubal and Javan. Comparing the five directory slots gives exactly one equal key, Greece in the last slot. For Lud the key comes from the shared person record. The positional comparison makes no claim of geographical identity for the other pairs. -/
 theorem fiveSlots (sentTo : Catalog.Entry → Prop)
     (mission : sentTo Catalog.gentile) :
     let west := ["",Catalog.africa.slug,Catalog.«lydia-region».slug,Catalog.italy.slug,Catalog.greece.slug]
-  let east := [Catalog.tarshish.slug,Catalog.libya.slug,(Catalog.lud.slug.drop 6).toString,Catalog.tubal.slug,Catalog.greece.slug]
+  let east := [Catalog.tarshish.slug,Catalog.libya.slug,Catalog.lud.slug,Catalog.tubal.slug,Catalog.greece.slug]
   sentTo Catalog.gentile ∧ IsaiahIslands.readings IsaiahIslands.en = west ∧ IsaiahIslands.readings IsaiahIslands.it = west ∧ IsaiahIslands.readings IsaiahIslands.la = west ∧ IsaiahIslands.readings IsaiahIslands.he = east ∧ IsaiahIslands.readings IsaiahIslands.ru = east ∧ ((west.zip east).filter (fun p => p.1 == p.2)) = [(Catalog.greece.slug,Catalog.greece.slug)] := by
   exact ⟨mission,rfl,rfl,rfl,rfl,rfl,rfl⟩
 

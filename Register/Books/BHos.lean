@@ -4,6 +4,7 @@ import Canon.Books.BHos
 import Bible.AlternativeAgreements
 import Bible.AmosAddresses
 import Bible.ApocalypseAgreements
+import Bible.CampsAndKin
 import Bible.Conclusions
 import Bible.Conditions
 import Bible.FirstCorinthAgreements
@@ -223,8 +224,8 @@ def chapter11 : Array Bundle := #[
 def chapter12 : Array Bundle := #[
   ⟨reading% Bible.HoseaHouses.limits, [reading% Bible.HoseaSigns.gain]⟩,
   ⟨reading% Bible.HoseaHouses.limits, [reading% Bible.HoseaHouses.memory, reading% Bible.HoseaReadings.returnCall]⟩,
-  ⟨reading% Bible.HoseaHouses.memory, [reading% Bible.HoseaSigns.journeys]⟩,
-  ⟨reading% Bible.HoseaAgreements.angel, [reading% Bible.HoseaHouses.memory, reading% Bible.HoseaSigns.journeys]⟩,
+  ⟨reading% Bible.CampsAndKin.atTheFord, [reading% Bible.HoseaHouses.memory, reading% Bible.HoseaSigns.journeys]⟩,
+  ⟨reading% Bible.CampsAndKin.atTheFord, [reading% Bible.HoseaAgreements.angel, reading% Bible.HoseaHouses.memory, reading% Bible.HoseaSigns.journeys]⟩,
   ⟨reading% Bible.HoseaSigns.journeys, []⟩,
   ⟨reading% Bible.HoseaReadings.returnCall, []⟩,
   ⟨reading% Bible.HoseaAgreements.merchant, [reading% Bible.HoseaHouses.memory, reading% Bible.SongAgreements.feast]⟩,
