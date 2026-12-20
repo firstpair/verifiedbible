@@ -93,7 +93,7 @@ theorem notSpoken (p : Talmud.Person) :
   · exact fun h => (Option.some.inj h.1).symm
 
 /-! Jdg.12.4 Jdg.12.5 Jdg.12.6 Jdg.3.27 Jdg.3.28 Jdg.3.29 | ehud jordan moab jephthah ephraim gileadites | Do both seizures of the Jordan fords test the same people?
-In Aod’s account the fords cut off Moab. The Galaadites later guard the same river against Ephraim. They distinguish the two pronunciations. Compare who is stopped and which word fails the test. -/
+In Aod’s account the fords cut off Moab. The Galaadites in Jephte’s day later guard the same river against Ephraim. The two commanders identify the campaigns. They distinguish the two pronunciations. Compare who is stopped and which word fails the test. -/
 theorem fords (barred : Talmud.Person → Catalog.Entry → Sum Talmud.Person Catalog.Entry)
     (earlier : barred Catalog.ehud Catalog.jordan = .inr Catalog.moab)
     (later : barred Catalog.jephthah Catalog.jordan = .inl Catalog.ephraim)
@@ -101,9 +101,9 @@ theorem fords (barred : Talmud.Person → Catalog.Entry → Sum Talmud.Person Ca
     (command : challenge Catalog.gileadites = "Scibboleth")
     (said : Talmud.Person → String)
     (reply : said Catalog.ephraim = "Sibboleth")
-    (admit : Talmud.Person → Prop)
-    (rule : ∀ p,admit p ↔ said p = challenge Catalog.gileadites) :
-    barred Catalog.ehud Catalog.jordan ≠ barred Catalog.jephthah Catalog.jordan ∧ ¬ admit Catalog.ephraim := by
+    (permitsPassage : Talmud.Person → Prop)
+    (rule : ∀ p,permitsPassage p ↔ said p = challenge Catalog.gileadites) :
+    barred Catalog.ehud Catalog.jordan ≠ barred Catalog.jephthah Catalog.jordan ∧ ¬ permitsPassage Catalog.ephraim := by
   rw [earlier,later,rule,reply,command]
   decide
 

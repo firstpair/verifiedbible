@@ -48,11 +48,11 @@ theorem hidden (father : Talmud.Person → Talmud.Person)
     (line : father Catalog.joshua = Catalog.nun)
     (sent : Talmud.Person → Catalog.Entry → Catalog.Entry → Nat)
     (spies : sent Catalog.joshua Catalog.shittim Catalog.jericho = 2)
-    (admit hide : Talmud.Person → Talmud.Person → Prop)
-    (truth : admit Catalog.rahab Catalog.israel)
+    (acknowledge hide : Talmud.Person → Talmud.Person → Prop)
+    (truth : acknowledge Catalog.rahab Catalog.israel)
     (roof : hide Catalog.rahab Catalog.israel) :
     sent Catalog.joshua Catalog.shittim Catalog.jericho = 2 ∧ father Catalog.joshua ≠ Catalog.rahab ∧
-  ¬ (∀ host,admit host Catalog.israel → ¬ hide host Catalog.israel) := by
+  ¬ (∀ host,acknowledge host Catalog.israel → ¬ hide host Catalog.israel) := by
   exact ⟨spies,by rw [line]; decide,fun h => h Catalog.rahab truth roof⟩
 
 /-! Jos.2.8 Jos.2.9 Jos.2.10 Jos.2.11 Jos.2.12 Jos.2.13 Jos.2.14 | rahab egypt red-sea amorites jordan sihon og israel | What did Rahab ask in return?
