@@ -692,3 +692,8 @@ import Bible.CrossingsOfIsrael
 import Bible.SharedBoundaries
 import Bible.FieldsAndCities
 import Bible.RiversOfJudges
+import Bible.HouseOfEli
+import Bible.SignsOfSaul
+import Bible.BesorShares
+import Bible.MessengersAtWater
+import Bible.SamuelParallels

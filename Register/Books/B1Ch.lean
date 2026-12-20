@@ -29,10 +29,12 @@ import Bible.OneChroniclesTribes
 import Bible.PatriarchWaters
 import Bible.Readings
 import Bible.RoyalAgreements
+import Bible.SamuelParallels
 import Bible.SamuelWaters
 import Bible.ShoreBoundaries
 import Bible.TempleSpeakers
 import Bible.TwoSamuelAgreements
+import Bible.TwoSamuelCovenant
 
 namespace Bible.Register.B1Ch
 
@@ -112,8 +114,8 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesNations.davidSeventh, []⟩,
   ⟨reading% Bible.OneChroniclesNations.davidSeventh, []⟩,
   ⟨reading% Bible.OneChroniclesNations.davidSeventh, []⟩,
-  ⟨reading% Bible.OneChroniclesNations.sarvia, []⟩,
-  ⟨reading% Bible.OneChroniclesNations.sarvia, []⟩,
+  ⟨reading% Bible.OneChroniclesNations.sarvia, [reading% Bible.SamuelParallels.kinsmen]⟩,
+  ⟨reading% Bible.OneChroniclesNations.sarvia, [reading% Bible.SamuelParallels.kinsmen]⟩,
   ⟨reading% Bible.OneChroniclesNations.beseleel, []⟩,
   ⟨reading% Bible.OneChroniclesNations.beseleel, []⟩,
   ⟨reading% Bible.OneChroniclesNations.beseleel, []⟩,
@@ -609,13 +611,13 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesArk.thirteen, []⟩,
   ⟨reading% Bible.OneChroniclesArk.burnt, []⟩,
   ⟨reading% Bible.OneChroniclesArk.burnt, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.burnt, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.burnt, [reading% Bible.SamuelWaters.naming]⟩,
+  ⟨reading% Bible.OneChroniclesArk.burnt, [reading% Bible.SamuelParallels.watersDivided]⟩,
+  ⟨reading% Bible.OneChroniclesArk.burnt, [reading% Bible.SamuelParallels.watersDivided, reading% Bible.SamuelWaters.naming]⟩,
   ⟨reading% Bible.OneChroniclesArk.burnt, [reading% Bible.TwoSamuelAgreements.beacons]⟩,
   ⟨reading% Bible.OneChroniclesArk.pearTrees, []⟩,
   ⟨reading% Bible.OneChroniclesArk.pearTrees, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.pearTrees, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.pearTrees, []⟩,
+  ⟨reading% Bible.OneChroniclesArk.pearTrees, [reading% Bible.SamuelParallels.watersDivided]⟩,
+  ⟨reading% Bible.OneChroniclesArk.pearTrees, [reading% Bible.SamuelParallels.watersDivided]⟩,
   ⟨reading% Bible.OneChroniclesArk.pearTrees, []⟩
 ]
 
@@ -728,19 +730,19 @@ def chapter17 : Array Bundle := #[
 ]
 
 def chapter18 : Array Bundle := #[
+  ⟨reading% Bible.OneChroniclesHouse.adarezer, [reading% Bible.TwoSamuelCovenant.bridle]⟩,
   ⟨reading% Bible.OneChroniclesHouse.adarezer, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.adarezer, []⟩,
-  ⟨reading% Bible.Euphrates.accounts, [reading% Bible.OneChroniclesHouse.adarezer]⟩,
-  ⟨reading% Bible.OneChroniclesHouse.adarezer, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.adarezer, []⟩,
+  ⟨reading% Bible.Euphrates.accounts, [reading% Bible.OneChroniclesHouse.adarezer, reading% Bible.TwoSamuelCovenant.adarezer]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.adarezer, [reading% Bible.TwoSamuelCovenant.adarezer]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.adarezer, [reading% Bible.TwoSamuelCovenant.adarezer]⟩,
   ⟨reading% Bible.OneChroniclesHouse.adarezer, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.consecrated, []⟩,
   ⟨reading% Bible.KingsWaters.brass, [reading% Bible.LakeNames.sourceCities, reading% Bible.OneChroniclesHouse.consecrated, reading% Bible.ShoreBoundaries.metal]⟩,
   ⟨reading% Bible.OneChroniclesHouse.consecrated, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.consecrated, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.consecrated, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.edomites, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.edomites, []⟩,
+  ⟨reading% Bible.OneChroniclesHouse.consecrated, [reading% Bible.SamuelParallels.saltValley]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.edomites, [reading% Bible.SamuelParallels.saltValley]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.edomites, [reading% Bible.SamuelParallels.saltValley]⟩,
   ⟨reading% Bible.OneChroniclesHouse.officers, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.officers, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.officers, []⟩,
@@ -765,16 +767,16 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesHouse.help, []⟩,
   ⟨reading% Bible.Euphrates.accounts, [reading% Bible.OneChroniclesHouse.syrians]⟩,
   ⟨reading% Bible.JordanHistory.travelers, [reading% Bible.OneChroniclesHouse.syrians]⟩,
-  ⟨reading% Bible.OneChroniclesHouse.syrians, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.syrians, []⟩
+  ⟨reading% Bible.OneChroniclesHouse.syrians, [reading% Bible.SamuelParallels.syrianArmy]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.syrians, [reading% Bible.SamuelParallels.syrianArmy]⟩
 ]
 
 def chapter20 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesHouse.crown, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.crown, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.crown, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.sixFingers, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.sixFingers, []⟩,
+  ⟨reading% Bible.OneChroniclesHouse.sixFingers, [reading% Bible.SamuelParallels.twoBattles]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.sixFingers, [reading% Bible.SamuelParallels.twoBattles]⟩,
   ⟨reading% Bible.Chronicles.digits, [reading% Bible.OneChroniclesHouse.sixFingers]⟩,
   ⟨reading% Bible.OneChroniclesHouse.sixFingers, []⟩
 ]
@@ -784,15 +786,15 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesHouse.objected, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.objected, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.objected, []⟩,
+  ⟨reading% Bible.OneChroniclesHouse.census, [reading% Bible.SamuelParallels.twoCensuses]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.census, [reading% Bible.SamuelParallels.twoCensuses]⟩,
   ⟨reading% Bible.OneChroniclesHouse.census, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.census, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.census, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.census, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.threeThrees, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.threeThrees, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.threeThrees, []⟩,
-  ⟨reading% Bible.KingsWaters.periods, [reading% Bible.OneChroniclesHouse.threeThrees, reading% Bible.SamuelWaters.territory]⟩,
-  ⟨reading% Bible.OneChroniclesHouse.threeThrees, []⟩,
+  ⟨reading% Bible.OneChroniclesHouse.threeThrees, [reading% Bible.SamuelParallels.famine]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.threeThrees, [reading% Bible.SamuelParallels.famine]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.threeThrees, [reading% Bible.SamuelParallels.famine]⟩,
+  ⟨reading% Bible.KingsWaters.periods, [reading% Bible.OneChroniclesHouse.threeThrees, reading% Bible.SamuelParallels.famine, reading% Bible.SamuelWaters.territory]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.threeThrees, [reading% Bible.SamuelParallels.famine]⟩,
   ⟨reading% Bible.OneChroniclesHouse.seventyThousand, []⟩,
   ⟨reading% Bible.GenesisPatriarchsAgreements.merit, [reading% Bible.GenesisPatriarchsAgreements.relents, reading% Bible.OneChroniclesHouse.seventyThousand]⟩,
   ⟨reading% Bible.OneChroniclesHouse.seventyThousand, []⟩,
@@ -801,10 +803,10 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesHouse.notFree, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.notFree, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.notFree, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.notFree, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.notFree, []⟩,
-  ⟨reading% Bible.LawAndHistory.purchase, [reading% Bible.OneChroniclesHouse.notFree]⟩,
-  ⟨reading% Bible.LawAndHistory.purchase, [reading% Bible.OneChroniclesHouse.sixHundred]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.notFree, [reading% Bible.SamuelParallels.payment]⟩,
+  ⟨reading% Bible.OneChroniclesHouse.notFree, [reading% Bible.SamuelParallels.payment]⟩,
+  ⟨reading% Bible.LawAndHistory.purchase, [reading% Bible.OneChroniclesHouse.notFree, reading% Bible.SamuelParallels.payment]⟩,
+  ⟨reading% Bible.LawAndHistory.purchase, [reading% Bible.OneChroniclesHouse.sixHundred, reading% Bible.SamuelParallels.payment]⟩,
   ⟨reading% Bible.OneChroniclesHouse.sixHundred, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.sixHundred, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.sixHundred, []⟩,

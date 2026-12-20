@@ -51,10 +51,17 @@ theorem cup (Item : Type) (before after : Item → Prop) (vessel : Item)
     (present : before vessel) (gone : ¬ after vessel) : ¬ ∀ x, before x → after x :=
   fun rule => gone (rule vessel present)
 
-/-! 1Sa.29.1 1Sa.30.30 | aphek jezreel-h3157g bor-ashan | Is the recipient called Lake Asan one of the two camps named earlier?
-Check membership in the two named camp locations and the later three-place distribution line. Only the latter contains Lake Asan. This is a comparison of names, independent of modern geography. -/
-theorem camps :
-    "lake Asan" ∉ ["Aphec","Jezrahel"] ∧ "lake Asan" ∈ ["Arama","lake Asan","Athach"] := by decide
+/-! 1Sa.29.1 1Sa.30.30 | israel jezreel philistia aphek hormah bor-ashan athach | Is the recipient called Lake Asan one of the two camps named earlier?
+The two camp sites are Aphec and Jezrahel. The distribution line names Arama, lake Asan and Athach. The comparison uses the named sites without assuming their modern locations. -/
+theorem camps (camp : Talmud.Person → Catalog.Entry)
+    (enemy : Catalog.Entry → Catalog.Entry)
+    (places : List Catalog.Entry)
+    (fountain : camp Catalog.israel = Catalog.jezreel)
+    (army : enemy Catalog.philistia = Catalog.aphek)
+    (line : places = [Catalog.hormah,Catalog.«bor-ashan»,Catalog.athach]) :
+    Catalog.«bor-ashan» ∉ [enemy Catalog.philistia,camp Catalog.israel] ∧ Catalog.«bor-ashan» ∈ places := by
+  rw [army,fountain,line]
+  decide
 
 /-! 2Sa.2.13 | joab abner gibeon | Can the two parties meet at one pool yet occupy opposite sides?
 Represent a position by its pool and bank. Agreement on the first coordinate and disagreement on the second entail distinct positions at a shared landmark. -/

@@ -349,7 +349,7 @@ def chapter12 : Chapter := #[
 
 def chapter13 : Chapter := #[
   ⟨"Josue was old, and far advanced in years, and the Lord said to him: Thou art grown old, and advanced in age, and there is a very large country left, which is not yet divided by lot:", [.«joshua», .«josue», .«lord», .«lord-douay»], []⟩, -- Jos.13.1
-  ⟨"To wit, all Galilee, Philistia, and all Gessuri.", [.«galilee», .«galilee-douay», .«geshur», .«gessuri», .«philistia»], []⟩, -- Jos.13.2
+  ⟨"To wit, all Galilee, Philistia, and all Gessuri.", [.«galilee», .«galilee-douay», .«geshur-south», .«gessuri», .«philistia»], []⟩, -- Jos.13.2
   ⟨"From the troubled river, that watereth Egypt, unto the borders of Accaron northward: the land of Chanaan, which is divided among the lords of the Philistines, the Gazites, the Azotians, the Ascalonites, the Gethites, and the Accronites.", [.«accaron», .«accronites», .«ascalonites», .«ashdod», .«ashkelon», .«azotians», .«brook-of-egypt», .«canaan», .«chanaan», .«egypt», .«egypt-douay», .«ekron», .«gath», .«gaza», .«gazites», .«gethites», .«philistia», .«philistines»], [.«Rivers & crossings», .«Wells & water», .«Brook of Egypt»]⟩, -- Jos.13.3
   ⟨"And on the south side are the Hevites, all the land of Chanaan, and Maara of the Sidonians as far as Apheca, and the borders of the Amorrhite,", [.«amorites», .«amorrhite», .«apheca», .«aphek-h0663h», .«avvim», .«canaan», .«chanaan», .«hevites», .«maara», .«mearah», .«sidon», .«sidonians»], []⟩, -- Jos.13.4
   ⟨"And his confines. The country also of Libanus towards the east from Baalgad under mount Hermon to the entering into Emath.", [.«baalgad», .«emath», .«gebal», .«hamath», .«hermon-mount», .«lebanon», .«libanus»], []⟩, -- Jos.13.5

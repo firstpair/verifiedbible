@@ -8,6 +8,7 @@ import Bible.Kohelet
 import Bible.KoheletAgreements
 import Bible.Preacher
 import Bible.PreacherAgreements
+import Bible.SamuelParallels
 import Bible.WellsOfWisdom
 import Bible.Wisdom
 
@@ -205,7 +206,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.Preacher.commonFate, [reading% Bible.PreacherAgreements.mortality]⟩,
   ⟨reading% Bible.Preacher.commonFate, []⟩,
   ⟨reading% Bible.Preacher.commonFate, []⟩,
-  ⟨reading% Bible.Preacher.opportunity, [reading% Bible.PreacherAgreements.living]⟩,
+  ⟨reading% Bible.Preacher.opportunity, [reading% Bible.PreacherAgreements.living, reading% Bible.SamuelParallels.fatherOfBenaiah]⟩,
   ⟨reading% Bible.Preacher.opportunity, [reading% Bible.PreacherAgreements.memory]⟩,
   ⟨reading% Bible.Preacher.opportunity, []⟩,
   ⟨reading% Bible.Preacher.opportunity, []⟩,

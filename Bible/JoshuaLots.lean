@@ -19,7 +19,7 @@ def judaCounts : List Nat := [29, 14, 16, 9, 11, 9, 10, 6, 2, 6]
 -- The seven lots cast at Silo, in order.
 def sevenLots : List String := ["Benjamin", "Simeon", "Zabulon", "Issachar", "Aser", "Nephtali", "Dan"]
 
-/-! Jos.13.1 Jos.13.2 Jos.13.3 Jos.13.4 Jos.13.5 Jos.13.6 Jos.13.7 | joshua israel manasseh tribe-manasseh philistia gaza ashdod ashkelon gath ekron egypt brook-of-egypt galilee geshur | What land remained?
+/-! Jos.13.1 Jos.13.2 Jos.13.3 Jos.13.4 Jos.13.5 Jos.13.6 Jos.13.7 | joshua israel manasseh tribe-manasseh philistia gaza ashdod ashkelon gath ekron egypt brook-of-egypt galilee geshur-south | What land remained?
 Josue is to divide the remaining territory among nine tribes and a half. The five Philistine districts run in the account from Gaza to Accaron, one for each lord. The troubled river of Egypt marks the other end of the description. -/
 theorem nineAndHalf (assigns : Talmud.Person → Talmud.Person → Nat)
     (shares : assigns Catalog.joshua Catalog.israel = 2 * 9 + 1)
@@ -30,7 +30,7 @@ theorem nineAndHalf (assigns : Talmud.Person → Talmud.Person → Nat)
     (river : Catalog.Entry → Catalog.Entry)
     (start : river Catalog.egypt = Catalog.«brook-of-egypt»)
     (left : List Catalog.Entry)
-    (areas : left = [Catalog.galilee,Catalog.philistia,Catalog.geshur]) :
+    (areas : left = [Catalog.galilee,Catalog.philistia,Catalog.«geshur-south»]) :
     assigns Catalog.joshua Catalog.israel = 19 ∧ half Catalog.manasseh ≠ Catalog.philistia ∧ Catalog.philistia ∈ left ∧
   (districts Catalog.philistia).length = 5 ∧ (districts Catalog.philistia).Nodup ∧ river Catalog.egypt ∉ districts Catalog.philistia := by
   rw [shares,part,areas,five,start]
