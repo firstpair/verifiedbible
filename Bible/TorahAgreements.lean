@@ -51,7 +51,7 @@ theorem witnesses (angels : Bool) :
     rw [two]
     decide
 
-/-! Exo.1.22 | pharaoh | Why do two distinct transition words introduce three stages?
+/-! Exo.1.22 | pharaoh-h6547i nile | Why do two distinct transition words introduce three stages?
 The account in Sotah repeats a marker while explaining the widening scope of Pharaoh’s decree at the river. Counting occurrences gives three stages. Counting distinct markers drops exactly one. -/
 theorem stages (omitted : Nat) :
     PharaohAndTheThreeStagesOfTheDecree.stages.eraseDups.length + omitted =

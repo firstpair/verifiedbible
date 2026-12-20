@@ -54,31 +54,31 @@ theorem knewNot (sameKing newDecrees : Bool) :
   have k := (KingWhoActedAsIfHeKnewNotJoseph.textualCase newDecrees).2
   revert k; cases sameKing <;> cases newDecrees <;> decide
 
-/-! Exo.1.8 Exo.1.9 Exo.8.4 | pharaoh | Which of the two sages read “new” literally?
+/-! Exo.1.8 Exo.1.9 Exo.8.4 | pharaoh-h6547i pharaoh | Which of the two sages read “new” literally?
 One sage reads a new king, the other new decrees. The readings fit the dispute exactly when one reads literally and the other does not. -/
 theorem newKing (a b : Bool) :
     NewKingOrNewDecrees.fits a b = true ↔ (a = true ∧ b = false) ∨ (a = false ∧ b = true) :=
   (NewKingOrNewDecrees.textualCase a b).2
 
-/-! Exo.1.9 Exo.8.4 | pharaoh | Is the punishment measure for measure?
+/-! Exo.1.9 Exo.8.4 | pharaoh-h6547i pharaoh | Is the punishment measure for measure?
 He spoke first to his people, and the frogs come first “to thee and to thy people.” The measure fits exactly when the order of advice and the order of striking agree. -/
 theorem measure (advisedFirst struckFirst : Bool) :
     NewKingOrNewDecrees.measure advisedFirst struckFirst = true ↔ advisedFirst = struckFirst :=
   (NewKingOrNewDecrees.consequence advisedFirst struckFirst).2
 
-/-! Exo.1.10 Exo.1.11 | pharaoh pithom ramesses | Whose curse is “depart out of the land”?
+/-! Exo.1.10 Exo.1.11 | pharaoh-h6547i pithom raamses | Whose curse is “depart out of the land”?
 Pharao says, “lest they … depart out of the land.” Rabbi Abba bar Kahana reads it as a curse on Egypt itself, hung on another. A deflected curse needs both the self-curse and its transfer. -/
 theorem deflected (cursesSelf hangsOnOther : Bool) :
     BrickOnPharaohsNeck.curseDeflected cursesSelf hangsOnOther = true ↔ cursesSelf = true ∧ hangsOnOther = true :=
   (BrickOnPharaohsNeck.textualCase cursesSelf hangsOnOther).2
 
-/-! Exo.1.11 | pharaoh | Why could no Israelite plead that he was delicate?
+/-! Exo.1.11 | pharaoh-h6547i | Why could no Israelite plead that he was delicate?
 Masters of the works set them to build. Pharao himself wore the brick mould, so the plea was refused when both held. -/
 theorem brick (claimsDelicate pharaohWorked : Bool) :
     BrickOnPharaohsNeck.excuseRefused claimsDelicate pharaohWorked = true ↔ claimsDelicate = true ∧ pharaohWorked = true :=
   (BrickOnPharaohsNeck.consequence claimsDelicate pharaohWorked).2
 
-/-! Exo.1.10 Exo.1.22 Gen.9.11 | pharaoh egypt | Why did Pharao choose water?
+/-! Exo.1.10 Exo.1.22 Gen.9.11 | pharaoh-h6547i egypt nile | Why did Pharao choose water?
 “Come, let us wisely oppress them.” God judges with fire and the sword, so those were ruled out. He swore not to flood the world, but Egypt reasoned he might still bring water on one nation. A flood is possible only for one nation and not the whole world. -/
 theorem water (wholeWorld oneNation : Bool) :
     JudgedByWaterOnOneNation.floodPossible wholeWorld oneNation = true ↔ wholeWorld = false ∧ oneNation = true := by

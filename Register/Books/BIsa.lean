@@ -74,6 +74,7 @@ import Bible.MarkTemple
 import Bible.MatthewAgreements
 import Bible.MicahAgreements
 import Bible.Nile
+import Bible.NileDecree
 import Bible.OneKingsAgreements
 import Bible.OneSamuelAgreements
 import Bible.Parallels
@@ -202,7 +203,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.IsaiahVision.bereavement, []⟩,
   ⟨reading% Bible.IsaiahVision.written, []⟩,
   ⟨reading% Bible.IsaiahVision.written, []⟩,
-  ⟨reading% Bible.IsaiahVision.written, []⟩,
+  ⟨reading% Bible.IsaiahVision.written, [reading% Bible.NileDecree.washing]⟩,
   ⟨reading% Bible.IsaiahVision.shelter, []⟩,
   ⟨reading% Bible.IsaiahVision.shelter, [reading% Bible.StormProphets.refuge]⟩
 ]

@@ -577,7 +577,7 @@ def chapter18 : Chapter := #[
 def chapter19 : Chapter := #[
   ⟨"When the Lord thy God hath destroyed the nations, whose land he will deliver to thee, and thou shalt possess it, and shalt dwell in the cities and houses thereof:", [.«god», .«lord», .«lord-douay»], []⟩, -- Deu.19.1
   ⟨"Thou shalt separate to thee three cities in the midst of the land, which the Lord will give thee in possession,", [.«lord», .«lord-douay»], []⟩, -- Deu.19.2
-  ⟨"Paving diligently the way: and thou shalt divide the whole province of thy land equally into three parts: that he who is forced to flee for manslaughter, may have near at hand whither to escape.", [.«paving»], []⟩, -- Deu.19.3
+  ⟨"Paving diligently the way: and thou shalt divide the whole province of thy land equally into three parts: that he who is forced to flee for manslaughter, may have near at hand whither to escape.", [], []⟩, -- Deu.19.3
   ⟨"This shall be the law of the slayer that fleeth, whose life is to be saved: He that killeth his neighbour ignorantly, and who is proved to have had no hatred against him yesterday and the day before:", [], []⟩, -- Deu.19.4
   ⟨"But to have gone with him to the wood to hew wood, and in cutting down the tree the axe slipped out of his hand, and the iron slipping from the handle struck his friend, and killed him: he shall flee to one of the cities aforesaid, and live:", [], []⟩, -- Deu.19.5
   ⟨"Lest perhaps the next kinsman of him whose blood was shed, pushed on by his grief should pursue, and apprehend him, if the way be too long, and take away the life of him who is not guilty of death, because he is proved to have had no hatred before against him that was slain.", [], []⟩, -- Deu.19.6

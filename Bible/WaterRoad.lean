@@ -1,3 +1,5 @@
+import Bible.Catalog
+
 
 namespace Bible.WaterRoad
 
@@ -28,17 +30,33 @@ Read going down with Jacob and bringing him back as distinct commitments. The fi
 theorem journey (accompany bringBack : Prop) (down : accompany) : accompany ∧ bringBack ↔ bringBack := by
   exact ⟨And.right,fun h => ⟨down,h⟩⟩
 
-/-! Exo.2.3 Exo.2.4 Exo.2.5 Exo.2.6 | moses miriam | When does the sister’s watch include the discovery?
+/-! Exo.2.3 Exo.2.4 Exo.2.5 Exo.2.6 | daughter-of-pharaoh-h6547o pharaoh-h6547i moses hebrews miriam nile | When does the sister’s watch include the discovery?
 Measure from the placement of the basket. An observation within the watch has elapsed time no greater than its duration. -/
-theorem watch (start found finish : Nat) (h : start ≤ found) : found ≤ finish ∧ start ≤ finish ↔
-    found - start ≤ finish - start ∧ start ≤ finish := by
+theorem watch (start finish : Talmud.Person → Nat)
+    (found : Talmud.Person → Catalog.Entry → Nat)
+    (father : Talmud.Person → Talmud.Person)
+    (kin : father Catalog.«daughter-of-pharaoh-h6547o» = Catalog.«pharaoh-h6547i»)
+    (recognized : Talmud.Person → Catalog.Entry)
+    (people : recognized Catalog.moses = Catalog.hebrews)
+    (h : start Catalog.miriam ≤ found Catalog.«daughter-of-pharaoh-h6547o» Catalog.nile) :
+    let t := found Catalog.«daughter-of-pharaoh-h6547o» Catalog.nile
+    father Catalog.«daughter-of-pharaoh-h6547o» = Catalog.«pharaoh-h6547i» ∧ recognized Catalog.moses = Catalog.hebrews ∧
+    (t ≤ finish Catalog.miriam ↔ t - start Catalog.miriam ≤ finish Catalog.miriam - start Catalog.miriam ∧ start Catalog.miriam ≤ finish Catalog.miriam) := by
+  refine ⟨kin,people,?_⟩
   omega
 
-/-! Exo.2.15 Exo.2.16 Exo.2.17 Exo.2.18 Exo.2.19 Exo.2.20 | moses | What can explain the daughters’ early return?
+/-! Exo.2.15 Exo.2.16 Exo.2.17 Exo.2.18 Exo.2.19 Exo.2.20 | moses pharaoh-h6547i egypt midian jethro | What can explain the daughters’ early return?
 Hold travel time constant. If help at the well shortened the work then the round trip is shorter by precisely the time saved. -/
-theorem early (travel usual helped : Nat) (h : helped < usual) :
-    travel + helped < travel + usual ∧ (travel + usual) - (travel + helped) = usual - helped := by
-  omega
+theorem early (travel : Catalog.Entry → Talmud.Person → Nat)
+    (usual : Nat)
+    (helped : Talmud.Person → Nat)
+    (flight : Talmud.Person → Talmud.Person → Catalog.Entry → Catalog.Entry → Prop)
+    (escape : flight Catalog.moses Catalog.«pharaoh-h6547i» Catalog.egypt Catalog.midian)
+    (h : helped Catalog.moses < usual) :
+    let road := travel Catalog.midian Catalog.jethro
+    flight Catalog.moses Catalog.«pharaoh-h6547i» Catalog.egypt Catalog.midian ∧ road + helped Catalog.moses < road + usual ∧
+    (road + usual) - (road + helped Catalog.moses) = usual - helped Catalog.moses := by
+  exact ⟨escape,by omega,by omega⟩
 
 def riverSign (first second heard : Bool) := !(first || second || heard)
 
@@ -47,29 +65,54 @@ The instructions reach the water sign if neither earlier sign has persuaded the 
 theorem third (a b listen : Bool) : riverSign a b listen = true ↔ a = false ∧ b = false ∧ listen = false := by
   cases a <;> cases b <;> cases listen <;> decide
 
-/-! Exo.15.22 Exo.15.23 Exo.15.24 Exo.15.25 | moses | Can the first water found still leave the people without a drink?
+/-! Exo.15.22 Exo.15.23 Exo.15.24 Exo.15.25 | moses israel red-sea shur marah | Can the first water found still leave the people without a drink?
 A stop gives drinking water only when water is both present and drinkable. At Marah the first condition holds throughout. -/
-theorem marah (present before after : Bool) (p : present = true) (b : before = false) (a : after = true) :
-    (present && before) = false ∧ (present && after) = true := by
-  simp [p,b,a]
+theorem marah (route : Talmud.Person → Talmud.Person → List Catalog.Entry)
+    (way : route Catalog.moses Catalog.israel = [Catalog.«red-sea»,Catalog.shur,Catalog.marah])
+    (present before after : Catalog.Entry → Bool)
+    (p : present Catalog.marah = true)
+    (b : before Catalog.marah = false)
+    (a : after Catalog.marah = true) :
+    (route Catalog.moses Catalog.israel).getLast? = some Catalog.marah ∧
+    (present Catalog.marah && before Catalog.marah) = false ∧ (present Catalog.marah && after Catalog.marah) = true := by
+  simp [way,p,b,a]
 
-/-! Exo.15.26 Exo.15.27 |  | Could every spring have an equal share of the palms?
+/-! Exo.15.26 Exo.15.27 | israel elim egypt | Could every spring have an equal share of the palms?
 The totals at Elim exclude an equal whole-number distribution. Five per spring would leave ten over. The narrative gives no actual layout. -/
-theorem elim (each : Nat) : 12 * each ≠ 70 ∧ (12 * each + 10 = 70 ↔ each = 5) := by
-  omega
+theorem elim (camp : Talmud.Person → Catalog.Entry)
+    (stop : camp Catalog.israel = Catalog.elim)
+    (springs palms : Catalog.Entry → Nat)
+    (w : springs Catalog.elim = 12)
+    (p : palms Catalog.elim = 70)
+    (each : Nat) :
+    let site := camp Catalog.israel
+    site ≠ Catalog.egypt ∧ springs site * each ≠ palms site ∧ (springs site * each + 10 = palms site ↔ each = 5) := by
+  simp only [stop,w,p]
+  exact ⟨by decide,by omega,by omega⟩
 
-/-! Exo.17.1 Exo.17.2 Exo.17.3 Exo.17.4 Exo.17.5 Exo.17.6 | moses | Who can witness the act at the rock?
+/-! Exo.17.1 Exo.17.2 Exo.17.3 Exo.17.4 Exo.17.5 Exo.17.6 | israel sin rephidim moses sinai nile egypt | Who can witness the act at the rock?
 If the elders who go with Moses see him strike the rock, each member of that travelling group belongs to the witnesses. The converse need not follow. -/
-theorem elders (elders witnesses : List String) (went saw : String → Prop)
-    (go : ∀ e ∈ elders, went e) (see : ∀ e, went e → saw e)
-    (recorded : ∀ e, saw e → e ∈ witnesses) : elders ⊆ witnesses := by
-  intro e h
-  exact recorded e (see e (go e h))
+theorem elders (journey : Talmud.Person → Catalog.Entry → Catalog.Entry)
+    (stop : journey Catalog.israel Catalog.sin = Catalog.rephidim)
+    (elders witnesses : List Talmud.Person)
+    (went : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
+    (sawStrikeWithRodFrom : Talmud.Person → Catalog.Entry → Catalog.Entry → Prop)
+    (go : ∀ e ∈ elders, went e Catalog.moses Catalog.sinai)
+    (see : ∀ e, went e Catalog.moses Catalog.sinai → sawStrikeWithRodFrom e Catalog.nile Catalog.egypt)
+    (recorded : ∀ e, sawStrikeWithRodFrom e Catalog.nile Catalog.egypt → e ∈ witnesses) :
+    journey Catalog.israel Catalog.sin ≠ Catalog.sin ∧ elders ⊆ witnesses := by
+  rw [stop]
+  exact ⟨by decide,fun e h => recorded e (see e (go e h))⟩
 
 /-! Exo.40.28 Exo.40.29 Exo.40.30 Exo.40.31 | moses aaron | Can the same basin lie on both routes?
 Model the direct path from tent to altar with the basin between them. The two legs add to the full distance in either direction. -/
-theorem basin (tent basin altar : Nat) (a : tent < basin) (b : basin < altar) :
-    basin - tent + (altar - basin) = altar - tent ∧ altar - basin + (basin - tent) = altar - tent := by
+theorem basin (tent altar : Nat)
+    (basin : Talmud.Person → Nat)
+    (same : basin Catalog.moses = basin Catalog.aaron)
+    (a : tent < basin Catalog.moses)
+    (b : basin Catalog.aaron < altar) :
+    basin Catalog.moses - tent + (altar - basin Catalog.aaron) = altar - tent ∧
+    altar - basin Catalog.moses + (basin Catalog.aaron - tent) = altar - tent := by
   omega
 
 end Bible.WaterRoad

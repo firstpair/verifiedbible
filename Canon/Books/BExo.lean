@@ -10,7 +10,7 @@ def chapter1 : Chapter := #[
   ⟨"These are the names of the children of Israel, that went into Egypt with Jacob: they went in, every man with his household:", [.«egypt», .«egypt-douay», .«israel», .«israel-douay», .«jacob-douay»], []⟩, -- Exo.1.1
   ⟨"Ruben, Simeon, Levi, Juda,", [.«juda», .«judah», .«levi», .«levi-douay», .«reuben», .«ruben», .«simeon», .«simeon-douay»], []⟩, -- Exo.1.2
   ⟨"Issachar, Zabulon, and Benjamin,", [.«benjamin», .«benjamin-douay», .«issachar», .«zebulun»], []⟩, -- Exo.1.3
-  ⟨"Dan, and Nephtali, Gad and Aser.", [.«asher», .«dan», .«gad», .«naphtali», .«nephtali»], []⟩, -- Exo.1.4
+  ⟨"Dan, and Nephtali, Gad and Aser.", [.«asher», .«dan-h1835h», .«gad», .«naphtali», .«nephtali»], []⟩, -- Exo.1.4
   ⟨"And all the souls that came out of Jacob’s thigh, were seventy: but Joseph was in Egypt.", [.«egypt», .«egypt-douay», .«israel», .«jacob-douay», .«joseph», .«joseph-douay»], []⟩, -- Exo.1.5
   ⟨"After he was dead, and all his brethren, and all that generation,", [.«joseph»], []⟩, -- Exo.1.6
   ⟨"The children of Israel increased, and sprung up into multitudes, and growing exceedingly strong they filled the land.", [.«israel», .«israel-douay»], []⟩, -- Exo.1.7
@@ -53,7 +53,7 @@ def chapter2 : Chapter := #[
   ⟨"They answered: A man of Egypt delivered us from the hands of the shepherds: and he drew water also with us, and gave the sheep to drink.", [.«egypt», .«egypt-douay»], [.«Wells & water»]⟩, -- Exo.2.19
   ⟨"But he said: Where is he? why have you let the man go? call him that he may eat bread.", [], [.«Wells & water»]⟩, -- Exo.2.20
   ⟨"And Moses swore that he would dwell with him. And he took Sephora his daughter to wife:", [.«moses», .«moses-douay», .«sephora», .«zipporah»], []⟩, -- Exo.2.21
-  ⟨"And she bore him a son, whom he called Gersam, saying: I have been a stranger in a foreign country. And she bore another, whom he called Eliezer, saying: For the God of my father, my helper hath delivered me out of the hand of Pharao.", [.«gersam», .«gershom», .«god», .«lord», .«pharao», .«pharaoh-h6547i»], []⟩, -- Exo.2.22
+  ⟨"And she bore him a son, whom he called Gersam, saying: I have been a stranger in a foreign country. And she bore another, whom he called Eliezer, saying: For the God of my father, my helper hath delivered me out of the hand of Pharao.", [.«eliezer», .«gersam», .«gershom», .«god», .«lord», .«pharao», .«pharaoh-h6547i»], []⟩, -- Exo.2.22
   ⟨"Now after a long time the king of Egypt died: and the children of Israel groaning, cried out because of the works: and their cry went up unto God from the works.", [.«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Exo.2.23
   ⟨"And he heard their groaning, and remembered the covenant which he made with Abraham, Isaac, and Jacob.", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel», .«jacob-douay»], []⟩, -- Exo.2.24
   ⟨"And the Lord looked upon the children of Israel, and he knew them.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩ -- Exo.2.25
@@ -159,7 +159,7 @@ def chapter6 : Chapter := #[
   ⟨"Moses answered before the Lord: Behold the children of Israel do not hearken to me; and how will Pharao hear me, especially as I am of uncircumcised lips?", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.6.12
   ⟨"And the Lord spoke to Moses and Aaron, and he gave them a charge unto the children of Israel, and unto Pharao the king of Egypt, that they should bring forth the children of Israel out of the land of Egypt.", [.«aaron», .«aaron-douay», .«egypt», .«egypt-douay», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.6.13
   ⟨"These are the heads of their house by their families. The sons of Ruben the firstborn of Israel: Henoch and Phallu, Hesron and Charmi.", [.«carmi», .«charmi», .«hanoch», .«henoch», .«hesron», .«hezron-h2696g», .«israel», .«israel-douay», .«pallu», .«reuben», .«ruben»], []⟩, -- Exo.6.14
-  ⟨"These are the kindreds of Ruben. The sons of Simeon: Jamuel, and Jamin and Ahod, and Jachin, and Soar, and Saul the son of a Chanaanitess: these are the families of Simeon.", [.«ahod», .«canaanite-woman», .«chanaanitess», .«jachin», .«jamin», .«jamuel», .«jemuel», .«ohad», .«ruben», .«saul-douay», .«shaul-h7586h», .«simeon», .«simeon-douay», .«soar», .«zerah-h2226l»], []⟩, -- Exo.6.15
+  ⟨"These are the kindreds of Ruben. The sons of Simeon: Jamuel, and Jamin and Ahod, and Jachin, and Soar, and Saul the son of a Chanaanitess: these are the families of Simeon.", [.«ahod», .«canaanite-woman», .«chanaanitess», .«jachin», .«jamin», .«jamuel», .«jemuel», .«ohad», .«reuben», .«ruben», .«saul-douay», .«shaul-h7586h», .«simeon», .«simeon-douay», .«soar», .«zerah-h2226l»], []⟩, -- Exo.6.15
   ⟨"And these are the names of the sons of Levi by their kindreds: Gerson, and Caath, and Merari. And the years of the life of Levi were a hundred and thirty seven.", [.«caath», .«gershon», .«gerson», .«kohath», .«levi», .«levi-douay», .«merari», .«merari-douay»], []⟩, -- Exo.6.16
   ⟨"The sons of Gerson: Lobni and Semei, by their kindreds.", [.«gershon», .«gerson», .«libni», .«lobni», .«shimei-h8096g»], []⟩, -- Exo.6.17
   ⟨"The sons of Caath: Amram, and Isaar, and Hebron, and Oziel. And the years of Caath’s life were a hundred and thirty-three.", [.«amram», .«caath», .«hebron-h2275b», .«isaar», .«izhar», .«kohath», .«oziel», .«uzziel»], []⟩, -- Exo.6.18
@@ -302,7 +302,7 @@ def chapter10 : Chapter := #[
   ⟨"And the Lord said to Moses: Stretch out thy hand towards heaven: and may there be darkness upon the land of Egypt, so thick that it may be felt.", [.«egypt», .«egypt-douay», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.21
   ⟨"And Moses stretched forth his hand towards heaven: and there came horrible darkness in all the land of Egypt for three days.", [.«egypt», .«egypt-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.22
   ⟨"No man saw his brother, nor moved himself out of the place where he was: but wheresoever the children of Israel dwelt there was light.", [.«israel», .«israel-douay»], []⟩, -- Exo.10.23
-  ⟨"And Pharao called Moses and Aaron, and said to them: Go sacrifice to the Lord: let your sheep only, and herds remain; let your children go with you.", [.«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.24
+  ⟨"And Pharao called Moses and Aaron, and said to them: Go sacrifice to the Lord: let your sheep only, and herds remain; let your children go with you.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.24
   ⟨"Moses said: Thou shalt give us also sacrifices and burnt offerings, to the Lord our God.", [.«god», .«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.10.25
   ⟨"All the flocks shall go with us: there shall not a hoof remain of them: for they are necessary for the service of the Lord our God: especially as we know not what must be offered, till we come to the very place.", [.«god», .«lord», .«lord-douay»], []⟩, -- Exo.10.26
   ⟨"And the Lord hardened Pharao’s heart, and he would not let them go.", [.«lord», .«lord-douay», .«pharao», .«pharaoh»], []⟩, -- Exo.10.27
@@ -528,7 +528,7 @@ def chapter18 : Chapter := #[
   ⟨"And when Jethro the priest of Madian, the kinsman of Moses, had heard all the things that God had done to Moses, and to Israel his people, and that the Lord had brought forth Israel out of Egypt,", [.«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«jethro», .«lord», .«lord-douay», .«madian», .«midian», .«moses», .«moses-douay»], []⟩, -- Exo.18.1
   ⟨"He took Sephora the wife of Moses whom he had sent back:", [.«jethro», .«moses», .«moses-douay», .«sephora», .«zipporah»], []⟩, -- Exo.18.2
   ⟨"And her two sons, of whom one was called Gersam, his father saying: I have been a stranger in a foreign country.", [.«gersam», .«gershom»], []⟩, -- Exo.18.3
-  ⟨"And the other Eliezer: For the God of my father, said he, is my helper, and hath delivered me from the sword of Pharao.", [.«eliezer», .«god», .«lord», .«pharao», .«pharaoh»], []⟩, -- Exo.18.4
+  ⟨"And the other Eliezer: For the God of my father, said he, is my helper, and hath delivered me from the sword of Pharao.", [.«eliezer», .«god», .«lord», .«pharao», .«pharaoh-h6547i»], []⟩, -- Exo.18.4
   ⟨"And Jethro the kinsman of Moses came with his sons and his wife, to Moses into the desert, where he was camped by the mountain of God.", [.«god», .«jethro», .«lord», .«moses», .«moses-douay»], []⟩, -- Exo.18.5
   ⟨"And he sent word to Moses, saying: I Jethro thy kinsman come to thee, and thy wife, and thy two sons with her.", [.«jethro», .«moses», .«moses-douay»], []⟩, -- Exo.18.6
   ⟨"And he went out to meet his kinsman, and worshipped and kissed him: and they saluted one another with words of peace. And when he was come into the tent,", [.«moses»], []⟩, -- Exo.18.7
@@ -922,7 +922,7 @@ def chapter29 : Chapter := #[
   ⟨"And thou shalt take all from their hands, and shalt burn them upon the altar for a holocaust, a most sweet savour in the sight of the Lord, because it is his oblation.", [.«lord», .«lord-douay»], []⟩, -- Exo.29.25
   ⟨"Thou shalt take also the breast of the ram, wherewith Aaron was consecrated, and elevating it thou shalt sanctify it before the Lord, and it shall fall to thy share.", [.«aaron», .«aaron-douay», .«lord», .«lord-douay»], []⟩, -- Exo.29.26
   ⟨"And thou shalt sanctify both the consecrated breast, and the shoulder that thou didst separate of the ram,", [.«aaron»], []⟩, -- Exo.29.27
-  ⟨"Wherewith Aaron was consecrated and his sons, and they shall fall to Aarons share and his sons’ by a perpetual right from the children of Israel: because they are the choicest and the beginnings of their peace victims which they offer to the Lord.", [.«aaron», .«aaron-douay», .«aarons», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Exo.29.28
+  ⟨"Wherewith Aaron was consecrated and his sons, and they shall fall to Aaron’s share and his sons’ by a perpetual right from the children of Israel: because they are the choicest and the beginnings of their peace victims which they offer to the Lord.", [.«aaron», .«aaron-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Exo.29.28
   ⟨"And the holy vesture, which Aaron shall use, his sons shall have after him, that they may be anointed, and their hands consecrated to it.", [.«aaron», .«aaron-douay»], []⟩, -- Exo.29.29
   ⟨"He of his sons that shall be appointed high priest in his stead, and that shall enter into the tabernacle of the testimony to minister in the sanctuary, shall wear it seven days.", [.«holy-place»], []⟩, -- Exo.29.30
   ⟨"And thou shalt take the ram of the consecration, and shalt boil the flesh thereof in the holy place:", [], []⟩, -- Exo.29.31
@@ -1321,7 +1321,7 @@ def chapter40 : Chapter := #[
   ⟨"And he set the table in the tabernacle of the testimony at the north side without the veil,", [], []⟩, -- Exo.40.20
   ⟨"Setting there in order the loaves of proposition, as the Lord had commanded Moses.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.40.21
   ⟨"He set the candlestick also in the tabernacle of the testimony over against the table on the south side,", [], []⟩, -- Exo.40.22
-  ⟨"Placing the lamps in order, according to the precept of the Lord.", [.«lord», .«lord-douay», .«moses», .«placing»], []⟩, -- Exo.40.23
+  ⟨"Placing the lamps in order, according to the precept of the Lord.", [.«lord», .«lord-douay», .«moses»], []⟩, -- Exo.40.23
   ⟨"He set also the altar of gold under the roof of the testimony over against the veil,", [], []⟩, -- Exo.40.24
   ⟨"And burnt upon it the incense of spices, as the Lord had commanded Moses.", [.«lord», .«lord-douay», .«moses», .«moses-douay»], []⟩, -- Exo.40.25
   ⟨"And he put also the hanging in the entry of the tabernacle of the testimony,", [], []⟩, -- Exo.40.26

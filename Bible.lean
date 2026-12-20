@@ -674,3 +674,9 @@ import Bible.JacobKin
 import Bible.CampsAndKin
 import Bible.SeirFamilies
 import Bible.JosephHouse
+import Bible.NileDecree
+import Bible.CovenantAtSinai
+import Bible.PriestlyPortions
+import Bible.ConsecrationHouse
+import Bible.CampAndSanctuary
+import Bible.AssemblyAndInheritance

@@ -24,6 +24,7 @@ import Bible.ExodusCovenantAgreements
 import Bible.ExodusEgyptAgreements
 import Bible.ExodusJudgments
 import Bible.ExodusSanctuaryAgreements
+import Bible.ExodusSinai
 import Bible.FestivalAgreements
 import Bible.FirstCorinthAgreements
 import Bible.FirstCorinthReadings
@@ -55,6 +56,7 @@ import Bible.MarineAgreements
 import Bible.NamesAtWater
 import Bible.NazariteAgreements
 import Bible.NeighbourAgreements
+import Bible.NileDecree
 import Bible.NumAgreements
 import Bible.NumbersCensus
 import Bible.NumbersInheritance
@@ -872,7 +874,7 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Springs.rock]⟩,
   ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Springs.rock, reading% Bible.Waters.supply, reading% Bible.Wilderness.shortage, reading% Bible.Wilderness.judgment]⟩,
   ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.Parallels.meribah, reading% Bible.Parallels.suspicion, reading% Bible.Springs.rock, reading% Bible.Waters.supply, reading% Bible.Wilderness.judgment]⟩,
-  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.SpringAgreements.quarrel, reading% Bible.SpringAgreements.water, reading% Bible.SpringAgreements.interpretation, reading% Bible.Springs.rock, reading% Bible.Wilderness.judgment, reading% Bible.WildernessAgreements.astrologers]⟩,
+  ⟨reading% Bible.EpisodeWells.meribah, [reading% Bible.NileDecree.twoWaters, reading% Bible.SpringAgreements.quarrel, reading% Bible.SpringAgreements.water, reading% Bible.SpringAgreements.interpretation, reading% Bible.Springs.rock, reading% Bible.Wilderness.judgment, reading% Bible.WildernessAgreements.astrologers]⟩,
   ⟨reading% Bible.NumbersInheritance.goAround, []⟩,
   ⟨reading% Bible.NumbersInheritance.goAround, []⟩,
   ⟨reading% Bible.NumbersInheritance.goAround, []⟩,
@@ -1351,7 +1353,7 @@ def chapter32 : Array Bundle := #[
 def chapter33 : Array Bundle := #[
   ⟨reading% Bible.Itinerary.journeys, []⟩,
   ⟨reading% Bible.Itinerary.journeys, []⟩,
-  ⟨reading% Bible.Itinerary.journeys, []⟩,
+  ⟨reading% Bible.ExodusSinai.oneMonth, [reading% Bible.Itinerary.journeys]⟩,
   ⟨reading% Bible.Itinerary.journeys, []⟩,
   ⟨reading% Bible.Itinerary.journeys, [reading% Bible.Itinerary.shore]⟩,
   ⟨reading% Bible.Itinerary.shore, []⟩,
