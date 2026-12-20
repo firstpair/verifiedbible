@@ -15,12 +15,13 @@ python3 register.py
 python3 citations.py
 python3 psalter.py
 python3 editions.py
+python3 versions.py
 python3 concordance.py
 ```
 
-With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last five reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
+With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last six reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
 
-The default Lake targets cover the arguments, the text with its indexes, lookup of proofs by verse and the concordance. Run `lake build Editions Psalter` for the five-edition Psalm parallels, the quotation module and the complete register. The Python checks also validate the exported registers.
+The default Lake targets include the six-edition text, the five-edition Psalm parallels, the quotation module, verse arguments and the concordance. The Python checks also validate the exported registers.
 
 ## Hebrew and Greek editions
 
@@ -38,6 +39,46 @@ The theorem `parallel_iff` makes the two lookup directions equivalent. Every tar
 `water_subject` requires the topic and the name to share a Douay address even if a longer source verse corresponds to several shorter verses. The index uses the precise Hebrew Psalm excerpts. For other divided verses, `imageAt` excludes the clauses without the relevant image. For example, the torrent of Gaas occurs in 1 Chronicles 11:32. The next pair of warriors, also in the same Douay verse, occupies Hebrew 11:33. The Hebrew and Aramaic edition has 4,518 topic links at 2,184 verses, with 244 verses in 39 titled readings. The Greek edition has 2,213 topic links at 1,167 verses, with 247 verses in 45 titled readings. The two readings at Acts 27:27 and 27:28 overlap in both languages of that comparison.
 
 After changing reader data, use `python3 editions.py --generate --site ../public`. This invokes the reader’s verse tables in Node and compares every result with the compiled register. Ordinary `python3 editions.py` works with this checkout alone.
+
+## The six editions
+
+`import Versions` adds the complete Clementine Vulgate, Martini and Synodal texts to the English, Hebrew and Greek collections. All six use the [reader’s verse numbers](https://github.com/firstpair/bibleyachts). The 73-book canon is the same throughout the project. Hebrew and Greek cover different parts of it. A gap in an edition stays in its numbered position. Across six editions there are 174,140 verses with text and 342,778 pairs of corresponding verses, counted once in each pair of languages.
+
+| Edition | Verses | Name links | Water verses | Episodes | Verses in episodes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| English | 35,811 | 82,947 | 3,790 | 90 | 526 |
+| Hebrew and Aramaic | 23,213 | 33,433 | 2,184 | 39 | 244 |
+| Greek | 7,957 | 7,893 | 1,167 | 45 | 247 |
+| Latin | 35,809 | 44,992 | 3,878 | 90 | 526 |
+| Italian | 35,761 | 44,985 | 3,832 | 90 | 526 |
+| Russian | 35,589 | 44,916 | 3,851 | 90 | 526 |
+
+Only the English count includes the 36,864 spelling links. Each other edition has its own subject and title index. The 51 independent Synodal readings in `Versions/Readings.lean` cover every verse without a Douay parallel, including Psalm 151. They are separate from the Douay register. Theorems `verse_coverage` and `Library.story_proof` give readings at every occupied address and every episode address. Each episode points to a common Douay passage, even across verse divisions. Two overlapping episodes remain separately accessible at Acts 27:27–28.
+
+```lean
+import Versions
+open Bible.Versions Bible.Canon
+#eval (reader.parallels .ru .la ⟨.Tob,6,2⟩).map Ref.code
+#eval (reader.together .he .jonah .«Ships & boats»).map Ref.code
+#eval (reader.proofs .ru ⟨.Psa,151,1⟩).map Bible.Register.Reading.name
+#check Library.reciprocal
+#check Library.direct_witness
+#check unpaired_name
+#check translation_reading
+```
+
+`Library.reciprocal` checks both directions for every pair of non-English editions. A split in a third edition cannot add a target. `translation_reading` connects each Latin, Italian and Russian address for a quotation to the Hebrew word interval and a Douay argument using the same Verified Talmud theorem. All 3,472 quotations have a passage in each translation. The choice of a translation parallel remains editorial.
+
+```sh
+export LEAN_PATH=.lake/audit
+lean --run Lookup.lean parallel ru la Tob.6.2
+lean --run Lookup.lean names ru tigris
+lean --run Lookup.lean edition ru Psa.151.1
+lean --run Lookup.lean waters he "Ships & boats" jonah
+lean --run Lookup.lean story it "Four anchors in the dark"
+```
+
+For repeated lookups use `lean --run Lookup.lean --batch`. Supply one tab-separated command per line. Each reply ends with `-- end of lookup --`. To regenerate the translation files after a reader change, run `python3 versions.py --generate --site ../public`. The standalone audit reconstructs each text and index from compiled Lean, checks its dimensions, compares the files and verifies that every quotation and independent reading occupies the expected position.
 
 ## Hebrew Psalms and parallel verses
 

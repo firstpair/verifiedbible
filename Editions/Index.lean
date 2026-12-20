@@ -20,7 +20,8 @@ def Language.code : Language → String
 
 /-- Preserve the complete text. Hebrew and Aramaic use the consonant
 words of the quotation register. Greek keeps the space-delimited forms,
-including the brackets around closing notes. -/
+including the brackets around closing notes. Translations can use
+this same address format with their own language identifiers. -/
 structure Line where
   text : String
   words : List String
@@ -32,9 +33,10 @@ def Line.douay (l : Line) (b : Book) : List Ref :=
 
 abbrev Page := Array (Option Line)
 abbrev Text := Array Page
-abbrev Shelf := Language → Book → Text
+abbrev Collection (α : Type) := α → Book → Text
+abbrev Shelf := Collection Language
 
-def find (s : Shelf) (lang : Language) : Ref → Option Line
+def find (s : Collection α) (lang : α) : Ref → Option Line
   | ⟨b, c+1, v+1⟩ => ((s lang b)[c]?.bind fun page => page[v]?).join
   | _ => none
 
@@ -43,7 +45,7 @@ def inVolume (b : Book) (t : Text) : List (Ref × Line) :=
     (List.finRange t[c].size).filterMap fun v =>
       ((t[c.val]'c.isLt)[v.val]'v.isLt).map fun l => (⟨b,c.val+1,v.val+1⟩,l)
 
-def lines (s : Shelf) (lang : Language) (b : Book) := inVolume b (s lang b)
+def lines (s : Collection α) (lang : α) (b : Book) := inVolume b (s lang b)
 
 def withoutParallel : Language → Book → List Ref
   | .he, .Gen => [⟨.Gen,49,32⟩]
@@ -53,7 +55,7 @@ def withoutParallel : Language → Book → List Ref
 def gaps (b : Book) (t : Text) : List Ref :=
   ((inVolume b t).filter fun p => decide (p.2.parallels = [])).map Prod.fst
 
-theorem mem_lines (s : Shelf) (lang : Language) (b : Book) (r : Ref) (l : Line) :
+theorem mem_lines (s : Collection α) (lang : α) (b : Book) (r : Ref) (l : Line) :
     (r, l) ∈ lines s lang b ↔ r.book = b ∧ find s lang r = some l := by
   constructor
   · intro h
@@ -73,13 +75,13 @@ theorem mem_lines (s : Shelf) (lang : Language) (b : Book) (r : Ref) (l : Line) 
       List.mem_filterMap.mpr ⟨⟨v, hv⟩, List.mem_finRange _,
         Option.map_eq_some_iff.mpr ⟨l, matchLine, rfl⟩⟩⟩
 
-def toDouay (s : Shelf) (lang : Language) (source : Ref) : List Ref :=
+def toDouay (s : Collection α) (lang : α) (source : Ref) : List Ref :=
   ((find s lang source).map (·.douay source.book)).getD []
 
-def fromDouay (s : Shelf) (lang : Language) (target : Ref) : List Ref :=
+def fromDouay (s : Collection α) (lang : α) (target : Ref) : List Ref :=
   ((lines s lang target.book).filter fun p => decide (target ∈ p.2.douay target.book)).map Prod.fst
 
-theorem mem_toDouay (s : Shelf) (lang : Language) (source target : Ref) :
+theorem mem_toDouay (s : Collection α) (lang : α) (source target : Ref) :
     target ∈ toDouay s lang source ↔
       ∃ l, find s lang source = some l ∧ target ∈ l.douay source.book := by
   cases h : find s lang source <;> simp [toDouay, h]
@@ -90,7 +92,7 @@ theorem same_book (l : Line) (b : Book) (r : Ref) (h : r ∈ l.douay b) : r.book
 
 /-- Going in the opposite direction recovers exactly the same pairs,
 including when the boundary between verses crosses a chapter boundary. -/
-theorem parallel_iff (s : Shelf) (lang : Language) (source target : Ref) :
+theorem parallel_iff (s : Collection α) (lang : α) (source target : Ref) :
     source ∈ fromDouay s lang target ↔ target ∈ toDouay s lang source := by
   rw [mem_toDouay]
   constructor
@@ -113,7 +115,7 @@ def validText (volume : Volume) (b : Book) (t : Text) : Bool :=
     | none => true
     | some l => (l.douay b).all fun r => (lookup (fun _ => volume) r).isSome
 
-theorem target_exists (canon : Corpus) (s : Shelf) (lang : Language)
+theorem target_exists (canon : Corpus) (s : Collection α) (lang : α)
     (ok : ∀ b, validText (canon b) b (s lang b) = true)
     (source target : Ref) (paired : target ∈ toDouay s lang source) :
     ∃ v, lookup canon target = some v := by

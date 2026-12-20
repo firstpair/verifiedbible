@@ -1,7 +1,7 @@
 """Check the name profiles, relationship graph and titled readings in Lean.
 
-Run after verify.py, canon.py, register.py and citations.py. With --site PUBLIC also compare to
-the reader. Only --generate writes declarations, using the reviewed site data.
+Run after the text and proof audits through versions.py. With --site PUBLIC
+also compare to the reader. Only --generate writes declarations, using the reviewed site data.
 """
 import argparse
 from collections import defaultdict
@@ -259,35 +259,44 @@ def check():
     out = subprocess.check_output(['lean', '--run', 'ConcordanceAudit.lean'], text=True)
     rows, items, readings = decode(out)
     locations = compare((rows, items, readings))
+    with subprocess.Popen(['lean', '-DwarningAsError=true', '--run', 'Lookup.lean', '--batch'],
+                          text=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
+        def query(*args):
+            proc.stdin.write('\t'.join(args) + '\n')
+            proc.stdin.flush()
+            lines = []
+            for line in proc.stdout:
+                if line == '-- end of lookup --\n':
+                    return lines
+                lines.append(line.rstrip('\n'))
+            raise AssertionError((args, lines[-15:]))
+        check_queries(query, items)
+        proc.stdin.close()
+        assert proc.wait() == 0
+    print('Checked concordance', locations['counts'])
+
+
+def check_queries(query, items):
     # Exercise a lookup with overlapping stories in the command-line reader.
-    demo = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
-                                    'Lookup.lean', 'verse', 'Act.27.27'], text=True)
+    demo = '\n'.join(query('verse', 'Act.27.27'))
     both = [title for title, refs in items if 'Act.27.27' in refs]
     assert len(both) == 2 and 'Episodes · ' + ', '.join(both) in demo.splitlines()
     assert demo.startswith('Act.27.27  ') and 'Arguments · Bible.' in demo
     # The same passage has both general arguments and arguments that
     # actually use the selected key in the elaborated claim.
-    hits = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
-                                    'Lookup.lean', 'proofs', 'jonah', 'Ships & boats'],
-                                   text=True).splitlines()
+    hits = query('proofs', 'jonah', 'Ships & boats')
     assert hits[0] == f'{len(hits) - 1} direct proof links for jonah'
     assert 'Jon.1.3  Bible.ShipNames.destination' in hits
     assert 'Jon.1.3  Bible.Fleets.fare' not in hits
     # A lexical identifier can refer to two geographically distinct keys.
-    sites = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
-                                     'Lookup.lean', 'name', 'H1521'], text=True).splitlines()
+    sites = query('name', 'H1521')
     assert [line for line in sites if line.startswith('Verses (')] == [
         'Verses (2) · Gen.2.13, Sir.24.37',
         'Verses (5) · 1Ki.1.33, 1Ki.1.38, 1Ki.1.45, 2Ch.32.30, 2Ch.33.14']
-    people = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
-                                      'Lookup.lean', 'bearers', 'tobias', 'Tob.4.1'],
-                                     text=True).splitlines()
+    people = query('bearers', 'tobias', 'Tob.4.1')
     assert people[0] == '2 indexed bearers of Tobias at Tob.4.1'
     assert people[1::2] == ['tobias-elder', 'tobias-younger']
     assert len(people) == 5 and all(s.startswith('Direct proofs · Bible.') for s in people[2::2])
-    def query(*args):
-        return subprocess.check_output(['lean', '-DwarningAsError=true', '--run', 'Lookup.lean', *args],
-                                       text=True).splitlines()
     assert query('bearers', 'bonni', 'Neh.9.4')[1::2] == ['bunni-h1138g']
     assert query('bearers', 'bonni', 'Neh.9.5')[1::2] == ['bani']
     assert query('bearers', 'melchia', 'Ezr.10.25')[1::2] == ['malchijah-h4441j', 'malchijah-h4441k']
@@ -328,7 +337,29 @@ def check():
     he = query('waters', 'he', 'Ships & boats', 'jonah')
     assert len(he) == 4 and he[0].startswith('he Jon.1.3 · Douay Jon.1.3 · ')
     assert 'Bible.ShipNames.destination' in he[0] and 'Bible.Fleets.fare' not in he[0]
-    print('Checked concordance', locations['counts'])
+    david = query('edition', 'ru', 'Psa.151.1')
+    assert 'Names · david, goliath' in david
+    assert 'Local arguments · Bible.Versions.Readings.shepherd' in david
+    assert not any(s.startswith('Douay ') for s in david)
+    assert 'Psa.151.1' in query('names', 'ru', 'goliath')
+    assert 'Tob.6.2' in query('names', 'ru', 'tigris')
+    assert 'Tob.5.17' not in query('names', 'ru', 'tigris')
+    assert 'Names · euphrates, jordan' in query('edition', 'ru', 'Sir.24.28')
+    native = query('waters', 'ru', 'Tigris', 'tigris')
+    assert any(s.startswith('ru Tob.6.2 · Douay Tob.6.1 · ') for s in native)
+    assert not any(s.startswith('ru Tob.5.17 ') for s in native)
+    split = query('parallel', 'ru', 'la', 'Tob.6.2')
+    assert len(split) == 2 and split[1].startswith('la Tob.6.1  ')
+    assert any(s.startswith('ru Tob.6.2  ') for s in query('parallel', 'la', 'ru', 'Tob.6.1'))
+    assert len(query('parallel', 'ru', 'en', 'Psa.151.1')) == 1
+    assert '1 quotation check' in query('edition', 'it', 'Psa.103.27')
+    assert '0 quotation checks' in query('edition', 'it', 'Psa.103.26')
+    assert not any('Ships & boats' in s for s in query('edition', 'la', 'Sir.33.1'))
+    assert any('Ships & boats' in s for s in query('edition', 'la', 'Sir.33.2'))
+    for lang in ('el', 'la', 'ru', 'it'):
+        assert 'Episodes · ' + ', '.join(both) in query('edition', lang, 'Act.27.28')
+        for title in both:
+            assert any(s.startswith(lang + ' Act.27.27  ') for s in query('story', lang, title))
 
 
 if __name__ == '__main__':

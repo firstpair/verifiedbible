@@ -1,6 +1,6 @@
 import Concordance
 import Psalter
-import Editions
+import Versions
 
 /-! Exact lookups in the local compiled Bible. Run with lean --run Lookup.lean. -/
 open Bible.Canon Bible.Concordance Bible.Register
@@ -10,7 +10,11 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean verse Act.27.27",
   "lean --run Lookup.lean edition he Jon.1.3",
   "lean --run Lookup.lean edition el Act.27.27",
+  "lean --run Lookup.lean edition ru Psa.151.1",
   "lean --run Lookup.lean parallels Psa.103.26",
+  "lean --run Lookup.lean parallel ru la Tob.6.2",
+  "lean --run Lookup.lean names ru tigris",
+  "lean --run Lookup.lean story it \"Four anchors in the dark\"",
   "lean --run Lookup.lean waters he \"Ships & boats\" jonah",
   "lean --run Lookup.lean name Jonas",
   "lean --run Lookup.lean key jonah",
@@ -173,54 +177,109 @@ private def displayPsalm (lang : String) (r : Ref) : IO Unit := do
       line "Episodes" ((atAddress stories a).map Episode.title)
   quotations (quotationsAt src r)
 
-private def findLanguage (label : String) : IO Bible.Editions.Language := do
-  let some lang := Bible.Editions.Language.all.find? (·.code == label)
+open Bible.Versions (Version)
+private abbrev shelf := Bible.Versions.reader
+
+private def findLanguage (label : String) : IO Version := do
+  let some lang := Version.all.find? (·.code == label)
     | throw (IO.userError ("Unknown edition " ++ label))
   return lang
 
-private def sourceLine (lang : Bible.Editions.Language) (s : Ref) : IO Unit := do
-  let some l := Bible.Editions.find Bible.Editions.texts lang s
+private def sourceLine (lang : Version) (s : Ref) : IO Unit := do
+  let some l := Bible.Editions.find shelf.texts lang s
     | throw (IO.userError ("Missing verse in " ++ lang.code ++ " " ++ s.code))
   IO.println s!"{lang.code} {s.code}  {l.text}"
   if lang = .he then IO.println (String.intercalate " " l.words)
 
-private def displayEdition (lang : Bible.Editions.Language) (s : Ref) : IO Unit := do
+private def displayEdition (lang : Version) (s : Ref) : IO Unit := do
   sourceLine lang s
-  for r in Bible.Editions.toDouay Bible.Editions.texts lang s do
+  let note := shelf.note lang s
+  line "Names" (note.names.map Key.id)
+  line "Water" (note.waters.map Topic.label)
+  let episodes := (note.anchors s.book).filterMap fun anchor =>
+    stories.find? (fun e => e.refs.head? == some anchor)
+  line "Episodes" (episodes.map Episode.title)
+  for r in Bible.Editions.toDouay shelf.texts lang s do
     if let some v := lookup library r then
       IO.println s!"Douay {r.code}  {v.text}"
       line "Douay index" (v.names.map Key.id)
-      line "Water" ((Bible.Editions.topics lang s r).map Topic.label)
-      line "Episodes" ((atAddress stories r).map Episode.title)
       line "Arguments" ((arguments r).map fun a => a.name.toString)
-  for (r,item) in Bible.Editions.contextual lang s do
-    IO.println s!"Context only · {r.code} · {item.name}"
-  if lang = .he then quotations (Bible.Citations.atHebrew s)
+  line "Local arguments" ((Bible.Versions.additional lang s).map fun a => a.name.toString)
+  match lang with
+  | .he =>
+    for (r,item) in Bible.Editions.contextual .he s do
+      IO.println s!"Context only · {r.code} · {item.name}"
+    quotations (Bible.Citations.atHebrew s)
+  | .la => quotations (Bible.Versions.atTranslation .la s)
+  | .it => quotations (Bible.Versions.atTranslation .it s)
+  | .ru => quotations (Bible.Versions.atTranslation .ru s)
+  | .el => pure ()
 
-private def editionWaters (lang : Bible.Editions.Language) (label : String) (id : Option String) :
+private def parallelLines (src dst : String) (r : Ref) : IO Unit := do
+  if src == "en" then
+    displayVerse r
+    let langs ← if dst == "all" then pure Version.all else do pure [← findLanguage dst]
+    for lang in langs do
+      for s in Bible.Editions.fromDouay shelf.texts lang r do sourceLine lang s
+  else
+    let lang ← findLanguage src
+    sourceLine lang r
+    if dst == "en" then
+      for s in Bible.Editions.toDouay shelf.texts lang r do displayVerse s
+    else
+      let other ← findLanguage dst
+      for s in shelf.parallels lang other r do sourceLine other s
+
+private def editionWaters (lang : Version) (label : String) (id : Option String) :
     IO Unit := do
   let topic ← findTopic label
   let key ← match id with
     | some k => do pure (some (← findProfile k).key)
     | none => pure none
-  for (s,r,t) in Bible.Editions.waterIndex lang do
-    if t = topic then
+  let refs := match key with
+    | none => shelf.waters lang topic
+    | some k => shelf.together lang k topic
+  for s in refs do
+    let lead := s!"{lang.code} {s.code}"
+    let mut listed := false
+    for r in Bible.Editions.toDouay shelf.texts lang s do
+      let some v := lookup library r | continue
+      if topic ∉ v.waters then continue
       let hits := match key with
         | none => arguments r
         | some k => directAt k r
       if !hits.isEmpty then
-        line s!"{lang.code} {s.code} · Douay {r.code}" (hits.map fun m => m.name.toString)
+        line s!"{lead} · Douay {r.code}" (hits.map fun m => m.name.toString)
+        listed := true
+    -- Keep a local index hit visible even when no Douay argument
+    -- explicitly names the selected key and shares this water topic.
+    unless listed do
+      let hits := Bible.Versions.additional lang s
+      if hits.isEmpty then IO.println s!"{lead} · Local index"
+      else line s!"{lead} · Local arguments" (hits.map fun m => m.name.toString)
 
-def main (args : List String) : IO Unit := do
+private def findStory (title : String) : IO Episode := do
+  let some s := stories.find? (fun e => e.title == title)
+    | throw (IO.userError ("Unknown episode " ++ title))
+  return s
+
+private def runQuery (args : List String) : IO Unit := do
   match args with
   | ["edition", lang, address] =>
     let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
     displayEdition (← findLanguage lang) r
   | ["parallels", address] =>
     let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
-    displayVerse r
-    for lang in Bible.Editions.Language.all do
-      for s in Bible.Editions.fromDouay Bible.Editions.texts lang r do sourceLine lang s
+    parallelLines "en" "all" r
+  | ["parallel", src, dst, address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    parallelLines src dst r
+  | ["names", label, id] =>
+    let lang ← findLanguage label
+    let key := (← findProfile id).key
+    let refs := shelf.names lang key
+    IO.println s!"{refs.length} matching verses for {key.id} in {label}"
+    for r in refs do IO.println r.code
   | ["waters", lang, topic] => editionWaters (← findLanguage lang) topic none
   | ["waters", lang, topic, id] => editionWaters (← findLanguage lang) topic (some id)
   | ["verse", address] =>
@@ -268,8 +327,23 @@ def main (args : List String) : IO Unit := do
   | ["topics"] =>
     for t in Topic.all do IO.println t.label
   | ["story", title] =>
-    let some s := stories.find? (fun e => e.title == title)
-      | throw (IO.userError ("Unknown episode " ++ title))
-    for r in s.refs do displayVerse r
+    for r in (← findStory title).refs do displayVerse r
+  | ["story", label, title] =>
+    let lang ← findLanguage label
+    let some anchor := (← findStory title).refs.head? | throw (IO.userError "Empty episode")
+    for r in shelf.story lang anchor do sourceLine lang r
   | [] | ["--help"] => IO.println usage
   | _ => throw (IO.userError usage)
+
+/-- In batch mode each tab-separated line is one query. Reuse the loaded
+libraries and delimit each response for interactive or scripted use. -/
+def main (args : List String) : IO Unit := do
+  if args != ["--batch"] then return ← runQuery args
+  let input ← IO.getStdin
+  let output ← IO.getStdout
+  repeat
+    let request ← input.getLine
+    if request.isEmpty then break
+    runQuery (request.trimAsciiEnd.toString.splitOn "\t")
+    output.putStrLn "-- end of lookup --"
+    output.flush
