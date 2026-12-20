@@ -42,7 +42,7 @@ def source(site):
                 chapter = []
                 for v, text in enumerate(lines, 1):
                     ref = f'{b}.{c}.{v}'
-                    chapter.append((text, verses(text) if lang == 'he' else [],
+                    chapter.append((text, verses(text) if lang == 'he' else text.split(),
                                     changes.pop(ref, [ref])) if text else None)
                 chapters.append(chapter)
         assert not changes, changes
@@ -130,7 +130,9 @@ def inspect(data, water):
                         continue
                     ref = f'{b}.{c}.{v}'
                     text, words, refs = row
-                    assert text.strip() and words == (verses(text) if lang == 'he' else []), ref
+                    assert text.strip() and words == (verses(text) if lang == 'he' else text.split()), ref
+                    if lang == 'el':
+                        assert ' '.join(words) == text, ref
                     assert len(refs) == len(set(refs)), ref
                     n += 1
                     word_count += len(words)
@@ -267,7 +269,7 @@ def main():
             return
     data = json.loads(MANIFEST.read_text())['chapterLengths']
     compile_books(data)
-    for module in ['Editions/Quotations', 'Editions/Passages', 'Editions/Maritime', 'Editions/Coverage', 'Editions']:
+    for module in ['Editions/Titles', 'Editions/Quotations', 'Editions/Passages', 'Editions/Maritime', 'Editions/Coverage', 'Editions']:
         print('Compiling', module, flush=True)
         compile_lean(module)
     print('Checked', check_axioms(), 'edition proofs and', audit())

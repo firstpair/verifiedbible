@@ -1,4 +1,5 @@
 import Editions.Passages
+import Editions.Titles
 import Psalter.Images
 
 /-! Use the precise Hebrew image where only part of a Psalm verse
@@ -46,6 +47,23 @@ theorem water_reading {lang : Language} {s r : Ref} {t : Topic}
   have hv := target_exists library texts lang (valid lang) s r ((parallel_iff ..).mp a)
   obtain ⟨item, mem, claim⟩ := (argument_iff r).mpr hv
   exact ⟨item, mem, (maritime_iff ..).mpr ⟨wet, mem⟩, claim⟩
+
+/-- Each directory result on a water passage has an explicit witness
+at this Douay address. A title note can use a different verse number. -/
+theorem water_witness {lang : Language} {s r : Ref} {t : Topic}
+    (h : (s,r,t) ∈ waterIndex lang) (key : Key) :
+    (s,r) ∈ forName lang key ↔
+      (∃ item, (r,item) ∈ directAtWater key t ∧ item.claim) ∨
+      PrintedAt key r ∨ SourceTitle key r := by
+  have hw := ((mem_waterIndex ..).mp h).1
+  obtain ⟨hs,wet⟩ := (mem_selected lang _ s r).mp hw
+  rw [forName, mem_selected, source_iff]
+  change (_ ∧ r ∈ byName library key) ↔ _
+  constructor
+  · intro hn
+    exact ((water_name_witness ..).mp ((same_verse ..).mpr ⟨hn.2,wet⟩)).2
+  · intro evidence
+    exact ⟨hs, ((same_verse ..).mp ((water_name_witness ..).mpr ⟨wet,evidence⟩)).1⟩
 
 theorem water_subject {lang : Language} {s r : Ref} {t : Topic}
     (h : (s,r,t) ∈ waterIndex lang) {key : Key} (hk : key.isSubject = true) :

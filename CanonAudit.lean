@@ -9,7 +9,9 @@ def main : IO Unit := do
   for (r, line) in rows library do
     let keys := String.intercalate "," (line.names.map Key.id)
     let topics := String.intercalate "," (line.waters.map Topic.label)
-    out.putStrLn (String.intercalate "\t" [r.code, line.text, keys, topics])
+    let tokens := line.wording.rest.map fun (f, _) => f.word ++ "=" ++ (f.spelling.map Key.id).getD ""
+    out.putStrLn (String.intercalate "\t" [r.code, line.text, keys, topics,
+      String.intercalate "," tokens, toString line.wording.sourceTitle])
   for group in episodes do
     out.putStrLn ("@\t" ++ String.intercalate "," (group.map Ref.code))
   for note in greekSubscriptions do

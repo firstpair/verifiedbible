@@ -12,7 +12,7 @@ def agrees (c : Citation) : Bool :=
   match find texts .he e.hebrew with
   | none => false
   | some l =>
-    decide ((l.consonants.drop e.offset).take e.length = e.words) &&
+    decide ((l.words.drop e.offset).take e.length = e.words) &&
       c.refs.all fun r => decide (r ∈ l.douay e.hebrew.book)
 
 set_option maxRecDepth 24576
@@ -24,7 +24,7 @@ theorem all_matched : ∀ b, (forBook b).all agrees = true := by
 
 theorem matching {c : Citation} (hc : c ∈ directory) :
     ∃ l, find texts .he c.text.hebrew = some l ∧
-      (l.consonants.drop c.text.offset).take c.text.length = c.text.sourceWords ∧
+      (l.words.drop c.text.offset).take c.text.length = c.text.sourceWords ∧
       ∀ r ∈ c.refs, c.text.hebrew ∈ fromDouay texts .he r := by
   have h := hc
   obtain ⟨b, _, hb⟩ := List.mem_flatMap.mp h
@@ -42,7 +42,7 @@ theorem matching {c : Citation} (hc : c ∈ directory) :
 argument using the same Talmud theorem at every cited Douay address. -/
 theorem shared_reading {c : Citation} (hc : c ∈ directory) :
     ∃ l, find texts .he c.text.hebrew = some l ∧
-      (l.consonants.drop c.text.offset).take c.text.length = c.text.sourceWords ∧
+      (l.words.drop c.text.offset).take c.text.length = c.text.sourceWords ∧
       c.text.checks ∧ 3 ≤ c.text.sourceWords.length ∧
       ∃ a ∈ companions c, ∃ link ∈ c.text.imports,
         ∀ r ∈ c.refs, c.text.hebrew ∈ fromDouay texts .he r ∧

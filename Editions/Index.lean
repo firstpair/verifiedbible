@@ -18,11 +18,12 @@ def Language.code : Language → String
   | .he => "he"
   | .el => "el"
 
-/-- The text keeps its vowels and punctuation. The separate consonant
-words use the same convention as the Hebrew quotation register. -/
+/-- Preserve the complete text. Hebrew and Aramaic use the consonant
+words of the quotation register. Greek keeps the space-delimited forms,
+including the brackets around closing notes. -/
 structure Line where
   text : String
-  consonants : List String
+  words : List String
   parallels : List (Nat × Nat)
   deriving Repr
 

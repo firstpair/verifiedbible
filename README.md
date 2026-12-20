@@ -33,7 +33,7 @@ The default Lake targets cover the arguments, the text with its indexes, lookup 
 
 The theorem `parallel_iff` makes the two lookup directions equivalent. Every target exists in the Douay text. The theorem `all_sources` gives each source verse a checked reading. Two Hebrew verses have no separate Douay counterpart. `purchase` connects the notice at Genesis 49:32 with the account of the purchase at Douay 49:30. `heading` gives the title of the Song its own place before the words of the first speaker. The command line marks both readings as contextual.
 
-`shared_reading` locates all 3,472 excerpts in the consonant words of complete Hebrew verses. Each interval agrees with the Talmud word list and each of its Douay addresses has an argument using a common Talmud theorem. The Lean audit tokenizes the pointed text afresh, compares all 306,773 words with the stored lists and reconstructs both editions from their compiled declarations. The verse divisions and the choice of readings are editorial.
+`shared_reading` locates all 3,472 excerpts in the consonant words of complete Hebrew verses. Each interval agrees with the Talmud word list and each of its Douay addresses has an argument using a common Talmud theorem. The Lean audit tokenizes the pointed text afresh, compares all 306,773 words with the stored lists and reconstructs both editions from their compiled declarations. The same audit compares all 141,058 space-delimited Greek tokens with the Textus Receptus, including the bracketed closing notes. The verse divisions and the choice of readings are editorial.
 
 `water_subject` requires the topic and the name to share a Douay address even if a longer source verse corresponds to several shorter verses. The index uses the precise Hebrew Psalm excerpts. The Hebrew and Aramaic edition has 4,517 topic links at 2,185 verses, with 244 verses in 39 titled readings. The Greek edition has 2,213 topic links at 1,167 verses, with 247 verses in 45 titled readings. The two readings at Acts 27:27 and 27:28 overlap in both languages of that comparison.
 
@@ -83,6 +83,20 @@ open Bible.Canon
 
 The English basis is the public-domain [1899 Douay–Rheims](https://ebible.org/engDRA/copyright.htm) via [Catholic-Bible at 080adc5](https://github.com/jesuslovestyler/Catholic-Bible/tree/080adc55a71f3e8a3700fcff7fc20943c530f5be), with the reader’s transcription corrections and chapter numbering. Name and reference data are adapted from [STEPBible.org](https://www.stepbible.org/) at Tyndale House Cambridge, [TIPNR and TVTMS](https://github.com/STEPBible/STEPBible-Data/tree/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The adaptations consolidate keys, map references to Douay numbering, distinguish spelling headings and supplement the index with Catholic books and editorial identifications.
 
+## Printed words and titles
+
+The English text is stored as an opening and a sequence of marked words with the intervening text. `printed%` separates the words while elaborating the original line. `retained%` marks an additional title reference. The audit compares the reconstructed text with the reader and extracts the words a second time with an independent tokenizer. It checks capitalization, order and repetition. The concordance audit also checks each marked spelling against the corresponding profile heading.
+
+The kernel checks `indexedVolume` and `sourceRows` on all 73 books. By `lexical_iff`, a lexical index entry has a word in the verse or an explicit title record, and the converse holds. The 2,613 spelling headings give 36,864 verse links and 39,935 tokens. The general title has 12,929 capitalized tokens at 9,665 verses. Both indexes can mark the same word. In Jonah 1:6 both occurrences of “God” appear under each key.
+
+The other 43 title references have source notes in `Canon/TitleSources.lean`. By `Bible.Editions.title_source`, every note has a nonempty phrase in the words of a parallel Hebrew, Aramaic or Greek verse. The translation can differ. At Psalm 67:15 the English has “he that is in heaven” and Hebrew 68:15 has שדי. In Hosea 11:7 the English speaks of a yoke. The source note leaves the reading open.
+
+```sh
+LEAN_PATH=.lake/audit lean --run Lookup.lean printed god Jon.1.6
+LEAN_PATH=.lake/audit lean --run Lookup.lean printed lord Psa.67.15
+LEAN_PATH=.lake/audit lean --run Lookup.lean printed lord Mrk.14.36
+```
+
 ## Proofs by verse
 
 `import Register` loads the canon and the arguments attached to each verse. Each entry carries the theorem name, its proposition, the catalog keys used in that proposition, the imported Talmud theorems used in the proof and the proof itself. A chapter is an array of nonempty bundles. Lean checks equality of the full lists of chapter lengths for each book. `argument_iff` proves that a bundle with a checked reading exists exactly at valid verse addresses.
@@ -97,6 +111,8 @@ open Bible.Canon Bible.Register
 #eval (episodesFor .«mariners-babylon»).map (fun ep => ep.map Ref.code)
 #check argument_iff
 #check named_coverage
+#check name_witness
+#check water_name_witness
 #eval (directAt .jonah ⟨.Jon,1,3⟩).map Reading.name
 #check same_argument
 #check directAt_iff
@@ -110,6 +126,8 @@ open Bible.Canon Bible.Register
 ```
 
 The first query includes the fare at Joppe. The second is out of range and returns the empty list. Acts 27:27–28 belongs to two episodes, both retained in reading order. `episode_coverage` shows that an episode returned for a key contains a verse with that key, the story tag and a proof. An argument attached to the passage may concern another detail in it. The editorial choice of premises and the connection between the proposition and the words still need human review.
+
+`name_witness` accounts for all 82,947 links at Douay addresses. It exhibits a proof naming the entry, a word in the text or a source note. `water_name_witness` restricts the result to a water topic. `Bible.Editions.water_witness` also keeps the parallel address and verifies the words of a retained title in its source.
 
 The kernel evaluates `coversVolume` for each of the 73 books. `aligned` rules out a dropped chapter or verse and `covers_lookup` transfers the per-book check to a one-based address. By `direct_coverage`, an individual, people or place occurs in the index at a verse exactly when the direct lookup has a proof at that verse. This checks all 34,930 links involving 4,726 keys at 16,245 verses. Each use can be in a premise or a conclusion.
 

@@ -39,6 +39,9 @@ def main : IO Unit := do
       let .entry e := key | continue
       unless e.kind = .spelling do continue
       let some p := profiles[key.id]? | throw (IO.userError key.id)
+      let forms := line.wording.formsFor key
+      unless !forms.isEmpty && forms.all (fun f => f.word == p.english && f.spelling == some key) do
+        throw (IO.userError s!"Spelling disagrees with {p.english} at {r.code}")
       let hits := bearersAt p r
       unless hits.isEmpty == (lexicalAt p r).isSome do
         throw (IO.userError s!"Missing or redundant explanation for {key.id} at {r.code}")

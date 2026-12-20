@@ -165,6 +165,35 @@ theorem subject_coverage {key : Key} (hk : key.isSubject = true) (r : Ref) :
   · rintro ⟨item, hi, _⟩
     exact ((directNamed_iff ..).mp hi).1
 
+/-- Classify every name in the Douay register. Subject entries use an
+actual theorem at the same address. Lexical entries have a printed token
+or a separate source note. Some titles have a direct theorem as well. -/
+theorem name_witness (key : Key) (r : Ref) :
+    r ∈ byName library key ↔ (∃ item, (r, item) ∈ directNamed key ∧ item.claim) ∨
+      PrintedAt key r ∨ TitleAt key r := by
+  constructor
+  · intro h
+    cases hk : key.isSubject with
+    | true => exact Or.inl ((subject_coverage hk r).mp h)
+    | false => exact Or.inr ((lexical_iff ..).mp ⟨h,hk⟩)
+  · rintro (⟨item,hi,_⟩ | other)
+    · exact ((directNamed_iff ..).mp hi).1
+    · exact ((lexical_iff ..).mpr other).1
+
+theorem water_name_witness (key : Key) (topic : Topic) (r : Ref) :
+    r ∈ atWater library key topic ↔ r ∈ byWater library topic ∧
+      ((∃ item, (r, item) ∈ directAtWater key topic ∧ item.claim) ∨
+       PrintedAt key r ∨ TitleAt key r) := by
+  rw [same_verse, name_witness]
+  constructor
+  · rintro ⟨(⟨item,hi,hc⟩ | other), hw⟩
+    · have hm := (maritime_iff topic r item).mpr ⟨hw, ((directNamed_iff ..).mp hi).2.1⟩
+      exact ⟨hw, Or.inl ⟨item, (same_direct_argument ..).mpr ⟨hi,hm⟩, hc⟩⟩
+    · exact ⟨hw, Or.inr other⟩
+  · rintro ⟨hw, (⟨item,hi,hc⟩ | other)⟩
+    · exact ⟨Or.inl ⟨item, ((same_direct_argument ..).mp hi).1, hc⟩, hw⟩
+    · exact ⟨Or.inr other, hw⟩
+
 /-- The same guarantee holds after filtering to any water topic. -/
 theorem subject_water_coverage {key : Key} (hk : key.isSubject = true)
     (topic : Topic) (r : Ref) :

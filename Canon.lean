@@ -1,4 +1,4 @@
-import Canon.Library
+import Canon.Lexical
 import Canon.Maritime
 import Canon.Subscriptions
 import Canon.Septuagint

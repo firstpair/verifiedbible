@@ -294,6 +294,11 @@ def check():
     assert query('bearers', 'simon-douay', 'Act.10.17')[1::2] == ['simon-g4613n']
     emperor = query('bearers', 'caesar', 'Act.27.24')
     assert emperor[0].startswith('0 indexed bearers') and 'imperial title' in emperor[1]
+    assert 'Printed (2) · God, God' in query('printed', 'god', 'Jon.1.6')
+    assert 'Printed (1) · LORD' in query('printed', 'lord', 'Rev.19.16')
+    assert 'Source · he Job.37.23 · שדי' in query('printed', 'lord', 'Job.37.23')
+    assert 'Source · he Psa.68.15 · שדי' in query('printed', 'lord', 'Psa.67.15')
+    assert 'Source · el Mrk.14.36 · αββα ο πατηρ' in query('printed', 'lord', 'Mrk.14.36')
     hebrew = query('psalm', 'he', 'Psa.104.26')
     assert 'it · Psa.103.26, Psa.103.27' in hebrew
     assert 'Psa.104.26  שם אניות יהלכון לויתן זה יצרת לשחק בו' in hebrew

@@ -10,6 +10,7 @@ from collections import defaultdict
 import argparse, hashlib, json, os, re, subprocess, sys
 
 import catalog
+from titles import witnesses
 from imports import compile_sources
 
 ROOT = Path(__file__).resolve().parent
@@ -42,6 +43,39 @@ def module(imports, body):
     return HEADER + ''.join('import ' + i + '\n' for i in imports) + f'\nnamespace {NS}\n\n' + body + f'\nend {NS}\n'
 
 
+def spellings(directory):
+    forms = {}
+    for slug, group in sorted(directory.items()):
+        if group != 'spelling':
+            continue
+        label = slug.removesuffix('-douay').capitalize()
+        assert re.fullmatch('[A-Z][a-z]+', label) and label not in forms, slug
+        forms[label] = slug
+    return forms
+
+
+def vocabulary(directory):
+    pairs = [f'  ({quote(label)}, {quote(slug)})' for label, slug in spellings(directory).items()]
+    blocks = [',\n'.join(pairs[i:i + 100]) for i in range(0, len(pairs), 100)]
+    body = 'set_option maxRecDepth 16384\nset_option maxHeartbeats 4000000\n\n'
+    body += 'def printedForms : Std.HashMap String String := Std.HashMap.ofList (\n'
+    body += '  [\n' + '\n  ] ++ [\n'.join(blocks) + '\n  ])\n'
+    return module(['Std.Data.HashMap'], body)
+
+
+def title_sources():
+    grouped = defaultdict(list)
+    for address, record in sorted(witnesses().items(), key=lambda row:
+            tuple(BOOKS.index(w) if i == 0 else int(w) for i,w in enumerate(row[0].split('.')))):
+        words = ', '.join(map(quote, record['words']))
+        group = grouped[address.split('.')[0]]
+        group.append(f"⟨{as_ref(address)}, {as_ref(record['ref'])}, {quote(record['lang'])}, [{words}], {quote(record['note'])}⟩")
+    body = 'def titleSources : Book → List TitleSource\n'
+    for b, entries in grouped.items():
+        body += f'  | .«{b}» => [\n    ' + ',\n    '.join(entries) + ']\n'
+    return module(['Canon.Index'], body + '  | _ => []\n')
+
+
 def definitions(directory, topics):
     keys = []
     for slug, group in sorted(directory.items()):
@@ -49,12 +83,18 @@ def definitions(directory, topics):
         kind = '.person ' + quote(slug) if group == 'person' else '.entry'
         keys.append(f'def Key.«{slug}» : Key := {kind} Catalog.«{slug}»\n')
     return {
+        'Canon/TitleSources.lean': title_sources(),
+        'Canon/Vocabulary.lean': vocabulary(directory),
         'Canon/Keys.lean': module(['Canon.Base'], ''.join(keys)),
         'Canon/Kinds.lean': module(['Canon.Base'], declaration('Book', BOOKS, 'code') + '\n' +
                                    declaration('Topic', topics, 'label')),
         'Canon/Library.lean': module(['Canon.Books.B' + b for b in BOOKS],
             'def library : Book → Volume\n' +
-            ''.join(f'  | .«{b}» => B{b}.volume\n' for b in BOOKS)),
+            ''.join(f'  | .«{b}» => B{b}.volume\n' for b in BOOKS) +
+            '\ntheorem all_indexed : ∀ b, indexedVolume (library b) = true := by\n  intro b\n  cases b\n' +
+            ''.join(f'  · exact B{b}.correct\n' for b in BOOKS) +
+            '\ntheorem all_retained : ∀ b, sourceRows b (library b) = (titleSources b).map TitleSource.douay := by\n  intro b\n  cases b\n' +
+            ''.join(f'  · exact B{b}.retained\n' for b in BOOKS)),
     }
 
 
@@ -66,6 +106,7 @@ def rows_from_site(site):
     assert list(text) == BOOKS
     assert directory == {p['id']: catalog.GROUPS[p['group']] for p in names}
     assert len(directory) == len(names)
+    assert spellings(directory) == {p['en']: p['id'] for p in names if p['group'] == 'Spellings'}
     keyed = defaultdict(list)
     endings = defaultdict(list)
     septuagint = []
@@ -138,6 +179,8 @@ def render(topics, readings, data, subscriptions, septuagint):
     files['Canon/Septuagint.lean'] = module(['Canon.Index', 'Canon.Keys'],
         'def septuagintForms : List SeptuagintForm := [\n' + ',\n'.join(additions) + '\n]\n')
     positions = {}
+    retained = witnesses()
+    lexical = set(spellings(catalog.directory()[0]).values()) | {'lord'}
     for b, chapters in data.items():
         body = [f'namespace B{b}']
         starts = []
@@ -149,11 +192,17 @@ def render(topics, readings, data, subscriptions, septuagint):
                 keys = ', '.join(f'.«{k}»' for k in names)
                 labels = ', '.join(f'.«{tag}»' for tag in tags)
                 comma = ',' if v < len(chapter) else ''
-                body.append(f'  ⟨{quote(line)}, [{keys}], [{labels}]⟩{comma} -- {b}.{c}.{v}')
+                term = 'retained%' if f'{b}.{c}.{v}' in retained else 'printed%'
+                wording = f'{term} {quote(line)}' if lexical.intersection(names) else f'⟨{quote(line)}, [], false⟩'
+                body.append(f'  ⟨{wording}, [{keys}], [{labels}]⟩{comma} -- {b}.{c}.{v}')
             body.append(']')
         volumes = ', '.join('chapter' + str(c) for c in range(1, len(chapters) + 1))
-        body.extend(['', f'def volume : Volume := #[{volumes}]', '', f'end B{b}', ''])
-        content = module(['Canon.Index', 'Canon.Keys'], '\n'.join(body))
+        body.extend(['', f'def volume : Volume := #[{volumes}]', '',
+                     'set_option maxRecDepth 24576', 'set_option maxHeartbeats 32000000', '',
+                     'theorem correct : indexedVolume volume = true := by decide', '',
+                     f'theorem retained : sourceRows .«{b}» volume = (titleSources .«{b}»).map TitleSource.douay := by decide',
+                     '', f'end B{b}', ''])
+        content = module(['Canon.Printed', 'Canon.TitleSources'], '\n'.join(body))
         lines = content.splitlines()
         for c, start in enumerate(starts, 1):
             assert lines[start - 1].endswith(f' -- {b}.{c}.1'), (b, start, lines[start - 1])
@@ -169,6 +218,43 @@ def records(data):
                 yield '\t'.join([f'{b}.{c}.{v}', line, ','.join(keys), ','.join(topics)]) + '\n'
 
 
+TITLE = {'God','Lord','GOD','LORD'}
+
+
+def printed(line, vocabulary):
+    for word in re.findall(r'\b(?:[A-Z][a-z]+|GOD|LORD)\b', line):
+        if word in vocabulary or word in TITLE:
+            yield word, vocabulary.get(word, '')
+
+
+def lexical_counts(data):
+    vocabulary = spellings(catalog.directory()[0])
+    lexical = set(vocabulary.values()) | {'lord'}
+    other = set(witnesses())
+    links = tokens = titles = verses = 0
+    for b, chapters in data.items():
+        for c, lines in enumerate(chapters, 1):
+            for v, (line, keys, _) in enumerate(lines, 1):
+                ref = f'{b}.{c}.{v}'
+                words = list(printed(line, vocabulary))
+                expected = {k for _, k in words if k}
+                links += len(expected)
+                tokens += sum(bool(k) for _, k in words)
+                count = sum(w in TITLE for w, _ in words)
+                if count:
+                    assert ref not in other, ref
+                    titles += count
+                    verses += 1
+                    expected.add('lord')
+                elif ref in other:
+                    other.remove(ref)
+                    expected.add('lord')
+                assert set(keys) & lexical == expected, ref
+    assert not other, sorted(other)
+    return dict(spellingLinks=links, spellingTokens=tokens, titleTokens=titles,
+                titleVerses=verses, retainedTitles=len(witnesses()))
+
+
 def manifest(topics, readings, data, subscriptions, septuagint):
     rows = [row for chapters in data.values() for lines in chapters for row in lines]
     counts = dict(books=len(data), chapters=sum(map(len, data.values())), verses=len(rows),
@@ -182,6 +268,7 @@ def manifest(topics, readings, data, subscriptions, septuagint):
                   waterVerses=sum(bool(tags) for _, _, tags in rows),
                   topicLinks=sum(len(tags) for _, _, tags in rows),
                   episodes=len(readings), episodeVerses=len({r for rr in readings for r in rr}))
+    counts.update(lexical_counts(data))
     assert (counts['books'],counts['chapters'],counts['verses']) == (73,1334,35811)
     return dict(counts=counts, topics=topics,
                 chapterLengths={b: list(map(len, chapters)) for b, chapters in data.items()},
@@ -211,7 +298,10 @@ def decode(output, info):
     """Check order, all bounds, every key, and the reverse link to each reading."""
     fields = iter(output.splitlines())
     data = {}
-    registered = set(catalog.directory()[0])
+    directory = catalog.directory()[0]
+    registered = set(directory)
+    forms = spellings(directory)
+    retained = witnesses()
     seen = set()
     story = set()
     topics = info['topics']
@@ -221,7 +311,9 @@ def decode(output, info):
             assert length > 0
             chapter = []
             for v in range(1, length + 1):
-                ref, text, ids, labels = next(fields).split('\t')
+                ref, text, ids, labels, tokens, other = next(fields).split('\t')
+                assert other == str(ref in retained).lower(), ref
+                assert tokens == ','.join(w + '=' + k for w, k in printed(text, forms)), ref
                 assert ref == f'{b}.{c}.{v}' and text.strip(), ref
                 keys = ids.split(',') if ids else []
                 tags = labels.split(',') if labels else []
@@ -293,16 +385,18 @@ def check(dependency):
         obj = build / (name + '.olean')
         obj.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(['lean', '-j2', '-DwarningAsError=true', '-o', obj, src], check=True)
-    for name in ['Bible/Catalog', 'Canon/Base', 'Canon/Kinds', 'Canon/Index', 'Canon/Keys']:
+    for name in ['Bible/Catalog', 'Canon/Base', 'Canon/Kinds', 'Canon/Keys', 'Canon/Wording',
+                 'Canon/Vocabulary', 'Canon/Printed', 'Canon/Index', 'Canon/TitleSources']:
         compile_lean(name)
     with ThreadPoolExecutor(max_workers=int(os.environ.get('BIBLE_JOBS', '2'))) as pool:
         for i, _ in enumerate(pool.map(compile_lean, ['Canon/Books/B' + b for b in BOOKS]), 1):
             if i % 10 == 0 or i == len(BOOKS):
                 print(f'Compiled book {i}/{len(BOOKS)}', flush=True)
-    for name in ['Canon/Episodes', 'Canon/Subscriptions', 'Canon/Septuagint', 'Canon/Library', 'Canon/Maritime', 'Canon']:
+    for name in ['Canon/Episodes', 'Canon/Subscriptions', 'Canon/Septuagint', 'Canon/Library', 'Canon/Lexical', 'Canon/Maritime', 'Canon']:
         compile_lean(name)
     checks = []
-    for file in ['Canon/Index.lean', 'Canon/Maritime.lean', 'Canon.lean']:
+    for file in ['Canon/Wording.lean', 'Canon/Index.lean', 'Canon/Library.lean',
+                 'Canon/Lexical.lean', 'Canon/Maritime.lean', 'Canon.lean']:
         checks.extend(re.findall(r'^theorem (\w+)', Path(file).read_text(), re.M))
     assert checks
     audit = 'import Canon\n' + ''.join(f'#print axioms {NS}.{decl}\n' for decl in checks)
@@ -334,7 +428,7 @@ if __name__ == '__main__':
     if args.site:
         locations, counts = compare_site(args.site, args.generate)
         if args.compare_only:
-            print(json.dumps(dict(starts=locations, counts=counts)))
+            print(json.dumps(dict(starts=locations, counts=counts, titles=witnesses())))
             sys.exit(0)
     os.environ['PATH'] += os.pathsep + str(Path.home() / '.elan/bin')
     check(args.talmud)

@@ -1,4 +1,5 @@
 import Canon.Kinds
+import Canon.Wording
 
 namespace Bible.Canon
 
@@ -13,9 +14,37 @@ def Ref.code (r : Ref) : String :=
   s!"{r.book.code}.{r.chapter}.{r.verse}"
 
 structure Verse where
-  text : String
+  wording : Wording
   names : List Key
   waters : List Topic
+  deriving Repr
+
+def Verse.text (v : Verse) := v.wording.text
+
+/-- Each lexical key must be present in the wording and every key
+attached to a word must be a lexical tag in this very verse. -/
+def Verse.indexed (v : Verse) : Bool :=
+  (v.names.all fun k => k.isSubject || decide (k ∈ v.wording.keys)) &&
+    v.wording.keys.all fun k => !k.isSubject && decide (k ∈ v.names)
+
+theorem indexed_key {v : Verse} (ok : v.indexed = true) (k : Key) :
+    k ∈ v.wording.keys ↔ k ∈ v.names ∧ k.isSubject = false := by
+  obtain ⟨necessary, sufficient⟩ := Bool.and_eq_true_iff.mp ok
+  constructor
+  · intro h
+    have p := List.all_eq_true.mp sufficient k h
+    simp only [Bool.and_eq_true, Bool.not_eq_true', decide_eq_true_eq] at p
+    exact ⟨p.2,p.1⟩
+  · rintro ⟨h, lexical⟩
+    have p := List.all_eq_true.mp necessary k h
+    simpa [lexical] using p
+
+structure TitleSource where
+  douay : Ref
+  source : Ref
+  language : String
+  words : List String
+  note : String
   deriving Repr
 
 /-- A bracketed closing note in the Greek edition. The Douay address
@@ -44,6 +73,45 @@ abbrev Corpus := Book → Volume
 def lookup (corpus : Corpus) : Ref → Option Verse
   | ⟨b, c+1, v+1⟩ => (corpus b)[c]?.bind fun chapter => chapter[v]?
   | _ => none
+
+def indexedVolume (vol : Volume) :=
+  vol.toList.all fun ch => ch.toList.all Verse.indexed
+
+theorem indexed_lookup {lib : Corpus} (checked : ∀ b, indexedVolume (lib b) = true)
+    {r : Ref} {v : Verse} (hv : lookup lib r = some v) : v.indexed = true := by
+  rcases r with ⟨b, _ | c, _ | n⟩ <;> try contradiction
+  simp only [lookup, Option.bind_eq_some_iff] at hv
+  obtain ⟨ch, hc, row⟩ := hv
+  have page := List.all_eq_true.mp (checked b) ch (Array.mem_toList_iff.mpr (Array.mem_of_getElem? hc))
+  exact List.all_eq_true.mp page v (Array.mem_toList_iff.mpr (Array.mem_of_getElem? row))
+
+def sourceRows (b : Book) (vol : Volume) : List Ref :=
+  (List.finRange vol.size).flatMap fun c =>
+    (List.finRange vol[c].size).filterMap fun v =>
+      if (vol[c][v]).wording.sourceTitle then some ⟨b,c.val+1,v.val+1⟩ else none
+
+theorem source_rows (lib : Corpus) (r : Ref) :
+    r ∈ sourceRows r.book (lib r.book) ↔
+      ∃ line, lookup lib r = some line ∧ line.wording.sourceTitle = true := by
+  constructor
+  · intro h
+    obtain ⟨c, _, row⟩ := List.mem_flatMap.mp h
+    obtain ⟨v, _, eq⟩ := List.mem_filterMap.mp row
+    split at eq
+    · rename_i used
+      generalize hb : r.book = b at *
+      cases Option.some.inj eq
+      refine ⟨_, ?_, used⟩
+      simp only [lookup, Array.getElem?_eq_getElem c.isLt, Option.bind_some]
+      exact Array.getElem?_eq_getElem v.isLt
+    · contradiction
+  · rintro ⟨line, hv, ht⟩
+    rcases r with ⟨b, _ | c, _ | n⟩ <;> try contradiction
+    simp only [lookup, Option.bind_eq_some_iff, Array.getElem?_eq_some_iff] at hv
+    obtain ⟨ch, ⟨hc,rfl⟩, hn, rfl⟩ := hv
+    refine List.mem_flatMap.mpr ⟨⟨c,hc⟩, List.mem_finRange _,
+      List.mem_filterMap.mpr ⟨⟨n,hn⟩, List.mem_finRange _, ?_⟩⟩
+    exact ite_eq_left ht
 
 /-- Only in-bounds rows enter the index. -/
 def rows (corpus : Corpus) : List (Ref × Verse) :=

@@ -45,7 +45,7 @@ theorem at_parallel (lang : Language) (source target : Ref)
 
 theorem purchase :
     toDouay texts .he ⟨.Gen,49,32⟩ = [] ∧
-    (find texts .he ⟨.Gen,49,32⟩).map Line.consonants =
+    (find texts .he ⟨.Gen,49,32⟩).map Line.words =
       some ["מקנה","השדה","והמערה","אשר","בו","מאת","בני","חת"] ∧
     (reading% Bible.GenesisEgypt.doubleCave) ∈ directAt .heth ⟨.Gen,49,30⟩ := by
   refine ⟨by decide, by decide, ?_⟩
@@ -54,7 +54,7 @@ theorem purchase :
 
 theorem heading :
     toDouay texts .he ⟨.Sng,1,1⟩ = [] ∧
-    (find texts .he ⟨.Sng,1,1⟩).map Line.consonants = some ["שיר","השירים","אשר","לשלמה"] ∧
+    (find texts .he ⟨.Sng,1,1⟩).map Line.words = some ["שיר","השירים","אשר","לשלמה"] ∧
     (reading% Bible.SongWitnesses.title) ∈ directAt .solomon ⟨.Sng,1,1⟩ := by
   refine ⟨by decide, by decide, ?_⟩
   rw [directAt_iff, directNamed_iff, mem_byName]

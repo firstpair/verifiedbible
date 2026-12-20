@@ -15,6 +15,8 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean name Jonas",
   "lean --run Lookup.lean key jonah",
   "lean --run Lookup.lean bearers tobias Tob.4.1",
+  "lean --run Lookup.lean printed god Jon.1.6",
+  "lean --run Lookup.lean printed lord Job.37.23",
   "lean --run Lookup.lean proofs jonah",
   "lean --run Lookup.lean proofs jonah \"Ships & boats\"",
   "lean --run Lookup.lean talmud king-david",
@@ -91,6 +93,24 @@ private def displayVerse (r : Ref) : IO Unit := do
   for n in greekSubscriptions do
     if n.douay == r then IO.println s!"Greek closing note {n.greek.code} · {n.text}"
 
+private def displayPrinted (p : Profile) (r : Ref) : IO Unit := do
+  let some v := lookup library r | throw (IO.userError ("Unknown verse " ++ r.code))
+  if p.key.isSubject then throw (IO.userError ("Use proofs for " ++ p.key.id))
+  unless p.key ∈ v.names do throw (IO.userError ("No entry for " ++ p.key.id ++ " at " ++ r.code))
+  IO.println (r.code ++ "  " ++ v.text)
+  let words := v.wording.formsFor p.key
+  line s!"Printed ({words.length})" (words.map Form.word)
+  if p.key == Key.lord then
+    for t in titleSources r.book do
+      if t.douay == r then
+        IO.println s!"Source · {t.language} {t.source.code} · {String.intercalate " " t.words}"
+        IO.println t.note
+  else
+    if let some note := lexicalAt p r then IO.println note
+    line "Bearers" ((bearersAt p r).map Key.id)
+  line "Water" (v.waters.map Topic.label)
+  line "Episodes" ((atAddress stories r).map Episode.title)
+
 private def displayName (p : Profile) : IO Unit := do
   IO.println s!"{p.english}  [{p.key.id}]"
   IO.println p.summary
@@ -162,7 +182,7 @@ private def sourceLine (lang : Bible.Editions.Language) (s : Ref) : IO Unit := d
   let some l := Bible.Editions.find Bible.Editions.texts lang s
     | throw (IO.userError ("Missing verse in " ++ lang.code ++ " " ++ s.code))
   IO.println s!"{lang.code} {s.code}  {l.text}"
-  if !l.consonants.isEmpty then IO.println (String.intercalate " " l.consonants)
+  if lang = .he then IO.println (String.intercalate " " l.words)
 
 private def displayEdition (lang : Bible.Editions.Language) (s : Ref) : IO Unit := do
   sourceLine lang s
@@ -208,6 +228,9 @@ def main (args : List String) : IO Unit := do
     displayVerse r
   | ["name", term] => displayProfiles (matching directory term)
   | ["key", id] => displayProfiles (directory.filter (fun p => p.key.id == id))
+  | ["printed", id, address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    displayPrinted (← findProfile id) r
   | ["bearers", id, address] =>
     let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
     let some _ := lookup library r | throw (IO.userError ("Unknown verse " ++ address))

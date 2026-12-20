@@ -25,8 +25,8 @@ def display (lang : Language) (b : Book) (t : Text) : IO Unit := do
   let sizes := String.intercalate " " (t.toList.map fun a => toString a.size)
   IO.println s!"B\t{lang.code}\t{b.code}\t{sizes}"
   for (r, l) in lines texts lang b do
-    let tokens := if lang = .he then normalized l.text else []
-    if tokens != l.consonants then
+    let tokens := if lang = .he then normalized l.text else l.text.splitOn " "
+    if tokens != l.words then
       throw (IO.userError ("Word mismatch in " ++ r.code))
     let words := String.intercalate " " tokens
     let refs := String.intercalate " " ((l.douay b).map Ref.code)
