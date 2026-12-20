@@ -43,6 +43,7 @@ import Bible.OneKingsTemple
 import Bible.OneKingsThrone
 import Bible.Parallels
 import Bible.PrayersAndKings
+import Bible.PsalmsOfRelease
 import Bible.PsalmsThrone
 import Bible.Readings
 import Bible.RomansAgreements
@@ -379,7 +380,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.OneKingsTemple.cloud, []⟩,
   ⟨reading% Bible.OneKingsTemple.cloud, []⟩,
   ⟨reading% Bible.OneKingsTemple.cloud, []⟩,
-  ⟨reading% Bible.OneKingsAgreements.zevul, [reading% Bible.OneKingsAgreements.maon, reading% Bible.OneKingsTemple.cloud, reading% Bible.SongPsalmAgreements.duration]⟩,
+  ⟨reading% Bible.OneKingsAgreements.zevul, [reading% Bible.OneKingsAgreements.maon, reading% Bible.OneKingsTemple.cloud, reading% Bible.PsalmsOfRelease.duration, reading% Bible.SongPsalmAgreements.duration]⟩,
   ⟨reading% Bible.OneKingsTemple.son, []⟩,
   ⟨reading% Bible.OneKingsTemple.son, []⟩,
   ⟨reading% Bible.OneKingsTemple.son, []⟩,

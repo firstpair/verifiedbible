@@ -862,8 +862,8 @@ def chapter46 : Chapter := #[
   ⟨"He hath chosen for us his inheritance the beauty of Jacob which he hath loved.", [.«israel», .«jacob-douay», .«selah»], []⟩, -- Psa.46.5
   ⟨"God is ascended with jubilee, and the Lord with the sound of trumpet.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.46.6
   ⟨"Sing praises to our God, sing ye: sing praises to our king, sing ye.", [.«god», .«lord»], []⟩, -- Psa.46.7
-  ⟨"For God is the king of all the earth: sing ye wisely.", [.«god», .«lord»], []⟩, -- Psa.46.8
-  ⟨"God shall reign over the nations: God sitteth on his holy throne.", [.«god», .«lord», .«maskil»], []⟩, -- Psa.46.9
+  ⟨"For God is the king of all the earth: sing ye wisely.", [.«god», .«lord», .«maskil»], []⟩, -- Psa.46.8
+  ⟨"God shall reign over the nations: God sitteth on his holy throne.", [.«god», .«lord»], []⟩, -- Psa.46.9
   ⟨"The princes of the people are gathered together, with the God of Abraham: for the strong gods of the earth are exceedingly exalted.", [.«abraham», .«abraham-douay», .«god», .«lord»], []⟩ -- Psa.46.10
 ]
 
@@ -895,8 +895,8 @@ def chapter48 : Chapter := #[
   ⟨"They that trust in their own strength, and glory in the multitude of their riches,", [], []⟩, -- Psa.48.7
   ⟨"No brother can redeem, nor shall man redeem: he shall not give to God his ransom,", [.«god», .«lord»], []⟩, -- Psa.48.8
   ⟨"Nor the price of the redemption of his soul: and shall labour for ever,", [], []⟩, -- Psa.48.9
-  ⟨"And shall still live unto the end.", [.«sheol»], []⟩, -- Psa.48.10
-  ⟨"He shall not see destruction, when he shall see the wise dying: the senseless and the fool shall perish together: And they shall leave their riches to strangers:", [], []⟩, -- Psa.48.11
+  ⟨"And shall still live unto the end.", [], []⟩, -- Psa.48.10
+  ⟨"He shall not see destruction, when he shall see the wise dying: the senseless and the fool shall perish together: And they shall leave their riches to strangers:", [.«sheol»], []⟩, -- Psa.48.11
   ⟨"And their sepulchres shall be their houses for ever. Their dwelling places to all generations: they have called their lands by their names.", [], []⟩, -- Psa.48.12
   ⟨"And man when he was in honour did not understand; he is compared to senseless beasts, and is become like to them.", [], []⟩, -- Psa.48.13
   ⟨"This way of theirs is a stumblingblock to them: and afterwards they shall delight in their mouth.", [.«selah»], []⟩, -- Psa.48.14
@@ -936,7 +936,7 @@ def chapter49 : Chapter := #[
 ]
 
 def chapter50 : Chapter := #[
-  ⟨"Unto the end, a psalm of David,", [.«bathsheba», .«david», .«david-douay», .«nathan»], []⟩, -- Psa.50.1
+  ⟨"Unto the end, a psalm of David,", [.«david», .«david-douay»], []⟩, -- Psa.50.1
   ⟨"When Nathan the prophet came to him after he had sinned with Bethsabee.", [.«bathsheba», .«bethsabee», .«nathan», .«nathan-douay»], []⟩, -- Psa.50.2
   ⟨"Have mercy on me, O God, according to thy great mercy. And according to the multitude of thy tender mercies blot out my iniquity.", [.«god», .«lord»], []⟩, -- Psa.50.3
   ⟨"Wash me yet more from my iniquity, and cleanse me from my sin.", [], [.«Water in the Psalms»]⟩, -- Psa.50.4
@@ -960,7 +960,7 @@ def chapter50 : Chapter := #[
 ]
 
 def chapter51 : Chapter := #[
-  ⟨"Unto the end, understanding for David,", [.«ahimelech», .«david», .«david-douay», .«doeg», .«edom», .«maskil», .«saul»], []⟩, -- Psa.51.1
+  ⟨"Unto the end, understanding for David,", [.«david», .«david-douay», .«maskil»], []⟩, -- Psa.51.1
   ⟨"When Doeg the Edomite came and told Saul David went to the house of Achimelech. [1 Kings 22]", [.«achimelech», .«ahimelech», .«david», .«david-douay», .«doeg», .«edom», .«saul», .«saul-douay»], []⟩, -- Psa.51.2
   ⟨"Why dost thou glory in malice, thou that art mighty in iniquity?", [], []⟩, -- Psa.51.3
   ⟨"All the day long thy tongue hath devised injustice: as a sharp razor, thou hast wrought deceit.", [], []⟩, -- Psa.51.4
@@ -984,7 +984,7 @@ def chapter52 : Chapter := #[
 ]
 
 def chapter53 : Chapter := #[
-  ⟨"Unto the end, In verses, understanding for David.", [.«david», .«david-douay», .«maskil», .«saul», .«ziph»], []⟩, -- Psa.53.1
+  ⟨"Unto the end, In verses, understanding for David.", [.«david», .«david-douay», .«maskil»], []⟩, -- Psa.53.1
   ⟨"When the men of Ziph had come and said to Saul: Is not David hidden with us?", [.«david», .«david-douay», .«saul», .«saul-douay», .«ziph»], []⟩, -- Psa.53.2
   ⟨"Save me, O God, by thy name, and judge me in thy strength.", [.«god», .«lord»], []⟩, -- Psa.53.3
   ⟨"O God, hear my prayer: give ear to the words of my mouth.", [.«god», .«lord»], []⟩, -- Psa.53.4
@@ -1090,7 +1090,7 @@ def chapter58 : Chapter := #[
 ]
 
 def chapter59 : Chapter := #[
-  ⟨"Unto the end, for them that shall be changed, for the inscription of a title, to David himself, for doctrine,", [.«aram-naharaim», .«aram-zobah», .«david», .«david-douay», .«edom», .«joab», .«miktam», .«salt-valley», .«shushan-eduth»], []⟩, -- Psa.59.1
+  ⟨"Unto the end, for them that shall be changed, for the inscription of a title, to David himself, for doctrine,", [.«david», .«david-douay», .«miktam», .«shushan-eduth»], []⟩, -- Psa.59.1
   ⟨"When he set fire to Mesopotamia of Syria and Sobal and Joab returned and slew of Edom, in the vale of the saltpits, twelve thousand men.", [.«aram-naharaim», .«aram-zobah», .«edom», .«joab», .«mesopotamia», .«mesopotamia-douay», .«salt-valley», .«sobal», .«syria», .«syria-douay»], []⟩, -- Psa.59.2
   ⟨"O God, thou hast cast us off, and hast destroyed us; thou hast been angry, and hast had mercy on us.", [.«god», .«lord»], []⟩, -- Psa.59.3
   ⟨"Thou hast moved the earth, and hast troubled it: heal thou the breaches thereof, for it has been moved.", [], []⟩, -- Psa.59.4
@@ -1871,8 +1871,8 @@ def chapter94 : Chapter := #[
   ⟨"For the sea is his, and he made it: and his hands formed the dry land.", [], [.«Seas & shores», .«Water in the Psalms»]⟩, -- Psa.94.5
   ⟨"Come let us adore and fall down: and weep before the Lord that made us.", [.«lord», .«lord-douay»], []⟩, -- Psa.94.6
   ⟨"For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.", [.«god», .«lord», .«lord-douay»], []⟩, -- Psa.94.7
-  ⟨"Today if you shall hear his voice, harden not your hearts:", [.«massah», .«meribah-h4809g»], []⟩, -- Psa.94.8
-  ⟨"As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.", [], []⟩, -- Psa.94.9
+  ⟨"Today if you shall hear his voice, harden not your hearts:", [], []⟩, -- Psa.94.8
+  ⟨"As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.", [.«massah», .«meribah-h4809g»], []⟩, -- Psa.94.9
   ⟨"Forty years long was I offended with that generation, and I said: These always err in heart.", [], []⟩, -- Psa.94.10
   ⟨"And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest.", [], []⟩ -- Psa.94.11
 ]
@@ -2664,7 +2664,7 @@ def chapter129 : Chapter := #[
   ⟨"For with thee there is merciful forgiveness: and by reason of thy law, I have waited for thee, O Lord. My soul hath relied on his word:", [.«lord», .«lord-douay»], []⟩, -- Psa.129.4
   ⟨"My soul hath hoped in the Lord.", [.«lord», .«lord-douay»], []⟩, -- Psa.129.5
   ⟨"From the morning watch even until night, let Israel hope in the Lord.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Psa.129.6
-  ⟨"Because with the Lord there is mercy: and with him plentiful redemption.", [.«israel», .«lord», .«lord-douay»], []⟩, -- Psa.129.7
+  ⟨"Because with the Lord there is mercy: and with him plentiful redemption.", [.«lord», .«lord-douay»], []⟩, -- Psa.129.7
   ⟨"And he shall redeem Israel from all his iniquities.", [.«israel», .«israel-douay»], []⟩ -- Psa.129.8
 ]
 

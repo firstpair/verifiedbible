@@ -1,5 +1,5 @@
 import Concordance
-import Citations
+import Psalter
 
 /-! Exact lookups in the local compiled Bible. Run with lean --run Lookup.lean. -/
 open Bible.Canon Bible.Concordance Bible.Register
@@ -15,6 +15,7 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean talmud king-david",
   "lean --run Lookup.lean quotations Psa.5.5",
   "lean --run Lookup.lean hebrew Psa.5.4",
+  "lean --run Lookup.lean psalm he Psa.104.26",
   "lean --run Lookup.lean source Talmud.VigilanceInEveningAndMorning.consequence",
   "lean --run Lookup.lean quotations name noah",
   "lean --run Lookup.lean quotations water \"Ships & boats\" noah",
@@ -120,6 +121,33 @@ private def selectWater (label : String) (id : Option String) : IO Unit := do
   IO.println s!"{refs.length} matching verses"
   for r in refs do IO.println r.code
 
+private def editionName : Bible.Psalter.Edition → String
+  | .en => "en"
+  | .he => "he"
+  | .la => "la"
+  | .ru => "ru"
+  | .it => "it"
+
+open Bible.Psalter in
+private def displayPsalm (lang : String) (r : Ref) : IO Unit := do
+  let some src := editions.find? (fun e => editionName e == lang)
+    | throw (IO.userError ("Unknown Psalm edition " ++ lang))
+  let localRows := Bible.Psalter.rows.filter (fun row => decide (row.address src = some r))
+  if localRows.isEmpty then throw (IO.userError ("No parallel for " ++ lang ++ " " ++ r.code))
+  for dst in editions do
+    let refs := places localRows dst
+    line (editionName dst) (refs.map Ref.code)
+    if dst == .he then
+      for a in refs do IO.println (a.code ++ "  " ++ String.intercalate " " (wordsAt a))
+  let wet := images.filter (fun a => decide (r ∈ a.span src))
+  line "Water in the Psalms · Douay" (wet.map fun a => a.douay.code)
+  for a in places localRows .en do
+    if let some v := lookup library a then
+      IO.println (a.code ++ "  " ++ v.text)
+      line "Douay index" (v.names.map Key.id)
+      line "Episodes" ((atAddress stories a).map Episode.title)
+  quotations (quotationsAt src r)
+
 def main (args : List String) : IO Unit := do
   match args with
   | ["verse", address] =>
@@ -142,6 +170,9 @@ def main (args : List String) : IO Unit := do
     let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
     let some _ := lookup library r | throw (IO.userError ("Unknown verse " ++ address))
     quotations (Bible.Citations.atDouay r)
+  | ["psalm", lang, address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    displayPsalm lang r
   | ["hebrew", address] =>
     let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
     quotations (Bible.Citations.atHebrew r)

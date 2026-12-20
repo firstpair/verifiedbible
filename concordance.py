@@ -284,6 +284,12 @@ def check():
     assert query('bearers', 'simon-douay', 'Act.10.17')[1::2] == ['simon-g4613n']
     emperor = query('bearers', 'caesar', 'Act.27.24')
     assert emperor[0].startswith('0 indexed bearers') and 'imperial title' in emperor[1]
+    hebrew = query('psalm', 'he', 'Psa.104.26')
+    assert 'it · Psa.103.26, Psa.103.27' in hebrew
+    assert 'Psa.104.26  שם אניות יהלכון לויתן זה יצרת לשחק בו' in hebrew
+    assert '0 quotation checks' in query('psalm', 'it', 'Psa.103.26')
+    assert '1 quotation check' in query('psalm', 'it', 'Psa.103.27')
+    assert 'Episodes · Merchants in a storm' in query('psalm', 'he', 'Psa.107.30')
     morning = query('hebrew', 'Psa.5.4')
     assert morning[0] == '1 quotation check'
     second = query('quotations', 'Psa.5.5')

@@ -143,8 +143,8 @@ The two passages are brought together in a traditional interpretation of blessin
 theorem blessings (n : Nat) : BedNorthToSouthAndNoMiscarriage.bedBlessings true true = n ↔ n = 2 := by
   exact ⟨(BedNorthToSouthAndNoMiscarriage.consequence n).2,fun h => by rw [h]; rfl⟩
 
-/-! Psa.17.33 Psa.138.3 |  | How does the discussion distinguish a selected part from the whole?
-The reading of the two poetic passages uses selection as its image. In the imported interpretation, once selection is granted, the whole is excluded. This models the wording of the commentary. -/
+/-! Psa.17.33 Psa.138.3 Psa.138.4 |  | How does the discussion distinguish a selected part from the whole?
+The Hebrew excerpt joins the sifting of the path to “all my ways”. Douay begins 138:4 with the latter phrase. The reading of the two poetic passages uses selection as its image. In the imported interpretation, once selection is granted, the whole is excluded. This models the wording of the commentary. -/
 theorem selection (whole : Bool) : ChildFromTheSelectedPart.formsChild true whole = true ↔ whole = false := by
   rw [(ChildFromTheSelectedPart.consequence true whole).2]; simp
 

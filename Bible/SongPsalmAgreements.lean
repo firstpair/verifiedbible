@@ -46,8 +46,8 @@ theorem awaken (misleading : Bool) : AwakenersAndStrikersAbolished.abolished tru
   · rw [(AwakenersAndStrikersAbolished.textualCase true).2.2]
   · rw [(AwakenersAndStrikersAbolished.consequence true).2.1]
 
-/-! Psa.44.4 |  | What role does the word for splendour play in the interpretation?
-The argument about poetic description uses the verse’s language of splendour as its criterion for ornament. This checks only the interpretation of that word. -/
+/-! Psa.44.4 Psa.44.5 |  | What role does the word for splendour play in the interpretation?
+The sword is in Douay 44:4. The description of beauty begins 44:5. Both are in Hebrew 45:4. The argument about poetic description uses the verse’s language of splendour as its criterion for ornament. This checks only the interpretation of that word. -/
 theorem splendour (s : Bool) : WeaponsInTheMessianicAge.ornament s = true ↔ s = true :=
   (WeaponsInTheMessianicAge.consequence s).2
 
@@ -87,8 +87,8 @@ theorem words (p w : Nat) :
     p = 1 ∧ w = 2 := by
   rw [WordsHeardAbroad.consequence.2.2.2,WordsHeardAbroad.consequence.2.2.1]
 
-/-! Psa.48.10 |  | Which encounters enter the comparison about greeting a teacher?
-The story contrasts seeing the wise after death with visiting them during life. The imported comparison accepts either case. It expresses the teaching in the account, without predicting an individual lifespan. -/
+/-! Psa.48.10 Psa.48.11 |  | Which encounters enter the comparison about greeting a teacher?
+Hebrew 49:10 joins living on with avoiding the pit. Douay begins 48:11 with the second clause. The story contrasts seeing the wise after death with visiting them during life. The imported comparison accepts either case. It expresses the teaching in the account, without predicting an individual lifespan. -/
 theorem greeting (death life : Bool) : GreetingHisTeacherDaily.livesLonger death life = true ↔ death = true ∨ life = true :=
   (GreetingHisTeacherDaily.consequence death life).2
 

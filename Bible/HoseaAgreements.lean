@@ -128,8 +128,8 @@ theorem jubilee (returned : Bool) :
   · rw [(JeremiahBroughtThemBack.textualCase false).2.2.1, (JosiahSonOfAmonRuledTheTenTribes.consequence true false).2.2.1]
   · rw [(JeremiahBroughtThemBack.textualCase true).2.1, (JosiahSonOfAmonRuledTheTenTribes.consequence true true).2.1]
 
-/-! Hos.7.5 Job.13.16 Psa.5.5 | hosea | Can a single category change the conclusion?
-The scoffers in Hosea enter a list alongside flatterers, liars and slanderers. Exclude the other three descriptions and test the remaining one. -/
+/-! Hos.7.5 Job.13.16 Psa.5.5 Psa.5.6 | hosea | Can a single category change the conclusion?
+The second negative in Hebrew 5:5 begins the next Douay verse, where the wicked cannot dwell near God. The scoffers in Hosea enter a list alongside flatterers, liars and slanderers. Exclude the other three descriptions and test the remaining one. -/
 theorem scoffers (scoffs : Bool) :
     FourGroupsBarredFromThePresence.greets scoffs false false false = true ↔ scoffs = false := by
   rw [(FourGroupsBarredFromThePresence.consequence scoffs false false false).2]

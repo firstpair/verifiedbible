@@ -89,6 +89,7 @@ import Bible.NumAgreements
 import Bible.Offerings
 import Bible.OpenHand
 import Bible.Parallels
+import Bible.PausesInThePsalms
 import Bible.PeaceAgreements
 import Bible.PledgeAgreements
 import Bible.PrayerInThePsalms
@@ -1050,7 +1051,7 @@ def chapter30 : Array Bundle := #[
   ⟨reading% Bible.DeuAgreements.near, [reading% Bible.DeuWaters.crossing, reading% Bible.RomansHearing.crossing]⟩,
   ⟨reading% Bible.DeuAgreements.near, [reading% Bible.DeuWaters.crossing, reading% Bible.PropheticWaters.gift, reading% Bible.RomansHearing.crossing]⟩,
   ⟨reading% Bible.DeuAgreements.near, [reading% Bible.DeuWaters.crossing, reading% Bible.PropheticWaters.gift, reading% Bible.RomansHearing.crossing]⟩,
-  ⟨reading% Bible.DeuAgreements.near, [reading% Bible.DeuWaters.crossing, reading% Bible.RomansAgreements.near, reading% Bible.RomansHearing.crossing, reading% Bible.RomansHearing.twoPlaces]⟩,
+  ⟨reading% Bible.DeuAgreements.near, [reading% Bible.DeuWaters.crossing, reading% Bible.PausesInThePsalms.lips, reading% Bible.RomansAgreements.near, reading% Bible.RomansHearing.crossing, reading% Bible.RomansHearing.twoPlaces]⟩,
   ⟨reading% Bible.LastAssembly.generations, []⟩,
   ⟨reading% Bible.LastAssembly.generations, []⟩,
   ⟨reading% Bible.BeyondJordan.tenure, [reading% Bible.DeuteronomyBlessing.cursesTurned, reading% Bible.JordanLaw.duration]⟩,

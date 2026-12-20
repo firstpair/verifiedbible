@@ -8,6 +8,7 @@ import Bible.Habakkuk
 import Bible.HabakkukVoices
 import Bible.MarineAgreements
 import Bible.MicahAgreements
+import Bible.PausesInThePsalms
 import Bible.PropheticWaters
 import Bible.StormProphets
 import Bible.Wisdom
@@ -63,17 +64,17 @@ def chapter2 : Array Bundle := #[
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.voices, reading% Bible.HabakkukVoices.south]⟩,
   ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.voices, reading% Bible.HabakkukVoices.south]⟩,
-  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.south]⟩,
+  ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.south, reading% Bible.PausesInThePsalms.rivers, reading% Bible.PausesInThePsalms.continuations]⟩,
   ⟨reading% Bible.Habakkuk.trembling, []⟩,
   ⟨reading% Bible.Habakkuk.trembling, []⟩,
   ⟨reading% Bible.CoastAgreements.daily, [reading% Bible.Habakkuk.trembling]⟩,
   ⟨reading% Bible.Habakkuk.trembling, [reading% Bible.HabakkukVoices.south]⟩,
   ⟨reading% Bible.Habakkuk.passage, [reading% Bible.HabakkukVoices.south, reading% Bible.PropheticWaters.purpose]⟩,
-  ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose]⟩,
+  ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PausesInThePsalms.rivers, reading% Bible.PausesInThePsalms.continuations, reading% Bible.PropheticWaters.purpose]⟩,
   ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose]⟩,
   ⟨reading% Bible.CoastAgreements.sun, [reading% Bible.Habakkuk.passage]⟩,
   ⟨reading% Bible.Habakkuk.passage, []⟩,
-  ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose]⟩,
+  ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PausesInThePsalms.rivers, reading% Bible.PausesInThePsalms.continuations, reading% Bible.PropheticWaters.purpose]⟩,
   ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose, reading% Bible.StormProphets.figures]⟩,
   ⟨reading% Bible.Habakkuk.passage, [reading% Bible.PropheticWaters.purpose]⟩,
   ⟨reading% Bible.Habakkuk.joy, []⟩,
