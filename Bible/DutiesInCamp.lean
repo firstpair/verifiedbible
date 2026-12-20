@@ -1,4 +1,5 @@
 import Bible.Catalog
+import Bible.NumbersRebellion
 import VerifiedTalmud.ThreeCampsForTheImpure
 import VerifiedTalmud.WaterTestsOnlyACleanHusband
 import VerifiedTalmud.ArkSongAndDebir
@@ -132,5 +133,16 @@ theorem wait (wait : Talmud.Person → Talmud.Person → Nat)
   obtain ⟨s,t⟩ := KalVachomer.miriam_seven_days
   rw [s,t,answer]
   simp
+
+/-! Num.18.1 Num.18.2 Num.18.3 Num.18.4 Num.18.5 Num.18.6 Num.18.7 Num.18.8 Num.18.9 Num.18.10 Num.18.11 Num.18.12 Num.18.13 Num.18.14 Num.18.15 Num.18.16 Num.18.17 Num.18.18 Num.18.19 Num.18.20 Num.18.21 Num.18.22 Num.18.23 | levi aaron israel tribe-levi | Does assisting Aaron give a Levite the same access as a priest?
+The Levites assist Aaron in the service assigned for Israel. The passage still bars a Levite helper from the priestly vessels. In the three-level model that highest access requires priestly status. -/
+theorem priesthood (help : Talmud.Person → Talmud.Person → Talmud.Person → Prop)
+    (work : help Catalog.levi Catalog.aaron Catalog.israel)
+    (member : Talmud.Person → Catalog.Entry → Bool)
+    (enrolled : member Catalog.levi Catalog.«tribe-levi» = true)
+    (priest : Bool) :
+    help Catalog.levi Catalog.aaron Catalog.israel ∧ NumbersRebellion.access false (member Catalog.levi Catalog.«tribe-levi») = 1 ∧ (NumbersRebellion.access priest true = 2 ↔ priest = true) := by
+  rw [enrolled]
+  exact ⟨work,rfl,NumbersRebellion.vessels priest true⟩
 
 end Bible.DutiesInCamp

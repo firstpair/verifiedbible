@@ -254,16 +254,10 @@ theorem oneRod (showRods : Talmud.Person → Talmud.Person → Prop)
 -- Who may approach: 2 for the priests, 1 for the Levites, 0 for a stranger.
 def access (priest levite : Bool) : Nat := if priest then 2 else if levite then 1 else 0
 
-/-! Num.18.1 Num.18.2 Num.18.3 Num.18.4 Num.18.5 Num.18.6 Num.18.7 Num.18.8 Num.18.9 Num.18.10 Num.18.11 Num.18.12 Num.18.13 Num.18.14 Num.18.15 Num.18.16 Num.18.17 Num.18.18 Num.18.19 Num.18.20 Num.18.21 Num.18.22 Num.18.23 | levi aaron israel tribe-levi | Who may come near the vessels of the sanctuary?
-The Levites assist Aaron in the service assigned for Israel. The passage still bars a Levite helper from the priestly vessels. In the three-level model that highest access requires priestly status. -/
-theorem vessels (help : Talmud.Person → Talmud.Person → Talmud.Person → Prop)
-    (work : help Catalog.levi Catalog.aaron Catalog.israel)
-    (member : Talmud.Person → Catalog.Entry → Bool)
-    (enrolled : member Catalog.levi Catalog.«tribe-levi» = true)
-    (priest : Bool) :
-    help Catalog.levi Catalog.aaron Catalog.israel ∧ access false (member Catalog.levi Catalog.«tribe-levi») = 1 ∧ (access priest true = 2 ↔ priest = true) := by
-  rw [enrolled]
-  exact ⟨work,rfl,by cases priest <;> decide⟩
+/-! Num.18.1 Num.18.2 Num.18.3 Num.18.4 Num.18.5 Num.18.6 Num.18.22 Num.18.23 | aaron levi | Who may come near the vessels of the sanctuary?
+The Levites watch the charge of the tabernacle but may not come near the vessels of the sanctuary or the altar. Aaron and his sons keep the priesthood. A stranger may not join himself with them. Only a priest reaches the vessels. -/
+theorem vessels (priest levite : Bool) : access priest levite = 2 ↔ priest = true := by
+  cases priest <;> cases levite <;> decide
 
 -- Who may eat: most holy things are for males in the sanctuary; firstfruits for the clean of the house.
 def mayEat (mostHoly male clean : Bool) : Bool := if mostHoly then male else clean
