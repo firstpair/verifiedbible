@@ -12,12 +12,13 @@ python3 verify.py
 python3 quotations.py
 python3 canon.py
 python3 register.py
+python3 citations.py
 python3 concordance.py
 ```
 
-With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last two reuse compiled objects from the earlier checks. They check the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
+With an existing checkout of [VerifiedTalmud](https://github.com/firstpair/verifiedtalmud), skip the update and pass `--talmud /path/to/verifiedtalmud` to the first three scripts. The last three reuse compiled objects from the earlier checks. The import checks verify the revision in `lakefile.toml` and build the necessary imports in isolation. Their cache depends on the Lean version, sources, imported modules and compiled object hashes. Set `LEAN_JOBS` for imported modules and `BIBLE_JOBS` for the Bible modules. The checks query Lean for the axioms of each result and reject dependencies outside `propext`, `Classical.choice` and `Quot.sound`.
 
-The default Lake targets cover the arguments, the text with its indexes, lookup of proofs by verse and the concordance. The quotation module is a separate target because it imports thousands of modules. The Python checks also validate the exported registers.
+The default Lake targets cover the arguments, the text with its indexes, lookup of proofs by verse and the concordance. To build the quotation lookup with Lake, also run `lake build Citations`. The separate target imports the quotation module and the complete register. The Python checks also validate the exported registers.
 
 ## The text in Lean
 
@@ -41,7 +42,7 @@ The English basis is the public-domain [1899 Douay–Rheims](https://ebible.org/
 
 ## Proofs by verse
 
-`import Register` loads the canon and the arguments attached to each verse. Each entry carries the theorem name, its proposition, the catalog keys used in that proposition and a proof. A chapter is an array of nonempty bundles. Lean checks equality of the full lists of chapter lengths for each book. `argument_iff` proves that a bundle with a checked reading exists exactly at valid verse addresses.
+`import Register` loads the canon and the arguments attached to each verse. Each entry carries the theorem name, its proposition, the catalog keys used in that proposition, the imported Talmud theorems used in the proof and the proof itself. A chapter is an array of nonempty bundles. Lean checks equality of the full lists of chapter lengths for each book. `argument_iff` proves that a bundle with a checked reading exists exactly at valid verse addresses.
 
 ```lean
 import Register
@@ -113,6 +114,10 @@ lean --run Lookup.lean name Jonas
 lean --run Lookup.lean name H1521
 lean --run Lookup.lean bearers tobias Tob.4.1
 lean --run Lookup.lean talmud king-david
+lean --run Lookup.lean quotations Psa.5.5
+lean --run Lookup.lean hebrew Psa.5.4
+lean --run Lookup.lean source Talmud.VigilanceInEveningAndMorning.consequence
+lean --run Lookup.lean quotations water "Ships & boats" noah
 lean --run Lookup.lean water "Ships & boats" jonah
 lean --run Lookup.lean proofs jonah "Ships & boats"
 lean --run Lookup.lean story "Four anchors in the dark"
@@ -143,6 +148,28 @@ The generator parses explicit book, chapter and verse references in Talmud word 
 Each biconditional accepts an arbitrary word list on the Bible side exactly when the Talmud excerpt matches it and the linked results hold. The forward direction supplies the actual imported proofs. The reverse direction projects the matching text. This establishes agreement on the quoted words. It does **not** derive the commentary from scripture or establish equivalence of interpretations. The shared arguments have their own proofs for that purpose.
 
 `GardenAndFlood`, `BlessingsAndReturn`, `WisdomAndGifts`, `PrayerInThePsalms`, `WordsInThePsalms`, `IsaiahInDiscussion` and `WordsOfLament` add 44 comparisons for these citations. For example, `IsaiahInDiscussion.seaAndCity` relates the prayer of Jonas at sea to the furnace in Jerusalem in Eruvin 19a. `PrayerInThePsalms.morning` cites both parts of the line split across Douay Psalm 5:4–5. The paired reader checks that a single proof covers the whole span and uses an imported theorem of the same discussion.
+
+### Finding the shared proof
+
+`import Citations` adds 3,472 checked excerpts and 4,094 links to 3,128 readings. `excerpt%` takes the named quotation theorem and extracts its two word lists, offsets and Hebrew address from the proposition. It obtains the imported declarations from the proof. The Douay addresses and page labels are editorial. A Talmud theorem has to occur directly in both proof terms. The reader register also checks that each reading with such a dependency has a biconditional in its conclusion.
+
+```lean
+import Citations
+open Bible.Citations
+
+#check shared_proof
+#check name_and_water
+#check mem_fromTalmud
+#eval (atHebrew ⟨.Psa,5,4⟩).map fun c => (c.refs.map (·.code), c.text.words)
+#eval (atDouay ⟨.Psa,5,5⟩).map fun c => (c.page, (companions c).map (·.name))
+#eval (atWater .noah .«Ships & boats»).map fun (c,r) => (c.page,r.code)
+#eval (fromTalmud ``Talmud.VigilanceInEveningAndMorning.consequence).map fun (c,a) =>
+  (c.text.name, a.name)
+```
+
+`shared_proof` gives the equal word lists and a single reading that uses the same imported theorem at every mapped verse. It allows the verse split in Psalm 5. `name_and_water` requires the address of the quotation to carry both the name and the water topic. A name in that verse can occur outside the excerpt.
+
+`Citations/Douay.json` records exceptions to matching verse numbers, keyed by Hebrew address, zero-based word offset and length. For example, the two excerpts at Ecclesiastes 8:1 fall on opposite sides of the Douay chapter division. To rebuild the index after changing the quotations or their mappings, run `python3 citations.py --generate --site ../public` with the updated reader data. With no arguments the verifier checks the standalone files and the kernel proofs. It compares every word list, passage, declaration and companion read back from Lean with both registers.
 
 ### Proverbs
 

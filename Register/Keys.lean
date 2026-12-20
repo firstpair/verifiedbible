@@ -19,4 +19,21 @@ def catalogUses (env : Environment) (proposition : Expr) : Array (Name × Bool) 
       uses := uses.push (k, false)
   return uses
 
+/-- Imported Talmud theorems actually used in a proof term. Restrict the
+names to public declarations of the form Talmud.Module.theorem. -/
+def talmudUses (env : Environment) (proof : Expr) : List Name := Id.run do
+  let mut used := #[]
+  for k in proof.getUsedConstants do
+    if k.getPrefix.getPrefix != `Talmud then continue
+    let some (.thmInfo _) := env.find? k | continue
+    used := used.push k
+  return used.toList
+
+/-- A two-way conclusion may be one part of a conjunction with another
+result. Ignore hypotheses, which could themselves contain equivalences. -/
+def hasAgreement : Expr → Bool
+  | .forallE _ _ rest _ | .letE _ _ _ rest _ | .mdata _ rest => hasAgreement rest
+  | .app (.app (.const ``And _) x) y => hasAgreement x || hasAgreement y
+  | e => e.isAppOfArity ``Iff 2
+
 end Bible.Register

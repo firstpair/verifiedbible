@@ -215,6 +215,22 @@ def check():
     assert people[0] == '2 indexed bearers of Tobias at Tob.4.1'
     assert people[1::2] == ['tobias-elder', 'tobias-younger']
     assert len(people) == 5 and all(s.startswith('Direct proofs · Bible.') for s in people[2::2])
+    def query(*args):
+        return subprocess.check_output(['lean', '-DwarningAsError=true', '--run', 'Lookup.lean', *args],
+                                       text=True).splitlines()
+    morning = query('hebrew', 'Psa.5.4')
+    assert morning[0] == '1 quotation check'
+    second = query('quotations', 'Psa.5.5')
+    assert second[0] == '3 quotation checks' and second[1:len(morning)] == morning[1:]
+    assert 'Douay · Psa.5.4, Psa.5.5' in morning
+    assert 'בקר תשמע קולי בקר אערך לך' in morning
+    reading = 'Bible.PrayerInThePsalms.morning'
+    link = 'Talmud.VigilanceInEveningAndMorning.consequence'
+    assert any(s.startswith(reading+' · ') and link in s for s in morning)
+    assert any(s.startswith(reading+' · ') for s in query('source', link))
+    ship = query('quotations', 'water', 'Ships & boats', 'noah')
+    assert ship[0] == '3 quotation links'
+    assert [s for s in ship if s.startswith('At ')] == ['At Gen.7.23', 'At Gen.7.23', 'At Gen.8.13']
     print('Checked concordance', locations['counts'])
 
 

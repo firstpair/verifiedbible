@@ -14,11 +14,13 @@ They exclude constants found only in a proof, another declaration or a comment. 
 structure Reading where
   name : Lean.Name
   keys : List Key
+  imports : List Lean.Name
   claim : Prop
   proof : claim
 
-def evidence (name : Lean.Name) (keys : List Key) {P : Prop} (p : P) : Reading :=
-  ⟨name, keys, P, p⟩
+def evidence (name : Lean.Name) (keys : List Key) (uses : List Lean.Name)
+    {P : Prop} (p : P) : Reading :=
+  ⟨name, keys, uses, P, p⟩
 
 open Lean Elab Term in
 elab "reading% " decl:ident : term => do
@@ -33,7 +35,10 @@ elab "reading% " decl:ident : term => do
       keys := keys.push (← `(Key.person $(quote slug) $c))
     else
       keys := keys.push (← `(Key.entry $c))
-  elabTerm (← `(evidence $(quote name) [$keys,*] (@$decl))) none
+  let uses := talmudUses env thm.value
+  unless uses.isEmpty || hasAgreement thm.type do
+    throwErrorAt decl "Shared reading requires a two-way conclusion"
+  elabTerm (← `(evidence $(quote name) [$keys,*] $(quote uses) (@$decl))) none
 
 structure Bundle where
   first : Reading

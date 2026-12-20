@@ -3,7 +3,7 @@
 Run after verify.py and canon.py. With --generate, write the per-book tables
 from statements.json. The table contains theorem identifiers only. Lean
 checks each proof and chapter shape. The audit compares the declaration
-and its direct Bible catalog constants at every address.
+and its direct Bible catalog constants and imported Talmud proofs at every address.
 """
 import argparse
 from collections import defaultdict
@@ -146,7 +146,8 @@ def check(data):
     compile_lean('Register')
     check_axioms()
     entries = json.loads((ROOT / 'statements.json').read_text())
-    signatures = {e['theorem']: e['theorem'] + '=' + '+'.join(sorted(e['direct'])) for e in entries}
+    signatures = {e['theorem']: e['theorem'] + '=' + '+'.join(sorted(e['direct'])) +
+                  '=' + '+'.join(sorted(e['links'])) for e in entries}
     refs = [f'{book}.{c}.{v}\t' + ','.join(signatures[name] for name in names)
             for book, chapters in data.items() for c, chapter in enumerate(chapters, 1)
             for v, names in enumerate(chapter, 1)]
@@ -155,7 +156,8 @@ def check(data):
         diff = next(((a,b) for a,b in zip(refs,actual) if a != b), (len(refs),len(actual)))
         raise ValueError(f'Lean readings differ from exported register: {diff}')
     print('Checked', len(refs), 'verses with', sum(1+r.count(',') for r in refs), 'proof links,',
-          sum(len(e['direct']) for e in entries), 'catalog constants across', len(entries), 'theorems')
+          sum(len(e['direct']) for e in entries), 'catalog constants and',
+          sum(len(e['links']) for e in entries), 'imported proofs across', len(entries), 'theorems')
 
 
 if __name__ == '__main__':

@@ -1,7 +1,9 @@
 import Concordance
+import Citations
 
 /-! Exact lookups in the local compiled Bible. Run with lean --run Lookup.lean. -/
 open Bible.Canon Bible.Concordance Bible.Register
+open Bible.Citations (Citation)
 
 private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean verse Act.27.27",
@@ -11,6 +13,11 @@ private def usage := String.intercalate "\n" [
   "lean --run Lookup.lean proofs jonah",
   "lean --run Lookup.lean proofs jonah \"Ships & boats\"",
   "lean --run Lookup.lean talmud king-david",
+  "lean --run Lookup.lean quotations Psa.5.5",
+  "lean --run Lookup.lean hebrew Psa.5.4",
+  "lean --run Lookup.lean source Talmud.VigilanceInEveningAndMorning.consequence",
+  "lean --run Lookup.lean quotations name noah",
+  "lean --run Lookup.lean quotations water \"Ships & boats\" noah",
   "lean --run Lookup.lean water \"Ships & boats\" jonah",
   "lean --run Lookup.lean story \"Four anchors in the dark\"",
   "lean --run Lookup.lean stories",
@@ -26,6 +33,45 @@ private def parseAddress (s : String) : Option Ref := do
 private def line (label : String) (values : List String) : IO Unit := do
   if !values.isEmpty then IO.println (label ++ " · " ++ String.intercalate ", " values)
 
+private def displayQuotation (c : Citation) (models : List Reading) : IO Unit := do
+  let e := c.text
+  let lead := if e.abbreviated then " after the abbreviated name" else ""
+  IO.println s!"Hebrew {e.hebrew.code} · {c.page} · {e.length} words{lead}"
+  IO.println (String.intercalate " " e.words)
+  line "Douay" (c.refs.map Ref.code)
+  IO.println s!"Wording · {e.name}"
+  for m in models do
+    let links := m.imports.filter fun k => decide (k ∈ e.imports)
+    line m.name.toString (links.map fun k => k.toString)
+
+private def quotations (items : List Citation) : IO Unit := do
+  IO.println (if items.length == 1 then "1 quotation check" else s!"{items.length} quotation checks")
+  for c in items do displayQuotation c (Bible.Citations.companions c)
+
+private def quotationHits (hits : List (Citation × Ref)) : IO Unit := do
+  IO.println (if hits.length == 1 then "1 quotation link" else s!"{hits.length} quotation links")
+  for (c,r) in hits do
+    IO.println s!"At {r.code}"
+    displayQuotation c (Bible.Citations.companions c)
+
+private def fromSource (s : String) : IO Unit := do
+  let ["Talmud", m, d] := s.splitOn "." | throw (IO.userError "Use Talmud.Module.theorem")
+  let k := Lean.Name.str (.str `Talmud m) d
+  let hits := Bible.Citations.fromTalmud k
+  let count := if hits.length == 1 then "1 reading" else s!"{hits.length} readings"
+  IO.println s!"{count} using {s}"
+  for (c,a) in hits do displayQuotation c [a]
+
+private def findProfile (id : String) : IO Profile := do
+  let some p := directory.find? (fun entry => entry.key.id == id)
+    | throw (IO.userError ("Unknown key " ++ id))
+  return p
+
+private def findTopic (label : String) : IO Topic := do
+  let some topic := Topic.all.find? (fun t => t.label == label)
+    | throw (IO.userError ("Unknown water topic " ++ label))
+  return topic
+
 private def displayVerse (r : Ref) : IO Unit := do
   let some v := lookup library r | throw (IO.userError ("Unknown verse " ++ r.code))
   IO.println (r.code ++ "  " ++ v.text)
@@ -33,6 +79,7 @@ private def displayVerse (r : Ref) : IO Unit := do
   line "Water" (v.waters.map Topic.label)
   line "Episodes" ((atAddress stories r).map Episode.title)
   line "Arguments" ((arguments r).map (fun item => item.name.toString))
+  line "Quotations" ((Bible.Citations.atDouay r).map fun c => c.text.hebrew.code ++ " · " ++ c.page)
   for f in septuagintForms do
     if f.douay == r then IO.println s!"STEP LXX {f.source.code}{f.part} · {f.word} · {f.key.id}"
   for n in greekSubscriptions do
@@ -58,26 +105,18 @@ private def displayProfiles (pp : List Profile) : IO Unit := do
   for p in pp do displayName p
 
 private def selectProofs (id : String) (label : Option String) : IO Unit := do
-  let some p := directory.find? (fun entry => entry.key.id == id)
-    | throw (IO.userError ("Unknown key " ++ id))
+  let p ← findProfile id
   let hits ← match label with
     | none => pure (directNamed p.key)
-    | some value => do
-      let some topic := Topic.all.find? (fun t => t.label == value)
-        | throw (IO.userError ("Unknown water topic " ++ value))
-      pure (directAtWater p.key topic)
+    | some value => pure (directAtWater p.key (← findTopic value))
   IO.println s!"{hits.length} direct proof links for {p.key.id}"
   for (r, item) in hits do IO.println s!"{r.code}  {item.name}"
 
 private def selectWater (label : String) (id : Option String) : IO Unit := do
-  let some topic := Topic.all.find? (fun t => t.label == label)
-    | throw (IO.userError ("Unknown water topic " ++ label))
+  let topic ← findTopic label
   let refs ← match id with
     | none => pure (byWater library topic)
-    | some k => do
-      let some p := directory.find? (fun entry => entry.key.id == k)
-        | throw (IO.userError ("Unknown key " ++ k))
-      pure (atWater library p.key topic)
+    | some k => pure (atWater library (← findProfile k).key topic)
   IO.println s!"{refs.length} matching verses"
   for r in refs do IO.println r.code
 
@@ -91,14 +130,27 @@ def main (args : List String) : IO Unit := do
   | ["bearers", id, address] =>
     let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
     let some _ := lookup library r | throw (IO.userError ("Unknown verse " ++ address))
-    let some p := directory.find? (fun entry => entry.key.id == id)
-      | throw (IO.userError ("Unknown key " ++ id))
+    let p ← findProfile id
     let keys := bearersAt p r
     IO.println s!"{keys.length} indexed bearers of {p.english} at {address}"
     for key in keys do
       IO.println key.id
       line "Direct proofs" ((directAt key r).map (fun item => item.name.toString))
   | ["talmud", slug] => displayProfiles (byIdentity directory ⟨slug⟩)
+  | ["quotations", address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    let some _ := lookup library r | throw (IO.userError ("Unknown verse " ++ address))
+    quotations (Bible.Citations.atDouay r)
+  | ["hebrew", address] =>
+    let some r := parseAddress address | throw (IO.userError ("Invalid address " ++ address))
+    quotations (Bible.Citations.atHebrew r)
+  | ["source", decl] => fromSource decl
+  | ["quotations", "name", id] =>
+    quotationHits (Bible.Citations.forName (← findProfile id).key)
+  | ["quotations", "water", label] =>
+    quotationHits (Bible.Citations.forWater (← findTopic label))
+  | ["quotations", "water", label, id] =>
+    quotationHits (Bible.Citations.atWater (← findProfile id).key (← findTopic label))
   | ["proofs", id] => selectProofs id none
   | ["proofs", id, label] => selectProofs id (some label)
   | ["water", label] => selectWater label none
