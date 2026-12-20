@@ -47,6 +47,7 @@ import Bible.GateAndGiftAgreements
 import Bible.Gates
 import Bible.GenesisBeginningsAgreements
 import Bible.GenesisJosephAgreements
+import Bible.GrovesAndAltars
 import Bible.HallelAgreements
 import Bible.HarvestAndRain
 import Bible.HebrewsPriesthood
@@ -79,6 +80,7 @@ import Bible.MarkTemple
 import Bible.MatthewAgreements
 import Bible.MeasureAgreements
 import Bible.Measures
+import Bible.NamedOfferings
 import Bible.NeighborsAndElders
 import Bible.Neighbour
 import Bible.NeighbourAgreements
@@ -255,7 +257,7 @@ def chapter3 : Array Bundle := #[
 def chapter4 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyReview.notAdd, []⟩,
   ⟨reading% Bible.DeuteronomyReview.notAdd, []⟩,
-  ⟨reading% Bible.DeuteronomyReview.notAdd, []⟩,
+  ⟨reading% Bible.DeuteronomyReview.notAdd, [reading% Bible.NamedOfferings.peor]⟩,
   ⟨reading% Bible.DeuteronomyReview.notAdd, []⟩,
   ⟨reading% Bible.HorebAgreements.wages, []⟩,
   ⟨reading% Bible.HorebAgreements.testimony, []⟩,
@@ -373,7 +375,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyCommand.sevenNations, []⟩,
   ⟨reading% Bible.DeuteronomyCommand.sevenNations, []⟩,
   ⟨reading% Bible.DeuteronomyCommand.sevenNations, [reading% Bible.HorebAgreements.decree]⟩,
-  ⟨reading% Bible.DeuteronomyCommand.sevenNations, []⟩,
+  ⟨reading% Bible.DeuteronomyCommand.sevenNations, [reading% Bible.GrovesAndAltars.removal]⟩,
   ⟨reading% Bible.BeforeJordan.election, []⟩,
   ⟨reading% Bible.BeforeJordan.election, []⟩,
   ⟨reading% Bible.BeforeJordan.election, [reading% Bible.DeuteronomyCommand.thousandGenerations]⟩,
@@ -515,7 +517,7 @@ def chapter11 : Array Bundle := #[
 def chapter12 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyCommand.onePlace, []⟩,
   ⟨reading% Bible.DeuteronomyCommand.onePlace, [reading% Bible.RainAndTitheAgreements.phrase]⟩,
-  ⟨reading% Bible.BirthrightAgreements.additions, [reading% Bible.DeuteronomyCommand.onePlace, reading% Bible.RainAndTitheAgreements.brick, reading% Bible.RainAndTitheAgreements.covering]⟩,
+  ⟨reading% Bible.BirthrightAgreements.additions, [reading% Bible.DeuteronomyCommand.onePlace, reading% Bible.GrovesAndAltars.removal, reading% Bible.RainAndTitheAgreements.brick, reading% Bible.RainAndTitheAgreements.covering]⟩,
   ⟨reading% Bible.DeuteronomyCommand.onePlace, [reading% Bible.Inquiry.exceptionToAll, reading% Bible.InquiryAgreements.mezuzah]⟩,
   ⟨reading% Bible.DeuteronomyCommand.onePlace, [reading% Bible.RainPsalmAgreements.calendar]⟩,
   ⟨reading% Bible.DeuteronomyCommand.onePlace, []⟩,
@@ -647,7 +649,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.OpenHand.gift, []⟩,
   ⟨reading% Bible.OpenHand.gift, []⟩,
   ⟨reading% Bible.OpenHand.gift, []⟩,
-  ⟨reading% Bible.DeuteronomyStatutes.nothingBeside, []⟩,
+  ⟨reading% Bible.DeuteronomyStatutes.nothingBeside, [reading% Bible.GrovesAndAltars.removal]⟩,
   ⟨reading% Bible.DeuteronomyStatutes.nothingBeside, []⟩
 ]
 

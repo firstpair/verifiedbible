@@ -63,7 +63,7 @@ def chapter3 : Chapter := #[
 def chapter4 : Chapter := #[
   ⟨"Then the children of Israel, who dwelt in the land of Juda, hearing these things, were exceedingly afraid of him.", [.«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- Jdt.4.1
   ⟨"Dread and horror seized upon their minds, lest he should do the same to Jerusalem and to the temple of the Lord, that he had done to other cities and their temples.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.4.2
-  ⟨"And they sent into all Samaria round about, as far as Jericho, and seized upon all the tops of the mountains:", [.«jericho», .«jericho-douay», .«samaria-douay»], []⟩, -- Jdt.4.3
+  ⟨"And they sent into all Samaria round about, as far as Jericho, and seized upon all the tops of the mountains:", [.«jericho», .«jericho-douay», .«samaria», .«samaria-douay»], []⟩, -- Jdt.4.3
   ⟨"And they compassed their towns with walls, and gathered together corn for provision for war.", [], []⟩, -- Jdt.4.4
   ⟨"And Eliachim the priest wrote to all that were over against Esdrelon, which faceth the great plain near Dothain, and to all by whom there might be a passage of way, that they should take possession of the ascents of the mountains, by which there might be any way to Jerusalem, and should keep watch where the way was narrow between the mountains.", [.«dothain», .«dothan», .«eliachim», .«eliachim-judith», .«esdrelon», .«jerusalem», .«jerusalem-douay»], []⟩, -- Jdt.4.5
   ⟨"And the children of Israel did as the priest of the Lord Eliachim had appointed them,", [.«eliachim», .«eliachim-judith», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.4.6
@@ -202,7 +202,7 @@ def chapter8 : Chapter := #[
 
 def chapter9 : Chapter := #[
   ⟨"And when they were gone, Judith went into her oratory: and putting on haircloth, laid ashes on her head: and falling down prostrate before the Lord, she cried to the Lord, saying:", [.«judith-douay», .«lord», .«lord-douay»], []⟩, -- Jdt.9.1
-  ⟨"O Lord God of my father Simeon, who gavest him a sword to execute vengeance against strangers, who had defiled by their uncleanness, and uncovered the virgin unto confusion:", [.«god», .«lord», .«lord-douay», .«simeon-douay»], []⟩, -- Jdt.9.2
+  ⟨"O Lord God of my father Simeon, who gavest him a sword to execute vengeance against strangers, who had defiled by their uncleanness, and uncovered the virgin unto confusion:", [.«god», .«lord», .«lord-douay», .«simeon», .«simeon-douay»], []⟩, -- Jdt.9.2
   ⟨"And who gavest their wives to be made a prey, and their daughters into captivity: and all their spoils to be divided to thy servants, who were zealous with thy zeal: assist, I beseech thee, O Lord God, me a widow.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jdt.9.3
   ⟨"For thou hast done the things of old, and hast devised one thing after another: and what thou hast designed hath been done.", [], []⟩, -- Jdt.9.4
   ⟨"For all thy ways are prepared, and in thy providence thou hast placed thy judgments.", [], []⟩, -- Jdt.9.5

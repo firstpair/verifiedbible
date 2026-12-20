@@ -35,6 +35,7 @@ import Bible.GateAndGiftAgreements
 import Bible.GenesisBeginningsAgreements
 import Bible.GenesisJosephAgreements
 import Bible.GenesisPatriarchsAgreements
+import Bible.GrovesAndAltars
 import Bible.HallelAgreements
 import Bible.HarbourRoutes
 import Bible.HolinessAgreements
@@ -75,6 +76,7 @@ import Bible.MarkMountain
 import Bible.MarkTemple
 import Bible.MatthewAgreements
 import Bible.MicahAgreements
+import Bible.NamesInTheOracles
 import Bible.Nile
 import Bible.NileDecree
 import Bible.OneKingsAgreements
@@ -101,6 +103,7 @@ import Bible.SpringAgreements
 import Bible.Springs
 import Bible.StormProphets
 import Bible.StormWitnesses
+import Bible.TemplesAndTorrents
 import Bible.TradeRoutes
 import Bible.TwoKingsAgreements
 import Bible.TwoSamuelAgreements
@@ -109,6 +112,7 @@ import Bible.WaterWitnesses
 import Bible.Waters
 import Bible.Wisdom
 import Bible.WordsInThePsalms
+import Bible.WordsInTwoTongues
 
 namespace Bible.Register.BIsa
 
@@ -500,7 +504,7 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.IsaiahCoasts.berries, []⟩,
   ⟨reading% Bible.IsaiahCoasts.berries, []⟩,
   ⟨reading% Bible.IsaiahCoasts.planting, []⟩,
-  ⟨reading% Bible.IsaiahCoasts.planting, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.remembered, [reading% Bible.IsaiahCoasts.planting]⟩,
   ⟨reading% Bible.IsaiahCoasts.planting, []⟩,
   ⟨reading% Bible.IsaiahCoasts.planting, []⟩,
   ⟨reading% Bible.IsaiahCoasts.planting, []⟩,
@@ -699,7 +703,7 @@ def chapter27 : Array Bundle := #[
   ⟨reading% Bible.HoseaAgreements.joy, [reading% Bible.IsaiahCity.vine]⟩,
   ⟨reading% Bible.IsaiahCity.stones, []⟩,
   ⟨reading% Bible.IsaiahCity.stones, []⟩,
-  ⟨reading% Bible.IsaiahCity.stones, [reading% Bible.RomansOlive.sion]⟩,
+  ⟨reading% Bible.GrovesAndAltars.remembered, [reading% Bible.IsaiahCity.stones, reading% Bible.RomansOlive.sion]⟩,
   ⟨reading% Bible.IsaiahCity.stones, []⟩,
   ⟨reading% Bible.IsaiahCity.stones, []⟩,
   ⟨reading% Bible.Euphrates.scattering, [reading% Bible.IsaiahCity.trumpet]⟩,
@@ -907,9 +911,9 @@ def chapter36 : Array Bundle := #[
   ⟨reading% Bible.IsaiahRoad.riders, []⟩,
   ⟨reading% Bible.IsaiahRoad.riders, []⟩,
   ⟨reading% Bible.IsaiahRoad.riders, []⟩,
+  ⟨reading% Bible.IsaiahRoad.language, [reading% Bible.WordsInTwoTongues.wall]⟩,
   ⟨reading% Bible.IsaiahRoad.language, []⟩,
-  ⟨reading% Bible.IsaiahRoad.language, []⟩,
-  ⟨reading% Bible.IsaiahRoad.language, []⟩,
+  ⟨reading% Bible.IsaiahRoad.language, [reading% Bible.WordsInTwoTongues.wall]⟩,
   ⟨reading% Bible.IsaiahRoad.cistern, []⟩,
   ⟨reading% Bible.IsaiahRoad.cistern, []⟩,
   ⟨reading% Bible.IsaiahPools.limits, [reading% Bible.IsaiahRoad.cistern]⟩,
@@ -959,7 +963,7 @@ def chapter37 : Array Bundle := #[
   ⟨reading% Bible.IsaiahRoad.noArrow, []⟩,
   ⟨reading% Bible.IsaiahRoad.succession, []⟩,
   ⟨reading% Bible.IsaiahRoad.succession, []⟩,
-  ⟨reading% Bible.IsaiahRoad.succession, []⟩
+  ⟨reading% Bible.IsaiahRoad.succession, [reading% Bible.TemplesAndTorrents.adrammelech]⟩
 ]
 
 def chapter38 : Array Bundle := #[
@@ -1561,7 +1565,7 @@ def chapter65 : Array Bundle := #[
   ⟨reading% Bible.IsaiahGlory.cluster, []⟩,
   ⟨reading% Bible.IsaiahGlory.folds, []⟩,
   ⟨reading% Bible.IsaiahGlory.folds, []⟩,
-  ⟨reading% Bible.IsaiahGlory.thirst, []⟩,
+  ⟨reading% Bible.IsaiahGlory.thirst, [reading% Bible.NamesInTheOracles.table]⟩,
   ⟨reading% Bible.IsaiahGlory.thirst, []⟩,
   ⟨reading% Bible.IsaiahGlory.thirst, []⟩,
   ⟨reading% Bible.IsaiahGlory.thirst, []⟩,

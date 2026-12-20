@@ -15,7 +15,9 @@ import Bible.HoseaHouses
 import Bible.HoseaReadings
 import Bible.HoseaSigns
 import Bible.MarineAgreements
+import Bible.NamedOfferings
 import Bible.NamesAtWater
+import Bible.NamesInTheOracles
 import Bible.PropheticWaters
 import Bible.Readings
 import Bible.RomansRemnant
@@ -51,16 +53,16 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.WaterReadings.echoes, [reading% Bible.WaterReadings.provision]⟩,
   ⟨reading% Bible.HoseaReadings.path, []⟩,
   ⟨reading% Bible.HoseaReadings.path, []⟩,
-  ⟨reading% Bible.HoseaReadings.path, []⟩,
+  ⟨reading% Bible.HoseaReadings.path, [reading% Bible.NamesInTheOracles.remembered]⟩,
   ⟨reading% Bible.HoseaAgreements.grain, []⟩,
   ⟨reading% Bible.HoseaSigns.rewards, []⟩,
   ⟨reading% Bible.HoseaAgreements.joy, [reading% Bible.HoseaAgreements.source, reading% Bible.HoseaSigns.rewards]⟩,
   ⟨reading% Bible.HoseaSigns.rewards, []⟩,
-  ⟨reading% Bible.HoseaSigns.rewards, []⟩,
+  ⟨reading% Bible.HoseaSigns.rewards, [reading% Bible.NamesInTheOracles.remembered]⟩,
   ⟨reading% Bible.HoseaReadings.wilderness, []⟩,
   ⟨reading% Bible.HoseaHouses.door, [reading% Bible.HoseaReadings.wilderness]⟩,
   ⟨reading% Bible.SongAgreements.bride, []⟩,
-  ⟨reading% Bible.HoseaSigns.rewards, []⟩,
+  ⟨reading% Bible.HoseaSigns.rewards, [reading% Bible.NamesInTheOracles.remembered]⟩,
   ⟨reading% Bible.HoseaSigns.pledges, []⟩,
   ⟨reading% Bible.HoseaSigns.pledges, []⟩,
   ⟨reading% Bible.HoseaSigns.pledges, []⟩,
@@ -178,7 +180,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaSigns.gabaa]⟩,
   ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaSigns.gabaa]⟩,
   ⟨reading% Bible.HoseaSigns.gabaa, []⟩,
-  ⟨reading% Bible.HoseaAgreements.linen, [reading% Bible.HoseaHouses.fruit]⟩,
+  ⟨reading% Bible.HoseaAgreements.linen, [reading% Bible.HoseaHouses.fruit, reading% Bible.NamedOfferings.peor, reading% Bible.NamedOfferings.sacrifice]⟩,
   ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
   ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
   ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.loss]⟩,
@@ -202,13 +204,13 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.HoseaHouses.fruit, [reading% Bible.HoseaSigns.yoke]⟩,
   ⟨reading% Bible.ApocalypseAgreements.thirst, [reading% Bible.HoseaAgreements.sow]⟩,
   ⟨reading% Bible.HoseaReadings.ways, []⟩,
-  ⟨reading% Bible.HoseaHouses.battle, [reading% Bible.HoseaSigns.yoke]⟩,
+  ⟨reading% Bible.HoseaHouses.battle, [reading% Bible.HoseaSigns.yoke, reading% Bible.NamesInTheOracles.victim]⟩,
   ⟨reading% Bible.HoseaHouses.calf, [reading% Bible.HoseaReadings.ways]⟩
 ]
 
 def chapter11 : Array Bundle := #[
   ⟨reading% Bible.NamesAtWater.child, [reading% Bible.Readings.care]⟩,
-  ⟨reading% Bible.HoseaSigns.yoke, []⟩,
+  ⟨reading% Bible.HoseaSigns.yoke, [reading% Bible.NamesInTheOracles.remembered]⟩,
   ⟨reading% Bible.NamesAtWater.child, [reading% Bible.Readings.care]⟩,
   ⟨reading% Bible.HoseaAgreements.cords, [reading% Bible.NamesAtWater.child, reading% Bible.Readings.care]⟩,
   ⟨reading% Bible.HoseaHouses.returns, [reading% Bible.HoseaReadings.king]⟩,
@@ -239,7 +241,7 @@ def chapter12 : Array Bundle := #[
 ]
 
 def chapter13 : Array Bundle := #[
-  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.calf]⟩,
+  ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.calf, reading% Bible.NamesInTheOracles.remembered]⟩,
   ⟨reading% Bible.HoseaSigns.calf, []⟩,
   ⟨reading% Bible.StormProphets.dispersal, []⟩,
   ⟨reading% Bible.HoseaHouses.help, [reading% Bible.HoseaSigns.pasture]⟩,

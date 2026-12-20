@@ -19,6 +19,8 @@ import Bible.MachabeesPeace
 import Bible.MachabeesSuccession
 import Bible.MachabeesTestimony
 import Bible.Modin
+import Bible.NamedMonths
+import Bible.NamesInTheHeadings
 import Bible.NationsAndSanctuary
 import Bible.Readings
 import Bible.RedSea
@@ -27,7 +29,9 @@ import Bible.SeaCrossings
 import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.StormProphets
+import Bible.TemplesAndTorrents
 import Bible.Unless
+import Bible.WordsInTwoTongues
 
 namespace Bible.Register.B1Ma
 
@@ -689,7 +693,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.MachabeesEnvoys.cavalry, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.cavalry, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.contrasts, []⟩,
-  ⟨reading% Bible.MachabeesEnvoys.contrasts, []⟩,
+  ⟨reading% Bible.MachabeesEnvoys.contrasts, [reading% Bible.TemplesAndTorrents.azotus]⟩,
   ⟨reading% Bible.MachabeesEnvoys.contrasts, []⟩,
   ⟨reading% Bible.CoastalLetters.ascalon, [reading% Bible.MachabeesEnvoys.contrasts]⟩,
   ⟨reading% Bible.MachabeesEnvoys.contrasts, []⟩,
@@ -701,7 +705,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.Fleets.twoReports, [reading% Bible.MachabeesEnvoys.welcome, reading% Bible.ShipAccounts.assembled]⟩,
   ⟨reading% Bible.MachabeesEnvoys.welcome, []⟩,
   ⟨reading% Bible.MachabeesEnvoys.welcome, []⟩,
-  ⟨reading% Bible.MachabeesEnvoys.welcome, []⟩,
+  ⟨reading% Bible.MachabeesEnvoys.welcome, [reading% Bible.TemplesAndTorrents.azotus]⟩,
   ⟨reading% Bible.MachabeesEnvoys.welcome, []⟩,
   ⟨reading% Bible.CoastalLetters.welcome, [reading% Bible.CoastalLetters.eleutherus, reading% Bible.MachabeesEnvoys.escort]⟩,
   ⟨reading% Bible.CoastalLetters.eleutherus, [reading% Bible.MachabeesEnvoys.escort]⟩,
@@ -915,8 +919,8 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.MachabeesSuccession.twoRecords, [reading% Bible.MachabeesSuccession.twoEras]⟩,
   ⟨reading% Bible.MachabeesSuccession.twoEras, []⟩,
   ⟨reading% Bible.MachabeesSuccession.twoEras, []⟩,
-  ⟨reading% Bible.MachabeesSuccession.twoEras, [reading% Bible.MachabeesSuccession.inscription]⟩,
-  ⟨reading% Bible.MachabeesSuccession.twoEras, [reading% Bible.MachabeesSuccession.inscription]⟩,
+  ⟨reading% Bible.MachabeesSuccession.twoEras, [reading% Bible.MachabeesSuccession.inscription, reading% Bible.NamesInTheHeadings.decree, reading% Bible.WordsInTwoTongues.elul]⟩,
+  ⟨reading% Bible.MachabeesSuccession.twoEras, [reading% Bible.MachabeesSuccession.inscription, reading% Bible.NamesInTheHeadings.decree]⟩,
   ⟨reading% Bible.MachabeesSuccession.twoEras, [reading% Bible.MachabeesSuccession.inscription]⟩,
   ⟨reading% Bible.MachabeesSuccession.inscription, []⟩,
   ⟨reading% Bible.MachabeesSuccession.inscription, []⟩,
@@ -935,9 +939,9 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.MachabeesSuccession.term, []⟩,
   ⟨reading% Bible.MachabeesSuccession.term, []⟩,
   ⟨reading% Bible.MachabeesSuccession.term, []⟩,
-  ⟨reading% Bible.MachabeesSuccession.term, [reading% Bible.MachabeesSuccession.copies]⟩,
-  ⟨reading% Bible.MachabeesSuccession.copies, []⟩,
-  ⟨reading% Bible.MachabeesSuccession.copies, []⟩
+  ⟨reading% Bible.MachabeesSuccession.term, [reading% Bible.MachabeesSuccession.copies, reading% Bible.NamesInTheHeadings.decree]⟩,
+  ⟨reading% Bible.MachabeesSuccession.copies, [reading% Bible.NamesInTheHeadings.decree]⟩,
+  ⟨reading% Bible.MachabeesSuccession.copies, [reading% Bible.NamesInTheHeadings.decree]⟩
 ]
 
 def chapter15 : Array Bundle := #[
@@ -998,7 +1002,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.MachabeesSuccession.feast, []⟩,
   ⟨reading% Bible.MachabeesSuccession.feast, []⟩,
   ⟨reading% Bible.MachabeesSuccession.feast, []⟩,
-  ⟨reading% Bible.MachabeesSuccession.feast, []⟩,
+  ⟨reading% Bible.MachabeesSuccession.feast, [reading% Bible.NamedMonths.threeMonths]⟩,
   ⟨reading% Bible.MachabeesSuccession.feast, []⟩,
   ⟨reading% Bible.MachabeesSuccession.feast, []⟩,
   ⟨reading% Bible.MachabeesSuccession.feast, []⟩,

@@ -54,6 +54,8 @@ import Bible.MatthewAgreements
 import Bible.MatthewQuestions
 import Bible.MatthewTomb
 import Bible.MicahAgreements
+import Bible.NamedOfferings
+import Bible.NamesInTheOracles
 import Bible.NationsInSong
 import Bible.PeaceAgreements
 import Bible.PrayerInThePsalms
@@ -1076,7 +1078,7 @@ def chapter51 : Array Bundle := #[
 ]
 
 def chapter52 : Array Bundle := #[
-  ⟨reading% Bible.PsalmsReturn.twoSurveys, []⟩,
+  ⟨reading% Bible.NamesInTheOracles.twoHeadings, [reading% Bible.PsalmsReturn.twoSurveys]⟩,
   ⟨reading% Bible.PsalmsReturn.twoSurveys, []⟩,
   ⟨reading% Bible.PsalmsReturn.twoSurveys, []⟩,
   ⟨reading% Bible.PsalmsReturn.twoSurveys, []⟩,
@@ -1796,7 +1798,7 @@ def chapter86 : Array Bundle := #[
 ]
 
 def chapter87 : Array Bundle := #[
-  ⟨reading% Bible.PsalmsThrone.night, [reading% Bible.PsalmsThrone.ezrahites]⟩,
+  ⟨reading% Bible.NamesInTheOracles.twoHeadings, [reading% Bible.PsalmsThrone.night, reading% Bible.PsalmsThrone.ezrahites]⟩,
   ⟨reading% Bible.PsalmsThrone.night, []⟩,
   ⟨reading% Bible.PsalmsThrone.night, []⟩,
   ⟨reading% Bible.PsalmsThrone.night, []⟩,
@@ -2224,7 +2226,7 @@ def chapter105 : Array Bundle := #[
   ⟨reading% Bible.PsalmsWorks.scattering, []⟩,
   ⟨reading% Bible.PsalmsWorks.scattering, []⟩,
   ⟨reading% Bible.PsalmsWorks.scattering, []⟩,
-  ⟨reading% Bible.HallelAgreements.offering, [reading% Bible.PsalmsWorks.twoResponses]⟩,
+  ⟨reading% Bible.HallelAgreements.offering, [reading% Bible.NamedOfferings.sacrifice, reading% Bible.PsalmsWorks.twoResponses]⟩,
   ⟨reading% Bible.PsalmsWorks.twoResponses, []⟩,
   ⟨reading% Bible.BalaamAgreements.pacified, [reading% Bible.PsalmsWorks.twoResponses]⟩,
   ⟨reading% Bible.PsalmsWorks.twoResponses, []⟩,

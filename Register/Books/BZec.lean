@@ -9,6 +9,7 @@ import Bible.JordanPoetry
 import Bible.MarkPassover
 import Bible.MatthewTomb
 import Bible.MegiddoLament
+import Bible.NamedMonths
 import Bible.NightVisions
 import Bible.Nile
 import Bible.PropheticWaters
@@ -33,7 +34,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.NightVisions.words, []⟩,
   ⟨reading% Bible.NightVisions.words, []⟩,
   ⟨reading% Bible.NightVisions.words, []⟩,
-  ⟨reading% Bible.NightVisions.months, [reading% Bible.NightVisions.riders, reading% Bible.ZechariahAgreements.calendar, reading% Bible.ZechariahTemple.visionDates]⟩,
+  ⟨reading% Bible.NamedMonths.threeMonths, [reading% Bible.NightVisions.months, reading% Bible.NightVisions.riders, reading% Bible.ZechariahAgreements.calendar, reading% Bible.ZechariahTemple.visionDates]⟩,
   ⟨reading% Bible.NightVisions.riders, [reading% Bible.ZechariahAgreements.riders]⟩,
   ⟨reading% Bible.NightVisions.riders, []⟩,
   ⟨reading% Bible.NightVisions.riders, []⟩,
@@ -129,7 +130,7 @@ def chapter6 : Array Bundle := #[
 ]
 
 def chapter7 : Array Bundle := #[
-  ⟨reading% Bible.Zechariah.fast, [reading% Bible.ZechariahTemple.visionDates, reading% Bible.ZechariahTemple.fast]⟩,
+  ⟨reading% Bible.NamedMonths.threeMonths, [reading% Bible.Zechariah.fast, reading% Bible.ZechariahTemple.visionDates, reading% Bible.ZechariahTemple.fast]⟩,
   ⟨reading% Bible.Zechariah.fast, [reading% Bible.ZechariahTemple.fast]⟩,
   ⟨reading% Bible.Zechariah.fast, [reading% Bible.ZechariahTemple.fast]⟩,
   ⟨reading% Bible.Zechariah.fast, []⟩,

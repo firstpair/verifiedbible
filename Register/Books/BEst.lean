@@ -15,12 +15,14 @@ import Bible.ExodusSanctuaryAgreements
 import Bible.FestivalAgreements
 import Bible.JudgesAgreements
 import Bible.LawAndHistory
+import Bible.NamedMonths
 import Bible.NationsAndExiles
 import Bible.PreacherAgreements
 import Bible.ReadingAgreements
 import Bible.RomansAgreements
 import Bible.ShoreBoundaries
 import Bible.Unless
+import Bible.WordsInTwoTongues
 
 namespace Bible.Register.BEst
 
@@ -68,7 +70,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.preparation, []⟩,
   ⟨reading% Bible.EstherCourt.preparation, [reading% Bible.Unless.summons]⟩,
   ⟨reading% Bible.EstherCourt.selection, [reading% Bible.EstherCourt.kin, reading% Bible.EstherSeals.secondName]⟩,
-  ⟨reading% Bible.EstherAgreements.month, [reading% Bible.EstherCourt.selection, reading% Bible.EstherSeals.secondName]⟩,
+  ⟨reading% Bible.EstherAgreements.month, [reading% Bible.EstherCourt.selection, reading% Bible.EstherSeals.secondName, reading% Bible.NamedMonths.threeMonths]⟩,
   ⟨reading% Bible.EstherCourt.selection, [reading% Bible.EstherSeals.secondName]⟩,
   ⟨reading% Bible.EstherCourt.selection, []⟩,
   ⟨reading% Bible.EstherCourt.silence, []⟩,
@@ -85,7 +87,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
-  ⟨reading% Bible.EstherCourt.interval, []⟩,
+  ⟨reading% Bible.EstherCourt.interval, [reading% Bible.WordsInTwoTongues.phur]⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, []⟩,
   ⟨reading% Bible.EstherCourt.scope, [reading% Bible.EstherSeals.ring]⟩,
@@ -184,7 +186,7 @@ def chapter8 : Array Bundle := #[
 ]
 
 def chapter9 : Array Bundle := #[
-  ⟨reading% Bible.EstherCourt.spoils, []⟩,
+  ⟨reading% Bible.EstherCourt.spoils, [reading% Bible.NamedMonths.thirteenth, reading% Bible.WordsInTwoTongues.phur]⟩,
   ⟨reading% Bible.EstherCourt.spoils, []⟩,
   ⟨reading% Bible.EstherCourt.spoils, []⟩,
   ⟨reading% Bible.EstherCourt.spoils, []⟩,
@@ -205,11 +207,11 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.EstherAgreements.visitor, [reading% Bible.EstherCourt.rest]⟩,
   ⟨reading% Bible.EstherCourt.cycle, [reading% Bible.EstherDream.date]⟩,
   ⟨reading% Bible.EstherCourt.cycle, [reading% Bible.EstherDream.date]⟩,
-  ⟨reading% Bible.EstherAgreements.inclusive, [reading% Bible.EstherAgreements.earliest, reading% Bible.EstherCourt.cycle, reading% Bible.EstherDream.date]⟩,
+  ⟨reading% Bible.EstherAgreements.inclusive, [reading% Bible.EstherAgreements.earliest, reading% Bible.EstherCourt.cycle, reading% Bible.EstherDream.date, reading% Bible.NamedMonths.thirteenth]⟩,
   ⟨reading% Bible.EstherCourt.cycle, []⟩,
   ⟨reading% Bible.EstherCourt.cycle, []⟩,
   ⟨reading% Bible.EstherCourt.cycle, []⟩,
-  ⟨reading% Bible.EstherCourt.cycle, [reading% Bible.EstherLetters.annual]⟩,
+  ⟨reading% Bible.EstherCourt.cycle, [reading% Bible.EstherLetters.annual, reading% Bible.WordsInTwoTongues.phur]⟩,
   ⟨reading% Bible.EstherCourt.cycle, [reading% Bible.EstherLetters.annual]⟩,
   ⟨reading% Bible.EstherAgreements.city, [reading% Bible.EstherCourt.cycle, reading% Bible.EstherLetters.annual]⟩,
   ⟨reading% Bible.EstherAgreements.writing, [reading% Bible.EstherCourt.cycle]⟩,

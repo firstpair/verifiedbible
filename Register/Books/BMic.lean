@@ -4,6 +4,7 @@ import Canon.Books.BMic
 import Bible.Advent
 import Bible.Agreements
 import Bible.Euphrates
+import Bible.GrovesAndAltars
 import Bible.MarineAgreements
 import Bible.Micah
 import Bible.MicahAgreements
@@ -96,7 +97,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.Micah.removals, []⟩,
   ⟨reading% Bible.Micah.removals, []⟩,
   ⟨reading% Bible.Micah.removals, []⟩,
-  ⟨reading% Bible.Micah.removals, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.remembered, [reading% Bible.Micah.removals]⟩,
   ⟨reading% Bible.Micah.removals, []⟩
 ]
 

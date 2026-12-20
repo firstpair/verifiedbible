@@ -63,7 +63,9 @@ import Bible.LeviticalTowns
 import Bible.MachabeesOpening
 import Bible.MarineAgreements
 import Bible.MoabRoll
+import Bible.NamedOfferings
 import Bible.NamesAtWater
+import Bible.NamesInTheOracles
 import Bible.NazariteAgreements
 import Bible.NeighbourAgreements
 import Bible.NileDecree
@@ -937,7 +939,7 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.BorderStreams.prior, [reading% Bible.BrookAgreements.territory, reading% Bible.NumbersInheritance.heshbon]⟩,
   ⟨reading% Bible.NumbersInheritance.heshbon, []⟩,
   ⟨reading% Bible.BorderStreams.prior, [reading% Bible.NumbersInheritance.heshbon]⟩,
-  ⟨reading% Bible.NumbersInheritance.heshbon, []⟩,
+  ⟨reading% Bible.NamesInTheOracles.chamos, [reading% Bible.NumbersInheritance.heshbon]⟩,
   ⟨reading% Bible.NumbersInheritance.heshbon, []⟩,
   ⟨reading% Bible.NumbersInheritance.heshbon, []⟩,
   ⟨reading% Bible.NumbersInheritance.heshbon, []⟩,
@@ -1054,9 +1056,9 @@ def chapter24 : Array Bundle := #[
 def chapter25 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseAgreements.shittim, [reading% Bible.BalaamAgreements.settim, reading% Bible.WaterAndBorders.plains, reading% Bible.WaterAndBorders.shittim]⟩,
   ⟨reading% Bible.ApocalypseAgreements.shittim, [reading% Bible.BalaamAgreements.settim, reading% Bible.WaterAndBorders.plains, reading% Bible.WaterAndBorders.shittim]⟩,
+  ⟨reading% Bible.NamedOfferings.peor, [reading% Bible.NumbersInheritance.covenantOfPeace]⟩,
   ⟨reading% Bible.NumbersInheritance.covenantOfPeace, []⟩,
-  ⟨reading% Bible.NumbersInheritance.covenantOfPeace, []⟩,
-  ⟨reading% Bible.BalaamAgreements.kozbi, [reading% Bible.NumbersInheritance.covenantOfPeace, reading% Bible.WaterAndBorders.named]⟩,
+  ⟨reading% Bible.BalaamAgreements.kozbi, [reading% Bible.NamedOfferings.peor, reading% Bible.NumbersInheritance.covenantOfPeace, reading% Bible.WaterAndBorders.named]⟩,
   ⟨reading% Bible.BalaamAgreements.kozbi, [reading% Bible.NumbersInheritance.covenantOfPeace, reading% Bible.WaterAndBorders.named]⟩,
   ⟨reading% Bible.FirstCorinthAgreements.toll, [reading% Bible.MachabeesOpening.exampleOfZeal, reading% Bible.NumbersInheritance.covenantOfPeace, reading% Bible.WaterAndBorders.named]⟩,
   ⟨reading% Bible.BalaamAgreements.pacified, [reading% Bible.BalaamAgreements.digits, reading% Bible.NumbersInheritance.covenantOfPeace, reading% Bible.WaterAndBorders.named]⟩,

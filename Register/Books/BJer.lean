@@ -13,6 +13,7 @@ import Bible.FinalPsalmAgreements
 import Bible.FirstCorinthOpening
 import Bible.Fishing
 import Bible.GateAndGiftAgreements
+import Bible.GrovesAndAltars
 import Bible.HebrewsHope
 import Bible.HebrewsPriesthood
 import Bible.HolinessAgreements
@@ -39,6 +40,8 @@ import Bible.LakeNames
 import Bible.LamentAgreements
 import Bible.LukePounds
 import Bible.MarkTemple
+import Bible.NamedOfferings
+import Bible.NamesInTheOracles
 import Bible.NeighbourAgreements
 import Bible.OneKingsAgreements
 import Bible.PreacherAgreements
@@ -97,7 +100,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.JeremiahCall.inheritance, [reading% Bible.JeremiahTalmudAgreements.scholarLeft]⟩,
   ⟨reading% Bible.JeremiahCall.inheritance, []⟩,
   ⟨reading% Bible.JeremiahCall.inheritance, []⟩,
-  ⟨reading% Bible.JeremiahCall.inheritance, []⟩,
+  ⟨reading% Bible.JeremiahCall.inheritance, [reading% Bible.NamesInTheOracles.denial, reading% Bible.NamesInTheOracles.oaths]⟩,
   ⟨reading% Bible.JeremiahCall.inheritance, []⟩,
   ⟨reading% Bible.JeremiahCall.comparison, [reading% Bible.JeremiahWaters.search]⟩,
   ⟨reading% Bible.JeremiahCall.comparison, [reading% Bible.JeremiahWaters.search]⟩,
@@ -112,7 +115,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.JeremiahCall.nitre, []⟩,
   ⟨reading% Bible.JeremiahCall.nitre, []⟩,
   ⟨reading% Bible.JeremiahCall.nitre, [reading% Bible.JeremiahTalmudAgreements.oathSentence, reading% Bible.JeremiahTalmudAgreements.markedIniquity]⟩,
-  ⟨reading% Bible.JeremiahCall.nitre, []⟩,
+  ⟨reading% Bible.JeremiahCall.nitre, [reading% Bible.NamesInTheOracles.denial]⟩,
   ⟨reading% Bible.JeremiahCall.thirst, []⟩,
   ⟨reading% Bible.JeremiahCall.thirst, [reading% Bible.JeremiahTalmudAgreements.barefootThirst]⟩,
   ⟨reading% Bible.JeremiahCall.cities, []⟩,
@@ -267,7 +270,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.JeremiahGate.entry, []⟩,
   ⟨reading% Bible.JeremiahGate.entry, []⟩,
   ⟨reading% Bible.JeremiahGate.den, []⟩,
-  ⟨reading% Bible.JeremiahGate.den, []⟩,
+  ⟨reading% Bible.JeremiahGate.den, [reading% Bible.NamesInTheOracles.denial]⟩,
   ⟨reading% Bible.JeremiahGate.den, []⟩,
   ⟨reading% Bible.JeremiahGate.den, [reading% Bible.LukePounds.temple, reading% Bible.MarkTemple.house]⟩,
   ⟨reading% Bible.JeremiahGate.precedent, []⟩,
@@ -334,7 +337,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.JeremiahGate.waste, []⟩,
   ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahTalmudAgreements.blessingExplained, reading% Bible.JeremiahTalmudAgreements.wiseToDeclare, reading% Bible.WordsOfLament.beforeStudy]⟩,
   ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahGate.teachers, reading% Bible.WordsOfLament.beforeStudy]⟩,
-  ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahGate.teachers]⟩,
+  ⟨reading% Bible.JeremiahGate.waste, [reading% Bible.JeremiahGate.teachers, reading% Bible.NamesInTheOracles.denial]⟩,
   ⟨reading% Bible.JeremiahGate.teachers, [reading% Bible.JeremiahWaters.gall]⟩,
   ⟨reading% Bible.JeremiahGate.teachers, []⟩,
   ⟨reading% Bible.JeremiahGate.lament, []⟩,
@@ -390,11 +393,11 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.JeremiahDrought.repeated, []⟩,
   ⟨reading% Bible.JeremiahDrought.streets, []⟩,
   ⟨reading% Bible.JeremiahDrought.streets, []⟩,
-  ⟨reading% Bible.JeremiahDrought.streets, []⟩,
+  ⟨reading% Bible.JeremiahDrought.streets, [reading% Bible.NamesInTheOracles.denial]⟩,
   ⟨reading% Bible.JeremiahDrought.streets, []⟩,
   ⟨reading% Bible.JeremiahDrought.olive, [reading% Bible.RainPsalmAgreements.beloved]⟩,
   ⟨reading% Bible.JeremiahDrought.olive, [reading% Bible.WildernessAgreements.strongerThan, reading% Bible.WildernessAgreements.olive]⟩,
-  ⟨reading% Bible.JeremiahDrought.olive, []⟩,
+  ⟨reading% Bible.JeremiahDrought.olive, [reading% Bible.NamesInTheOracles.denial]⟩,
   ⟨reading% Bible.JeremiahDrought.lamb, []⟩,
   ⟨reading% Bible.JeremiahDrought.lamb, []⟩,
   ⟨reading% Bible.JeremiahDrought.lamb, []⟩,
@@ -419,7 +422,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.JeremiahDrought.thorns, []⟩,
   ⟨reading% Bible.JeremiahDrought.neighbours, []⟩,
   ⟨reading% Bible.JeremiahDrought.neighbours, []⟩,
-  ⟨reading% Bible.JeremiahDrought.neighbours, []⟩,
+  ⟨reading% Bible.JeremiahDrought.neighbours, [reading% Bible.NamesInTheOracles.oaths]⟩,
   ⟨reading% Bible.JeremiahDrought.neighbours, []⟩
 ]
 
@@ -528,7 +531,7 @@ def chapter16 : Array Bundle := #[
 
 def chapter17 : Array Bundle := #[
   ⟨reading% Bible.JeremiahPotter.engraving, []⟩,
-  ⟨reading% Bible.JeremiahPotter.engraving, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.remembered, [reading% Bible.JeremiahPotter.engraving]⟩,
   ⟨reading% Bible.JeremiahPotter.engraving, []⟩,
   ⟨reading% Bible.JeremiahPotter.engraving, []⟩,
   ⟨reading% Bible.JeremiahPotter.roots, []⟩,
@@ -587,7 +590,7 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
-  ⟨reading% Bible.JeremiahPotter.valley, [reading% Bible.RiversOfJudges.notSpoken, reading% Bible.TwoKingsAgreements.notCommanded]⟩,
+  ⟨reading% Bible.JeremiahPotter.valley, [reading% Bible.NamedOfferings.threeClauses, reading% Bible.RiversOfJudges.notSpoken, reading% Bible.TwoKingsAgreements.notCommanded]⟩,
   ⟨reading% Bible.JeremiahPotter.valley, []⟩,
   ⟨reading% Bible.JeremiahPotter.shards, []⟩,
   ⟨reading% Bible.JeremiahPotter.shards, []⟩,
@@ -684,7 +687,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.JeremiahKings.slippery, []⟩,
   ⟨reading% Bible.JeremiahKings.slippery, []⟩,
   ⟨reading% Bible.JeremiahKings.slippery, []⟩,
-  ⟨reading% Bible.JeremiahKings.gall, []⟩,
+  ⟨reading% Bible.JeremiahKings.gall, [reading% Bible.NamesInTheOracles.oaths]⟩,
   ⟨reading% Bible.JeremiahKings.gall, []⟩,
   ⟨reading% Bible.JeremiahKings.gall, []⟩,
   ⟨reading% Bible.JeremiahKings.whirlwind, []⟩,
@@ -698,7 +701,7 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.JeremiahKings.commission, []⟩,
   ⟨reading% Bible.JeremiahKings.dream, []⟩,
   ⟨reading% Bible.JeremiahKings.dream, []⟩,
-  ⟨reading% Bible.JeremiahKings.dream, []⟩,
+  ⟨reading% Bible.JeremiahKings.dream, [reading% Bible.NamesInTheOracles.oaths]⟩,
   ⟨reading% Bible.JeremiahKings.dream, []⟩,
   ⟨reading% Bible.JeremiahKings.dream, []⟩,
   ⟨reading% Bible.JeremiahKings.borrowed, []⟩,
@@ -974,13 +977,13 @@ def chapter32 : Array Bundle := #[
   ⟨reading% Bible.JeremiahDeed.reply, []⟩,
   ⟨reading% Bible.JeremiahDeed.reply, []⟩,
   ⟨reading% Bible.JeremiahDeed.reply, []⟩,
-  ⟨reading% Bible.JeremiahDeed.reply, []⟩,
+  ⟨reading% Bible.JeremiahDeed.reply, [reading% Bible.NamesInTheOracles.denial]⟩,
   ⟨reading% Bible.JeremiahDeed.uncommanded, []⟩,
   ⟨reading% Bible.JeremiahDeed.uncommanded, [reading% Bible.JeremiahTalmudAgreements.zionMarriage]⟩,
   ⟨reading% Bible.JeremiahDeed.uncommanded, []⟩,
   ⟨reading% Bible.JeremiahDeed.uncommanded, []⟩,
   ⟨reading% Bible.JeremiahDeed.uncommanded, []⟩,
-  ⟨reading% Bible.JeremiahDeed.uncommanded, []⟩,
+  ⟨reading% Bible.JeremiahDeed.uncommanded, [reading% Bible.NamedOfferings.threeClauses]⟩,
   ⟨reading% Bible.JeremiahDeed.oneHeart, []⟩,
   ⟨reading% Bible.JeremiahDeed.oneHeart, []⟩,
   ⟨reading% Bible.JeremiahDeed.oneHeart, []⟩,
@@ -1325,7 +1328,7 @@ def chapter46 : Array Bundle := #[
   ⟨reading% Bible.JeremiahNations.hirelings, []⟩,
   ⟨reading% Bible.JeremiahNations.hirelings, []⟩,
   ⟨reading% Bible.JeremiahNations.hirelings, []⟩,
-  ⟨reading% Bible.JeremiahNations.egyptianReadings, []⟩,
+  ⟨reading% Bible.JeremiahNations.egyptianReadings, [reading% Bible.NamesInTheOracles.rivers]⟩,
   ⟨reading% Bible.JeremiahNations.egyptianReadings, []⟩,
   ⟨reading% Bible.JeremiahNations.limits, []⟩,
   ⟨reading% Bible.JeremiahNations.limits, []⟩
@@ -1348,7 +1351,7 @@ def chapter48 : Array Bundle := #[
   ⟨reading% Bible.JeremiahNations.slopes, []⟩,
   ⟨reading% Bible.JeremiahNations.slopes, []⟩,
   ⟨reading% Bible.JeremiahNations.slopes, []⟩,
-  ⟨reading% Bible.JeremiahNations.fortifications, []⟩,
+  ⟨reading% Bible.JeremiahNations.fortifications, [reading% Bible.NamesInTheOracles.chamos]⟩,
   ⟨reading% Bible.JeremiahNations.fortifications, []⟩,
   ⟨reading% Bible.JeremiahNations.fortifications, []⟩,
   ⟨reading% Bible.JeremiahNations.fortifications, []⟩,
@@ -1387,14 +1390,14 @@ def chapter48 : Array Bundle := #[
   ⟨reading% Bible.JeremiahNations.snare, []⟩,
   ⟨reading% Bible.JeremiahNations.snare, []⟩,
   ⟨reading% Bible.JeremiahNations.snare, [reading% Bible.JeremiahNations.lastDays]⟩,
-  ⟨reading% Bible.JeremiahNations.lastDays, []⟩,
+  ⟨reading% Bible.JeremiahNations.lastDays, [reading% Bible.NamesInTheOracles.chamos]⟩,
   ⟨reading% Bible.JeremiahNations.lastDays, []⟩
 ]
 
 def chapter49 : Array Bundle := #[
+  ⟨reading% Bible.JeremiahNations.gad, [reading% Bible.NamesInTheOracles.melchom]⟩,
   ⟨reading% Bible.JeremiahNations.gad, []⟩,
-  ⟨reading% Bible.JeremiahNations.gad, []⟩,
-  ⟨reading% Bible.JeremiahNations.gad, []⟩,
+  ⟨reading% Bible.JeremiahNations.gad, [reading% Bible.NamesInTheOracles.melchom]⟩,
   ⟨reading% Bible.JeremiahNations.afterwards, []⟩,
   ⟨reading% Bible.JeremiahNations.afterwards, []⟩,
   ⟨reading% Bible.JeremiahNations.afterwards, []⟩,
@@ -1526,7 +1529,7 @@ def chapter51 : Array Bundle := #[
   ⟨reading% Bible.JeremiahBabylon.sea, []⟩,
   ⟨reading% Bible.JeremiahBabylon.sea, [reading% Bible.JeremiahCoasts.drought]⟩,
   ⟨reading% Bible.JeremiahBabylon.sea, []⟩,
-  ⟨reading% Bible.JeremiahBabylon.sea, []⟩,
+  ⟨reading% Bible.JeremiahBabylon.sea, [reading% Bible.NamesInTheOracles.bel]⟩,
   ⟨reading% Bible.JeremiahBabylon.remember, []⟩,
   ⟨reading% Bible.JeremiahBabylon.remember, []⟩,
   ⟨reading% Bible.JeremiahBabylon.remember, []⟩,

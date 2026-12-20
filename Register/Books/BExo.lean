@@ -53,6 +53,7 @@ import Bible.Gates
 import Bible.GenesisBeginningsAgreements
 import Bible.GenesisJosephAgreements
 import Bible.GenesisPatriarchsAgreements
+import Bible.GrovesAndAltars
 import Bible.HallelAgreements
 import Bible.HebrewsFaith
 import Bible.HebrewsHope
@@ -1200,7 +1201,7 @@ def chapter34 : Array Bundle := #[
   ⟨reading% Bible.ExodusCalf.mercy, []⟩,
   ⟨reading% Bible.ExodusCalf.destroy, []⟩,
   ⟨reading% Bible.ExodusCalf.destroy, []⟩,
-  ⟨reading% Bible.ExodusCalf.destroy, []⟩,
+  ⟨reading% Bible.ExodusCalf.destroy, [reading% Bible.GrovesAndAltars.removal]⟩,
   ⟨reading% Bible.ExodusCalf.destroy, [reading% Bible.ExodusSanctuaryAgreements.spelling]⟩,
   ⟨reading% Bible.ExodusCalf.destroy, []⟩,
   ⟨reading% Bible.ExodusCalf.destroy, []⟩,

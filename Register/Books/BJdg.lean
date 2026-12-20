@@ -11,6 +11,7 @@ import Bible.Fields
 import Bible.FieldsAndCities
 import Bible.FirstFruitsAgreements
 import Bible.Fleets
+import Bible.GrovesAndAltars
 import Bible.JordanHistory
 import Bible.JoshuaBorders
 import Bible.JudgesAbimelech
@@ -21,6 +22,7 @@ import Bible.JudgesNoKing
 import Bible.JudgesSamson
 import Bible.KingdomAgreements
 import Bible.LawAndHistory
+import Bible.NamesInTheOracles
 import Bible.PsalmsMemory
 import Bible.Readings
 import Bible.RedSea
@@ -29,7 +31,9 @@ import Bible.RiversOfJudges
 import Bible.SeaCrossings
 import Bible.ShipNames
 import Bible.ShoreBoundaries
+import Bible.TemplesAndTorrents
 import Bible.Unless
+import Bible.WordsOverWater
 
 namespace Bible.Register.BJdg
 
@@ -108,7 +112,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JudgesCycles.fivePrinces, []⟩,
   ⟨reading% Bible.JudgesCycles.chusan, []⟩,
   ⟨reading% Bible.JudgesCycles.chusan, []⟩,
-  ⟨reading% Bible.JudgesCycles.chusan, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.confession, [reading% Bible.JudgesCycles.chusan]⟩,
   ⟨reading% Bible.JudgesCycles.chusan, [reading% Bible.JudgesCycles.othoniel]⟩,
   ⟨reading% Bible.JudgesCycles.othoniel, []⟩,
   ⟨reading% Bible.JudgesCycles.othoniel, []⟩,
@@ -227,7 +231,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.JudgesDeliverers.tenMen, []⟩,
   ⟨reading% Bible.JudgesDeliverers.tenMen, []⟩,
   ⟨reading% Bible.JudgesDeliverers.letBaalPlead, []⟩,
-  ⟨reading% Bible.JudgesDeliverers.letBaalPlead, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.confession, [reading% Bible.JudgesDeliverers.letBaalPlead]⟩,
   ⟨reading% Bible.JudgesDeliverers.letBaalPlead, []⟩,
   ⟨reading% Bible.JudgesDeliverers.letBaalPlead, []⟩,
   ⟨reading% Bible.JordanHistory.banks, [reading% Bible.JudgesDeliverers.sevenYears]⟩,
@@ -301,7 +305,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.JudgesAbimelech.joathamRemained, [reading% Bible.JudgesDeliverers.seventyOne]⟩,
   ⟨reading% Bible.JudgesAbimelech.joathamRemained, [reading% Bible.JudgesDeliverers.seventyOne]⟩,
   ⟨reading% Bible.JudgesDeliverers.seventyOne, []⟩,
-  ⟨reading% Bible.JudgesDeliverers.forgotten, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.confession, [reading% Bible.JudgesDeliverers.forgotten, reading% Bible.TemplesAndTorrents.treasuryAndRefuge]⟩,
   ⟨reading% Bible.JudgesDeliverers.forgotten, []⟩,
   ⟨reading% Bible.JudgesDeliverers.forgotten, []⟩
 ]
@@ -310,7 +314,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.JudgesAbimelech.oneOrSeventy, []⟩,
   ⟨reading% Bible.JudgesAbimelech.oneOrSeventy, []⟩,
   ⟨reading% Bible.JudgesAbimelech.oneOrSeventy, []⟩,
-  ⟨reading% Bible.JudgesAbimelech.joathamRemained, []⟩,
+  ⟨reading% Bible.JudgesAbimelech.joathamRemained, [reading% Bible.TemplesAndTorrents.treasuryAndRefuge]⟩,
   ⟨reading% Bible.JudgesAbimelech.joathamRemained, []⟩,
   ⟨reading% Bible.JudgesAbimelech.joathamRemained, []⟩,
   ⟨reading% Bible.JudgesAbimelech.threeRefused, []⟩,
@@ -352,7 +356,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.JudgesAbimelech.threeCompanies, []⟩,
   ⟨reading% Bible.JudgesAbimelech.threeCompanies, []⟩,
   ⟨reading% Bible.JudgesAbimelech.threeCompanies, []⟩,
-  ⟨reading% Bible.JudgesAbimelech.thousand, []⟩,
+  ⟨reading% Bible.JudgesAbimelech.thousand, [reading% Bible.TemplesAndTorrents.treasuryAndRefuge]⟩,
   ⟨reading% Bible.JudgesAbimelech.thousand, []⟩,
   ⟨reading% Bible.JudgesAbimelech.thousand, [reading% Bible.PsalmsMemory.selmon]⟩,
   ⟨reading% Bible.JudgesAbimelech.thousand, []⟩,
@@ -376,7 +380,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.JudgesAbimelech.sevenGods, [reading% Bible.RiversOfJudges.overJordan]⟩,
   ⟨reading% Bible.JordanHistory.dispute, [reading% Bible.RiversOfJudges.overJordan]⟩,
   ⟨reading% Bible.JordanHistory.dispute, [reading% Bible.RiversOfJudges.overJordan]⟩,
-  ⟨reading% Bible.JudgesAbimelech.noMore, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.confession, [reading% Bible.JudgesAbimelech.noMore]⟩,
   ⟨reading% Bible.JudgesAbimelech.noMore, []⟩,
   ⟨reading% Bible.JudgesAbimelech.noMore, []⟩,
   ⟨reading% Bible.JudgesAbimelech.noMore, []⟩,
@@ -411,7 +415,7 @@ def chapter11 : Array Bundle := #[
   ⟨reading% Bible.BorderStreams.prior, [reading% Bible.JudgesAbimelech.chamos]⟩,
   ⟨reading% Bible.BorderStreams.prior, [reading% Bible.JordanHistory.dispute, reading% Bible.JudgesAbimelech.chamos]⟩,
   ⟨reading% Bible.JudgesAbimelech.chamos, []⟩,
-  ⟨reading% Bible.JudgesAbimelech.chamos, []⟩,
+  ⟨reading% Bible.JudgesAbimelech.chamos, [reading% Bible.NamesInTheOracles.chamos]⟩,
   ⟨reading% Bible.RiversOfJudges.riverName, [reading% Bible.Unless.precedent]⟩,
   ⟨reading% Bible.JordanHistory.dispute, [reading% Bible.RiversOfJudges.riverName, reading% Bible.Unless.precedent]⟩,
   ⟨reading% Bible.JudgesAbimelech.notTrespass, []⟩,
@@ -435,8 +439,8 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.JudgesAbimelech.calledNotCame, []⟩,
   ⟨reading% Bible.JudgesAbimelech.calledNotCame, []⟩,
   ⟨reading% Bible.JudgesAbimelech.calledNotCame, [reading% Bible.RiversOfJudges.fords]⟩,
-  ⟨reading% Bible.JordanHistory.fords, [reading% Bible.RiversOfJudges.fords]⟩,
-  ⟨reading% Bible.JordanHistory.fords, [reading% Bible.RiversOfJudges.fords]⟩,
+  ⟨reading% Bible.JordanHistory.fords, [reading% Bible.RiversOfJudges.fords, reading% Bible.WordsOverWater.ford]⟩,
+  ⟨reading% Bible.JordanHistory.fords, [reading% Bible.RiversOfJudges.fords, reading% Bible.WordsOverWater.ford]⟩,
   ⟨reading% Bible.JudgesAbimelech.jephte, []⟩,
   ⟨reading% Bible.JudgesAbimelech.abesan, []⟩,
   ⟨reading% Bible.JudgesAbimelech.abesan, []⟩,

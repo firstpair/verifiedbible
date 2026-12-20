@@ -712,3 +712,15 @@ import Bible.BlessingsAndReturn
 import Bible.WisdomAndGifts
 import Bible.IsaiahInDiscussion
 import Bible.WordsOfLament
+import Bible.NamesOfTheReturn
+import Bible.NamesInTheHeadings
+import Bible.WisdomSpeakers
+import Bible.CriesAndNames
+import Bible.WordsOverWater
+import Bible.NamedMonths
+import Bible.WordsInTwoTongues
+import Bible.NamedOfferings
+import Bible.RoyalRemovals
+import Bible.TemplesAndTorrents
+import Bible.GrovesAndAltars
+import Bible.NamesInTheOracles

@@ -1,4 +1,5 @@
 import Concordance.Directory
+import Concordance.Uses
 import Concordance.Stories
 import Register
 
@@ -60,25 +61,67 @@ theorem directArgumentsFor_iff (term : String) (p : Profile)
   · rintro ⟨hp, ht, item, hi, hc⟩
     exact ⟨item, ⟨hp, ht, hi⟩, hc⟩
 
-/-- A spelling can have many bearers in the directory. Retain just the
-bearers tagged alongside the spelling at this address. -/
+/-- A co-occurring key can belong to another word in the verse. For
+example, the Simon named in the question at Acts 10:17 is the tanner. -/
+def excludedAt (p : Profile) (r : Ref) : List Key :=
+  ((exclusions.lookup p.key).getD [] |>.lookup r).getD []
+
+/-- Keep a bearer only where the word and the bearer have independent
+verse tags and no more specific reading rules out that assignment. -/
 def bearersAt (spelling : Profile) (r : Ref) : List Key :=
   match lookup library r with
   | none => []
   | some line => (spelling.targets "Bearers").filter fun k =>
-      decide (spelling.key ∈ line.names ∧ k ∈ line.names)
+      decide (spelling.key ∈ line.names ∧ k ∈ line.names ∧ k ∉ excludedAt spelling r)
 
 theorem mem_bearersAt (p : Profile) (r : Ref) (k : Key) :
     k ∈ bearersAt p r ↔
-      k ∈ p.targets "Bearers" ∧ r ∈ byName library p.key ∧ r ∈ byName library k := by
+      k ∈ p.targets "Bearers" ∧ r ∈ byName library p.key ∧ r ∈ byName library k ∧
+        k ∉ excludedAt p r := by
   rw [mem_byName, mem_byName]
   cases h : lookup library r <;> simp [bearersAt, h]
 
 theorem bearer_coverage (p : Profile) (r : Ref) {k : Key}
     (hk : geographicOrPersonal k = true) :
     k ∈ bearersAt p r ↔ k ∈ p.targets "Bearers" ∧ r ∈ byName library p.key ∧
-      ∃ item, (r, item) ∈ directNamed k ∧ item.claim := by
+      (∃ item, (r, item) ∈ directNamed k ∧ item.claim) ∧ k ∉ excludedAt p r := by
   rw [mem_bearersAt, direct_coverage hk]
+
+/-- General titles, ordinary words and uncertain referents retain their own
+explanation. Never transfer that explanation to a verse with a bearer. -/
+def lexicalAt (p : Profile) (r : Ref) : Option String :=
+  match lookup library r with
+  | none => none
+  | some line =>
+    if p.key ∈ line.names ∧ bearersAt p r = [] then lexicalNotes.lookup p.key else none
+
+theorem lexicalAt_iff (p : Profile) (r : Ref) (note : String) :
+    lexicalAt p r = some note ↔ r ∈ byName library p.key ∧ bearersAt p r = [] ∧
+      lexicalNotes.lookup p.key = some note := by
+  rw [mem_byName]
+  cases h : lookup library r with
+  | none => simp [lexicalAt, h]
+  | some v =>
+    simp only [lexicalAt, h]
+    split <;> simp_all
+
+/-- Follow a spelling into the proofs that actually use its resolved key. -/
+def bearerProofs (p : Profile) (r : Ref) : List (Key × Reading) :=
+  (bearersAt p r).flatMap fun k => (directAt k r).map fun item => (k, item)
+
+theorem mem_bearerProofs (p : Profile) (r : Ref) (k : Key) (item : Reading) :
+    (k, item) ∈ bearerProofs p r ↔ k ∈ bearersAt p r ∧ item ∈ directAt k r := by
+  simp [bearerProofs]
+
+theorem bearer_proof_at_verse (p : Profile) (r : Ref) {k : Key} {item : Reading}
+    (hit : (k, item) ∈ bearerProofs p r) :
+    k ∈ p.targets "Bearers" ∧ k ∉ excludedAt p r ∧
+    r ∈ byName library p.key ∧ r ∈ byName library k ∧
+    item ∈ arguments r ∧ k ∈ item.keys ∧ item.claim := by
+  obtain ⟨link, h⟩ := (mem_bearerProofs ..).mp hit
+  obtain ⟨edge, spelling, key, keep⟩ := (mem_bearersAt ..).mp link
+  obtain ⟨_, proof, used⟩ := (directNamed_iff ..).mp ((directAt_iff ..).mp h)
+  exact ⟨edge, keep, spelling, key, proof, used, item.proof⟩
 
 theorem story_iff (episode : Episode) (r : Ref) :
     episode ∈ atAddress stories r ↔ episode ∈ stories ∧ episode.refs ∈ episodesAt r := by
@@ -168,6 +211,29 @@ theorem six_bearers :
     bearersAt Profiles.tobias ⟨.Neh,2,10⟩ = [.tobiah] ∧
     bearersAt Profiles.tobias ⟨.Zec,6,10⟩ = [.tobijah] ∧
     bearersAt Profiles.tobias ⟨.«2Ma»,3,11⟩ = [.«tobias-hircanus»] := by
+  decide
+
+theorem return_names :
+    bearersAt Profiles.calita ⟨.Ezr,10,23⟩ = [.kelaiah] ∧
+    bearersAt Profiles.celaia ⟨.Ezr,10,23⟩ = [.kelaiah] ∧
+    bearersAt Profiles.melchia ⟨.Ezr,10,25⟩ = [.«malchijah-h4441j»,.«malchijah-h4441k»] ∧
+    bearersAt Profiles.bonni ⟨.Neh,9,4⟩ = [.«bunni-h1138g»] ∧
+    bearersAt Profiles.bonni ⟨.Neh,9,5⟩ = [.bani] := by
+  decide
+
+theorem reports_and_camps :
+    bearersAt Profiles.gabaa ⟨.«1Sa»,26,1⟩ = [.gibeah] ∧
+    bearersAt Profiles.gabaa ⟨.«1Sa»,26,3⟩ = [.hachilah] ∧
+    bearersAt Profiles.nephtali ⟨.Tob,1,1⟩ = [.«tribe-naphtali»,.«nephtali-city»] := by
+  decide
+
+theorem sea_and_house :
+    bearersAt Profiles.«simon-douay» ⟨.Act,10,17⟩ = [.«simon-g4613n»] ∧
+    bearersAt Profiles.«simon-douay» ⟨.Act,10,32⟩ = [.peter, .«simon-g4613n»] ∧
+    bearersAt Profiles.caesar ⟨.Act,27,24⟩ = [] ∧
+    (lexicalAt Profiles.caesar ⟨.Act,27,24⟩).isSome = true ∧
+    lexicalAt Profiles.caesar ⟨.Luk,2,1⟩ = none ∧
+    lexicalAt Profiles.caesar ⟨.Act,27,0⟩ = none := by
   decide
 
 theorem david_identity :

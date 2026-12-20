@@ -90,6 +90,7 @@ import Bible.MarkRoad
 import Bible.MatthewAgreements
 import Bible.MicahAgreements
 import Bible.NamesAtWater
+import Bible.NamesInTheHeadings
 import Bible.NazariteAgreements
 import Bible.NeighbourAgreements
 import Bible.Nile
@@ -680,10 +681,10 @@ def chapter19 : Array Bundle := #[
   ⟨reading% Bible.GenesisPatriarchsAgreements.younger, []⟩,
   ⟨reading% Bible.GenesisAbram.threeRemained, []⟩,
   ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.GenesisPatriarchsAgreements.younger, reading% Bible.GenesisPlains.choice]⟩,
-  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.GenesisPlains.choice, reading% Bible.LukeReturn.days]⟩,
-  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.GenesisPlains.choice, reading% Bible.LukeReturn.days, reading% Bible.SirachChoices.lotAndTown, reading% Bible.WisdomAndMemory.salt]⟩,
-  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.GenesisPlains.choice, reading% Bible.LukeReturn.days, reading% Bible.SirachChoices.lotAndTown, reading% Bible.WisdomAndMemory.salt]⟩,
-  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.LukeReturn.back, reading% Bible.WisdomAndMemory.salt]⟩,
+  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.GenesisPlains.choice, reading% Bible.LukeReturn.days, reading% Bible.NamesInTheHeadings.fire]⟩,
+  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.GenesisPlains.choice, reading% Bible.LukeReturn.days, reading% Bible.NamesInTheHeadings.fire, reading% Bible.SirachChoices.lotAndTown, reading% Bible.WisdomAndMemory.salt]⟩,
+  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.GenesisPlains.choice, reading% Bible.LukeReturn.days, reading% Bible.NamesInTheHeadings.fire, reading% Bible.SirachChoices.lotAndTown, reading% Bible.WisdomAndMemory.salt]⟩,
+  ⟨reading% Bible.GenesisAbram.threeRemained, [reading% Bible.LukeReturn.back, reading% Bible.NamesInTheHeadings.fire, reading% Bible.WisdomAndMemory.salt]⟩,
   ⟨reading% Bible.GenesisAbram.remembered, []⟩,
   ⟨reading% Bible.GenesisAbram.remembered, []⟩,
   ⟨reading% Bible.GenesisAbram.remembered, []⟩,
@@ -1250,7 +1251,7 @@ def chapter34 : Array Bundle := #[
   ⟨reading% Bible.CampsAndKin.firstActor, [reading% Bible.GenesisReturn.everyMale]⟩,
   ⟨reading% Bible.CampsAndKin.firstActor, [reading% Bible.GenesisReturn.everyMale]⟩,
   ⟨reading% Bible.CampsAndKin.firstActor, [reading% Bible.GenesisReturn.everyMale]⟩,
-  ⟨reading% Bible.GenesisJosephAgreements.sprinkle, [reading% Bible.GenesisReturn.few]⟩,
+  ⟨reading% Bible.GenesisJosephAgreements.sprinkle, [reading% Bible.GenesisReturn.few, reading% Bible.NamesInTheHeadings.simeon]⟩,
   ⟨reading% Bible.GenesisReturn.few, []⟩,
   ⟨reading% Bible.GenesisReturn.few, []⟩,
   ⟨reading% Bible.GenesisReturn.few, []⟩,

@@ -7,7 +7,7 @@ namespace Bible.Canon
 namespace BTob
 
 def chapter1 : Chapter := #[
-  ⟨"Tobias of the tribe and city of Nephtali, (which is in the upper parts of Galilee above Naasson, beyond the way that leadeth to the west, having on the right hand the city of Sephet,)", [.«galilee», .«galilee-douay», .«naasson», .«naasson-tob», .«nephtali», .«sephet», .«tobias», .«tobias-elder»], []⟩, -- Tob.1.1
+  ⟨"Tobias of the tribe and city of Nephtali, (which is in the upper parts of Galilee above Naasson, beyond the way that leadeth to the west, having on the right hand the city of Sephet,)", [.«galilee», .«galilee-douay», .«naasson», .«naasson-tob», .«nephtali», .«nephtali-city», .«sephet», .«tobias», .«tobias-elder», .«tribe-naphtali»], []⟩, -- Tob.1.1
   ⟨"When he was made captive in the days of Salmanasar king of the Assyrians, even in his captivity, forsook not the way of truth,", [.«assyria», .«assyrians», .«salmanasar», .«shalmaneser»], []⟩, -- Tob.1.2
   ⟨"But every day gave all he could get to his brethren his fellow captives, that were of his kindred.", [], []⟩, -- Tob.1.3
   ⟨"And when he was younger than any of the tribe of Nephtali, yet did he no childish thing in his work.", [.«nephtali», .«tribe-naphtali»], []⟩, -- Tob.1.4

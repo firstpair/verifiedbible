@@ -14,6 +14,7 @@ import Bible.Conditions
 import Bible.ExodusJudgments
 import Bible.FestivalAgreements
 import Bible.FirstFruitsAgreements
+import Bible.GrovesAndAltars
 import Bible.HouseOfEli
 import Bible.JordanHistory
 import Bible.JubileeAgreements
@@ -25,6 +26,7 @@ import Bible.LukePlain
 import Bible.MarkHouse
 import Bible.MatthewAgreements
 import Bible.MatthewSigns
+import Bible.NamesInTheOracles
 import Bible.OneSamuelAgreements
 import Bible.OneSamuelDavid
 import Bible.OneSamuelFugitive
@@ -41,6 +43,7 @@ import Bible.SamuelWaters
 import Bible.ShoreBoundaries
 import Bible.SignsOfSaul
 import Bible.SirachAncestors
+import Bible.TemplesAndTorrents
 import Bible.TwoSamuelMighty
 import Bible.Unless
 
@@ -175,7 +178,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelShiloh.twoMornings, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.twoMornings, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.twoMornings, [reading% Bible.SamuelWaters.territory]⟩,
-  ⟨reading% Bible.OneSamuelShiloh.threeCities, []⟩,
+  ⟨reading% Bible.OneSamuelShiloh.threeCities, [reading% Bible.TemplesAndTorrents.azotus]⟩,
   ⟨reading% Bible.OneSamuelShiloh.threeCities, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.threeCities, []⟩,
   ⟨reading% Bible.OneSamuelShiloh.threeCities, []⟩,
@@ -340,7 +343,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.OneSamuelAgreements.strict, [reading% Bible.OneSamuelAgreements.threeFathers, reading% Bible.OneSamuelKingdom.sentDeliverers]⟩,
   ⟨reading% Bible.OneSamuelKingdom.sentDeliverers, []⟩,
   ⟨reading% Bible.OneSamuelKingdom.sentDeliverers, []⟩,
-  ⟨reading% Bible.OneSamuelKingdom.sentDeliverers, []⟩,
+  ⟨reading% Bible.GrovesAndAltars.confession, [reading% Bible.OneSamuelKingdom.sentDeliverers]⟩,
   ⟨reading% Bible.OneSamuelKingdom.sentDeliverers, []⟩,
   ⟨reading% Bible.OneSamuelKingdom.kingChosen, []⟩,
   ⟨reading% Bible.OneSamuelKingdom.kingChosen, []⟩,
@@ -947,7 +950,7 @@ def chapter31 : Array Bundle := #[
   ⟨reading% Bible.JordanHistory.residence, [reading% Bible.OneSamuelGilboa.allDied]⟩,
   ⟨reading% Bible.OneSamuelGilboa.threePlaces, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.threePlaces, []⟩,
-  ⟨reading% Bible.OneSamuelGilboa.threePlaces, []⟩,
+  ⟨reading% Bible.NamesInTheOracles.separated, [reading% Bible.OneSamuelGilboa.threePlaces]⟩,
   ⟨reading% Bible.OneSamuelGilboa.sevenDaysFast, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.sevenDaysFast, []⟩,
   ⟨reading% Bible.OneSamuelGilboa.sevenDaysFast, []⟩

@@ -36,6 +36,7 @@ import Bible.JudgesAgreements
 import Bible.LakeNames
 import Bible.LakesideAgreement
 import Bible.LeviticalTowns
+import Bible.NamedOfferings
 import Bible.NeighbourAgreements
 import Bible.OneKingsDynasties
 import Bible.Readings
@@ -707,7 +708,7 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.JoshuaCovenant.tenPrinces, []⟩,
   ⟨reading% Bible.JoshuaCovenant.tenPrinces, []⟩,
   ⟨reading% Bible.JoshuaCovenant.tenPrinces, []⟩,
-  ⟨reading% Bible.JoshuaCovenant.precedents, []⟩,
+  ⟨reading% Bible.JoshuaCovenant.precedents, [reading% Bible.NamedOfferings.peor]⟩,
   ⟨reading% Bible.JoshuaCovenant.precedents, []⟩,
   ⟨reading% Bible.JoshuaCovenant.precedents, []⟩,
   ⟨reading% Bible.JoshuaCovenant.precedents, []⟩,

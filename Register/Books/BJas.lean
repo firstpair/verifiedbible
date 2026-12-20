@@ -12,6 +12,7 @@ import Bible.LukeSynagogue
 import Bible.Neighbour
 import Bible.SeaJourneys
 import Bible.WaterWitnesses
+import Bible.WordsOverWater
 
 namespace Bible.Register.BJas
 
@@ -81,9 +82,9 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.JamesSpeech.teachers, []⟩,
   ⟨reading% Bible.JamesSpeech.teachers, [reading% Bible.JamesSpeech.helm]⟩,
   ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.WaterWitnesses.rudder]⟩,
-  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.LetterReadings.winds, reading% Bible.LetterReadings.helm, reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder]⟩,
-  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder]⟩,
-  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.WaterWitnesses.rudder]⟩,
+  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.LetterReadings.winds, reading% Bible.LetterReadings.helm, reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder, reading% Bible.WordsOverWater.fire]⟩,
+  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.SeaJourneys.rudder, reading% Bible.WaterWitnesses.rudder, reading% Bible.WordsOverWater.fire]⟩,
+  ⟨reading% Bible.JamesSpeech.helm, [reading% Bible.WaterWitnesses.rudder, reading% Bible.WordsOverWater.fire]⟩,
   ⟨reading% Bible.JamesSpeech.taming, []⟩,
   ⟨reading% Bible.JamesSpeech.taming, []⟩,
   ⟨reading% Bible.JamesSpeech.spring, []⟩,

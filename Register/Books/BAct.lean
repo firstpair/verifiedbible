@@ -39,8 +39,10 @@ import Bible.AtSea
 import Bible.BeyondTheRiver
 import Bible.Conditions
 import Bible.GospelReadings
+import Bible.GrovesAndAltars
 import Bible.HarbourRoutes
 import Bible.LetterReadings
+import Bible.NamesInTheOracles
 import Bible.PaulJourneys
 import Bible.RedSea
 import Bible.RomansGreetings
@@ -56,6 +58,8 @@ import Bible.Unless
 import Bible.VoyageToRome
 import Bible.Voyages
 import Bible.WaterWitnesses
+import Bible.WordsInTwoTongues
+import Bible.WordsOverWater
 
 namespace Bible.Register.BAct
 
@@ -92,7 +96,7 @@ def chapter1 : Array Bundle := #[
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.ActsLanguages.each, []⟩,
+  ⟨reading% Bible.ActsLanguages.each, [reading% Bible.WordsOverWater.pentecost]⟩,
   ⟨reading% Bible.ActsLanguages.each, []⟩,
   ⟨reading% Bible.ActsLanguages.each, []⟩,
   ⟨reading% Bible.ActsLanguages.each, []⟩,
@@ -316,7 +320,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.ActsAgreements.moloch, [reading% Bible.ActsStephen.turnedBack]⟩,
   ⟨reading% Bible.ActsAgreements.moloch, [reading% Bible.ActsStephen.turnedBack]⟩,
   ⟨reading% Bible.ActsAgreements.moloch, [reading% Bible.ActsStephen.turnedBack]⟩,
-  ⟨reading% Bible.ActsAgreements.moloch, [reading% Bible.ActsStephen.turnedBack]⟩,
+  ⟨reading% Bible.ActsAgreements.moloch, [reading% Bible.ActsStephen.turnedBack, reading% Bible.NamesInTheOracles.tabernacleAndStar]⟩,
   ⟨reading% Bible.ActsStephen.bearers, []⟩,
   ⟨reading% Bible.ActsReadings.bearer, [reading% Bible.ActsStephen.bearers]⟩,
   ⟨reading% Bible.ActsStephen.bearers, []⟩,
@@ -601,8 +605,8 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.ActsLycaonia.twoMen, []⟩,
   ⟨reading% Bible.ActsLycaonia.twoMen, []⟩,
   ⟨reading% Bible.ActsLycaonia.twoMen, []⟩,
-  ⟨reading% Bible.ActsLycaonia.twoMen, [reading% Bible.ActsLycaonia.acclaimed]⟩,
-  ⟨reading% Bible.ActsLycaonia.acclaimed, []⟩,
+  ⟨reading% Bible.ActsLycaonia.twoMen, [reading% Bible.ActsLycaonia.acclaimed, reading% Bible.GrovesAndAltars.mercury]⟩,
+  ⟨reading% Bible.ActsLycaonia.acclaimed, [reading% Bible.GrovesAndAltars.mercury]⟩,
   ⟨reading% Bible.ActsLycaonia.acclaimed, []⟩,
   ⟨reading% Bible.ActsLycaonia.acclaimed, [reading% Bible.ActsWater.creation]⟩,
   ⟨reading% Bible.ActsLycaonia.acclaimed, [reading% Bible.ActsLycaonia.seaAndRain, reading% Bible.ActsWater.creation]⟩,
@@ -677,10 +681,10 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.ActsPhilippi.crossing, []⟩,
   ⟨reading% Bible.ActsPhilippi.crossing, []⟩,
   ⟨reading% Bible.ActsPhilippi.crossing, [reading% Bible.HarbourRoutes.colony, reading% Bible.SeaPassages.days]⟩,
-  ⟨reading% Bible.ActsPhilippi.crossing, [reading% Bible.ActsPhilippi.riverside, reading% Bible.HarbourRoutes.colony, reading% Bible.HarbourRoutes.listener, reading% Bible.PaulJourneys.outside]⟩,
-  ⟨reading% Bible.ActsPhilippi.riverside, [reading% Bible.HarbourRoutes.listener, reading% Bible.PaulJourneys.outside, reading% Bible.SeaJourneys.host]⟩,
-  ⟨reading% Bible.ActsPhilippi.riverside, [reading% Bible.ActsPhilippi.washing, reading% Bible.HarbourRoutes.listener, reading% Bible.SeaJourneys.host]⟩,
-  ⟨reading% Bible.ActsPhilippi.riverside, [reading% Bible.ActsPhilippi.washing, reading% Bible.SeaJourneys.host]⟩,
+  ⟨reading% Bible.ActsPhilippi.crossing, [reading% Bible.ActsPhilippi.riverside, reading% Bible.HarbourRoutes.colony, reading% Bible.HarbourRoutes.listener, reading% Bible.PaulJourneys.outside, reading% Bible.WordsOverWater.outside]⟩,
+  ⟨reading% Bible.ActsPhilippi.riverside, [reading% Bible.HarbourRoutes.listener, reading% Bible.PaulJourneys.outside, reading% Bible.SeaJourneys.host, reading% Bible.WordsOverWater.outside]⟩,
+  ⟨reading% Bible.ActsPhilippi.riverside, [reading% Bible.ActsPhilippi.washing, reading% Bible.HarbourRoutes.listener, reading% Bible.SeaJourneys.host, reading% Bible.WordsOverWater.outside]⟩,
+  ⟨reading% Bible.ActsPhilippi.riverside, [reading% Bible.ActsPhilippi.washing, reading% Bible.SeaJourneys.host, reading% Bible.WordsOverWater.outside]⟩,
   ⟨reading% Bible.ActsPhilippi.gain, []⟩,
   ⟨reading% Bible.ActsPhilippi.gain, []⟩,
   ⟨reading% Bible.ActsPhilippi.gain, []⟩,
@@ -834,8 +838,8 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.ActsMiletus.fall, []⟩,
   ⟨reading% Bible.ActsMiletus.transfer, [reading% Bible.ActsReadings.asson, reading% Bible.ActsVessels.windShift, reading% Bible.SeaJourneys.rendezvous, reading% Bible.ShipNames.rendezvous]⟩,
   ⟨reading% Bible.ActsMiletus.transfer, [reading% Bible.ActsMiletus.additionalStop, reading% Bible.ActsVessels.windShift, reading% Bible.HarbourRoutes.sequence, reading% Bible.SeaJourneys.rendezvous, reading% Bible.ShipNames.rendezvous]⟩,
-  ⟨reading% Bible.ActsMiletus.transfer, [reading% Bible.ActsMiletus.additionalStop, reading% Bible.ActsReadings.islands, reading% Bible.HarbourRoutes.sequence, reading% Bible.SeaPassages.days]⟩,
-  ⟨reading% Bible.ActsMiletus.additionalStop, [reading% Bible.ActsMiletus.elders, reading% Bible.HarbourRoutes.farewell, reading% Bible.HarbourRoutes.warning, reading% Bible.SeaJourneys.rendezvous]⟩,
+  ⟨reading% Bible.ActsMiletus.transfer, [reading% Bible.ActsMiletus.additionalStop, reading% Bible.ActsReadings.islands, reading% Bible.HarbourRoutes.sequence, reading% Bible.SeaPassages.days, reading% Bible.WordsOverWater.pentecost]⟩,
+  ⟨reading% Bible.ActsMiletus.additionalStop, [reading% Bible.ActsMiletus.elders, reading% Bible.HarbourRoutes.farewell, reading% Bible.HarbourRoutes.warning, reading% Bible.SeaJourneys.rendezvous, reading% Bible.WordsOverWater.pentecost]⟩,
   ⟨reading% Bible.ActsMiletus.elders, [reading% Bible.HarbourRoutes.farewell]⟩,
   ⟨reading% Bible.ActsMiletus.elders, [reading% Bible.ActsMiletus.twoAudiences]⟩,
   ⟨reading% Bible.ActsMiletus.twoAudiences, []⟩,
@@ -900,12 +904,12 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.ActsTyre.languages, []⟩,
   ⟨reading% Bible.ActsTyre.languages, []⟩,
   ⟨reading% Bible.ActsDefence.education, [reading% Bible.ActsTyre.languages]⟩,
-  ⟨reading% Bible.ActsDefence.education, [reading% Bible.ActsTyre.languages]⟩
+  ⟨reading% Bible.ActsDefence.education, [reading% Bible.ActsTyre.languages, reading% Bible.WordsInTwoTongues.hearing]⟩
 ]
 
 def chapter22 : Array Bundle := #[
   ⟨reading% Bible.ActsDefence.education, []⟩,
-  ⟨reading% Bible.ActsDefence.education, []⟩,
+  ⟨reading% Bible.ActsDefence.education, [reading% Bible.WordsInTwoTongues.hearing]⟩,
   ⟨reading% Bible.ActsDefence.education, []⟩,
   ⟨reading% Bible.ActsDefence.education, []⟩,
   ⟨reading% Bible.ActsDefence.education, []⟩,

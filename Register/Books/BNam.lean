@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BNam
 import Bible.Nahum
 import Bible.NahumWaters
+import Bible.NamesInTheOracles
 import Bible.Nile
 import Bible.PropheticWaters
 import Bible.Readings
@@ -59,7 +60,7 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.Nahum.witnesses, []⟩,
   ⟨reading% Bible.Nahum.witnesses, []⟩,
   ⟨reading% Bible.Nahum.witnesses, [reading% Bible.Nahum.nineveh, reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.TwoWarnings.reprieve]⟩,
-  ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.Nile.defence]⟩,
+  ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.NamesInTheOracles.rivers, reading% Bible.Nile.defence]⟩,
   ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.Nile.defence]⟩,
   ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences, reading% Bible.Nile.defence]⟩,
   ⟨reading% Bible.Nahum.waters, [reading% Bible.NahumWaters.cities, reading% Bible.NahumWaters.defences]⟩,

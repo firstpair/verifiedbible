@@ -11,6 +11,7 @@ import Bible.PreacherAgreements
 import Bible.SamuelParallels
 import Bible.WellsOfWisdom
 import Bible.Wisdom
+import Bible.WisdomSpeakers
 
 namespace Bible.Register.BEcc
 
@@ -18,8 +19,8 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Preacher.remains, []⟩,
-  ⟨reading% Bible.Preacher.remains, []⟩,
+  ⟨reading% Bible.Preacher.remains, [reading% Bible.WisdomSpeakers.voice]⟩,
+  ⟨reading% Bible.Preacher.remains, [reading% Bible.WisdomSpeakers.voice]⟩,
   ⟨reading% Bible.Preacher.remains, [reading% Bible.PreacherAgreements.ring]⟩,
   ⟨reading% Bible.Preacher.remains, [reading% Bible.Preacher.circuit]⟩,
   ⟨reading% Bible.Preacher.circuit, [reading% Bible.PreacherAgreements.succession, reading% Bible.PreacherAgreements.overlap]⟩,
@@ -29,7 +30,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Preacher.forgotten, []⟩,
   ⟨reading% Bible.Preacher.forgotten, []⟩,
   ⟨reading% Bible.Preacher.forgotten, []⟩,
-  ⟨reading% Bible.Preacher.burdens, [reading% Bible.PreacherAgreements.portion]⟩,
+  ⟨reading% Bible.Preacher.burdens, [reading% Bible.PreacherAgreements.portion, reading% Bible.WisdomSpeakers.voice]⟩,
   ⟨reading% Bible.Preacher.burdens, []⟩,
   ⟨reading% Bible.Preacher.burdens, []⟩,
   ⟨reading% Bible.Preacher.burdens, []⟩,
@@ -176,7 +177,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.Kohelet.limit, [reading% Bible.KoheletAgreements.vessel]⟩,
   ⟨reading% Bible.Kohelet.limit, []⟩,
   ⟨reading% Bible.Kohelet.sample, [reading% Bible.KoheletAgreements.exampleReply]⟩,
-  ⟨reading% Bible.Kohelet.sample, [reading% Bible.KoheletAgreements.daughters]⟩,
+  ⟨reading% Bible.Kohelet.sample, [reading% Bible.KoheletAgreements.daughters, reading% Bible.WisdomSpeakers.voice]⟩,
   ⟨reading% Bible.Kohelet.sample, [reading% Bible.KoheletAgreements.daughters]⟩,
   ⟨reading% Bible.Kohelet.schemes, [reading% Bible.KoheletAgreements.sayings]⟩
 ]
@@ -266,8 +267,8 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.Preacher.before, []⟩,
   ⟨reading% Bible.GateAndGiftAgreements.images, [reading% Bible.Preacher.before, reading% Bible.WellsOfWisdom.wheel]⟩,
   ⟨reading% Bible.Preacher.before, []⟩,
-  ⟨reading% Bible.Preacher.before, []⟩,
-  ⟨reading% Bible.Preacher.books, [reading% Bible.PreacherAgreements.handles]⟩,
+  ⟨reading% Bible.Preacher.before, [reading% Bible.WisdomSpeakers.voice]⟩,
+  ⟨reading% Bible.Preacher.books, [reading% Bible.PreacherAgreements.handles, reading% Bible.WisdomSpeakers.voice, reading% Bible.WisdomSpeakers.teaching]⟩,
   ⟨reading% Bible.Preacher.books, []⟩,
   ⟨reading% Bible.Preacher.books, []⟩,
   ⟨reading% Bible.Preacher.books, []⟩,

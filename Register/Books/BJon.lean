@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BJon
 import Bible.Agreements
 import Bible.ArkAndShore
+import Bible.CriesAndNames
 import Bible.Fleets
 import Bible.FloodAndSign
 import Bible.IsaiahInDiscussion
@@ -17,6 +18,7 @@ import Bible.StormWitnesses
 import Bible.TwoKingsSamaria
 import Bible.TwoWarnings
 import Bible.Voyages
+import Bible.WordsOverWater
 
 namespace Bible.Register.BJon
 
@@ -44,12 +46,12 @@ def chapter1 : Array Bundle := #[
 
 def chapter2 : Array Bundle := #[
   ⟨reading% Bible.Agreements.both_fish_words, [reading% Bible.Jonah.prayer, reading% Bible.MatthewSigns.sign, reading% Bible.StormWitnesses.periods, reading% Bible.Voyages.sign]⟩,
-  ⟨reading% Bible.Agreements.both_fish_words, [reading% Bible.IsaiahInDiscussion.seaAndCity, reading% Bible.Jonah.prayer, reading% Bible.StormWitnesses.periods]⟩,
-  ⟨reading% Bible.FloodAndSign.entrance, [reading% Bible.FloodAndSign.names, reading% Bible.IsaiahInDiscussion.seaAndCity, reading% Bible.Jonah.prayer]⟩,
-  ⟨reading% Bible.Jonah.prayer, []⟩,
+  ⟨reading% Bible.Agreements.both_fish_words, [reading% Bible.CriesAndNames.cryInTheSea, reading% Bible.IsaiahInDiscussion.seaAndCity, reading% Bible.Jonah.prayer, reading% Bible.StormWitnesses.periods, reading% Bible.WordsOverWater.downAndUp]⟩,
+  ⟨reading% Bible.CriesAndNames.cryInTheSea, [reading% Bible.FloodAndSign.entrance, reading% Bible.FloodAndSign.names, reading% Bible.IsaiahInDiscussion.seaAndCity, reading% Bible.Jonah.prayer, reading% Bible.WordsOverWater.downAndUp]⟩,
+  ⟨reading% Bible.CriesAndNames.cryInTheSea, [reading% Bible.Jonah.prayer]⟩,
   ⟨reading% Bible.Jonah.temple, []⟩,
-  ⟨reading% Bible.Jonah.prayer, []⟩,
-  ⟨reading% Bible.Jonah.temple, []⟩,
+  ⟨reading% Bible.Jonah.prayer, [reading% Bible.WordsOverWater.downAndUp]⟩,
+  ⟨reading% Bible.Jonah.temple, [reading% Bible.WordsOverWater.downAndUp]⟩,
   ⟨reading% Bible.Jonah.prayer, [reading% Bible.Jonah.temple]⟩,
   ⟨reading% Bible.Jonah.vows, []⟩,
   ⟨reading% Bible.Jonah.vows, []⟩,

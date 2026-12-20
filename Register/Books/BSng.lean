@@ -13,6 +13,7 @@ import Bible.SongWitnesses
 import Bible.TempleAgreements
 import Bible.WellsOfWisdom
 import Bible.Wisdom
+import Bible.WordsOverWater
 
 namespace Bible.Register.BSng
 
@@ -148,8 +149,8 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.SongRefrains.hands, []⟩,
   ⟨reading% Bible.SongRefrains.refrain, []⟩,
   ⟨reading% Bible.SongRefrains.waters, []⟩,
-  ⟨reading% Bible.SongRefrains.waters, []⟩,
-  ⟨reading% Bible.Parallels.partnership, [reading% Bible.SongReadings.price, reading% Bible.SongRefrains.waters, reading% Bible.Wisdom.waters]⟩,
+  ⟨reading% Bible.SongRefrains.waters, [reading% Bible.WordsOverWater.fire]⟩,
+  ⟨reading% Bible.Parallels.partnership, [reading% Bible.SongReadings.price, reading% Bible.SongRefrains.waters, reading% Bible.Wisdom.waters, reading% Bible.WordsOverWater.fire]⟩,
   ⟨reading% Bible.LamentAgreements.learning, [reading% Bible.SongAgreements.wall]⟩,
   ⟨reading% Bible.SongAgreements.cedar, []⟩,
   ⟨reading% Bible.SongAgreements.bride, [reading% Bible.SongAgreements.wall, reading% Bible.SongAgreements.boundary]⟩,

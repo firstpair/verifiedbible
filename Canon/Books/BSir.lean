@@ -1704,13 +1704,13 @@ def chapter50 : Chapter := #[
   ⟨"That Israel may believe that the mercy of God is with us, to deliver us in his days.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Sir.50.26
   ⟨"There are two nations which my soul abhorreth: and the third is no nation, which I hate:", [], []⟩, -- Sir.50.27
   ⟨"They that sit on mount Seir, and the Philistines, and the foolish people that dwell in Sichem.", [.«philistia», .«philistines», .«seir-douay», .«seir-mount», .«shechem», .«sichem»], []⟩, -- Sir.50.28
-  ⟨"Jesus the son of Sirach, of Jerusalem, hath written in this book the doctrine of wisdom and instruction, who renewed wisdom from his heart.", [.«jerusalem», .«jerusalem-douay», .«jesus-ben-sirach», .«jesus-douay», .«sirach»], []⟩, -- Sir.50.29
+  ⟨"Jesus the son of Sirach, of Jerusalem, hath written in this book the doctrine of wisdom and instruction, who renewed wisdom from his heart.", [.«jerusalem», .«jerusalem-douay», .«jesus-ben-sirach», .«jesus-douay», .«sirach», .«sirach-father»], []⟩, -- Sir.50.29
   ⟨"Blessed is he that is conversant in these good things: and he that layeth them up in his heart, shall be wise always.", [], []⟩, -- Sir.50.30
   ⟨"For if he do them, he shall be strong to do all things: because the light of God guideth his steps.", [.«god», .«lord»], []⟩ -- Sir.50.31
 ]
 
 def chapter51 : Chapter := #[
-  ⟨"A prayer of Jesus the son of Sirach. I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour.", [.«god», .«jesus-ben-sirach», .«jesus-douay», .«lord», .«lord-douay», .«sirach»], []⟩, -- Sir.51.1
+  ⟨"A prayer of Jesus the son of Sirach. I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour.", [.«god», .«jesus-ben-sirach», .«jesus-douay», .«lord», .«lord-douay», .«sirach», .«sirach-father»], []⟩, -- Sir.51.1
   ⟨"I will give glory to thy name: for thou hast been a helper and protector to me.", [], []⟩, -- Sir.51.2
   ⟨"And hast preserved my body from destruction, from the snare of an unjust tongue, and from the lips of them that forge lies, and in the sight of them that stood by, thou hast been my helper.", [], []⟩, -- Sir.51.3
   ⟨"And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour.", [], []⟩, -- Sir.51.4

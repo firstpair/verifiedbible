@@ -830,7 +830,7 @@ def chapter26 : Chapter := #[
   ⟨"Answer a fool according to his folly, lest he imagine himself to be wise.", [], []⟩, -- Pro.26.5
   ⟨"He that sendeth words by a foolish messenger, is lame of feet and drinketh iniquity.", [], []⟩, -- Pro.26.6
   ⟨"As a lame man hath fair legs in vain: so a parable is unseemly in the mouth of fools.", [], []⟩, -- Pro.26.7
-  ⟨"As he that casteth a stone into the heap of Mercury: so is he that giveth honour to a fool.", [.«mercury»], []⟩, -- Pro.26.8
+  ⟨"As he that casteth a stone into the heap of Mercury: so is he that giveth honour to a fool.", [.«hermes-g2060g», .«mercury»], []⟩, -- Pro.26.8
   ⟨"As if a thorn should grow in the hand of a drunkard: so is a parable in the mouth of fools.", [], []⟩, -- Pro.26.9
   ⟨"Judgment determineth causes: and he that putteth a fool to silence, appeaseth anger.", [], []⟩, -- Pro.26.10
   ⟨"As a dog that returneth to his vomit, so is the fool that repeateth his folly.", [], []⟩, -- Pro.26.11

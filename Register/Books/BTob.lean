@@ -7,6 +7,7 @@ import Bible.FourRivers
 import Bible.Gates
 import Bible.Households
 import Bible.LawAndHistory
+import Bible.NamesInTheHeadings
 import Bible.NationsAndExiles
 import Bible.Readings
 import Bible.ShoreBoundaries
@@ -23,10 +24,10 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.TobiasJourney.alone, [reading% Bible.TobiasRoutes.naasson]⟩,
+  ⟨reading% Bible.NamesInTheHeadings.nephtali, [reading% Bible.TobiasJourney.alone, reading% Bible.TobiasRoutes.naasson]⟩,
   ⟨reading% Bible.TobiasJourney.alone, [reading% Bible.TobiasRoutes.naasson]⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
-  ⟨reading% Bible.TobiasJourney.alone, []⟩,
+  ⟨reading% Bible.NamesInTheHeadings.nephtali, [reading% Bible.TobiasJourney.alone]⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.TobiasJourney.alone, []⟩,

@@ -133,6 +133,7 @@ def main (args : List String) : IO Unit := do
     let p ← findProfile id
     let keys := bearersAt p r
     IO.println s!"{keys.length} indexed bearers of {p.english} at {address}"
+    if let some note := lexicalAt p r then IO.println note
     for key in keys do
       IO.println key.id
       line "Direct proofs" ((directAt key r).map (fun item => item.name.toString))

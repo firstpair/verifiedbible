@@ -6,6 +6,7 @@ import Bible.CoastAgreements
 import Bible.Fishing
 import Bible.FishingAccounts
 import Bible.IsaiahTalmudTwo
+import Bible.NamesInTheOracles
 import Bible.Parallels
 import Bible.PropheticWaters
 import Bible.Readings
@@ -24,8 +25,8 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Zephaniah.fish, [reading% Bible.ZephaniahPlaces.line]⟩,
   ⟨reading% Bible.Zephaniah.fish, []⟩,
   ⟨reading% Bible.Fishing.lists, [reading% Bible.Zephaniah.fish]⟩,
-  ⟨reading% Bible.Zephaniah.loyalty, [reading% Bible.ZephaniahPlaces.search]⟩,
-  ⟨reading% Bible.Zephaniah.loyalty, []⟩,
+  ⟨reading% Bible.NamesInTheOracles.remembered, [reading% Bible.Zephaniah.loyalty, reading% Bible.ZephaniahPlaces.search]⟩,
+  ⟨reading% Bible.NamesInTheOracles.remembered, [reading% Bible.Zephaniah.loyalty]⟩,
   ⟨reading% Bible.Zephaniah.loyalty, []⟩,
   ⟨reading% Bible.Zephaniah.gate, []⟩,
   ⟨reading% Bible.Zephaniah.gate, []⟩,

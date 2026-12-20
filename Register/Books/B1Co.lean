@@ -38,6 +38,7 @@ import Bible.SeaCrossings
 import Bible.SecondCorinthMeasure
 import Bible.Unless
 import Bible.Watering
+import Bible.WordsOverWater
 
 namespace Bible.Register.B1Co
 
@@ -510,8 +511,8 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.FirstCorinthFarewell.itinerary, []⟩,
   ⟨reading% Bible.FirstCorinthFarewell.itinerary, []⟩,
   ⟨reading% Bible.FirstCorinthFarewell.itinerary, []⟩,
-  ⟨reading% Bible.FirstCorinthFarewell.itinerary, [reading% Bible.FirstCorinthReadings.stay]⟩,
-  ⟨reading% Bible.FirstCorinthFarewell.itinerary, []⟩,
+  ⟨reading% Bible.FirstCorinthFarewell.itinerary, [reading% Bible.FirstCorinthReadings.stay, reading% Bible.WordsOverWater.pentecost]⟩,
+  ⟨reading% Bible.FirstCorinthFarewell.itinerary, [reading% Bible.WordsOverWater.pentecost]⟩,
   ⟨reading% Bible.FirstCorinthFarewell.visits, []⟩,
   ⟨reading% Bible.FirstCorinthFarewell.visits, []⟩,
   ⟨reading% Bible.FirstCorinthFarewell.visits, []⟩,

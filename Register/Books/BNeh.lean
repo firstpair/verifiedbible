@@ -12,6 +12,7 @@ import Bible.HebrewsPriesthood
 import Bible.JordanHistory
 import Bible.LawAndHistory
 import Bible.NamesAtWater
+import Bible.NamesOfTheReturn
 import Bible.NationsAndExiles
 import Bible.NehemiahLaw
 import Bible.NehemiahWall
@@ -26,6 +27,7 @@ import Bible.TempleLots
 import Bible.TradeRoutes
 import Bible.VowAgreements
 import Bible.WaterReadings
+import Bible.WordsInTwoTongues
 
 namespace Bible.Register.BNeh
 
@@ -166,7 +168,7 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.flee, []⟩,
   ⟨reading% Bible.NehemiahWall.flee, []⟩,
   ⟨reading% Bible.NehemiahWall.flee, []⟩,
-  ⟨reading% Bible.NehemiahWall.fiftyTwo, []⟩,
+  ⟨reading% Bible.NehemiahWall.fiftyTwo, [reading% Bible.WordsInTwoTongues.elul]⟩,
   ⟨reading% Bible.NehemiahWall.fiftyTwo, []⟩,
   ⟨reading% Bible.NehemiahWall.fiftyTwo, []⟩,
   ⟨reading% Bible.NehemiahWall.fiftyTwo, [reading% Bible.ReturnAgreements.testimony]⟩,
@@ -180,7 +182,7 @@ def chapter7 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.sunHot, []⟩,
   ⟨reading% Bible.NehemiahWall.sunHot, []⟩,
   ⟨reading% Bible.NehemiahWall.people, []⟩,
-  ⟨reading% Bible.NehemiahWall.people, []⟩,
+  ⟨reading% Bible.NamesOfTheReturn.nehemias, [reading% Bible.NehemiahWall.people]⟩,
   ⟨reading% Bible.NehemiahWall.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.NehemiahWall.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.NehemiahWall.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
@@ -258,7 +260,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.GateAgreements.blessing, [reading% Bible.NehemiahLaw.midday, reading% Bible.RecordsAndPrayers.fromEternity]⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
-  ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
+  ⟨reading% Bible.NamesOfTheReturn.nehemias, [reading% Bible.NehemiahLaw.holyDay]⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, [reading% Bible.ReturnAgreements.portion]⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
@@ -274,8 +276,8 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.fourth, []⟩,
   ⟨reading% Bible.NehemiahLaw.fourth, []⟩,
   ⟨reading% Bible.NehemiahLaw.fourth, [reading% Bible.ReturnAgreements.fast]⟩,
-  ⟨reading% Bible.NehemiahLaw.fourth, [reading% Bible.ReturnAgreements.harm]⟩,
-  ⟨reading% Bible.NehemiahLaw.fourth, [reading% Bible.ReturnAgreements.answer]⟩,
+  ⟨reading% Bible.NamesOfTheReturn.bonni, [reading% Bible.NehemiahLaw.fourth, reading% Bible.ReturnAgreements.harm]⟩,
+  ⟨reading% Bible.NamesOfTheReturn.bonni, [reading% Bible.NehemiahLaw.fourth, reading% Bible.ReturnAgreements.answer]⟩,
   ⟨reading% Bible.NehemiahLaw.recalled, [reading% Bible.WaterReadings.west]⟩,
   ⟨reading% Bible.NehemiahLaw.recalled, []⟩,
   ⟨reading% Bible.NehemiahLaw.recalled, []⟩,
@@ -312,7 +314,7 @@ def chapter9 : Array Bundle := #[
 ]
 
 def chapter10 : Array Bundle := #[
-  ⟨reading% Bible.NehemiahLaw.first, []⟩,
+  ⟨reading% Bible.NamesOfTheReturn.nehemias, [reading% Bible.NehemiahLaw.first]⟩,
   ⟨reading% Bible.NehemiahLaw.first, []⟩,
   ⟨reading% Bible.NehemiahLaw.first, []⟩,
   ⟨reading% Bible.NehemiahLaw.first, []⟩,
@@ -398,8 +400,8 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, [reading% Bible.TempleLots.eighth]⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
-  ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
-  ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
+  ⟨reading% Bible.NamesOfTheReturn.idaia, [reading% Bible.NehemiahLaw.withZorobabel]⟩,
+  ⟨reading% Bible.NamesOfTheReturn.idaia, [reading% Bible.NehemiahLaw.withZorobabel]⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
   ⟨reading% Bible.NehemiahLaw.priests, []⟩,
@@ -411,9 +413,9 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
+  ⟨reading% Bible.NamesOfTheReturn.idaia, [reading% Bible.NehemiahLaw.recorded]⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
-  ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
-  ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
+  ⟨reading% Bible.NamesOfTheReturn.idaia, [reading% Bible.NehemiahLaw.recorded]⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
   ⟨reading% Bible.NehemiahLaw.recorded, []⟩,
@@ -464,8 +466,8 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.shut, [reading% Bible.TradeRoutes.marketDay]⟩,
   ⟨reading% Bible.NehemiahLaw.shut, [reading% Bible.TradeRoutes.marketDay]⟩,
   ⟨reading% Bible.NehemiahLaw.shut, []⟩,
-  ⟨reading% Bible.NehemiahLaw.halfSpeech, []⟩,
-  ⟨reading% Bible.NehemiahLaw.halfSpeech, []⟩,
+  ⟨reading% Bible.NehemiahLaw.halfSpeech, [reading% Bible.WordsInTwoTongues.hearing]⟩,
+  ⟨reading% Bible.NehemiahLaw.halfSpeech, [reading% Bible.WordsInTwoTongues.hearing]⟩,
   ⟨reading% Bible.NehemiahLaw.halfSpeech, []⟩,
   ⟨reading% Bible.NehemiahLaw.halfSpeech, []⟩,
   ⟨reading% Bible.NehemiahLaw.halfSpeech, []⟩,

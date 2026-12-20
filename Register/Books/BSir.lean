@@ -25,6 +25,7 @@ import Bible.StormWitnesses
 import Bible.TempleWaters
 import Bible.Unless
 import Bible.Wisdom
+import Bible.WisdomSpeakers
 import Bible.WisdomVoyage
 
 namespace Bible.Register.BSir
@@ -1730,13 +1731,13 @@ def chapter50 : Array Bundle := #[
   ⟨reading% Bible.SirachAncestors.congregation, []⟩,
   ⟨reading% Bible.SirachAncestors.twoAndThree, []⟩,
   ⟨reading% Bible.SirachAncestors.twoAndThree, []⟩,
-  ⟨reading% Bible.Households.patronymics, [reading% Bible.SirachAgreements.double, reading% Bible.SirachAgreements.nights, reading% Bible.SirachAgreements.attribution, reading% Bible.SirachAncestors.signature]⟩,
+  ⟨reading% Bible.Households.patronymics, [reading% Bible.SirachAgreements.double, reading% Bible.SirachAgreements.nights, reading% Bible.SirachAgreements.attribution, reading% Bible.SirachAncestors.signature, reading% Bible.WisdomSpeakers.signature]⟩,
   ⟨reading% Bible.SirachAncestors.signature, []⟩,
   ⟨reading% Bible.SirachAncestors.signature, []⟩
 ]
 
 def chapter51 : Array Bundle := #[
-  ⟨reading% Bible.Households.patronymics, [reading% Bible.SirachAncestors.signature, reading% Bible.SirachAncestors.flames]⟩,
+  ⟨reading% Bible.Households.patronymics, [reading% Bible.SirachAncestors.signature, reading% Bible.SirachAncestors.flames, reading% Bible.WisdomSpeakers.signature]⟩,
   ⟨reading% Bible.SirachAncestors.flames, []⟩,
   ⟨reading% Bible.SirachAncestors.flames, []⟩,
   ⟨reading% Bible.SirachAncestors.flames, []⟩,

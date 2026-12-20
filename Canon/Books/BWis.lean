@@ -240,7 +240,7 @@ def chapter10 : Chapter := #[
   ⟨"But when the unjust went away from her in his anger, he perished by the fury wherewith he murdered his brother.", [.«abel», .«cain»], []⟩, -- Wis.10.3
   ⟨"For whose cause, when water destroyed the earth, wisdom healed it again, directing the course of the just by contemptible wood.", [.«noah»], [.«Wells & water», .«Voyages in Wisdom», .«Noah’s Ark»]⟩, -- Wis.10.4
   ⟨"Moreover when the nations had conspired together to consent to wickedness, she knew the just, and preserved him without blame to God, and kept him strong against the compassion for his son.", [.«abraham», .«god», .«isaac», .«lord»], []⟩, -- Wis.10.5
-  ⟨"She delivered the just man who fled from the wicked that were perishing, when the fire came down upon Pentapolis:", [.«lot», .«pentapolis»], []⟩, -- Wis.10.6
+  ⟨"She delivered the just man who fled from the wicked that were perishing, when the fire came down upon Pentapolis:", [.«lot», .«pentapolis», .«pentapolis-plain»], []⟩, -- Wis.10.6
   ⟨"Whose land for a testimony of their wickedness is desolate, and smoketh to this day, and the trees bear fruits that ripen not, and a standing pillar of salt is a monument of an incredulous soul.", [.«a-wife-of-lot»], []⟩, -- Wis.10.7
   ⟨"For regarding not wisdom, they did not only slip in this, that they were ignorant of good things, but they left also unto men a memorial of their folly, so that in the things in which they sinned, they could not so much as lie hid.", [], []⟩, -- Wis.10.8
   ⟨"But wisdom hath delivered from sorrow them that attend upon her.", [], []⟩, -- Wis.10.9

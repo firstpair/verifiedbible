@@ -12,6 +12,7 @@ import Bible.Fleets
 import Bible.FourRivers
 import Bible.FurnaceAgreements
 import Bible.IsaiahTalmudOne
+import Bible.NamesInTheOracles
 import Bible.Readings
 import Bible.ReturnAgreements
 import Bible.ShipAccounts
@@ -583,7 +584,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.Bel.living, []⟩,
   ⟨reading% Bible.Bel.living, []⟩,
   ⟨reading% Bible.Bel.living, []⟩,
-  ⟨reading% Bible.Bel.pressure, []⟩,
+  ⟨reading% Bible.Bel.pressure, [reading% Bible.NamesInTheOracles.bel]⟩,
   ⟨reading% Bible.Bel.pressure, []⟩,
   ⟨reading% Bible.Bel.pressure, []⟩,
   ⟨reading% Bible.Bel.pressure, [reading% Bible.Bel.days, reading% Bible.DanielCourt.morning]⟩,

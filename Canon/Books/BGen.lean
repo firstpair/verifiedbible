@@ -1181,7 +1181,7 @@ def chapter36 : Chapter := #[
   ⟨"And these were the sons of Dison: Hamdan, and Eseban, and Jethram, and Charan.", [.«charan», .«cheran», .«dishon», .«dison», .«eseban», .«eshban», .«hamdan», .«hemdan», .«ithran-h3506g», .«jethram»], []⟩, -- Gen.36.26
   ⟨"These also were the sons of Eser: Balaan, and Zavan, and Acan.", [.«acan», .«akan», .«balaan», .«bilhan», .«eser», .«ezer», .«zaavan»], []⟩, -- Gen.36.27
   ⟨"And Disan had sons: Hus, and Aram.", [.«aran», .«disan», .«dishan», .«hus», .«uz-h5780i»], []⟩, -- Gen.36.28
-  ⟨"These were dukes of the Horrites: duke Lotan, duke Sobal, duke Sebeon, duke Ana,", [.«ana», .«horites», .«horrites», .«lotan», .«sebeon», .«shobal», .«sobal», .«zibeon»], []⟩, -- Gen.36.29
+  ⟨"These were dukes of the Horrites: duke Lotan, duke Sobal, duke Sebeon, duke Ana,", [.«ana», .«ana-seir», .«horites», .«horrites», .«lotan», .«sebeon», .«shobal», .«sobal», .«zibeon»], []⟩, -- Gen.36.29
   ⟨"Duke Dison, duke Eser, duke Disan: these were dukes of the Horrites that ruled in the land of Seir.", [.«disan», .«dishan», .«dishon», .«dison», .«eser», .«ezer», .«horites», .«horrites», .«seir», .«seir-douay»], []⟩, -- Gen.36.30
   ⟨"And the kings that ruled in the land of Edom, before the children of Israel had a king were these:", [.«edom», .«israel», .«israel-douay»], []⟩, -- Gen.36.31
   ⟨"Bela the son of Beor, and the name of his city Denaba.", [.«bela-h1106g», .«beor-h1160g», .«denaba», .«dinhabah», .«edom»], []⟩, -- Gen.36.32

@@ -7,8 +7,8 @@ namespace Bible.Canon
 namespace BEcc
 
 def chapter1 : Chapter := #[
-  ⟨"The words of Ecclesiastes, the son of David, king of Jerusalem.", [.«david», .«david-douay», .«ecclesiastes», .«jerusalem», .«jerusalem-douay»], []⟩, -- Ecc.1.1
-  ⟨"Vanity of vanities, said Ecclesiastes vanity of vanities, and all is vanity.", [.«ecclesiastes»], []⟩, -- Ecc.1.2
+  ⟨"The words of Ecclesiastes, the son of David, king of Jerusalem.", [.«david», .«david-douay», .«ecclesiastes», .«ecclesiastes-speaker», .«jerusalem», .«jerusalem-douay»], []⟩, -- Ecc.1.1
+  ⟨"Vanity of vanities, said Ecclesiastes vanity of vanities, and all is vanity.", [.«ecclesiastes», .«ecclesiastes-speaker»], []⟩, -- Ecc.1.2
   ⟨"What hath a man more of all his labour, that he taketh under the sun?", [], []⟩, -- Ecc.1.3
   ⟨"One generation passeth away, and another generation cometh: but the earth standeth for ever.", [], []⟩, -- Ecc.1.4
   ⟨"The sun riseth, and goeth down, and returneth to his place: and there rising again,", [], []⟩, -- Ecc.1.5
@@ -18,7 +18,7 @@ def chapter1 : Chapter := #[
   ⟨"What is it that hath been? the same thing that shall be. What is it that hath been done? the same that shall be done.", [], []⟩, -- Ecc.1.9
   ⟨"Nothing under the sun is new, neither is any man able to say: Behold this is new: for it hath already gone before in the ages that were before us.", [], []⟩, -- Ecc.1.10
   ⟨"There is no remembrance of former things: nor indeed of those things which hereafter are to come, shall there be any remembrance with them that shall be in the latter end.", [], []⟩, -- Ecc.1.11
-  ⟨"I Ecclesiastes was king over Israel in Jerusalem,", [.«ecclesiastes», .«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Ecc.1.12
+  ⟨"I Ecclesiastes was king over Israel in Jerusalem,", [.«ecclesiastes», .«ecclesiastes-speaker», .«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- Ecc.1.12
   ⟨"And I proposed in my mind to seek and search out wisely concerning all things that are done under the sun. This painful occupation hath God given to the children of men, to be exercised therein.", [.«god», .«lord»], []⟩, -- Ecc.1.13
   ⟨"I have seen all things that are done under the sun, and behold all is vanity, and vexation of spirit.", [], []⟩, -- Ecc.1.14
   ⟨"The perverse are hard to be corrected, and the number of fools is infinite.", [], []⟩, -- Ecc.1.15
@@ -165,7 +165,7 @@ def chapter7 : Chapter := #[
   ⟨"Much more than it was: it is a great depth, who shall find it out?", [], []⟩, -- Ecc.7.25
   ⟨"I have surveyed all things with my mind, to know, and consider, and seek out wisdom and reason: and to know the wickedness of the fool, and the error of the imprudent:", [], []⟩, -- Ecc.7.26
   ⟨"And I have found a woman more bitter than death, who is the hunter’s snare, and her heart is a net, and her hands are bands. He that pleaseth God shall escape from her: but he that is a sinner, shall be caught by her.", [.«god», .«lord»], []⟩, -- Ecc.7.27
-  ⟨"Lo this have I found, said Ecclesiastes, weighing one thing after another, that I might find out the account,", [.«ecclesiastes»], []⟩, -- Ecc.7.28
+  ⟨"Lo this have I found, said Ecclesiastes, weighing one thing after another, that I might find out the account,", [.«ecclesiastes», .«ecclesiastes-speaker»], []⟩, -- Ecc.7.28
   ⟨"Which yet my soul seeketh, and I have not found it. One man among a thousand I have found, a woman among them all I have not found.", [], []⟩, -- Ecc.7.29
   ⟨"Only this I have found, that God made man right, and he hath entangled himself with an infinity of questions. Who is as the wise man? and who hath known the resolution of the word?", [.«god», .«lord»], []⟩ -- Ecc.7.30
 ]
@@ -255,8 +255,8 @@ def chapter12 : Chapter := #[
   ⟨"And they shall fear high things, and they shall be afraid in the way, the almond tree shall flourish, the locust shall be made fat, and the caper tree shall be destroyed: because man shall go into the house of his eternity, and the mourners shall go round about in the street.", [], []⟩, -- Ecc.12.5
   ⟨"Before the silver cord be broken, and the golden fillet shrink back, and the pitcher be crushed at the fountain, and the wheel be broken upon the cistern,", [], [.«Wells & water», .«Wells of wisdom»]⟩, -- Ecc.12.6
   ⟨"And the dust return into its earth, from whence it was, and the spirit return to God, who gave it.", [.«god», .«lord»], []⟩, -- Ecc.12.7
-  ⟨"Vanity of vanities, said Ecclesiastes, and all things are vanity.", [.«ecclesiastes»], []⟩, -- Ecc.12.8
-  ⟨"And whereas Ecclesiastes was very wise, he taught the people, and declared the things that he had done: and seeking out, he set forth many parables.", [.«ecclesiastes»], []⟩, -- Ecc.12.9
+  ⟨"Vanity of vanities, said Ecclesiastes, and all things are vanity.", [.«ecclesiastes», .«ecclesiastes-speaker»], []⟩, -- Ecc.12.8
+  ⟨"And whereas Ecclesiastes was very wise, he taught the people, and declared the things that he had done: and seeking out, he set forth many parables.", [.«ecclesiastes», .«ecclesiastes-speaker»], []⟩, -- Ecc.12.9
   ⟨"He sought profitable words, and wrote words most right, and full of truth.", [], []⟩, -- Ecc.12.10
   ⟨"The words of the wise are as goads, and as nails deeply fastened in, which by the counsel of masters are given from one shepherd.", [], []⟩, -- Ecc.12.11
   ⟨"More than these, my son, require not. Of making many books there is no end: and much study is an affliction of the flesh.", [], []⟩, -- Ecc.12.12

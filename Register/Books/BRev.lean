@@ -39,6 +39,7 @@ import Bible.SecondCorinthRevelations
 import Bible.StormReadings
 import Bible.TradeRoutes
 import Bible.WaterWitnesses
+import Bible.WordsInTwoTongues
 
 namespace Bible.Register.BRev
 
@@ -364,7 +365,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.ApocalypseVials.way, [reading% Bible.ApocalypseVials.mouths]⟩,
   ⟨reading% Bible.ApocalypseVials.way, [reading% Bible.ApocalypseVials.mouths]⟩,
   ⟨reading% Bible.ApocalypseVials.watch, [reading% Bible.RevelationWarnings.watch]⟩,
-  ⟨reading% Bible.ApocalypseReadings.gathered, [reading% Bible.ApocalypseVials.way, reading% Bible.ApocalypseVials.watch]⟩,
+  ⟨reading% Bible.ApocalypseReadings.gathered, [reading% Bible.ApocalypseVials.way, reading% Bible.ApocalypseVials.watch, reading% Bible.WordsInTwoTongues.hebrewPlaces]⟩,
   ⟨reading% Bible.ApocalypseVials.sequence, [reading% Bible.ApocalypseVials.watch, reading% Bible.ApocalypseVials.earthquake]⟩,
   ⟨reading% Bible.ApocalypseVials.earthquake, []⟩,
   ⟨reading% Bible.ApocalypseVials.earthquake, []⟩,

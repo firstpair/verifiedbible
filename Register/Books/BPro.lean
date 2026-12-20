@@ -11,6 +11,7 @@ import Bible.FinalPsalmAgreements
 import Bible.Fleets
 import Bible.GateAndGiftAgreements
 import Bible.GenesisJosephAgreements
+import Bible.GrovesAndAltars
 import Bible.HallelAgreements
 import Bible.HolinessAgreements
 import Bible.HoseaAgreements
@@ -887,7 +888,7 @@ def chapter26 : Array Bundle := #[
   ⟨reading% Bible.ProverbsJudgmentAgreements.answerFool, [reading% Bible.ProverbsRulersAndFriends.selfEstimate]⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.misplacedHonour, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.misplacedHonour, []⟩,
-  ⟨reading% Bible.ProverbsRulersAndFriends.misplacedHonour, [reading% Bible.ProverbsSpeechAgreements.twoReports]⟩,
+  ⟨reading% Bible.GrovesAndAltars.mercury, [reading% Bible.ProverbsRulersAndFriends.misplacedHonour, reading% Bible.ProverbsSpeechAgreements.twoReports]⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.misplacedHonour, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.selfEstimate, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.selfEstimate, []⟩,

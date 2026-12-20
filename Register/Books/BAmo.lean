@@ -9,6 +9,7 @@ import Bible.AmosAgreements
 import Bible.AmosVisions
 import Bible.AmosVisionsNamed
 import Bible.BorderStreams
+import Bible.NamesInTheOracles
 import Bible.Nile
 import Bible.PropheticWaters
 import Bible.Readings
@@ -37,7 +38,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.AmosAddresses.edom, [reading% Bible.AmosVisions.fires]⟩,
   ⟨reading% Bible.Amos.refrain, [reading% Bible.AmosAddresses.gilead]⟩,
   ⟨reading% Bible.AmosVisions.fires, [reading% Bible.StormProphets.day]⟩,
-  ⟨reading% Bible.AmosVisions.fires, []⟩
+  ⟨reading% Bible.AmosVisions.fires, [reading% Bible.NamesInTheOracles.melchom]⟩
 ]
 
 def chapter2 : Array Bundle := #[
@@ -119,7 +120,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.Amos.offering, [reading% Bible.PropheticWaters.song]⟩,
   ⟨reading% Bible.Amos.offering, [reading% Bible.PropheticWaters.song]⟩,
   ⟨reading% Bible.AmosAddresses.wilderness, [reading% Bible.AmosVisions.desert, reading% Bible.AmosVisions.beyond]⟩,
-  ⟨reading% Bible.AmosVisions.beyond, []⟩,
+  ⟨reading% Bible.AmosVisions.beyond, [reading% Bible.NamesInTheOracles.tabernacleAndStar]⟩,
   ⟨reading% Bible.AmosVisions.beyond, []⟩
 ]
 

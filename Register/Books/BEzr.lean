@@ -12,6 +12,7 @@ import Bible.Gates
 import Bible.HebrewsPriesthood
 import Bible.IsaiahInDiscussion
 import Bible.LawAndHistory
+import Bible.NamesOfTheReturn
 import Bible.Parallels
 import Bible.Readings
 import Bible.RecordsAndPrayers
@@ -21,6 +22,7 @@ import Bible.ShoreBoundaries
 import Bible.TempleSpeakers
 import Bible.TempleWaters
 import Bible.TwoChroniclesCaptivity
+import Bible.WordsInTwoTongues
 
 namespace Bible.Register.BEzr
 
@@ -34,16 +36,16 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp]⟩,
   ⟨reading% Bible.EzraReturn.raised, []⟩,
   ⟨reading% Bible.EzraReturn.raised, []⟩,
-  ⟨reading% Bible.EzraReturn.raised, []⟩,
-  ⟨reading% Bible.EzraReturn.raised, []⟩,
+  ⟨reading% Bible.EzraReturn.raised, [reading% Bible.NamesOfTheReturn.gazabar]⟩,
+  ⟨reading% Bible.EzraReturn.raised, [reading% Bible.NamesOfTheReturn.gazabar, reading% Bible.NamesOfTheReturn.vessels]⟩,
   ⟨reading% Bible.EzraReturn.vesselsCount, []⟩,
   ⟨reading% Bible.EzraReturn.vesselsCount, []⟩,
-  ⟨reading% Bible.EzraReturn.vesselsCount, []⟩
+  ⟨reading% Bible.EzraReturn.vesselsCount, [reading% Bible.NamesOfTheReturn.vessels]⟩
 ]
 
 def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.leaders, []⟩,
-  ⟨reading% Bible.EzraReturn.leaders, []⟩,
+  ⟨reading% Bible.EzraReturn.leaders, [reading% Bible.NamesOfTheReturn.nehemias]⟩,
   ⟨reading% Bible.EzraReturn.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
@@ -77,9 +79,9 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.towns, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.towns, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.people, [reading% Bible.ReturnRolls.alignment, reading% Bible.ReturnRolls.towns, reading% Bible.ReturnRolls.balance, reading% Bible.ReturnRolls.assembly]⟩,
+  ⟨reading% Bible.EzraReturn.priests, [reading% Bible.NamesOfTheReturn.maasia, reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.priests, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.EzraReturn.priests, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
-  ⟨reading% Bible.EzraReturn.priests, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
+  ⟨reading% Bible.EzraReturn.priests, [reading% Bible.NamesOfTheReturn.maasia, reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.priests, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.fewLevites, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
   ⟨reading% Bible.EzraReturn.fewLevites, [reading% Bible.ReturnRolls.afterFamilies, reading% Bible.ReturnRolls.assembly]⟩,
@@ -116,7 +118,7 @@ def chapter2 : Array Bundle := #[
 
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
-  ⟨reading% Bible.EzraReturn.altarFirst, [reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.EzraReturn.altarFirst, [reading% Bible.NamesOfTheReturn.vessels, reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
@@ -137,9 +139,9 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.refused, [reading% Bible.ReturnAgreements.interference]⟩,
   ⟨reading% Bible.EzraReturn.refused, []⟩,
   ⟨reading% Bible.EzraReturn.allegation, [reading% Bible.ReturnAgreements.accusation]⟩,
-  ⟨reading% Bible.EzraReturn.allegation, []⟩,
-  ⟨reading% Bible.EzraReturn.allegation, []⟩,
-  ⟨reading% Bible.EzraReturn.allegation, []⟩,
+  ⟨reading% Bible.EzraReturn.allegation, [reading% Bible.WordsInTwoTongues.letter]⟩,
+  ⟨reading% Bible.EzraReturn.allegation, [reading% Bible.WordsInTwoTongues.letter]⟩,
+  ⟨reading% Bible.EzraReturn.allegation, [reading% Bible.WordsInTwoTongues.letter]⟩,
   ⟨reading% Bible.BeyondTheRiver.objection, [reading% Bible.EasternAgreements.designations, reading% Bible.EzraReturn.allegation]⟩,
   ⟨reading% Bible.BeyondTheRiver.objection, [reading% Bible.EzraReturn.allegation]⟩,
   ⟨reading% Bible.EzraReturn.allegation, []⟩,
@@ -171,9 +173,9 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.answer, []⟩,
   ⟨reading% Bible.EzraReturn.answer, []⟩,
   ⟨reading% Bible.EzraReturn.answer, []⟩,
-  ⟨reading% Bible.EzraReturn.answer, []⟩,
-  ⟨reading% Bible.EzraReturn.answer, []⟩,
-  ⟨reading% Bible.EzraReturn.answer, []⟩,
+  ⟨reading% Bible.EzraReturn.answer, [reading% Bible.NamesOfTheReturn.vessels]⟩,
+  ⟨reading% Bible.EzraReturn.answer, [reading% Bible.NamesOfTheReturn.vessels]⟩,
+  ⟨reading% Bible.EzraReturn.answer, [reading% Bible.NamesOfTheReturn.vessels]⟩,
   ⟨reading% Bible.BeyondTheRiver.archive, [reading% Bible.EzraReturn.answer]⟩
 ]
 
@@ -308,14 +310,14 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.EzraScribe.rain, []⟩,
   ⟨reading% Bible.EzraScribe.threeMonths, []⟩,
   ⟨reading% Bible.EzraScribe.threeMonths, []⟩,
-  ⟨reading% Bible.EzraScribe.threeMonths, []⟩,
+  ⟨reading% Bible.EzraScribe.threeMonths, [reading% Bible.NamesOfTheReturn.maasia]⟩,
   ⟨reading% Bible.EzraScribe.threeMonths, [reading% Bible.ReturnAgreements.ram]⟩,
   ⟨reading% Bible.EzraScribe.named, []⟩,
+  ⟨reading% Bible.EzraScribe.named, [reading% Bible.NamesOfTheReturn.maasia]⟩,
+  ⟨reading% Bible.EzraScribe.named, [reading% Bible.NamesOfTheReturn.maasia]⟩,
+  ⟨reading% Bible.EzraScribe.named, [reading% Bible.NamesOfTheReturn.twoWays]⟩,
   ⟨reading% Bible.EzraScribe.named, []⟩,
-  ⟨reading% Bible.EzraScribe.named, []⟩,
-  ⟨reading% Bible.EzraScribe.named, []⟩,
-  ⟨reading% Bible.EzraScribe.named, []⟩,
-  ⟨reading% Bible.EzraScribe.named, []⟩,
+  ⟨reading% Bible.EzraScribe.named, [reading% Bible.NamesOfTheReturn.twoWays]⟩,
   ⟨reading% Bible.EzraScribe.named, []⟩,
   ⟨reading% Bible.EzraScribe.named, []⟩,
   ⟨reading% Bible.EzraScribe.named, []⟩,

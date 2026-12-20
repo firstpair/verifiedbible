@@ -12,6 +12,7 @@ import Bible.JudithMarch
 import Bible.JudithSiege
 import Bible.JudithVictory
 import Bible.LawAndHistory
+import Bible.NamesInTheHeadings
 import Bible.NationsAndExiles
 import Bible.RedSea
 import Bible.SeaCrossings
@@ -82,8 +83,8 @@ def chapter3 : Array Bundle := #[
 def chapter4 : Array Bundle := #[
   ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.prepared]⟩,
   ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.prepared]⟩,
-  ⟨reading% Bible.JudithSiege.prepared, []⟩,
-  ⟨reading% Bible.JudithSiege.prepared, []⟩,
+  ⟨reading% Bible.JudithSiege.prepared, [reading% Bible.NamesInTheHeadings.highGround]⟩,
+  ⟨reading% Bible.JudithSiege.prepared, [reading% Bible.NamesInTheHeadings.highGround]⟩,
   ⟨reading% Bible.JudithMarch.plain, [reading% Bible.JudithSiege.prepared]⟩,
   ⟨reading% Bible.JudithSiege.prepared, []⟩,
   ⟨reading% Bible.JudithSiege.humbled, []⟩,
@@ -183,7 +184,7 @@ def chapter7 : Array Bundle := #[
 ]
 
 def chapter8 : Array Bundle := #[
-  ⟨reading% Bible.Households.ancestry, [reading% Bible.JudithMarch.twoOzias, reading% Bible.JudithSiege.widow]⟩,
+  ⟨reading% Bible.Households.ancestry, [reading% Bible.JudithMarch.twoOzias, reading% Bible.JudithSiege.widow, reading% Bible.NamesInTheHeadings.simeon]⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
   ⟨reading% Bible.JudithSiege.widow, []⟩,
@@ -220,9 +221,9 @@ def chapter8 : Array Bundle := #[
 ]
 
 def chapter9 : Array Bundle := #[
-  ⟨reading% Bible.JudithVictory.simeon, []⟩,
-  ⟨reading% Bible.JudithVictory.simeon, []⟩,
-  ⟨reading% Bible.JudithVictory.simeon, []⟩,
+  ⟨reading% Bible.JudithVictory.simeon, [reading% Bible.NamesInTheHeadings.simeon]⟩,
+  ⟨reading% Bible.JudithVictory.simeon, [reading% Bible.NamesInTheHeadings.simeon]⟩,
+  ⟨reading% Bible.JudithVictory.simeon, [reading% Bible.NamesInTheHeadings.simeon]⟩,
   ⟨reading% Bible.JudithVictory.simeon, []⟩,
   ⟨reading% Bible.JudithVictory.simeon, []⟩,
   ⟨reading% Bible.JudithMarch.twoCamps, [reading% Bible.JudithVictory.simeon, reading% Bible.JudithVictory.overwhelmed]⟩,

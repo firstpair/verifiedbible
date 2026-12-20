@@ -1,6 +1,6 @@
 """Check the name profiles, relationship graph and titled readings in Lean.
 
-Run after verify.py, canon.py and register.py. With --site PUBLIC also compare to
+Run after verify.py, canon.py, register.py and citations.py. With --site PUBLIC also compare to
 the reader. Only --generate writes declarations, using the reviewed site data.
 """
 import argparse
@@ -28,16 +28,24 @@ def site_data(site):
     names = json.loads((site/'names.json').read_text())
     episodes = json.loads((site/'waters.json').read_text())['readings']
     directory, _ = catalog.directory()
-    rows = {}
+    rows, readings = {}, []
+    refs = {p['id']: set(p['refs']) for p in names}
     for p in names:
         k = p['id']
         assert k not in rows and directory[k] == catalog.GROUPS[p['group']], k
         rows[k] = {f: p[f] for f in FIELDS + ['aliases', 'related']}
+        rows[k].update(lexical=p.get('lexical', ''), excludedBearers=p.get('excludedBearers', {}))
+        if directory[k] == 'spelling':
+            for ref in p['refs']:
+                omitted = rows[k]['excludedBearers'].get(ref, [])
+                keys = [other for other in p['related'].get('Bearers', [])
+                        if ref in refs[other] and other not in omitted]
+                readings.append((ref, k, keys))
     assert rows.keys() == directory.keys()
-    return rows, [(episode['title'], episode['refs']) for episode in episodes]
+    return rows, [(episode['title'], episode['refs']) for episode in episodes], sorted(readings)
 
 
-def validate(rows, items):
+def validate(rows, items, readings):
     directory, identities = catalog.directory()
     canon = json.loads(MANIFEST.read_text())
     assert rows.keys() == directory.keys() and len(rows) == canon['counts']['names']
@@ -52,6 +60,26 @@ def validate(rows, items):
             assert all(target in rows for target in targets), k
             relations.add(label)
             links += len(targets)
+    # Allow one spelling to have two bearers in a verse or to stand alone
+    # as a title. Every exception must remove an actual co-occurrence.
+    assigned, unassigned, skips, seen = set(), set(), set(), set()
+    for ref, key, bearers in readings:
+        assert directory[key] == 'spelling' and (ref, key) not in seen
+        seen.add((ref, key))
+        profile = rows[key]
+        if not bearers:
+            assert profile['lexical'], (ref, key)
+            unassigned.add(key)
+        for other in bearers:
+            assert other in profile['related']['Bearers'] and directory[other] != 'spelling'
+            assert other not in profile['excludedBearers'].get(ref, [])
+            assigned.add((key, other))
+        for other in profile['excludedBearers'].get(ref, []):
+            assert other in profile['related']['Bearers'] and bearers
+            skips.add((ref, key, other))
+    assert unassigned == {k for k, p in rows.items() if p['lexical']}
+    assert assigned == {(k, t) for k, p in rows.items() for t in p['related'].get('Bearers', [])}
+    assert len(skips) == sum(len(v) for p in rows.values() for v in p['excludedBearers'].values())
     assert len(items) == len({t for t, _ in items}) == canon['counts']['episodes']
     assert all(t and rr for t, rr in items)
     passages = [rr for _, rr in items]
@@ -59,11 +87,15 @@ def validate(rows, items):
     totals = dict(profiles=len(rows), shared=len(identities), relations=len(relations),
                   edges=links, aliases=sum(len(p['aliases']) for p in rows.values()),
                   spellingsWithBearers=sum('Bearers' in p['related'] for p in rows.values()),
+                  spellingOccurrences=len(readings), lexicalUses=sum(not ks for _, _, ks in readings),
+                  bearerLinks=sum(len(ks) for _, _, ks in readings), excludedLinks=len(skips),
+                  multipleBearers=sum(len(ks) > 1 for _, _, ks in readings),
                   episodes=len(items), **{k: sum(bool(p[k]) for p in rows.values())
                                           for k in ['he','el','strong']})
     def digest(value):
         return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
-    return dict(counts=totals, profilesSHA256=digest(rows), titlesSHA256=digest(items))
+    return dict(counts=totals, profilesSHA256=digest(rows), titlesSHA256=digest(items),
+                spellingSHA256=digest(readings))
 
 
 def profile(key, p):
@@ -78,8 +110,8 @@ def profile(key, p):
     return f'def «{key}» : Profile := ⟨' + ', '.join(fields) + '⟩'
 
 
-def render(rows, items):
-    info = validate(rows, items)
+def render(rows, items, readings):
+    info = validate(rows, items, readings)
     files = {}
     offsets = {}
     groups = defaultdict(list)
@@ -117,6 +149,22 @@ def render(rows, items):
                   'theorem passages : stories.map Episode.refs = Canon.episodes := by rfl',
                   '', 'end Bible.Concordance', ''])
     files[Path('Concordance/Stories.lean')] = '\n'.join(lines)
+    lines = [*HEADER.splitlines(), 'import Concordance.Index', 'import Canon.Keys',
+             '', 'namespace Bible.Concordance', 'open Canon', '',
+             'def lexicalNotes : List (Key × String) := [']
+    notes = [(key, p['lexical']) for key, p in sorted(rows.items()) if p['lexical']]
+    for i, (key, note) in enumerate(notes):
+        lines.append(f'  (.«{key}», {quote(note)})' + (']' if i+1 == len(notes) else ','))
+    lines.extend(['', 'def exclusions : List (Key × List (Ref × List Key)) := ['])
+    excluded = [(k, p['excludedBearers']) for k, p in sorted(rows.items()) if p['excludedBearers']]
+    for i, (key, ex) in enumerate(excluded):
+        lines.append(f'  (.«{key}», [')
+        for j, (ref, ks) in enumerate(sorted(ex.items())):
+            ids = ', '.join(f'.«{k}»' for k in ks)
+            lines.append(f'    ({as_ref(ref)}, [{ids}])' + ('])' if j+1 == len(ex) else ','))
+        lines[-1] += ']' if i+1 == len(excluded) else ','
+    lines.extend(['', 'end Bible.Concordance', ''])
+    files[Path('Concordance/Uses.lean')] = '\n'.join(lines)
     files[CHECKSUM] = json.dumps(info, indent=2) + '\n'
     return files, dict(counts=info['counts'], lines=offsets, titles=titles)
 
@@ -137,7 +185,7 @@ def compare(data, generate=False):
 def decode(out):
     """Reconstruct every profile and edge from the evaluated Lean declarations."""
     directory, identities = catalog.directory()
-    rows, items = {}, []
+    rows, items, readings = {}, [], []
     current = None
     for text in out.splitlines():
         mark, *fields = text.split('\t')
@@ -147,18 +195,29 @@ def decode(out):
             person = identities.get(key, 'bible/' + key) if group == 'person' else ''
             assert slug == person, (key, slug, person)
             values = dict(zip(FIELDS, terms[:len(FIELDS)], strict=True))
-            rows[key] = dict(**values, aliases=terms[len(FIELDS):], related={})
+            rows[key] = dict(**values, aliases=terms[len(FIELDS):], related={}, lexical='', excludedBearers={})
             current = key
         elif mark == 'R':
             owner, label, *targets = fields
             assert not items and owner == current and label not in rows[owner]['related']
             rows[owner]['related'][label] = targets
+        elif mark == 'L':
+            key, note = fields
+            assert note and not rows[key]['lexical']
+            rows[key]['lexical'] = note
+        elif mark == 'X':
+            key, ref, *targets = fields
+            assert targets and ref not in rows[key]['excludedBearers']
+            rows[key]['excludedBearers'][ref] = targets
+        elif mark == 'B':
+            ref, key, *targets = fields
+            readings.append((ref, key, targets))
         else:
             assert mark == 'E', mark
             title, *refs = fields
             items.append((title, refs))
     assert list(rows) == sorted(directory)
-    return rows, items
+    return rows, items, sorted(readings)
 
 
 def check_terms():
@@ -178,6 +237,7 @@ def check_terms():
 def check():
     compile_lean('Concordance/Index')
     compile_lean('Concordance/Stories')
+    compile_lean('Concordance/Uses')
     files = sorted(Path('Concordance/Names').glob('*.lean'))
     with ThreadPoolExecutor(max_workers=int(os.environ.get('BIBLE_JOBS', '2'))) as pool:
         for i, _ in enumerate(pool.map(compile_lean, [str(p.with_suffix('')) for p in files]), 1):
@@ -187,8 +247,8 @@ def check():
     compile_lean('Concordance')
     check_terms()
     out = subprocess.check_output(['lean', '--run', 'ConcordanceAudit.lean'], text=True)
-    rows, items = decode(out)
-    locations = compare((rows, items))
+    rows, items, readings = decode(out)
+    locations = compare((rows, items, readings))
     # Exercise a lookup with overlapping stories in the command-line reader.
     demo = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
                                     'Lookup.lean', 'verse', 'Act.27.27'], text=True)
@@ -218,6 +278,12 @@ def check():
     def query(*args):
         return subprocess.check_output(['lean', '-DwarningAsError=true', '--run', 'Lookup.lean', *args],
                                        text=True).splitlines()
+    assert query('bearers', 'bonni', 'Neh.9.4')[1::2] == ['bunni-h1138g']
+    assert query('bearers', 'bonni', 'Neh.9.5')[1::2] == ['bani']
+    assert query('bearers', 'melchia', 'Ezr.10.25')[1::2] == ['malchijah-h4441j', 'malchijah-h4441k']
+    assert query('bearers', 'simon-douay', 'Act.10.17')[1::2] == ['simon-g4613n']
+    emperor = query('bearers', 'caesar', 'Act.27.24')
+    assert emperor[0].startswith('0 indexed bearers') and 'imperial title' in emperor[1]
     morning = query('hebrew', 'Psa.5.4')
     assert morning[0] == '1 quotation check'
     second = query('quotations', 'Psa.5.5')

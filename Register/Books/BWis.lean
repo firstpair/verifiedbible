@@ -6,6 +6,7 @@ import Bible.Conditions
 import Bible.Fishing
 import Bible.Fleets
 import Bible.LakeNames
+import Bible.NamesInTheHeadings
 import Bible.NationsInSong
 import Bible.Readings
 import Bible.RedSea
@@ -261,9 +262,9 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.WisdomAndMemory.firstFamily, []⟩,
   ⟨reading% Bible.SirachAgreements.erasures, [reading% Bible.StormWitnesses.remnant, reading% Bible.WisdomAndCraft.twoPiecesOfWood, reading% Bible.WisdomAndMemory.firstFamily, reading% Bible.WisdomVoyage.objects]⟩,
   ⟨reading% Bible.WisdomAndMemory.theSon, []⟩,
-  ⟨reading% Bible.WisdomAndMemory.salt, []⟩,
-  ⟨reading% Bible.WisdomAndMemory.salt, []⟩,
-  ⟨reading% Bible.WisdomAndMemory.salt, []⟩,
+  ⟨reading% Bible.NamesInTheHeadings.fire, [reading% Bible.WisdomAndMemory.salt]⟩,
+  ⟨reading% Bible.NamesInTheHeadings.fire, [reading% Bible.WisdomAndMemory.salt]⟩,
+  ⟨reading% Bible.NamesInTheHeadings.fire, [reading% Bible.WisdomAndMemory.salt]⟩,
   ⟨reading% Bible.WisdomAndMemory.salt, []⟩,
   ⟨reading% Bible.WisdomAndMemory.journeyHome, []⟩,
   ⟨reading% Bible.WisdomAndMemory.journeyHome, []⟩,

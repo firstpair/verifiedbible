@@ -55,6 +55,7 @@ import Bible.MarkMountain
 import Bible.MarkTemple
 import Bible.MatthewAgreements
 import Bible.MicahAgreements
+import Bible.NamedOfferings
 import Bible.NazariteAgreements
 import Bible.Neighbour
 import Bible.NeighbourAgreements
@@ -670,7 +671,7 @@ def chapter18 : Array Bundle := #[
   ⟨reading% Bible.FieldAndHousehold.lifetime, []⟩,
   ⟨reading% Bible.FieldAndHousehold.anyAct, [reading% Bible.InspectionAgreements.warning]⟩,
   ⟨reading% Bible.FieldAndHousehold.anyAct, []⟩,
-  ⟨reading% Bible.ActsAgreements.moloch, [reading% Bible.AltarAndKinship.molekh, reading% Bible.FieldAndHousehold.anyAct]⟩,
+  ⟨reading% Bible.ActsAgreements.moloch, [reading% Bible.AltarAndKinship.molekh, reading% Bible.FieldAndHousehold.anyAct, reading% Bible.NamedOfferings.twoActs]⟩,
   ⟨reading% Bible.AltarAndKinship.grounds, [reading% Bible.FieldAndHousehold.anyAct, reading% Bible.GateAndGiftAgreements.clauses]⟩,
   ⟨reading% Bible.FieldAndHousehold.anyAct, []⟩,
   ⟨reading% Bible.FieldAndHousehold.anyAct, [reading% Bible.FieldAndHousehold.land]⟩,
@@ -724,10 +725,10 @@ def chapter19 : Array Bundle := #[
 
 def chapter20 : Array Bundle := #[
   ⟨reading% Bible.CampAndSanctuary.differentHearers, [reading% Bible.SeparationAndPriesthood.stranger]⟩,
-  ⟨reading% Bible.CampAndSanctuary.differentHearers, [reading% Bible.PriestlyAgreements.seed, reading% Bible.SeparationAndPriesthood.stranger]⟩,
-  ⟨reading% Bible.AtonementAgreements.impurities, [reading% Bible.PriestlyAgreements.seed]⟩,
-  ⟨reading% Bible.PriestlyAgreements.seed, [reading% Bible.SeparationAndPriesthood.neglect]⟩,
-  ⟨reading% Bible.PriestlyAgreements.kindred, [reading% Bible.SeparationAndPriesthood.neglect]⟩,
+  ⟨reading% Bible.CampAndSanctuary.differentHearers, [reading% Bible.NamedOfferings.twoActs, reading% Bible.PriestlyAgreements.seed, reading% Bible.SeparationAndPriesthood.stranger]⟩,
+  ⟨reading% Bible.AtonementAgreements.impurities, [reading% Bible.NamedOfferings.twoActs, reading% Bible.NamedOfferings.generations, reading% Bible.PriestlyAgreements.seed]⟩,
+  ⟨reading% Bible.NamedOfferings.generations, [reading% Bible.PriestlyAgreements.seed, reading% Bible.SeparationAndPriesthood.neglect]⟩,
+  ⟨reading% Bible.NamedOfferings.generations, [reading% Bible.PriestlyAgreements.kindred, reading% Bible.SeparationAndPriesthood.neglect]⟩,
   ⟨reading% Bible.SeparationAndPriesthood.diviners, []⟩,
   ⟨reading% Bible.SeparationAndPriesthood.sanctify, []⟩,
   ⟨reading% Bible.SeparationAndPriesthood.sanctify, []⟩,

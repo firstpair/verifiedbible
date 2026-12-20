@@ -17,6 +17,7 @@ import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.Unless
 import Bible.Waters
+import Bible.WordsOverWater
 
 namespace Bible.Register.B2Ma
 
@@ -488,7 +489,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.MachabeesPeace.testimony, []⟩,
   ⟨reading% Bible.MachabeesPeace.testimony, []⟩,
   ⟨reading% Bible.MachabeesPeace.testimony, []⟩,
-  ⟨reading% Bible.MachabeesPeace.horseman, []⟩,
+  ⟨reading% Bible.MachabeesPeace.horseman, [reading% Bible.WordsOverWater.pentecost]⟩,
   ⟨reading% Bible.MachabeesPeace.horseman, []⟩,
   ⟨reading% Bible.MachabeesPeace.horseman, []⟩,
   ⟨reading% Bible.MachabeesPeace.horseman, []⟩,

@@ -19,6 +19,7 @@ import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.LeviticalTowns
 import Bible.NamesAtWater
+import Bible.NamesInTheOracles
 import Bible.NationsInSong
 import Bible.Nile
 import Bible.OneChroniclesArk
@@ -776,7 +777,7 @@ def chapter19 : Array Bundle := #[
 
 def chapter20 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesHouse.crown, []⟩,
-  ⟨reading% Bible.OneChroniclesHouse.crown, []⟩,
+  ⟨reading% Bible.NamesInTheOracles.melchom, [reading% Bible.OneChroniclesHouse.crown]⟩,
   ⟨reading% Bible.OneChroniclesHouse.crown, []⟩,
   ⟨reading% Bible.OneChroniclesHouse.sixFingers, [reading% Bible.SamuelParallels.twoBattles]⟩,
   ⟨reading% Bible.OneChroniclesHouse.sixFingers, [reading% Bible.SamuelParallels.twoBattles]⟩,
