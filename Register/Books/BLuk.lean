@@ -59,6 +59,7 @@ import Bible.ShipAccounts
 import Bible.ShipNames
 import Bible.StormReadings
 import Bible.StormWitnesses
+import Bible.TempleLots
 import Bible.TobiasRoutes
 import Bible.Unless
 import Bible.VoyageToRome
@@ -74,11 +75,11 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.ActsUpperRoom.recipient, [reading% Bible.LukeVisits.order]⟩,
   ⟨reading% Bible.ActsUpperRoom.recipient, [reading% Bible.LukeVisits.order]⟩,
   ⟨reading% Bible.ActsUpperRoom.recipient, [reading% Bible.LukeVisits.order]⟩,
+  ⟨reading% Bible.LukeVisits.household, [reading% Bible.TempleLots.eighth]⟩,
   ⟨reading% Bible.LukeVisits.household, []⟩,
   ⟨reading% Bible.LukeVisits.household, []⟩,
-  ⟨reading% Bible.LukeVisits.household, []⟩,
-  ⟨reading% Bible.LukeVisits.incense, []⟩,
-  ⟨reading% Bible.LukeVisits.incense, []⟩,
+  ⟨reading% Bible.LukeVisits.incense, [reading% Bible.TempleLots.eighth]⟩,
+  ⟨reading% Bible.LukeVisits.incense, [reading% Bible.TempleLots.eighth]⟩,
   ⟨reading% Bible.LukeVisits.incense, []⟩,
   ⟨reading% Bible.LukeVisits.incense, []⟩,
   ⟨reading% Bible.LukeVisits.incense, []⟩,
@@ -92,7 +93,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Advent.doorway, [reading% Bible.LukeVisits.incense, reading% Bible.LukeVisits.interval]⟩,
   ⟨reading% Bible.LukeVisits.incense, [reading% Bible.LukeVisits.interval]⟩,
   ⟨reading% Bible.Advent.doorway, [reading% Bible.LukeVisits.incense, reading% Bible.LukeVisits.interval]⟩,
-  ⟨reading% Bible.LukeVisits.interval, [reading% Bible.LukeVisits.months]⟩,
+  ⟨reading% Bible.LukeVisits.interval, [reading% Bible.LukeVisits.months, reading% Bible.TempleLots.eighth]⟩,
   ⟨reading% Bible.Advent.months, [reading% Bible.LukeVisits.interval, reading% Bible.LukeVisits.months]⟩,
   ⟨reading% Bible.Advent.months, [reading% Bible.LukeVisits.months]⟩,
   ⟨reading% Bible.LukeVisits.months, [reading% Bible.LukeVisits.throne]⟩,
@@ -1300,5 +1301,9 @@ theorem aligned :
     volume.map Array.size = Canon.BLuk.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BLuk.volume volume = true := by
+  decide
 
 end Bible.Register.BLuk

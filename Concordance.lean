@@ -46,6 +46,20 @@ theorem mem_directArgumentsFor (term : String) (p : Profile) (r : Ref) (item : R
   simp only [directArgumentsFor, List.mem_filter, decide_eq_true_eq, mem_argumentsFor,
     directAt_iff, directNamed_iff, and_assoc]
 
+/-- Searching by any recorded term, including a Talmud slug or a source
+identifier, preserves direct coverage for people, peoples and places. -/
+theorem directArgumentsFor_iff (term : String) (p : Profile)
+    (hk : geographicOrPersonal p.key = true) (r : Ref) :
+    (∃ item, (p, r, item) ∈ directArgumentsFor term ∧ item.claim) ↔
+      (p, r) ∈ occurrences library directory term := by
+  rw [mem_occurrences, ← mem_byName, direct_coverage hk]
+  simp only [mem_directArgumentsFor, directAt_iff]
+  constructor
+  · rintro ⟨item, ⟨hp, ht, hi⟩, hc⟩
+    exact ⟨hp, ht, item, hi, hc⟩
+  · rintro ⟨hp, ht, item, hi, hc⟩
+    exact ⟨item, ⟨hp, ht, hi⟩, hc⟩
+
 theorem story_iff (episode : Episode) (r : Ref) :
     episode ∈ atAddress stories r ↔ episode ∈ stories ∧ episode.refs ∈ episodesAt r := by
   rw [mem_atAddress, mem_episodesAt, ← passages]
@@ -76,6 +90,19 @@ theorem mem_namedStories (term : String) (p : Profile) (s : Episode) :
   · rintro ⟨hp, ht, hs, hit⟩
     exact ⟨p, ⟨hp, ht⟩, s, ⟨hs, by rw [← passages]; exact List.mem_map_of_mem hs, hit⟩, rfl, rfl⟩
 
+/-- A matching story contains a proof whose claim uses this particular
+bearer's catalog constant at a verse tagged with the same name. -/
+theorem namedStories_direct (term : String) (p : Profile)
+    (hk : geographicOrPersonal p.key = true) (s : Episode) :
+    (p, s) ∈ namedStories term ↔ p ∈ directory ∧ term ∈ p.terms ∧ s ∈ stories ∧
+      ∃ r ∈ s.refs, ∃ item, (r, item) ∈ directAtWater p.key .«Story passages» ∧ item.claim := by
+  rw [mem_namedStories]
+  constructor
+  · rintro ⟨hp, ht, hs, r, hr, item, hi, _⟩
+    exact ⟨hp, ht, hs, r, hr, (direct_water_coverage hk _ r).mp ((mem_onPassages ..).mp hi).1⟩
+  · rintro ⟨hp, ht, hs, r, hr, item, hi, hc⟩
+    exact ⟨hp, ht, hs, r, hr, item, (List.mem_filter.mp hi).1, hc⟩
+
 theorem jonas_forms :
     "Jonas" ∈ Profiles.jonah.terms ∧ "יוֹנָה" ∈ Profiles.jonah.terms ∧
     "Ἰωνᾶς" ∈ Profiles.jonah.terms ∧ "H3124" ∈ Profiles.jonah.terms ∧
@@ -95,6 +122,21 @@ theorem two_jonas :
     (lookup library ⟨.Jhn,21,15⟩).map (fun line =>
       line.names.filter (fun k => [Profiles.jonah.key, Profiles.«john-g2491k».key].contains k)) =
         some [.«john-g2491k»] := by
+  decide
+
+/-- The same Strong number and Hebrew form are shared by the river
+and the spring. The two keys have different verse memberships. -/
+theorem two_gihons :
+    let river := Profiles.gihon
+    let spring := Profiles.«gihon-spring»
+    "H1521" ∈ river.terms ∧ "H1521" ∈ spring.terms ∧
+    river.hebrew = spring.hebrew ∧ river.key ≠ spring.key ∧
+    let sites := [river.key, spring.key]
+    let here := fun r => (lookup library r).map fun line =>
+      line.names.filter (fun k => sites.contains k)
+    here ⟨.Gen,2,13⟩ = some [river.key] ∧ here ⟨.Sir,24,37⟩ = some [river.key] ∧
+    here ⟨.«1Ki»,1,33⟩ = some [spring.key] ∧
+    here ⟨.«2Ch»,32,30⟩ = some [spring.key] := by
   decide
 
 theorem david_identity :

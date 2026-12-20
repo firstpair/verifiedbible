@@ -635,4 +635,8 @@ theorem aligned :
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
 
+theorem covered :
+    coversVolume Canon.B2Ma.volume volume = true := by
+  decide
+
 end Bible.Register.B2Ma

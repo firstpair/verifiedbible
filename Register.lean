@@ -129,36 +129,62 @@ theorem destination_on_board :
     have k := (directNamed_iff ..).mp ((same_direct_argument ..).mp h).1
     exact (by decide : Key.jonah ∉ (reading% Bible.Fleets.fare).keys) k.2.2
 
-
-/-- Keys representing individuals, peoples and places, as distinct from
-spelling headings and miscellaneous entries. -/
-def geographicOrPersonal : Key → Bool
-  | .person .. => true
-  | .entry e => match e.kind with
-    | .place | .people => true
-    | _ => false
-
 def namedProofsAt (r : Ref) : Bool :=
   match lookup library r with
   | none => false
-  | some v => v.names.all fun key =>
-    !geographicOrPersonal key || (arguments r).any (fun item => decide (key ∈ item.keys))
+  | some v => namesCovered v (arguments r)
+
+theorem namedProofsAt_iff (r : Ref) :
+    namedProofsAt r = true ↔ ∃ v, lookup library r = some v := by
+  cases h : lookup library r with
+  | none => simp [namedProofsAt, h]
+  | some v =>
+    rw [namedProofsAt, h]
+    exact ⟨fun _ => ⟨v, rfl⟩, fun _ => covers_lookup aligned covered h⟩
 
 theorem direct_at_indexed (r : Ref) (h : namedProofsAt r = true)
     {key : Key} (hk : geographicOrPersonal key = true) (hn : r ∈ byName library key) :
     ∃ item, item ∈ directAt key r ∧ item.claim := by
   obtain ⟨v, hv, member⟩ := (mem_byName ..).mp hn
   rw [namedProofsAt, hv] at h
+  change namesCovered v (arguments r) = true at h
   have ha := List.all_eq_true.mp h key member
   simp only [hk, Bool.not_true, Bool.false_or, List.any_eq_true, decide_eq_true_eq] at ha
   obtain ⟨item, hi, used⟩ := ha
   exact ⟨item, (directAt_iff ..).mpr ((directNamed_iff ..).mpr ⟨hn, hi, used⟩), item.proof⟩
 
-set_option maxRecDepth 16384 in
-set_option maxHeartbeats 16000000 in
+/-- Every individual, people or place indexed at an address occurs in the
+proposition of a checked theorem at precisely that address. -/
+theorem direct_coverage {key : Key} (hk : geographicOrPersonal key = true) (r : Ref) :
+    r ∈ byName library key ↔ ∃ item, (r, item) ∈ directNamed key ∧ item.claim := by
+  constructor
+  · intro hn
+    obtain ⟨v, hv, _⟩ := (mem_byName ..).mp hn
+    obtain ⟨item, hi, hc⟩ := direct_at_indexed r ((namedProofsAt_iff r).mpr ⟨v, hv⟩) hk hn
+    exact ⟨item, (directAt_iff ..).mp hi, hc⟩
+  · rintro ⟨item, hi, _⟩
+    exact ((directNamed_iff ..).mp hi).1
+
+/-- The same guarantee holds after filtering to any water topic. -/
+theorem direct_water_coverage {key : Key} (hk : geographicOrPersonal key = true)
+    (topic : Topic) (r : Ref) :
+    r ∈ atWater library key topic ↔
+    ∃ item, (r, item) ∈ directAtWater key topic ∧ item.claim := by
+  rw [same_verse]
+  constructor
+  · rintro ⟨hn, hw⟩
+    obtain ⟨item, hi, hc⟩ := (direct_coverage hk r).mp hn
+    have hm := (maritime_iff topic r item).mpr ⟨hw, ((directNamed_iff ..).mp hi).2.1⟩
+    exact ⟨item, (same_direct_argument ..).mpr ⟨hi, hm⟩, hc⟩
+  · rintro ⟨item, hi, _⟩
+    obtain ⟨hn, hw⟩ := (same_direct_argument ..).mp hi
+    exact ⟨((directNamed_iff ..).mp hn).1, ((maritime_iff ..).mp hw).1⟩
+
 theorem episodes_have_named_proofs :
     episodes.all (fun passage => passage.all namedProofsAt) = true := by
-  decide
+  refine List.all_eq_true.mpr fun passage hp => List.all_eq_true.mpr fun r hr => ?_
+  obtain ⟨v, h, _⟩ := (mem_byWater ..).mp ((episode_tag passage hp).2 r hr)
+  exact (namedProofsAt_iff r).mpr ⟨v, h⟩
 
 /-- For every indexed individual, people or place in an episode, each tagged
 verse has a proof using that very key. The use may be in a premise. -/
@@ -166,15 +192,6 @@ theorem episode_named_coverage {key : Key} (hk : geographicOrPersonal key = true
     {passage : List Ref} (hp : passage ∈ episodes) {r : Ref} (hr : r ∈ passage) :
     r ∈ byName library key ↔
     ∃ item, (r, item) ∈ directAtWater key .«Story passages» ∧ item.claim := by
-  constructor
-  · intro hn
-    have cov := List.all_eq_true.mp (List.all_eq_true.mp episodes_have_named_proofs passage hp) r hr
-    obtain ⟨item, hi, hc⟩ := direct_at_indexed r cov hk hn
-    have hd := (directAt_iff ..).mp hi
-    have hm := (maritime_iff .«Story passages» r item).mpr
-      ⟨(episode_tag passage hp).2 r hr, ((directNamed_iff ..).mp hd).2.1⟩
-    exact ⟨item, (same_direct_argument ..).mpr ⟨hd, hm⟩, hc⟩
-  · rintro ⟨item, h, _⟩
-    exact ((directNamed_iff ..).mp ((same_direct_argument ..).mp h).1).1
+  rw [← direct_water_coverage hk, same_verse, and_iff_left ((episode_tag passage hp).2 r hr)]
 
 end Bible.Register

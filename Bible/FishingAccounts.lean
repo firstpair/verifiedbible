@@ -26,9 +26,9 @@ theorem cedar (trees : Talmud.Person → Catalog.Entry → Prop)
     (animal : fish Catalog.solomon) : ∃ p, trees p Catalog.lebanon ∧ fish p := by
   exact ⟨_,plant,animal⟩
 
-/-! 2Ch.33.14 | david judah ophel fish-gate gihon | Which landmarks delimit the work outside the city of David?
+/-! 2Ch.33.14 | david judah ophel fish-gate gihon-spring | Which landmarks delimit the work outside the city of David?
 The wall west of Gihon runs from the Fish Gate around to Ophel. David identifies the city, and Juda gives the wider setting of the appointments. The two names serve different functions from the wall landmarks. -/
-theorem wall : [Catalog.«fish-gate».slug,Catalog.ophel.slug,Catalog.gihon.slug,Catalog.david.slug,Catalog.judah.slug].eraseDups.length = 5 := by
+theorem wall : [Catalog.«fish-gate».slug,Catalog.ophel.slug,Catalog.«gihon-spring».slug,Catalog.david.slug,Catalog.judah.slug].eraseDups.length = 5 := by
   decide
 
 /-! Neh.3.3 Zep.1.10 | senaah fish-gate second-quarter | Is the gate built by the sons of Asnaa also a source of the cry?

@@ -16,11 +16,13 @@ import Bible.NationsAndExiles
 import Bible.NehemiahLaw
 import Bible.NehemiahWall
 import Bible.Readings
+import Bible.RecordsAndPrayers
 import Bible.RedSea
 import Bible.Resettlement
 import Bible.ReturnAgreements
 import Bible.ReturnRolls
 import Bible.SeaCrossings
+import Bible.TempleLots
 import Bible.TradeRoutes
 import Bible.VowAgreements
 import Bible.WaterReadings
@@ -253,7 +255,7 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.GateAgreements.blessing, [reading% Bible.GateAgreements.interval, reading% Bible.Gates.meeting, reading% Bible.NehemiahLaw.midday]⟩,
   ⟨reading% Bible.NehemiahLaw.midday, []⟩,
   ⟨reading% Bible.NehemiahLaw.midday, []⟩,
-  ⟨reading% Bible.GateAgreements.blessing, [reading% Bible.NehemiahLaw.midday]⟩,
+  ⟨reading% Bible.GateAgreements.blessing, [reading% Bible.NehemiahLaw.midday, reading% Bible.RecordsAndPrayers.fromEternity]⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
   ⟨reading% Bible.NehemiahLaw.holyDay, []⟩,
@@ -394,7 +396,7 @@ def chapter12 : Array Bundle := #[
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
-  ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
+  ⟨reading% Bible.NehemiahLaw.withZorobabel, [reading% Bible.TempleLots.eighth]⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
   ⟨reading% Bible.NehemiahLaw.withZorobabel, []⟩,
@@ -481,5 +483,9 @@ theorem aligned :
     volume.map Array.size = Canon.BNeh.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BNeh.volume volume = true := by
+  decide
 
 end Bible.Register.BNeh

@@ -124,6 +124,7 @@ import Bible.SpringAgreements
 import Bible.Springs
 import Bible.StormWisdom
 import Bible.StormWitnesses
+import Bible.TempleWaters
 import Bible.TorahAgreements
 import Bible.TwoSamuelAgreements
 import Bible.Unless
@@ -189,7 +190,7 @@ def chapter2 : Array Bundle := #[
   ⟨reading% Bible.FourRivers.heads, [reading% Bible.FourRivers.wisdom, reading% Bible.GenesisHeadwaters.regions]⟩,
   ⟨reading% Bible.FourRivers.heads, [reading% Bible.FourRivers.wisdom, reading% Bible.FourRivers.order, reading% Bible.GenesisHeadwaters.regions, reading% Bible.SirachWaters.seasonsInOrder]⟩,
   ⟨reading% Bible.FourRivers.heads, [reading% Bible.GenesisHeadwaters.regions, reading% Bible.WellAgreements.gold]⟩,
-  ⟨reading% Bible.FourRivers.heads, [reading% Bible.FourRivers.wisdom, reading% Bible.FourRivers.order, reading% Bible.GenesisHeadwaters.regions, reading% Bible.SirachWaters.seasonsInOrder]⟩,
+  ⟨reading% Bible.FourRivers.heads, [reading% Bible.FourRivers.wisdom, reading% Bible.FourRivers.order, reading% Bible.GenesisHeadwaters.regions, reading% Bible.SirachWaters.seasonsInOrder, reading% Bible.TempleWaters.gihon]⟩,
   ⟨reading% Bible.FourRivers.heads, [reading% Bible.FourRivers.wisdom, reading% Bible.FourRivers.order, reading% Bible.FourRivers.tigris, reading% Bible.GenesisHeadwaters.regions, reading% Bible.SirachWaters.seasonsInOrder]⟩,
   ⟨reading% Bible.GenesisCreation.saveOne, [reading% Bible.GenesisHeadwaters.regions]⟩,
   ⟨reading% Bible.GenesisCreation.saveOne, [reading% Bible.GenesisCreation.oneNotAll]⟩,
@@ -1831,5 +1832,9 @@ theorem aligned :
     volume.map Array.size = Canon.BGen.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BGen.volume volume = true := by
+  decide
 
 end Bible.Register.BGen

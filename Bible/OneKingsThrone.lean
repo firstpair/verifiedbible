@@ -97,36 +97,36 @@ theorem swornAgain (oath : Talmud.Person → Talmud.Person → Talmud.Person →
     today Catalog.david = Catalog.solomon := by
   grind
 
-/-! 1Ki.1.32 1Ki.1.33 1Ki.1.34 1Ki.1.35 1Ki.1.36 1Ki.1.37 | david zadok nathan benaiah solomon gihon jehoiada-h3077g israel judah | Where was Solomon anointed?
+/-! 1Ki.1.32 1Ki.1.33 1Ki.1.34 1Ki.1.35 1Ki.1.36 1Ki.1.37 | david zadok nathan benaiah solomon gihon-spring jehoiada-h3077g israel judah | Where was Solomon anointed?
 David calls Sadoc, Nathan and Banaias. He gives the first two the task of anointing Solomon at Gihon. The appointment concerns both Israel and Juda. -/
 theorem anointers (call : Talmud.Person → List Talmud.Person)
     (anoint : Talmud.Person → Catalog.Entry → List Talmud.Person)
     (father : Talmud.Person → Talmud.Person)
     (overPeople : Talmud.Person → List Talmud.Person)
     (orders : call Catalog.david = [Catalog.zadok,Catalog.nathan,Catalog.benaiah])
-    (office : anoint Catalog.solomon Catalog.gihon = [Catalog.zadok,Catalog.nathan])
+    (office : anoint Catalog.solomon Catalog.«gihon-spring» = [Catalog.zadok,Catalog.nathan])
     (son : father Catalog.benaiah = Catalog.«jehoiada-h3077g»)
     (scope : overPeople Catalog.solomon = [Catalog.israel,Catalog.judah]) :
-    (anoint Catalog.solomon Catalog.gihon) = (call Catalog.david).take 2 ∧ (∃ p ∈ call Catalog.david, father p = Catalog.«jehoiada-h3077g» ∧ p ∉ anoint Catalog.solomon Catalog.gihon) ∧ (overPeople Catalog.solomon).Nodup := by
+    (anoint Catalog.solomon Catalog.«gihon-spring») = (call Catalog.david).take 2 ∧ (∃ p ∈ call Catalog.david, father p = Catalog.«jehoiada-h3077g» ∧ p ∉ anoint Catalog.solomon Catalog.«gihon-spring») ∧ (overPeople Catalog.solomon).Nodup := by
   rw [office,orders,scope]
   exact ⟨rfl,⟨Catalog.benaiah,by decide,son,by decide⟩,by decide⟩
 
-/-! 1Ki.1.38 1Ki.1.39 1Ki.1.40 | solomon gihon david zadok nathan benaiah cherethite pelethites jehoiada-h3077g | Who escorted Solomon, and when did the cry go up?
+/-! 1Ki.1.38 1Ki.1.39 1Ki.1.40 | solomon gihon-spring david zadok nathan benaiah cherethite pelethites jehoiada-h3077g | Who escorted Solomon, and when did the cry go up?
 Solomon rides David’s mule down to Gihon with Sadoc, Nathan, Banaias, the Cerethi and the Phelethi. Sadoc takes the horn of oil. The cry follows the anointing. -/
 theorem rang (down : Talmud.Person → Catalog.Entry)
     (mount : Talmud.Person → Talmud.Person)
     (escort : Talmud.Person → List Talmud.Person × List Catalog.Entry)
     (father : Talmud.Person → Talmud.Person)
     (anoint shout : Talmud.Person → Nat)
-    (way : down Catalog.solomon = Catalog.gihon ∧ mount Catalog.solomon = Catalog.david)
+    (way : down Catalog.solomon = Catalog.«gihon-spring» ∧ mount Catalog.solomon = Catalog.david)
     (company : escort Catalog.solomon = ([Catalog.zadok,Catalog.nathan,Catalog.benaiah],[Catalog.cherethite,Catalog.pelethites]))
     (son : father Catalog.benaiah = Catalog.«jehoiada-h3077g»)
     (joy : anoint Catalog.solomon < shout Catalog.solomon) :
-    down Catalog.solomon = Catalog.gihon ∧ mount Catalog.solomon = Catalog.david ∧ Catalog.«jehoiada-h3077g» ∈ (escort Catalog.solomon).1.map father ∧ (escort Catalog.solomon).2.length = 2 ∧ shout Catalog.solomon ≠ anoint Catalog.solomon := by
+    down Catalog.solomon = Catalog.«gihon-spring» ∧ mount Catalog.solomon = Catalog.david ∧ Catalog.«jehoiada-h3077g» ∈ (escort Catalog.solomon).1.map father ∧ (escort Catalog.solomon).2.length = 2 ∧ shout Catalog.solomon ≠ anoint Catalog.solomon := by
   rw [company]
   exact ⟨way.1,way.2,by simp [son],rfl,Ne.symm (Nat.ne_of_lt joy)⟩
 
-/-! 1Ki.1.41 1Ki.1.42 1Ki.1.43 1Ki.1.44 1Ki.1.45 1Ki.1.46 1Ki.1.47 1Ki.1.48 | joab jonathan-h3083i abiathar benaiah jehoiada-h3077g adonijah solomon david zadok nathan cherethite pelethites gihon israel | What did Jonathan report?
+/-! 1Ki.1.41 1Ki.1.42 1Ki.1.43 1Ki.1.44 1Ki.1.45 1Ki.1.46 1Ki.1.47 1Ki.1.48 | joab jonathan-h3083i abiathar benaiah jehoiada-h3077g adonijah solomon david zadok nathan cherethite pelethites gihon-spring israel | What did Jonathan report?
 Joab hears a trumpet. Jonathan son of Abiathar tells Adonias that David has had Solomon anointed at Gihon and seated on the throne. The report names the same escort. -/
 theorem appointed (father : Talmud.Person → Talmud.Person)
     (tells : Talmud.Person → Talmud.Person → Talmud.Person → Prop)
@@ -138,9 +138,9 @@ theorem appointed (father : Talmud.Person → Talmud.Person)
     (line : father Catalog.«jonathan-h3083i» = Catalog.abiathar ∧ father Catalog.benaiah = Catalog.«jehoiada-h3077g»)
     (news : tells Catalog.«jonathan-h3083i» Catalog.adonijah Catalog.solomon)
     (escort : sent Catalog.david = ([Catalog.zadok,Catalog.nathan,Catalog.benaiah],[Catalog.cherethite,Catalog.pelethites]))
-    (oil : anointed Catalog.solomon = Catalog.gihon)
+    (oil : anointed Catalog.solomon = Catalog.«gihon-spring»)
     (seat : king Catalog.israel = Catalog.solomon) :
-    hears Catalog.joab ∧ (∃ p, father p = Catalog.abiathar ∧ tells p Catalog.adonijah (king Catalog.israel)) ∧ anointed (king Catalog.israel) = Catalog.gihon ∧ (∃ p ∈ (sent Catalog.david).1, father p = Catalog.«jehoiada-h3077g») ∧ (sent Catalog.david).2.length = 2 := by
+    hears Catalog.joab ∧ (∃ p, father p = Catalog.abiathar ∧ tells p Catalog.adonijah (king Catalog.israel)) ∧ anointed (king Catalog.israel) = Catalog.«gihon-spring» ∧ (∃ p ∈ (sent Catalog.david).1, father p = Catalog.«jehoiada-h3077g») ∧ (sent Catalog.david).2.length = 2 := by
   rw [seat,escort]
   exact ⟨noise,⟨_,line.1,news⟩,oil,⟨Catalog.benaiah,by decide,line.2⟩,rfl⟩
 

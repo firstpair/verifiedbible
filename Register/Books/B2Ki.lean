@@ -5,6 +5,7 @@ import Bible.AdventAgreements
 import Bible.Agreements
 import Bible.BrookAgreements
 import Bible.BrookCrossings
+import Bible.ChronicleParallels
 import Bible.DoveAgreements
 import Bible.ErrorAgreements
 import Bible.Euphrates
@@ -28,6 +29,7 @@ import Bible.MegiddoLament
 import Bible.Parallels
 import Bible.PrayersAndKings
 import Bible.Readings
+import Bible.RecordsAndPrayers
 import Bible.RiversOfJudges
 import Bible.RoyalAgreements
 import Bible.SamuelWaters
@@ -37,6 +39,8 @@ import Bible.StormWisdom
 import Bible.StormWitnesses
 import Bible.TempleAgreements
 import Bible.TempleSea
+import Bible.TempleWaters
+import Bible.TwoChroniclesCaptivity
 import Bible.TwoKingsAgreements
 import Bible.TwoKingsElisha
 import Bible.TwoKingsExile
@@ -291,8 +295,8 @@ def chapter8 : Array Bundle := #[
   ⟨reading% Bible.ErrorAgreements.errorTerm, [reading% Bible.TwoKingsJehu.revolted]⟩,
   ⟨reading% Bible.TwoKingsJehu.revolted, []⟩,
   ⟨reading% Bible.TwoKingsJehu.revolted, []⟩,
-  ⟨reading% Bible.TwoKingsJehu.oneYear, [reading% Bible.TwoKingsJehu.mageddo]⟩,
-  ⟨reading% Bible.TwoKingsJehu.oneYear, []⟩,
+  ⟨reading% Bible.ChronicleParallels.ages, [reading% Bible.TwoKingsJehu.oneYear, reading% Bible.TwoKingsJehu.mageddo]⟩,
+  ⟨reading% Bible.ChronicleParallels.ages, [reading% Bible.TwoKingsJehu.oneYear]⟩,
   ⟨reading% Bible.TwoKingsJehu.oneYear, []⟩,
   ⟨reading% Bible.TwoKingsJehu.oneYear, []⟩,
   ⟨reading% Bible.TwoKingsJehu.oneYear, []⟩
@@ -693,7 +697,7 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsHezekiah.inMyDays, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.inMyDays, []⟩,
   ⟨reading% Bible.TwoKingsHezekiah.inMyDays, []⟩,
-  ⟨reading% Bible.SirachWaters.city, [reading% Bible.TwoKingsHezekiah.conduit]⟩,
+  ⟨reading% Bible.SirachWaters.city, [reading% Bible.TempleWaters.waterworks, reading% Bible.TwoKingsHezekiah.conduit]⟩,
   ⟨reading% Bible.TwoKingsHezekiah.conduit, []⟩
 ]
 
@@ -779,13 +783,13 @@ def chapter23 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.likeNone, []⟩,
   ⟨reading% Bible.TwoKingsExile.mageddo, []⟩,
   ⟨reading% Bible.Euphrates.place, [reading% Bible.MegiddoLament.twoKings, reading% Bible.MegiddoLament.journeys, reading% Bible.TwoKingsExile.inPeace, reading% Bible.TwoKingsExile.mageddo]⟩,
-  ⟨reading% Bible.MegiddoLament.journeys, [reading% Bible.TwoKingsExile.inPeace, reading% Bible.TwoKingsExile.mageddo, reading% Bible.TwoKingsExile.threeMonths]⟩,
-  ⟨reading% Bible.TempleAgreements.ages, [reading% Bible.TwoKingsExile.threeMonths, reading% Bible.TwoKingsExile.sedecias]⟩,
+  ⟨reading% Bible.MegiddoLament.journeys, [reading% Bible.RecordsAndPrayers.firstToReign, reading% Bible.TwoKingsExile.inPeace, reading% Bible.TwoKingsExile.mageddo, reading% Bible.TwoKingsExile.threeMonths]⟩,
+  ⟨reading% Bible.RecordsAndPrayers.firstToReign, [reading% Bible.TempleAgreements.ages, reading% Bible.TwoKingsExile.threeMonths, reading% Bible.TwoKingsExile.sedecias]⟩,
   ⟨reading% Bible.TwoKingsExile.threeMonths, []⟩,
   ⟨reading% Bible.TwoKingsExile.threeMonths, []⟩,
+  ⟨reading% Bible.RecordsAndPrayers.firstToReign, [reading% Bible.TwoKingsExile.threeMonths]⟩,
   ⟨reading% Bible.TwoKingsExile.threeMonths, []⟩,
-  ⟨reading% Bible.TwoKingsExile.threeMonths, []⟩,
-  ⟨reading% Bible.TempleAgreements.ages, [reading% Bible.TwoKingsExile.joakim, reading% Bible.TwoKingsExile.sedecias]⟩,
+  ⟨reading% Bible.RecordsAndPrayers.firstToReign, [reading% Bible.TempleAgreements.ages, reading% Bible.TwoKingsExile.joakim, reading% Bible.TwoKingsExile.sedecias]⟩,
   ⟨reading% Bible.TwoKingsExile.joakim, []⟩
 ]
 
@@ -797,7 +801,7 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.TwoKingsExile.rovers, []⟩,
   ⟨reading% Bible.TwoKingsExile.rovers, []⟩,
   ⟨reading% Bible.Euphrates.endpoints, [reading% Bible.TwoKingsExile.rovers]⟩,
-  ⟨reading% Bible.TwoKingsExile.joachin, []⟩,
+  ⟨reading% Bible.TwoChroniclesCaptivity.joachin, [reading% Bible.TwoKingsExile.joachin]⟩,
   ⟨reading% Bible.TwoKingsExile.joachin, []⟩,
   ⟨reading% Bible.TwoKingsExile.joachin, []⟩,
   ⟨reading% Bible.TwoKingsExile.joachin, []⟩,
@@ -853,5 +857,9 @@ theorem aligned :
     volume.map Array.size = Canon.B2Ki.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.B2Ki.volume volume = true := by
+  decide
 
 end Bible.Register.B2Ki

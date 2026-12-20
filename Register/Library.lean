@@ -230,4 +230,81 @@ theorem aligned : Aligned table library := by
   · exact BJud.aligned
   · exact BRev.aligned
 
+theorem covered : ∀ b, coversVolume (library b) (table b) = true := by
+  intro b
+  cases b
+  · exact BGen.covered
+  · exact BExo.covered
+  · exact BLev.covered
+  · exact BNum.covered
+  · exact BDeu.covered
+  · exact BJos.covered
+  · exact BJdg.covered
+  · exact BRut.covered
+  · exact B1Sa.covered
+  · exact B2Sa.covered
+  · exact B1Ki.covered
+  · exact B2Ki.covered
+  · exact B1Ch.covered
+  · exact B2Ch.covered
+  · exact BEzr.covered
+  · exact BNeh.covered
+  · exact BTob.covered
+  · exact BJdt.covered
+  · exact BEst.covered
+  · exact BJob.covered
+  · exact BPsa.covered
+  · exact BPro.covered
+  · exact BEcc.covered
+  · exact BSng.covered
+  · exact BWis.covered
+  · exact BSir.covered
+  · exact BIsa.covered
+  · exact BJer.covered
+  · exact BLam.covered
+  · exact BBar.covered
+  · exact BEzk.covered
+  · exact BDan.covered
+  · exact BHos.covered
+  · exact BJol.covered
+  · exact BAmo.covered
+  · exact BOba.covered
+  · exact BJon.covered
+  · exact BMic.covered
+  · exact BNam.covered
+  · exact BHab.covered
+  · exact BZep.covered
+  · exact BHag.covered
+  · exact BZec.covered
+  · exact BMal.covered
+  · exact B1Ma.covered
+  · exact B2Ma.covered
+  · exact BMat.covered
+  · exact BMrk.covered
+  · exact BLuk.covered
+  · exact BJhn.covered
+  · exact BAct.covered
+  · exact BRom.covered
+  · exact B1Co.covered
+  · exact B2Co.covered
+  · exact BGal.covered
+  · exact BEph.covered
+  · exact BPhp.covered
+  · exact BCol.covered
+  · exact B1Th.covered
+  · exact B2Th.covered
+  · exact B1Ti.covered
+  · exact B2Ti.covered
+  · exact BTit.covered
+  · exact BPhm.covered
+  · exact BHeb.covered
+  · exact BJas.covered
+  · exact B1Pe.covered
+  · exact B2Pe.covered
+  · exact B1Jn.covered
+  · exact B2Jn.covered
+  · exact B3Jn.covered
+  · exact BJud.covered
+  · exact BRev.covered
+
 end Bible.Register

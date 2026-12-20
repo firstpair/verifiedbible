@@ -27,17 +27,17 @@ theorem order : let retained := sirach.filter fun r => genesis.contains r
     retained.erase Catalog.gihon = genesis.erase Catalog.gihon := by
   decide
 
-/-! 1Ki.1.33 1Ki.1.38 1Ki.1.45 | gihon david solomon zadok nathan | What connects the instruction and the report at Gihon?
+/-! 1Ki.1.33 1Ki.1.38 1Ki.1.45 | gihon-spring david solomon zadok nathan | What connects the instruction and the report at Gihon?
 David names the destination, the party takes Solomon there and the report places the anointing there. Equality of those locations establishes agreement on the place of the ceremony, without identifying this spring with the river in Eden. -/
 theorem spring (ordered arrived anointed : Catalog.Entry)
-    (command : ordered = Catalog.gihon) (travel : arrived = Catalog.gihon)
-    (report : anointed = Catalog.gihon) : ordered = arrived ∧ arrived = anointed :=
+    (command : ordered = Catalog.«gihon-spring») (travel : arrived = Catalog.«gihon-spring»)
+    (report : anointed = Catalog.«gihon-spring») : ordered = arrived ∧ arrived = anointed :=
   ⟨command.trans travel.symm, travel.trans report.symm⟩
 
-/-! 2Ch.32.30 2Ch.33.14 | gihon hezekiah jerusalem | Does a change in the course of the water require a different name for the source?
+/-! 2Ch.32.30 2Ch.33.14 | gihon-spring hezekiah jerusalem | Does a change in the course of the water require a different name for the source?
 The first report describes a diversion and the second locates a wall relative to Gihon. Under the identification of the source in both accounts, the same landmark can have different outflow descriptions at different times. -/
 theorem landmark {Time Route : Type} (flow : Catalog.Entry → Time → Route) (a b : Time)
-    (changed : flow Catalog.gihon a ≠ flow Catalog.gihon b) :
+    (changed : flow Catalog.«gihon-spring» a ≠ flow Catalog.«gihon-spring» b) :
     a ≠ b ∧ ¬ ∀ r t u, flow r t = flow r u :=
   ⟨fun e => changed (e ▸ rfl), fun rule => changed (rule _ _ _)⟩
 

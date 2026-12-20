@@ -38,6 +38,7 @@ import Bible.ProverbsRulersAndFriends
 import Bible.ProverbsSpeechAgreements
 import Bible.ProverbsSpeechAndRule
 import Bible.Readings
+import Bible.RecordsAndPrayers
 import Bible.ReleaseAgreements
 import Bible.RomansAgreements
 import Bible.RomansService
@@ -846,7 +847,7 @@ def chapter24 : Array Bundle := #[
 ]
 
 def chapter25 : Array Bundle := #[
-  ⟨reading% Bible.ProverbsJudgmentAgreements.manasseh, [reading% Bible.ProverbsRulersAndFriends.copiedSayings]⟩,
+  ⟨reading% Bible.ProverbsJudgmentAgreements.manasseh, [reading% Bible.ProverbsRulersAndFriends.copiedSayings, reading% Bible.RecordsAndPrayers.laterReturn]⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.royalSearch, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.royalSearch, []⟩,
   ⟨reading% Bible.ProverbsRulersAndFriends.refining, []⟩,
@@ -1076,5 +1077,9 @@ theorem aligned :
     volume.map Array.size = Canon.BPro.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BPro.volume volume = true := by
+  decide
 
 end Bible.Register.BPro

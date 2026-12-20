@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BHag
 import Bible.Haggai
 import Bible.PropheticWaters
+import Bible.RecordsAndPrayers
 import Bible.ShoreAgreements
 import Bible.TempleSpeakers
 import Bible.Wisdom
@@ -13,7 +14,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.Haggai.priority, [reading% Bible.Haggai.dates, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.calendar, reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.Haggai.priority, [reading% Bible.Haggai.dates, reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.calendar, reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.Haggai.priority, []⟩,
   ⟨reading% Bible.Haggai.priority, [reading% Bible.TempleSpeakers.leaders]⟩,
   ⟨reading% Bible.Haggai.priority, []⟩,
@@ -24,7 +25,7 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Haggai.drought, []⟩,
   ⟨reading% Bible.Haggai.drought, []⟩,
   ⟨reading% Bible.Haggai.drought, []⟩,
-  ⟨reading% Bible.Haggai.response, [reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.Haggai.response, [reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.Haggai.response, [reading% Bible.TempleSpeakers.leaders]⟩,
   ⟨reading% Bible.Haggai.response, [reading% Bible.TempleSpeakers.leaders]⟩
 ]
@@ -64,5 +65,9 @@ theorem aligned :
     volume.map Array.size = Canon.BHag.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BHag.volume volume = true := by
+  decide
 
 end Bible.Register.BHag

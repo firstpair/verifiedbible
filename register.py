@@ -71,7 +71,9 @@ def render_book(book, chapters):
                 'theorem aligned :',
                 f'    volume.map Array.size = Canon.B{book}.volume.map Array.size := by',
                 '  rw [← Array.toList_inj, Array.toList_map, Array.toList_map]', '  rfl',
-                '', f'end Bible.Register.B{book}', ''])
+                '', 'theorem covered :',
+                f'    coversVolume Canon.B{book}.volume volume = true := by',
+                '  decide', '', f'end Bible.Register.B{book}', ''])
     return '\n'.join(out)
 
 
@@ -83,6 +85,9 @@ def render(data):
     out.extend(f'  | .«{b}» => B{b}.volume' for b in BOOKS)
     out.extend(['', 'theorem aligned : Aligned table library := by', '  intro b', '  cases b'])
     out.extend(f'  · exact B{b}.aligned' for b in BOOKS)
+    out.extend(['', 'theorem covered : ∀ b, coversVolume (library b) (table b) = true := by',
+                '  intro b', '  cases b'])
+    out.extend(f'  · exact B{b}.covered' for b in BOOKS)
     out.extend(['', 'end Bible.Register', ''])
     files[Path('Register/Library.lean')] = '\n'.join(out)
     return files
@@ -118,7 +123,7 @@ def compile_lean(module):
 
 
 def check_axioms():
-    checks = ['aligned']
+    checks = ['aligned', 'covered']
     for file in ['Register/Index.lean', 'Register.lean']:
         checks.extend(re.findall(r'^theorem (\w+)', Path(file).read_text(), re.M))
     names = ['Bible.Register.' + name for name in checks]

@@ -22,6 +22,7 @@ import Bible.SirachWaters
 import Bible.SirachWork
 import Bible.StormWisdom
 import Bible.StormWitnesses
+import Bible.TempleWaters
 import Bible.Unless
 import Bible.Wisdom
 import Bible.WisdomVoyage
@@ -840,7 +841,7 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.SirachSpeech.twoPromises, []⟩,
   ⟨reading% Bible.FourRivers.wisdom, [reading% Bible.FourRivers.order, reading% Bible.SirachWaters.seasonsInOrder, reading% Bible.SirachWaters.rivers]⟩,
   ⟨reading% Bible.FourRivers.wisdom, [reading% Bible.FourRivers.order, reading% Bible.JordanPoetry.harvest, reading% Bible.SirachWaters.seasonsInOrder, reading% Bible.SirachWaters.rivers]⟩,
-  ⟨reading% Bible.FourRivers.wisdom, [reading% Bible.FourRivers.order, reading% Bible.SirachWaters.seasonsInOrder, reading% Bible.SirachWaters.rivers]⟩,
+  ⟨reading% Bible.FourRivers.wisdom, [reading% Bible.FourRivers.order, reading% Bible.SirachWaters.seasonsInOrder, reading% Bible.SirachWaters.rivers, reading% Bible.TempleWaters.gihon]⟩,
   ⟨reading% Bible.SirachWaters.garden, []⟩,
   ⟨reading% Bible.SirachWaters.garden, []⟩,
   ⟨reading% Bible.SirachWaters.garden, []⟩,
@@ -1783,5 +1784,9 @@ theorem aligned :
     volume.map Array.size = Canon.BSir.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BSir.volume volume = true := by
+  decide
 
 end Bible.Register.BSir

@@ -24,6 +24,7 @@ import Bible.PreacherAgreements
 import Bible.PriestlyAgreements
 import Bible.PsalmsMemory
 import Bible.Readings
+import Bible.RecordsAndPrayers
 import Bible.RomansMission
 import Bible.RoyalAgreements
 import Bible.SamuelParallels
@@ -158,7 +159,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelHebron.twoCaptains, []⟩,
   ⟨reading% Bible.TwoSamuelHebron.twoCaptains, []⟩,
   ⟨reading% Bible.TwoSamuelHebron.twoCaptains, []⟩,
-  ⟨reading% Bible.TwoSamuelHebron.fiveYears, []⟩,
+  ⟨reading% Bible.RecordsAndPrayers.twoNames, [reading% Bible.TwoSamuelHebron.fiveYears]⟩,
   ⟨reading% Bible.TwoSamuelHebron.atNoon, []⟩,
   ⟨reading% Bible.TwoSamuelHebron.atNoon, []⟩,
   ⟨reading% Bible.TwoSamuelHebron.atNoon, []⟩,
@@ -282,7 +283,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelCovenant.oneLeft, []⟩,
   ⟨reading% Bible.TwoSamuelCovenant.oneLeft, []⟩,
   ⟨reading% Bible.TwoSamuelCovenant.deadDog, []⟩,
-  ⟨reading% Bible.TwoSamuelCovenant.deadDog, []⟩,
+  ⟨reading% Bible.RecordsAndPrayers.twoNames, [reading% Bible.TwoSamuelCovenant.deadDog]⟩,
   ⟨reading% Bible.Readings.table, [reading% Bible.TwoSamuelCovenant.deadDog]⟩,
   ⟨reading% Bible.TwoSamuelCovenant.deadDog, []⟩,
   ⟨reading% Bible.TwoSamuelCovenant.sibaHouse, []⟩,
@@ -822,5 +823,9 @@ theorem aligned :
     volume.map Array.size = Canon.B2Sa.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.B2Sa.volume volume = true := by
+  decide
 
 end Bible.Register.B2Sa

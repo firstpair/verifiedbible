@@ -35,6 +35,7 @@ import Bible.JudgesAbimelech
 import Bible.JudgesAgreements
 import Bible.LakeNames
 import Bible.LakesideAgreement
+import Bible.LeviticalTowns
 import Bible.NeighbourAgreements
 import Bible.OneKingsDynasties
 import Bible.Readings
@@ -638,9 +639,9 @@ def chapter20 : Array Bundle := #[
   ⟨reading% Bible.JoshuaCovenant.unawares, []⟩,
   ⟨reading% Bible.JoshuaCovenant.unawares, []⟩,
   ⟨reading% Bible.JoshuaCovenant.unawares, []⟩,
-  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.sixRefuge]⟩,
-  ⟨reading% Bible.BeyondJordan.refuge, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JordanLaw.refuge, reading% Bible.JoshuaCovenant.sixRefuge]⟩,
-  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.JoshuaCovenant.sixRefuge]⟩
+  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.sixRefuge, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩,
+  ⟨reading% Bible.BeyondJordan.refuge, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JordanLaw.refuge, reading% Bible.JoshuaCovenant.sixRefuge, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩,
+  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.JoshuaCovenant.sixRefuge, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩
 ]
 
 def chapter21 : Array Bundle := #[
@@ -652,37 +653,37 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.byFamily]⟩,
   ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.byFamily]⟩,
   ⟨reading% Bible.JoshuaCovenant.byFamily, []⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.nineFromTwo]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.nineFromTwo]⟩,
-  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.JoshuaCovenant.nineFromTwo]⟩,
-  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.JoshuaAgreements.hebron, reading% Bible.JoshuaCovenant.nineFromTwo, reading% Bible.JudgesAgreements.suburbs]⟩,
-  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.nineFromTwo]⟩,
-  ⟨reading% Bible.JoshuaCovenant.nineFromTwo, []⟩,
-  ⟨reading% Bible.JoshuaCovenant.nineFromTwo, []⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.nineFromTwo]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.aaronThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.aaronThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.aaronThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.caathTen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen]⟩,
-  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.caathTen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.gersonThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.gersonThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.gersonThirteen]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.merariTwelve]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.merariTwelve]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JordanLaw.refuge, reading% Bible.JoshuaCovenant.merariTwelve]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.merariTwelve]⟩,
-  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.merariTwelve]⟩,
-  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.JoshuaCovenant.fortyEight]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.nineFromTwo, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.nineFromTwo, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.JoshuaCovenant.nineFromTwo, reading% Bible.LeviticalTowns.fields, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.JoshuaAgreements.hebron, reading% Bible.JoshuaCovenant.nineFromTwo, reading% Bible.JudgesAgreements.suburbs, reading% Bible.LeviticalTowns.fields, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.fields, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.nineFromTwo, reading% Bible.LeviticalTowns.fields, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.JoshuaCovenant.nineFromTwo, [reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.JoshuaCovenant.nineFromTwo, [reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.nineFromTwo, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.aaronThirteen, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.aaronThirteen, reading% Bible.LeviticalTowns.aaron]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.aaronThirteen, reading% Bible.LeviticalTowns.aaron, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen, reading% Bible.LeviticalTowns.kohath]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.caathTen, reading% Bible.LeviticalTowns.kohath]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen, reading% Bible.LeviticalTowns.kohath]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen, reading% Bible.LeviticalTowns.kohath]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen, reading% Bible.LeviticalTowns.kohath]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.JoshuaCovenant.caathTen, reading% Bible.LeviticalTowns.kohath]⟩,
+  ⟨reading% Bible.FieldsAndCities.kohath, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.caathTen, reading% Bible.LeviticalTowns.kohath, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.gersonThirteen, reading% Bible.LeviticalTowns.gershon]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen, reading% Bible.LeviticalTowns.gershon]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen, reading% Bible.LeviticalTowns.gershon]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen, reading% Bible.LeviticalTowns.gershon]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.gersonThirteen, reading% Bible.LeviticalTowns.gershon]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.gersonThirteen, reading% Bible.LeviticalTowns.gershon]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.gersonThirteen, reading% Bible.LeviticalTowns.gershon, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.merariTwelve, reading% Bible.LeviticalTowns.merari]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.JoshuaCovenant.merariTwelve, reading% Bible.LeviticalTowns.merari]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JordanLaw.refuge, reading% Bible.JoshuaCovenant.merariTwelve, reading% Bible.LeviticalTowns.merari]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.merariTwelve, reading% Bible.LeviticalTowns.merari]⟩,
+  ⟨reading% Bible.FieldsAndCities.otherLots, [reading% Bible.FieldsAndCities.refuges, reading% Bible.JoshuaCovenant.merariTwelve, reading% Bible.LeviticalTowns.merari, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩,
+  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.JoshuaCovenant.fortyEight, reading% Bible.LeviticalTowns.six, reading% Bible.LeviticalTowns.fortyTwo]⟩,
   ⟨reading% Bible.JoshuaCovenant.fortyEight, []⟩,
   ⟨reading% Bible.JoshuaCovenant.fortyEight, []⟩,
   ⟨reading% Bible.JoshuaCovenant.fortyEight, []⟩,
@@ -789,5 +790,9 @@ theorem aligned :
     volume.map Array.size = Canon.BJos.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BJos.volume volume = true := by
+  decide
 
 end Bible.Register.BJos

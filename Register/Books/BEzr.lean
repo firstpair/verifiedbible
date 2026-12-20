@@ -3,6 +3,7 @@ import Register.Index
 import Canon.Books.BEzr
 import Bible.AlternativeAgreements
 import Bible.BeyondTheRiver
+import Bible.ChronicleParallels
 import Bible.Conclusions
 import Bible.EasternAgreements
 import Bible.EzraReturn
@@ -12,10 +13,13 @@ import Bible.HebrewsPriesthood
 import Bible.LawAndHistory
 import Bible.Parallels
 import Bible.Readings
+import Bible.RecordsAndPrayers
 import Bible.ReturnAgreements
 import Bible.ReturnRolls
 import Bible.ShoreBoundaries
 import Bible.TempleSpeakers
+import Bible.TempleWaters
+import Bible.TwoChroniclesCaptivity
 
 namespace Bible.Register.BEzr
 
@@ -23,10 +27,10 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.EzraReturn.goUp, []⟩,
-  ⟨reading% Bible.EzraReturn.goUp, []⟩,
-  ⟨reading% Bible.EzraReturn.goUp, [reading% Bible.ReturnAgreements.gathering]⟩,
-  ⟨reading% Bible.EzraReturn.goUp, []⟩,
+  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
+  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
+  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp, reading% Bible.ReturnAgreements.gathering, reading% Bible.TwoChroniclesCaptivity.cyrus]⟩,
+  ⟨reading% Bible.ChronicleParallels.proclamation, [reading% Bible.EzraReturn.goUp]⟩,
   ⟨reading% Bible.EzraReturn.raised, []⟩,
   ⟨reading% Bible.EzraReturn.raised, []⟩,
   ⟨reading% Bible.EzraReturn.raised, []⟩,
@@ -111,13 +115,13 @@ def chapter2 : Array Bundle := #[
 
 def chapter3 : Array Bundle := #[
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
-  ⟨reading% Bible.EzraReturn.altarFirst, [reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
+  ⟨reading% Bible.EzraReturn.altarFirst, [reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleSpeakers.leaders, reading% Bible.TempleSpeakers.descent]⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
   ⟨reading% Bible.EzraReturn.altarFirst, []⟩,
-  ⟨reading% Bible.EzraReturn.twenty, [reading% Bible.Gates.cedar, reading% Bible.ShoreBoundaries.cedar]⟩,
-  ⟨reading% Bible.EzraReturn.twenty, []⟩,
+  ⟨reading% Bible.EzraReturn.twenty, [reading% Bible.Gates.cedar, reading% Bible.ShoreBoundaries.cedar, reading% Bible.TempleWaters.timber]⟩,
+  ⟨reading% Bible.EzraReturn.twenty, [reading% Bible.RecordsAndPrayers.paternity, reading% Bible.TempleWaters.timber]⟩,
   ⟨reading% Bible.EzraReturn.twenty, []⟩,
   ⟨reading% Bible.EzraReturn.indistinct, []⟩,
   ⟨reading% Bible.EzraReturn.indistinct, []⟩,
@@ -340,5 +344,9 @@ theorem aligned :
     volume.map Array.size = Canon.BEzr.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BEzr.volume volume = true := by
+  decide
 
 end Bible.Register.BEzr

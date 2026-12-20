@@ -87,4 +87,43 @@ theorem readings_iff {table : Table} {corpus : Corpus} (aligned : Aligned table 
     · exact fun _ => ⟨_, rfl⟩
     · exact fun _ => ⟨group.first, List.mem_cons_self, group.first.proof⟩
 
+/-- Keys representing individuals, peoples and places, as distinct from
+spelling headings and miscellaneous entries. -/
+def geographicOrPersonal : Key → Bool
+  | .person .. => true
+  | .entry e => match e.kind with
+    | .place | .people => true
+    | _ => false
+
+def namesCovered (v : Verse) (items : List Reading) : Bool :=
+  v.names.all fun key =>
+    !geographicOrPersonal key || items.any (fun item => decide (key ∈ item.keys))
+
+/-- Check the keys against the arguments at the very same chapter and verse.
+The separate alignment proof ensures that neither zip can drop a row. -/
+def coversVolume (lines : Volume) (groups : Array (Array Bundle)) : Bool :=
+  (lines.toList.zip groups.toList).all fun ch =>
+    (ch.1.toList.zip ch.2.toList).all fun row => namesCovered row.1 row.2.all
+
+theorem pair_mem {α β : Type} {xs : Array α} {ys : Array β} {n : Nat} {x : α} {y : β}
+    (hx : xs[n]? = some x) (hy : ys[n]? = some y) :
+    (x, y) ∈ xs.toList.zip ys.toList := by
+  apply List.mem_of_getElem? (i := n)
+  rw [List.getElem?_zip_eq_some, Array.getElem?_toList, Array.getElem?_toList]
+  exact ⟨hx, hy⟩
+
+theorem covers_lookup {table : Table} {corpus : Corpus}
+    (aligned : Aligned table corpus)
+    (checked : ∀ b, coversVolume (corpus b) (table b) = true)
+    {r : Ref} {v : Verse} (h : lookup corpus r = some v) :
+    namesCovered v (readings table r) = true := by
+  obtain ⟨group, hg⟩ := (lookup_iff aligned r).mpr ⟨v, h⟩
+  rw [readings, hg]
+  rcases r with ⟨b, _ | c, _ | i⟩ <;> try contradiction
+  simp only [atRef, lookup, Option.bind_eq_some_iff] at h hg
+  obtain ⟨lines, hc, hv⟩ := h
+  obtain ⟨groups, hc', hi⟩ := hg
+  have ch := List.all_eq_true.mp (checked b) (lines, groups) (pair_mem hc hc')
+  exact List.all_eq_true.mp ch (v, group) (pair_mem hv hi)
+
 end Bible.Register

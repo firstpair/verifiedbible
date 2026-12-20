@@ -58,6 +58,7 @@ import Bible.JudgesAgreements
 import Bible.KingsAtSea
 import Bible.LakeNames
 import Bible.LawAndHistory
+import Bible.LeviticalTowns
 import Bible.MachabeesOpening
 import Bible.MarineAgreements
 import Bible.MoabRoll
@@ -1459,8 +1460,8 @@ def chapter35 : Array Bundle := #[
   ⟨reading% Bible.NumbersInheritance.levitesCities, [reading% Bible.RefugeAgreements.laundering]⟩,
   ⟨reading% Bible.NumbersInheritance.levitesCities, [reading% Bible.RefugeAgreements.karpef, reading% Bible.RefugeAgreements.fields, reading% Bible.RefugeAgreements.limits]⟩,
   ⟨reading% Bible.NumAgreements.corners, [reading% Bible.NumbersInheritance.levitesCities, reading% Bible.RefugeAgreements.fields, reading% Bible.RefugeAgreements.limits, reading% Bible.RefugeAgreements.thirdLoaf]⟩,
-  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.JoshuaCovenant.fortyEight, reading% Bible.NumbersInheritance.levitesCities]⟩,
-  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.NumbersInheritance.levitesCities]⟩,
+  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.JoshuaCovenant.fortyEight, reading% Bible.LeviticalTowns.fortyTwo, reading% Bible.NumbersInheritance.levitesCities]⟩,
+  ⟨reading% Bible.FieldsAndCities.refuges, [reading% Bible.LeviticalTowns.fortyTwo, reading% Bible.NumbersInheritance.levitesCities]⟩,
   ⟨reading% Bible.NumbersInheritance.levitesCities, []⟩,
   ⟨reading% Bible.NumbersInheritance.levitesCities, [reading% Bible.WaterAndBorders.refuge]⟩,
   ⟨reading% Bible.JordanLaw.refuge, [reading% Bible.WaterAndBorders.refuge]⟩,
@@ -1514,5 +1515,9 @@ theorem aligned :
     volume.map Array.size = Canon.BNum.volume.map Array.size := by
   rw [← Array.toList_inj, Array.toList_map, Array.toList_map]
   rfl
+
+theorem covered :
+    coversVolume Canon.BNum.volume volume = true := by
+  decide
 
 end Bible.Register.BNum

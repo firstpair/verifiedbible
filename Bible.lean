@@ -700,3 +700,8 @@ import Bible.SamuelParallels
 import Bible.RoyalDistricts
 import Bible.KingsAtSea
 import Bible.PrayersAndKings
+import Bible.LeviticalTowns
+import Bible.RecordsAndPrayers
+import Bible.TempleLots
+import Bible.ChronicleParallels
+import Bible.TempleWaters

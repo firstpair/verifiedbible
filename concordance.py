@@ -203,6 +203,12 @@ def check():
     assert hits[0] == f'{len(hits) - 1} direct proof links for jonah'
     assert 'Jon.1.3  Bible.ShipNames.destination' in hits
     assert 'Jon.1.3  Bible.Fleets.fare' not in hits
+    # A lexical identifier can refer to two geographically distinct keys.
+    sites = subprocess.check_output(['lean', '-DwarningAsError=true', '--run',
+                                     'Lookup.lean', 'name', 'H1521'], text=True).splitlines()
+    assert [line for line in sites if line.startswith('Verses (')] == [
+        'Verses (2) · Gen.2.13, Sir.24.37',
+        'Verses (5) · 1Ki.1.33, 1Ki.1.38, 1Ki.1.45, 2Ch.32.30, 2Ch.33.14']
     print('Checked concordance', locations['counts'])
 
 
