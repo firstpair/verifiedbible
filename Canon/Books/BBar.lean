@@ -116,7 +116,7 @@ def chapter4 : Chapter := #[
   ⟨"Give not thy honour to another, nor thy dignity to a strange nation.", [], []⟩, -- Bar.4.3
   ⟨"We are happy, O Israel: because the things that are pleasing to God, are made known to us.", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Bar.4.4
   ⟨"Be of good comfort, O people of God, the memorial of Israel:", [.«god», .«israel», .«israel-douay», .«lord»], []⟩, -- Bar.4.5
-  ⟨"You have been sold to the Gentiles, not for your destruction: but because you provoked God to wrath, you are delivered to your adversaries.", [.«god», .«lord»], []⟩, -- Bar.4.6
+  ⟨"You have been sold to the Gentiles, not for your destruction: but because you provoked God to wrath, you are delivered to your adversaries.", [.«gentile», .«god», .«lord»], []⟩, -- Bar.4.6
   ⟨"For you have provoked him who made you, the eternal God, offering sacrifice to devils, and not to God.", [.«god», .«lord»], []⟩, -- Bar.4.7
   ⟨"For you have forgotten God, who brought you up, and you have grieved Jerusalem that nursed you.", [.«god», .«jerusalem», .«jerusalem-douay», .«lord»], []⟩, -- Bar.4.8
   ⟨"For she saw the wrath of God coming upon you, and she said: Give ear, all you that dwell near Sion, for God hath brought upon me great mourning:", [.«god», .«jerusalem», .«lord», .«sion»], []⟩, -- Bar.4.9
@@ -165,7 +165,7 @@ def chapter5 : Chapter := #[
 def chapter6 : Chapter := #[
   ⟨"For the sins that you have committed before God, you shall be carried away captives into Babylon by Nabuchodonosor the king of Babylon.", [.«babylon», .«babylon-douay», .«god», .«lord», .«nabuchodonosor», .«nebuchadnezzar»], []⟩, -- Bar.6.1
   ⟨"And when you are come into Babylon, you shall be there many years, and for a long time, even to seven generations: and after that I will bring you away from thence with peace.", [.«babylon», .«babylon-douay»], []⟩, -- Bar.6.2
-  ⟨"But now, you shall see in Babylon gods of gold, and of silver, and of stone, and of wood borne upon shoulders, causing fear to the Gentiles.", [.«babylon», .«babylon-douay»], []⟩, -- Bar.6.3
+  ⟨"But now, you shall see in Babylon gods of gold, and of silver, and of stone, and of wood borne upon shoulders, causing fear to the Gentiles.", [.«babylon», .«babylon-douay», .«gentile»], []⟩, -- Bar.6.3
   ⟨"Beware therefore that you imitate not the doings of others, and be afraid, and the fear of them should seize upon you.", [], []⟩, -- Bar.6.4
   ⟨"But when you see the multitude behind, and before, adoring them, say you in your hearts: Thou oughtest to be adored, O Lord.", [.«lord», .«lord-douay»], []⟩, -- Bar.6.5
   ⟨"For my angel is with you: And I myself will demand an account of your souls.", [], []⟩, -- Bar.6.6

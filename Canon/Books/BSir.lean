@@ -327,7 +327,7 @@ def chapter10 : Chapter := #[
   ⟨"Therefore hath the Lord disgraced the assemblies of the wicked, and hath utterly destroyed them.", [.«lord», .«lord-douay»], []⟩, -- Sir.10.16
   ⟨"God hath overturned the thrones of proud princes, and hath set up the meek in their stead.", [.«god», .«lord»], []⟩, -- Sir.10.17
   ⟨"God hath made the roots of proud nations to wither, and hath planted the humble of these nations.", [.«god», .«lord»], []⟩, -- Sir.10.18
-  ⟨"The Lord hath overthrown the lands of the Gentiles, and hath destroyed them even to the foundation.", [.«lord», .«lord-douay»], []⟩, -- Sir.10.19
+  ⟨"The Lord hath overthrown the lands of the Gentiles, and hath destroyed them even to the foundation.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Sir.10.19
   ⟨"He hath made some of them to wither away, and hath destroyed them, and hath made the memory of them to cease from the earth.", [], []⟩, -- Sir.10.20
   ⟨"God hath abolished the memory of the proud, and hath preserved the memory of them that are humble in mind.", [.«god», .«lord»], []⟩, -- Sir.10.21
   ⟨"Pride was not made for men: nor wrath for the race of women.", [], []⟩, -- Sir.10.22
@@ -795,7 +795,7 @@ def chapter24 : Chapter := #[
   ⟨"From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him.", [], []⟩, -- Sir.24.14
   ⟨"And so was I established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Sir.24.15
   ⟨"And I took root in an honourable people, and in the portion of my God his inheritance, and my abode is in the full assembly of saints.", [.«god», .«lord»], []⟩, -- Sir.24.16
-  ⟨"I was exalted like a cedar in Libanus, and as a cypress tree on mount Sion.", [.«lebanon», .«libanus», .«sion»], []⟩, -- Sir.24.17
+  ⟨"I was exalted like a cedar in Libanus, and as a cypress tree on mount Sion.", [.«hermon-mount», .«lebanon», .«libanus», .«sion»], []⟩, -- Sir.24.17
   ⟨"I was exalted like a palm tree in Cades, and as a rose plant in Jericho:", [.«cades», .«jericho», .«jericho-douay», .«kadesh»], []⟩, -- Sir.24.18
   ⟨"As a fair olive tree in the plains, and as a plane tree by the water in the streets, was I exalted.", [], [.«Wells & water», .«Waters of Sirach»]⟩, -- Sir.24.19
   ⟨"I gave a sweet smell like cinnamon, and aromatical balm: I yielded a sweet odour like the best myrrh:", [], []⟩, -- Sir.24.20
@@ -1203,7 +1203,7 @@ def chapter35 : Chapter := #[
   ⟨"He that adoreth God with joy, shall be accepted, and his prayer shall approach even to the clouds.", [.«god», .«lord»], []⟩, -- Sir.35.20
   ⟨"The prayer of him that humbleth himself, shall pierce the clouds: and till it come nigh he will not be comforted: and he will not depart till the most High behold.", [], []⟩, -- Sir.35.21
   ⟨"And the Lord will not be slack, but will judge for the just, and will do judgment: and the Almighty will not have patience with them, that he may crush their back:", [.«almighty», .«lord», .«lord-douay»], []⟩, -- Sir.35.22
-  ⟨"And he will repay vengeance to the Gentiles, till he have taken away the multitude of the proud, and broken the sceptres of the unjust,", [], []⟩, -- Sir.35.23
+  ⟨"And he will repay vengeance to the Gentiles, till he have taken away the multitude of the proud, and broken the sceptres of the unjust,", [.«gentile»], []⟩, -- Sir.35.23
   ⟨"Till he have rendered to men according to their deeds: and according to the works of Adam, and according to his presumption,", [.«adam», .«adam-douay»], []⟩, -- Sir.35.24
   ⟨"Till he have judged the cause of his people, and he shall delight the just with his mercy.", [], []⟩, -- Sir.35.25
   ⟨"The mercy of God is beautiful in the time of affliction, as a cloud of rain in the time of drought.", [.«god», .«lord»], [.«Waters of Sirach»]⟩ -- Sir.35.26

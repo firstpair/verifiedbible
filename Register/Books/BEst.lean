@@ -12,6 +12,7 @@ import Bible.ExodusSanctuaryAgreements
 import Bible.FestivalAgreements
 import Bible.JudgesAgreements
 import Bible.LawAndHistory
+import Bible.NationsAndExiles
 import Bible.PreacherAgreements
 import Bible.ReadingAgreements
 import Bible.RomansAgreements
@@ -270,7 +271,7 @@ def chapter13 : Array Bundle := #[
   ⟨reading% Bible.EstherLetters.refusal, []⟩,
   ⟨reading% Bible.EstherLetters.refusal, []⟩,
   ⟨reading% Bible.EstherLetters.appeal, []⟩,
-  ⟨reading% Bible.EstherLetters.appeal, []⟩,
+  ⟨reading% Bible.EstherLetters.appeal, [reading% Bible.NationsAndExiles.speakers]⟩,
   ⟨reading% Bible.EstherLetters.appeal, []⟩,
   ⟨reading% Bible.EstherLetters.appeal, []⟩
 ]
@@ -284,8 +285,8 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.EstherLetters.distress, []⟩,
   ⟨reading% Bible.EstherLetters.distress, []⟩,
   ⟨reading% Bible.EstherLetters.petition, []⟩,
-  ⟨reading% Bible.EstherLetters.petition, []⟩,
-  ⟨reading% Bible.EstherLetters.petition, []⟩,
+  ⟨reading% Bible.EstherLetters.petition, [reading% Bible.NationsAndExiles.speakers]⟩,
+  ⟨reading% Bible.EstherLetters.petition, [reading% Bible.NationsAndExiles.speakers]⟩,
   ⟨reading% Bible.EstherLetters.petition, []⟩,
   ⟨reading% Bible.EstherLetters.petition, []⟩,
   ⟨reading% Bible.EstherLetters.petition, []⟩,

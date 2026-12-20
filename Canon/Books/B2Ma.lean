@@ -33,7 +33,7 @@ def chapter1 : Chapter := #[
   ⟨"And the prayer of Nehemias was after this manner: O Lord God, Creator of all things, dreadful and strong, just and merciful, who alone art the good king,", [.«god», .«lord», .«lord-douay», .«nehemiah», .«nehemias»], [.«Maccabean waterways»]⟩, -- 2Ma.1.24
   ⟨"Who alone art gracious, who alone art just, and almighty, and eternal, who deliverest Israel from all evil, who didst choose the fathers and didst sanctify them:", [.«israel», .«israel-douay»], [.«Maccabean waterways»]⟩, -- 2Ma.1.25
   ⟨"Receive the sacrifice for all thy people Israel, and preserve thy own portion, and sanctify it.", [.«israel», .«israel-douay»], [.«Maccabean waterways»]⟩, -- 2Ma.1.26
-  ⟨"Gather together our scattered people, deliver them that are slaves to the Gentiles, and look upon them that are despised and abhorred: that the Gentiles may know that thou art our God.", [.«god», .«lord»], [.«Maccabean waterways»]⟩, -- 2Ma.1.27
+  ⟨"Gather together our scattered people, deliver them that are slaves to the Gentiles, and look upon them that are despised and abhorred: that the Gentiles may know that thou art our God.", [.«gentile», .«god», .«lord»], [.«Maccabean waterways»]⟩, -- 2Ma.1.27
   ⟨"Punish them that oppress us, and that treat us injuriously with pride.", [], [.«Maccabean waterways»]⟩, -- 2Ma.1.28
   ⟨"Establish thy people in thy holy place, as Moses hath spoken.", [.«moses», .«moses-douay»], [.«Maccabean waterways»]⟩, -- 2Ma.1.29
   ⟨"And the priests sung hymns till the sacrifice was consumed.", [], [.«Maccabean waterways»]⟩, -- 2Ma.1.30
@@ -211,12 +211,12 @@ def chapter6 : Chapter := #[
   ⟨"But not long after the king sent a certain old man of Antioch, to compel the Jews to depart from the laws of their fathers and of God:", [.«antioch», .«antioch-douay», .«god», .«jews», .«judah», .«lord»], []⟩, -- 2Ma.6.1
   ⟨"And to defile the temple that was in Jerusalem, and to call it the temple of Jupiter Olympius: and that in Gazarim of Jupiter Hospitalis, according as they were that inhabited the place.", [.«gazarim», .«gerizim-mount», .«hospitalis», .«jerusalem», .«jerusalem-douay», .«jupiter», .«olympius», .«zeus»], []⟩, -- 2Ma.6.2
   ⟨"And very bad was this invasion of evils and grievous to all.", [], []⟩, -- 2Ma.6.3
-  ⟨"For the temple was full of the riot and revellings of the Gentiles: and of men lying with lewd women. And women thrust themselves of their accord into the holy places, and brought in things that were not lawful.", [], []⟩, -- 2Ma.6.4
+  ⟨"For the temple was full of the riot and revellings of the Gentiles: and of men lying with lewd women. And women thrust themselves of their accord into the holy places, and brought in things that were not lawful.", [.«gentile»], []⟩, -- 2Ma.6.4
   ⟨"The altar also was filled with unlawful things, which were forbidden by the laws.", [], []⟩, -- 2Ma.6.5
   ⟨"And neither were the sabbaths kept, nor the solemn days of the fathers observed, neither did any man plainly profess himself to be a Jew.", [.«jew», .«judah»], []⟩, -- 2Ma.6.6
   ⟨"But they were led by bitter constraint on the king’s birthday to the sacrifices: and when the feast of Bacchus was kept, they were compelled to go about crowned with ivy in honour of Bacchus.", [.«bacchus»], []⟩, -- 2Ma.6.7
-  ⟨"And there went out a decree into the neighbouring cities of the Gentiles, by the suggestion of the Ptolemeans, that they also should act in like manner against the Jews, to oblige them to sacrifice:", [.«jews», .«judah», .«ptolemeans»], []⟩, -- 2Ma.6.8
-  ⟨"And whosoever would not conform themselves to the ways of the Gentiles, should be put to death: then was misery to be seen.", [], []⟩, -- 2Ma.6.9
+  ⟨"And there went out a decree into the neighbouring cities of the Gentiles, by the suggestion of the Ptolemeans, that they also should act in like manner against the Jews, to oblige them to sacrifice:", [.«gentile», .«jews», .«judah», .«ptolemeans»], []⟩, -- 2Ma.6.8
+  ⟨"And whosoever would not conform themselves to the ways of the Gentiles, should be put to death: then was misery to be seen.", [.«gentile»], []⟩, -- 2Ma.6.9
   ⟨"For two women were accused to have circumcised their children: whom, when they had openly led about through the city with the infants hanging at their breasts, they threw down headlong from the walls.", [], []⟩, -- 2Ma.6.10
   ⟨"And others that had met together in caves that were near, and were keeping the sabbath day privately, being discovered by Philip, were burnt with fire, because they made a conscience to help themselves with their hands, by reason of the religious observance of the day.", [.«philip-douay», .«philip-phrygian»], []⟩, -- 2Ma.6.11
   ⟨"Now I beseech those that shall read this book, that they be not shocked at these calamities, but that they consider the things that happened, not as being for the destruction, but for the correction of our nation.", [], []⟩, -- 2Ma.6.12
@@ -400,8 +400,8 @@ def chapter10 : Chapter := #[
 
 def chapter11 : Chapter := #[
   ⟨"A short time after this Lysias the king’s lieutenant, and cousin, and who had chief charge over all the affairs, being greatly displeased with what had happened,", [.«lysias-douay», .«lysias-regent»], []⟩, -- 2Ma.11.1
-  ⟨"Gathered together fourscore thousand men, and all the horsemen, and came against the Jews, thinking to take the city, and make it a habitation of the Gentiles:", [.«jews», .«judah»], []⟩, -- 2Ma.11.2
-  ⟨"And to make a gain of the temple, as of the other temples of the Gentiles, and to set the high priesthood to sale every year:", [], []⟩, -- 2Ma.11.3
+  ⟨"Gathered together fourscore thousand men, and all the horsemen, and came against the Jews, thinking to take the city, and make it a habitation of the Gentiles:", [.«gentile», .«jews», .«judah»], []⟩, -- 2Ma.11.2
+  ⟨"And to make a gain of the temple, as of the other temples of the Gentiles, and to set the high priesthood to sale every year:", [.«gentile»], []⟩, -- 2Ma.11.3
   ⟨"Never considering the power of God, but puffed up in mind, and trusting in the multitude of his foot soldiers, and the thousands of his horsemen, and his fourscore elephants.", [.«god», .«lord»], []⟩, -- 2Ma.11.4
   ⟨"So he came into Judea, and approaching to Bethsura, which was in a narrow place, the space of five furlongs from Jerusalem, he laid siege to that fortress.", [.«beth-zur», .«bethsura», .«jerusalem», .«jerusalem-douay», .«judea», .«judea-douay»], []⟩, -- 2Ma.11.5
   ⟨"But when Machabeus and they that were with him, understood that the strong holds were besieged, they and all the people besought the Lord with lamentations and tears, that he would send a good angel to save Israel.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«machabeus»], []⟩, -- 2Ma.11.6
@@ -531,7 +531,7 @@ def chapter14 : Chapter := #[
   ⟨"Now when this man had spoken to this effect, the rest also of the king’s friends, who were enemies of Judas, incensed Demetrius against him.", [.«demetrius-douay», .«demetrius-seleucus», .«judas-douay», .«machabeus»], []⟩, -- 2Ma.14.11
   ⟨"And forthwith he sent Nicanor, the commander over the elephants, governor into Judea:", [.«judea», .«judea-douay», .«nicanor-douay», .«nicanor-ma»], []⟩, -- 2Ma.14.12
   ⟨"Giving him in charge, to take Judas himself: and disperse all them that were with him, and to make Alcimus the high priest of the great temple.", [.«alcimus», .«judas-douay», .«machabeus»], []⟩, -- 2Ma.14.13
-  ⟨"Then the Gentiles who had fled out of Judea from Judas, came to Nicanor by flocks, thinking the miseries and calamities of the Jews to be the welfare of their affairs.", [.«jews», .«judah», .«judas-douay», .«judea», .«judea-douay», .«machabeus», .«nicanor-douay», .«nicanor-ma»], []⟩, -- 2Ma.14.14
+  ⟨"Then the Gentiles who had fled out of Judea from Judas, came to Nicanor by flocks, thinking the miseries and calamities of the Jews to be the welfare of their affairs.", [.«gentile», .«jews», .«judah», .«judas-douay», .«judea», .«judea-douay», .«machabeus», .«nicanor-douay», .«nicanor-ma»], []⟩, -- 2Ma.14.14
   ⟨"Now when the Jews heard of Nicanor’s coming, and that the nations were assembled against them, they cast earth upon their heads, and made supplication to him, who chose his people to keep them for ever, and who protected his portion by evident signs.", [.«jews», .«judah», .«nicanor-douay», .«nicanor-ma»], []⟩, -- 2Ma.14.15
   ⟨"Then at the commandment of their captain, they forthwith removed from the place where they were, and went to the town of Dessau, to meet them.", [.«dessau»], []⟩, -- 2Ma.14.16
   ⟨"Now Simon the brother of Judas had joined battle with Nicanor, but was frightened with the sudden coming of the adversaries.", [.«judas-douay», .«machabeus», .«nicanor-douay», .«nicanor-ma», .«simon-douay», .«simon-thasi»], []⟩, -- 2Ma.14.17
@@ -576,7 +576,7 @@ def chapter15 : Chapter := #[
   ⟨"But Machabeus ever trusted with all hope that God would help them.", [.«god», .«lord», .«machabeus»], []⟩, -- 2Ma.15.7
   ⟨"And he exhorted his people not to fear the coming of the nations, but to remember the help they had before received from heaven, and now to hope for victory from the Almighty.", [.«almighty»], []⟩, -- 2Ma.15.8
   ⟨"And speaking to them out of the law, and the prophets, and withal putting them in mind of the battles they had fought before, he made them more cheerful:", [], []⟩, -- 2Ma.15.9
-  ⟨"Then after he had encouraged them, he shewed withal the falsehood of the Gentiles, and their breach of oaths.", [], []⟩, -- 2Ma.15.10
+  ⟨"Then after he had encouraged them, he shewed withal the falsehood of the Gentiles, and their breach of oaths.", [.«gentile»], []⟩, -- 2Ma.15.10
   ⟨"So he armed every one of them, not with defence of shield and spear, but with very good speeches and exhortations, and told them a dream worthy to be believed, whereby he rejoiced them all.", [], []⟩, -- 2Ma.15.11
   ⟨"Now the vision was in this manner: Onias who had been high priest, a good and virtuous man, modest in his looks, gentle in his manners, and graceful in his speech, and who from a child was exercised in virtues, holding up his hands, prayed for all the people of the Jews:", [.«jews», .«judah», .«onias», .«onias-temple»], []⟩, -- 2Ma.15.12
   ⟨"After this there appeared also another man, admirable for age, and glory, and environed with great beauty and majesty:", [], []⟩, -- 2Ma.15.13

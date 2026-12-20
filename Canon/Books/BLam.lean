@@ -7,7 +7,7 @@ namespace Bible.Canon
 namespace BLam
 
 def chapter1 : Chapter := #[
-  ⟨"Aleph. How doth the city sit solitary that was full of people! how is the mistress of the Gentiles become as a widow: the princes of provinces made tributary!", [], []⟩, -- Lam.1.1
+  ⟨"Aleph. How doth the city sit solitary that was full of people! how is the mistress of the Gentiles become as a widow: the princes of provinces made tributary!", [.«gentile»], []⟩, -- Lam.1.1
   ⟨"Beth. Weeping she hath wept in the night, and her tears are on her cheeks: there is none to comfort her among all them that were dear to her: all her friends have despised her, and are become her enemies.", [], []⟩, -- Lam.1.2
   ⟨"Ghimel. Juda hath removed her dwelling place because of her affliction, and the greatness of her bondage: she hath dwelt among the nations, and she hath found no rest: all her persecutors have taken her in the midst of straits.", [.«juda», .«judah»], []⟩, -- Lam.1.3
   ⟨"Daleth. The ways of Sion mourn, because there are none that come to the solemn feast: all her gates are broken down: her priests sigh: her virgins are in affliction, and she is oppressed with bitterness.", [.«jerusalem», .«sion»], []⟩, -- Lam.1.4
@@ -16,7 +16,7 @@ def chapter1 : Chapter := #[
   ⟨"Zain. Jerusalem hath remembered the days of her affliction, and prevarication of all her desirable things which she had from the days of old, when her people fell in the enemy’s hand, and there was no helper: the enemies have seen her, and have mocked at her sabbaths.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Lam.1.7
   ⟨"Heth. Jerusalem hath grievously sinned, therefore is she become unstable: all that honoured her have despised her, because they have seen her shame: but she sighed and turned backward.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Lam.1.8
   ⟨"Teth. Her filthiness is on her feet, and she hath not remembered her end: she is wonderfully cast down, not having a comforter: behold, O Lord, my affliction, because the enemy is lifted up.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.9
-  ⟨"Jod. The enemy hath put out his hand to all her desirable things: for she hath seen the Gentiles enter into her sanctuary, of whom thou gavest commandment that they should not enter into thy church.", [], []⟩, -- Lam.1.10
+  ⟨"Jod. The enemy hath put out his hand to all her desirable things: for she hath seen the Gentiles enter into her sanctuary, of whom thou gavest commandment that they should not enter into thy church.", [.«gentile»], []⟩, -- Lam.1.10
   ⟨"Caph. All her people sigh, they seek bread: they have given all their precious things for food to relieve the soul: see, O Lord, and consider, for I am become vile.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.11
   ⟨"Lamed. O all ye that pass by the way, attend, and see if there be any sorrow like to my sorrow: for he hath made a vintage of me, as the Lord spoke in the day of his fierce anger.", [.«lord», .«lord-douay»], []⟩, -- Lam.1.12
   ⟨"Mem. From above he hath sent fire into my bones, and hath chastised me: he hath spread a net for my feet, he hath turned me back: he hath made me desolate, wasted with sorrow all the day long.", [], []⟩, -- Lam.1.13
@@ -140,12 +140,12 @@ def chapter4 : Chapter := #[
   ⟨"Lamed. The kings of the earth, and all the inhabitants of the world would not have believed, that the adversary and the enemy should enter in by the gates of Jerusalem.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Lam.4.12
   ⟨"Mem. For the sins of her prophets, and the iniquities of her priests, that have shed the blood of the just in the midst of her.", [], []⟩, -- Lam.4.13
   ⟨"Nun. They have wandered as blind men in the streets, they were defiled with blood: and when they could not help walking in it, they held up their skirts.", [], []⟩, -- Lam.4.14
-  ⟨"Samech. Depart you that are defiled, they cried out to them: Depart, get ye hence, touch not: for they quarrelled, and being removed, they said among the Gentiles: He will no more dwell among them.", [], []⟩, -- Lam.4.15
+  ⟨"Samech. Depart you that are defiled, they cried out to them: Depart, get ye hence, touch not: for they quarrelled, and being removed, they said among the Gentiles: He will no more dwell among them.", [.«gentile»], []⟩, -- Lam.4.15
   ⟨"Phe. The face of the Lord hath divided them, he will no more regard them: they respected not the persons of the priests, neither had they pity on the ancient.", [.«lord», .«lord-douay»], []⟩, -- Lam.4.16
   ⟨"Ain. While we were yet standing, our eyes failed, expecting help for us in vain, when we looked attentively towards a nation that was not able to save.", [], []⟩, -- Lam.4.17
   ⟨"Sade. Our steps have slipped in the way of our streets, our end draweth near: our days are fulfilled, for our end is come.", [], []⟩, -- Lam.4.18
   ⟨"Coph. Our persecutors were swifter than the eagles of the air: they pursued us upon the mountains, they lay in wait for us in the wilderness.", [], []⟩, -- Lam.4.19
-  ⟨"Res. The breath of our mouth, Christ the Lord, is taken in our sins: to whom we said: Under thy shadow we shall live among the Gentiles.", [.«lord», .«lord-douay»], []⟩, -- Lam.4.20
+  ⟨"Res. The breath of our mouth, Christ the Lord, is taken in our sins: to whom we said: Under thy shadow we shall live among the Gentiles.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Lam.4.20
   ⟨"Sin. Rejoice, and be glad, O daughter of Edom, that dwellest in the land of Hus: to thee also shall the cup come, thou shalt be made drunk, and naked.", [.«edom», .«hus», .«uz»], []⟩, -- Lam.4.21
   ⟨"Thau. Thy iniquity is accomplished, O daughter of Sion, he will no more carry thee away into captivity: he visited thy iniquity, O daughter of Edom, he hath discovered thy sins. The Prayer of Jeremias the Prophet.", [.«edom», .«jeremiah», .«jeremias», .«jerusalem», .«sion», .«thau»], []⟩ -- Lam.4.22
 ]

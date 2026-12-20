@@ -1,3 +1,4 @@
+import Bible.Catalog
 import VerifiedTalmud.JehoiakimHearsLamentations
 import VerifiedTalmud.RendingForTheBurnedScroll
 import VerifiedTalmud.TwoLamentationsGlosses
@@ -37,16 +38,18 @@ theorem scroll (burned : Bool) :
 /-! Lam.1.10 | jerusalem | Which gloss comes after the later citation?
 The discussion places two interpretations around a second quotation. Filter the recorded word positions to identify the teacher whose example follows it. -/
 theorem gloss (p : Person) :
-    p ∈ (TwoLamentationsGlosses.readings.filter fun x => x.2 > 56).map Prod.fst ↔ p = Catalog.«rav» := by
+    p ∈ (TwoLamentationsGlosses.readings.filter fun x => x.2 > 56).map Prod.fst ↔ p = Talmud.Catalog.«rav» := by
   rw [TwoLamentationsGlosses.textualCase.2]
   simp
 
-/-! Lam.1.13 Lam.4.10 Lam.4.6 Ezk.16.49 | jerusalem | Why does the comparison with Sodom raise a question of partiality?
+/-! Lam.1.13 Lam.4.10 Lam.4.6 Ezk.16.49 | jerusalem sodom | Why does the comparison with Sodom raise a question of partiality?
 The lament ranks the offenses unequally. The reply introduces a further measure in Jerusalem. Given the ranking, test what removes the objection within this interpretation. -/
-theorem cities (s j : Nat) (rank : s < j) (extra : Bool) :
-    (j ≠ s ∧ JerusalemAndSodom.favoritism extra = false) ↔ extra = true := by
+theorem cities (offence : Catalog.Entry → Nat)
+    (rank : offence Catalog.sodom < offence Catalog.jerusalem) (extra : Bool) :
+    (offence Catalog.jerusalem ≠ offence Catalog.sodom ∧
+      JerusalemAndSodom.favoritism extra = false) ↔ extra = true := by
   rw [(JerusalemAndSodom.consequence extra).2]
-  exact ⟨And.right, fun h => ⟨(JerusalemAndSodom.textualCase s j).2 rank,h⟩⟩
+  exact ⟨And.right, fun h => ⟨(JerusalemAndSodom.textualCase _ _).2 rank,h⟩⟩
 
 /-! Lam.2.1 | jerusalem | What gives the fall its magnitude?
 The verse sets heaven and earth together. The comparison in the discussion needs both a high starting point and a deep destination. With the height fixed, vary the destination. -/

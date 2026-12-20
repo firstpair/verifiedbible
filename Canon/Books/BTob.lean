@@ -18,7 +18,7 @@ def chapter1 : Chapter := #[
   ⟨"But when he was a man, he took to wife Anna of his own tribe, and had a son by her, whom he called after his own name,", [.«anna-douay», .«anna-tobias»], []⟩, -- Tob.1.9
   ⟨"And from his infancy he taught him to fear God, and to abstain from all sin.", [.«god», .«lord»], []⟩, -- Tob.1.10
   ⟨"And when by the captivity he with his wife and his son and all his tribe was come to the city of Ninive,", [.«nineveh», .«ninive»], []⟩, -- Tob.1.11
-  ⟨"(When all ate of the meats of the Gentiles) he kept his soul and never was defiled with their meats.", [], []⟩, -- Tob.1.12
+  ⟨"(When all ate of the meats of the Gentiles) he kept his soul and never was defiled with their meats.", [.«gentile»], []⟩, -- Tob.1.12
   ⟨"And because he was mindful of the Lord with all his heart, God gave him favour in the sight of Salmanasar the king.", [.«god», .«lord», .«lord-douay», .«salmanasar», .«shalmaneser»], []⟩, -- Tob.1.13
   ⟨"And he gave him leave to go whithersoever he would, with liberty to do whatever he had a mind.", [], []⟩, -- Tob.1.14
   ⟨"He therefore went to all that were in captivity, and gave them wholesome admonitions.", [], []⟩, -- Tob.1.15
@@ -303,8 +303,8 @@ def chapter12 : Chapter := #[
 def chapter13 : Chapter := #[
   ⟨"And Tobias the elder opening his mouth, blessed the Lord, and said: Thou art great, O Lord, for ever, and thy kingdom is unto all ages:", [.«lord», .«lord-douay», .«tobias», .«tobias-elder»], []⟩, -- Tob.13.1
   ⟨"For thou scourgest, and thou savest: thou leadest down to hell, and bringest up again: and there is none that can escape thy hand.", [], []⟩, -- Tob.13.2
-  ⟨"Give glory to the Lord, ye children of Israel, and praise him in the sight of the Gentiles:", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Tob.13.3
-  ⟨"Because he hath therefore scattered you among the Gentiles, who know not him, that you may declare his wonderful works, and make them know that there is no other almighty God besides him.", [.«god», .«lord»], []⟩, -- Tob.13.4
+  ⟨"Give glory to the Lord, ye children of Israel, and praise him in the sight of the Gentiles:", [.«gentile», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- Tob.13.3
+  ⟨"Because he hath therefore scattered you among the Gentiles, who know not him, that you may declare his wonderful works, and make them know that there is no other almighty God besides him.", [.«gentile», .«god», .«lord»], []⟩, -- Tob.13.4
   ⟨"He hath chastised us for our iniquities: and he will save us for his own mercy.", [], []⟩, -- Tob.13.5
   ⟨"See then what he hath done with us, and with fear and trembling give ye glory to him: and extol the eternal King of worlds in your works.", [], []⟩, -- Tob.13.6
   ⟨"As for me, I will praise him in the land of my captivity: because he hath shewn his majesty toward a sinful nation.", [], []⟩, -- Tob.13.7
@@ -334,7 +334,7 @@ def chapter14 : Chapter := #[
   ⟨"And at the hour of his death he called unto him his son Tobias and his children, seven young men, his grandsons, and said to them:", [.«tobias», .«tobias-younger»], []⟩, -- Tob.14.5
   ⟨"The destruction of Ninive is at hand: for the word of the Lord must be fulfilled: and our brethren, that are scattered abroad from the land of Israel, shall return to it.", [.«israel», .«israel-douay», .«lord», .«lord-douay», .«nineveh», .«ninive»], []⟩, -- Tob.14.6
   ⟨"And all the land thereof that is desert shall be filled with people, and the house of God which is burnt in it, shall again be rebuilt: and all that fear God shall return thither.", [.«god», .«lord»], []⟩, -- Tob.14.7
-  ⟨"And the Gentiles shall leave their idols, and shall come into Jerusalem, and shall dwell in it.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Tob.14.8
+  ⟨"And the Gentiles shall leave their idols, and shall come into Jerusalem, and shall dwell in it.", [.«gentile», .«jerusalem», .«jerusalem-douay»], []⟩, -- Tob.14.8
   ⟨"And all the kings of the earth shall rejoice in it, adoring the King of Israel.", [.«israel», .«israel-douay»], []⟩, -- Tob.14.9
   ⟨"Hearken therefore, my children, to your father: serve the Lord in truth, and seek to do the things that please him:", [.«lord», .«lord-douay»], []⟩, -- Tob.14.10
   ⟨"And command your children that they do justice and almsdeeds, and that they be mindful of God, and bless him at all times in truth, and with all their power.", [.«god», .«lord»], []⟩, -- Tob.14.11

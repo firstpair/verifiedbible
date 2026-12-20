@@ -158,7 +158,7 @@ def chapter5 : Chapter := #[
 
 def chapter6 : Chapter := #[
   ⟨"And David again gathered together all the chosen men of Israel, thirty thousand.", [.«david», .«david-douay», .«israel», .«israel-douay»], []⟩, -- 2Sa.6.1
-  ⟨"And David arose and went, with all the people that were with him of the men of Juda to fetch the ark of God, upon which the name of the Lord of hosts is invoked, who sitteth over it upon the cherubims.", [.«cherubim», .«david», .«david-douay», .«god», .«juda», .«kiriath-jearim», .«lord», .«lord-douay»], []⟩, -- 2Sa.6.2
+  ⟨"And David arose and went, with all the people that were with him of the men of Juda to fetch the ark of God, upon which the name of the Lord of hosts is invoked, who sitteth over it upon the cherubims.", [.«cherubim», .«david», .«david-douay», .«god», .«juda», .«judah», .«kiriath-jearim», .«lord», .«lord-douay»], []⟩, -- 2Sa.6.2
   ⟨"And they laid the ark of God upon a new cart: and took it out of the house of Abinadab, who was in Gabaa: and Oza, and Ahio, the sons of Abinadab, drove the new cart.", [.«abinadab-h0041g», .«ahio», .«gabaa», .«god», .«lord», .«oza», .«uzzah»], []⟩, -- 2Sa.6.3
   ⟨"And when they had taken it out of the house of Abinadab, who was in Gabaa, Ahio having care of the ark of God went before the ark.", [.«abinadab-h0041g», .«ahio», .«gabaa», .«god», .«lord»], []⟩, -- 2Sa.6.4
   ⟨"But David and all Israel played before the Lord on all manner of instruments made of wood, on harps and lutes and timbrels and cornets and cymbals.", [.«david», .«david-douay», .«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩, -- 2Sa.6.5
@@ -693,13 +693,13 @@ def chapter22 : Chapter := #[
   ⟨"My enemies thou hast made to turn their back to me: them that hated me, and I shall destroy them.", [], []⟩, -- 2Sa.22.41
   ⟨"They shall cry, and there shall be none to save: to the Lord, and he shall not hear them.", [.«lord», .«lord-douay»], []⟩, -- 2Sa.22.42
   ⟨"I shall beat them as small as the dust of the earth: I shall crush them and spread them abroad like the mire of the streets.", [], []⟩, -- 2Sa.22.43
-  ⟨"Thou wilt save me from the contradictions of my people: thou wilt keep me to be the head of the Gentiles: the people which I know not, shall serve me,", [], []⟩, -- 2Sa.22.44
+  ⟨"Thou wilt save me from the contradictions of my people: thou wilt keep me to be the head of the Gentiles: the people which I know not, shall serve me,", [.«gentile»], []⟩, -- 2Sa.22.44
   ⟨"The sons of the stranger will resist me, at the hearing of the ear they will obey me.", [], []⟩, -- 2Sa.22.45
   ⟨"The strangers are melted away, and shall be straitened in their distresses.", [], []⟩, -- 2Sa.22.46
   ⟨"The Lord liveth, and my God is blessed: and the strong God of my salvation shall be exalted:", [.«god», .«lord», .«lord-douay»], []⟩, -- 2Sa.22.47
   ⟨"God who giveth me revenge, and bringest down people under me,", [.«god», .«lord»], []⟩, -- 2Sa.22.48
   ⟨"Who bringest me forth from my enemies, and liftest me up from them that resist me: from the wicked man thou shalt deliver me.", [], []⟩, -- 2Sa.22.49
-  ⟨"Therefore will I give thanks to thee. O Lord, among the Gentiles, and will sing to thy name.", [.«lord», .«lord-douay»], []⟩, -- 2Sa.22.50
+  ⟨"Therefore will I give thanks to thee. O Lord, among the Gentiles, and will sing to thy name.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- 2Sa.22.50
   ⟨"Giving great salvation to his king, and shewing mercy to David his anointed, and to his seed for ever.", [.«david», .«david-douay»], []⟩ -- 2Sa.22.51
 ]
 

@@ -253,7 +253,7 @@ def chapter13 : Chapter := #[
   ⟨"(For I would willingly and readily for the salvation of Israel have kissed even the steps of his feet,)", [.«israel», .«israel-douay»], []⟩, -- Est.13.13
   ⟨"But I feared lest I should transfer the honour of my God to a man, and lest I should adore any one except my God.", [.«god», .«lord»], []⟩, -- Est.13.14
   ⟨"And now, O Lord, O king, O God of Abraham, have mercy on thy people, because our enemies resolve to destroy us, and extinguish thy inheritance.", [.«abraham», .«abraham-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Est.13.15
-  ⟨"Despise not thy portion, which thou hast redeemed for thyself out of Egypt.", [.«egypt-douay»], []⟩, -- Est.13.16
+  ⟨"Despise not thy portion, which thou hast redeemed for thyself out of Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Est.13.16
   ⟨"Hear my supplication, and be merciful to thy lot and inheritance, and turn our mourning into joy, that we may live and praise thy name, O Lord, and shut not the mouths of them that sing to thee.", [.«lord», .«lord-douay»], []⟩, -- Est.13.17
   ⟨"And all Israel with like mind and supplication cried to the Lord, because they saw certain death hanging over their heads.", [.«israel», .«israel-douay», .«lord», .«lord-douay»], []⟩ -- Est.13.18
 ]
@@ -268,7 +268,7 @@ def chapter14 : Chapter := #[
   ⟨"For we have worshipped their gods. Thou art just, O Lord.", [.«lord», .«lord-douay»], []⟩, -- Est.14.7
   ⟨"And now they are not content to oppress us with most hard bondage, but attributing the strength of their hands to the power of their idols,", [], []⟩, -- Est.14.8
   ⟨"They design to change thy promises, and destroy thy inheritance, and shut the mouths of them that praise thee, and extinguish the glory of thy temple and altar,", [], []⟩, -- Est.14.9
-  ⟨"That they may open the mouths of Gentiles, and praise the strength of idols, and magnify for ever a carnal king.", [], []⟩, -- Est.14.10
+  ⟨"That they may open the mouths of Gentiles, and praise the strength of idols, and magnify for ever a carnal king.", [.«gentile»], []⟩, -- Est.14.10
   ⟨"Give not, O Lord, thy sceptre to them that are not, lest they laugh at our ruin: but turn their counsel upon themselves, and destroy him that hath begun to rage against us.", [.«lord», .«lord-douay»], []⟩, -- Est.14.11
   ⟨"Remember, O Lord, and shew thyself to us in the time of our tribulation, and give me boldness, O Lord, king of gods, and of all power:", [.«lord», .«lord-douay»], []⟩, -- Est.14.12
   ⟨"Give me a well ordered speech in my mouth in the presence of the lion, and turn his heart to the hatred of our enemy, that both he himself may perish, and the rest that consent to him.", [], []⟩, -- Est.14.13

@@ -978,6 +978,7 @@ def «baal» : Entry := ⟨.other, "baal"⟩
 def «baal-berith» : Entry := ⟨.other, "baal-berith"⟩
 def «baal-h1168b» : Talmud.Person := ⟨"bible/baal-h1168b"⟩
 def «baal-h1168g» : Talmud.Person := ⟨"bible/baal-h1168g"⟩
+def «baal-hamon» : Entry := ⟨.place, "baal-hamon"⟩
 def «baal-hanan» : Talmud.Person := ⟨"bible/baal-hanan"⟩
 def «baal-hanan-h1177h» : Talmud.Person := ⟨"bible/baal-hanan-h1177h"⟩
 def «baal-hazor» : Entry := ⟨.place, "baal-hazor"⟩

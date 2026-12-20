@@ -1,15 +1,26 @@
+import Bible.Catalog
+
 namespace Bible.Lamentations
 
-/-! Lam.1.3 Lam.1.4 | jerusalem | Does reaching another land guarantee rest?
-Judah has a dwelling among the nations yet finds no rest. This supplies a counterexample to the inference from having a place to dwell to having peace. The empty roads to the feast describe a further loss. -/
-theorem exile (dwelling rest : Prop) (abroad : dwelling) (unsettled : ¬ rest) :
-    ¬ (dwelling → rest) := by exact fun h => unsettled (h abroad)
+/-! Lam.1.3 Lam.1.4 | judah jerusalem | Does reaching another land bring rest to Juda or pilgrims back to Sion?
+Juda dwells abroad without rest. The roads of Sion mourn because the people no longer come to the feast. Together the two observations exclude either kind of recovery as a necessary consequence of the move. -/
+theorem exile (abroad rest : Talmud.Person → Prop)
+    (pilgrims : Catalog.Entry → Prop)
+    (moved : abroad Catalog.judah)
+    (unsettled : ¬ rest Catalog.judah)
+    (empty : ¬ pilgrims Catalog.jerusalem) :
+    ¬ (abroad Catalog.judah → rest Catalog.judah ∨ pilgrims Catalog.jerusalem) := by
+  exact fun sufficient => (sufficient moved).elim unsettled empty
 
-/-! Lam.1.5 Lam.1.8 Lam.5.16 | jerusalem | Can different consequences be traced to the same confession?
-The lament invokes wrongdoing in explaining the ascendency of enemies, instability and the fallen crown. Grant each explanation within the speaker’s account. The shared premise then yields all three losses without making any one loss the cause of another. -/
-theorem confession (sin enemies unstable crownLost : Prop) (admission : sin)
-    (a : sin → enemies) (b : sin → unstable) (c : sin → crownLost) :
-    enemies ∧ unstable ∧ crownLost := by exact ⟨a admission,b admission,c admission⟩
+/-! Lam.1.5 Lam.1.8 Lam.5.16 | jerusalem | Can the same confession account for the enemy’s success and the loss of the crown?
+Apply the explanations of defeat and instability to Jerusalem and read the final confession in the city’s voice. With this identification of the speaker, the consequences follow together even though they appear in different poems. -/
+theorem confession (sin enemies unstable crownLost : Catalog.Entry → Prop)
+    (admission : sin Catalog.jerusalem)
+    (defeat : sin Catalog.jerusalem → enemies Catalog.jerusalem)
+    (stumble : sin Catalog.jerusalem → unstable Catalog.jerusalem)
+    (loss : sin Catalog.jerusalem → crownLost Catalog.jerusalem) :
+    ∃ city, enemies city ∧ unstable city ∧ crownLost city := by
+  exact ⟨Catalog.jerusalem,defeat admission,stumble admission,loss admission⟩
 
 /-! Lam.1.9 Lam.1.16 | jerusalem | Does the appeal for attention conflict with the absence of a comforter?
 The speaker appeals for a witness while describing a comforter far away. A person can see the affliction without providing relief. If every witness gave relief, the absence of relief would rule out even a witness. -/
@@ -19,16 +30,26 @@ theorem comfort (Person : Type) (sees comforts : Person → Prop)
   obtain ⟨p,h⟩ := witness
   exact fun f => alone ⟨p,f p h⟩
 
-/-! Lam.1.12 Lam.2.13 | jerusalem | Does the comparison with the sea answer the question about equal sorrow?
-Distinguish forms of comparison. The listener is asked about another sorrow equal to this one. The second poem compares the scale of destruction to the sea. A resemblance in scale can coexist with the absence of an equal sorrow. -/
-theorem sea (equalSorrow seaImage : Prop) (unique : ¬ equalSorrow) (image : seaImage) :
-    ¬ (seaImage → equalSorrow) := by exact fun f => unique (f image)
+/-! Lam.1.12 Lam.2.13 | jerusalem | Does likening Jerusalem’s destruction to the sea supply a fellow sufferer with equal sorrow?
+One appeal asks passers by for an equal grief. The next gives a comparison of magnitude. On a reading that finds no equal grief, the sea comparison cannot entail that there is a companion with equal sorrow. -/
+theorem sea (image : Catalog.Entry → Prop)
+    (sorrow : Catalog.Entry → Nat)
+    (unmatched : ∀ p, p ≠ Catalog.jerusalem → sorrow p ≠ sorrow Catalog.jerusalem)
+    (sea : image Catalog.jerusalem) :
+    ¬ (image Catalog.jerusalem → ∃ p, p ≠ Catalog.jerusalem ∧ sorrow p = sorrow Catalog.jerusalem) := by
+  intro equalGrief
+  obtain ⟨p,other,equal⟩ := equalGrief sea
+  exact unmatched p other equal
 
-/-! Lam.2.18 Lam.2.19 Lam.3.48 Lam.3.49 Lam.3.50 Lam.3.51 | jerusalem | What follows from weeping without a break until a given moment?
-Chapter two calls for tears day and night. Chapter three describes a continuous stream until the Lord looks down. If it flows at every moment strictly before that point, a pause cannot be earlier. The premise says nothing about a pause at the endpoint itself. -/
-theorem stream (flows : Nat → Prop) (untilTime pause : Nat)
-    (continuous : ∀ t, t < untilTime → flows t) (stopped : ¬ flows pause) :
-    untilTime ≤ pause := by exact Nat.le_of_not_gt fun h => stopped (continuous pause h)
+/-! Lam.2.18 Lam.2.19 Lam.3.48 Lam.3.49 Lam.3.50 Lam.3.51 | jerusalem | Can a break in the torrent of tears precede the stated limit?
+The appeal at the wall of Sion asks for tears by day and night. The later speaker continues until the Lord looks down. Suppose the two images refer to one unbroken interval of weeping for Jerusalem. Any observed pause then supplies an upper bound on the interval. -/
+theorem stream (flows : Catalog.Entry → Nat → Prop)
+    (limit pause : Nat)
+    (continuous : ∀ t, t < limit → flows Catalog.jerusalem t)
+    (stopped : ¬ flows Catalog.jerusalem pause) :
+    limit ≤ pause ∧ ∀ t, t < limit → t < pause := by
+  have bound := Nat.le_of_not_gt (fun h => stopped (continuous pause h))
+  exact ⟨bound,fun _ h => Nat.lt_of_lt_of_le h bound⟩
 
 /-! Lam.3.21 Lam.3.22 Lam.3.23 Lam.3.24 |  | What supports both hope and waiting?
 The speaker recalls mercy renewed each morning and calls the Lord his portion. The first reflection grounds hope and the second grounds waiting. Keeping the two grounds explicit avoids assuming that waiting by itself proves hope. -/
@@ -49,10 +70,15 @@ theorem mercy (showsMercy : Nat → Prop) (now later : Nat) (order : now < later
     ¬ showsMercy now ∧ ¬ (∀ t, now ≤ t → ¬ showsMercy t) := by
   exact ⟨present,fun h => h later (Nat.le_of_lt order) promise⟩
 
-/-! Lam.4.14 Lam.4.15 | jerusalem | What does the command to depart accomplish?
-The account moves from defilement to exclusion and wandering. Where the command is enforced, exclusion from one place supplies no guarantee of welcome in another. A second refusal suffices to defeat that inference. -/
-theorem wandering (left welcomed : Prop) (departure : left) (refusal : ¬ welcomed) :
-    ¬ (left → welcomed) := by exact fun f => refusal (f departure)
+/-! Lam.4.14 Lam.4.15 | gentile | Did obeying the command to depart secure a place to stay?
+The defiled wanderers leave. The words among the nations deny continued residence. Treat the reported words as refusal of a place to remain. Departure from one place alone has failed to secure that residence. -/
+theorem wandering (leaves : Nat → Prop)
+    (welcomes : Catalog.Entry → Nat → Prop)
+    (travellers : Nat)
+    (departure : leaves travellers)
+    (refusal : ¬ welcomes Catalog.gentile travellers) :
+    ¬ ∀ group, leaves group → welcomes Catalog.gentile group := by
+  exact fun rule => refusal (rule _ departure)
 
 /-! Lam.5.4 Lam.5.9 | jerusalem | Is paying for water the only cost of subsistence?
 The poem distinguishes payment for water and wood from the danger of getting bread. Even if the household can meet both prices, that fact alone cannot guarantee safe access to bread in the situation described. -/
@@ -60,10 +86,15 @@ theorem bread (water wood funds : Nat) (safe : Prop)
     (paid : water + wood ≤ funds) (danger : ¬ safe) :
     ¬ (water + wood ≤ funds → safe) := by exact fun f => danger (f paid)
 
-/-! Lam.5.15 Lam.5.16 Lam.5.17 Lam.5.18 | jerusalem | How does the final lament connect the heart, the eyes and Zion?
-The speakers name both sorrow of heart and dimness of sight, then point to the desolation of Zion. Under this reading the two effects follow together from the same loss. -/
-theorem zion (ruin grief dim : Prop) :
-    (ruin → grief ∧ dim) ↔ (ruin → grief) ∧ (ruin → dim) := by
-  exact ⟨fun h => ⟨fun r => (h r).1,fun r => (h r).2⟩,fun h r => ⟨h.1 r,h.2 r⟩⟩
+/-! Lam.5.15 Lam.5.16 Lam.5.17 Lam.5.18 | jerusalem | What does the sight of foxes on Sion add to the lament over the fallen crown?
+The closing lines connect dim eyes and sorrow to the desolation of Sion. Take the foxes on the mountain as the evidence of desolation. Under this reading that evidence supports both effects. -/
+theorem zion (ruin foxes grief dim : Catalog.Entry → Prop)
+    (trace : foxes Catalog.jerusalem)
+    (evidence : ∀ p, foxes p → ruin p)
+    (heart : ruin Catalog.jerusalem → grief Catalog.jerusalem)
+    (eyes : ruin Catalog.jerusalem → dim Catalog.jerusalem) :
+    ∃ p, foxes p ∧ grief p ∧ dim p := by
+  have broken := evidence _ trace
+  exact ⟨Catalog.jerusalem,trace,heart broken,eyes broken⟩
 
 end Bible.Lamentations

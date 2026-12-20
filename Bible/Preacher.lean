@@ -1,10 +1,18 @@
+import Bible.Catalog
+
 namespace Bible.Preacher
 
-/-! Ecc.1.1 Ecc.1.2 Ecc.1.3 Ecc.1.4 Ecc.2.11 | david | What kind of profit does the opening question put in doubt?
-The speaker asks what remains of labour as one generation gives way to another. If a gain must outlast the worker to count as enduring, a benefit that ends with the worker fails that test. The premise leaves room for a present benefit. -/
-theorem remains (enduring outlasts : Prop) (test : enduring → outlasts) (ends : ¬outlasts) :
-    ¬enduring := by
-  exact mt test ends
+/-! Ecc.1.1 Ecc.1.2 Ecc.1.3 Ecc.1.4 Ecc.2.11 | david jerusalem | How does the question of profit apply to the speaker’s own work?
+Read the king in the title and the reviewer of the works as one speaker. If the review finds no enduring profit, a claim about every son of David who ruled in Jerusalem fails for this one speaker. -/
+theorem remains (king : Talmud.Person)
+    (son : Talmud.Person → Talmud.Person → Prop)
+    (reigned : Talmud.Person → Catalog.Entry → Prop)
+    (enduring : Talmud.Person → Prop)
+    (title : son king Catalog.david)
+    (seat : reigned king Catalog.jerusalem)
+    (review : ¬ enduring king) :
+    ¬ ∀ p, son p Catalog.david → reigned p Catalog.jerusalem → enduring p := by
+  exact fun rule => review (rule _ title seat)
 
 /-! Ecc.1.4 Ecc.1.5 Ecc.1.6 Ecc.1.7 |  | What do the returning sun, wind and rivers have in common?
 Each image describes a return. If a complete circuit brings a traveller back to its start, any whole number of repetitions also ends there. The model makes no claim about the length of a circuit. -/
@@ -20,17 +28,30 @@ theorem forgotten (occurred remembered : Prop) (past : occurred) (lost : ¬remem
     ¬(¬remembered → ¬occurred) := by
   exact fun inference => inference lost past
 
-/-! Ecc.1.12 Ecc.1.13 Ecc.1.14 Ecc.1.15 Ecc.1.16 Ecc.1.17 Ecc.1.18 |  | Why can greater knowledge leave the inquirer more troubled?
-The royal speaker surveys what he cannot put right. In a model counting burdens as recognized problems still unresolved, each additional recognized problem adds to the burden if the number resolved stays fixed and does not already exceed the number known. -/
-theorem burdens (known resolved extra : Nat) (bounded : resolved ≤ known) :
-    known + extra - resolved = known - resolved + extra := by
-  omega
+/-! Ecc.1.12 Ecc.1.13 Ecc.1.14 Ecc.1.15 Ecc.1.16 Ecc.1.17 Ecc.1.18 | israel jerusalem | Does the king’s greater wisdom require him to feel less sorrow than his predecessors?
+The speaker places his rule over Israel in Jerusalem and reports greater wisdom. If the comparison ends with greater grief for the wiser observer, the same pair refutes a universal rule that wisdom relieves sorrow. -/
+theorem burdens (king predecessor : Talmud.Person)
+    (ruled : Talmud.Person → Talmud.Person → Catalog.Entry → Prop)
+    (wisdom grief : Talmud.Person → Nat)
+    (present : ruled king Catalog.israel Catalog.jerusalem)
+    (earlier : ruled predecessor Catalog.israel Catalog.jerusalem)
+    (more : wisdom predecessor < wisdom king)
+    (pain : grief predecessor < grief king) :
+    ¬ ∀ a b, ruled a Catalog.israel Catalog.jerusalem → ruled b Catalog.israel Catalog.jerusalem →
+    wisdom a < wisdom b → grief b ≤ grief a := by
+  exact fun rule => Nat.not_le_of_lt pain (rule _ _ earlier present more)
 
-/-! Ecc.2.1 Ecc.2.2 Ecc.2.3 Ecc.2.4 Ecc.2.5 Ecc.2.6 Ecc.2.7 Ecc.2.8 Ecc.2.9 Ecc.2.10 Ecc.2.11 |  | Can someone enjoy the work and still question what it yields?
-The experiment moves from pleasure to houses, gardens, pools and possessions. The speaker grants joy in the work but denies a lasting surplus on review. Together these judgments defeat an inference from enjoyment to lasting gain. -/
-theorem works (joy surplus : Prop) (portion : joy) (review : ¬surplus) :
-    ¬(joy → surplus) := by
-  exact fun claim => review (claim portion)
+/-! Ecc.2.1 Ecc.2.2 Ecc.2.3 Ecc.2.4 Ecc.2.5 Ecc.2.6 Ecc.2.7 Ecc.2.8 Ecc.2.9 Ecc.2.10 Ecc.2.11 | jerusalem | Do the king’s riches and joy establish lasting gain?
+The speaker counts houses, gardens, pools and flocks before comparing his wealth with that of his predecessors in Jerusalem. He claims both enjoyment and preeminence, yet denies lasting profit. Together those premises rule out the proposed test for profit. -/
+theorem works (king : Talmud.Person)
+    (earlier : Catalog.Entry → Talmud.Person → Prop)
+    (wealth : Talmud.Person → Nat)
+    (joy profit : Talmud.Person → Prop)
+    (richest : ∀ p, earlier Catalog.jerusalem p → wealth p < wealth king)
+    (portion : joy king)
+    (review : ¬ profit king) :
+    ¬ ∀ p, joy p → (∀ q, earlier Catalog.jerusalem q → wealth q < wealth p) → profit p := by
+  exact fun rule => review (rule king portion richest)
 
 /-! Ecc.2.12 Ecc.2.13 Ecc.2.14 Ecc.2.15 Ecc.2.16 Ecc.2.17 |  | Does a common fate erase every difference between wisdom and folly?
 The comparison with light grants wisdom an advantage in seeing. The two lives can still have the same ending. The claim of complete equality fails if even the first coordinate differs. -/

@@ -46,7 +46,7 @@ def chapter2 : Chapter := #[
   ⟨"Is the seed as yet sprung up? or hath the vine, and the fig tree, and the pomegranate, and the olive tree as yet flourished? from this day I will bless you.", [], []⟩, -- Hag.2.20
   ⟨"And the word of the Lord came a second time to Aggeus in the four and twentieth day of the month, saying:", [.«aggeus», .«haggai», .«lord», .«lord-douay»], []⟩, -- Hag.2.21
   ⟨"Speak to Zorobabel the governor of Juda, saying: I will move both heaven and earth.", [.«juda», .«judah», .«zerubbabel», .«zorobabel»], []⟩, -- Hag.2.22
-  ⟨"And I will overthrow the throne of kingdoms, and will destroy the strength of the kingdom of the Gentiles: and I will overthrow the chariot, and him that rideth therein: and the horses and their riders shall come down, every one by the sword of his brother.", [], []⟩, -- Hag.2.23
+  ⟨"And I will overthrow the throne of kingdoms, and will destroy the strength of the kingdom of the Gentiles: and I will overthrow the chariot, and him that rideth therein: and the horses and their riders shall come down, every one by the sword of his brother.", [.«gentile»], []⟩, -- Hag.2.23
   ⟨"In that day, saith the Lord of hosts, I will take thee, O Zorobabel the son of Salathiel, my servant, saith the Lord, and will make thee as a signet, for I have chosen thee, saith the Lord of hosts.", [.«lord», .«lord-douay», .«salathiel», .«shealtiel», .«zerubbabel», .«zorobabel»], []⟩ -- Hag.2.24
 ]
 

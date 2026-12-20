@@ -351,7 +351,7 @@ def chapter14 : Chapter := #[
   ⟨"But the idol that is made by hands, is cursed, as well it, as he that made it: he because he made it; and it because being frail it is called a god.", [], [.«Voyages in Wisdom»]⟩, -- Wis.14.8
   ⟨"But to God the wicked and his wickedness are hateful alike.", [.«god», .«lord»], []⟩, -- Wis.14.9
   ⟨"For that which is made, together with him that made it, shall suffer torments.", [], []⟩, -- Wis.14.10
-  ⟨"Therefore there shall be no respect had even to the idols of the Gentiles: because the creatures of God are turned to an abomination, and a temptation to the souls of men, and a snare to the feet of the unwise.", [.«god», .«lord»], []⟩, -- Wis.14.11
+  ⟨"Therefore there shall be no respect had even to the idols of the Gentiles: because the creatures of God are turned to an abomination, and a temptation to the souls of men, and a snare to the feet of the unwise.", [.«gentile», .«god», .«lord»], []⟩, -- Wis.14.11
   ⟨"For the beginning of fornication is the devising of idols: and the invention of them is the corruption of life.", [], []⟩, -- Wis.14.12
   ⟨"For neither were they from the beginning, neither shall they be for ever.", [], []⟩, -- Wis.14.13
   ⟨"For by the vanity of men they came into the world: and therefore they shall be found to come shortly to an end.", [], []⟩, -- Wis.14.14

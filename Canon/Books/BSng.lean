@@ -32,7 +32,7 @@ def chapter2 : Chapter := #[
   ⟨"He brought me into the cellar of wine, he set in order charity in me.", [], []⟩, -- Sng.2.4
   ⟨"Stay me up with flowers, compass me about with apples: because I languish with love.", [], []⟩, -- Sng.2.5
   ⟨"His left hand is under my head, and his right hand shall embrace me.", [], []⟩, -- Sng.2.6
-  ⟨"I adjure you, O ye daughters of Jerusalem, by the roes, and the harts of the, fields, that you stir not up, nor make the beloved to awake, till she please.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Sng.2.7
+  ⟨"I adjure you, O ye daughters of Jerusalem, by the roes, and the harts of the fields, that you stir not up, nor make the beloved to awake, till she please.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- Sng.2.7
   ⟨"The voice of my beloved, behold he cometh leaping upon the mountains, skipping over the hills.", [], []⟩, -- Sng.2.8
   ⟨"My beloved is like a roe, or a young hart. Behold he standeth behind our wall, looking through the windows, looking through the lattices.", [], []⟩, -- Sng.2.9
   ⟨"Behold my beloved speaketh to me: Arise, make haste, my love, my dove, my beautiful one, and come.", [], []⟩, -- Sng.2.10
@@ -60,7 +60,7 @@ def chapter3 : Chapter := #[
 ]
 
 def chapter4 : Chapter := #[
-  ⟨"How beautiful art thou, my love, how beautiful art thou! thy eyes are doves’ eyes, besides what is hid within. Thy hair is as flocks of goats, which Come up from mount Galaad.", [.«galaad», .«gilead»], []⟩, -- Sng.4.1
+  ⟨"How beautiful art thou, my love, how beautiful art thou! thy eyes are doves’ eyes, besides what is hid within. Thy hair is as flocks of goats, which come up from mount Galaad.", [.«galaad», .«gilead»], []⟩, -- Sng.4.1
   ⟨"Thy teeth as flocks of sheep, that are shorn which come up from the washing, all with twins, and there is none barren among them.", [], [.«Wells of wisdom»]⟩, -- Sng.4.2
   ⟨"Thy lips are as a scarlet lace: and thy speech sweet. Thy cheeks are as a piece of a pomegranate, besides that which lieth hid within.", [], []⟩, -- Sng.4.3
   ⟨"Thy neck, is as the tower of David, which is built with bulwarks: a thousand bucklers hang upon it, all the armour of valiant men.", [.«david», .«david-douay»], []⟩, -- Sng.4.4
@@ -140,7 +140,7 @@ def chapter8 : Chapter := #[
   ⟨"Our sister is little, and hath no breasts. What shall we do to our sister in the day when she is to be spoken to?", [], []⟩, -- Sng.8.8
   ⟨"If she be a wall: let us build upon it bulwarks of silver: if she be a door, let us join it together with boards of cedar.", [], []⟩, -- Sng.8.9
   ⟨"I am a wall: and my breasts are as a tower since I am become in his presence as one finding peace.", [], []⟩, -- Sng.8.10
-  ⟨"The peaceable had a vineyard, in that which hath people: he let out the same to keepers, every man bringeth for the fruit thereof a thousand pieces of silver.", [.«hermon-mount», .«solomon»], []⟩, -- Sng.8.11
+  ⟨"The peaceable had a vineyard, in that which hath people: he let out the same to keepers, every man bringeth for the fruit thereof a thousand pieces of silver.", [.«baal-hamon», .«solomon»], []⟩, -- Sng.8.11
   ⟨"My vineyard is before me. A thousand are for thee, the peaceable, and two hundred for them that keep the fruit thereof.", [.«solomon»], []⟩, -- Sng.8.12
   ⟨"Thou that dwellest in the gardens, the friends hearken: make me hear thy voice.", [], []⟩, -- Sng.8.13
   ⟨"Flee away, O my beloved, and be like to the roe, and to the young hart upon the mountains of aromatical spices.", [], []⟩ -- Sng.8.14

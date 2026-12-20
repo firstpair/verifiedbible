@@ -17,6 +17,7 @@ import Bible.JudgesAgreements
 import Bible.KingdomAgreements
 import Bible.LawAndHistory
 import Bible.NamesAtWater
+import Bible.NationsInSong
 import Bible.OneKingsAgreements
 import Bible.PreacherAgreements
 import Bible.PriestlyAgreements
@@ -731,13 +732,13 @@ def chapter22 : Array Bundle := #[
   ⟨reading% Bible.TwoSamuelMighty.noneSaves, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.noneSaves, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.noneSaves, []⟩,
-  ⟨reading% Bible.TwoSamuelMighty.noneSaves, []⟩,
+  ⟨reading% Bible.NationsInSong.head, [reading% Bible.TwoSamuelMighty.noneSaves]⟩,
   ⟨reading% Bible.TwoSamuelMighty.noneSaves, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.noneSaves, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.forSeed, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.forSeed, []⟩,
   ⟨reading% Bible.TwoSamuelMighty.forSeed, []⟩,
-  ⟨reading% Bible.RomansMission.promises, [reading% Bible.TwoSamuelMighty.forSeed]⟩,
+  ⟨reading% Bible.NationsInSong.head, [reading% Bible.RomansMission.promises, reading% Bible.TwoSamuelMighty.forSeed]⟩,
   ⟨reading% Bible.TwoSamuelMighty.forSeed, []⟩
 ]
 

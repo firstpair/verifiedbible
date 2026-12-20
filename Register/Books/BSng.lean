@@ -9,6 +9,7 @@ import Bible.Readings
 import Bible.SongAgreements
 import Bible.SongReadings
 import Bible.SongRefrains
+import Bible.SongWitnesses
 import Bible.TempleAgreements
 import Bible.WellsOfWisdom
 import Bible.Wisdom
@@ -19,10 +20,10 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.SongAgreements.order, []⟩,
+  ⟨reading% Bible.SongAgreements.order, [reading% Bible.SongWitnesses.title]⟩,
   ⟨reading% Bible.SongReadings.fragrance, []⟩,
   ⟨reading% Bible.SongAgreements.elder, []⟩,
-  ⟨reading% Bible.SongRefrains.description, []⟩,
+  ⟨reading% Bible.SongRefrains.description, [reading% Bible.SongWitnesses.title]⟩,
   ⟨reading% Bible.SongReadings.assigned, []⟩,
   ⟨reading% Bible.SongAgreements.flock, [reading% Bible.SongReadings.tracks]⟩,
   ⟨reading% Bible.SongAgreements.flock, [reading% Bible.SongReadings.tracks]⟩,
@@ -66,27 +67,27 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.SongRefrains.litter, []⟩,
   ⟨reading% Bible.SongAgreements.division, [reading% Bible.SongAgreements.company, reading% Bible.SongAgreements.vineyard, reading% Bible.SongRefrains.litter]⟩,
   ⟨reading% Bible.SongAgreements.division, [reading% Bible.SongRefrains.litter]⟩,
-  ⟨reading% Bible.SongRefrains.litter, []⟩,
-  ⟨reading% Bible.SongRefrains.litter, []⟩,
-  ⟨reading% Bible.SongAgreements.borrowed, []⟩
+  ⟨reading% Bible.SongRefrains.litter, [reading% Bible.SongWitnesses.crown]⟩,
+  ⟨reading% Bible.SongRefrains.litter, [reading% Bible.SongWitnesses.crown]⟩,
+  ⟨reading% Bible.SongAgreements.borrowed, [reading% Bible.SongWitnesses.crown]⟩
 ]
 
 def chapter4 : Array Bundle := #[
   ⟨reading% Bible.SongRefrains.twins, []⟩,
   ⟨reading% Bible.SongRefrains.twins, []⟩,
   ⟨reading% Bible.SongAgreements.seeds, [reading% Bible.SongAgreements.fruit]⟩,
-  ⟨reading% Bible.TempleAgreements.direction, []⟩,
+  ⟨reading% Bible.SongWitnesses.crown, [reading% Bible.TempleAgreements.direction]⟩,
   ⟨reading% Bible.SongRefrains.spotless, []⟩,
   ⟨reading% Bible.SongRefrains.spotless, []⟩,
   ⟨reading% Bible.SongRefrains.spotless, []⟩,
   ⟨reading% Bible.SongRefrains.summits, []⟩,
   ⟨reading% Bible.SongRefrains.perfume, []⟩,
   ⟨reading% Bible.SongRefrains.perfume, []⟩,
-  ⟨reading% Bible.SongAgreements.honey, []⟩,
+  ⟨reading% Bible.SongAgreements.honey, [reading% Bible.SongWitnesses.scentAndSpring]⟩,
   ⟨reading% Bible.SongRefrains.garden, [reading% Bible.WellsOfWisdom.spring]⟩,
   ⟨reading% Bible.SongAgreements.orchard, [reading% Bible.SongRefrains.garden]⟩,
-  ⟨reading% Bible.SongRefrains.garden, []⟩,
-  ⟨reading% Bible.SongRefrains.garden, [reading% Bible.WellsOfWisdom.spring]⟩,
+  ⟨reading% Bible.SongRefrains.garden, [reading% Bible.SongWitnesses.scentAndSpring]⟩,
+  ⟨reading% Bible.SongRefrains.garden, [reading% Bible.SongWitnesses.scentAndSpring, reading% Bible.WellsOfWisdom.spring]⟩,
   ⟨reading% Bible.SongRefrains.garden, []⟩
 ]
 
@@ -121,12 +122,12 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.SongRefrains.company, []⟩,
   ⟨reading% Bible.SongRefrains.awe, []⟩,
   ⟨reading% Bible.SongReadings.vineyard, [reading% Bible.SongRefrains.returns]⟩,
-  ⟨reading% Bible.SongRefrains.returns, []⟩,
-  ⟨reading% Bible.SongRefrains.returns, []⟩
+  ⟨reading% Bible.SongRefrains.returns, [reading% Bible.SongWitnesses.acrossChapters]⟩,
+  ⟨reading% Bible.SongRefrains.returns, [reading% Bible.SongWitnesses.acrossChapters]⟩
 ]
 
 def chapter7 : Array Bundle := #[
-  ⟨reading% Bible.SongAgreements.channels, [reading% Bible.SongAgreements.invocations]⟩,
+  ⟨reading% Bible.SongAgreements.channels, [reading% Bible.SongAgreements.invocations, reading% Bible.SongRefrains.returns, reading% Bible.SongWitnesses.acrossChapters]⟩,
   ⟨reading% Bible.SongRefrains.images, []⟩,
   ⟨reading% Bible.SongRefrains.spotless, [reading% Bible.SongRefrains.images]⟩,
   ⟨reading% Bible.Fishing.pools, [reading% Bible.FishingAccounts.pools]⟩,

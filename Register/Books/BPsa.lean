@@ -53,6 +53,7 @@ import Bible.MatthewAgreements
 import Bible.MatthewQuestions
 import Bible.MatthewTomb
 import Bible.MicahAgreements
+import Bible.NationsInSong
 import Bible.PeaceAgreements
 import Bible.PreacherAgreements
 import Bible.PsalmAgreements
@@ -113,14 +114,14 @@ def chapter1 : Array Bundle := #[
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.ActsAgreements.flight, [reading% Bible.ActsCouncil.sea, reading% Bible.EarlyPsalmAgreements.flight, reading% Bible.PsalmsPaths.council]⟩,
+  ⟨reading% Bible.ActsAgreements.flight, [reading% Bible.ActsCouncil.sea, reading% Bible.EarlyPsalmAgreements.flight, reading% Bible.NationsInSong.inheritance, reading% Bible.PsalmsPaths.council]⟩,
   ⟨reading% Bible.ActsAgreements.flight, [reading% Bible.ActsCouncil.sea, reading% Bible.PsalmsPaths.council]⟩,
   ⟨reading% Bible.EarlyPsalmAgreements.heat, [reading% Bible.PsalmsPaths.council]⟩,
   ⟨reading% Bible.PsalmsPaths.council, []⟩,
   ⟨reading% Bible.PsalmsPaths.council, []⟩,
   ⟨reading% Bible.PsalmsPaths.council, [reading% Bible.PsalmsPaths.inheritance]⟩,
   ⟨reading% Bible.ActsPisidia.days, [reading% Bible.PsalmsPaths.inheritance]⟩,
-  ⟨reading% Bible.EarlyPsalmAgreements.request, [reading% Bible.PsalmsPaths.inheritance]⟩,
+  ⟨reading% Bible.EarlyPsalmAgreements.request, [reading% Bible.NationsInSong.inheritance, reading% Bible.PsalmsPaths.inheritance]⟩,
   ⟨reading% Bible.PsalmsPaths.inheritance, []⟩,
   ⟨reading% Bible.PsalmsPaths.trembling, []⟩,
   ⟨reading% Bible.PsalmsPaths.trembling, []⟩,
@@ -223,22 +224,22 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.PsalmsPaths.cause, []⟩,
   ⟨reading% Bible.PsalmsPaths.cause, []⟩,
   ⟨reading% Bible.PsalmsPaths.cause, []⟩,
-  ⟨reading% Bible.PsalmsPaths.cause, []⟩,
+  ⟨reading% Bible.NationsInSong.snare, [reading% Bible.PsalmsPaths.cause]⟩,
   ⟨reading% Bible.PreacherAgreements.memory, [reading% Bible.PsalmsPaths.cause, reading% Bible.PsalmsPaths.memory]⟩,
   ⟨reading% Bible.PsalmsPaths.memory, []⟩,
   ⟨reading% Bible.PsalmsPaths.memory, []⟩,
   ⟨reading% Bible.PsalmsPaths.memory, []⟩,
   ⟨reading% Bible.PsalmsPaths.memory, []⟩,
-  ⟨reading% Bible.PsalmsPaths.memory, []⟩,
+  ⟨reading% Bible.NationsInSong.snare, [reading% Bible.PsalmsPaths.memory]⟩,
   ⟨reading% Bible.PsalmsPaths.memory, [reading% Bible.PsalmsPaths.gates]⟩,
   ⟨reading% Bible.PsalmsPaths.gates, []⟩,
   ⟨reading% Bible.PsalmsPaths.gates, []⟩,
+  ⟨reading% Bible.NationsInSong.snare, [reading% Bible.PsalmsPaths.gates]⟩,
   ⟨reading% Bible.PsalmsPaths.gates, []⟩,
-  ⟨reading% Bible.PsalmsPaths.gates, []⟩,
   ⟨reading% Bible.PsalmsPaths.delay, []⟩,
   ⟨reading% Bible.PsalmsPaths.delay, []⟩,
-  ⟨reading% Bible.PsalmsPaths.delay, []⟩,
-  ⟨reading% Bible.PsalmsPaths.delay, []⟩,
+  ⟨reading% Bible.NationsInSong.judgment, [reading% Bible.PsalmsPaths.delay]⟩,
+  ⟨reading% Bible.NationsInSong.judgment, [reading% Bible.PsalmsPaths.delay]⟩,
   ⟨reading% Bible.PsalmsPaths.delay, []⟩,
   ⟨reading% Bible.PsalmsPaths.delay, [reading% Bible.PsalmsPaths.boast]⟩,
   ⟨reading% Bible.PsalmsPaths.boast, []⟩,
@@ -254,7 +255,7 @@ def chapter9 : Array Bundle := #[
   ⟨reading% Bible.PsalmsPaths.hidden, []⟩,
   ⟨reading% Bible.PsalmsPaths.hidden, [reading% Bible.PsalmsPaths.fatherless]⟩,
   ⟨reading% Bible.PsalmsPaths.fatherless, []⟩,
-  ⟨reading% Bible.PsalmsPaths.fatherless, []⟩,
+  ⟨reading% Bible.NationsInSong.judgment, [reading% Bible.PsalmsPaths.fatherless]⟩,
   ⟨reading% Bible.PsalmsPaths.fatherless, []⟩,
   ⟨reading% Bible.PsalmsPaths.fatherless, []⟩
 ]
@@ -385,7 +386,7 @@ def chapter17 : Array Bundle := #[
   ⟨reading% Bible.PsalmsPaths.cries, []⟩,
   ⟨reading% Bible.PsalmsPaths.cries, []⟩,
   ⟨reading% Bible.PsalmsPaths.cries, []⟩,
-  ⟨reading% Bible.PsalmsPaths.seed, []⟩,
+  ⟨reading% Bible.NationsInSong.head, [reading% Bible.PsalmsPaths.seed]⟩,
   ⟨reading% Bible.PsalmsPaths.seed, []⟩,
   ⟨reading% Bible.PsalmsPaths.seed, []⟩,
   ⟨reading% Bible.PsalmsPaths.seed, []⟩,
@@ -470,7 +471,7 @@ def chapter21 : Array Bundle := #[
   ⟨reading% Bible.PsalmsSanctuary.assembly, []⟩,
   ⟨reading% Bible.PsalmsSanctuary.assembly, []⟩,
   ⟨reading% Bible.PsalmsSanctuary.assembly, [reading% Bible.PsalmsSanctuary.futurePeople]⟩,
-  ⟨reading% Bible.PsalmsSanctuary.futurePeople, []⟩,
+  ⟨reading% Bible.NationsInSong.inheritance, [reading% Bible.PsalmsSanctuary.futurePeople]⟩,
   ⟨reading% Bible.PsalmsSanctuary.futurePeople, []⟩,
   ⟨reading% Bible.PsalmsSanctuary.futurePeople, []⟩,
   ⟨reading% Bible.PsalmsSanctuary.futurePeople, []⟩,
@@ -889,7 +890,7 @@ def chapter42 : Array Bundle := #[
 def chapter43 : Array Bundle := #[
   ⟨reading% Bible.PsalmsWaiting.fathers, []⟩,
   ⟨reading% Bible.PsalmsWaiting.fathers, []⟩,
-  ⟨reading% Bible.PsalmsWaiting.fathers, []⟩,
+  ⟨reading% Bible.NationsInSong.vine, [reading% Bible.PsalmsWaiting.fathers]⟩,
   ⟨reading% Bible.PsalmsWaiting.fathers, [reading% Bible.PsalmsWaiting.bow]⟩,
   ⟨reading% Bible.PsalmsWaiting.fathers, [reading% Bible.PsalmsWaiting.bow]⟩,
   ⟨reading% Bible.PsalmsWaiting.bow, []⟩,
@@ -901,7 +902,7 @@ def chapter43 : Array Bundle := #[
   ⟨reading% Bible.PsalmsWaiting.exchange, [reading% Bible.PsalmsWaiting.sheep]⟩,
   ⟨reading% Bible.PsalmsWaiting.exchange, []⟩,
   ⟨reading% Bible.PsalmsWaiting.exchange, []⟩,
-  ⟨reading% Bible.PsalmsWaiting.exchange, []⟩,
+  ⟨reading% Bible.NationsInSong.vine, [reading% Bible.PsalmsWaiting.exchange]⟩,
   ⟨reading% Bible.PsalmsWaiting.exchange, []⟩,
   ⟨reading% Bible.PsalmsWaiting.exchange, [reading% Bible.PsalmsWaiting.secrets]⟩,
   ⟨reading% Bible.PsalmsWaiting.secrets, []⟩,
@@ -1268,7 +1269,7 @@ def chapter64 : Array Bundle := #[
   ⟨reading% Bible.PsalmsKingdom.captives, [reading% Bible.PsalmsKingdom.farSea]⟩,
   ⟨reading% Bible.PsalmSeas.afar, [reading% Bible.PsalmsKingdom.farSea]⟩,
   ⟨reading% Bible.PsalmsKingdom.farSea, []⟩,
-  ⟨reading% Bible.PsalmSeas.voice, [reading% Bible.PsalmsKingdom.farSea, reading% Bible.PsalmsKingdom.harvest]⟩,
+  ⟨reading% Bible.NationsInSong.twoEighthLines, [reading% Bible.PsalmSeas.voice, reading% Bible.PsalmsKingdom.farSea, reading% Bible.PsalmsKingdom.harvest]⟩,
   ⟨reading% Bible.PsalmsKingdom.farSea, [reading% Bible.PsalmsKingdom.harvest]⟩,
   ⟨reading% Bible.PsalmAgreements.visited, [reading% Bible.PsalmsKingdom.harvest]⟩,
   ⟨reading% Bible.PsalmAgreements.rain, [reading% Bible.PsalmAgreements.benefits, reading% Bible.PsalmsKingdom.harvest]⟩,
@@ -1285,7 +1286,7 @@ def chapter65 : Array Bundle := #[
   ⟨reading% Bible.PsalmsKingdom.footCrossing, []⟩,
   ⟨reading% Bible.PsalmSeas.path, [reading% Bible.PsalmsKingdom.footCrossing]⟩,
   ⟨reading% Bible.PsalmsKingdom.footCrossing, []⟩,
-  ⟨reading% Bible.PsalmsKingdom.footCrossing, [reading% Bible.PsalmsKingdom.through]⟩,
+  ⟨reading% Bible.NationsInSong.twoEighthLines, [reading% Bible.PsalmsKingdom.footCrossing, reading% Bible.PsalmsKingdom.through]⟩,
   ⟨reading% Bible.PsalmsKingdom.through, []⟩,
   ⟨reading% Bible.PsalmsKingdom.through, []⟩,
   ⟨reading% Bible.PsalmsKingdom.through, []⟩,
@@ -1614,7 +1615,7 @@ def chapter77 : Array Bundle := #[
   ⟨reading% Bible.PsalmsMemory.hail, [reading% Bible.PsalmsMemory.flock]⟩,
   ⟨reading% Bible.PsalmsMemory.flock, [reading% Bible.PsalmsMemory.shepherd]⟩,
   ⟨reading% Bible.PsalmSeas.company, [reading% Bible.PsalmsMemory.flock]⟩,
-  ⟨reading% Bible.DoveAgreements.acquisitions, [reading% Bible.PsalmsMemory.flock]⟩,
+  ⟨reading% Bible.DoveAgreements.acquisitions, [reading% Bible.NationsInSong.vine, reading% Bible.PsalmsMemory.flock]⟩,
   ⟨reading% Bible.PsalmsMemory.flock, [reading% Bible.PsalmsMemory.shiloh]⟩,
   ⟨reading% Bible.PsalmsMemory.shiloh, []⟩,
   ⟨reading% Bible.PsalmsMemory.shiloh, []⟩,
@@ -1645,7 +1646,7 @@ def chapter78 : Array Bundle := #[
   ⟨reading% Bible.PsalmsMemory.city, [reading% Bible.PsalmsMemory.twoRequests]⟩,
   ⟨reading% Bible.PsalmsMemory.twoRequests, []⟩,
   ⟨reading% Bible.PsalmsMemory.twoRequests, []⟩,
-  ⟨reading% Bible.PsalmsMemory.twoRequests, [reading% Bible.PsalmsMemory.sevenfold]⟩,
+  ⟨reading% Bible.NationsInSong.question, [reading% Bible.PsalmsMemory.twoRequests, reading% Bible.PsalmsMemory.sevenfold]⟩,
   ⟨reading% Bible.PsalmsMemory.twoRequests, [reading% Bible.PsalmsMemory.sevenfold]⟩,
   ⟨reading% Bible.PsalmsMemory.sevenfold, []⟩,
   ⟨reading% Bible.PsalmsMemory.sevenfold, []⟩
@@ -1660,7 +1661,7 @@ def chapter79 : Array Bundle := #[
   ⟨reading% Bible.PsalmsMemory.threeAppeals, []⟩,
   ⟨reading% Bible.PsalmsMemory.threeAppeals, []⟩,
   ⟨reading% Bible.PsalmsMemory.threeAppeals, [reading% Bible.PsalmsMemory.vine]⟩,
-  ⟨reading% Bible.DoveAgreements.vine, [reading% Bible.PsalmsMemory.vine]⟩,
+  ⟨reading% Bible.DoveAgreements.vine, [reading% Bible.NationsInSong.vine, reading% Bible.PsalmsMemory.vine]⟩,
   ⟨reading% Bible.PsalmsMemory.vine, []⟩,
   ⟨reading% Bible.PsalmsMemory.vine, []⟩,
   ⟨reading% Bible.Euphrates.extent, [reading% Bible.PsalmsMemory.vine, reading% Bible.PsalmsMemory.visit, reading% Bible.ShoreBoundaries.river]⟩,
@@ -1977,14 +1978,14 @@ def chapter94 : Array Bundle := #[
 def chapter95 : Array Bundle := #[
   ⟨reading% Bible.PsalmsThrone.afterCaptivity, []⟩,
   ⟨reading% Bible.PsalmsThrone.afterCaptivity, []⟩,
+  ⟨reading% Bible.NationsInSong.glory, [reading% Bible.PsalmsThrone.afterCaptivity]⟩,
   ⟨reading% Bible.PsalmsThrone.afterCaptivity, []⟩,
-  ⟨reading% Bible.PsalmsThrone.afterCaptivity, []⟩,
-  ⟨reading% Bible.PsalmsThrone.afterCaptivity, []⟩,
+  ⟨reading% Bible.NationsInSong.idols, [reading% Bible.PsalmsThrone.afterCaptivity]⟩,
   ⟨reading% Bible.PsalmsThrone.afterCaptivity, [reading% Bible.PsalmsThrone.fields]⟩,
+  ⟨reading% Bible.NationsInSong.glory, [reading% Bible.PsalmsThrone.fields]⟩,
   ⟨reading% Bible.PsalmsThrone.fields, []⟩,
   ⟨reading% Bible.PsalmsThrone.fields, []⟩,
-  ⟨reading% Bible.PsalmsThrone.fields, []⟩,
-  ⟨reading% Bible.PsalmsThrone.fields, []⟩,
+  ⟨reading% Bible.NationsInSong.glory, [reading% Bible.PsalmsThrone.fields]⟩,
   ⟨reading% Bible.PsalmSeas.chorus, [reading% Bible.PsalmsThrone.fields]⟩,
   ⟨reading% Bible.PsalmsThrone.fields, []⟩,
   ⟨reading% Bible.PsalmsThrone.fields, []⟩
@@ -2007,7 +2008,7 @@ def chapter96 : Array Bundle := #[
 
 def chapter97 : Array Bundle := #[
   ⟨reading% Bible.PsalmsThrone.remembered, []⟩,
-  ⟨reading% Bible.PsalmsThrone.remembered, []⟩,
+  ⟨reading% Bible.NationsInSong.question, [reading% Bible.PsalmsThrone.remembered]⟩,
   ⟨reading% Bible.PsalmsThrone.remembered, []⟩,
   ⟨reading% Bible.PsalmsThrone.remembered, [reading% Bible.PsalmsThrone.clapping]⟩,
   ⟨reading% Bible.PsalmsThrone.clapping, []⟩,
@@ -2064,7 +2065,7 @@ def chapter101 : Array Bundle := #[
   ⟨reading% Bible.PsalmsWorks.appointedTime, []⟩,
   ⟨reading% Bible.HallelAgreements.watchmen, [reading% Bible.PsalmsWorks.appointedTime]⟩,
   ⟨reading% Bible.HallelAgreements.shade, [reading% Bible.PsalmsWorks.appointedTime]⟩,
-  ⟨reading% Bible.PsalmsWorks.appointedTime, []⟩,
+  ⟨reading% Bible.NationsInSong.question, [reading% Bible.PsalmsWorks.appointedTime]⟩,
   ⟨reading% Bible.PsalmsWorks.appointedTime, [reading% Bible.PsalmsWorks.written]⟩,
   ⟨reading% Bible.PsalmsWorks.appointedTime, [reading% Bible.PsalmsWorks.written]⟩,
   ⟨reading% Bible.PsalmsWorks.written, []⟩,
@@ -2144,7 +2145,7 @@ def chapter103 : Array Bundle := #[
 ]
 
 def chapter104 : Array Bundle := #[
-  ⟨reading% Bible.PsalmsWorks.hearers, []⟩,
+  ⟨reading% Bible.NationsInSong.glory, [reading% Bible.PsalmsWorks.hearers]⟩,
   ⟨reading% Bible.PsalmsWorks.hearers, []⟩,
   ⟨reading% Bible.PsalmsWorks.hearers, []⟩,
   ⟨reading% Bible.PsalmsWorks.hearers, []⟩,
@@ -2187,7 +2188,7 @@ def chapter104 : Array Bundle := #[
   ⟨reading% Bible.PsalmSeas.drink, [reading% Bible.PsalmsWorks.departure, reading% Bible.PsalmsWorks.purpose]⟩,
   ⟨reading% Bible.PsalmsWorks.purpose, []⟩,
   ⟨reading% Bible.PsalmsWorks.purpose, []⟩,
-  ⟨reading% Bible.HallelAgreements.study, [reading% Bible.PsalmsWorks.purpose]⟩,
+  ⟨reading% Bible.HallelAgreements.study, [reading% Bible.NationsInSong.land, reading% Bible.PsalmsWorks.purpose]⟩,
   ⟨reading% Bible.PsalmsWorks.purpose, []⟩
 ]
 
@@ -2356,7 +2357,7 @@ def chapter110 : Array Bundle := #[
   ⟨reading% Bible.PsalmsPraise.memorial, []⟩,
   ⟨reading% Bible.PsalmsPraise.memorial, []⟩,
   ⟨reading% Bible.PsalmsPraise.memorial, [reading% Bible.PsalmsPraise.beginning]⟩,
-  ⟨reading% Bible.PsalmsPraise.beginning, []⟩,
+  ⟨reading% Bible.NationsInSong.land, [reading% Bible.PsalmsPraise.beginning]⟩,
   ⟨reading% Bible.HallelAgreements.adjacent, [reading% Bible.PsalmsPraise.beginning]⟩,
   ⟨reading% Bible.PsalmsPraise.beginning, []⟩,
   ⟨reading% Bible.HallelAgreements.heads, [reading% Bible.HallelAgreements.radiance, reading% Bible.PsalmsPraise.beginning, reading% Bible.PsalmsPraise.neighbouringSongs]⟩
@@ -2718,7 +2719,7 @@ def chapter124 : Array Bundle := #[
 
 def chapter125 : Array Bundle := #[
   ⟨reading% Bible.PsalmsAlphabet.southernStream, []⟩,
-  ⟨reading% Bible.FinalPsalmAgreements.laughter, [reading% Bible.PsalmsAlphabet.southernStream]⟩,
+  ⟨reading% Bible.FinalPsalmAgreements.laughter, [reading% Bible.NationsInSong.question, reading% Bible.PsalmsAlphabet.southernStream]⟩,
   ⟨reading% Bible.PsalmsAlphabet.southernStream, []⟩,
   ⟨reading% Bible.PsalmPrayer.restoration, [reading% Bible.PsalmsAlphabet.southernStream, reading% Bible.PsalmsAlphabet.sheaves]⟩,
   ⟨reading% Bible.PsalmsAlphabet.sheaves, []⟩,
@@ -2819,10 +2820,10 @@ def chapter134 : Array Bundle := #[
   ⟨reading% Bible.PsalmsAscent.kingdoms, [reading% Bible.PsalmsAscent.breath, reading% Bible.PsalmsAscent.twoKings]⟩,
   ⟨reading% Bible.PsalmsAscent.breath, []⟩,
   ⟨reading% Bible.PsalmsAscent.breath, []⟩,
-  ⟨reading% Bible.PsalmsAscent.breath, []⟩,
-  ⟨reading% Bible.PsalmsAscent.breath, []⟩,
-  ⟨reading% Bible.PsalmsAscent.breath, []⟩,
-  ⟨reading% Bible.PsalmsAscent.breath, [reading% Bible.PsalmsAscent.threeHouses]⟩,
+  ⟨reading% Bible.NationsInSong.idols, [reading% Bible.PsalmsAscent.breath]⟩,
+  ⟨reading% Bible.NationsInSong.idols, [reading% Bible.PsalmsAscent.breath]⟩,
+  ⟨reading% Bible.NationsInSong.idols, [reading% Bible.PsalmsAscent.breath]⟩,
+  ⟨reading% Bible.NationsInSong.idols, [reading% Bible.PsalmsAscent.breath, reading% Bible.PsalmsAscent.threeHouses]⟩,
   ⟨reading% Bible.PsalmsAscent.threeHouses, []⟩,
   ⟨reading% Bible.PsalmsAscent.threeHouses, []⟩,
   ⟨reading% Bible.PsalmsAscent.threeHouses, []⟩

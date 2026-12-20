@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BRut
 import Bible.ActsAgreements
+import Bible.BethlehemWitnesses
 import Bible.Fields
 import Bible.GateAndGiftAgreements
 import Bible.GenesisBeginningsAgreements
@@ -36,9 +37,9 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.Ruth.appeal, []⟩,
   ⟨reading% Bible.Ruth.appeal, []⟩,
   ⟨reading% Bible.Ruth.empty, []⟩,
-  ⟨reading% Bible.Ruth.empty, []⟩,
-  ⟨reading% Bible.Ruth.empty, []⟩,
-  ⟨reading% Bible.Ruth.empty, []⟩
+  ⟨reading% Bible.BethlehemWitnesses.emptyHands, [reading% Bible.Ruth.empty]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.emptyHands, [reading% Bible.Ruth.empty]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.emptyHands, [reading% Bible.Ruth.empty]⟩
 ]
 
 def chapter2 : Array Bundle := #[
@@ -82,9 +83,9 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.Ruth.priority, [reading% Bible.Ruth.redeemer]⟩,
   ⟨reading% Bible.Ruth.redeemer, []⟩,
   ⟨reading% Bible.Ruth.barley, []⟩,
-  ⟨reading% Bible.Ruth.barley, []⟩,
-  ⟨reading% Bible.Ruth.barley, []⟩,
-  ⟨reading% Bible.Ruth.barley, []⟩,
+  ⟨reading% Bible.BethlehemWitnesses.emptyHands, [reading% Bible.Ruth.barley]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.emptyHands, [reading% Bible.Ruth.barley]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.emptyHands, [reading% Bible.Ruth.barley]⟩,
   ⟨reading% Bible.Ruth.barley, []⟩
 ]
 
@@ -99,18 +100,18 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.Ruth.witnesses, []⟩,
   ⟨reading% Bible.Ruth.witnesses, []⟩,
   ⟨reading% Bible.Ruth.witnesses, []⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.elders, [reading% Bible.Ruth.witnesses, reading% Bible.Ruth.carers]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.GateAndGiftAgreements.elders, reading% Bible.Ruth.witnesses, reading% Bible.Ruth.carers]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.Ruth.carers]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.GenesisBeginningsAgreements.shoots, reading% Bible.Ruth.carers]⟩,
   ⟨reading% Bible.Ruth.carers, []⟩,
-  ⟨reading% Bible.GenesisBeginningsAgreements.shoots, [reading% Bible.Ruth.carers]⟩,
   ⟨reading% Bible.Ruth.carers, []⟩,
   ⟨reading% Bible.Ruth.carers, []⟩,
-  ⟨reading% Bible.Ruth.carers, []⟩,
-  ⟨reading% Bible.Ruth.carers, [reading% Bible.Ruth.lineage]⟩,
-  ⟨reading% Bible.MatthewBirth.firstNames, [reading% Bible.Ruth.lineage]⟩,
-  ⟨reading% Bible.MatthewBirth.firstNames, [reading% Bible.Ruth.lineage]⟩,
-  ⟨reading% Bible.MatthewBirth.firstNames, [reading% Bible.Ruth.lineage]⟩,
-  ⟨reading% Bible.MatthewBirth.firstNames, [reading% Bible.Ruth.lineage]⟩,
-  ⟨reading% Bible.MatthewBirth.firstNames, [reading% Bible.Ruth.lineage]⟩
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.Ruth.carers, reading% Bible.Ruth.lineage]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.MatthewBirth.firstNames, reading% Bible.Ruth.lineage]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.MatthewBirth.firstNames, reading% Bible.Ruth.lineage]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.MatthewBirth.firstNames, reading% Bible.Ruth.lineage]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.MatthewBirth.firstNames, reading% Bible.Ruth.lineage]⟩,
+  ⟨reading% Bible.BethlehemWitnesses.blessing, [reading% Bible.MatthewBirth.firstNames, reading% Bible.Ruth.lineage]⟩
 ]
 
 def volume : Array (Array Bundle) := #[

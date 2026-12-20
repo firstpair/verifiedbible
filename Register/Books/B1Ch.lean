@@ -18,6 +18,7 @@ import Bible.KingsWaters
 import Bible.LakeNames
 import Bible.LawAndHistory
 import Bible.NamesAtWater
+import Bible.NationsInSong
 import Bible.Nile
 import Bible.OneChroniclesArk
 import Bible.OneChroniclesCourses
@@ -673,7 +674,7 @@ def chapter16 : Array Bundle := #[
   ⟨reading% Bible.OneChroniclesArk.thousand, []⟩,
   ⟨reading% Bible.OneChroniclesArk.thousand, []⟩,
   ⟨reading% Bible.OneChroniclesArk.idols, []⟩,
-  ⟨reading% Bible.OneChroniclesArk.idols, []⟩,
+  ⟨reading% Bible.NationsInSong.glory, [reading% Bible.OneChroniclesArk.idols]⟩,
   ⟨reading% Bible.OneChroniclesArk.idols, []⟩,
   ⟨reading% Bible.OneChroniclesArk.idols, []⟩,
   ⟨reading% Bible.OneChroniclesArk.idols, []⟩,

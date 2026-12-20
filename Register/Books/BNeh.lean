@@ -11,6 +11,7 @@ import Bible.HebrewsPriesthood
 import Bible.JordanHistory
 import Bible.LawAndHistory
 import Bible.NamesAtWater
+import Bible.NationsAndExiles
 import Bible.NehemiahLaw
 import Bible.NehemiahWall
 import Bible.Readings
@@ -101,7 +102,7 @@ def chapter3 : Array Bundle := #[
 
 def chapter4 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.half, []⟩,
-  ⟨reading% Bible.NehemiahWall.half, []⟩,
+  ⟨reading% Bible.NationsAndExiles.report, [reading% Bible.NehemiahWall.half]⟩,
   ⟨reading% Bible.NehemiahWall.half, []⟩,
   ⟨reading% Bible.NehemiahWall.half, []⟩,
   ⟨reading% Bible.NehemiahWall.half, []⟩,
@@ -134,7 +135,7 @@ def chapter5 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.hundredth, []⟩,
   ⟨reading% Bible.NehemiahWall.hundredth, [reading% Bible.Resettlement.redemption]⟩,
   ⟨reading% Bible.NehemiahWall.hundredth, [reading% Bible.Resettlement.redemption]⟩,
-  ⟨reading% Bible.NehemiahWall.hundredth, []⟩,
+  ⟨reading% Bible.NationsAndExiles.report, [reading% Bible.NationsAndExiles.reproach, reading% Bible.NehemiahWall.hundredth]⟩,
   ⟨reading% Bible.NehemiahWall.hundredth, [reading% Bible.Resettlement.oath]⟩,
   ⟨reading% Bible.NehemiahWall.hundredth, [reading% Bible.Resettlement.oath]⟩,
   ⟨reading% Bible.NehemiahWall.hundredth, [reading% Bible.Resettlement.oath]⟩,
@@ -153,9 +154,9 @@ def chapter6 : Array Bundle := #[
   ⟨reading% Bible.NehemiahWall.fiveTimes, []⟩,
   ⟨reading% Bible.NehemiahWall.fiveTimes, []⟩,
   ⟨reading% Bible.NehemiahWall.fiveTimes, []⟩,
+  ⟨reading% Bible.NationsAndExiles.report, [reading% Bible.NehemiahWall.fiveTimes]⟩,
   ⟨reading% Bible.NehemiahWall.fiveTimes, []⟩,
-  ⟨reading% Bible.NehemiahWall.fiveTimes, []⟩,
-  ⟨reading% Bible.NehemiahWall.fiveTimes, []⟩,
+  ⟨reading% Bible.NationsAndExiles.report, [reading% Bible.NehemiahWall.fiveTimes]⟩,
   ⟨reading% Bible.NehemiahWall.fiveTimes, []⟩,
   ⟨reading% Bible.NehemiahWall.flee, []⟩,
   ⟨reading% Bible.NehemiahWall.flee, []⟩,

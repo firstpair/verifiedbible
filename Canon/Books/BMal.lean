@@ -20,7 +20,7 @@ def chapter1 : Chapter := #[
   ⟨"For from the rising of the sun even to the going down, my name is great among the Gentiles, and in every place there is sacrifice, and there is offered to my name a clean oblation: for my name is great among the Gentiles, saith the Lord of hosts.", [.«gentile», .«lord», .«lord-douay»], []⟩, -- Mal.1.11
   ⟨"And you have profaned it in that you say: The table of the Lord is defiled: and that which is laid thereupon is contemptible with the fire that devoureth it.", [.«lord», .«lord-douay»], []⟩, -- Mal.1.12
   ⟨"And you have said: Behold of our labour, and you puffed it away, saith the Lord of hosts, and you brought in of rapine the lame, and the sick, and brought in an offering: shall I accept it at your hands, saith the Lord?", [.«lord», .«lord-douay»], []⟩, -- Mal.1.13
-  ⟨"Cursed is the deceitful man that hath in his flock a male, and making a vow offereth in sacrifice that which is feeble to the Lord: for I am a great King, saith the Lord of hosts, and my name is dreadful among the Gentiles.", [.«lord», .«lord-douay»], []⟩ -- Mal.1.14
+  ⟨"Cursed is the deceitful man that hath in his flock a male, and making a vow offereth in sacrifice that which is feeble to the Lord: for I am a great King, saith the Lord of hosts, and my name is dreadful among the Gentiles.", [.«gentile», .«lord», .«lord-douay»], []⟩ -- Mal.1.14
 ]
 
 def chapter2 : Chapter := #[

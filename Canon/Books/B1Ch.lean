@@ -642,7 +642,7 @@ def chapter16 : Chapter := #[
   ⟨"He suffered no man to do them wrong: and reproved kings for their sake.", [], []⟩, -- 1Ch.16.21
   ⟨"Touch not my anointed: and do no evil to my prophets.", [], []⟩, -- 1Ch.16.22
   ⟨"Sing ye to the Lord, all the earth: shew forth from day to day his salvation.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.16.23
-  ⟨"Declare his glory among the Gentiles: his wonders among all people.", [], []⟩, -- 1Ch.16.24
+  ⟨"Declare his glory among the Gentiles: his wonders among all people.", [.«gentile»], []⟩, -- 1Ch.16.24
   ⟨"For the Lord is great and exceedingly to be praised: and he is to be feared above all gods.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.16.25
   ⟨"For all the gods of the nations are idols: but the Lord made the heavens.", [.«lord», .«lord-douay»], []⟩, -- 1Ch.16.26
   ⟨"Praise and magnificence are before him: strength and joy in his place.", [], []⟩, -- 1Ch.16.27

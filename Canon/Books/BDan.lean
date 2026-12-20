@@ -522,8 +522,8 @@ def chapter13 : Chapter := #[
   ⟨"In judging unjust judgments, oppressing the innocent, and letting the guilty to go free, whereas the Lord saith: The innocent and the just thou shalt not kill.", [.«lord», .«lord-douay»], []⟩, -- Dan.13.53
   ⟨"Now then, if thou sawest her, tell me under what tree thou sawest them conversing together. He said: Under a mastic tree.", [], []⟩, -- Dan.13.54
   ⟨"And Daniel said: Well hast thou lied against thy own head: for behold the angel of God having received the sentence of him, shall cut thee in two.", [.«daniel», .«daniel-douay», .«god», .«lord»], []⟩, -- Dan.13.55
-  ⟨"And having put him aside, he commanded that the other should come, and he said to him: O thou seed of Chanaan, and not of Juda, beauty hath deceived thee, and lust hath perverted thy heart:", [.«chanaan», .«juda»], []⟩, -- Dan.13.56
-  ⟨"Thus did you do to the daughters of Israel, and they for fear conversed with you: but a daughter of Juda would not abide your wickedness.", [.«israel», .«israel-douay», .«juda»], []⟩, -- Dan.13.57
+  ⟨"And having put him aside, he commanded that the other should come, and he said to him: O thou seed of Chanaan, and not of Juda, beauty hath deceived thee, and lust hath perverted thy heart:", [.«canaan-h3667g», .«chanaan», .«juda», .«judah»], []⟩, -- Dan.13.56
+  ⟨"Thus did you do to the daughters of Israel, and they for fear conversed with you: but a daughter of Juda would not abide your wickedness.", [.«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- Dan.13.57
   ⟨"Now therefore tell me, under what tree didst thou take them conversing together. And he answered: Under a holm tree.", [], []⟩, -- Dan.13.58
   ⟨"And Daniel said to him: Well hast thou also lied against thy own head: for the angel of the Lord waiteth with a sword to cut thee in two, and to destroy you.", [.«daniel», .«daniel-douay», .«lord», .«lord-douay»], []⟩, -- Dan.13.59
   ⟨"With that all the assembly cried out with a loud voice, and they blessed God, who saveth them that trust in him.", [.«god», .«lord»], []⟩, -- Dan.13.60
@@ -561,7 +561,7 @@ def chapter14 : Chapter := #[
   ⟨"And Daniel said: I adore the Lord my God: for he is the living God: but that is no living god.", [.«daniel», .«daniel-douay», .«god», .«lord», .«lord-douay»], []⟩, -- Dan.14.24
   ⟨"But give me leave, O king, and I will kill this dragon without sword or club. And the king said: I give thee leave.", [], []⟩, -- Dan.14.25
   ⟨"Then Daniel took pitch, and fat, and hair, and boiled them together: and he made lumps, and put them into the dragon’s mouth, and the dragon burst asunder. And he said: Behold him whom you worshipped.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.26
-  ⟨"And when the Babylonians had heard this, they took great indignation: and being gathered together against the king, they said: The king is become a Jew. He hath destroyed Bel, he hath killed the dragon, and he hath put the priests to death.", [.«babylonians», .«bel», .«bel-douay», .«jew»], []⟩, -- Dan.14.27
+  ⟨"And when the Babylonians had heard this, they took great indignation: and being gathered together against the king, they said: The king is become a Jew. He hath destroyed Bel, he hath killed the dragon, and he hath put the priests to death.", [.«babylonians», .«bel», .«bel-douay», .«jew», .«judah»], []⟩, -- Dan.14.27
   ⟨"And they came to the king, and said: Deliver us Daniel, or else we will destroy thee and thy house.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.28
   ⟨"And the king saw that they pressed upon him violently: and being constrained by necessity he delivered Daniel to them.", [.«daniel», .«daniel-douay»], []⟩, -- Dan.14.29
   ⟨"And they cast him into the den of lions, and he was there six days.", [], []⟩, -- Dan.14.30

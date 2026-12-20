@@ -534,7 +534,7 @@ def chapter18 : Chapter := #[
 
 def chapter19 : Chapter := #[
   ⟨"And the second lot came forth for the children of Simeon by their kindreds: and their inheritance was", [.«judah», .«simeon», .«simeon-douay»], []⟩, -- Jos.19.1
-  ⟨"In the midst of the possession of the children of Juda: Bersabee and Sabee and Molada,", [.«beersheba», .«bersabee», .«juda», .«molada», .«moladah», .«sabee»], []⟩, -- Jos.19.2
+  ⟨"In the midst of the possession of the children of Juda: Bersabee and Sabee and Molada,", [.«beersheba», .«bersabee», .«juda», .«judah», .«molada», .«moladah», .«sabee»], []⟩, -- Jos.19.2
   ⟨"And Hasersual, Bala and Asem,", [.«asem», .«bala», .«balah», .«ezem», .«hasersual», .«hazar-shual»], []⟩, -- Jos.19.3
   ⟨"And Eltholad, Bethul and Harma,", [.«bethel-h1008h», .«eltholad», .«eltolad», .«harma», .«hormah»], []⟩, -- Jos.19.4
   ⟨"And Siceleg and Bethmarchaboth and Hasersusa,", [.«bethmarchaboth», .«hasersusa», .«hazar-susah», .«madmannah», .«siceleg», .«ziklag»], []⟩, -- Jos.19.5
@@ -688,7 +688,7 @@ def chapter23 : Chapter := #[
   ⟨"And now since he hath divided to you by lot all the land, from the east of the Jordan unto the great sea, and many nations yet remain:", [.«great-sea», .«jordan», .«jordan-douay»], [.«Seas & shores», .«Rivers & crossings», .«Jordan River»]⟩, -- Jos.23.4
   ⟨"The Lord your God will destroy them, and take them away from before your face, and you shall possess the land as he hath promised you.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jos.23.5
   ⟨"Only take courage, and be careful to observe all things that are written in the book of the law of Moses: and turn not aside from them neither to the right hand nor to the left:", [.«moses», .«moses-douay»], []⟩, -- Jos.23.6
-  ⟨"Lest after that you are come in among the Gentiles, who will remain among you, you should swear by the name of their gods, and serve them, and adore them:", [], []⟩, -- Jos.23.7
+  ⟨"Lest after that you are come in among the Gentiles, who will remain among you, you should swear by the name of their gods, and serve them, and adore them:", [.«gentile»], []⟩, -- Jos.23.7
   ⟨"But cleave ye unto the Lord your God: as you have done until this day.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jos.23.8
   ⟨"And then the Lord God will take away before your eyes nations that are great and very strong, and no man shall be able to resist you.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jos.23.9
   ⟨"One of you shall chase a thousand men of the enemies: because the Lord your God himself will fight for you, as he hath promised.", [.«god», .«lord», .«lord-douay»], []⟩, -- Jos.23.10

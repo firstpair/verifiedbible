@@ -88,7 +88,7 @@ def chapter2 : Chapter := #[
   ⟨"The vessels of her glory are carried away captive: her old men are murdered in the streets, and her young men are fallen by the sword of the enemies.", [], []⟩, -- 1Ma.2.9
   ⟨"What nation hath not inherited her kingdom, and gotten of her spoils?", [], []⟩, -- 1Ma.2.10
   ⟨"All her ornaments are taken away. She that was free is made a slave.", [], []⟩, -- 1Ma.2.11
-  ⟨"And behold our sanctuary, and our beauty, and our glory is laid waste, and the Gentiles have defiled them.", [], []⟩, -- 1Ma.2.12
+  ⟨"And behold our sanctuary, and our beauty, and our glory is laid waste, and the Gentiles have defiled them.", [.«gentile»], []⟩, -- 1Ma.2.12
   ⟨"To what end then should we live any longer?", [], []⟩, -- 1Ma.2.13
   ⟨"And Mathathias and his sons rent their garments, and they covered themselves with haircloth, and made great lamentation.", [.«mathathias», .«mathathias-modin»], []⟩, -- 1Ma.2.14
   ⟨"And they that were sent from king Antiochus came thither, to compel them that were fled into the city of Modin, to sacrifice, and to burn incense, and to depart from the law of God.", [.«antiochus», .«antiochus-illustrious», .«god», .«lord», .«modin», .«modin-ma»], []⟩, -- 1Ma.2.15
@@ -144,7 +144,7 @@ def chapter2 : Chapter := #[
   ⟨"And behold, I know that your brother Simon is a man of counsel: give ear to him always, and he shall be a father to you.", [.«simon-douay», .«simon-thasi»], []⟩, -- 1Ma.2.65
   ⟨"And Judas Machabeus who is valiant and strong from his youth up, let him be the leader of your army, and he shall manage the war of the people.", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.2.66
   ⟨"And you shall take to you all that observe the law: and revenge ye the wrong of your people.", [], []⟩, -- 1Ma.2.67
-  ⟨"Render to the Gentiles their reward, and take heed to the precepts of the law.", [], []⟩, -- 1Ma.2.68
+  ⟨"Render to the Gentiles their reward, and take heed to the precepts of the law.", [.«gentile»], []⟩, -- 1Ma.2.68
   ⟨"And he blessed them, and was joined to his fathers.", [], []⟩, -- 1Ma.2.69
   ⟨"And he died in the hundred and forty-sixth year: and he was buried by his sons in the sepulchres of his fathers in Modin, and all Israel mourned for him with great mourning.", [.«israel», .«israel-douay», .«modin», .«modin-ma»], []⟩ -- 1Ma.2.70
 ]
@@ -159,7 +159,7 @@ def chapter3 : Chapter := #[
   ⟨"And he grieved many kings, and made Jacob glad with his works, and his memory is blessed for ever.", [.«israel», .«jacob-douay»], []⟩, -- 1Ma.3.7
   ⟨"And he went through the cities of Juda, and destroyed the wicked out of them, and turned away wrath from Israel.", [.«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- 1Ma.3.8
   ⟨"And he was renowned even to the utmost part of the earth, and he gathered them that were perishing.", [], []⟩, -- 1Ma.3.9
-  ⟨"And Apollonius gathered together the Gentiles, and a numerous and great army from Samaria, to make war against Israel.", [.«apollonius», .«apollonius-sword», .«israel», .«israel-douay», .«samaria», .«samaria-douay»], []⟩, -- 1Ma.3.10
+  ⟨"And Apollonius gathered together the Gentiles, and a numerous and great army from Samaria, to make war against Israel.", [.«apollonius», .«apollonius-sword», .«gentile», .«israel», .«israel-douay», .«samaria», .«samaria-douay»], []⟩, -- 1Ma.3.10
   ⟨"And Judas understood it, and went forth to meet him: and he overthrew him, and killed him: and many fell down slain, the rest fled away.", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.3.11
   ⟨"And he took their spoils, and Judas took the sword of Apollonius, and fought with it all his lifetime.", [.«apollonius», .«apollonius-sword», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.3.12
   ⟨"And Seron captain of the army of Syria heard that Judas had assembled a company of the faithful, and a congregation with him,", [.«judas-douay», .«machabeus», .«seron», .«syria», .«syria-douay»], []⟩, -- 1Ma.3.13
@@ -194,10 +194,10 @@ def chapter3 : Chapter := #[
   ⟨"And Judas and his brethren saw that evils were multiplied, and that the armies approached to their borders: and they knew the orders the king had given to destroy the people and utterly abolish them.", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.3.42
   ⟨"And they said every man to his neighbour: Let us raise up the low condition of our people, and let us fight for our people, and our sanctuary.", [], []⟩, -- 1Ma.3.43
   ⟨"And the assembly was gathered that they might be ready for battle: and that they might pray, and ask mercy and compassion.", [], []⟩, -- 1Ma.3.44
-  ⟨"Now Jerusalem was not inhabited, but was like a desert: there was none of her children that went in or out: and the sanctuary was trodden down: and the children of strangers were in the castle, there was the habitation of the Gentiles: and joy was taken away from Jacob, and the pipe and harp ceased there.", [.«israel», .«jacob-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.3.45
+  ⟨"Now Jerusalem was not inhabited, but was like a desert: there was none of her children that went in or out: and the sanctuary was trodden down: and the children of strangers were in the castle, there was the habitation of the Gentiles: and joy was taken away from Jacob, and the pipe and harp ceased there.", [.«gentile», .«israel», .«jacob-douay», .«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.3.45
   ⟨"And they assembled together, and came to Maspha over against Jerusalem: for in Maspha was a place of prayer heretofore in Israel.", [.«israel», .«israel-douay», .«jerusalem», .«jerusalem-douay», .«maspha», .«mizpah»], []⟩, -- 1Ma.3.46
   ⟨"And they fasted that day, and put on haircloth, and put ashes upon their heads: and they rent their garments:", [], []⟩, -- 1Ma.3.47
-  ⟨"And they laid open the books of the law, in which the Gentiles searched for the likeness of their idols:", [], []⟩, -- 1Ma.3.48
+  ⟨"And they laid open the books of the law, in which the Gentiles searched for the likeness of their idols:", [.«gentile»], []⟩, -- 1Ma.3.48
   ⟨"And they brought the priestly ornaments, and the firstfruits and tithes, and stirred up the Nazarites that had fulfilled their days:", [.«nazarites», .«nazirites»], []⟩, -- 1Ma.3.49
   ⟨"And they cried with a loud voice toward heaven, saying: What shall we do with these, and whither shall we carry them?", [], []⟩, -- 1Ma.3.50
   ⟨"For thy holies are trodden down, and are profaned, and thy priests are in mourning, and are brought low.", [], []⟩, -- 1Ma.3.51
@@ -219,14 +219,14 @@ def chapter4 : Chapter := #[
   ⟨"For as yet the army was dispersed from the camp.", [], []⟩, -- 1Ma.4.4
   ⟨"And Gorgias came by night into the camp of Judas, and found no man, and he sought them in the mountains: for he said: These men flee from us.", [.«gorgias», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.5
   ⟨"And when it was day, Judas shewed himself in the plain with three thousand men only, who neither had armour nor swords.", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.6
-  ⟨"And they saw the camp of the Gentiles that it was strong, and the men in breastplates, and the horsemen round about them, and these were trained up to war.", [], []⟩, -- 1Ma.4.7
+  ⟨"And they saw the camp of the Gentiles that it was strong, and the men in breastplates, and the horsemen round about them, and these were trained up to war.", [.«gentile»], []⟩, -- 1Ma.4.7
   ⟨"And Judas said to the men that were with him: Fear ye not their multitude, neither be ye afraid of their assault.", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.8
   ⟨"Remember in what manner our fathers were saved in the Red Sea, when Pharao pursued them with a great army.", [.«pharao», .«pharaoh», .«red-sea»], [.«Seas & shores», .«Red Sea», .«Maccabean waterways»]⟩, -- 1Ma.4.9
   ⟨"And now let us cry to heaven: and the Lord will have mercy on us, and will remember the covenant of our fathers, and will destroy this army before our face this day:", [.«lord», .«lord-douay»], [.«Maccabean waterways»]⟩, -- 1Ma.4.10
   ⟨"And all nations shall know that there is one that redeemeth and delivereth Israel.", [.«israel», .«israel-douay»], [.«Maccabean waterways»]⟩, -- 1Ma.4.11
   ⟨"And the strangers lifted up their eyes, and saw them coming against them.", [], []⟩, -- 1Ma.4.12
   ⟨"And they went out of the camp to battle, and they that were with Judas sounded the trumpet.", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.13
-  ⟨"And they joined battle: and the Gentiles were routed, and fled into the plain.", [], []⟩, -- 1Ma.4.14
+  ⟨"And they joined battle: and the Gentiles were routed, and fled into the plain.", [.«gentile»], []⟩, -- 1Ma.4.14
   ⟨"But all the hindmost of them fell by the sword, and they pursued them as far as Gezeron, and even to the plains of Idumea, and of Azotus, and of Jamnia: and there fell of them to the number of three thousand men.", [.«ashdod», .«azotus», .«gezeron», .«idumea», .«idumea-douay», .«jabneel», .«jamnia»], []⟩, -- 1Ma.4.15
   ⟨"And Judas returned again with his army that followed him,", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.16
   ⟨"And he said to the people: Be not greedy of the spoils: for there is war before us:", [], []⟩, -- 1Ma.4.17
@@ -257,7 +257,7 @@ def chapter4 : Chapter := #[
   ⟨"And he chose priests without blemish, whose will was set upon the law of God:", [.«god», .«lord»], []⟩, -- 1Ma.4.42
   ⟨"And they cleansed the holy places, and took away the stones that had been defiled into an unclean place.", [], []⟩, -- 1Ma.4.43
   ⟨"And he considered about the altar of holocausts that had been profaned, what he should do with it.", [], []⟩, -- 1Ma.4.44
-  ⟨"And a good counsel came into their minds, to pull it down: lest it should be a reproach to them, because the Gentiles had defiled it; so they threw it down.", [], []⟩, -- 1Ma.4.45
+  ⟨"And a good counsel came into their minds, to pull it down: lest it should be a reproach to them, because the Gentiles had defiled it; so they threw it down.", [.«gentile»], []⟩, -- 1Ma.4.45
   ⟨"And they laid up the stones in the mountain of the temple in a convenient place, till there should come a prophet, and give answer concerning them.", [], []⟩, -- 1Ma.4.46
   ⟨"Then they took whole stones according to the law, and built a new altar according to the former:", [], []⟩, -- 1Ma.4.47
   ⟨"And they built up the holy places, and the things that were within the temple: and they sanctified the temple, and the courts.", [], []⟩, -- 1Ma.4.48
@@ -270,9 +270,9 @@ def chapter4 : Chapter := #[
   ⟨"And all the people fell upon their faces, and adored, and blessed up to heaven, him that had prospered them.", [], []⟩, -- 1Ma.4.55
   ⟨"And they kept the dedication of the altar eight days, and they offered holocausts with joy, and sacrifices of salvation, and of praise.", [], []⟩, -- 1Ma.4.56
   ⟨"And they adorned the front of the temple with crowns of gold, and escutcheons, and they renewed the gates, and the chambers, and hanged doors upon them.", [], []⟩, -- 1Ma.4.57
-  ⟨"And there was exceeding great joy among the people, and the reproach of the Gentiles was turned away.", [], []⟩, -- 1Ma.4.58
+  ⟨"And there was exceeding great joy among the people, and the reproach of the Gentiles was turned away.", [.«gentile»], []⟩, -- 1Ma.4.58
   ⟨"And Judas, and his brethren, and all the church of Israel decreed, that the day of the dedication of the altar should be kept in its season from year to year for eight days, from the five and twentieth day of the month of Casleu, with joy and gladness.", [.«casleu», .«chislev», .«israel», .«israel-douay», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.4.59
-  ⟨"They built up also at that time mount Sion, with high walls, and strong towers round about, lest the Gentiles should at any time come, and tread it down as they did before.", [.«jerusalem», .«sion»], []⟩, -- 1Ma.4.60
+  ⟨"They built up also at that time mount Sion, with high walls, and strong towers round about, lest the Gentiles should at any time come, and tread it down as they did before.", [.«gentile», .«jerusalem», .«sion»], []⟩, -- 1Ma.4.60
   ⟨"And he placed a garrison there to keep it, and he fortified it to secure Bethsura, that the people might have a defence against Idumea.", [.«beth-zur», .«bethsura», .«idumea», .«idumea-douay»], []⟩ -- 1Ma.4.61
 ]
 
@@ -285,7 +285,7 @@ def chapter5 : Chapter := #[
   ⟨"Then he passed over to the children of Ammon, where he found a mighty power, and much people, and Timotheus was their captain:", [.«ammon», .«ammon-douay», .«timotheus», .«timotheus-raphon»], []⟩, -- 1Ma.5.6
   ⟨"And he fought many battles with them, and they were discomfited in their sight, and he smote them:", [], []⟩, -- 1Ma.5.7
   ⟨"And he took the city of Gazer and her towns, and returned into Judea.", [.«gazer», .«gazer-ammon», .«judea», .«judea-douay»], []⟩, -- 1Ma.5.8
-  ⟨"And the Gentiles that were in Galaad, assembled themselves together against the Israelites that were in their quarters to destroy them: and they fled into the fortress of Datheman.", [.«datheman», .«galaad», .«gilead», .«israel», .«israelites»], []⟩, -- 1Ma.5.9
+  ⟨"And the Gentiles that were in Galaad, assembled themselves together against the Israelites that were in their quarters to destroy them: and they fled into the fortress of Datheman.", [.«datheman», .«galaad», .«gentile», .«gilead», .«israel», .«israelites»], []⟩, -- 1Ma.5.9
   ⟨"And they sent letters to Judas and his brethren, saying, The heathens that are round about are gathered together against us, to destroy us:", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.5.10
   ⟨"And they are preparing to come, and to take the fortress into which we are fled: and Timotheus is the captain of their host.", [.«timotheus», .«timotheus-raphon»], []⟩, -- 1Ma.5.11
   ⟨"Now therefore come, and deliver us out of their hands, for many of us are slain.", [], []⟩, -- 1Ma.5.12
@@ -333,7 +333,7 @@ def chapter5 : Chapter := #[
   ⟨"And they went up to mount Sion with joy and gladness, and offered holocausts, because not one of them was slain, till they had returned in peace.", [.«jerusalem», .«sion»], []⟩, -- 1Ma.5.54
   ⟨"Now in the days that Judas and Jonathan were in the land of Galaad, and Simon his brother in Galilee before Ptolemais,", [.«acco», .«galaad», .«galilee», .«galilee-douay», .«gilead», .«jonathan-apphus», .«jonathan-douay», .«judas-douay», .«machabeus», .«ptolemais», .«simon-douay», .«simon-thasi»], []⟩, -- 1Ma.5.55
   ⟨"Joseph the son of Zacharias, and Azarias captain of the soldiers, heard of the good success, and the battles that were fought.", [.«azarias», .«azarias-captain», .«joseph-douay», .«joseph-zacharias», .«zacharias», .«zacharias-joseph»], []⟩, -- 1Ma.5.56
-  ⟨"And he said: Let us also get us a name, and let us go fight against the Gentiles that are round about us.", [], []⟩, -- 1Ma.5.57
+  ⟨"And he said: Let us also get us a name, and let us go fight against the Gentiles that are round about us.", [.«gentile»], []⟩, -- 1Ma.5.57
   ⟨"And he gave charge to them that were in his army, and they went towards Jamnia.", [.«jabneel», .«jamnia»], []⟩, -- 1Ma.5.58
   ⟨"And Gorgias and his men went out of the city, to give them battle.", [.«gorgias»], []⟩, -- 1Ma.5.59
   ⟨"And Joseph and Azarias were put to flight, and were pursued unto the borders of Judea: and there fell, on that day, of the people of Israel about two thousand men, and there was a great overthrow of the people:", [.«azarias», .«azarias-captain», .«israel», .«israel-douay», .«joseph-douay», .«joseph-zacharias», .«judea», .«judea-douay»], []⟩, -- 1Ma.5.60
@@ -365,7 +365,7 @@ def chapter6 : Chapter := #[
   ⟨"And he gave him the crown, and his robe, and his ring, that he should go to Antiochus his son, and should bring him up for the kingdom.", [.«antiochus», .«antiochus-eupator»], []⟩, -- 1Ma.6.15
   ⟨"So king Antiochus died there in the year one hundred and forty-nine.", [.«antiochus», .«antiochus-illustrious»], []⟩, -- 1Ma.6.16
   ⟨"And Lysias understood that the king was dead, and he set up Antiochus his son to reign, whom he brought up young: and he called his name Eupator.", [.«antiochus», .«antiochus-eupator», .«eupator», .«lysias-douay», .«lysias-regent»], []⟩, -- 1Ma.6.17
-  ⟨"Now they that were in the castle, had shut up the Israelites round about the holy places: and they were continually seeking their hurt, and to strengthen the Gentiles.", [.«israel», .«israelites»], []⟩, -- 1Ma.6.18
+  ⟨"Now they that were in the castle, had shut up the Israelites round about the holy places: and they were continually seeking their hurt, and to strengthen the Gentiles.", [.«gentile», .«israel», .«israelites»], []⟩, -- 1Ma.6.18
   ⟨"And Judas purposed to destroy them: and he called together all the people, to besiege them.", [.«judas-douay», .«machabeus»], []⟩, -- 1Ma.6.19
   ⟨"And they came together, and besieged them in the year one hundred and fifty, and they made battering slings and engines.", [], []⟩, -- 1Ma.6.20
   ⟨"And some of the besieged got out: and some wicked men of Israel joined themselves unto them.", [.«israel», .«israel-douay»], []⟩, -- 1Ma.6.21
@@ -436,7 +436,7 @@ def chapter7 : Chapter := #[
   ⟨"Then he committed the country to Alcimus, and left with him troops to help him. So Bacchides went away to the king:", [.«alcimus», .«bacchides», .«bacchides-river»], []⟩, -- 1Ma.7.20
   ⟨"But Alcimus did what he could to maintain his chief priesthood.", [.«alcimus»], []⟩, -- 1Ma.7.21
   ⟨"And they that disturbed the people resorted to him, and they got the land of Juda into their power, and did much hurt in Israel.", [.«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- 1Ma.7.22
-  ⟨"And Judas saw all the evils that Alcimus, and they that were with him, did to the children of Israel, much more than the Gentiles.", [.«alcimus», .«israel», .«israel-douay», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.7.23
+  ⟨"And Judas saw all the evils that Alcimus, and they that were with him, did to the children of Israel, much more than the Gentiles.", [.«alcimus», .«gentile», .«israel», .«israel-douay», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.7.23
   ⟨"And he went out into all the coasts of Juda round about, and took vengeance upon the men that had revolted, and they ceased to go forth any more into the country.", [.«juda», .«judah»], [.«Maccabean waterways»]⟩, -- 1Ma.7.24
   ⟨"And Alcimus saw that Judas, and they that were with him prevailed: and he knew that he could not stand against them, and he went back to the king, and accused them of many crimes.", [.«alcimus», .«judas-douay», .«machabeus»], []⟩, -- 1Ma.7.25
   ⟨"And the king sent Nicanor one of his principal lords, who was a great enemy to Israel: and he commanded him to destroy the people.", [.«israel», .«israel-douay», .«nicanor-douay», .«nicanor-ma»], []⟩, -- 1Ma.7.26
@@ -844,7 +844,7 @@ def chapter13 : Chapter := #[
   ⟨"For all that we have decreed in your favour, shall stand in force. The strong holds that you have built, shall be your own.", [], []⟩, -- 1Ma.13.38
   ⟨"And as for any oversight or fault committed unto this day, we forgive it, and the crown which you owed: and if any other thing were taxed in Jerusalem, now let it not be taxed.", [.«jerusalem», .«jerusalem-douay»], []⟩, -- 1Ma.13.39
   ⟨"And if any of you be fit to be enrolled among ours, let them be enrolled, and let there be peace between us.", [], []⟩, -- 1Ma.13.40
-  ⟨"In the year one hundred and seventy the yoke of the Gentiles was taken off from Israel.", [.«israel», .«israel-douay»], []⟩, -- 1Ma.13.41
+  ⟨"In the year one hundred and seventy the yoke of the Gentiles was taken off from Israel.", [.«gentile», .«israel», .«israel-douay»], []⟩, -- 1Ma.13.41
   ⟨"And the people of Israel began to write in the instruments, and public records, The first year under Simon the high priest, the great captain and prince of the Jews.", [.«israel», .«israel-douay», .«jews», .«judah», .«simon-douay», .«simon-thasi»], []⟩, -- 1Ma.13.42
   ⟨"In those days Simon besieged Gaza, and camped round about it, and he made engines, and set them to the city, and he struck one tower, and took it.", [.«gaza», .«gaza-douay», .«simon-douay», .«simon-thasi»], []⟩, -- 1Ma.13.43
   ⟨"And they that were within the engine leaped into the city: and there was a great uproar in the city.", [], []⟩, -- 1Ma.13.44

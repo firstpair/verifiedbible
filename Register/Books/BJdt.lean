@@ -12,6 +12,7 @@ import Bible.JudithMarch
 import Bible.JudithSiege
 import Bible.JudithVictory
 import Bible.LawAndHistory
+import Bible.NationsAndExiles
 import Bible.RedSea
 import Bible.SeaCrossings
 import Bible.ShoreBoundaries
@@ -87,7 +88,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.JudithSiege.prepared, []⟩,
   ⟨reading% Bible.JudithSiege.humbled, []⟩,
   ⟨reading% Bible.JudithSiege.humbled, []⟩,
-  ⟨reading% Bible.JudithSiege.humbled, []⟩,
+  ⟨reading% Bible.JudithSiege.humbled, [reading% Bible.NationsAndExiles.reproach]⟩,
   ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.moses]⟩,
   ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.moses]⟩,
   ⟨reading% Bible.JudithMarch.appeal, [reading% Bible.JudithSiege.moses]⟩,

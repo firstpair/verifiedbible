@@ -893,19 +893,19 @@ def chapter26 : Chapter := #[
   ⟨"I will destroy your high places, and break your idols. You shall fall among the ruins of your idols, and my soul shall abhor you.", [], []⟩, -- Lev.26.30
   ⟨"Insomuch that I will bring your cities to be a wilderness, and I will make your sanctuaries desolate, and will receive no more your sweet odours.", [], []⟩, -- Lev.26.31
   ⟨"And I will destroy your land, and your enemies shall be astonished at it, when they shall be the inhabitants thereof.", [], []⟩, -- Lev.26.32
-  ⟨"And I will scatter you among the Gentiles, and I will draw out the sword after you, and your land shall be desert, and your cities destroyed.", [], []⟩, -- Lev.26.33
+  ⟨"And I will scatter you among the Gentiles, and I will draw out the sword after you, and your land shall be desert, and your cities destroyed.", [.«gentile»], []⟩, -- Lev.26.33
   ⟨"Then shall the land enjoy her sabbaths all the days of her desolation: when you shall be", [.«sabbath»], []⟩, -- Lev.26.34
   ⟨"In the enemy’s land, she shall keep a sabbath, and rest in the sabbaths of her desolation, because she did not rest in your sabbaths when you dwelt therein.", [.«sabbath»], []⟩, -- Lev.26.35
   ⟨"And as to them that shall remain of you I will send fear in their hearts in the countries of their enemies, the sound of a flying leaf shall terrify them, and they shall flee as it were from the sword: they shall fall, when no man pursueth them,", [], []⟩, -- Lev.26.36
   ⟨"And they shall every one fall upon their brethren as fleeing from wars, none of you shall dare to resist your enemies.", [], []⟩, -- Lev.26.37
-  ⟨"You shall perish among the Gentiles, and an enemy’s land shall consume you.", [], []⟩, -- Lev.26.38
+  ⟨"You shall perish among the Gentiles, and an enemy’s land shall consume you.", [.«gentile»], []⟩, -- Lev.26.38
   ⟨"And if of them also some remain, they shall pine away in their iniquities, in the land of their enemies, and they shall be afflicted for the sins of their fathers, and their own:", [], []⟩, -- Lev.26.39
   ⟨"Until they confess their iniquities and the iniquities of their ancestors, whereby they have transgressed me, and walked contrary unto me.", [], []⟩, -- Lev.26.40
   ⟨"Therefore I also will walk them, and bring them into their enemies’ land until their uncircumcised mind be ashamed: then shall they pray for their sins.", [], []⟩, -- Lev.26.41
   ⟨"And I will remember my covenant, that I made with Jacob, and Isaac, and Abraham. I will remember also the land:", [.«abraham», .«abraham-douay», .«isaac», .«isaac-douay», .«israel», .«jacob-douay»], []⟩, -- Lev.26.42
   ⟨"Which when she shall be left by them, shall enjoy her sabbaths, being desolate for them. But they shall pray for their sins, because they rejected my judgments, and despised my laws.", [.«sabbath»], []⟩, -- Lev.26.43
   ⟨"And yet for all that when they were in the land of their enemies, I did not cast them off altogether, neither did I so despise them that they should be quite consumed, and I should make void my covenant with them. For I am the Lord their God.", [.«god», .«lord», .«lord-douay»], []⟩, -- Lev.26.44
-  ⟨"And I will remember my former covenant, when I brought them out of the land of Egypt, in the sight of the Gentiles, to be their God. I am the Lord. These are the judgments, and precepts, and laws, which the Lord gave between him and the children of Israel in mount Sinai by the hand of Moses.", [.«egypt», .«egypt-douay», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai»], []⟩ -- Lev.26.45
+  ⟨"And I will remember my former covenant, when I brought them out of the land of Egypt, in the sight of the Gentiles, to be their God. I am the Lord. These are the judgments, and precepts, and laws, which the Lord gave between him and the children of Israel in mount Sinai by the hand of Moses.", [.«egypt», .«egypt-douay», .«gentile», .«god», .«israel», .«israel-douay», .«lord», .«lord-douay», .«moses», .«moses-douay», .«sinai»], []⟩ -- Lev.26.45
 ]
 
 def chapter27 : Chapter := #[

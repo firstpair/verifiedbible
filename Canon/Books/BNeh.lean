@@ -79,7 +79,7 @@ def chapter3 : Chapter := #[
 
 def chapter4 : Chapter := #[
   ⟨"And it came to pass, that when Sanaballat heard that we were building the wall he was angry: and being moved exceedingly he scoffed at the Jews.", [.«jews», .«judah», .«sanaballat», .«sanballat»], []⟩, -- Neh.4.1
-  ⟨"And said before his brethren, and the multitude of the Samaritans: What are the silly Jews doing? Will the Gentiles let them alone? will they sacrifice and make an end in a day? are they able to raise stones out of the heaps of the rubbish, which are burnt?", [.«jews», .«judah», .«samaria», .«samaritans»], []⟩, -- Neh.4.2
+  ⟨"And said before his brethren, and the multitude of the Samaritans: What are the silly Jews doing? Will the Gentiles let them alone? will they sacrifice and make an end in a day? are they able to raise stones out of the heaps of the rubbish, which are burnt?", [.«gentile», .«jews», .«judah», .«samaria», .«samaritans»], []⟩, -- Neh.4.2
   ⟨"Tobias also the Ammonite who was by him said: Let them build: if a fox go up, he will leap over their stone wall.", [.«ammon», .«tobiah»], []⟩, -- Neh.4.3
   ⟨"Hear thou our God, for we are despised: turn their reproach upon their own head, and give them to be despised in a land of captivity.", [.«god», .«lord»], []⟩, -- Neh.4.4
   ⟨"Cover not their iniquity, and let not their sin be blotted out from before thy face, because they have mocked thy builders.", [], []⟩, -- Neh.4.5
@@ -112,7 +112,7 @@ def chapter5 : Chapter := #[
   ⟨"And I was exceedingly angry when I heard their cry according to these words.", [], []⟩, -- Neh.5.6
   ⟨"And my heart thought with myself: and I rebuked the nobles and magistrates, and said to them: Do you every one exact usury of your brethren? And I gathered together a great assembly against them,", [], []⟩, -- Neh.5.7
   ⟨"And I said to them: We, as you know, have redeemed according to our ability our brethren the Jews, that were sold to the Gentiles: and will you then sell your brethren, for us to redeem them? And they held their peace, and found not what to answer.", [.«gentile», .«jews», .«judah»], []⟩, -- Neh.5.8
-  ⟨"And I said to them: The thing you do is not good: why walk you not in the fear of our God, that we be not exposed to the reproaches of the Gentiles our enemies?", [.«god», .«lord»], []⟩, -- Neh.5.9
+  ⟨"And I said to them: The thing you do is not good: why walk you not in the fear of our God, that we be not exposed to the reproaches of the Gentiles our enemies?", [.«gentile», .«god», .«lord»], []⟩, -- Neh.5.9
   ⟨"Both I and my brethren, and my servants, have lent money and corn to many: let us all agree not to call for it again; let us forgive the debt that is owing to us.", [], []⟩, -- Neh.5.10
   ⟨"Restore ye to them this day their fields, and their vineyards, and their oliveyards, and their houses: and the hundredth part of the money, and of the corn, the wine, and the oil, which you were wont to exact of them, give it rather for them.", [], []⟩, -- Neh.5.11
   ⟨"And they said: We will restore, and we will require nothing of them: and we will do as thou sayest. And I called the priests and took an oath of them, to do according to what I had said.", [], []⟩, -- Neh.5.12
@@ -131,7 +131,7 @@ def chapter6 : Chapter := #[
   ⟨"And I sent messengers to them, saying: I am doing a great work, and I cannot come down, lest it be neglected whilst I come, and go down to you.", [], []⟩, -- Neh.6.3
   ⟨"And they sent to me according to this word, four times: and I answered them after the same manner.", [], []⟩, -- Neh.6.4
   ⟨"And Sanaballat sent his servant to me the fifth time according to the former word, and he had a letter in his hand written in this manner:", [.«sanaballat», .«sanballat»], []⟩, -- Neh.6.5
-  ⟨"It is reported amongst the Gentiles, and Gossem hath said it, that thou and the Jews think to rebel, and therefore thou buildest the wall, and hast a mind to set thyself king over them: for which end", [.«geshem», .«gossem», .«jews», .«judah»], []⟩, -- Neh.6.6
+  ⟨"It is reported amongst the Gentiles, and Gossem hath said it, that thou and the Jews think to rebel, and therefore thou buildest the wall, and hast a mind to set thyself king over them: for which end", [.«gentile», .«geshem», .«gossem», .«jews», .«judah»], []⟩, -- Neh.6.6
   ⟨"Thou hast also set up prophets, to preach of thee at Jerusalem, saying: There is a king in Judea. The king will hear of these things: therefore come now, that we may take counsel together.", [.«jerusalem», .«jerusalem-douay», .«judah», .«judea-douay»], []⟩, -- Neh.6.7
   ⟨"And I sent to them, saying: There is no such thing done as thou sayest: but thou feignest these things out of thy own heart.", [], []⟩, -- Neh.6.8
   ⟨"For all these men thought to frighten us, thinking that our hands would cease from the work, and that we would leave off. Wherefore I strengthened my hands the more:", [], []⟩, -- Neh.6.9

@@ -1255,7 +1255,7 @@ def chapter38 : Chapter := #[
   ⟨"When Juda saw her, he thought she was a harlot: for she had covered her face, lest she should be known.", [.«juda», .«judah»], []⟩, -- Gen.38.15
   ⟨"And going to her, he said: Suffer me to lie with thee: for he knew her not to be his daughter in law. And she answered: What wilt thou give me to enjoy my company?", [], []⟩, -- Gen.38.16
   ⟨"He said: I will send thee a kid out of the flock. And when she said again: I will suffer what thou wilt, if thou give a pledge, till thou send what thou promisest,", [], []⟩, -- Gen.38.17
-  ⟨"Juda said: What wilt thou have for a pledge? She answered: Thy ring and bracelet, and the staff which thou holdest in thy hand. The woman therefore at one copulation conceived.", [.«juda»], []⟩, -- Gen.38.18
+  ⟨"Juda said: What wilt thou have for a pledge? She answered: Thy ring and bracelet, and the staff which thou holdest in thy hand. The woman therefore at one copulation conceived.", [.«juda», .«judah»], []⟩, -- Gen.38.18
   ⟨"And she arose and went her way: and putting off the apparel which she had taken, put on the garments of her widowhood.", [], []⟩, -- Gen.38.19
   ⟨"And Juda sent a kid by his shepherd, the Odollamite, that he might receive the pledge again, which he had given to the woman: but he, not finding her,", [.«adullam», .«juda», .«judah», .«odollamite»], []⟩, -- Gen.38.20
   ⟨"Asked the men of that place: Where is the woman that sat in the cross way? And when they all made answer: There was no harlot in this place,", [.«enaim»], []⟩, -- Gen.38.21
@@ -1369,7 +1369,7 @@ def chapter41 : Chapter := #[
   ⟨"And the king said to Joseph: I am Pharao; without thy commandment no man shall move hand or foot in all the land of Egypt.", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay», .«pharao», .«pharaoh-h6547h»], []⟩, -- Gen.41.44
   ⟨"And he turned his name, and called him in the Egyptian tongue, The saviour of the world. And he gave him to wife Aseneth the daughter of Putiphare priest of Heliopolis. Then Joseph went out to the land of Egypt:", [.«asenath», .«aseneth», .«egypt», .«egypt-douay», .«joseph», .«joseph-douay», .«on», .«pharaoh-h6547h», .«potiphera», .«putiphare»], []⟩, -- Gen.41.45
   ⟨"(Now he was thirty years old when he stood before king Pharao) and he went round all the countries of Egypt.", [.«egypt», .«egypt-douay», .«joseph», .«pharao», .«pharaoh-h6547h»], []⟩, -- Gen.41.46
-  ⟨"And the fruitfulness of the seven years came: and the corn being bound up into sheaves was gathered together into the barns of Egypt.", [.«egypt-douay»], []⟩, -- Gen.41.47
+  ⟨"And the fruitfulness of the seven years came: and the corn being bound up into sheaves was gathered together into the barns of Egypt.", [.«egypt», .«egypt-douay»], []⟩, -- Gen.41.47
   ⟨"And all the abundance of grain was laid up in every city.", [.«egypt»], []⟩, -- Gen.41.48
   ⟨"And there was so great abundance of wheat, that it was equal to the sand of the sea, and the plenty exceeded measure.", [.«joseph»], [.«Seas & shores»]⟩, -- Gen.41.49
   ⟨"And before the famine came, Joseph had two sons born: whom Aseneth the daughter of Putiphare priest of Heliopolis bore unto him.", [.«asenath», .«aseneth», .«joseph», .«joseph-douay», .«on», .«potiphera», .«putiphare»], []⟩, -- Gen.41.50
@@ -1387,8 +1387,8 @@ def chapter42 : Chapter := #[
   ⟨"I have heard that wheat is sold in Egypt: go ye down, and buy us necessaries, that we may live, and not be consumed with want.", [.«egypt», .«egypt-douay»], []⟩, -- Gen.42.2
   ⟨"So the ten brethren of Joseph went down, to buy corn in Egypt:", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.42.3
   ⟨"Whilst Benjamin was kept at home by Jacob, who said to his brethren: Lest perhaps he take any harm in the journey.", [.«benjamin», .«benjamin-douay», .«israel», .«jacob-douay», .«joseph»], []⟩, -- Gen.42.4
-  ⟨"And they entered into the land of Egypt with others that went to buy. For the famine was in the land of Chanaan.", [.«canaan», .«chanaan», .«egypt-douay», .«israel»], []⟩, -- Gen.42.5
-  ⟨"And Joseph was governor in the land of Egypt, and corn was sold by his direction to the people. And when his brethren had bowed down to him,", [.«egypt-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.42.6
+  ⟨"And they entered into the land of Egypt with others that went to buy. For the famine was in the land of Chanaan.", [.«canaan», .«chanaan», .«egypt», .«egypt-douay», .«israel»], []⟩, -- Gen.42.5
+  ⟨"And Joseph was governor in the land of Egypt, and corn was sold by his direction to the people. And when his brethren had bowed down to him,", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.42.6
   ⟨"And he knew them, he spoke as it were to strangers somewhat roughly, asking them: Whence came you? They answered: From the land of Chanaan, to buy necessaries of life.", [.«canaan», .«chanaan», .«joseph»], []⟩, -- Gen.42.7
   ⟨"And though he knew his brethren, he was not known by them.", [.«joseph»], []⟩, -- Gen.42.8
   ⟨"And remembering the dreams, which formerly he had dreamed, he said to them: You are spies. You are come to view the weaker parts of the land.", [.«joseph»], []⟩, -- Gen.42.9
@@ -1502,7 +1502,7 @@ def chapter45 : Chapter := #[
   ⟨"And he lifted up his voice with weeping, which the Egyptians and all the house of Pharao heard.", [.«egypt», .«egyptians», .«pharao», .«pharaoh-h6547h»], []⟩, -- Gen.45.2
   ⟨"And he said to his brethren: I am Joseph: is my father yet living? His brethren could not answer him, being struck with exceeding great fear.", [.«joseph», .«joseph-douay»], []⟩, -- Gen.45.3
   ⟨"And he said mildly to them: Come nearer to me. And when they were come near him, he said: I am Joseph, your brother, whom you sold into Egypt.", [.«egypt», .«egypt-douay», .«joseph», .«joseph-douay»], []⟩, -- Gen.45.4
-  ⟨"Be not afraid, and let it not seem to you a hard case that you sold me into these countries: for God sent me before you into Egypt for your preservation.", [.«egypt-douay», .«god», .«lord»], []⟩, -- Gen.45.5
+  ⟨"Be not afraid, and let it not seem to you a hard case that you sold me into these countries: for God sent me before you into Egypt for your preservation.", [.«egypt», .«egypt-douay», .«god», .«lord»], []⟩, -- Gen.45.5
   ⟨"For it is two years since the famine began to be upon the land, and five years more remain, wherein there can be neither ploughing nor reaping.", [], []⟩, -- Gen.45.6
   ⟨"And God sent me before, that you may be preserved upon the earth, and may have food to live.", [.«god», .«lord»], []⟩, -- Gen.45.7
   ⟨"Not by your counsel was I sent hither, but by the will of God: who hath made me as it were a father to Pharao, and lord of his whole house, and governor in all the land of Egypt.", [.«egypt», .«egypt-douay», .«god», .«lord», .«pharao», .«pharaoh-h6547h»], []⟩, -- Gen.45.8

@@ -968,6 +968,7 @@ def Key.«baal» : Key := .entry Catalog.«baal»
 def Key.«baal-berith» : Key := .entry Catalog.«baal-berith»
 def Key.«baal-h1168b» : Key := .person "baal-h1168b" Catalog.«baal-h1168b»
 def Key.«baal-h1168g» : Key := .person "baal-h1168g" Catalog.«baal-h1168g»
+def Key.«baal-hamon» : Key := .entry Catalog.«baal-hamon»
 def Key.«baal-hanan» : Key := .person "baal-hanan" Catalog.«baal-hanan»
 def Key.«baal-hanan-h1177h» : Key := .person "baal-hanan-h1177h" Catalog.«baal-hanan-h1177h»
 def Key.«baal-hazor» : Key := .entry Catalog.«baal-hazor»

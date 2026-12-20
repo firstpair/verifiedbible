@@ -52,12 +52,17 @@ theorem price (budget water wood : Nat) (w : 0 < water) (f : 0 < wood)
     (enough : water + wood ≤ budget) :
     budget - (water + wood) + water < budget ∧ budget - (water + wood) < budget - wood := by omega
 
-/-! Bar.1.3 Bar.1.4 Bar.1.5 | baruch sedi-river | Who belongs to the audience of the reading at Sedi?
-The public reading includes the named assembly at the river. Restrict its response to the people present there. No conclusion about an absent exile is needed. -/
-theorem assembly (Person : Type) (atRiver audience wept fasted prayed : Person → Prop)
-    (present : ∀ p, atRiver p → audience p)
-    (response : ∀ p, audience p → wept p ∧ fasted p ∧ prayed p) :
-    ∀ p, atRiver p → fasted p ∧ prayed p := fun p h => (response p (present p h)).2
+/-! Bar.1.3 Bar.1.4 Bar.1.5 | jehoiachin baruch babylon sedi-river | Who is included in the response to Baruch’s reading at Sedi?
+The account names Jechonias and also the residents of Babylonia by the river. Apply the response only to those who heard the reading. This includes the named listener and every member of the riverside assembly, with no conclusion about other residents. -/
+theorem assembly (byRiver : Talmud.Person → Catalog.Entry → Catalog.Entry → Prop)
+    (hears : Talmud.Person → Talmud.Person → Prop)
+    (wept fasted prayed : Talmud.Person → Prop)
+    (king : hears Catalog.jehoiachin Catalog.baruch)
+    (audience : ∀ p, byRiver p Catalog.babylon Catalog.«sedi-river» → hears p Catalog.baruch)
+    (response : ∀ p, hears p Catalog.baruch → wept p ∧ fasted p ∧ prayed p) :
+    (wept Catalog.jehoiachin ∧ fasted Catalog.jehoiachin ∧ prayed Catalog.jehoiachin) ∧
+    ∀ p, byRiver p Catalog.babylon Catalog.«sedi-river» → wept p ∧ fasted p ∧ prayed p := by
+  exact ⟨response _ king,fun p h => response p (audience _ h)⟩
 
 /-! Bar.3.12 Bar.3.13 | israel | Which direction does the condition about peace run?
 Walking in the way of God would have brought enduring peace. Its contrapositive licenses an inference from a lack of peace. Failure to walk alone leaves the outcome open. -/

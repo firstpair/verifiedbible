@@ -8,7 +8,7 @@ namespace BRut
 
 def chapter1 : Chapter := #[
   ⟨"In the days of one of the judges, when the judges ruled, there came a famine in the land. And a certain man of Bethlehem Juda, went to sojourn in the land of Moab with his wife and his two sons.", [.«bethlehem», .«juda», .«judah», .«moab», .«moab-douay»], []⟩, -- Rut.1.1
-  ⟨"He was named Elimelech, and his wife, Noemi: and his two sons, the one Mahalon, and the other Chelion, Ephrathites of Bethlehem Juda. And entering into the country of Moab, they abode there.", [.«bethlehem», .«chelion», .«chilion», .«elimelech», .«ephrathah», .«ephrathites», .«juda», .«judah», .«mahalon», .«mahlon», .«moab», .«moab-douay», .«naomi», .«noemi»], []⟩, -- Rut.1.2
+  ⟨"He was named Elimelech, and his wife, Noemi: and his two sons, the one Mahalon, and the other Chelion, Ephrathites of Bethlehem Juda. And entering into the country of Moab, they abode there.", [.«bethlehem», .«chelion», .«chilion», .«elimelech», .«ephrathites», .«juda», .«judah», .«mahalon», .«mahlon», .«moab», .«moab-douay», .«naomi», .«noemi»], []⟩, -- Rut.1.2
   ⟨"And Elimelech the husband of Noemi died: and she remained with her sons.", [.«elimelech», .«naomi», .«noemi»], []⟩, -- Rut.1.3
   ⟨"And they took wives of the women of Moab, of which one was called Orpha, and the other Ruth. And they dwelt there ten years.", [.«moab», .«moab-douay», .«orpah», .«orpha», .«ruth»], []⟩, -- Rut.1.4
   ⟨"And they both died, to wit, Mahalon and Chelion: and the woman was left alone, having lost both her sons and her husband.", [.«chelion», .«chilion», .«mahalon», .«mahlon»], []⟩, -- Rut.1.5
@@ -24,7 +24,7 @@ def chapter1 : Chapter := #[
   ⟨"And Noemi said to her: Behold thy kinswoman is returned to her people, and to her gods, go thou with her.", [.«naomi», .«noemi»], []⟩, -- Rut.1.15
   ⟨"She answered: Be not against me, to desire that I should leave thee and depart: for whithersoever thou shalt go, I will go: and where thou shalt dwell, I also will dwell. Thy people shall be my people, and thy God my God.", [.«god», .«lord», .«ruth»], []⟩, -- Rut.1.16
   ⟨"The land that shall receive thee dying, in the same will I die: and there will I be buried. The Lord do so and so to me, and add more also, if aught but death part me and thee.", [.«lord», .«lord-douay»], []⟩, -- Rut.1.17
-  ⟨"Then Noemi, seeing that Ruth was steadfastly determined to go with her, would not be against it, nor persuade her any more to return to her friends:", [.«naomi», .«noemi»], []⟩, -- Rut.1.18
+  ⟨"Then Noemi, seeing that Ruth was steadfastly determined to go with her, would not be against it, nor persuade her any more to return to her friends:", [.«naomi», .«noemi», .«ruth»], []⟩, -- Rut.1.18
   ⟨"So they went together and came to Bethlehem. And when they were come into the city, the report was quickly spread among all: and the women said: This is that Noemi.", [.«bethlehem», .«naomi», .«noemi»], []⟩, -- Rut.1.19
   ⟨"But she said to them: Call me not Noemi, (that is, beautiful,) but call me Mara, (that is, bitter,) for the Almighty hath quite filled me with bitterness.", [.«almighty», .«lord», .«naomi», .«noemi»], []⟩, -- Rut.1.20
   ⟨"I went out full, and the Lord hath brought me back empty. Why then do you call me Noemi, whom the Lord hath humbled and the Almighty hath afflicted?", [.«almighty», .«lord», .«lord-douay», .«naomi», .«noemi»], []⟩, -- Rut.1.21
@@ -71,7 +71,7 @@ def chapter3 : Chapter := #[
   ⟨"Fear not therefore, but whatsoever thou shalt say to me I will do to thee. For all the people that dwell within the gates of my city, know that thou art a virtuous woman.", [], []⟩, -- Rut.3.11
   ⟨"Neither do I deny myself to be near of kin, but there is another nearer than I.", [], []⟩, -- Rut.3.12
   ⟨"Rest thou this night: and when morning is come, if he will take thee by the right of kindred, all is well: but if he will not, I will undoubtedly take thee, as the Lord liveth: sleep till the morning.", [.«lord», .«lord-douay»], []⟩, -- Rut.3.13
-  ⟨"So she slept at his feet till the night was going off. And she arose before men could know one another, and Booz said: Beware lest any man know that thou camest hither.", [], []⟩, -- Rut.3.14
+  ⟨"So she slept at his feet till the night was going off. And she arose before men could know one another, and Booz said: Beware lest any man know that thou camest hither.", [.«boaz»], []⟩, -- Rut.3.14
   ⟨"And again he said: Spread thy mantle, wherewith thou art covered, and hold it with both hands. And when she spread it and held it, he measured six measures of barley, and laid it upon her. And she carried it and went into the city,", [], []⟩, -- Rut.3.15
   ⟨"And came to her mother in law; who said to her: What hast thou done, daughter? And she told her all that the man had done to her.", [], []⟩, -- Rut.3.16
   ⟨"And she said: Behold he hath given me six measures of barley: for he said: I will not have thee return empty to thy mother in law.", [], []⟩, -- Rut.3.17
@@ -80,7 +80,7 @@ def chapter3 : Chapter := #[
 
 def chapter4 : Chapter := #[
   ⟨"Then Booz went up to the gate, and sat there. And when he had seen the kinsman going by, of whom he had spoken before, he said to him, calling him by his name: Turn aside for a little while, and sit down here. He turned aside, and sat down.", [.«boaz»], []⟩, -- Rut.4.1
-  ⟨"And Booz taking ten men of the ancients of the city, said to them: Sit ye down here.", [], []⟩, -- Rut.4.2
+  ⟨"And Booz taking ten men of the ancients of the city, said to them: Sit ye down here.", [.«boaz»], []⟩, -- Rut.4.2
   ⟨"They sat down, and he spoke to the kinsman: Noemi, who is returned from the country of Moab, will sell a parcel of land that belonged to our brother Elimelech.", [.«elimelech», .«moab», .«moab-douay», .«naomi», .«noemi»], []⟩, -- Rut.4.3
   ⟨"I would have thee to understand this, and would tell thee before all that sit here, and before the ancients of my people. If thou wilt take possession of it by the right of kindred: buy it and possess it: but if it please thee not, tell me so, that I may know what I have to do. For there is no near kinsman besides thee, who art first, and me, who am second. But he answered: I will buy the field.", [], []⟩, -- Rut.4.4
   ⟨"And Booz said to him: When thou shalt buy the field at the woman’s hand, thou must take also Ruth the Moabitess, who was the wife of the deceased: to raise up the name of thy kinsman in his inheritance.", [.«boaz», .«moab», .«moabitess», .«naomi», .«ruth»], []⟩, -- Rut.4.5

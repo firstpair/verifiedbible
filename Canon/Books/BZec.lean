@@ -138,7 +138,7 @@ def chapter8 : Chapter := #[
   ⟨"For before those days there was no hire for men, neither was there hire for beasts, neither was there peace to him that came in, nor to him that went out, because of the tribulation: and I let all men go every one against his neighbour.", [], []⟩, -- Zec.8.10
   ⟨"But now I will not deal with the remnant of this people according to the former days, saith the Lord of hosts.", [.«lord», .«lord-douay»], []⟩, -- Zec.8.11
   ⟨"But there shall be the seed of peace: the vine shall yield her fruit, and the earth shall give her increase, and the heavens shall give their dew: and I will cause the remnant of this people to possess all these things.", [], []⟩, -- Zec.8.12
-  ⟨"And it shall come to pass, that as you were a curse among the Gentiles, O house of Juda, and house of Israel: so will I save you, and you shall be a blessing: fear not, let your hands be strengthened.", [.«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- Zec.8.13
+  ⟨"And it shall come to pass, that as you were a curse among the Gentiles, O house of Juda, and house of Israel: so will I save you, and you shall be a blessing: fear not, let your hands be strengthened.", [.«gentile», .«israel», .«israel-douay», .«juda», .«judah»], []⟩, -- Zec.8.13
   ⟨"For thus saith the Lord of hosts: As I purposed to afflict you, when your fathers had provoked me to wrath, saith the Lord,", [.«lord», .«lord-douay»], []⟩, -- Zec.8.14
   ⟨"And I had no mercy: so turning again I have thought in these days to do good to the house of Juda, and Jerusalem: fear not.", [.«jerusalem», .«jerusalem-douay», .«juda», .«judah»], []⟩, -- Zec.8.15
   ⟨"These then are the things, which you shall do: Speak ye truth every one to his neighbour: judge ye truth and judgment of peace in your gates.", [], []⟩, -- Zec.8.16
@@ -148,7 +148,7 @@ def chapter8 : Chapter := #[
   ⟨"Thus saith the Lord of hosts, until people come, and dwell in many cities,", [.«lord», .«lord-douay»], []⟩, -- Zec.8.20
   ⟨"And the inhabitants go one to another, saying: Let us go, and entreat the face of the Lord, and let us seek the Lord of hosts: I also will go.", [.«lord», .«lord-douay»], []⟩, -- Zec.8.21
   ⟨"And many peoples, and strong nations shall come to seek the Lord of hosts in Jerusalem, and to entreat the face of the Lord.", [.«jerusalem», .«jerusalem-douay», .«lord», .«lord-douay»], []⟩, -- Zec.8.22
-  ⟨"Thus saith the Lord of hosts: In those days, wherein ten men of all languages of the Gentiles shall take hold, and shall hold fast the skirt of one that is a Jew, saying: We will go with you: for we have heard that God is with you.", [.«god», .«jew», .«judah», .«lord», .«lord-douay»], []⟩ -- Zec.8.23
+  ⟨"Thus saith the Lord of hosts: In those days, wherein ten men of all languages of the Gentiles shall take hold, and shall hold fast the skirt of one that is a Jew, saying: We will go with you: for we have heard that God is with you.", [.«gentile», .«god», .«jew», .«judah», .«lord», .«lord-douay»], []⟩ -- Zec.8.23
 ]
 
 def chapter9 : Chapter := #[
@@ -161,7 +161,7 @@ def chapter9 : Chapter := #[
   ⟨"And I will take away his blood out of his mouth, and his abominations from between his teeth: and even he shall be left to our God, and he shall be as a governor in Juda, and Accaron as a Jebusite.", [.«accaron», .«ekron», .«god», .«jebusites», .«juda», .«judah», .«lord»], []⟩, -- Zec.9.7
   ⟨"And I will encompass my house with them that serve me in war, going and returning, and the oppressor shall no more pass through them: for now I have seen with my eyes.", [], []⟩, -- Zec.9.8
   ⟨"Rejoice greatly, O daughter of Sion, shout for joy, O daughter of Jerusalem: BEHOLD THY KING will come to thee, the just and saviour: he is poor, and riding upon an ass, and upon a colt the foal of an ass.", [.«jerusalem», .«jerusalem-douay», .«sion»], []⟩, -- Zec.9.9
-  ⟨"And I will destroy the chariot out of Ephraim, and the horse out of Jerusalem, and the bow for war shall be broken: and he shall speak peace to the Gentiles, and his power shall be from sea to sea, and from the rivers even to the end of the earth.", [.«ephraim», .«ephraim-douay», .«euphrates», .«jerusalem», .«jerusalem-douay»], [.«Seas & shores», .«Rivers & crossings», .«Waters of the Twelve», .«Euphrates»]⟩, -- Zec.9.10
+  ⟨"And I will destroy the chariot out of Ephraim, and the horse out of Jerusalem, and the bow for war shall be broken: and he shall speak peace to the Gentiles, and his power shall be from sea to sea, and from the rivers even to the end of the earth.", [.«ephraim», .«ephraim-douay», .«euphrates», .«gentile», .«jerusalem», .«jerusalem-douay»], [.«Seas & shores», .«Rivers & crossings», .«Waters of the Twelve», .«Euphrates»]⟩, -- Zec.9.10
   ⟨"Thou also by the blood of thy testament hast sent forth thy prisoners out of the pit, wherein is no water.", [], [.«Wells & water», .«Waters of the Twelve»]⟩, -- Zec.9.11
   ⟨"Return to the strong hold, ye prisoners of hope, I will render thee double as, I declare today.", [], [.«Waters of the Twelve»]⟩, -- Zec.9.12
   ⟨"Because I have bent Juda for me as a bow, I have filled Ephraim: and I will raise up thy sons, O Sion, above thy sons, O Greece, and I will make thee as the sword of the mighty.", [.«ephraim», .«ephraim-douay», .«greece», .«greece-douay», .«jerusalem», .«juda», .«judah», .«sion»], []⟩, -- Zec.9.13

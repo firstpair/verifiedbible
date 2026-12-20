@@ -2,10 +2,12 @@
 import Register.Index
 import Canon.Books.BSir
 import Bible.Comparisons
+import Bible.CypressAndCedar
 import Bible.Fleets
 import Bible.FourRivers
 import Bible.Households
 import Bible.JordanPoetry
+import Bible.NationsInSong
 import Bible.Readings
 import Bible.ShoreBoundaries
 import Bible.SirachAgreements
@@ -350,7 +352,7 @@ def chapter10 : Array Bundle := #[
   ⟨reading% Bible.SirachHousehold.succession, []⟩,
   ⟨reading% Bible.SirachHousehold.succession, []⟩,
   ⟨reading% Bible.SirachHousehold.succession, []⟩,
-  ⟨reading% Bible.SirachHousehold.succession, []⟩,
+  ⟨reading% Bible.NationsInSong.land, [reading% Bible.SirachHousehold.succession]⟩,
   ⟨reading% Bible.SirachHousehold.succession, []⟩,
   ⟨reading% Bible.SirachHousehold.succession, []⟩,
   ⟨reading% Bible.SirachHousehold.rank, []⟩,
@@ -816,9 +818,9 @@ def chapter24 : Array Bundle := #[
   ⟨reading% Bible.SirachSpeech.abode, []⟩,
   ⟨reading% Bible.SirachSpeech.abode, []⟩,
   ⟨reading% Bible.SirachSpeech.abode, []⟩,
+  ⟨reading% Bible.CypressAndCedar.sion, [reading% Bible.SirachSpeech.abode]⟩,
   ⟨reading% Bible.SirachSpeech.abode, []⟩,
-  ⟨reading% Bible.SirachSpeech.abode, []⟩,
-  ⟨reading% Bible.SirachSpeech.trees, []⟩,
+  ⟨reading% Bible.CypressAndCedar.sion, [reading% Bible.SirachSpeech.trees]⟩,
   ⟨reading% Bible.SirachSpeech.trees, []⟩,
   ⟨reading% Bible.SirachSpeech.trees, [reading% Bible.SirachWaters.locations]⟩,
   ⟨reading% Bible.SirachSpeech.fruit, []⟩,
@@ -1226,7 +1228,7 @@ def chapter35 : Array Bundle := #[
   ⟨reading% Bible.SirachWork.appeal, []⟩,
   ⟨reading% Bible.SirachWork.appeal, []⟩,
   ⟨reading% Bible.SirachWork.appeal, [reading% Bible.SirachWork.adam]⟩,
-  ⟨reading% Bible.SirachWork.adam, []⟩,
+  ⟨reading% Bible.NationsInSong.land, [reading% Bible.SirachWork.adam]⟩,
   ⟨reading% Bible.SirachWork.adam, []⟩,
   ⟨reading% Bible.SirachWork.adam, []⟩,
   ⟨reading% Bible.SirachWaters.kindness, [reading% Bible.SirachWork.adam]⟩

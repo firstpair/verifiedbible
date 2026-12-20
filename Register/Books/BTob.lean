@@ -7,6 +7,7 @@ import Bible.FourRivers
 import Bible.Gates
 import Bible.Households
 import Bible.LawAndHistory
+import Bible.NationsAndExiles
 import Bible.Readings
 import Bible.ShoreBoundaries
 import Bible.Springs
@@ -32,9 +33,9 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.TobiasJourney.alone, []⟩,
   ⟨reading% Bible.Households.namesakes, [reading% Bible.Households.mothers, reading% Bible.TobiasJourney.undefiled, reading% Bible.TobiasJourney.kinsman]⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
-  ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
-  ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
-  ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
+  ⟨reading% Bible.NationsAndExiles.meals, [reading% Bible.TobiasJourney.undefiled]⟩,
+  ⟨reading% Bible.NationsAndExiles.meals, [reading% Bible.TobiasJourney.undefiled]⟩,
+  ⟨reading% Bible.NationsAndExiles.meals, [reading% Bible.TobiasJourney.undefiled]⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
   ⟨reading% Bible.TobiasJourney.undefiled, []⟩,
   ⟨reading% Bible.TobiasJourney.lent, [reading% Bible.TobiasRoutes.rages]⟩,
@@ -318,8 +319,8 @@ def chapter12 : Array Bundle := #[
 def chapter13 : Array Bundle := #[
   ⟨reading% Bible.TobiasReturn.scattered, []⟩,
   ⟨reading% Bible.TobiasReturn.scattered, []⟩,
-  ⟨reading% Bible.TobiasReturn.scattered, []⟩,
-  ⟨reading% Bible.TobiasReturn.scattered, []⟩,
+  ⟨reading% Bible.NationsAndExiles.audience, [reading% Bible.TobiasReturn.scattered]⟩,
+  ⟨reading% Bible.NationsAndExiles.audience, [reading% Bible.TobiasReturn.scattered]⟩,
   ⟨reading% Bible.TobiasReturn.scattered, []⟩,
   ⟨reading% Bible.TobiasReturn.scattered, []⟩,
   ⟨reading% Bible.TobiasReturn.scattered, []⟩,
@@ -349,7 +350,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.TobiasReturn.leave, []⟩,
   ⟨reading% Bible.TobiasReturn.leave, []⟩,
   ⟨reading% Bible.TobiasReturn.leave, []⟩,
-  ⟨reading% Bible.TobiasReturn.leave, []⟩,
+  ⟨reading% Bible.NationsAndExiles.audience, [reading% Bible.TobiasReturn.leave]⟩,
   ⟨reading% Bible.TobiasReturn.leave, []⟩,
   ⟨reading% Bible.TobiasReturn.leave, []⟩,
   ⟨reading% Bible.TobiasReturn.leave, []⟩,

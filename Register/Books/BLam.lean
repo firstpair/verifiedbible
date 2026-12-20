@@ -2,6 +2,7 @@
 import Register.Index
 import Canon.Books.BLam
 import Bible.AmosAgreements
+import Bible.CityInLament
 import Bible.GateAndGiftAgreements
 import Bible.LamentAgreements
 import Bible.LamentVoices
@@ -18,7 +19,7 @@ set_option maxRecDepth 8192
 set_option maxHeartbeats 4000000
 
 def chapter1 : Array Bundle := #[
-  ⟨reading% Bible.LamentAgreements.replies, []⟩,
+  ⟨reading% Bible.CityInLament.entry, [reading% Bible.LamentAgreements.replies]⟩,
   ⟨reading% Bible.LamentAgreements.replies, []⟩,
   ⟨reading% Bible.LamentAgreements.replies, [reading% Bible.Lamentations.exile]⟩,
   ⟨reading% Bible.LamentAgreements.replies, [reading% Bible.Lamentations.exile]⟩,
@@ -27,14 +28,14 @@ def chapter1 : Array Bundle := #[
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
   ⟨reading% Bible.Lamentations.confession, []⟩,
   ⟨reading% Bible.Lamentations.comfort, []⟩,
-  ⟨reading% Bible.LamentAgreements.gloss, []⟩,
+  ⟨reading% Bible.CityInLament.entry, [reading% Bible.LamentAgreements.gloss]⟩,
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
   ⟨reading% Bible.Lamentations.sea, []⟩,
   ⟨reading% Bible.LamentAgreements.cities, []⟩,
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
   ⟨reading% Bible.LamentVoices.treasures, []⟩,
-  ⟨reading% Bible.Lamentations.comfort, [reading% Bible.WaterReadings.comfort]⟩,
-  ⟨reading% Bible.GateAndGiftAgreements.blessings, []⟩,
+  ⟨reading% Bible.CityInLament.hands, [reading% Bible.Lamentations.comfort, reading% Bible.WaterReadings.comfort]⟩,
+  ⟨reading% Bible.CityInLament.hands, [reading% Bible.GateAndGiftAgreements.blessings]⟩,
   ⟨reading% Bible.LamentVoices.shelter, []⟩,
   ⟨reading% Bible.LamentVoices.shelter, []⟩,
   ⟨reading% Bible.LamentVoices.shelter, []⟩,
@@ -43,9 +44,9 @@ def chapter1 : Array Bundle := #[
 ]
 
 def chapter2 : Array Bundle := #[
-  ⟨reading% Bible.LamentAgreements.fall, []⟩,
-  ⟨reading% Bible.LamentVoices.noise, []⟩,
-  ⟨reading% Bible.LamentAgreements.thousands, []⟩,
+  ⟨reading% Bible.CityInLament.glory, [reading% Bible.LamentAgreements.fall]⟩,
+  ⟨reading% Bible.CityInLament.glory, [reading% Bible.LamentVoices.noise]⟩,
+  ⟨reading% Bible.CityInLament.glory, [reading% Bible.LamentAgreements.thousands]⟩,
   ⟨reading% Bible.LamentVoices.noise, []⟩,
   ⟨reading% Bible.LamentVoices.noise, []⟩,
   ⟨reading% Bible.LamentVoices.noise, []⟩,
@@ -156,13 +157,13 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.LamentVoices.watch, []⟩,
   ⟨reading% Bible.LamentVoices.pursuit, []⟩,
   ⟨reading% Bible.LamentVoices.pursuit, []⟩,
-  ⟨reading% Bible.LamentAgreements.lips, []⟩,
+  ⟨reading% Bible.CityInLament.lips, [reading% Bible.LamentAgreements.lips]⟩,
   ⟨reading% Bible.LamentVoices.cup, []⟩,
-  ⟨reading% Bible.LamentVoices.cup, []⟩
+  ⟨reading% Bible.CityInLament.prayer, [reading% Bible.LamentVoices.cup]⟩
 ]
 
 def chapter5 : Array Bundle := #[
-  ⟨reading% Bible.LamentVoices.bread, []⟩,
+  ⟨reading% Bible.CityInLament.prayer, [reading% Bible.LamentVoices.bread]⟩,
   ⟨reading% Bible.LamentVoices.bread, []⟩,
   ⟨reading% Bible.LamentVoices.bread, []⟩,
   ⟨reading% Bible.Lamentations.bread, [reading% Bible.PropheticWaters.price]⟩,

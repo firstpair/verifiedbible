@@ -6,6 +6,7 @@ import Bible.Conditions
 import Bible.Fishing
 import Bible.Fleets
 import Bible.LakeNames
+import Bible.NationsInSong
 import Bible.Readings
 import Bible.RedSea
 import Bible.SeaCrossings
@@ -371,7 +372,7 @@ def chapter14 : Array Bundle := #[
   ⟨reading% Bible.WisdomAndCraft.material, [reading% Bible.WisdomVoyage.objects]⟩,
   ⟨reading% Bible.WisdomAndCraft.material, []⟩,
   ⟨reading% Bible.WisdomAndCraft.material, []⟩,
-  ⟨reading% Bible.WisdomAndCraft.material, []⟩,
+  ⟨reading% Bible.NationsInSong.idols, [reading% Bible.WisdomAndCraft.material]⟩,
   ⟨reading% Bible.WisdomAndCraft.memorialToLaw, []⟩,
   ⟨reading% Bible.WisdomAndCraft.memorialToLaw, []⟩,
   ⟨reading% Bible.WisdomAndCraft.memorialToLaw, []⟩,

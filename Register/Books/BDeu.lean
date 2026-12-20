@@ -15,6 +15,7 @@ import Bible.BirthrightAgreements
 import Bible.BorderStreams
 import Bible.Comparisons
 import Bible.Conditions
+import Bible.CypressAndCedar
 import Bible.DawnAgreements
 import Bible.DeuAgreements
 import Bible.DeuWaters
@@ -111,6 +112,7 @@ import Bible.ShipAccounts
 import Bible.ShoreBoundaries
 import Bible.SongOfMosesAgreements
 import Bible.SongPsalmAgreements
+import Bible.SongRefrains
 import Bible.TempleAgreements
 import Bible.TorahAgreements
 import Bible.TwoSamuelAgreements
@@ -219,8 +221,8 @@ def chapter3 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyReview.twoKings, []⟩,
   ⟨reading% Bible.DeuteronomyReview.twoKings, []⟩,
   ⟨reading% Bible.DeuteronomyReview.twoKings, []⟩,
-  ⟨reading% Bible.BorderStreams.nested, [reading% Bible.JordanLaw.easternShare]⟩,
-  ⟨reading% Bible.DeuteronomyReview.ogBed, []⟩,
+  ⟨reading% Bible.BorderStreams.nested, [reading% Bible.JordanLaw.easternShare, reading% Bible.SongRefrains.summits]⟩,
+  ⟨reading% Bible.DeuteronomyReview.ogBed, [reading% Bible.SongRefrains.summits]⟩,
   ⟨reading% Bible.DeuteronomyReview.ogBed, []⟩,
   ⟨reading% Bible.DeuteronomyReview.ogBed, []⟩,
   ⟨reading% Bible.BorderStreams.nested, []⟩,
@@ -291,7 +293,7 @@ def chapter4 : Array Bundle := #[
   ⟨reading% Bible.DeuteronomyReview.lawSetBefore, []⟩,
   ⟨reading% Bible.JordanLaw.camp, []⟩,
   ⟨reading% Bible.JordanLaw.easternShare, []⟩,
-  ⟨reading% Bible.BorderStreams.nested, []⟩,
+  ⟨reading% Bible.BorderStreams.nested, [reading% Bible.CypressAndCedar.sion]⟩,
   ⟨reading% Bible.JordanLaw.easternShare, [reading% Bible.ShoreBoundaries.plain]⟩
 ]
 
