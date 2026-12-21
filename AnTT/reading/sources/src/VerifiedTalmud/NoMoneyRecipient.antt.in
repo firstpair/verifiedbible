@@ -1,0 +1,52 @@
+from ml.Base.Data use Bool, Prod, false, true, ℕ
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use inst_decidable_eq_prod
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.Prelude use Bool-and, Decidable, List, List-nil-con, String, String-coded,
+    closed-0fe371a88be9, inst_decidable_and, inst_decidable_eq_bool, inst_decidable_eq_list,
+    inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-rav, rav_yehudah_b_yechezkel
+from ml.VerifiedTalmud.Person use Person, Person-coded, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-NoMoneyRecipient-words : List {0} String
+Talmud-NoMoneyRecipient-words =
+  [ "אמר", "רב", "יהודה", "אמר", "רב", "דאמר", "קרא", "(שמות", "כא,", "יא)", "ויצאה", "חנם",
+       "אין", "כסף", "אין", "כסף", "לאדון", "זה", "אבל", "יש", "כסף", "לאדון", "אחר", "ומאן",
+       "ניהו", "אב" ]
+
+abbrev pub gloss : (p q : Person) (other : Bool) → List {0} String
+gloss p q other =
+  let s1 = Prod {0, 0} Person Person in
+  let s2 : s1 = record { 0 = rav_yehudah_b_yechezkel; 1 = Talmud-Catalog-rav } in
+  ite {0} {α = List {0} String} (Eqᵖ {0} s1 (record { 0 = p; 1 = q }) s2) ⦃h = inst_decidable_eq_prod {0, 0}
+  {α = Person} ⦃cα = Person-coded⦄ {β = Person} ⦃cβ = Person-coded⦄ ⦃h = inst_decidable_eq_person⦄
+  ⦃h' = inst_decidable_eq_person⦄ (record { 0 = p; 1 = q }) s2⦄ (List-take {0} {α = String} ⦃cα = String-coded⦄
+  4 (List-drop {0} {α = String} ⦃cα = String-coded⦄ (ite {0} {α = ℕ} (Eqᵖ {0} Bool other true) ⦃h = inst_decidable_eq_bool
+  other true⦄ 19 14) Talmud-NoMoneyRecipient-words)) List-nil-con
+
+abbrev pub contrast :
+    let s1 = List {0} String in
+    let s2 : s1 = gloss rav_yehudah_b_yechezkel Talmud-Catalog-rav false in
+    let s6 : s1 = [ "אין", "כסף", "לאדון", "זה" ] in
+    let s7 : s1 = gloss rav_yehudah_b_yechezkel Talmud-Catalog-rav true in
+    let s8 : s1 = [ "יש", "כסף", "לאדון", "אחר" ] in
+    (◌≡◌ {0} {A = s1} s2 s6) × ◌≡◌ {0} {A = s1} s7 s8
+contrast =
+  let s1 = List {0} String in
+  let s2 : s1 = gloss rav_yehudah_b_yechezkel Talmud-Catalog-rav false in
+  let s6 : s1 = [ "אין", "כסף", "לאדון", "זה" ] in
+  let s7 : s1 = gloss rav_yehudah_b_yechezkel Talmud-Catalog-rav true in
+  let s8 : s1 = [ "יש", "כסף", "לאדון", "אחר" ] in
+  let s9 : Ω = Eqᵖ {0} s1 s2 s6 in
+  let s10 : Ω = Eqᵖ {0} s1 s7 s8 in
+  let s11 : Ω = Andᵖ s9 s10 in
+  let s12 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ in
+  let s13 : Decidable s9 = s12 s2 s6 in
+  let s14 : Decidable s10 = s12 s7 s8 in
+  let s15 : El s11 = of_decide-eq_true s11 (inst_decidable_and {p = s9} {q = s10} ⦃dp = s13⦄ ⦃dq = s14⦄)
+  (Eq-refl {0} {α = Bool} (Bool-and s13.decide s14.decide)) in
+  (≡ᵖ_elim {0} s1 closed-0fe371a88be9 s2 s6 (∧ᵖ_left s9 s10 s15), ≡ᵖ_elim {0} s1 closed-0fe371a88be9
+  s7 s8 (∧ᵖ_right s9 s10 s15))

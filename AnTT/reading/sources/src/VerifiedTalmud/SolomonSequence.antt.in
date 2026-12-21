@@ -1,0 +1,108 @@
+from ml.Base.Data use Bool
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Iffᵖ, ↔ᵖ_mp, ↔ᵖ_mpr, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim,
+    ≡ᵖ_intro, ⊤ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use eq_self
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use List-cons-inj_eq
+from ml.Init.Data.Option.Basic use Option-inst_decidable_eq
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use Bool-and, Decidable, List, List-coded, List-cons-con, List-nil-con, Option,
+    Option-coded, Option-some-con, String, String-coded, inst_decidable_and, inst_decidable_eq_list,
+    inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.Init.SimpLemmas use and_true, iff_self
+from ml.VerifiedTalmud.Catalog use king_solomon
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-SolomonSequence-words : List {0} String
+Talmud-SolomonSequence-words =
+  [ "תנו", "רבנן", "אשר", "בנה", "אשר", "נטע", "אשר", "ארש", "לימדה", "תורה", "דרך", "ארץ",
+       "שיבנה", "אדם", "בית", "ויטע", "כרם", "ואח\"כ", "ישא", "אשה", "ואף", "שלמה", "אמר",
+       "בחכמתו", "(משלי", "כד,", "כז)", "הכן", "בחוץ", "מלאכתך", "ועתדה", "בשדה", "לך", "אחר",
+       "ובנית", "ביתך", "הכן", "בחוץ", "מלאכתך", "זה", "בית", "ועתדה", "בשדה", "לך", "זה",
+       "כרם", "אחר", "ובנית", "ביתך", "זו", "אשה" ]
+
+abbrev pub gloss : (p : Person) → List {0} (Option {0} String)
+gloss p =
+  let s1 = List-get?internal {0} {α = String} ⦃cα = String-coded⦄ in
+  ite {0} {α = List {0} (Option {0} String)} (Eqᵖ {0} Person p king_solomon) ⦃h = inst_decidable_eq_person
+  p king_solomon⦄ (List-cons-con (s1 Talmud-SolomonSequence-words 40) (List-cons-con (s1 Talmud-SolomonSequence-words
+  45) (List-cons-con (s1 Talmud-SolomonSequence-words 50) List-nil-con))) List-nil-con
+
+abbrev pub teaching : List {0} (Option {0} String)
+teaching =
+  let s1 = List-get?internal {0} {α = String} ⦃cα = String-coded⦄ in
+  List-cons-con (s1 Talmud-SolomonSequence-words 14) (List-cons-con (s1 Talmud-SolomonSequence-words 16) (List-cons-con
+  (s1 Talmud-SolomonSequence-words 19) List-nil-con))
+
+abbrev pub agree :
+    let s1 = Option {0} String in
+    let s2 = List {0} s1 in
+    let s3 : s2 = gloss king_solomon in
+    let s4 : s2 = List-cons-con (Option-some-con "בית") (List-cons-con (Option-some-con "כרם")
+    (List-cons-con (Option-some-con "אשה") List-nil-con)) in
+    (◌≡◌ {0} {A = s2} teaching s3) × ◌≡◌ {0} {A = s2} s3 s4
+agree =
+  let s1 = Option {0} String in
+  let s2 = List {0} s1 in
+  let s3 : s2 = gloss king_solomon in
+  let s4 : s2 = List-cons-con (Option-some-con "בית") (List-cons-con (Option-some-con "כרם")
+  (List-cons-con (Option-some-con "אשה") List-nil-con)) in
+  let s5 : Coded {0} s1 = Option-coded {0} {α = String} ⦃cα = String-coded⦄ in
+  let s6 : Coded {0} s2 = List-coded {0} {α = s1} ⦃cα = s5⦄ in
+  let s7 : Ω = Eqᵖ {0} s2 teaching s3 in
+  let s8 : Ω = Eqᵖ {0} s2 s3 s4 in
+  let s9 : Ω = Andᵖ s7 s8 in
+  let s10 = inst_decidable_eq_list {0} {α = s1} ⦃cα = s5⦄ ⦃i1 = Option-inst_decidable_eq {0} {α = String}
+  ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄⦄ in
+  let s11 : Decidable s7 = s10 teaching s3 in
+  let s12 : Decidable s8 = s10 s3 s4 in
+  let s13 : El s9 = of_decide-eq_true s9 (inst_decidable_and {p = s7} {q = s8} ⦃dp = s11⦄ ⦃dq = s12⦄) (Eq-refl {0}
+  {α = Bool} (Bool-and s11.decide s12.decide)) in
+  (≡ᵖ_elim {0} s2 s6 teaching s3 (∧ᵖ_left s7 s8 s13), ≡ᵖ_elim {0} s2 s6 s3 s4 (∧ᵖ_right s7 s8 s13))
+
+abbrev pub Talmud-SolomonSequence-unique :
+    let s1 = Option {0} String in
+    let s2 = List {0} s1 in
+    let s3 : s1 = Option-some-con "בית" in
+    let s4 : s1 = Option-some-con "כרם" in
+    let s5 : s1 = Option-some-con "אשה" in
+    (a : s1) → (b : s1) → (c : s1) →
+    let s6 : s2 = List-cons-con a (List-cons-con b (List-cons-con c List-nil-con)) in
+    let s7 = (◌≡◌ {0} {A = s1} a s3) × ((◌≡◌ {0} {A = s1} b s4) × ◌≡◌ {0} {A = s1} c s5) in
+    ◌↔◌ {0, 0} (◌≡◌ {0} {A = s2} s6 (gloss king_solomon)) s7
+Talmud-SolomonSequence-unique =
+  let s1 = Option {0} String in
+  let s2 = List {0} s1 in
+  let s3 : s1 = Option-some-con "בית" in
+  let s4 : s1 = Option-some-con "כרם" in
+  let s5 : s1 = Option-some-con "אשה" in
+  λ a. λ b. λ c.
+  let s6 : s2 = List-cons-con a (List-cons-con b (List-cons-con c List-nil-con)) in
+  let s7 = (◌≡◌ {0} {A = s1} a s3) × ((◌≡◌ {0} {A = s1} b s4) × ◌≡◌ {0} {A = s1} c s5) in
+  let s8 : Coded {0} s1 = Option-coded {0} {α = String} ⦃cα = String-coded⦄ in
+  let s9 : s2 = List-cons-con s5 List-nil-con in
+  let s10 : s2 = List-cons-con s4 s9 in
+  let s11 : s2 = List-cons-con s3 s10 in
+  let s12 : Ω = Eqᵖ {0} s1 a s3 in
+  let s13 : Ω = Eqᵖ {0} s1 b s4 in
+  let s14 : Ω = Eqᵖ {0} s1 c s5 in
+  let s15 : Ω = Andᵖ s13 s14 in
+  let s16 : Ω = Eqᵖ {0} s2 s6 s11 in
+  let s17 : Ω = Andᵖ s12 s15 in
+  let s18 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s16 (Andᵖ s12 ((coe 0 1 (i2. ◌≡◌ {0}
+  {A = Ω} (Eqᵖ {0} s2 (List-cons-con b (List-cons-con c List-nil-con)) s10) (Andᵖ s13 ((coe 1 0 (i3. ◌≡◌ {0}
+  {A = Ω} (List-cons-inj_eq {0} s1 s8 c List-nil-con s5 List-nil-con i3) s14) (coe 0 1 (i3. ◌≡◌ {0} {A = Ω}
+  (Andᵖ s14 (Eqᵖ {0} s2 List-nil-con List-nil-con)) (and_true s14 i3)) (λ i3. Andᵖ s14 (eq_self {0} {α = s2}
+  List-nil-con i3)))) i2))) (List-cons-inj_eq {0} s1 s8 b (List-cons-con c List-nil-con) s4 s9)) i1))) (List-cons-inj_eq {0}
+  s1 s8 a (List-cons-con b (List-cons-con c List-nil-con)) s3 s10)) i) s17)) (coe 1 0 (i. El (iff_self s17 i)) ⊤ᵖ_intro) in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = s2} s6 ((agree).1 i)) s7) (λ x.
+  let s19 = ↔ᵖ_mp s16 s17 s18 (≡ᵖ_intro {0} s2 s6 s11 x) in
+  let s20 = ∧ᵖ_right s12 s15 s19 in
+  (≡ᵖ_elim {0} s1 s8 a s3 (∧ᵖ_left s12 s15 s19), (≡ᵖ_elim {0} s1 s8 b s4 (∧ᵖ_left s13 s14 s20),
+  ≡ᵖ_elim {0} s1 s8 c s5 (∧ᵖ_right s13 s14 s20))), λ x. ≡ᵖ_elim {0} s2 (List-coded {0} {α = s1} ⦃cα = s8⦄)
+  s6 s11 (↔ᵖ_mpr s16 s17 s18 (∧ᵖ_intro s12 s15 (≡ᵖ_intro {0} s1 a s3 x.0) (∧ᵖ_intro s13 s14 (≡ᵖ_intro {0}
+  s1 b s4 x.1.0) (≡ᵖ_intro {0} s1 c s5 x.1.1)))))

@@ -4,6 +4,10 @@
 
 Lean 4 models for [Bible.yachts](https://bible.yachts). A checked theorem establishes a consequence of its premises. The choice of premises, interpretation, names and passage references still require editorial judgment.
 
+[Open Aaron’s profile](AnTT/reading/sources/src/Concordance/Names/A.antt.in#L12628) to see `"אַהֲרֹן"` with its vowel marks. On [Bible.yachts](https://bible.yachts/#about), **Reading** shows Hebrew, word lists and familiar operators. **Copy** takes the text on screen. Select **Source** first to copy the exact checked declaration.
+
+[Offline Bible reader](https://github.com/firstpair/verifiedbible/releases/download/readable-antt-1/verified-bible-reader-1.html) · [Read and edit quoted AnTT](AnTT/reading/README.md) · [Download stock AnTT projects](https://github.com/firstpair/verifiedbible/releases/download/readable-antt-1/verified-bible-stock-antt-1.tar.zst) · [Checksums](https://github.com/firstpair/verifiedbible/releases/download/readable-antt-1/SHA256SUMS)
+
 ## Check from source
 
 Install the toolchain in `lean-toolchain` and Python 3.11 or later. Run

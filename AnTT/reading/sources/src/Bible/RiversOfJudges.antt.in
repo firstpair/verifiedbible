@@ -1,0 +1,691 @@
+from ml.Base.Cases use by_contra, or_rec, path-prop
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, Prod-mk, false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Falseᵖ, Notᵖ, Orᵖ, ¬ᵖ_elim, ∧ᵖ_left, ∧ᵖ_right, ∨ᵖ_elim, ≡ᵖ_elim,
+    ≡ᵖ_intro, ⊥ᵖ_elim, ⊥ᵖ_intro
+from ml.Base.Int use ℤ, ℤ_coded
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-symm, le_of_le_of_eq
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Nat use Nat-add, Nat-beq, Nat-mul
+from ml.Base.Notation use Membership, ◌<◌, ◌>◌, ◌≤◌
+from ml.Base.Paths use El-cast, P-sym
+from ml.Base.Primitives use Eq-refl, propext
+from ml.Base.Prop use El, Ω
+from ml.Bible.Catalog use Bible-Catalog-benjamin, Bible-Catalog-ehud, Bible-Catalog-ephraim,
+    Bible-Catalog-isaac, Bible-Catalog-jael, Bible-Catalog-joshua, Bible-Catalog-judah,
+    Bible-Catalog-lehi, Bible-Catalog-moab, Bible-Catalog-nun, Bible-Catalog-samson,
+    Bible-Catalog-sisera, Entry, Entry-coded, ammon, amorites, arnon, aroer, balak, cadumim,
+    en_hakkore, ephraim_mount, eshtaol, gaash, gilead, gileadites, heshbon, inst_decidable_eq_entry,
+    israel, jephthah, jordan, kishon, mahaneh_dan, megiddo, philistia, ramath_lehi, taanach,
+    timnath_heres, zippor, zorah
+from ml.Init.Core use Option-some-inj, Sum, Sum-inl-con, Sum-inr-con, inst_decidable_eq_prod,
+    inst_decidable_eq_sum, inst_lawful_b_eq, inst_lawful_b_eq_string
+from ml.Init.Data.Cast use Nat-cast
+from ml.Init.Data.Int.Basic use Int-add, Int-inst_decidable_eq, Int-inst_le_int, Int-mul, Int-neg,
+    Int-sub, inst_nat_cast_int
+from ml.Init.Data.Int.Lemmas use Int-nat_cast-add, Int-nat_cast-mul, Int-sub-eq-zero_of_eq
+from ml.Init.Data.Int.Order use Int-add-one-le_of_lt, Int-sub_nonneg_of_le
+from ml.Init.Data.List.Basic use List-Nodup, List-Nodupᵖ, List-decidable_b_all, List-elem,
+    List-erase, List-get_last?, List-head?, List-inst_decidable_mem_of_lawful_b_eq,
+    List-inst_membership, List-nodup_decidable, List-take
+from ml.Init.Data.Nat.Basic use Nat-lt_or_gt_of_ne
+from ml.Init.Data.Nat.Gcd use Nat-gcd
+from ml.Init.Data.Option.Basic use Option-inst_decidable_eq
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Omega.Coeffs use Coeffs-IsZero, Coeffs-IsZeroᵖ, Coeffs-combo, Coeffs-of_list
+from ml.Init.Omega.Constraint use Constraint, Constraint-add_equality_sat,
+    Constraint-add_inequality_sat, Constraint-combine-sat', Constraint-combo, Constraint-combo-nat,
+    Constraint-combo-nat_eq, Constraint-is_impossible, Constraint-not_sat'_of_is_impossible,
+    Constraint-sat', combo-sat', tidy-sat
+from ml.Init.Omega.Int use Int-of_nat-le_of_le, Int-of_nat-lt_of_lt
+from ml.Init.Omega.IntList use IntList-combo-nat, IntList-combo-nat_eq
+from ml.Init.Omega.LinearCombo use LinearCombo, LinearCombo-add, LinearCombo-add-eval,
+    LinearCombo-coordinate, LinearCombo-coordinate-eval_0, LinearCombo-coordinate-eval_1,
+    LinearCombo-coordinate-eval_2, LinearCombo-coordinate-eval_3, LinearCombo-eval, LinearCombo-mul,
+    LinearCombo-mul-eval, LinearCombo-sub, LinearCombo-sub-eval
+from ml.Init.Prelude use BEq, Bool-and, Bool-beq, Bool-not, Decidable, List, List-coded,
+    List-cons-con, List-length, List-map, List-nil-con, Nat-lt_of_not_le, Option, Option-coded,
+    Option-none-con, Option-some-con, String, String-coded, inst_b_eq_of_decidable_eq,
+    inst_decidable_and, inst_decidable_eq_bool, inst_decidable_eq_list, inst_decidable_eq_nat,
+    inst_decidable_eq_string, inst_decidable_not, inst_decidable_or, inst_le_nat, inst_lt_nat,
+    of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-isaac, Talmud-Catalog-samson, yiftach
+from ml.VerifiedTalmud.Person use Person, Person-coded, inst_decidable_eq_person
+from ml.VerifiedTalmud.SamsonBetweenZorahAndEshtaol use Talmud-SamsonBetweenZorahAndEshtaol-consequence,
+    Talmud-SamsonBetweenZorahAndEshtaol-mountains, uprooter
+from ml.VerifiedTalmud.SamsonsFoxesThatTurnBack use Talmud-SamsonsFoxesThatTurnBack-consequence,
+    Talmud-SamsonsFoxesThatTurnBack-in_passage, fitting
+from ml.VerifiedTalmud.SiseraAndTheKishon use Talmud-SiseraAndTheKishon-consequence,
+    Talmud-SiseraAndTheKishon-textual_case, guarantee_paid, went_to_kishon
+from ml.VerifiedTalmud.ThreeThingsNotCommanded use Talmud-ThreeThingsNotCommanded-consequence,
+    Talmud-ThreeThingsNotCommanded-textual_case, clause_about, clauses
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+pub torrent : (battle : Entry → Entry) (waters : ◌≡◌ {0} {A = Entry} (battle taanach) megiddo) (refrain : List {0}
+    Entry) (names : ◌≡◌ {0} {A = List {0} Entry} refrain (List-cons-con kishon (List-cons-con cadumim (List-cons-con
+    kishon List-nil-con)))) (heated : Person → Bool) (toSea : Entry → Bool) → ◌↔◌ {0, 0} ((◌≡◌ {0}
+    {A = Bool} (went_to_kishon true (heated Bible-Catalog-sisera)) true) × ◌≡◌ {0} {A = Bool} (guarantee_paid
+    true (toSea kishon)) true) ((◌≡◌ {0} {A = Bool} (heated Bible-Catalog-sisera) true) × ((◌≡◌ {0}
+    {A = Bool} (toSea kishon) true) × ((◌≡◌ {0} {A = Entry} (battle taanach) megiddo) × ((◌≡◌ {0}
+    {A = Option {0} Entry} (List-head? {0} {α = Entry} refrain) (List-get_last? {0} {α = Entry} ⦃cα = Entry-coded⦄
+    refrain)) × ◌≡◌ {0} {A = ℕ} (List-length {0} {α = Entry} (List-erase {0} {α = Entry} ⦃cα = Entry-coded⦄
+    ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Entry} ⦃i1 = inst_decidable_eq_entry⦄⦄ refrain cadumim)) 2))))
+torrent battle waters refrain names heated toSea =
+  let s1 : Bool = heated Bible-Catalog-sisera in
+  let s2 = ◌≡◌ {0} {A = Bool} s1 true in
+  let s3 = ◌≡◌ {0} {A = Bool} (toSea kishon) true in
+  let s4 = List-head? {0} {α = Entry} in
+  let s5 = List-get_last? {0} {α = Entry} ⦃cα = Entry-coded⦄ in
+  let s6 = List-length {0} {α = Entry} in
+  let s7 = List-erase {0} {α = Entry} ⦃cα = Entry-coded⦄ ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Entry}
+  ⦃i1 = inst_decidable_eq_entry⦄⦄ in
+  let s8 = (◌≡◌ {0} {A = Option {0} Entry} (s4 refrain) (s5 refrain)) × ◌≡◌ {0} {A = ℕ} (s6 (s7 refrain
+  cadumim)) 2 in
+  let s9 = s2 × (s3 × ((◌≡◌ {0} {A = Entry} (battle taanach) megiddo) × s8)) in
+  let s10 = s2 × s3 in
+  let s11 : List {0} Entry = List-cons-con kishon (List-cons-con cadumim (List-cons-con kishon List-nil-con)) in
+  coe 1 0 (i. ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} ((Talmud-SiseraAndTheKishon-textual_case s1).1 i) true) ×
+  ◌≡◌ {0} {A = Bool} (guarantee_paid true (toSea kishon)) true) s9) (coe 1 0 (i. ◌↔◌ {0, 0} (s2 × ◌≡◌ {0}
+  {A = Bool} ((Talmud-SiseraAndTheKishon-consequence (toSea kishon)).1.0 i) true) s9) (coe 1 0 (i. ◌↔◌ {0, 0}
+  s10 (s2 × (s3 × ((◌≡◌ {0} {A = Entry} (waters i) megiddo) × s8)))) (coe 1 0 (i. ◌↔◌ {0, 0} s10
+  (s2 × (s3 × ((◌≡◌ {0} {A = Entry} megiddo megiddo) × ((◌≡◌ {0} {A = Option {0} Entry} (s4 (names
+  i)) (s5 (names i))) × ◌≡◌ {0} {A = ℕ} (s6 (s7 (names i) cadumim)) 2))))) (λ h. (h.0, (h.1, (λ _. megiddo,
+  (λ _. s4 s11, Eq-refl {0} {α = ℕ} (s6 (s7 s11 cadumim)))))), λ h. (h.0, h.1.0)))))
+
+pub spring-proof_1_1 : (cast' cry drink revive : Person → ℕ) (a : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄
+    (cast' Bible-Catalog-samson) (cry Bible-Catalog-samson)) (b : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (cry
+    Bible-Catalog-samson) (drink Bible-Catalog-samson)) (c : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (drink
+    Bible-Catalog-samson) (revive Bible-Catalog-samson)) → (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (Nat-add
+    (cast' Bible-Catalog-samson) 2) (revive Bible-Catalog-samson) → ⊥) → El Falseᵖ
+unfolding Nat-gcd
+spring-proof_1_1 cast' cry drink revive a b c =
+  let s1 = ℤ.of_nat 1 in
+  let s2 = ℤ.of_nat 0 in
+  let s3 : Constraint = record { lower_bound = Option-some-con s1; upper_bound = Option-some-con s2 } in
+  let s4 : Bool = Constraint-is_impossible s3 in
+  let s5 = List {0} ℤ in
+  let s6 : ℤ = Int-neg s1 in
+  let s7 : s5 = List-cons-con s1 (List-cons-con s6 List-nil-con) in
+  let s8 : s5 = List-cons-con s2 s7 in
+  let s9 : s5 = List-cons-con s2 s8 in
+  let s10 = Nat-cast {0} {R = ℤ} ⦃i1 = inst_nat_cast_int⦄ in
+  let s11 : ℕ = cry Bible-Catalog-samson in
+  let s12 : ℤ = s10 s11 in
+  let s13 : ℕ = cast' Bible-Catalog-samson in
+  let s14 : ℤ = s10 s13 in
+  let s15 : ℕ = drink Bible-Catalog-samson in
+  let s16 : ℤ = s10 s15 in
+  let s17 : ℕ = revive Bible-Catalog-samson in
+  let s18 : ℤ = s10 s17 in
+  let s19 : s5 = List-cons-con s18 List-nil-con in
+  let s20 : s5 = List-cons-con s16 s19 in
+  let s21 : s5 = List-cons-con s14 s20 in
+  let s22 : s5 = Coeffs-of_list (List-cons-con s12 s21) in
+  let s23 : Constraint = record { lower_bound = Option-some-con s1; upper_bound = Option-none-con } in
+  let s24 = ℤ.of_nat 2 in
+  let s25 : s5 = List-cons-con s1 (List-cons-con s2 (List-cons-con s6 List-nil-con)) in
+  let s26 : s5 = List-cons-con s2 s25 in
+  let s27 = λ (a1 : ℤ) (x : s5) (y : s5). Constraint-add_inequality_sat a1 x y in
+  let s28 : ℕ = Nat-add s13 2 in
+  let s29 : ℤ = s10 s28 in
+  let s30 : ℤ = Int-add s18 s1 in
+  let s31 : ℤ = Int-sub s29 s30 in
+  let s32 : s5 = List-cons-con s2 (List-cons-con s1 List-nil-con) in
+  let s33 : LinearCombo = record { const = s24; coeffs = s32 } in
+  let s34 : s5 = List-cons-con s2 s32 in
+  let s35 : s5 = List-cons-con s2 s34 in
+  let s36 : LinearCombo = record { const = s1; coeffs = s35 } in
+  let s37 = λ (a1 : ℤ) (b1 : ℤ). Int-sub_nonneg_of_le a1 b1 in
+  let s38 = λ (a1 : ℤ) (b1 : ℤ). Int-add-one-le_of_lt a1 b1 in
+  let s39 = λ (x : ℕ) (y : ℕ). Int-of_nat-lt_of_lt x y in
+  let s40 : LinearCombo = record { const = s2; coeffs = s32 } in
+  let s41 : ℤ = s10 2 in
+  let s42 = λ (a1 : ℤ) (b1 : ℤ). Eq-symm {0} {α = ℤ} {a = a1} {b = b1} in
+  let s43 : ℤ = LinearCombo-eval (LinearCombo-coordinate 1) s22 in
+  let s44 = LinearCombo-coordinate-eval_1 s12 s14 s20 in
+  let s45 : LinearCombo = record { const = s2; coeffs = s35 } in
+  let s46 : ℤ = LinearCombo-eval (LinearCombo-coordinate 3) s22 in
+  let s47 = LinearCombo-coordinate-eval_3 s12 s14 s16 s18 List-nil-con in
+  let s48 = λ (s : Constraint) (x : s5) (y : s5). tidy-sat s x y in
+  let s49 : s5 = List-cons-con s2 (List-cons-con s6 (List-cons-con s1 List-nil-con)) in
+  let s50 : ℤ = Int-add s14 s1 in
+  let s51 : ℤ = Int-sub s12 s50 in
+  let s52 : LinearCombo = record { const = s2; coeffs = List-cons-con s1 List-nil-con } in
+  let s53 : LinearCombo = record { const = s1; coeffs = s32 } in
+  let s54 : ℤ = LinearCombo-eval (LinearCombo-coordinate 0) s22 in
+  let s55 = LinearCombo-coordinate-eval_0 s12 s21 in
+  let s56 : s5 = List-cons-con s6 s32 in
+  let s57 : ℤ = Int-add s12 s1 in
+  let s58 : ℤ = Int-sub s16 s57 in
+  let s59 : LinearCombo = record { const = s2; coeffs = s34 } in
+  let s60 : LinearCombo = record { const = s1; coeffs = List-cons-con s1 List-nil-con } in
+  let s61 : ℤ = LinearCombo-eval (LinearCombo-coordinate 2) s22 in
+  let s62 = LinearCombo-coordinate-eval_2 s12 s14 s16 s19 in
+  let s63 : s5 = List-cons-con s2 s49 in
+  let s64 : ℤ = Int-sub s18 s16 in
+  λ a1. ⊥ᵖ_intro (Constraint-not_sat'_of_is_impossible s3 (≡ᵖ_elim {0} Bool Bool-coded s4 true (of_decide-eq_true
+  (Eqᵖ {0} Bool s4 true) (inst_decidable_eq_bool s4 true) (λ _. true))) s9 s22 (Constraint-combine-sat' s23 (record {
+  lower_bound = Option-none-con; upper_bound = Option-some-con s2 }) s9 s22 (combo-sat' (record { lower_bound = Option-some-con
+  s6; upper_bound = Option-none-con }) (record { lower_bound = Option-none-con; upper_bound = Option-some-con (Int-neg
+  s24) }) s1 s26 s6 s8 s22 (s27 s1 s26 s22 (record { out = (le_of_le_of_eq {0} {α = ℤ} {a = s2} {b = s31} {c = LinearCombo-eval
+  (LinearCombo-sub s33 s36) s22} ⦃i = Int-inst_le_int⦄ (s37 s29 s30 (s38 s18 s29 (s39 s17 s28 (Nat-lt_of_not_le
+  s28 s17 a1)))) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s31 (LinearCombo-sub-eval s33 s36 s22 i)) (λ i. Int-sub ((coe 1 0 (i1. ◌≡◌ {0}
+  {A = ℤ} (Int-nat_cast-add s13 2 i1) (LinearCombo-eval (LinearCombo-add s40 (record { const = s24; coeffs = List-nil-con }))
+  s22)) (coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} (Int-add s14 s41) (LinearCombo-add-eval s40 (record { const = s24;
+  coeffs = List-nil-con }) s22 i1)) (λ i1. Int-add (s42 s43 s14 s44 i1) s41))) i) ((coe 1 0 (i1. ◌≡◌ {0}
+  {A = ℤ} s30 (LinearCombo-add-eval s45 (record { const = s1; coeffs = List-nil-con }) s22 i1)) (λ i1. Int-add
+  (s42 s46 s18 s47 i1) s1)) i)))).out })) (s48 (record { lower_bound = Option-some-con s24; upper_bound = Option-none-con })
+  s49 s22 (combo-sat' s23 (record { lower_bound = Option-none-con; upper_bound = Option-some-con s6 }) s1 s7 s6
+  s25 s22 (s27 s6 s7 s22 (record { out = (le_of_le_of_eq {0} {α = ℤ} {a = s2} {b = s51} {c = LinearCombo-eval
+  (LinearCombo-sub s52 s53) s22} ⦃i = Int-inst_le_int⦄ (s37 s12 s50 (s38 s14 s12 (s39 s13 s11 a))) (coe 1 0 (i. ◌≡◌ {0}
+  {A = ℤ} s51 (LinearCombo-sub-eval s52 s53 s22 i)) (λ i. Int-sub (s42 s54 s12 s55 i) ((coe 1 0 (i1. ◌≡◌ {0}
+  {A = ℤ} s50 (LinearCombo-add-eval s40 (record { const = s1; coeffs = List-nil-con }) s22 i1)) (λ i1. Int-add
+  (s42 s43 s14 s44 i1) s1)) i)))).out })) (s48 s23 s56 s22 (s27 s6 s56 s22 (record { out = (le_of_le_of_eq {0} {α = ℤ}
+  {a = s2} {b = s58} {c = LinearCombo-eval (LinearCombo-sub s59 s60) s22} ⦃i = Int-inst_le_int⦄ (s37 s16 s57
+  (s38 s12 s16 (s39 s11 s15 b))) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s58 (LinearCombo-sub-eval s59 s60 s22 i))
+  (λ i. Int-sub (s42 s61 s16 s62 i) ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} s57 (LinearCombo-add-eval s52 (record {
+  const = s1; coeffs = List-nil-con }) s22 i1)) (λ i1. Int-add (s42 s54 s12 s55 i1) s1)) i)))).out })))))) (s48
+  (record { lower_bound = Option-some-con s2; upper_bound = Option-none-con }) s63 s22 (s27 s2 s63 s22 (record {
+  out = (le_of_le_of_eq {0} {α = ℤ} {a = s2} {b = s64} {c = LinearCombo-eval (LinearCombo-sub s45 s59) s22} ⦃i = Int-inst_le_int⦄
+  (s37 s18 s16 (Int-of_nat-le_of_le s15 s17 c)) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s64 (LinearCombo-sub-eval s45
+  s59 s22 i)) (λ i. Int-sub (s42 s46 s18 s47 i) (s42 s61 s16 s62 i)))).out })))))
+
+pub instead_of_water : (ask : Person → String) (water : ◌≡◌ {0} {A = String} (ask Bible-Catalog-sisera)
+    "water") (gave : Bool →
+    Person → Person → List {0} String) (prose : ◌≡◌ {0} {A = List {0} String} (gave false Bible-Catalog-jael
+    Bible-Catalog-sisera) [ "milk" ]) (song : ◌≡◌ {0}
+    {A = List {0} String} (gave true Bible-Catalog-jael Bible-Catalog-sisera) [ "milk", "butter" ]) (hand : Person → Bool → String) (left : ◌≡◌ {0}
+    {A = String} (hand Bible-Catalog-jael false) "peg") (right : ◌≡◌ {0} {A = String} (hand
+    Bible-Catalog-jael true) "hammer") → (◌≡◌ {0} {A = List {0} String} (gave false Bible-Catalog-jael Bible-Catalog-sisera)
+    (List-take {0} {α = String} ⦃cα = String-coded⦄ 1 (gave true Bible-Catalog-jael Bible-Catalog-sisera))) ×
+    ((Membership-mem {0, 0} {α = String} {γ = List {0} String} ⦃i = List-inst_membership {0} {α = String}⦄
+    (gave true Bible-Catalog-jael Bible-Catalog-sisera) (ask Bible-Catalog-sisera) → ⊥) × (◌≡◌ {0} {A = String}
+    (hand Bible-Catalog-jael false) (hand Bible-Catalog-jael true) → ⊥))
+instead_of_water ask water gave prose song hand left right =
+  let s1 = List {0} String in
+  let s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ in
+  let s3 : s1 = gave true Bible-Catalog-jael Bible-Catalog-sisera in
+  let s4 : Membership {0, 0} String s1 = List-inst_membership {0} {α = String} in
+  let s5 = Membership-mem {0, 0} {α = String} {γ = s1} ⦃i = s4⦄ in
+  let s6 : String = ask Bible-Catalog-sisera in
+  let s7 : String = hand Bible-Catalog-jael true in
+  let s8 = ◌≡◌ {0} {A = String} (hand Bible-Catalog-jael false) s7 → ⊥ in
+  let s11 : s1 = [ "milk" ] in
+  let s14 : s1 = [ "milk", "butter" ] in
+  let s15 : s1 = s2 1 s14 in
+  let s16 = ◌≡◌ {0} {A = s1} s11 s15 in
+  let s18 = s5 s14 "water" → ⊥ in
+  let s20 : Ω = Eqᵖ {0} s1 s11 s15 in
+  let s21 : Ω = s4.mem s14 "water" in
+  let s22 : Ω = Notᵖ s21 in
+  let s24 : Ω = ◌≢ᵖ◌ {0} {A = String} "peg" "hammer" in
+  let s25 : Ω = Andᵖ s22 s24 in
+  let s26 : Ω = Andᵖ s20 s25 in
+  let s27 : Decidable s20 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s11 s15 in
+  let s28 : BEq {0} String = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄ in
+  let s29 : Ω = Eqᵖ {0} String "peg" "hammer" in
+  let s30 : Decidable s29 = inst_decidable_eq_string "peg" "hammer" in
+  let s31 : El s26 = of_decide-eq_true s26 (inst_decidable_and {p = s20} {q = s25} ⦃dp = s27⦄ ⦃dq = inst_decidable_and
+  {p = s22} {q = s24} ⦃dp = inst_decidable_not {p = s21} ⦃dp = List-inst_decidable_mem_of_lawful_b_eq {0} {α = String}
+  ⦃cα = String-coded⦄ ⦃i1 = s28⦄ ⦃i2 = inst_lawful_b_eq_string⦄ "water" s14⦄⦄ ⦃dq = inst_decidable_not
+  {p = s29} ⦃dp = s30⦄⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and s27.decide (Bool-and (Bool-not (Bool-beq (List-elem {0}
+  {α = String} ⦃i1 = s28⦄ "water" s14) true)) (Bool-not s30.decide)))) in
+  let s32 = ∧ᵖ_right s20 s25 s31 in
+  coe 1 0 (i. (◌≡◌ {0} {A = s1} (prose i) (s2 1 s3)) × ((s5 s3 s6 → ⊥) × s8)) (coe 1 0 (i. (◌≡◌ {0}
+  {A = s1} s11 (s2 1 (song i))) × ((s5 (song i) s6 → ⊥) × s8)) (coe 1 0 (i. s16 × ((s5 s14 (water i) →
+  ⊥) × s8)) (coe 1 0 (i. s16 × (s18 × (◌≡◌ {0} {A = String} (left i) s7 → ⊥))) (coe 1 0 (i. s16 ×
+  (s18 × (◌≡◌ {0} {A = String} "peg" (right i) → ⊥))) (≡ᵖ_elim {0} s1 (List-coded {0} {α = String}
+  ⦃cα = String-coded⦄) s11 s15 (∧ᵖ_left s20 s25 s31), (λ x. ¬ᵖ_elim s21 (∧ᵖ_left s22 s24 s32) x.out,
+  λ x. ¬ᵖ_elim s29 (∧ᵖ_right s22 s24 s32) (≡ᵖ_intro {0} String "peg" "hammer" x)))))))
+
+pub pairs-proof_1_1 : (caught : Person → ℕ) (n : El (Eqᵖ {0} ℕ (caught Bible-Catalog-samson) 300)) (pairs' : ℕ)
+    (coupled : El (Eqᵖ {0} ℕ (Nat-mul 2 pairs') (caught Bible-Catalog-samson))) → (◌≡◌ {0} {A = ℕ}
+    pairs' 150 → ⊥) → El Falseᵖ
+unfolding Nat-gcd
+pairs-proof_1_1 caught n pairs' coupled =
+  let s1 = ℤ.of_nat 1 in
+  let s2 = ℤ.of_nat 0 in
+  let s3 : Constraint = record { lower_bound = Option-some-con s1; upper_bound = Option-some-con s2 } in
+  let s4 : Bool = Constraint-is_impossible s3 in
+  let s5 = List {0} ℤ in
+  let s6 : s5 = List-cons-con s2 (List-cons-con s2 List-nil-con) in
+  let s7 = Nat-cast {0} {R = ℤ} ⦃i1 = inst_nat_cast_int⦄ in
+  let s8 : ℕ = caught Bible-Catalog-samson in
+  let s9 : ℤ = s7 s8 in
+  let s10 : ℤ = s7 pairs' in
+  let s11 : s5 = List-cons-con s10 List-nil-con in
+  let s12 : s5 = Coeffs-of_list (List-cons-con s9 s11) in
+  let s13 = Constraint-not_sat'_of_is_impossible s3 (≡ᵖ_elim {0} Bool Bool-coded s4 true (of_decide-eq_true
+  (Eqᵖ {0} Bool s4 true) (inst_decidable_eq_bool s4 true) (λ _. true))) s6 s12 in
+  let s14 : Constraint = record { lower_bound = Option-some-con s1; upper_bound = Option-none-con } in
+  let s15 = tidy-sat s14 s6 s12 in
+  let s16 : Bool = Constraint-sat' s14 s6 s12 in
+  let s17 = ℤ.of_nat 150 in
+  let s18 : Constraint = record { lower_bound = Option-some-con s17; upper_bound = Option-some-con s17 } in
+  let s19 : Constraint = record { lower_bound = Option-some-con (Int-neg (ℤ.of_nat 149)); upper_bound = Option-none-con } in
+  let s20 : Constraint = Constraint-combo s1 s18 s1 s19 in
+  let s21 : s5 = List-cons-con s2 (List-cons-con s1 List-nil-con) in
+  let s22 : ℤ = Int-neg s1 in
+  let s23 : s5 = List-cons-con s2 (List-cons-con s22 List-nil-con) in
+  let s24 : s5 = Coeffs-combo s1 s21 s1 s23 in
+  let s25 : Bool = Constraint-sat' s20 s24 s12 in
+  let s26 : Ω = Eqᵖ {0} Bool s25 true in
+  let s27 : Ω = Eqᵖ {0} Bool s16 true in
+  let s28 : Constraint = Constraint-combo-nat s1 s18 s1 s19 in
+  let s29 : s5 = IntList-combo-nat s1 s21 s1 s23 in
+  let s30 = ℤ → Constraint → ℤ → Constraint → Constraint in
+  let s31 = ℤ → s5 → ℤ → s5 → s5 in
+  let s32 = P-sym {0} s31 Coeffs-combo IntList-combo-nat IntList-combo-nat_eq in
+  let s33 = ℤ.of_nat 300 in
+  let s34 : Constraint = record { lower_bound = Option-some-con s33; upper_bound = Option-some-con s33 } in
+  let s35 = ℤ.of_nat 2 in
+  let s36 : s5 = List-cons-con s2 (List-cons-con s35 List-nil-con) in
+  let s37 : Bool = Constraint-sat' s34 s36 s12 in
+  let s38 : Constraint = record { lower_bound = Option-some-con s2; upper_bound = Option-some-con s2 } in
+  let s39 : Constraint = Constraint-combo s1 s34 s1 s38 in
+  let s40 : s5 = List-cons-con s22 (List-cons-con s35 List-nil-con) in
+  let s41 : s5 = Coeffs-combo s1 (List-cons-con s1 List-nil-con) s1 s40 in
+  let s42 : Bool = Constraint-sat' s39 s41 s12 in
+  let s43 : Ω = Eqᵖ {0} Bool s42 true in
+  let s44 : Ω = Eqᵖ {0} Bool s37 true in
+  let s45 : Constraint = Constraint-combo-nat s1 s34 s1 s38 in
+  let s46 : s5 = IntList-combo-nat s1 (List-cons-con s1 List-nil-con) s1 s40 in
+  let s47 : LinearCombo = record { const = s2; coeffs = List-cons-con s1 List-nil-con } in
+  let s48 : ℤ = LinearCombo-eval (LinearCombo-sub s47 (record { const = s33; coeffs = List-nil-con })) s12 in
+  let s49 : ℤ = s7 300 in
+  let s50 = λ (x : ℤ) (b : ℤ). Eq-symm {0} {α = ℤ} {a = x} {b = b} in
+  let s51 : ℤ = Int-sub s9 s49 in
+  let s52 : ℤ = LinearCombo-eval (LinearCombo-coordinate 0) s12 in
+  let s53 = LinearCombo-coordinate-eval_0 s9 s11 in
+  let s54 : LinearCombo = record { const = s2; coeffs = s36 } in
+  let s55 : ℤ = LinearCombo-eval (LinearCombo-sub s54 s47) s12 in
+  let s56 : ℤ = s7 (Nat-mul 2 pairs') in
+  let s57 : ℤ = Int-sub s56 s9 in
+  let s58 : LinearCombo = record { const = s2; coeffs = s21 } in
+  let s59 : ℤ = s7 2 in
+  let s60 : Ω = Coeffs-IsZeroᵖ List-nil-con in
+  let s61 : Ω = Coeffs-IsZeroᵖ s21 in
+  let s62 : ℤ = LinearCombo-eval (LinearCombo-coordinate 1) s12 in
+  let s63 = LinearCombo-coordinate-eval_1 s9 s10 List-nil-con in
+  let s64 : ◌≡◌ {0} {A = Bool} (Constraint-sat' s18 s21 s12) true = tidy-sat s34 s36 s12 (≡ᵖ_elim {0}
+  Bool Bool-coded s37 true (El-cast s43 s44 (let a : ◌≡◌ {0} {A = Ω} s43 s44 = λ i.
+  let x : Bool = (let a1 : ◌≡◌ {0} {A = Bool} s42 (Constraint-sat' s45 s46 s12) = λ i1.
+  let x1 : Constraint = (let a2 : ◌≡◌ {0} {A = Constraint} s39 s45 = λ i2.
+  let x2 : s30 = Constraint-combo-nat_eq i2 in x2 s1 s34 s1 s38 in a2) i1 in
+  let x2 : s5 = (let a2 : ◌≡◌ {0} {A = s5} s41 s46 = λ i2.
+  let x3 : s31 = P-sym {0} s31 IntList-combo-nat Coeffs-combo s32 i2 in x3 s1 (List-cons-con s1 List-nil-con) s1
+  s40 in a2) i1 in Constraint-sat' x1 x2 s12 in a1) i in Eqᵖ {0} Bool x true in a) (≡ᵖ_intro {0} Bool s42
+  true (combo-sat' s34 s38 s1 (List-cons-con s1 List-nil-con) s1 s40 s12 (Constraint-add_equality_sat (Int-neg s33)
+  (List-cons-con s1 List-nil-con) s12 (coe 0 1 (i. ◌≡◌ {0} {A = ℤ} s48 (Int-sub-eq-zero_of_eq s9 s49 (λ i1. s7
+  (≡ᵖ_elim {0} ℕ ℕ_coded s8 300 n i1)) i)) (s50 s51 s48 (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s51 (LinearCombo-sub-eval
+  s47 (record { const = s33; coeffs = List-nil-con }) s12 i)) (λ i. Int-sub (s50 s52 s9 s53 i) s49))))) (Constraint-add_equality_sat
+  s2 s40 s12 (coe 0 1 (i. ◌≡◌ {0} {A = ℤ} s55 (Int-sub-eq-zero_of_eq s56 s9 (λ i1. s7 (≡ᵖ_elim {0}
+  ℕ ℕ_coded (Nat-mul 2 pairs') s8 coupled i1)) i)) (s50 s57 s55 (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s57 (LinearCombo-sub-eval
+  s54 s47 s12 i)) (λ i. Int-sub ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} (Int-nat_cast-mul 2 pairs' i1) (LinearCombo-eval
+  (LinearCombo-mul (record { const = s35; coeffs = List-nil-con }) s58) s12)) (coe 1 0 (i1. ◌≡◌ {0} {A = ℤ}
+  (Int-mul s59 s10) (LinearCombo-mul-eval (record { const = s35; coeffs = List-nil-con }) s58 s12 (∨ᵖ_elim {0, 0}
+  s60 s61 (Coeffs-IsZero List-nil-con) (Coeffs-IsZero s21) (λ x. record { out = x }) (λ x. record { out = x })
+  (of_decide-eq_true (Orᵖ s60 s61) (inst_decidable_or {p = s60} {q = s61} ⦃dp = List-decidable_b_all {0} {α = ℤ}
+  ⦃cα = ℤ_coded⦄ (λ x. Eqᵖ {0} ℤ x s2) ⦃i1 = λ x. Int-inst_decidable_eq x s2⦄ List-nil-con⦄ ⦃dq = List-decidable_b_all {0}
+  {α = ℤ} ⦃cα = ℤ_coded⦄ (λ x. Eqᵖ {0} ℤ x s2) ⦃i1 = λ x. Int-inst_decidable_eq x s2⦄ s21⦄)
+  (λ _. true))) i1)) (λ i1. Int-mul s59 (s50 s62 s10 s63 i1)))) i) (s50 s52 s9 s53 i)))))))))) in
+  let s65 : ℤ = s7 150 in
+  let s66 : ℤ = Int-add s10 s1 in
+  let s67 : ℤ = Int-sub s65 s66 in
+  let s68 : LinearCombo = record { const = s1; coeffs = s21 } in
+  let s69 = ℤ.of_nat 151 in
+  let s70 : Constraint = record { lower_bound = Option-some-con s69; upper_bound = Option-none-con } in
+  let s71 : Constraint = Constraint-combo s22 s18 s1 s70 in
+  let s72 : s5 = Coeffs-combo s22 s21 s1 s21 in
+  let s73 : Bool = Constraint-sat' s71 s72 s12 in
+  let s74 : Ω = Eqᵖ {0} Bool s73 true in
+  let s75 : Constraint = Constraint-combo-nat s22 s18 s1 s70 in
+  let s76 : s5 = IntList-combo-nat s22 s21 s1 s21 in
+  let s77 : ℤ = Int-add s65 s1 in
+  let s78 : ℤ = Int-sub s10 s77 in
+  λ a. or_rec {0, 0, 0} (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ pairs' 150) (◌>◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄
+  pairs' 150) (El Falseᵖ) (λ x _ _. x) (Nat-lt_or_gt_of_ne pairs' 150 a) (λ h₁. ⊥ᵖ_intro (s13 (s15 (≡ᵖ_elim {0}
+  Bool Bool-coded s16 true (El-cast s26 s27 (let a1 : ◌≡◌ {0} {A = Ω} s26 s27 = λ i.
+  let x : Bool = (let a2 : ◌≡◌ {0} {A = Bool} s25 (Constraint-sat' s28 s29 s12) = λ i1.
+  let x1 : Constraint = (let a3 : ◌≡◌ {0} {A = Constraint} s20 s28 = λ i2.
+  let x2 : s30 = Constraint-combo-nat_eq i2 in x2 s1 s18 s1 s19 in a3) i1 in
+  let x2 : s5 = (let a3 : ◌≡◌ {0} {A = s5} s24 s29 = λ i2.
+  let x3 : s31 = P-sym {0} s31 IntList-combo-nat Coeffs-combo s32 i2 in x3 s1 s21 s1 s23 in a3) i1 in Constraint-sat'
+  x1 x2 s12 in a2) i in Eqᵖ {0} Bool x true in a1) (≡ᵖ_intro {0} Bool s25 true (combo-sat' s18 s19 s1 s21
+  s1 s23 s12 s64 (Constraint-add_inequality_sat (ℤ.of_nat 149) s23 s12 (record { out = (le_of_le_of_eq {0} {α = ℤ}
+  {a = s2} {b = s67} {c = LinearCombo-eval (LinearCombo-sub (record { const = s17; coeffs = List-nil-con }) s68)
+  s12} ⦃i = Int-inst_le_int⦄ (Int-sub_nonneg_of_le s65 s66 (Int-add-one-le_of_lt s10 s65 (Int-of_nat-lt_of_lt
+  pairs' 150 h₁))) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s67 (LinearCombo-sub-eval (record { const = s17; coeffs = List-nil-con })
+  s68 s12 i)) (λ i. Int-sub s65 ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} s66 (LinearCombo-add-eval s58 (record {
+  const = s1; coeffs = List-nil-con }) s12 i1)) (λ i1. Int-add (s50 s62 s10 s63 i1) s1)) i)))).out }))))))))) (λ h₂. ⊥ᵖ_intro
+  (s13 (s15 (≡ᵖ_elim {0} Bool Bool-coded s16 true (El-cast s74 s27 (let a1 : ◌≡◌ {0} {A = Ω} s74 s27 = λ i.
+  let x : Bool = (let a2 : ◌≡◌ {0} {A = Bool} s73 (Constraint-sat' s75 s76 s12) = λ i1.
+  let x1 : Constraint = (let a3 : ◌≡◌ {0} {A = Constraint} s71 s75 = λ i2.
+  let x2 : s30 = Constraint-combo-nat_eq i2 in x2 s22 s18 s1 s70 in a3) i1 in
+  let x2 : s5 = (let a3 : ◌≡◌ {0} {A = s5} s72 s76 = λ i2.
+  let x3 : s31 = P-sym {0} s31 IntList-combo-nat Coeffs-combo s32 i2 in x3 s22 s21 s1 s21 in a3) i1 in Constraint-sat'
+  x1 x2 s12 in a2) i in Eqᵖ {0} Bool x true in a1) (≡ᵖ_intro {0} Bool s73 true (combo-sat' s18 s70 s22 s21
+  s1 s21 s12 s64 (Constraint-add_inequality_sat (Int-neg s69) s21 s12 (record { out = (le_of_le_of_eq {0} {α = ℤ}
+  {a = s2} {b = s78} {c = LinearCombo-eval (LinearCombo-sub s58 (record { const = s69; coeffs = List-nil-con }))
+  s12} ⦃i = Int-inst_le_int⦄ (Int-sub_nonneg_of_le s10 s77 (Int-add-one-le_of_lt s65 s10 (Int-of_nat-lt_of_lt
+  150 pairs' (record { out = h₂.out })))) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s78 (LinearCombo-sub-eval s58 (record {
+  const = s69; coeffs = List-nil-con }) s12 i)) (λ i. Int-sub (s50 s62 s10 s63 i) s77))).out })))))))))
+
+pub pairs : (caught : Person → ℕ) (n : ◌≡◌ {0} {A = ℕ} (caught Bible-Catalog-samson) 300) (pairs' : ℕ)
+    (coupled : ◌≡◌ {0} {A = ℕ} (Nat-mul 2 pairs') (caught Bible-Catalog-samson)) (oath : Entry → Bool) →
+    ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (fitting true (oath philistia)) true) ((◌≡◌ {0} {A = Bool}
+    (oath philistia) true) × ((◌≡◌ {0} {A = ℕ} pairs' 150) × ◌≡◌ {0} {A = Bool} (Talmud-SamsonsFoxesThatTurnBack-in_passage
+    Bible-Catalog-samson) true))
+pairs caught n pairs' coupled oath =
+  let s1 = ◌≡◌ {0} {A = Bool} (oath philistia) true in
+  let s2 = ◌≡◌ {0} {A = ℕ} pairs' 150 in
+  let s3 = s1 × (s2 × ◌≡◌ {0} {A = Bool} (Talmud-SamsonsFoxesThatTurnBack-in_passage Bible-Catalog-samson)
+  true) in
+  let s4 : ℕ = caught Bible-Catalog-samson in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-SamsonsFoxesThatTurnBack-consequence (oath philistia)).1
+  i) true) s3) (λ h. (h, (by_contra {0} s2 (path-prop {0} ℕ ℕ_coded pairs' 150) (λ a. ⊥ᵖ_elim (pairs-proof_1_1
+  caught (≡ᵖ_intro {0} ℕ s4 300 n) pairs' (≡ᵖ_intro {0} ℕ (Nat-mul 2 pairs') s4 coupled) a)), (Talmud-SamsonsFoxesThatTurnBack-consequence
+  true).0.0)), let a : s3 → s1 = λ self. self.0 in a)
+
+pub fords : (barred : Person → Entry → Sum {0, 0} Person Entry) (earlier : ◌≡◌ {0} {A = Sum {0, 0} Person
+    Entry} (barred Bible-Catalog-ehud jordan) (Sum-inr-con Bible-Catalog-moab)) (later : ◌≡◌ {0} {A = Sum {0, 0}
+    Person Entry} (barred jephthah jordan) (Sum-inl-con Bible-Catalog-ephraim)) (challenge : Entry → String) (command : ◌≡◌ {0}
+    {A = String} (challenge gileadites) "Scibboleth") (said : Person → String) (reply : ◌≡◌ {0}
+    {A = String} (said Bible-Catalog-ephraim) "Sibboleth") (permitsPassage : Person → Ω) (rule : (p : Person) → ◌↔◌ {0, 0} (El
+    (permitsPassage p)) (◌≡◌ {0} {A = String} (said p) (challenge gileadites))) → (◌≡◌ {0} {A = Sum {0, 0}
+    Person Entry} (barred Bible-Catalog-ehud jordan) (barred jephthah jordan) → ⊥) × (El (permitsPassage Bible-Catalog-ephraim) →
+    ⊥)
+fords barred earlier later challenge command said reply permitsPassage rule =
+  let s1 = Sum {0, 0} Person Entry in
+  let s2 : Ω = permitsPassage Bible-Catalog-ephraim in
+  let s3 = El s2 → ⊥ in
+  let s4 = ◌≡◌ {0} {A = s1} (Sum-inr-con Bible-Catalog-moab) (Sum-inl-con Bible-Catalog-ephraim) → ⊥ in
+  let s5 : String = said Bible-Catalog-ephraim in
+  let s6 : String = challenge gileadites in
+  let s9 : Ω = Eqᵖ {0} s1 (Sum-inr-con Bible-Catalog-moab) (Sum-inl-con Bible-Catalog-ephraim) in
+  let s10 : Ω = ◌≢ᵖ◌ {0} {A = s1} (Sum-inr-con Bible-Catalog-moab) (Sum-inl-con Bible-Catalog-ephraim) in
+  let s12 : Ω = Eqᵖ {0} String "Sibboleth" "Scibboleth" in
+  let s13 : Ω = Notᵖ s12 in
+  let s14 : Ω = Andᵖ s10 s13 in
+  let s15 : Decidable s9 = inst_decidable_eq_sum {0, 0} {α = Person} ⦃cα = Person-coded⦄ {β = Entry} ⦃cβ = Entry-coded⦄
+  ⦃i1 = inst_decidable_eq_person⦄ ⦃i2 = inst_decidable_eq_entry⦄ (Sum-inr-con Bible-Catalog-moab) (Sum-inl-con
+  Bible-Catalog-ephraim) in
+  let s16 : Decidable s12 = inst_decidable_eq_string "Sibboleth" "Scibboleth" in
+  let s17 : El s14 = of_decide-eq_true s14 (inst_decidable_and {p = s10} {q = s13} ⦃dp = inst_decidable_not {p = s9}
+  ⦃dp = s15⦄⦄ ⦃dq = inst_decidable_not {p = s12} ⦃dp = s16⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-not
+  s15.decide) (Bool-not s16.decide))) in
+  coe 1 0 (i. (◌≡◌ {0} {A = s1} (earlier i) (barred jephthah jordan) → ⊥) × s3) (coe 1 0 (i. (◌≡◌ {0}
+  {A = s1} (Sum-inr-con Bible-Catalog-moab) (later i) → ⊥) × s3) (coe 1 0 (i. s4 × (El (propext {a = s2} {b = Eqᵖ {0}
+  String s5 s6} (λ x. ≡ᵖ_intro {0} String s5 s6 ((rule Bible-Catalog-ephraim).0 x), λ x. (rule Bible-Catalog-ephraim).1
+  (≡ᵖ_elim {0} String String-coded s5 s6 x)) i) → ⊥)) (coe 1 0 (i. s4 × (El (Eqᵖ {0} String (reply i)
+  s6) → ⊥)) (coe 1 0 (i. s4 × (El (Eqᵖ {0} String "Sibboleth" (command i)) → ⊥)) (λ x. ¬ᵖ_elim s9 (∧ᵖ_left
+  s10 s13 s17) (≡ᵖ_intro {0} s1 (Sum-inr-con Bible-Catalog-moab) (Sum-inl-con Bible-Catalog-ephraim) x), ¬ᵖ_elim
+  s12 (∧ᵖ_right s10 s13 s17))))))
+
+pub over_jordan : (years : Person → Entry → Entry → ℕ) (term : ◌≡◌ {0} {A = ℕ} (years israel amorites
+    gilead) 18) (beyond : Entry → Entry → List {0} Person) (cross : ◌≡◌ {0} {A = List {0} Person} (beyond
+    ammon jordan) (List-cons-con Bible-Catalog-judah (List-cons-con Bible-Catalog-benjamin (List-cons-con Bible-Catalog-ephraim
+    List-nil-con)))) → (◌≡◌ {0} {A = ℕ} (years israel amorites gilead) 18) × ((List-Nodup {0} {α = Person}
+    (beyond ammon jordan)) × ((◌≡◌ {0} {A = ℕ} (List-length {0} {α = Person} (beyond ammon jordan)) 3) ×
+    Membership-mem {0, 0} {α = Person} {γ = List {0} Person} ⦃i = List-inst_membership {0} {α = Person}⦄
+    (beyond ammon jordan) Bible-Catalog-benjamin))
+over_jordan years term beyond cross =
+  let s1 = List-Nodup {0} {α = Person} in
+  let s2 = List {0} Person in
+  let s3 : s2 = beyond ammon jordan in
+  let s4 = List-length {0} {α = Person} in
+  let s5 : Membership {0, 0} Person s2 = List-inst_membership {0} {α = Person} in
+  let s6 = Membership-mem {0, 0} {α = Person} {γ = s2} ⦃i = s5⦄ in
+  let s7 : Ω = Eqᵖ {0} ℕ 18 18 in
+  let s8 : s2 = List-cons-con Bible-Catalog-judah (List-cons-con Bible-Catalog-benjamin (List-cons-con Bible-Catalog-ephraim
+  List-nil-con)) in
+  let s9 : Ω = List-Nodupᵖ {0} {α = Person} s8 in
+  let s10 : ℕ = s4 s8 in
+  let s11 : Ω = Eqᵖ {0} ℕ s10 3 in
+  let s12 : Ω = s5.mem s8 Bible-Catalog-benjamin in
+  let s13 : Ω = Andᵖ s11 s12 in
+  let s14 : Ω = Andᵖ s9 s13 in
+  let s15 : Ω = Andᵖ s7 s14 in
+  let s16 : Decidable s9 = List-nodup_decidable {0} {α = Person} ⦃cα = Person-coded⦄ ⦃i1 = inst_decidable_eq_person⦄
+  s8 in
+  let s17 : BEq {0} Person = inst_b_eq_of_decidable_eq {0} {α = Person} ⦃i1 = inst_decidable_eq_person⦄ in
+  let s18 : El s15 = of_decide-eq_true s15 (inst_decidable_and {p = s7} {q = s14} ⦃dp = inst_decidable_eq_nat
+  18 18⦄ ⦃dq = inst_decidable_and {p = s9} {q = s13} ⦃dp = s16⦄ ⦃dq = inst_decidable_and {p = s11} {q = s12}
+  ⦃dp = inst_decidable_eq_nat s10 3⦄ ⦃dq = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Person} ⦃cα = Person-coded⦄
+  ⦃i1 = s17⦄ ⦃i2 = inst_lawful_b_eq {0} Person Person-coded inst_decidable_eq_person⦄ Bible-Catalog-benjamin
+  s8⦄⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and (Nat-beq 18 18) (Bool-and s16.decide (Bool-and (Nat-beq s10 3)
+  (Bool-beq (List-elem {0} {α = Person} ⦃i1 = s17⦄ Bible-Catalog-benjamin s8) true))))) in
+  let s19 = ∧ᵖ_right s7 s14 s18 in
+  let s20 = ∧ᵖ_right s9 s13 s19 in
+  coe 1 0 (i. (◌≡◌ {0} {A = ℕ} (term i) 18) × ((s1 s3) × ((◌≡◌ {0} {A = ℕ} (s4 s3) 3) × s6 s3
+  Bible-Catalog-benjamin))) (coe 1 0 (i. (◌≡◌ {0} {A = ℕ} 18 18) × ((s1 (cross i)) × ((◌≡◌ {0} {A = ℕ}
+  (s4 (cross i)) 3) × s6 (cross i) Bible-Catalog-benjamin))) (≡ᵖ_elim {0} ℕ ℕ_coded 18 18 (∧ᵖ_left
+  s7 s14 s18), (record { out = ∧ᵖ_left s9 s13 s19 }, (≡ᵖ_elim {0} ℕ ℕ_coded s10 3 (∧ᵖ_left s11 s12
+  s20), record { out = ∧ᵖ_right s11 s12 s20 }))))
+
+pub spring : (named : Person → Entry → List {0} Entry) (record' : ◌≡◌ {0} {A = List {0} Entry} (named
+    Bible-Catalog-samson Bible-Catalog-lehi) (List-cons-con ramath_lehi (List-cons-con en_hakkore List-nil-con)))
+    (cast' cry drink revive : Person → ℕ) (a : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (cast' Bible-Catalog-samson)
+    (cry Bible-Catalog-samson)) (b : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (cry Bible-Catalog-samson) (drink
+    Bible-Catalog-samson)) (c : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (drink Bible-Catalog-samson) (revive
+    Bible-Catalog-samson)) → (◌≡◌ {0} {A = Option {0} Entry} (List-get_last? {0} {α = Entry} ⦃cα = Entry-coded⦄
+    (named Bible-Catalog-samson Bible-Catalog-lehi)) (Option-some-con en_hakkore)) × ((List-Nodup {0} {α = Entry}
+    (named Bible-Catalog-samson Bible-Catalog-lehi)) × ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (Nat-add
+    (cast' Bible-Catalog-samson) 2) (revive Bible-Catalog-samson))
+spring named record' cast' cry drink revive a b c =
+  let s1 = List-get_last? {0} {α = Entry} ⦃cα = Entry-coded⦄ in
+  let s2 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (Nat-add (cast' Bible-Catalog-samson) 2) (revive Bible-Catalog-samson) in
+  let s3 : List {0} Entry = List-cons-con ramath_lehi (List-cons-con en_hakkore List-nil-con) in
+  let s4 : Ω = List-Nodupᵖ {0} {α = Entry} s3 in
+  let s5 : Decidable s4 = List-nodup_decidable {0} {α = Entry} ⦃cα = Entry-coded⦄ ⦃i1 = inst_decidable_eq_entry⦄
+  s3 in
+  coe 1 0 (i. (◌≡◌ {0} {A = Option {0} Entry} (s1 (record' i)) (Option-some-con en_hakkore)) × ((List-Nodup {0}
+  {α = Entry} (record' i)) × s2)) (λ _. s1 s3, (record { out = of_decide-eq_true s4 s5 (Eq-refl {0} {α = Bool}
+  s5.decide) }, by_contra {0} s2 (λ x _ _. x) (λ a1. ⊥ᵖ_elim (spring-proof_1_1 cast' cry drink revive a b
+  c a1))))
+
+pub river_name : (king : Entry → Person) (moab : ◌≡◌ {0} {A = Person} (king Bible-Catalog-moab) balak) (father : Person →
+    Person) (son : ◌≡◌ {0} {A = Person} (father balak) zippor) (claims : Bool → Person → Prod {0, 0} ℕ
+    (List {0} Entry)) (west : ◌≡◌ {0} {A = Prod {0, 0} ℕ (List {0} Entry)} (claims false israel) (record {
+    0 = 300; 1 = List-cons-con heshbon (List-cons-con aroer (List-cons-con jordan List-nil-con)) })) (east : ◌≡◌ {0}
+    {A = Prod {0, 0} ℕ (List {0} Entry)} (claims true israel) (record { 0 = 300; 1 = List-cons-con heshbon (List-cons-con
+    aroer (List-cons-con arnon List-nil-con)) })) → (◌≡◌ {0} {A = Person} (father (king Bible-Catalog-moab))
+    zippor) × ((◌≡◌ {0} {A = ℕ} (claims false israel).0 (claims true israel).0) × ((◌≡◌ {0} {A = List {0}
+    Entry} (List-take {0} {α = Entry} ⦃cα = Entry-coded⦄ 2 (claims false israel).1) (List-take {0} {α = Entry}
+    ⦃cα = Entry-coded⦄ 2 (claims true israel).1)) × (◌≡◌ {0} {A = Option {0} Entry} (List-get_last? {0}
+    {α = Entry} ⦃cα = Entry-coded⦄ (claims false israel).1) (List-get_last? {0} {α = Entry} ⦃cα = Entry-coded⦄
+    (claims true israel).1) → ⊥)))
+river_name king moab father son claims west east =
+  let s1 = List {0} Entry in
+  let s2 = Prod {0, 0} ℕ s1 in
+  let s3 : s2 = claims false israel in
+  let s4 : s2 = claims true israel in
+  let s5 = List-take {0} {α = Entry} ⦃cα = Entry-coded⦄ in
+  let s6 : s1 = s5 2 s4.1 in
+  let s7 = Option {0} Entry in
+  let s8 = List-get_last? {0} {α = Entry} ⦃cα = Entry-coded⦄ in
+  let s9 : s7 = s8 s4.1 in
+  let s10 = (◌≡◌ {0} {A = ℕ} s3.0 s4.0) × ((◌≡◌ {0} {A = s1} (s5 2 s3.1) s6) × (◌≡◌ {0} {A = s7}
+  (s8 s3.1) s9 → ⊥)) in
+  let s11 = ◌≡◌ {0} {A = Person} zippor zippor in
+  let s12 : s1 = List-cons-con heshbon (List-cons-con aroer (List-cons-con jordan List-nil-con)) in
+  let s13 : s1 = s5 2 s12 in
+  let s14 : s7 = s8 s12 in
+  let s15 : Ω = Eqᵖ {0} Person zippor zippor in
+  let s16 : s1 = List-cons-con heshbon (List-cons-con aroer (List-cons-con arnon List-nil-con)) in
+  let s17 : s2 = Prod-mk {0, 0} {α = ℕ} {β = s1} 300 s16 in
+  let s18 : ℕ = s17.0 in
+  let s19 : Ω = Eqᵖ {0} ℕ 300 s18 in
+  let s20 : s1 = s17.1 in
+  let s21 : s1 = s5 2 s20 in
+  let s22 : Ω = Eqᵖ {0} s1 s13 s21 in
+  let s23 : s7 = s8 s20 in
+  let s24 : Ω = ◌≢ᵖ◌ {0} {A = s7} s14 s23 in
+  let s25 : Ω = Andᵖ s22 s24 in
+  let s26 : Ω = Andᵖ s19 s25 in
+  let s27 : s1 = s5 2 s16 in
+  let s28 : Ω = Eqᵖ {0} s1 s13 s27 in
+  let s29 : s7 = s8 s16 in
+  let s30 : Ω = ◌≢ᵖ◌ {0} {A = s7} s14 s29 in
+  let s31 : Ω = Andᵖ s28 s30 in
+  let s32 : Ω = Andᵖ (Eqᵖ {0} ℕ 300 300) s31 in
+  let s33 : Ω = Andᵖ s15 s32 in
+  let s34 : Decidable s15 = inst_decidable_eq_person zippor zippor in
+  let s35 : Decidable s28 = inst_decidable_eq_list {0} {α = Entry} ⦃cα = Entry-coded⦄ ⦃i1 = inst_decidable_eq_entry⦄
+  s13 s27 in
+  let s36 : Ω = Eqᵖ {0} s7 s14 s29 in
+  let s37 : Decidable s36 = Option-inst_decidable_eq {0} {α = Entry} ⦃cα = Entry-coded⦄ ⦃i1 = inst_decidable_eq_entry⦄
+  s14 s29 in
+  let s38 : El s33 = of_decide-eq_true s33 (inst_decidable_and {p = s15} {q = s32} ⦃dp = s34⦄ ⦃dq = inst_decidable_and
+  {p = Eqᵖ {0} ℕ 300 300} {q = s31} ⦃dp = inst_decidable_eq_nat 300 300⦄ ⦃dq = inst_decidable_and {p = s28}
+  {q = s30} ⦃dp = s35⦄ ⦃dq = inst_decidable_not {p = s36} ⦃dp = s37⦄⦄⦄⦄) (Eq-refl {0} {α = Bool}
+  (Bool-and s34.decide (Bool-and (Nat-beq 300 300) (Bool-and s35.decide (Bool-not s37.decide))))) in
+  let s39 = ∧ᵖ_right s15 s26 s38 in
+  let s40 = ∧ᵖ_right s19 s25 s39 in
+  coe 1 0 (i. (◌≡◌ {0} {A = Person} (father (moab i)) zippor) × s10) (coe 1 0 (i. (◌≡◌ {0} {A = Person}
+  (son i) zippor) × s10) (coe 1 0 (i. s11 × ((◌≡◌ {0} {A = ℕ} (west i).0 s4.0) × ((◌≡◌ {0} {A = s1}
+  (s5 2 (west i).1) s6) × (◌≡◌ {0} {A = s7} (s8 (west i).1) s9 → ⊥)))) (coe 1 0 (i. s11 × ((◌≡◌ {0}
+  {A = ℕ} 300 (east i).0) × ((◌≡◌ {0} {A = s1} s13 (s5 2 (east i).1)) × (◌≡◌ {0} {A = s7} s14 (s8
+  (east i).1) → ⊥)))) (≡ᵖ_elim {0} Person Person-coded zippor zippor (∧ᵖ_left s15 s26 s38), (≡ᵖ_elim {0}
+  ℕ ℕ_coded 300 s18 (∧ᵖ_left s19 s25 s39), (≡ᵖ_elim {0} s1 (List-coded {0} {α = Entry} ⦃cα = Entry-coded⦄)
+  s13 s21 (∧ᵖ_left s22 s24 s40), λ x. ¬ᵖ_elim (Eqᵖ {0} s7 s14 s23) (∧ᵖ_right s22 s24 s40) (≡ᵖ_intro {0}
+  s7 s14 s23 x)))))))
+
+pub not_spoken : (p : Person) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Person} p jephthah) ((◌≡◌ {0} {A = Option {0}
+    Person} (clause_about 2) (Option-some-con p)) × ((◌≡◌ {0} {A = Option {0} Person} (clause_about (List-length {0}
+    {α = String} clauses)) (Option-some-con Bible-Catalog-isaac)) × (◌≡◌ {0} {A = Person} p Bible-Catalog-isaac →
+    ⊥)))
+not_spoken p =
+  let s1 = ◌≡◌ {0} {A = Person} p jephthah in
+  let s2 = Option {0} Person in
+  let s3 = ◌≡◌ {0} {A = Person} p Bible-Catalog-isaac → ⊥ in
+  let s4 : Ω = Eqᵖ {0} Person jephthah Bible-Catalog-isaac in
+  let s5 : Decidable s4 = inst_decidable_eq_person jephthah Bible-Catalog-isaac in
+  coe 1 0 (i. ◌↔◌ {0, 0} s1 ((◌≡◌ {0} {A = s2} (clause_about 2) (Option-some-con p)) × ((◌≡◌ {0}
+  {A = s2} (clause_about ((Talmud-ThreeThingsNotCommanded-consequence).1 i)) (Option-some-con Bible-Catalog-isaac)) ×
+  s3))) (coe 1 0 (i. ◌↔◌ {0, 0} s1 ((◌≡◌ {0} {A = s2} ((Talmud-ThreeThingsNotCommanded-textual_case).1.0
+  i) (Option-some-con p)) × ((◌≡◌ {0} {A = s2} (clause_about 3) (Option-some-con Bible-Catalog-isaac)) ×
+  s3))) (coe 1 0 (i. ◌↔◌ {0, 0} s1 ((◌≡◌ {0} {A = s2} (Option-some-con yiftach) (Option-some-con p)) ×
+  ((◌≡◌ {0} {A = s2} ((Talmud-ThreeThingsNotCommanded-textual_case).1.1 i) (Option-some-con Bible-Catalog-isaac)) ×
+  s3))) (λ a. coe 1 0 (i. (◌≡◌ {0} {A = s2} (Option-some-con yiftach) (Option-some-con (a i))) × ((◌≡◌ {0}
+  {A = s2} (Option-some-con Talmud-Catalog-isaac) (Option-some-con Bible-Catalog-isaac)) × (◌≡◌ {0} {A = Person}
+  (a i) Bible-Catalog-isaac → ⊥))) (λ _. Option-some-con yiftach, (λ _. Option-some-con Talmud-Catalog-isaac,
+  λ x. ¬ᵖ_elim s4 (of_decide-eq_true (◌≢ᵖ◌ {0} {A = Person} jephthah Bible-Catalog-isaac) (inst_decidable_not
+  {p = s4} ⦃dp = s5⦄) (Eq-refl {0} {α = Bool} (Bool-not s5.decide))) (≡ᵖ_intro {0} Person jephthah Bible-Catalog-isaac
+  x))), λ h. Eq-symm {0} {α = Person} {a = yiftach} {b = p} (Option-some-inj {0} Person Person-coded yiftach p
+  h.0))))
+
+pub Bible-RiversOfJudges-mountains : (markers : Entry → List {0} (Prod {0, 0} Entry String)) (pair' : ◌≡◌ {0}
+    {A = List {0} (Prod {0, 0} Entry String)} (markers mahaneh_dan) (List-cons-con (record { 0 = zorah; 1 = "צרעה" }) (List-cons-con (record { 0 = eshtaol; 1 = "אשתאול" }) List-nil-con)))
+    (p : Person) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Option {0} Person} (uprooter (List-length {0} {α = Prod {0, 0}
+    Entry String} (markers mahaneh_dan))) (Option-some-con p)) ((◌≡◌ {0} {A = Person} p Bible-Catalog-samson) ×
+    ((◌≡◌ {0} {A = List {0} String} (List-map {0, 0} {α = Prod {0, 0} Entry String} {β = String} ⦃cβ = String-coded⦄
+    (λ a. a.1) (markers mahaneh_dan)) Talmud-SamsonBetweenZorahAndEshtaol-mountains) × ◌≡◌ {0} {A = List {0}
+    Entry} (List-map {0, 0} {α = Prod {0, 0} Entry String} {β = Entry} ⦃cβ = Entry-coded⦄ (λ a. a.0) (markers
+    mahaneh_dan)) (List-cons-con zorah (List-cons-con eshtaol List-nil-con))))
+Bible-RiversOfJudges-mountains markers pair' p =
+  let s1 = Prod {0, 0} Entry String in
+  let s2 = ◌≡◌ {0} {A = Person} p Bible-Catalog-samson in
+  let s3 = List {0} String in
+  let s4 = List-map {0, 0} {α = s1} {β = String} ⦃cβ = String-coded⦄ in
+  let s5 = List {0} Entry in
+  let s6 = List-map {0, 0} {α = s1} {β = Entry} ⦃cβ = Entry-coded⦄ in
+  let s7 : List {0} s1 = List-cons-con (record { 0 = zorah; 1 = "צרעה" })
+  (List-cons-con (record { 0 = eshtaol; 1 = "אשתאול" }) List-nil-con) in
+  let s8 : s3 = s4 (λ a. a.1) s7 in
+  let s9 : s5 = s6 (λ a. a.0) s7 in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Option {0} Person} (uprooter (List-length {0} {α = s1} (pair'
+  i))) (Option-some-con p)) (s2 × ((◌≡◌ {0} {A = s3} (s4 (λ a. a.1) (pair' i)) Talmud-SamsonBetweenZorahAndEshtaol-mountains) ×
+  ◌≡◌ {0} {A = s5} (s6 (λ a. a.0) (pair' i)) (List-cons-con zorah (List-cons-con eshtaol List-nil-con)))))
+  (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Option {0} Person} ((Talmud-SamsonBetweenZorahAndEshtaol-consequence).1.1
+  i) (Option-some-con p)) (s2 × ((◌≡◌ {0} {A = s3} s8 Talmud-SamsonBetweenZorahAndEshtaol-mountains) × ◌≡◌ {0}
+  {A = s5} s9 (List-cons-con zorah (List-cons-con eshtaol List-nil-con))))) (λ h. (Eq-symm {0} {α = Person} {a = Talmud-Catalog-samson}
+  {b = p} (Option-some-inj {0} Person Person-coded Talmud-Catalog-samson p h), (λ _. s8, λ _. s9)), λ h i. Option-some-con
+  (Eq-symm {0} {α = Person} {a = p} {b = Bible-Catalog-samson} h.0 i)))
+
+pub two_accounts : (close opening : Person → Person → List {0} String) (a : ◌≡◌ {0} {A = List {0} String}
+    (close Bible-Catalog-joshua israel) [ "dismissal", "death", "burial", "service" ])
+    (b : ◌≡◌ {0} {A = List {0} String} (opening Bible-Catalog-joshua israel) [ "dismissal", "service", "death", "burial" ]) (burial : Bool → Person → Prod {0, 0} ℕ (List {0}
+    Entry)) (j : ◌≡◌ {0} {A = Prod {0, 0} ℕ (List {0} Entry)} (burial false Bible-Catalog-joshua) (record {
+    0 = 110; 1 = List-cons-con timnath_heres (List-cons-con ephraim_mount (List-cons-con gaash List-nil-con)) }))
+    (d : ◌≡◌ {0} {A = Prod {0, 0} ℕ (List {0} Entry)} (burial true Bible-Catalog-joshua) (record { 0 = 110;
+    1 = List-cons-con timnath_heres (List-cons-con ephraim_mount (List-cons-con gaash List-nil-con)) })) (father : Person →
+    Person) (son : ◌≡◌ {0} {A = Person} (father Bible-Catalog-joshua) Bible-Catalog-nun) (mount : Person →
+    Entry) (hill : ◌≡◌ {0} {A = Entry} (mount Bible-Catalog-ephraim) ephraim_mount) → (◌≡◌ {0} {A = Prod {0, 0}
+    ℕ (List {0} Entry)} (burial false Bible-Catalog-joshua) (burial true Bible-Catalog-joshua)) × ((◌≡◌ {0}
+    {A = Option {0} Entry} (List-get?internal {0} {α = Entry} ⦃cα = Entry-coded⦄ (burial true Bible-Catalog-joshua).1
+    1) (Option-some-con (mount Bible-Catalog-ephraim))) × ((◌≡◌ {0} {A = Person} (father Bible-Catalog-joshua)
+    Bible-Catalog-ephraim → ⊥) × ((◌≡◌ {0} {A = List {0} String} (close Bible-Catalog-joshua israel)
+    (opening Bible-Catalog-joshua israel) → ⊥) × ◌≡◌ {0} {A = List {0} String} (List-erase {0} {α = String}
+    ⦃cα = String-coded⦄ ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄
+    (close Bible-Catalog-joshua israel) "service") (List-erase {0} {α = String} ⦃cα = String-coded⦄
+    ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄ (opening Bible-Catalog-joshua
+    israel) "service"))))
+two_accounts close opening a b burial j d father son mount hill =
+  let s1 = List {0} Entry in
+  let s2 = Prod {0, 0} ℕ s1 in
+  let s3 : s2 = burial true Bible-Catalog-joshua in
+  let s4 = Option {0} Entry in
+  let s5 = List-get?internal {0} {α = Entry} ⦃cα = Entry-coded⦄ in
+  let s6 : Entry = mount Bible-Catalog-ephraim in
+  let s7 = List {0} String in
+  let s8 : s7 = close Bible-Catalog-joshua israel in
+  let s9 : s7 = opening Bible-Catalog-joshua israel in
+  let s10 = List-erase {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String}
+  ⦃i1 = inst_decidable_eq_string⦄⦄ in
+  let s15 : s7 = s10 s9 "service" in
+  let s16 = (◌≡◌ {0} {A = s7} s8 s9 → ⊥) × ◌≡◌ {0} {A = s7} (s10 s8 "service") s15 in
+  let s17 = (◌≡◌ {0} {A = Person} (father Bible-Catalog-joshua) Bible-Catalog-ephraim → ⊥) × s16 in
+  let s18 : s1 = List-cons-con timnath_heres (List-cons-con ephraim_mount (List-cons-con gaash List-nil-con)) in
+  let s19 : s2 = record { 0 = 110; 1 = s18 } in
+  let s20 = ◌≡◌ {0} {A = s2} s19 s19 in
+  let s21 : s4 = s5 s18 1 in
+  let s22 = ◌≡◌ {0} {A = s4} s21 (Option-some-con ephraim_mount) in
+  let s23 = ◌≡◌ {0} {A = Person} Bible-Catalog-nun Bible-Catalog-ephraim → ⊥ in
+  let s28 : s7 = [ "dismissal", "death", "burial", "service" ] in
+  let s29 : s7 = s10 s28 "service" in
+  let s30 : Coded {0} s1 = List-coded {0} {α = Entry} ⦃cα = Entry-coded⦄ in
+  let s31 : Ω = Eqᵖ {0} s2 s19 s19 in
+  let s32 : Ω = Eqᵖ {0} s4 s21 (Option-some-con ephraim_mount) in
+  let s33 : Ω = ◌≢ᵖ◌ {0} {A = Person} Bible-Catalog-nun Bible-Catalog-ephraim in
+  let s34 : s7 = [ "dismissal", "service", "death", "burial" ] in
+  let s35 : Ω = ◌≢ᵖ◌ {0} {A = s7} s28 s34 in
+  let s36 : s7 = s10 s34 "service" in
+  let s37 : Ω = Eqᵖ {0} s7 s29 s36 in
+  let s38 : Ω = Andᵖ s35 s37 in
+  let s39 : Ω = Andᵖ s33 s38 in
+  let s40 : Ω = Andᵖ s32 s39 in
+  let s41 : Ω = Andᵖ s31 s40 in
+  let s42 : Decidable s31 = inst_decidable_eq_prod {0, 0} {α = ℕ} ⦃cα = ℕ_coded⦄ {β = s1} ⦃cβ = s30⦄
+  ⦃h = inst_decidable_eq_nat⦄ ⦃h' = inst_decidable_eq_list {0} {α = Entry} ⦃cα = Entry-coded⦄ ⦃i1 = inst_decidable_eq_entry⦄⦄
+  s19 s19 in
+  let s43 : Decidable s32 = Option-inst_decidable_eq {0} {α = Entry} ⦃cα = Entry-coded⦄ ⦃i1 = inst_decidable_eq_entry⦄
+  s21 (Option-some-con ephraim_mount) in
+  let s44 : Ω = Eqᵖ {0} Person Bible-Catalog-nun Bible-Catalog-ephraim in
+  let s45 : Decidable s44 = inst_decidable_eq_person Bible-Catalog-nun Bible-Catalog-ephraim in
+  let s46 : Ω = Eqᵖ {0} s7 s28 s34 in
+  let s47 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ in
+  let s48 : Decidable s46 = s47 s28 s34 in
+  let s49 : Decidable s37 = s47 s29 s36 in
+  let s50 : El s41 = of_decide-eq_true s41 (inst_decidable_and {p = s31} {q = s40} ⦃dp = s42⦄ ⦃dq = inst_decidable_and
+  {p = s32} {q = s39} ⦃dp = s43⦄ ⦃dq = inst_decidable_and {p = s33} {q = s38} ⦃dp = inst_decidable_not {p = s44}
+  ⦃dp = s45⦄⦄ ⦃dq = inst_decidable_and {p = s35} {q = s37} ⦃dp = inst_decidable_not {p = s46} ⦃dp = s48⦄⦄
+  ⦃dq = s49⦄⦄⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and s42.decide (Bool-and s43.decide (Bool-and (Bool-not
+  s45.decide) (Bool-and (Bool-not s48.decide) s49.decide))))) in
+  let s51 = ∧ᵖ_right s31 s40 s50 in
+  let s52 = ∧ᵖ_right s32 s39 s51 in
+  let s53 = ∧ᵖ_right s33 s38 s52 in
+  coe 1 0 (i. (◌≡◌ {0} {A = s2} (j i) s3) × ((◌≡◌ {0} {A = s4} (s5 s3.1 1) (Option-some-con s6)) ×
+  s17)) (coe 1 0 (i. (◌≡◌ {0} {A = s2} s19 (d i)) × ((◌≡◌ {0} {A = s4} (s5 (d i).1 1) (Option-some-con
+  s6)) × s17)) (coe 1 0 (i. s20 × ((◌≡◌ {0} {A = s4} s21 (Option-some-con (hill i))) × s17)) (coe 1 0 (i. s20 ×
+  (s22 × ((◌≡◌ {0} {A = Person} (son i) Bible-Catalog-ephraim → ⊥) × s16))) (coe 1 0 (i. s20 × (s22 ×
+  (s23 × ((◌≡◌ {0} {A = s7} (a i) s9 → ⊥) × ◌≡◌ {0} {A = s7} (s10 (a i) "service") s15)))) (coe 1 0 (i. s20 ×
+  (s22 × (s23 × ((◌≡◌ {0} {A = s7} s28 (b i) → ⊥) × ◌≡◌ {0} {A = s7} s29 (s10 (b i) "service")))))
+  (≡ᵖ_elim {0} s2 (Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄ s1 ⦃cβ = s30⦄) s19 s19 (∧ᵖ_left s31
+  s40 s50), (≡ᵖ_elim {0} s4 (Option-coded {0} {α = Entry} ⦃cα = Entry-coded⦄) s21 (Option-some-con ephraim_mount)
+  (∧ᵖ_left s32 s39 s51), (λ x. ¬ᵖ_elim s44 (∧ᵖ_left s33 s38 s52) (≡ᵖ_intro {0} Person Bible-Catalog-nun
+  Bible-Catalog-ephraim x), (λ x. ¬ᵖ_elim s46 (∧ᵖ_left s35 s37 s53) (≡ᵖ_intro {0} s7 s28 s34 x), ≡ᵖ_elim {0}
+  s7 (List-coded {0} {α = String} ⦃cα = String-coded⦄) s29 s36 (∧ᵖ_right s35 s37 s53))))))))))

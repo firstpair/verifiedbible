@@ -1,0 +1,54 @@
+from ml.Base.Data use Bool
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-reverse
+from ml.Init.Data.String.Bootstrap use String-inst_inhabited
+from ml.Init.GetElem use List-get!internal
+from ml.Init.Prelude use Bool-and, Decidable, List, List-cons-con, List-nil-con, String,
+    String-coded, closed-0fe371a88be9, inst_decidable_and, inst_decidable_eq_list,
+    inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use abaye
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-SplitAndBroken-words : List {0} String
+Talmud-SplitAndBroken-words =
+  [ "אמר", "אביי", "אמר", "קרא", "(ויקרא", "כב,", "כב)", "או", "חרוץ", "או", "שבור", "חרוץ",
+       "דומיא", "דשבור", "מה", "שבור", "במקום", "עצם", "אף", "חרוץ", "במקום", "עצם" ]
+
+abbrev pub inference : (p : Person) → List {0} String
+inference p =
+  let s1 = List-get!internal {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = String-inst_inhabited⦄ in
+  ite {0} {α = List {0} String} (Eqᵖ {0} Person p abaye) ⦃h = inst_decidable_eq_person p abaye⦄ (List-cons-con
+  (s1 Talmud-SplitAndBroken-words 15) (List-cons-con (s1 Talmud-SplitAndBroken-words 19) List-nil-con)) List-nil-con
+
+abbrev pub scriptural : (p : Person) → List {0} String
+scriptural p =
+  let s1 = List-get!internal {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = String-inst_inhabited⦄ in
+  ite {0} {α = List {0} String} (Eqᵖ {0} Person p abaye) ⦃h = inst_decidable_eq_person p abaye⦄ (List-cons-con
+  (s1 Talmud-SplitAndBroken-words 8) (List-cons-con (s1 Talmud-SplitAndBroken-words 10) List-nil-con)) List-nil-con
+
+abbrev pub reverse :
+    let s1 = List {0} String in
+    let s2 : s1 = scriptural abaye in
+    let s3 : s1 = [ "חרוץ", "שבור" ] in
+    let s4 : s1 = inference abaye in
+    let s5 : s1 = List-reverse {0} {α = String} ⦃cα = String-coded⦄ s2 in
+    (◌≡◌ {0} {A = s1} s2 s3) × ◌≡◌ {0} {A = s1} s4 s5
+reverse =
+  let s1 = List {0} String in
+  let s2 : s1 = scriptural abaye in
+  let s3 : s1 = [ "חרוץ", "שבור" ] in
+  let s4 : s1 = inference abaye in
+  let s5 : s1 = List-reverse {0} {α = String} ⦃cα = String-coded⦄ s2 in
+  let s6 : Ω = Eqᵖ {0} s1 s2 s3 in
+  let s7 : Ω = Eqᵖ {0} s1 s4 s5 in
+  let s8 : Ω = Andᵖ s6 s7 in
+  let s9 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ in
+  let s10 : Decidable s6 = s9 s2 s3 in
+  let s11 : Decidable s7 = s9 s4 s5 in
+  let s12 : El s8 = of_decide-eq_true s8 (inst_decidable_and {p = s6} {q = s7} ⦃dp = s10⦄ ⦃dq = s11⦄) (Eq-refl {0}
+  {α = Bool} (Bool-and s10.decide s11.decide)) in
+  (≡ᵖ_elim {0} s1 closed-0fe371a88be9 s2 s3 (∧ᵖ_left s6 s7 s12), ≡ᵖ_elim {0} s1 closed-0fe371a88be9
+  s4 s5 (∧ᵖ_right s6 s7 s12))

@@ -1,0 +1,114 @@
+from ml.Base.Data use Bool, Bool-coded, false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.Prelude use Bool-and, Bool-beq, Bool-cases_on, Decidable, List, List-coded, String,
+    String-coded, inst_decidable_and, inst_decidable_eq_bool, inst_decidable_eq_list,
+    inst_decidable_eq_nat, inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use hizkiyah_b_hiyya
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub words : List {0} String
+words =
+  [ "גופא", "חזקיה", "קרי", "בטבריא", "בארביסר", "ובחמיסר", "מספקא", "ליה", "אי", "מוקפת", "חומה",
+       "מימות", "יהושע", "בן", "נון", "היא", "אי", "לא", "ומי", "מספקא", "ליה", "מלתא",
+       "דטבריא", "והכתיב", "(יהושע", "יט,", "לה)", "וערי", "מבצר", "הצדים", "צר", "וחמת", "רקת",
+       "וכנרת", "וקיימא", "לן", "רקת", "זו", "טבריא", "היינו", "טעמא", "דמספקא", "ליה", "משום",
+       "דחד", "גיסא", "שורא", "דימא", "הות" ]
+
+abbrev pub in_passage : (p : Person) → Bool
+in_passage p = ite {0} {α = Bool} (Eqᵖ {0} Person p hizkiyah_b_hiyya) ⦃h = inst_decidable_eq_person p hizkiyah_b_hiyya⦄
+  (inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ (List-take {0}
+  {α = String} ⦃cα = String-coded⦄ 1 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 1 words)) [ "חזקיה" ]).decide
+  false
+
+abbrev pub reading_days : (doubtWalled : Bool) → ℕ
+reading_days doubtWalled = ite {0} {α = ℕ} (Eqᵖ {0} Bool doubtWalled true) ⦃h = inst_decidable_eq_bool doubtWalled
+  true⦄ 2 1
+
+abbrev pub textual_case :
+    let s1 : Bool = in_passage hizkiyah_b_hiyya in
+    let s2 = List {0} String in
+    let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 5 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    1 words) in
+    let s8 : s2 = [ "חזקיה", "קרי", "בטבריא", "בארביסר", "ובחמיסר" ] in
+    let s9 : ℕ = reading_days true in
+    let s10 : ℕ = reading_days false in
+    ((◌≡◌ {0} {A = Bool} s1 true) × ◌≡◌ {0} {A = s2} s3 s8) × ((◌≡◌ {0} {A = ℕ} s9 2) × ◌≡◌ {0}
+    {A = ℕ} s10 1)
+textual_case =
+  let s1 : Bool = in_passage hizkiyah_b_hiyya in
+  let s2 = List {0} String in
+  let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 5 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  1 words) in
+  let s8 : s2 = [ "חזקיה", "קרי", "בטבריא", "בארביסר", "ובחמיסר" ] in
+  let s9 : ℕ = reading_days true in
+  let s10 : ℕ = reading_days false in
+  let s11 : Ω = Eqᵖ {0} Bool s1 true in
+  let s12 : Ω = Eqᵖ {0} s2 s3 s8 in
+  let s13 : Ω = Andᵖ s11 s12 in
+  let s14 : Decidable s12 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s3 s8 in
+  let s15 : El s13 = of_decide-eq_true s13 (inst_decidable_and {p = s11} {q = s12} ⦃dp = inst_decidable_eq_bool
+  s1 true⦄ ⦃dq = s14⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) s14.decide)) in
+  let s16 : Ω = Eqᵖ {0} ℕ s9 2 in
+  let s17 : Ω = Eqᵖ {0} ℕ s10 1 in
+  let s18 : Ω = Andᵖ s16 s17 in
+  let s19 : El s18 = of_decide-eq_true s18 (inst_decidable_and {p = s16} {q = s17} ⦃dp = inst_decidable_eq_nat
+  s9 2⦄ ⦃dq = inst_decidable_eq_nat s10 1⦄) (λ _. true) in
+  ((≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s11 s12 s15), ≡ᵖ_elim {0} s2 (List-coded {0} {α = String}
+  ⦃cα = String-coded⦄) s3 s8 (∧ᵖ_right s11 s12 s15)), (≡ᵖ_elim {0} ℕ ℕ_coded s9 2 (∧ᵖ_left
+  s16 s17 s19), ≡ᵖ_elim {0} ℕ ℕ_coded s10 1 (∧ᵖ_right s16 s17 s19)))
+
+abbrev pub doubtful : (landWalls seaAsWall : Bool) → Bool
+doubtful landWalls seaAsWall = elim landWalls as (λ _. Bool) [ false ↦ false | true ↦ seaAsWall ]
+
+abbrev pub consequence :
+    let s1 : Bool = in_passage hizkiyah_b_hiyya in
+    let s2 = List {0} String in
+    let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 6 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    43 words) in
+    let s7 : s2 = [ "משום", "דחד", "גיסא", "שורא", "דימא", "הות" ] in
+    let s8 : Bool = doubtful true true in
+    let s9 = ◌≡◌ {0} {A = Bool} s8 true in
+    (w : Bool) →
+    let s10 = s9 × ◌≡◌ {0} {A = Bool} (doubtful w false) false in
+    ((◌≡◌ {0} {A = Bool} s1 true) × ◌≡◌ {0} {A = s2} s3 s7) × s10
+consequence =
+  let s1 : Bool = in_passage hizkiyah_b_hiyya in
+  let s2 = List {0} String in
+  let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 6 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  43 words) in
+  let s7 : s2 = [ "משום", "דחד", "גיסא", "שורא", "דימא", "הות" ] in
+  let s8 : Bool = doubtful true true in
+  let s9 = ◌≡◌ {0} {A = Bool} s8 true in
+  λ w.
+  let s10 = s9 × ◌≡◌ {0} {A = Bool} (doubtful w false) false in
+  let s11 : Ω = Eqᵖ {0} Bool s1 true in
+  let s12 : Ω = Eqᵖ {0} s2 s3 s7 in
+  let s13 : Ω = Andᵖ s11 s12 in
+  let s14 : Decidable s12 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s3 s7 in
+  let s15 : El s13 = of_decide-eq_true s13 (inst_decidable_and {p = s11} {q = s12} ⦃dp = inst_decidable_eq_bool
+  s1 true⦄ ⦃dq = s14⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) s14.decide)) in
+  let s16 : Ω = Eqᵖ {0} Bool s8 true in
+  let s17 : Bool = doubtful false false in
+  let s18 : Ω = Eqᵖ {0} Bool s17 false in
+  let s19 : Ω = Andᵖ s16 s18 in
+  let s20 : Decidable s16 = inst_decidable_eq_bool s8 true in
+  let s21 : El s19 = of_decide-eq_true s19 (inst_decidable_and {p = s16} {q = s18} ⦃dp = s20⦄ ⦃dq = inst_decidable_eq_bool
+  s17 false⦄) (λ _. true) in
+  let s22 : Bool = doubtful true false in
+  let s23 : Ω = Eqᵖ {0} Bool s22 false in
+  let s24 : Ω = Andᵖ s16 s23 in
+  let s25 : El s24 = of_decide-eq_true s24 (inst_decidable_and {p = s16} {q = s23} ⦃dp = s20⦄ ⦃dq = inst_decidable_eq_bool
+  s22 false⦄) (λ _. true) in
+  ((≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s11 s12 s15), ≡ᵖ_elim {0} s2 (List-coded {0} {α = String}
+  ⦃cα = String-coded⦄) s3 s7 (∧ᵖ_right s11 s12 s15)), Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool}
+  w t → s10} w (λ h. coe 1 0 (i. s9 × ◌≡◌ {0} {A = Bool} (doubtful (h i) false) false) (≡ᵖ_elim {0}
+  Bool Bool-coded s8 true (∧ᵖ_left s16 s18 s21), ≡ᵖ_elim {0} Bool Bool-coded s17 false (∧ᵖ_right s16
+  s18 s21))) (λ h. coe 1 0 (i. s9 × ◌≡◌ {0} {A = Bool} (doubtful (h i) false) false) (≡ᵖ_elim {0} Bool
+  Bool-coded s8 true (∧ᵖ_left s16 s23 s25), ≡ᵖ_elim {0} Bool Bool-coded s22 false (∧ᵖ_right s16 s23
+  s25))) (λ _. w))

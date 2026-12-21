@@ -1,0 +1,139 @@
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.Prelude use Bool-and, Bool-beq, Bool-cases_on, Decidable, List, List-append, String,
+    String-coded, closed-0fe371a88be9, inst_decidable_and, inst_decidable_eq_bool,
+    inst_decidable_eq_list, inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use rav_matenah
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub proper_shofar : (narrowEndAtMouth reshaped : Bool) → Bool
+proper_shofar narrowEndAtMouth reshaped = elim narrowEndAtMouth as (λ _. Bool) [ false ↦ false | true ↦ elim reshaped as
+  (λ _. Bool) [ false ↦ true | true ↦ false ] ]
+
+abbrev pub Talmud-CarryingTheShofarSound-paragraph16 : List {0} String
+Talmud-CarryingTheShofarSound-paragraph16 =
+  [ "ואידך", "דרב", "מתנא", "מדשני", "בדיבוריה" ]
+
+abbrev pub Talmud-CarryingTheShofarSound-paragraph15 : List {0} String
+Talmud-CarryingTheShofarSound-paragraph15 =
+  [ "אלא", "מאי", "דרשי", "בהו", "והעברת", "כדרב", "מתנא", "דאמר", "רב", "מתנא", "והעברת", "דרך",
+       "העברתו", "תעבירו", "דקאמר", "רחמנא", "נעבריה", "ביד" ]
+
+abbrev pub Talmud-CarryingTheShofarSound-paragraph17 : List {0} String
+Talmud-CarryingTheShofarSound-paragraph17 =
+  [ "תעבירו", "ביד", "לא", "מצית", "אמרת", "דגמר", "עברה", "עברה", "ממשה", "כתיב", "הכא",
+       "והעברת", "שופר", "תרועה", "וכתיב", "התם", "(שמות", "לו,", "ו)", "ויצו", "משה",
+       "ויעבירו", "קול", "במחנה", "מה", "להלן", "בקול", "אף", "כאן", "בקול" ]
+
+abbrev pub Talmud-CarryingTheShofarSound-words : List {0} String
+Talmud-CarryingTheShofarSound-words = List-append {0} {α = String} ⦃cα = String-coded⦄ (List-append {0} {α = String}
+  ⦃cα = String-coded⦄ Talmud-CarryingTheShofarSound-paragraph15 Talmud-CarryingTheShofarSound-paragraph16)
+  Talmud-CarryingTheShofarSound-paragraph17
+
+abbrev pub Talmud-CarryingTheShofarSound-in_passage : (p : Person) → Bool
+Talmud-CarryingTheShofarSound-in_passage p =
+  ite {0} {α = Bool} (Eqᵖ {0} Person p rav_matenah) ⦃h = inst_decidable_eq_person p rav_matenah⦄ (inst_decidable_eq_list {0}
+  {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ (List-take {0} {α = String} ⦃cα = String-coded⦄
+  5 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 5 Talmud-CarryingTheShofarSound-words)) [ "כדרב", "מתנא", "דאמר", "רב", "מתנא" ]).decide false
+
+abbrev pub Talmud-CarryingTheShofarSound-textual_case :
+    let s1 : Bool = Talmud-CarryingTheShofarSound-in_passage rav_matenah in
+    let s2 = List {0} String in
+    let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 3 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    10 Talmud-CarryingTheShofarSound-words) in
+    let s5 : s2 = [ "והעברת", "דרך", "העברתו" ] in
+    let s6 : Bool = proper_shofar true false in
+    let s7 = ◌≡◌ {0} {A = Bool} s6 true in
+    (n : Bool) →
+    let s8 = s7 × ◌≡◌ {0} {A = Bool} (proper_shofar n true) false in
+    ((◌≡◌ {0} {A = Bool} s1 true) × ◌≡◌ {0} {A = s2} s3 s5) × s8
+Talmud-CarryingTheShofarSound-textual_case =
+  let s1 : Bool = Talmud-CarryingTheShofarSound-in_passage rav_matenah in
+  let s2 = List {0} String in
+  let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 3 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  10 Talmud-CarryingTheShofarSound-words) in
+  let s5 : s2 = [ "והעברת", "דרך", "העברתו" ] in
+  let s6 : Bool = proper_shofar true false in
+  let s7 = ◌≡◌ {0} {A = Bool} s6 true in
+  λ n.
+  let s8 = s7 × ◌≡◌ {0} {A = Bool} (proper_shofar n true) false in
+  let s9 : Ω = Eqᵖ {0} Bool s1 true in
+  let s10 : Ω = Eqᵖ {0} s2 s3 s5 in
+  let s11 : Ω = Andᵖ s9 s10 in
+  let s12 : Decidable s10 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s3 s5 in
+  let s13 : El s11 = of_decide-eq_true s11 (inst_decidable_and {p = s9} {q = s10} ⦃dp = inst_decidable_eq_bool
+  s1 true⦄ ⦃dq = s12⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) s12.decide)) in
+  let s14 : Ω = Eqᵖ {0} Bool s6 true in
+  let s15 : Bool = proper_shofar false true in
+  let s16 : Ω = Eqᵖ {0} Bool s15 false in
+  let s17 : Ω = Andᵖ s14 s16 in
+  let s18 : Decidable s14 = inst_decidable_eq_bool s6 true in
+  let s19 : El s17 = of_decide-eq_true s17 (inst_decidable_and {p = s14} {q = s16} ⦃dp = s18⦄ ⦃dq = inst_decidable_eq_bool
+  s15 false⦄) (λ _. true) in
+  let s20 : Bool = proper_shofar true true in
+  let s21 : Ω = Eqᵖ {0} Bool s20 false in
+  let s22 : Ω = Andᵖ s14 s21 in
+  let s23 : El s22 = of_decide-eq_true s22 (inst_decidable_and {p = s14} {q = s21} ⦃dp = s18⦄ ⦃dq = inst_decidable_eq_bool
+  s20 false⦄) (λ _. true) in
+  ((≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s9 s10 s13), ≡ᵖ_elim {0} s2 closed-0fe371a88be9 s3
+  s5 (∧ᵖ_right s9 s10 s13)), Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} n t → s8} n (λ h. coe 1 0 (i. s7 ×
+  ◌≡◌ {0} {A = Bool} (proper_shofar (h i) true) false) (≡ᵖ_elim {0} Bool Bool-coded s6 true (∧ᵖ_left
+  s14 s16 s19), ≡ᵖ_elim {0} Bool Bool-coded s15 false (∧ᵖ_right s14 s16 s19))) (λ h. coe 1 0 (i. s7 ×
+  ◌≡◌ {0} {A = Bool} (proper_shofar (h i) true) false) (≡ᵖ_elim {0} Bool Bool-coded s6 true (∧ᵖ_left
+  s14 s21 s23), ≡ᵖ_elim {0} Bool Bool-coded s20 false (∧ᵖ_right s14 s21 s23))) (λ _. n))
+
+abbrev pub Talmud-CarryingTheShofarSound-sounded : (analogyToMoses handReading : Bool) → Bool
+Talmud-CarryingTheShofarSound-sounded analogyToMoses handReading = elim analogyToMoses as (λ _. Bool) [ false ↦ elim handReading as
+  (λ _. Bool) [ false ↦ true | true ↦ false ] | true ↦ true ]
+
+abbrev pub Talmud-CarryingTheShofarSound-consequence :
+    let s1 : Bool = Talmud-CarryingTheShofarSound-in_passage rav_matenah in
+    let s2 = List {0} String in
+    let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 6 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    47 Talmud-CarryingTheShofarSound-words) in
+    let s6 : s2 = [ "מה", "להלן", "בקול", "אף", "כאן", "בקול" ] in
+    let s7 : Bool = Talmud-CarryingTheShofarSound-sounded false true in
+    let s8 = ◌≡◌ {0} {A = Bool} s7 false in
+    (h : Bool) →
+    let s9 = (◌≡◌ {0} {A = Bool} (Talmud-CarryingTheShofarSound-sounded true h) true) × s8 in
+    ((◌≡◌ {0} {A = Bool} s1 true) × ◌≡◌ {0} {A = s2} s3 s6) × s9
+Talmud-CarryingTheShofarSound-consequence =
+  let s1 : Bool = Talmud-CarryingTheShofarSound-in_passage rav_matenah in
+  let s2 = List {0} String in
+  let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 6 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  47 Talmud-CarryingTheShofarSound-words) in
+  let s6 : s2 = [ "מה", "להלן", "בקול", "אף", "כאן", "בקול" ] in
+  let s7 : Bool = Talmud-CarryingTheShofarSound-sounded false true in
+  let s8 = ◌≡◌ {0} {A = Bool} s7 false in
+  λ h.
+  let s9 = (◌≡◌ {0} {A = Bool} (Talmud-CarryingTheShofarSound-sounded true h) true) × s8 in
+  let s10 : Ω = Eqᵖ {0} Bool s1 true in
+  let s11 : Ω = Eqᵖ {0} s2 s3 s6 in
+  let s12 : Ω = Andᵖ s10 s11 in
+  let s13 : Decidable s11 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s3 s6 in
+  let s14 : El s12 = of_decide-eq_true s12 (inst_decidable_and {p = s10} {q = s11} ⦃dp = inst_decidable_eq_bool
+  s1 true⦄ ⦃dq = s13⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) s13.decide)) in
+  let s15 : Bool = Talmud-CarryingTheShofarSound-sounded true false in
+  let s16 : Ω = Eqᵖ {0} Bool s15 true in
+  let s17 : Ω = Eqᵖ {0} Bool s7 false in
+  let s18 : Ω = Andᵖ s16 s17 in
+  let s19 : Decidable s17 = inst_decidable_eq_bool s7 false in
+  let s20 : El s18 = of_decide-eq_true s18 (inst_decidable_and {p = s16} {q = s17} ⦃dp = inst_decidable_eq_bool
+  s15 true⦄ ⦃dq = s19⦄) (λ _. true) in
+  let s21 : Bool = Talmud-CarryingTheShofarSound-sounded true true in
+  let s22 : Ω = Eqᵖ {0} Bool s21 true in
+  let s23 : Ω = Andᵖ s22 s17 in
+  let s24 : El s23 = of_decide-eq_true s23 (inst_decidable_and {p = s22} {q = s17} ⦃dp = inst_decidable_eq_bool
+  s21 true⦄ ⦃dq = s19⦄) (λ _. true) in
+  ((≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s10 s11 s14), ≡ᵖ_elim {0} s2 closed-0fe371a88be9 s3
+  s6 (∧ᵖ_right s10 s11 s14)), Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} h t → s9} h (λ h1. coe 1 0 (i. (◌≡◌ {0}
+  {A = Bool} (Talmud-CarryingTheShofarSound-sounded true (h1 i)) true) × s8) (≡ᵖ_elim {0} Bool Bool-coded s15
+  true (∧ᵖ_left s16 s17 s20), ≡ᵖ_elim {0} Bool Bool-coded s7 false (∧ᵖ_right s16 s17 s20))) (λ h1. coe 1 0 (i. (◌≡◌ {0}
+  {A = Bool} (Talmud-CarryingTheShofarSound-sounded true (h1 i)) true) × s8) (≡ᵖ_elim {0} Bool Bool-coded s21
+  true (∧ᵖ_left s22 s17 s24), ≡ᵖ_elim {0} Bool Bool-coded s7 false (∧ᵖ_right s22 s17 s24))) (λ _. h))

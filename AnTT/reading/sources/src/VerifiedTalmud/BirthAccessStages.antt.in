@@ -1,0 +1,307 @@
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Iffᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∀ᵖ_elim, ∧ᵖ_intro,
+    ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Logic use Allᵖ, ◌≢ᵖ◌
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use inst_decidable_iff
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.Prelude use Bool-and, Bool-beq, Bool-cases_on, Bool-not, Decidable, List, String,
+    String-coded, closed-0bf0fc64eb23, closed-0fe371a88be9, closed-79dd55c3905d, closed-f1f5cc957f5e,
+    closed-f8bcf4286583, dite', inst_decidable_and, inst_decidable_eq_bool, inst_decidable_eq_list,
+    inst_decidable_eq_string, inst_decidable_not, ite, of_decide-eq_true
+from ml.Init.PropLemmas use forall_prop_decidable
+from ml.VerifiedTalmud.Catalog use abaye
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-BirthAccessStages-words : List {0} String
+Talmud-BirthAccessStages-words =
+  [ "אמר", "אביי", "תרי", "קראי", "כתיבי", "ביולדת", "כתיב", "(ויקרא", "יב,", "ד)", "עד", "מלאת",
+       "ימי", "טהרה", "כיון", "שמלאו", "ימיה", "טהרה", "וכתיב", "וכפר", "עליה", "הכהן", "וטהרה",
+       "הא", "כיצד", "כאן", "לתרומה", "כאן", "לקדשים" ]
+
+abbrev pub named : (p : Person) → Bool
+named p = ite {0} {α = Bool} (Eqᵖ {0} Person p abaye) ⦃h = inst_decidable_eq_person p abaye⦄ (inst_decidable_eq_list {0}
+  {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ (List-take {0} {α = String} ⦃cα = String-coded⦄
+  1 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 1 Talmud-BirthAccessStages-words)) [ "אביי" ]).decide false
+
+abbrev pub eligible : (sacred' days offering' : Bool) → Bool
+eligible sacred' days offering' = elim days as (λ _. Bool) [ false ↦ false | true ↦ elim (elim sacred' as (λ _. Bool)
+  [ false ↦ true | true ↦ false ]) as (λ _. Bool) [ false ↦ offering' | true ↦ true ] ]
+
+abbrev pub ordered :
+    let s1 : Bool = named abaye in
+    let s2 = ◌≡◌ {0} {A = Bool} s1 true in
+    let s3 = List {0} String in
+    let s4 : s3 = List-take {0} {α = String} ⦃cα = String-coded⦄ 4 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    25 Talmud-BirthAccessStages-words) in
+    let s6 : s3 = [ "כאן", "לתרומה", "כאן", "לקדשים" ] in
+    let s7 = ◌≡◌ {0} {A = s3} s4 s6 in
+    (d : Bool) → (o : Bool) →
+    let s8 = s2 × (s7 × (◌≡◌ {0} {A = Bool} (eligible true d o) true → ◌≡◌ {0} {A = Bool} (eligible
+    false d o) true)) in
+    s8
+ordered =
+  let s1 : Bool = named abaye in
+  let s2 = ◌≡◌ {0} {A = Bool} s1 true in
+  let s3 = List {0} String in
+  let s4 : s3 = List-take {0} {α = String} ⦃cα = String-coded⦄ 4 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  25 Talmud-BirthAccessStages-words) in
+  let s6 : s3 = [ "כאן", "לתרומה", "כאן", "לקדשים" ] in
+  let s7 = ◌≡◌ {0} {A = s3} s4 s6 in
+  λ d. λ o.
+  let s8 = s2 × (s7 × (◌≡◌ {0} {A = Bool} (eligible true d o) true → ◌≡◌ {0} {A = Bool} (eligible
+  false d o) true)) in
+  let s9 : Ω = Eqᵖ {0} Bool s1 true in
+  let s10 : Ω = Eqᵖ {0} s3 s4 s6 in
+  let s11 : Bool = eligible true false false in
+  let s12 : Ω = Eqᵖ {0} Bool s11 true in
+  let s13 = El s12 in
+  let s14 : Bool = eligible false false false in
+  let s15 = Eqᵖ {0} Bool s14 true in
+  let s16 : Ω = Allᵖ {0} s13 (λ _. s15) in
+  let s17 : Ω = Andᵖ s10 s16 in
+  let s18 : Ω = Andᵖ s9 s17 in
+  let s19 : Decidable s9 = inst_decidable_eq_bool s1 true in
+  let s20 : Decidable s10 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s4 s6 in
+  let s21 : Decidable s12 = inst_decidable_eq_bool s11 true in
+  let s22 = Eq-refl {0} {α = Bool} in
+  let s23 : Bool = Bool-beq s1 true in
+  let s24 : Bool = s20.decide in
+  let s25 : El s18 = of_decide-eq_true s18 (inst_decidable_and {p = s9} {q = s17} ⦃dp = s19⦄ ⦃dq = inst_decidable_and
+  {p = s10} {q = s16} ⦃dp = s20⦄ ⦃dq = forall_prop_decidable {p = s12} (λ _. s15) ⦃hp = s21⦄ ⦃hP = λ _. inst_decidable_eq_bool
+  s14 true⦄⦄⦄) (s22 (Bool-and s23 (Bool-and s24 (dite' {0} {α = Bool} s12 ⦃h = s21⦄ (λ _. Bool-beq s14
+  true) (λ _. true))))) in
+  let s26 = ∧ᵖ_right s9 s17 s25 in
+  let s27 : Bool = eligible true false true in
+  let s28 : Ω = Eqᵖ {0} Bool s27 true in
+  let s29 = El s28 in
+  let s30 : Bool = eligible false false true in
+  let s31 = Eqᵖ {0} Bool s30 true in
+  let s32 : Ω = Allᵖ {0} s29 (λ _. s31) in
+  let s33 : Ω = Andᵖ s10 s32 in
+  let s34 : Ω = Andᵖ s9 s33 in
+  let s35 : Decidable s28 = inst_decidable_eq_bool s27 true in
+  let s36 : El s34 = of_decide-eq_true s34 (inst_decidable_and {p = s9} {q = s33} ⦃dp = s19⦄ ⦃dq = inst_decidable_and
+  {p = s10} {q = s32} ⦃dp = s20⦄ ⦃dq = forall_prop_decidable {p = s28} (λ _. s31) ⦃hp = s35⦄ ⦃hP = λ _. inst_decidable_eq_bool
+  s30 true⦄⦄⦄) (s22 (Bool-and s23 (Bool-and s24 (dite' {0} {α = Bool} s28 ⦃h = s35⦄ (λ _. Bool-beq s30
+  true) (λ _. true))))) in
+  let s37 = ∧ᵖ_right s9 s33 s36 in
+  let s38 : Bool = eligible true true false in
+  let s39 : Ω = Eqᵖ {0} Bool s38 true in
+  let s40 = El s39 in
+  let s41 : Bool = eligible false true false in
+  let s42 = Eqᵖ {0} Bool s41 true in
+  let s43 : Ω = Allᵖ {0} s40 (λ _. s42) in
+  let s44 : Ω = Andᵖ s10 s43 in
+  let s45 : Ω = Andᵖ s9 s44 in
+  let s46 : Decidable s39 = inst_decidable_eq_bool s38 true in
+  let s47 : El s45 = of_decide-eq_true s45 (inst_decidable_and {p = s9} {q = s44} ⦃dp = s19⦄ ⦃dq = inst_decidable_and
+  {p = s10} {q = s43} ⦃dp = s20⦄ ⦃dq = forall_prop_decidable {p = s39} (λ _. s42) ⦃hp = s46⦄ ⦃hP = λ _. inst_decidable_eq_bool
+  s41 true⦄⦄⦄) (s22 (Bool-and s23 (Bool-and s24 (dite' {0} {α = Bool} s39 ⦃h = s46⦄ (λ _. Bool-beq s41
+  true) (λ _. true))))) in
+  let s48 = ∧ᵖ_right s9 s44 s47 in
+  let s49 : Bool = eligible true true true in
+  let s50 : Ω = Eqᵖ {0} Bool s49 true in
+  let s51 = El s50 in
+  let s52 : Bool = eligible false true true in
+  let s53 = Eqᵖ {0} Bool s52 true in
+  let s54 : Ω = Allᵖ {0} s51 (λ _. s53) in
+  let s55 : Ω = Andᵖ s10 s54 in
+  let s56 : Ω = Andᵖ s9 s55 in
+  let s57 : Decidable s50 = inst_decidable_eq_bool s49 true in
+  let s58 : El s56 = of_decide-eq_true s56 (inst_decidable_and {p = s9} {q = s55} ⦃dp = s19⦄ ⦃dq = inst_decidable_and
+  {p = s10} {q = s54} ⦃dp = s20⦄ ⦃dq = forall_prop_decidable {p = s50} (λ _. s53) ⦃hp = s57⦄ ⦃hP = λ _. inst_decidable_eq_bool
+  s52 true⦄⦄⦄) (s22 (Bool-and s23 (Bool-and s24 (dite' {0} {α = Bool} s50 ⦃h = s57⦄ (λ _. Bool-beq s52
+  true) (λ _. true))))) in
+  let s59 = ∧ᵖ_right s9 s55 s58 in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} d t → s8} d (λ h. coe 1 0 (i. s2 × (s7 × (◌≡◌ {0}
+  {A = Bool} (eligible true (h i) o) true → ◌≡◌ {0} {A = Bool} (eligible false (h i) o) true))) (Bool-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bool} o t → s2 × (s7 × (◌≡◌ {0} {A = Bool} (eligible true false o)
+  true → ◌≡◌ {0} {A = Bool} (eligible false false o) true))} o (λ h1. coe 1 0 (i. s2 × (s7 × (◌≡◌ {0}
+  {A = Bool} (eligible true false (h1 i)) true → ◌≡◌ {0} {A = Bool} (eligible false false (h1 i)) true)))
+  (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s9 s17 s25), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s4
+  s6 (∧ᵖ_left s10 s16 s26), λ a. ≡ᵖ_elim {0} Bool Bool-coded s14 true (∀ᵖ_elim {0} s13 (λ _. s15)
+  (∧ᵖ_right s10 s16 s26) (≡ᵖ_intro {0} Bool s11 true a))))) (λ h1. coe 1 0 (i. s2 × (s7 × (◌≡◌ {0}
+  {A = Bool} (eligible true false (h1 i)) true → ◌≡◌ {0} {A = Bool} (eligible false false (h1 i)) true)))
+  (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s9 s33 s36), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s4
+  s6 (∧ᵖ_left s10 s32 s37), λ a. ≡ᵖ_elim {0} Bool Bool-coded s30 true (∀ᵖ_elim {0} s29 (λ _. s31)
+  (∧ᵖ_right s10 s32 s37) (≡ᵖ_intro {0} Bool s27 true a))))) (λ _. o))) (λ h. coe 1 0 (i. s2 × (s7 ×
+  (◌≡◌ {0} {A = Bool} (eligible true (h i) o) true → ◌≡◌ {0} {A = Bool} (eligible false (h i) o) true)))
+  (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} o t → s2 × (s7 × (◌≡◌ {0} {A = Bool} (eligible
+  true true o) true → ◌≡◌ {0} {A = Bool} (eligible false true o) true))} o (λ h1. coe 1 0 (i. s2 × (s7 ×
+  (◌≡◌ {0} {A = Bool} (eligible true true (h1 i)) true → ◌≡◌ {0} {A = Bool} (eligible false true (h1
+  i)) true))) (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s9 s44 s47), (≡ᵖ_elim {0} s3 closed-0fe371a88be9
+  s4 s6 (∧ᵖ_left s10 s43 s48), λ a. ≡ᵖ_elim {0} Bool Bool-coded s41 true (∀ᵖ_elim {0} s40 (λ _. s42)
+  (∧ᵖ_right s10 s43 s48) (≡ᵖ_intro {0} Bool s38 true a))))) (λ h1. coe 1 0 (i. s2 × (s7 × (◌≡◌ {0}
+  {A = Bool} (eligible true true (h1 i)) true → ◌≡◌ {0} {A = Bool} (eligible false true (h1 i)) true)))
+  (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s9 s55 s58), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s4
+  s6 (∧ᵖ_left s10 s54 s59), λ a. ≡ᵖ_elim {0} Bool Bool-coded s52 true (∀ᵖ_elim {0} s51 (λ _. s53)
+  (∧ᵖ_right s10 s54 s59) (≡ᵖ_intro {0} Bool s49 true a))))) (λ _. o))) (λ _. d)
+
+abbrev pub difference :
+    let s1 : Bool = named abaye in
+    let s2 = ◌≡◌ {0} {A = Bool} s1 true in
+    let s3 = List {0} String in
+    let s4 : s3 = List-take {0} {α = String} ⦃cα = String-coded⦄ 4 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    14 Talmud-BirthAccessStages-words) in
+    let s11 : s3 = [ "כיון", "שמלאו", "ימיה", "טהרה" ] in
+    let s12 = ◌≡◌ {0} {A = s3} s4 s11 in
+    let s13 : s3 = List-take {0} {α = String} ⦃cα = String-coded⦄ 4 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    19 Talmud-BirthAccessStages-words) in
+    let s14 : s3 = [ "וכפר", "עליה", "הכהן", "וטהרה" ] in
+    let s15 = ◌≡◌ {0} {A = s3} s13 s14 in
+    (d : Bool) → (o : Bool) →
+    let s16 = ◌≡◌ {0} {A = Bool} o false in
+    let s17 = s2 × (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false d o) (eligible true
+    d o) → ⊥) ((◌≡◌ {0} {A = Bool} d true) × s16))) in
+    s17
+difference =
+  let s1 : Bool = named abaye in
+  let s2 = ◌≡◌ {0} {A = Bool} s1 true in
+  let s3 = List {0} String in
+  let s4 : s3 = List-take {0} {α = String} ⦃cα = String-coded⦄ 4 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  14 Talmud-BirthAccessStages-words) in
+  let s11 : s3 = [ "כיון", "שמלאו", "ימיה", "טהרה" ] in
+  let s12 = ◌≡◌ {0} {A = s3} s4 s11 in
+  let s13 : s3 = List-take {0} {α = String} ⦃cα = String-coded⦄ 4 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  19 Talmud-BirthAccessStages-words) in
+  let s14 : s3 = [ "וכפר", "עליה", "הכהן", "וטהרה" ] in
+  let s15 = ◌≡◌ {0} {A = s3} s13 s14 in
+  λ d. λ o.
+  let s16 = ◌≡◌ {0} {A = Bool} o false in
+  let s17 = s2 × (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false d o) (eligible true
+  d o) → ⊥) ((◌≡◌ {0} {A = Bool} d true) × s16))) in
+  let s18 = ◌≡◌ {0} {A = Bool} false true in
+  let s19 : Ω = Eqᵖ {0} Bool s1 true in
+  let s20 : Ω = Eqᵖ {0} s3 s4 s11 in
+  let s21 : Ω = Eqᵖ {0} s3 s13 s14 in
+  let s22 = ◌≢ᵖ◌ {0} {A = Bool} in
+  let s23 : Bool = eligible false false false in
+  let s24 : Bool = eligible true false false in
+  let s25 : Ω = s22 s23 s24 in
+  let s26 : Ω = Eqᵖ {0} Bool false true in
+  let s27 : Ω = Eqᵖ {0} Bool false false in
+  let s28 : Ω = Andᵖ s26 s27 in
+  let s29 : Ω = Iffᵖ s25 s28 in
+  let s30 : Ω = Andᵖ s21 s29 in
+  let s31 : Ω = Andᵖ s20 s30 in
+  let s32 : Ω = Andᵖ s19 s31 in
+  let s33 : Decidable s19 = inst_decidable_eq_bool s1 true in
+  let s34 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ in
+  let s35 : Decidable s20 = s34 s4 s11 in
+  let s36 : Decidable s21 = s34 s13 s14 in
+  let s37 : Ω = Eqᵖ {0} Bool s23 s24 in
+  let s38 = Eq-refl {0} {α = Bool} in
+  let s39 : Bool = Bool-beq s1 true in
+  let s40 : Bool = s35.decide in
+  let s41 : Bool = s36.decide in
+  let s42 : El s32 = of_decide-eq_true s32 (inst_decidable_and {p = s19} {q = s31} ⦃dp = s33⦄ ⦃dq = inst_decidable_and
+  {p = s20} {q = s30} ⦃dp = s35⦄ ⦃dq = inst_decidable_and {p = s21} {q = s29} ⦃dp = s36⦄ ⦃dq = inst_decidable_iff
+  {p = s25} {q = s28} ⦃dp = inst_decidable_not {p = s37} ⦃dp = inst_decidable_eq_bool s23 s24⦄⦄ ⦃dq = inst_decidable_and
+  {p = s26} {q = s27} ⦃dp = closed-f8bcf4286583⦄ ⦃dq = closed-0bf0fc64eb23⦄⦄⦄⦄⦄) (s38 (Bool-and
+  s39 (Bool-and s40 (Bool-and s41 (Bool-beq (Bool-not (Bool-beq s23 s24)) (Bool-and (Bool-beq false true) (Bool-beq
+  false false))))))) in
+  let s43 = ∧ᵖ_right s19 s31 s42 in
+  let s44 = ∧ᵖ_right s20 s30 s43 in
+  let s45 = ∧ᵖ_right s21 s29 s44 in
+  let s46 : Bool = eligible false false true in
+  let s47 : Bool = eligible true false true in
+  let s48 : Ω = s22 s46 s47 in
+  let s49 : Ω = Eqᵖ {0} Bool true false in
+  let s50 : Ω = Andᵖ s26 s49 in
+  let s51 : Ω = Iffᵖ s48 s50 in
+  let s52 : Ω = Andᵖ s21 s51 in
+  let s53 : Ω = Andᵖ s20 s52 in
+  let s54 : Ω = Andᵖ s19 s53 in
+  let s55 : Ω = Eqᵖ {0} Bool s46 s47 in
+  let s56 : El s54 = of_decide-eq_true s54 (inst_decidable_and {p = s19} {q = s53} ⦃dp = s33⦄ ⦃dq = inst_decidable_and
+  {p = s20} {q = s52} ⦃dp = s35⦄ ⦃dq = inst_decidable_and {p = s21} {q = s51} ⦃dp = s36⦄ ⦃dq = inst_decidable_iff
+  {p = s48} {q = s50} ⦃dp = inst_decidable_not {p = s55} ⦃dp = inst_decidable_eq_bool s46 s47⦄⦄ ⦃dq = inst_decidable_and
+  {p = s26} {q = s49} ⦃dp = closed-f8bcf4286583⦄ ⦃dq = closed-f1f5cc957f5e⦄⦄⦄⦄⦄) (s38 (Bool-and
+  s39 (Bool-and s40 (Bool-and s41 (Bool-beq (Bool-not (Bool-beq s46 s47)) (Bool-and (Bool-beq false true) (Bool-beq
+  true false))))))) in
+  let s57 = ∧ᵖ_right s19 s53 s56 in
+  let s58 = ∧ᵖ_right s20 s52 s57 in
+  let s59 = ∧ᵖ_right s21 s51 s58 in
+  let s60 = ◌≡◌ {0} {A = Bool} true true in
+  let s61 : Bool = eligible false true false in
+  let s62 : Bool = eligible true true false in
+  let s63 : Ω = s22 s61 s62 in
+  let s64 : Ω = Eqᵖ {0} Bool true true in
+  let s65 : Ω = Andᵖ s64 s27 in
+  let s66 : Ω = Iffᵖ s63 s65 in
+  let s67 : Ω = Andᵖ s21 s66 in
+  let s68 : Ω = Andᵖ s20 s67 in
+  let s69 : Ω = Andᵖ s19 s68 in
+  let s70 : Ω = Eqᵖ {0} Bool s61 s62 in
+  let s71 : El s69 = of_decide-eq_true s69 (inst_decidable_and {p = s19} {q = s68} ⦃dp = s33⦄ ⦃dq = inst_decidable_and
+  {p = s20} {q = s67} ⦃dp = s35⦄ ⦃dq = inst_decidable_and {p = s21} {q = s66} ⦃dp = s36⦄ ⦃dq = inst_decidable_iff
+  {p = s63} {q = s65} ⦃dp = inst_decidable_not {p = s70} ⦃dp = inst_decidable_eq_bool s61 s62⦄⦄ ⦃dq = inst_decidable_and
+  {p = s64} {q = s27} ⦃dp = closed-79dd55c3905d⦄ ⦃dq = closed-0bf0fc64eb23⦄⦄⦄⦄⦄) (s38 (Bool-and
+  s39 (Bool-and s40 (Bool-and s41 (Bool-beq (Bool-not (Bool-beq s61 s62)) (Bool-and (Bool-beq true true) (Bool-beq
+  false false))))))) in
+  let s72 = ∧ᵖ_right s19 s68 s71 in
+  let s73 = ∧ᵖ_right s20 s67 s72 in
+  let s74 = ∧ᵖ_right s21 s66 s73 in
+  let s75 : Bool = eligible false true true in
+  let s76 : Bool = eligible true true true in
+  let s77 : Ω = s22 s75 s76 in
+  let s78 : Ω = Andᵖ s64 s49 in
+  let s79 : Ω = Iffᵖ s77 s78 in
+  let s80 : Ω = Andᵖ s21 s79 in
+  let s81 : Ω = Andᵖ s20 s80 in
+  let s82 : Ω = Andᵖ s19 s81 in
+  let s83 : Ω = Eqᵖ {0} Bool s75 s76 in
+  let s84 : El s82 = of_decide-eq_true s82 (inst_decidable_and {p = s19} {q = s81} ⦃dp = s33⦄ ⦃dq = inst_decidable_and
+  {p = s20} {q = s80} ⦃dp = s35⦄ ⦃dq = inst_decidable_and {p = s21} {q = s79} ⦃dp = s36⦄ ⦃dq = inst_decidable_iff
+  {p = s77} {q = s78} ⦃dp = inst_decidable_not {p = s83} ⦃dp = inst_decidable_eq_bool s75 s76⦄⦄ ⦃dq = inst_decidable_and
+  {p = s64} {q = s49} ⦃dp = closed-79dd55c3905d⦄ ⦃dq = closed-f1f5cc957f5e⦄⦄⦄⦄⦄) (s38 (Bool-and
+  s39 (Bool-and s40 (Bool-and s41 (Bool-beq (Bool-not (Bool-beq s75 s76)) (Bool-and (Bool-beq true true) (Bool-beq
+  true false))))))) in
+  let s85 = ∧ᵖ_right s19 s81 s84 in
+  let s86 = ∧ᵖ_right s20 s80 s85 in
+  let s87 = ∧ᵖ_right s21 s79 s86 in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} d t → s17} d (λ h. coe 1 0 (i. s2 × (s12 × (s15 ×
+  ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false (h i) o) (eligible true (h i) o) → ⊥) ((◌≡◌ {0}
+  {A = Bool} (h i) true) × s16)))) (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} o t → s2 × (s12 ×
+  (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false false o) (eligible true false o) → ⊥) (s18 ×
+  s16)))} o (λ h1. coe 1 0 (i. s2 × (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false
+  false (h1 i)) (eligible true false (h1 i)) → ⊥) (s18 × ◌≡◌ {0} {A = Bool} (h1 i) false)))) (≡ᵖ_elim {0}
+  Bool Bool-coded s1 true (∧ᵖ_left s19 s31 s42), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s4 s11 (∧ᵖ_left
+  s20 s30 s43), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s13 s14 (∧ᵖ_left s21 s29 s44), (λ x.
+  let s88 = ↔ᵖ_mp s25 s28 s45 (¬ᵖ_intro s37 (λ x1. x (≡ᵖ_elim {0} Bool Bool-coded s23 s24 x1))) in
+  (≡ᵖ_elim {0} Bool Bool-coded false true (∧ᵖ_left s26 s27 s88), ≡ᵖ_elim {0} Bool Bool-coded false false
+  (∧ᵖ_right s26 s27 s88)), λ x x1. ¬ᵖ_elim s37 (↔ᵖ_mpr s25 s28 s45 (∧ᵖ_intro s26 s27 (≡ᵖ_intro {0}
+  Bool false true x.0) (≡ᵖ_intro {0} Bool false false x.1))) (≡ᵖ_intro {0} Bool s23 s24 x1)))))) (λ h1. coe 1 0 (i. s2 ×
+  (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false false (h1 i)) (eligible true false
+  (h1 i)) → ⊥) (s18 × ◌≡◌ {0} {A = Bool} (h1 i) false)))) (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left
+  s19 s53 s56), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s4 s11 (∧ᵖ_left s20 s52 s57), (≡ᵖ_elim {0} s3 closed-0fe371a88be9
+  s13 s14 (∧ᵖ_left s21 s51 s58), (λ x.
+  let s88 = ↔ᵖ_mp s48 s50 s59 (¬ᵖ_intro s55 (λ x1. x (≡ᵖ_elim {0} Bool Bool-coded s46 s47 x1))) in
+  (≡ᵖ_elim {0} Bool Bool-coded false true (∧ᵖ_left s26 s49 s88), ≡ᵖ_elim {0} Bool Bool-coded true false
+  (∧ᵖ_right s26 s49 s88)), λ x x1. ¬ᵖ_elim s55 (↔ᵖ_mpr s48 s50 s59 (∧ᵖ_intro s26 s49 (≡ᵖ_intro {0}
+  Bool false true x.0) (≡ᵖ_intro {0} Bool true false x.1))) (≡ᵖ_intro {0} Bool s46 s47 x1)))))) (λ _. o)))
+  (λ h. coe 1 0 (i. s2 × (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false (h i) o) (eligible
+  true (h i) o) → ⊥) ((◌≡◌ {0} {A = Bool} (h i) true) × s16)))) (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0}
+  {A = Bool} o t → s2 × (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false true o) (eligible
+  true true o) → ⊥) (s60 × s16)))} o (λ h1. coe 1 0 (i. s2 × (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0}
+  {A = Bool} (eligible false true (h1 i)) (eligible true true (h1 i)) → ⊥) (s60 × ◌≡◌ {0} {A = Bool}
+  (h1 i) false)))) (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s19 s68 s71), (≡ᵖ_elim {0} s3 closed-0fe371a88be9
+  s4 s11 (∧ᵖ_left s20 s67 s72), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s13 s14 (∧ᵖ_left s21 s66 s73), (λ x.
+  let s88 = ↔ᵖ_mp s63 s65 s74 (¬ᵖ_intro s70 (λ x1. x (≡ᵖ_elim {0} Bool Bool-coded s61 s62 x1))) in
+  (≡ᵖ_elim {0} Bool Bool-coded true true (∧ᵖ_left s64 s27 s88), ≡ᵖ_elim {0} Bool Bool-coded false false
+  (∧ᵖ_right s64 s27 s88)), λ x x1. ¬ᵖ_elim s70 (↔ᵖ_mpr s63 s65 s74 (∧ᵖ_intro s64 s27 (≡ᵖ_intro {0}
+  Bool true true x.0) (≡ᵖ_intro {0} Bool false false x.1))) (≡ᵖ_intro {0} Bool s61 s62 x1)))))) (λ h1. coe 1 0 (i. s2 ×
+  (s12 × (s15 × ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (eligible false true (h1 i)) (eligible true true (h1
+  i)) → ⊥) (s60 × ◌≡◌ {0} {A = Bool} (h1 i) false)))) (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left
+  s19 s81 s84), (≡ᵖ_elim {0} s3 closed-0fe371a88be9 s4 s11 (∧ᵖ_left s20 s80 s85), (≡ᵖ_elim {0} s3 closed-0fe371a88be9
+  s13 s14 (∧ᵖ_left s21 s79 s86), (λ x.
+  let s88 = ↔ᵖ_mp s77 s78 s87 (¬ᵖ_intro s83 (λ x1. x (≡ᵖ_elim {0} Bool Bool-coded s75 s76 x1))) in
+  (≡ᵖ_elim {0} Bool Bool-coded true true (∧ᵖ_left s64 s49 s88), ≡ᵖ_elim {0} Bool Bool-coded true false
+  (∧ᵖ_right s64 s49 s88)), λ x x1. ¬ᵖ_elim s83 (↔ᵖ_mpr s77 s78 s87 (∧ᵖ_intro s64 s49 (≡ᵖ_intro {0}
+  Bool true true x.0) (≡ᵖ_intro {0} Bool true false x.1))) (≡ᵖ_intro {0} Bool s75 s76 x1)))))) (λ _. o)))
+  (λ _. d)

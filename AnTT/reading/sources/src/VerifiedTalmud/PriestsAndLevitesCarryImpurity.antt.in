@@ -1,0 +1,88 @@
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.Prelude use Bool-and, Bool-beq, Bool-cases_on, Decidable, List, List-append, String,
+    String-coded, closed-0fe371a88be9, inst_decidable_and, inst_decidable_eq_bool,
+    inst_decidable_eq_list, inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use rabbi_yochanan_b_napacha
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub paragraph1 : List {0} String
+paragraph1 =
+  [ "אמר", "רבי", "יוחנן", "ושניהם", "מקרא", "אחד", "דרשו", "(דברי", "הימים", "ב", "כט,", "טז)",
+       "ויבאו", "הכהנים", "לפנימה", "בית", "ה'", "לטהר", "ויוציאו", "את", "כל", "הטומאה", "אשר",
+       "מצאו", "בהיכל", "ה'", "לחצר", "בית", "ה'", "ויקבלו", "הלוים", "להוציא", "לנחל", "קדרון",
+       "חוצה" ]
+
+abbrev pub Talmud-PriestsAndLevitesCarryImpurity-paragraph3 : List {0} String
+Talmud-PriestsAndLevitesCarryImpurity-paragraph3 =
+  [ "ומר", "סבר", "עד", "היכא", "דלא", "אפשר", "בלוים", "מפקי", "כהנים", "השתא", "דאפשר", "בלוים",
+       "תו", "לא", "מטמאי", "כהנים" ]
+
+abbrev pub paragraph2 : List {0} String
+paragraph2 =
+  [ "מר", "סבר", "מדאשתני", "בעזרה", "בלוים", "טומאה", "בעזרה", "ליכא" ]
+
+abbrev pub Talmud-PriestsAndLevitesCarryImpurity-words : List {0} String
+Talmud-PriestsAndLevitesCarryImpurity-words = List-append {0} {α = String} ⦃cα = String-coded⦄ (List-append {0}
+  {α = String} ⦃cα = String-coded⦄ paragraph1 paragraph2) Talmud-PriestsAndLevitesCarryImpurity-paragraph3
+
+abbrev pub Talmud-PriestsAndLevitesCarryImpurity-in_passage : (p : Person) → Bool
+Talmud-PriestsAndLevitesCarryImpurity-in_passage p = ite {0} {α = Bool} (Eqᵖ {0} Person p rabbi_yochanan_b_napacha)
+  ⦃h = inst_decidable_eq_person p rabbi_yochanan_b_napacha⦄ (inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄
+  ⦃i1 = inst_decidable_eq_string⦄ (List-take {0} {α = String} ⦃cα = String-coded⦄ 3 (List-drop {0} {α = String}
+  ⦃cα = String-coded⦄ 0 Talmud-PriestsAndLevitesCarryImpurity-words)) [ "אמר", "רבי", "יוחנן" ]).decide false
+
+abbrev pub priest_carries : (levitesMayEnter impurityThere : Bool) → Bool
+priest_carries levitesMayEnter impurityThere = elim (elim levitesMayEnter as (λ _. Bool) [ false ↦ true | true ↦ false ]) as
+  (λ _. Bool) [ false ↦ false | true ↦ impurityThere ]
+
+abbrev pub Talmud-PriestsAndLevitesCarryImpurity-consequence :
+    let s1 : Bool = Talmud-PriestsAndLevitesCarryImpurity-in_passage rabbi_yochanan_b_napacha in
+    let s2 = List {0} String in
+    let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 7 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    45 Talmud-PriestsAndLevitesCarryImpurity-words) in
+    let s7 : s2 = [ "עד", "היכא", "דלא", "אפשר", "בלוים", "מפקי", "כהנים" ] in
+    let s8 : Bool = priest_carries false true in
+    let s9 = ◌≡◌ {0} {A = Bool} s8 true in
+    (i : Bool) →
+    let s10 = s9 × ◌≡◌ {0} {A = Bool} (priest_carries true i) false in
+    ((◌≡◌ {0} {A = Bool} s1 true) × ◌≡◌ {0} {A = s2} s3 s7) × s10
+Talmud-PriestsAndLevitesCarryImpurity-consequence =
+  let s1 : Bool = Talmud-PriestsAndLevitesCarryImpurity-in_passage rabbi_yochanan_b_napacha in
+  let s2 = List {0} String in
+  let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 7 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  45 Talmud-PriestsAndLevitesCarryImpurity-words) in
+  let s7 : s2 = [ "עד", "היכא", "דלא", "אפשר", "בלוים", "מפקי", "כהנים" ] in
+  let s8 : Bool = priest_carries false true in
+  let s9 = ◌≡◌ {0} {A = Bool} s8 true in
+  λ i.
+  let s10 = s9 × ◌≡◌ {0} {A = Bool} (priest_carries true i) false in
+  let s11 : Ω = Eqᵖ {0} Bool s1 true in
+  let s12 : Ω = Eqᵖ {0} s2 s3 s7 in
+  let s13 : Ω = Andᵖ s11 s12 in
+  let s14 : Decidable s12 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s3 s7 in
+  let s15 : El s13 = of_decide-eq_true s13 (inst_decidable_and {p = s11} {q = s12} ⦃dp = inst_decidable_eq_bool
+  s1 true⦄ ⦃dq = s14⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) s14.decide)) in
+  let s16 : Ω = Eqᵖ {0} Bool s8 true in
+  let s17 : Bool = priest_carries true false in
+  let s18 : Ω = Eqᵖ {0} Bool s17 false in
+  let s19 : Ω = Andᵖ s16 s18 in
+  let s20 : Decidable s16 = inst_decidable_eq_bool s8 true in
+  let s21 : El s19 = of_decide-eq_true s19 (inst_decidable_and {p = s16} {q = s18} ⦃dp = s20⦄ ⦃dq = inst_decidable_eq_bool
+  s17 false⦄) (λ _. true) in
+  let s22 : Bool = priest_carries true true in
+  let s23 : Ω = Eqᵖ {0} Bool s22 false in
+  let s24 : Ω = Andᵖ s16 s23 in
+  let s25 : El s24 = of_decide-eq_true s24 (inst_decidable_and {p = s16} {q = s23} ⦃dp = s20⦄ ⦃dq = inst_decidable_eq_bool
+  s22 false⦄) (λ _. true) in
+  ((≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s11 s12 s15), ≡ᵖ_elim {0} s2 closed-0fe371a88be9 s3
+  s7 (∧ᵖ_right s11 s12 s15)), Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} i t → s10} i (λ h. coe 1 0 (i1. s9 ×
+  ◌≡◌ {0} {A = Bool} (priest_carries true (h i1)) false) (≡ᵖ_elim {0} Bool Bool-coded s8 true (∧ᵖ_left
+  s16 s18 s21), ≡ᵖ_elim {0} Bool Bool-coded s17 false (∧ᵖ_right s16 s18 s21))) (λ h. coe 1 0 (i1. s9 ×
+  ◌≡◌ {0} {A = Bool} (priest_carries true (h i1)) false) (≡ᵖ_elim {0} Bool Bool-coded s8 true (∧ᵖ_left
+  s16 s23 s25), ≡ᵖ_elim {0} Bool Bool-coded s22 false (∧ᵖ_right s16 s23 s25))) (λ _. i))

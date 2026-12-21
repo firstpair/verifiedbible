@@ -1,0 +1,80 @@
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.Prelude use Bool-and, Bool-beq, Bool-cases_on, Bool-not, Decidable, List, String,
+    String-coded, closed-0fe371a88be9, inst_decidable_and, inst_decidable_eq_bool,
+    inst_decidable_eq_list, inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use rabbi_yehoshua_b_levi
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-TodayForDoingTheCommandments-words : List {0} String
+Talmud-TodayForDoingTheCommandments-words =
+  [ "ומי", "מצית", "אמרת", "הכי", "והא", "אמר", "רבי", "יהושע", "בן", "לוי", "מאי", "דכתיב",
+       "(דברים", "ז,", "יא)", "אשר", "אנכי", "מצוך", "היום", "היום", "לעשותם", "ולא", "למחר",
+       "לעשותם", "היום", "לעשותם", "ולא", "היום", "ליטול", "שכר" ]
+
+abbrev pub Talmud-TodayForDoingTheCommandments-in_passage : (p : Person) → Bool
+Talmud-TodayForDoingTheCommandments-in_passage p =
+  ite {0} {α = Bool} (Eqᵖ {0} Person p rabbi_yehoshua_b_levi) ⦃h = inst_decidable_eq_person p rabbi_yehoshua_b_levi⦄
+  (inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ (List-take {0}
+  {α = String} ⦃cα = String-coded⦄ 4 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 6 Talmud-TodayForDoingTheCommandments-words))
+  [ "רבי", "יהושע", "בן", "לוי" ]).decide false
+
+abbrev pub eligible : (today' doing' : Bool) → Bool
+eligible today' doing' = ite {0} {α = Bool} (Eqᵖ {0} Bool doing' true) ⦃h = inst_decidable_eq_bool doing' true⦄
+  today' (elim today' as (λ _. Bool) [ false ↦ true | true ↦ false ])
+
+abbrev pub Talmud-TodayForDoingTheCommandments-consequence :
+    let s1 : Bool = Talmud-TodayForDoingTheCommandments-in_passage rabbi_yehoshua_b_levi in
+    let s2 = List {0} String in
+    let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 6 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    24 Talmud-TodayForDoingTheCommandments-words) in
+    let s7 : s2 = [ "היום", "לעשותם", "ולא", "היום", "ליטול", "שכר" ] in
+    (today' : Bool) → (doing' : Bool) →
+    let s8 : Bool = Bool-not doing' in
+    let s9 = ◌≡◌ {0} {A = Bool} (eligible (Bool-not today') s8) (eligible today' doing') in
+    ((◌≡◌ {0} {A = Bool} s1 true) × ◌≡◌ {0} {A = s2} s3 s7) × s9
+Talmud-TodayForDoingTheCommandments-consequence =
+  let s1 : Bool = Talmud-TodayForDoingTheCommandments-in_passage rabbi_yehoshua_b_levi in
+  let s2 = List {0} String in
+  let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 6 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  24 Talmud-TodayForDoingTheCommandments-words) in
+  let s7 : s2 = [ "היום", "לעשותם", "ולא", "היום", "ליטול", "שכר" ] in
+  λ today'. λ doing'.
+  let s8 : Bool = Bool-not doing' in
+  let s9 = ◌≡◌ {0} {A = Bool} (eligible (Bool-not today') s8) (eligible today' doing') in
+  let s10 : Ω = Eqᵖ {0} Bool s1 true in
+  let s11 : Ω = Eqᵖ {0} s2 s3 s7 in
+  let s12 : Ω = Andᵖ s10 s11 in
+  let s13 : Decidable s11 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s3 s7 in
+  let s14 : El s12 = of_decide-eq_true s12 (inst_decidable_and {p = s10} {q = s11} ⦃dp = inst_decidable_eq_bool
+  s1 true⦄ ⦃dq = s13⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) s13.decide)) in
+  let s15 : Bool = Bool-not false in
+  let s16 : Bool = eligible s15 s15 in
+  let s17 : Bool = eligible false false in
+  let s18 : Bool = Bool-not true in
+  let s19 : Bool = eligible s15 s18 in
+  let s20 : Bool = eligible false true in
+  let s21 : Bool = eligible s18 s15 in
+  let s22 : Bool = eligible true false in
+  let s23 : Bool = eligible s18 s18 in
+  let s24 : Bool = eligible true true in
+  ((≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s10 s11 s14), ≡ᵖ_elim {0} s2 closed-0fe371a88be9 s3
+  s7 (∧ᵖ_right s10 s11 s14)), Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} today' t → s9} today'
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (eligible (Bool-not (h i)) s8) (eligible (h i) doing')) (Bool-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bool} doing' t → ◌≡◌ {0} {A = Bool} (eligible s15 s8) (eligible false
+  doing')} doing' (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (eligible s15 (Bool-not (h1 i))) (eligible false
+  (h1 i))) (≡ᵖ_elim {0} Bool Bool-coded s16 s17 (of_decide-eq_true (Eqᵖ {0} Bool s16 s17) (inst_decidable_eq_bool
+  s16 s17) (λ _. true)))) (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (eligible s15 (Bool-not (h1 i))) (eligible
+  false (h1 i))) (≡ᵖ_elim {0} Bool Bool-coded s19 s20 (of_decide-eq_true (Eqᵖ {0} Bool s19 s20) (inst_decidable_eq_bool
+  s19 s20) (λ _. true)))) (λ _. doing'))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (eligible (Bool-not (h i))
+  s8) (eligible (h i) doing')) (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} doing' t → ◌≡◌ {0}
+  {A = Bool} (eligible s18 s8) (eligible true doing')} doing' (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (eligible
+  s18 (Bool-not (h1 i))) (eligible true (h1 i))) (≡ᵖ_elim {0} Bool Bool-coded s21 s22 (of_decide-eq_true (Eqᵖ {0}
+  Bool s21 s22) (inst_decidable_eq_bool s21 s22) (λ _. true)))) (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (eligible
+  s18 (Bool-not (h1 i))) (eligible true (h1 i))) (≡ᵖ_elim {0} Bool Bool-coded s23 s24 (of_decide-eq_true (Eqᵖ {0}
+  Bool s23 s24) (inst_decidable_eq_bool s23 s24) (λ _. true)))) (λ _. doing'))) (λ _. today'))

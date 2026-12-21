@@ -1,0 +1,54 @@
+from ml.Base.Data use Bool, Prod
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use inst_decidable_eq_prod
+from ml.Init.Data.List.Basic use List-drop
+from ml.Init.Data.String.Bootstrap use String-inst_inhabited
+from ml.Init.GetElem use List-get!internal
+from ml.Init.Prelude use Bool-and, Decidable, List, List-cons-con, List-nil-con, String,
+    String-coded, closed-0fe371a88be9, inst_decidable_and, inst_decidable_eq_list,
+    inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-moses, rabbi_meir
+from ml.VerifiedTalmud.Person use Person, Person-coded, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-PrivateAndProclaimed-words : List {0} String
+Talmud-PrivateAndProclaimed-words =
+  [ "תניא", "היה", "רבי", "מאיר", "אומר", "אדם", "עובר", "עבירה", "בסתר", "והקב\"ה", "מכריז",
+       "עליו", "בגלוי", "שנאמר", "(במדבר", "ה,", "יד)", "ועבר", "עליו", "רוח", "קנאה", "ואין",
+       "עבירה", "אלא", "לשון", "הכרזה", "שנאמר", "(שמות", "לו,", "ו)", "ויצו", "משה", "ויעבירו",
+       "קול", "במחנה" ]
+
+abbrev pub comparison : (a b : Person) → List {0} String
+comparison a b =
+  let s1 = List-get!internal {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = String-inst_inhabited⦄ in
+  ite {0} {α = List {0} String} (Eqᵖ {0} (Prod {0, 0} Person Person) (record { 0 = a; 1 = b }) (record { 0 = rabbi_meir;
+  1 = Talmud-Catalog-moses })) ⦃h = inst_decidable_eq_prod {0, 0} {α = Person} ⦃cα = Person-coded⦄ {β = Person}
+  ⦃cβ = Person-coded⦄ ⦃h = inst_decidable_eq_person⦄ ⦃h' = inst_decidable_eq_person⦄ (record { 0 = a;
+  1 = b }) (record { 0 = rabbi_meir; 1 = Talmud-Catalog-moses })⦄ (List-cons-con (s1 Talmud-PrivateAndProclaimed-words
+  17) (List-cons-con (s1 Talmud-PrivateAndProclaimed-words 32) List-nil-con)) List-nil-con
+
+abbrev pub Talmud-PrivateAndProclaimed-verbs :
+    let s1 = List {0} String in
+    let s2 : s1 = comparison rabbi_meir Talmud-Catalog-moses in
+    let s7 : s1 = [ "ועבר", "ויעבירו" ] in
+    let s8 : s1 = List-drop {0} {α = String} ⦃cα = String-coded⦄ 30 Talmud-PrivateAndProclaimed-words in
+    let s9 : s1 = [ "ויצו", "משה", "ויעבירו", "קול", "במחנה" ] in
+    (◌≡◌ {0} {A = s1} s2 s7) × ◌≡◌ {0} {A = s1} s8 s9
+Talmud-PrivateAndProclaimed-verbs =
+  let s1 = List {0} String in
+  let s2 : s1 = comparison rabbi_meir Talmud-Catalog-moses in
+  let s7 : s1 = [ "ועבר", "ויעבירו" ] in
+  let s8 : s1 = List-drop {0} {α = String} ⦃cα = String-coded⦄ 30 Talmud-PrivateAndProclaimed-words in
+  let s9 : s1 = [ "ויצו", "משה", "ויעבירו", "קול", "במחנה" ] in
+  let s10 : Ω = Eqᵖ {0} s1 s2 s7 in
+  let s11 : Ω = Eqᵖ {0} s1 s8 s9 in
+  let s12 : Ω = Andᵖ s10 s11 in
+  let s13 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ in
+  let s14 : Decidable s10 = s13 s2 s7 in
+  let s15 : Decidable s11 = s13 s8 s9 in
+  let s16 : El s12 = of_decide-eq_true s12 (inst_decidable_and {p = s10} {q = s11} ⦃dp = s14⦄ ⦃dq = s15⦄)
+  (Eq-refl {0} {α = Bool} (Bool-and s14.decide s15.decide)) in
+  (≡ᵖ_elim {0} s1 closed-0fe371a88be9 s2 s7 (∧ᵖ_left s10 s11 s16), ≡ᵖ_elim {0} s1 closed-0fe371a88be9
+  s8 s9 (∧ᵖ_right s10 s11 s16))

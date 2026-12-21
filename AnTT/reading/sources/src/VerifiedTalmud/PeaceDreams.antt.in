@@ -1,0 +1,96 @@
+from ml.Base.Data use Bool, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Nat use Nat-beq
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop, List-filter_map, List-take
+from ml.Init.Data.Option.Basic use Option-inst_decidable_eq
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use Bool-and, Decidable, List, List-cons-con, List-length, List-map,
+    List-nil-con, Option, Option-coded, Option-some-con, String, String-coded, closed-0fe371a88be9,
+    inst_decidable_and, inst_decidable_eq_list, inst_decidable_eq_nat, inst_decidable_eq_string, ite,
+    of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use rebbi_hanan
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-PeaceDreams-words : List {0} String
+Talmud-PeaceDreams-words =
+  [ "אמר", "רבי", "חנן", "שלש", "שלומות", "הן", "נהר", "צפור", "וקדרה", "נהר", "דכתיב", "(ישעיהו",
+       "סו,", "יב)", "הנני", "נוטה", "אליה", "כנהר", "שלום", "צפור", "דכתיב", "(ישעיהו", "לא,",
+       "ה)", "כצפרים", "עפות", "כן", "יגן", "ה'", "צבאות", "וגו'", "קדרה", "דכתיב", "(שם",
+       "כו)", "ה'", "תשפות", "שלום", "לנו", "אמר", "ר'", "חנינא", "ובקדרה", "שאין", "בה", "בשר",
+       "שנינו" ]
+
+abbrev pub items : (p : Person) → List {0} String
+items p = ite {0} {α = List {0} String} (Eqᵖ {0} Person p rebbi_hanan) ⦃h = inst_decidable_eq_person p rebbi_hanan⦄
+  (List-take {0} {α = String} ⦃cα = String-coded⦄ 3 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  6 Talmud-PeaceDreams-words)) List-nil-con
+
+abbrev pub glosses : (p : Person) → List {0} String
+glosses p = ite {0} {α = List {0} String} (Eqᵖ {0} Person p rebbi_hanan) ⦃h = inst_decidable_eq_person p rebbi_hanan⦄
+  (List-filter_map {0, 0} {α = ℕ} {β = String} ⦃cβ = String-coded⦄ (List-get?internal {0} {α = String}
+  ⦃cα = String-coded⦄ Talmud-PeaceDreams-words) (List-cons-con 9 (List-cons-con 19 (List-cons-con 31 List-nil-con))))
+  List-nil-con
+
+abbrev pub announced :
+    let s1 = Option {0} String in
+    let s2 : s1 = List-get?internal {0} {α = String} ⦃cα = String-coded⦄ Talmud-PeaceDreams-words 3 in
+    let s3 : s1 = Option-some-con "שלש" in
+    let s4 = List {0} String in
+    let s5 : s4 = items rebbi_hanan in
+    let s7 : s4 = [ "נהר", "צפור", "וקדרה" ] in
+    let s8 : ℕ = List-length {0} {α = String} s5 in
+    let s9 : ℕ = List-length {0} {α = String} (glosses rebbi_hanan) in
+    (◌≡◌ {0} {A = s1} s2 s3) × ((◌≡◌ {0} {A = s4} s5 s7) × ◌≡◌ {0} {A = ℕ} s8 s9)
+announced =
+  let s1 = Option {0} String in
+  let s2 : s1 = List-get?internal {0} {α = String} ⦃cα = String-coded⦄ Talmud-PeaceDreams-words 3 in
+  let s3 : s1 = Option-some-con "שלש" in
+  let s4 = List {0} String in
+  let s5 : s4 = items rebbi_hanan in
+  let s7 : s4 = [ "נהר", "צפור", "וקדרה" ] in
+  let s8 : ℕ = List-length {0} {α = String} s5 in
+  let s9 : ℕ = List-length {0} {α = String} (glosses rebbi_hanan) in
+  let s10 : Ω = Eqᵖ {0} s1 s2 s3 in
+  let s11 : Ω = Eqᵖ {0} s4 s5 s7 in
+  let s12 : Ω = Eqᵖ {0} ℕ s8 s9 in
+  let s13 : Ω = Andᵖ s11 s12 in
+  let s14 : Ω = Andᵖ s10 s13 in
+  let s15 : Decidable s10 = Option-inst_decidable_eq {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s2 s3 in
+  let s16 : Decidable s11 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s5 s7 in
+  let s17 : El s14 = of_decide-eq_true s14 (inst_decidable_and {p = s10} {q = s13} ⦃dp = s15⦄ ⦃dq = inst_decidable_and
+  {p = s11} {q = s12} ⦃dp = s16⦄ ⦃dq = inst_decidable_eq_nat s8 s9⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and
+  s15.decide (Bool-and s16.decide (Nat-beq s8 s9)))) in
+  let s18 = ∧ᵖ_right s10 s13 s17 in
+  (≡ᵖ_elim {0} s1 (Option-coded {0} {α = String} ⦃cα = String-coded⦄) s2 s3 (∧ᵖ_left s10 s13 s17),
+  (≡ᵖ_elim {0} s4 closed-0fe371a88be9 s5 s7 (∧ᵖ_left s11 s12 s18), ≡ᵖ_elim {0} ℕ ℕ_coded s8 s9 (∧ᵖ_right
+  s11 s12 s18)))
+
+abbrev pub Talmud-PeaceDreams-order :
+    let s1 = List {0} String in
+    let s5 : s1 = List-map {0, 0} {α = String} {β = String} ⦃cβ = String-coded⦄ (λ w. ite {0} {α = String}
+    (Eqᵖ {0} String w "וקדרה") ⦃h = inst_decidable_eq_string w "וקדרה"⦄ "קדרה" w) (items rebbi_hanan) in
+    let s6 : s1 = glosses rebbi_hanan in
+    let s7 : s1 = List-drop {0} {α = String} ⦃cα = String-coded⦄ 42 Talmud-PeaceDreams-words in
+    let s10 : s1 = [ "ובקדרה", "שאין", "בה", "בשר", "שנינו" ] in
+    (◌≡◌ {0} {A = s1} s5 s6) × ◌≡◌ {0} {A = s1} s7 s10
+Talmud-PeaceDreams-order =
+  let s1 = List {0} String in
+  let s5 : s1 = List-map {0, 0} {α = String} {β = String} ⦃cβ = String-coded⦄ (λ w. ite {0} {α = String}
+  (Eqᵖ {0} String w "וקדרה") ⦃h = inst_decidable_eq_string w "וקדרה"⦄ "קדרה" w) (items rebbi_hanan) in
+  let s6 : s1 = glosses rebbi_hanan in
+  let s7 : s1 = List-drop {0} {α = String} ⦃cα = String-coded⦄ 42 Talmud-PeaceDreams-words in
+  let s10 : s1 = [ "ובקדרה", "שאין", "בה", "בשר", "שנינו" ] in
+  let s11 : Ω = Eqᵖ {0} s1 s5 s6 in
+  let s12 : Ω = Eqᵖ {0} s1 s7 s10 in
+  let s13 : Ω = Andᵖ s11 s12 in
+  let s14 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ in
+  let s15 : Decidable s11 = s14 s5 s6 in
+  let s16 : Decidable s12 = s14 s7 s10 in
+  let s17 : El s13 = of_decide-eq_true s13 (inst_decidable_and {p = s11} {q = s12} ⦃dp = s15⦄ ⦃dq = s16⦄)
+  (Eq-refl {0} {α = Bool} (Bool-and s15.decide s16.decide)) in
+  (≡ᵖ_elim {0} s1 closed-0fe371a88be9 s5 s6 (∧ᵖ_left s11 s12 s17), ≡ᵖ_elim {0} s1 closed-0fe371a88be9
+  s7 s10 (∧ᵖ_right s11 s12 s17))

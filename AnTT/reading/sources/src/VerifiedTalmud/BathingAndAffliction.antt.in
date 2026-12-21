@@ -1,0 +1,76 @@
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop, List-take
+from ml.Init.Prelude use Bool-and, Bool-beq, Bool-cases_on, Decidable, List, List-append, String,
+    String-coded, closed-0fe371a88be9, inst_decidable_and, inst_decidable_eq_bool,
+    inst_decidable_eq_list, inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-rava
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-BathingAndAffliction-paragraph5 : List {0} String
+Talmud-BathingAndAffliction-paragraph5 =
+  [ "ואמרו", "רבנן", "רחיצה", "אית", "בה", "ענוי", "נפש", "כי", "לא", "רחצה", "ורמינהי", "אע\"פ",
+       "שאסור", "בכולן", "אין", "ענוש", "כרת", "אלא", "באוכל", "ושותה", "ועושה", "מלאכה",
+       "בלבד", "ואי", "אמרת", "כי", "לא", "רחצה", "איכא", "ענוי", "ביום", "הכיפורים", "כי",
+       "רחץ", "ליחייב", "כרת" ]
+
+abbrev pub Talmud-BathingAndAffliction-paragraph6 : List {0} String
+Talmud-BathingAndAffliction-paragraph6 =
+  [ "אמר", "רבא", "מענינא", "דקרא", "גבי", "יום", "הכיפורים", "דכתיב", "(ויקרא", "טז,", "כט)",
+       "תענו", "את", "נפשותיכם", "מילתא", "דידע", "עינויא", "השתא", "רחיצה", "לא", "ידע",
+       "עינויא", "השתא", "גבי", "נדרים", "דכתיב", "(במדבר", "ל,", "יד)", "כל", "נדר", "וכל",
+       "שבועת", "אסר", "לענות", "נפש", "מילתא", "דאתיא", "ליה", "לידי", "ענוי", "וכי", "לא",
+       "רחצה", "אתיא", "לידי", "ענוי" ]
+
+abbrev pub Talmud-BathingAndAffliction-words : List {0} String
+Talmud-BathingAndAffliction-words = List-append {0} {α = String} ⦃cα = String-coded⦄ Talmud-BathingAndAffliction-paragraph5
+  Talmud-BathingAndAffliction-paragraph6
+
+abbrev pub Talmud-BathingAndAffliction-in_passage : (p : Person) → Bool
+Talmud-BathingAndAffliction-in_passage p =
+  ite {0} {α = Bool} (Eqᵖ {0} Person p Talmud-Catalog-rava) ⦃h = inst_decidable_eq_person p Talmud-Catalog-rava⦄
+  (inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ (List-take {0}
+  {α = String} ⦃cα = String-coded⦄ 3 (List-drop {0} {α = String} ⦃cα = String-coded⦄ 36 Talmud-BathingAndAffliction-words))
+  [ "אמר", "רבא", "מענינא" ]).decide false
+
+abbrev pub affliction_for_fast : (afflictsNow : Bool) → Bool
+affliction_for_fast afflictsNow = afflictsNow
+
+abbrev pub affliction_for_vow : (afflictsNow afflictsLater : Bool) → Bool
+affliction_for_vow afflictsNow afflictsLater = elim afflictsNow as (λ _. Bool) [ false ↦ afflictsLater | true ↦ true ]
+
+abbrev pub Talmud-BathingAndAffliction-consequence :
+    let s1 : Bool = Talmud-BathingAndAffliction-in_passage Talmud-Catalog-rava in
+    let s2 = List {0} String in
+    let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 7 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    65 Talmud-BathingAndAffliction-words) in
+    let s7 : s2 = [ "כל", "נדר", "וכל", "שבועת", "אסר", "לענות", "נפש" ] in
+    (n : Bool) →
+    let s8 = ◌≡◌ {0} {A = Bool} (affliction_for_vow n true) true in
+    ((◌≡◌ {0} {A = Bool} s1 true) × ◌≡◌ {0} {A = s2} s3 s7) × s8
+Talmud-BathingAndAffliction-consequence =
+  let s1 : Bool = Talmud-BathingAndAffliction-in_passage Talmud-Catalog-rava in
+  let s2 = List {0} String in
+  let s3 : s2 = List-take {0} {α = String} ⦃cα = String-coded⦄ 7 (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  65 Talmud-BathingAndAffliction-words) in
+  let s7 : s2 = [ "כל", "נדר", "וכל", "שבועת", "אסר", "לענות", "נפש" ] in
+  λ n.
+  let s8 = ◌≡◌ {0} {A = Bool} (affliction_for_vow n true) true in
+  let s9 : Ω = Eqᵖ {0} Bool s1 true in
+  let s10 : Ω = Eqᵖ {0} s2 s3 s7 in
+  let s11 : Ω = Andᵖ s9 s10 in
+  let s12 : Decidable s10 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s3 s7 in
+  let s13 : El s11 = of_decide-eq_true s11 (inst_decidable_and {p = s9} {q = s10} ⦃dp = inst_decidable_eq_bool
+  s1 true⦄ ⦃dq = s12⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) s12.decide)) in
+  let s14 : Bool = affliction_for_vow false true in
+  let s15 : Bool = affliction_for_vow true true in
+  ((≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s9 s10 s13), ≡ᵖ_elim {0} s2 closed-0fe371a88be9 s3
+  s7 (∧ᵖ_right s9 s10 s13)), Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} n t → s8} n (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (affliction_for_vow (h i) true) true) (≡ᵖ_elim {0} Bool Bool-coded s14 true (of_decide-eq_true
+  (Eqᵖ {0} Bool s14 true) (inst_decidable_eq_bool s14 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (affliction_for_vow (h i) true) true) (≡ᵖ_elim {0} Bool Bool-coded s15 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s15 true) (inst_decidable_eq_bool s15 true) (λ _. true)))) (λ _. n))

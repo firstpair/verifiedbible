@@ -2,6 +2,18 @@
 
 All **19,225** targets passed both AnTT kernels in 259 batches. The [theorem index](theorems.json) maps each Lean name to its batch, AnTT source location, translated symbol and reported axioms. The [summary](summary.json) groups the results by axiom use.
 
+## Read a proof in its original language
+
+[Follow Aaron’s ascent in both languages](https://bible.yachts/#proofs?q=Bible.Quotations.shared_AaronAscent_words_17&show=Bible.Quotations.shared_AaronAscent_words_17&view=both). On [Bible.yachts](https://bible.yachts/#about), **Reading** shows Hebrew, word lists and familiar operators. **Copy** takes the text on screen. Select **Source** first to copy the exact checked declaration.
+
+The [reading guide](reading/README.md) explains the editable `.antt.in` files and the [complete stock AnTT projects](https://github.com/firstpair/verifiedbible/releases/download/readable-antt-1/verified-bible-stock-antt-1.tar.zst). The bridge converts quoted Hebrew to Unicode escapes for the stock lexer. You can look up a declaration from the repository root with Python 3.11 or later.
+
+```sh
+python3 -B AnTT/quoted.py Bible.Quotations.shared_AaronAscent_words_17
+```
+
+Each [stock project check](reading/run.json) covers the same targets and axiom policy as its original batch. Both stock kernels ran in parallel on one read-only cache per batch. The [original archive](sources/src) and its receipts stay available for the commands below.
+
 ## Find and replay a proof
 
 Run these commands from the repository root with Python 3.11 or later and zstd on PATH. Choose a fresh extraction directory.

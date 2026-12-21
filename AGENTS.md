@@ -11,3 +11,15 @@ Use identical proof limits, native extensions and axiom policy for both kernels.
 Use `python3 -B AnTT/check.py Bible.Nile.frogs --parallel-kernels --timing` for a small replay. Parallel kernels are the default. Use `--workers` for threads per kernel and `--jobs` for simultaneous batches. Allow room for twice the per-kernel worker count in each active batch. Check the timing records on stderr for actual overlap.
 
 Keep the corresponding Lean source revision and any changes to translated helper proofs identifiable.
+
+## Readable Lean and AnTT
+
+Make both Lean and AnTT as readable as possible. Treat the statement, proof, source links and web presentation as part of the result. Use meaningful local names, ordinary mathematical notation and short named steps. Keep assumptions, the conclusion and the logic connecting them easy to find. Explain non-obvious choices in the source. Preserve the wording, spelling and attribution of the underlying text.
+
+Carry this through every Lean-to-AnTT translation and regeneration. Prefer quoted strings, bracketed word lists, visible mathematical operators and sensible line breaks. Resolve generated names in their own scope. Keep dynamic expressions intact. Preserve the exact Unicode scalar sequence, including vowel marks, accents, punctuation and word order. Escape characters that stock AnTT forbids in its input and show the natural spelling in the reader. Isolate right-to-left text from surrounding code.
+
+Make the readable view the default. Distinguish display notation from executable source. Keep the exact checked Lean and AnTT source, copy controls, line references, assumptions and verification records accessible. Never silently change a statement, omit a proof step or weaken a check to simplify its appearance.
+
+Before publishing, compare representative short, long and multilingual passages with the sources on desktop and mobile. Check the entire affected collection for lost or reordered text and broken links. Fix recurring problems in the generator or reader. Check any changed proof input with the stock toolchain, including both AnTT kernels in parallel.
+
+When updating this collection, keep the original manifests and their sources together. The [reading guide](AnTT/reading/README.md) explains the editable inputs, downloadable projects and fresh checks. Run `python3 -B AnTT/quoted.py --audit -j 4` to compare the complete archive with the reading files and `python3 -B AnTT/reading/tools/compare_names.py` to check the name profiles against Lean. A file audit does not run the kernels. For a fresh full replay add `--check` and the AnTT library path to the audit command. Record the results for both kernels.

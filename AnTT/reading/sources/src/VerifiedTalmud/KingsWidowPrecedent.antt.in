@@ -1,0 +1,77 @@
+from ml.Base.Data use Bool, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop, List-filter, List-is_prefix_of, List-range
+from ml.Init.Prelude use Bool-and, Decidable, List, List-coded, List-cons-con, List-length,
+    List-nil-con, String, String-coded, inst_b_eq_of_decidable_eq, inst_decidable_and,
+    inst_decidable_eq_list, inst_decidable_eq_nat, inst_decidable_eq_string, ite, of_decide-eq_true
+from ml.VerifiedTalmud.Catalog use king_david, king_saul, rabbi_yehudah_b_ilai
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+abbrev pub Talmud-KingsWidowPrecedent-words : List {0} String
+Talmud-KingsWidowPrecedent-words =
+  [ "ואין", "נושאין", "אלמנתו", "ר'", "יהודה", "אומר", "נושא", "המלך", "אלמנתו", "של", "מלך",
+       "שכן", "מצינו", "בדוד", "שנשא", "אלמנתו", "של", "שאול", "שנאמר", "(שמואל", "ב", "יב,",
+       "ח)", "ואתנה", "לך", "את", "בית", "אדוניך", "ואת", "נשי", "אדוניך", "בחיקך:" ]
+
+abbrev pub Talmud-KingsWidowPrecedent-at_words : (phrase : List {0} String) → List {0} ℕ
+Talmud-KingsWidowPrecedent-at_words phrase = List-filter {0} {α = ℕ} ⦃cα = ℕ_coded⦄ (λ i. List-is_prefix_of {0}
+  {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄
+  phrase (List-drop {0} {α = String} ⦃cα = String-coded⦄ i Talmud-KingsWidowPrecedent-words)) (List-range
+  (List-length {0} {α = String} Talmud-KingsWidowPrecedent-words))
+
+abbrev pub Talmud-KingsWidowPrecedent-witness : (p : Person) → List {0} ℕ
+Talmud-KingsWidowPrecedent-witness p =
+  ite {0} {α = List {0} ℕ} (Eqᵖ {0} Person p rabbi_yehudah_b_ilai) ⦃h = inst_decidable_eq_person p rabbi_yehudah_b_ilai⦄
+  (Talmud-KingsWidowPrecedent-at_words [ "ר'", "יהודה" ])
+  (ite {0} {α = List {0} ℕ} (Eqᵖ {0} Person p king_david) ⦃h = inst_decidable_eq_person p king_david⦄ (Talmud-KingsWidowPrecedent-at_words
+  [ "בדוד" ]) (ite {0} {α = List {0} ℕ} (Eqᵖ {0} Person p king_saul) ⦃h = inst_decidable_eq_person
+  p king_saul⦄ (Talmud-KingsWidowPrecedent-at_words [ "שאול" ]) List-nil-con))
+
+abbrev pub precedent :
+    let s1 = List {0} ℕ in
+    let s2 : s1 = Talmud-KingsWidowPrecedent-witness rabbi_yehudah_b_ilai in
+    let s3 : s1 = Talmud-KingsWidowPrecedent-witness king_david in
+    let s4 : s1 = Talmud-KingsWidowPrecedent-witness king_saul in
+    let s11 : s1 = Talmud-KingsWidowPrecedent-at_words [ "בדוד", "שנשא", "אלמנתו", "של", "שאול" ] in
+    let s13 : s1 = Talmud-KingsWidowPrecedent-at_words [ "נשי", "אדוניך", "בחיקך:" ] in
+    (◌≡◌ {0} {A = s1} s2 (List-cons-con 3 List-nil-con)) × ((◌≡◌ {0} {A = s1} s3 (List-cons-con 13
+    List-nil-con)) × ((◌≡◌ {0} {A = s1} s4 (List-cons-con 17 List-nil-con)) × ((◌≡◌ {0} {A = s1} s11
+    (List-cons-con 13 List-nil-con)) × ◌≡◌ {0} {A = s1} s13 (List-cons-con 29 List-nil-con))))
+precedent =
+  let s1 = List {0} ℕ in
+  let s2 : s1 = Talmud-KingsWidowPrecedent-witness rabbi_yehudah_b_ilai in
+  let s3 : s1 = Talmud-KingsWidowPrecedent-witness king_david in
+  let s4 : s1 = Talmud-KingsWidowPrecedent-witness king_saul in
+  let s11 : s1 = Talmud-KingsWidowPrecedent-at_words [ "בדוד", "שנשא", "אלמנתו", "של", "שאול" ] in
+  let s13 : s1 = Talmud-KingsWidowPrecedent-at_words [ "נשי", "אדוניך", "בחיקך:" ] in
+  let s14 : Coded {0} s1 = List-coded {0} {α = ℕ} ⦃cα = ℕ_coded⦄ in
+  let s15 : Ω = Eqᵖ {0} s1 s2 (List-cons-con 3 List-nil-con) in
+  let s16 : Ω = Eqᵖ {0} s1 s3 (List-cons-con 13 List-nil-con) in
+  let s17 : Ω = Eqᵖ {0} s1 s4 (List-cons-con 17 List-nil-con) in
+  let s18 : Ω = Eqᵖ {0} s1 s11 (List-cons-con 13 List-nil-con) in
+  let s19 : Ω = Eqᵖ {0} s1 s13 (List-cons-con 29 List-nil-con) in
+  let s20 : Ω = Andᵖ s18 s19 in
+  let s21 : Ω = Andᵖ s17 s20 in
+  let s22 : Ω = Andᵖ s16 s21 in
+  let s23 : Ω = Andᵖ s15 s22 in
+  let s24 = inst_decidable_eq_list {0} {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = inst_decidable_eq_nat⦄ in
+  let s25 : Decidable s15 = s24 s2 (List-cons-con 3 List-nil-con) in
+  let s26 : Decidable s16 = s24 s3 (List-cons-con 13 List-nil-con) in
+  let s27 : Decidable s17 = s24 s4 (List-cons-con 17 List-nil-con) in
+  let s28 : Decidable s18 = s24 s11 (List-cons-con 13 List-nil-con) in
+  let s29 : Decidable s19 = s24 s13 (List-cons-con 29 List-nil-con) in
+  let s30 : El s23 = of_decide-eq_true s23 (inst_decidable_and {p = s15} {q = s22} ⦃dp = s25⦄ ⦃dq = inst_decidable_and
+  {p = s16} {q = s21} ⦃dp = s26⦄ ⦃dq = inst_decidable_and {p = s17} {q = s20} ⦃dp = s27⦄ ⦃dq = inst_decidable_and
+  {p = s18} {q = s19} ⦃dp = s28⦄ ⦃dq = s29⦄⦄⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and s25.decide (Bool-and
+  s26.decide (Bool-and s27.decide (Bool-and s28.decide s29.decide))))) in
+  let s31 = ∧ᵖ_right s15 s22 s30 in
+  let s32 = ∧ᵖ_right s16 s21 s31 in
+  let s33 = ∧ᵖ_right s17 s20 s32 in
+  (≡ᵖ_elim {0} s1 s14 s2 (List-cons-con 3 List-nil-con) (∧ᵖ_left s15 s22 s30), (≡ᵖ_elim {0} s1 s14 s3
+  (List-cons-con 13 List-nil-con) (∧ᵖ_left s16 s21 s31), (≡ᵖ_elim {0} s1 s14 s4 (List-cons-con 17 List-nil-con)
+  (∧ᵖ_left s17 s20 s32), (≡ᵖ_elim {0} s1 s14 s11 (List-cons-con 13 List-nil-con) (∧ᵖ_left s18 s19 s33),
+  ≡ᵖ_elim {0} s1 s14 s13 (List-cons-con 29 List-nil-con) (∧ᵖ_right s18 s19 s33)))))
