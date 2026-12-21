@@ -1,0 +1,72 @@
+from ml.Base.Cases use ex_rec
+from ml.Base.Data use Bool, Bool-coded, false, true, ℕ
+from ml.Base.Explicit use Eqᵖ, Falseᵖ, Trueᵖ, ¬ᵖ_elim, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Notation use ◌<◌, ◌≤◌
+from ml.Base.Prop use El, Ω
+from ml.Bible.RedSea use Bible-RedSea-all
+from ml.Init.Data.Nat.Basic use Nat-not_le_of_lt
+from ml.Init.Prelude use Bool-no_confusion-⁰, inst_decidable_eq_bool, inst_decidable_not, inst_le_nat, inst_lt_nat, of_decide-eq_true
+from std.Path use ◌≡◌
+
+pub Bible-RainAndWashing-mire : (washed' returned : ℕ → Ω) (a b : ℕ) (order : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄
+    a b) (clean : El (washed' a)) (mud : El (returned b)) → ((a1 : ℕ) → (b1 : ℕ) → El (washed' a1) →
+    ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ a1 b1 → El (returned b1) → ⊥) → ⊥
+Bible-RainAndWashing-mire washed' returned a b order clean mud = λ h. h a b clean order mud
+
+pub drink : (enemy thirsty friend offer : Ω) (e : El enemy) (t : El thirsty) (apart : El enemy → El friend →
+    ⊥) (duty : ((El enemy) × El thirsty) → El offer) → (El offer) × ((El offer → El friend) → ⊥)
+drink enemy thirsty friend offer e t apart duty = let give : El offer = duty (e, t) in (give, λ h. apart e (h give))
+
+pub Bible-RainAndWashing-reports : ∥◌∥₁ {0} ((thirsty : Bool → Ω) × ((∥◌∥₁ {0} ((a : Bool) ×
+    ∥◌∥₁ {0} ((b : Bool) × ((El (thirsty a)) × ((El (thirsty b)) × ◌≡◌ {0} {A = Bool} a b))))) ×
+    ∥◌∥₁ {0} ((a : Bool) × ∥◌∥₁ {0} ((b : Bool) × ((El (thirsty a)) × ((El (thirsty b)) × (◌≡◌ {0}
+    {A = Bool} a b → ⊥)))))))
+Bible-RainAndWashing-reports =
+  let s1 : Ω = Eqᵖ {0} Bool true false in
+  ∣◌∣₁ (λ _. Trueᵖ, (∣◌∣₁ (true, ∣◌∣₁ (true, (⊤ᵖ_intro, (⊤ᵖ_intro, λ _. true)))),
+  ∣◌∣₁ (true, ∣◌∣₁ (false, (⊤ᵖ_intro, (⊤ᵖ_intro, λ x. ¬ᵖ_elim s1 (of_decide-eq_true
+  (◌≢ᵖ◌ {0} {A = Bool} true false) (inst_decidable_not {p = s1} ⦃dp = inst_decidable_eq_bool true false⦄)
+  (λ _. true)) (≡ᵖ_intro {0} Bool true false x)))))))
+
+pub Bible-RainAndWashing-feet : (age : ℕ) (washed' chosen : Ω) (limit : El chosen → ◌≤◌ {0} {α = ℕ}
+    ⦃i = inst_le_nat⦄ 60 age) (service : El washed') (young : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ age
+    60) → (El washed' → El chosen) → ⊥
+Bible-RainAndWashing-feet age washed' chosen limit service young = λ h. Nat-not_le_of_lt age 60 young (limit (h
+  service))
+
+pub washed : ∥◌∥₁ {0} ((prior : Bool → Ω) × ∥◌∥₁ {0} ((washed' : Bool → Ω) × ((∥◌∥₁ {0}
+    ((x : Bool) × El (prior x))) × (((x : Bool) → El (washed' x)) × (((x : Bool) → El (washed' x) → El
+    (prior x)) → ⊥)))))
+washed = ∣◌∣₁ (λ a. Eqᵖ {0} Bool a true, ∣◌∣₁ (λ _. Trueᵖ, (∣◌∣₁ (true, ≡ᵖ_intro {0}
+  Bool true true (λ _. true)), (λ _. ⊤ᵖ_intro, λ h. ⊥ᵖ_elim (Bool-no_confusion-⁰ Falseᵖ false true
+  (≡ᵖ_elim {0} Bool Bool-coded false true (h false ⊤ᵖ_intro))).out))))
+
+pub Bible-RainAndWashing-renewal : (mercy renewed justified hope : Ω) (laver : El mercy → El renewed) (grace : El
+    mercy → El renewed → El justified) (inheritance' : El justified → El hope) (a : El mercy) → (El renewed) ×
+    El hope
+Bible-RainAndWashing-renewal mercy renewed justified hope laver grace inheritance' a = (laver a, inheritance' (grace
+  a (laver a)))
+
+pub conscience : {P : Type 0} ⦃cP : Coded {0} P⦄ (washed' perfected : P → Ω) (limit : ∥◌∥₁ {0} ((p : P) ×
+    ((El (washed' p)) × (El (perfected p) → ⊥)))) → ((p : P) → El (washed' p) → El (perfected p)) →
+    ⊥
+conscience {P} ⦃cP⦄ washed' perfected limit = ex_rec {0, 0, 0} P (λ p. (El (washed' p)) × (El (perfected p) →
+  ⊥)) (((p : P) → El (washed' p) → El (perfected p)) → ⊥) (λ x _ _. x) limit (λ p h h1. h.1 (h1 p h.0))
+
+pub Bible-RainAndWashing-rock : {P : Type 0} ⦃cP : Coded {0} P⦄ (crossed baptized ate drank approved : P →
+    Ω) (passage : (p : P) → (El (crossed p)) × El (baptized p)) (meal : (x : P) → (El (ate x)) × El (drank
+    x)) (loss : ∥◌∥₁ {0} ((x : P) × (El (approved x) → ⊥))) → ((x : P) → El (crossed x) → El
+    (baptized x) → El (ate x) → El (drank x) → El (approved x)) → ⊥
+Bible-RainAndWashing-rock {P} ⦃cP⦄ crossed baptized ate drank approved passage meal loss = λ enough. Bible-RedSea-all
+  P crossed baptized approved passage loss (λ x c b. enough x c b (meal x).0 (meal x).1)
+
+pub plots : {Field : Type 0} ⦃cField : Coded {0} Field⦄ (rain crop thorns blessed : Field → Ω) (a b : Field)
+    (first : (El (rain a)) × El (crop a)) (second : (El (rain b)) × El (thorns b)) (fruit : (a1 : Field) → El
+    (rain a1) → El (crop a1) → El (blessed a1)) (briers : (a1 : Field) → El (thorns a1) → El (blessed a1) →
+    ⊥) → (El (blessed a)) × ((◌≡◌ {0} {A = Field} a b → ⊥) × (((a1 : Field) → El (rain a1) →
+    El (blessed a1)) → ⊥))
+plots {Field} ⦃cField⦄ rain crop thorns blessed a b first second fruit briers = let good : El (blessed a) = fruit
+  a first.0 first.1 in let bad : El (blessed b) → ⊥ = briers b second.1 in (good, (λ eq'. bad (coe 0 1 (i. El
+  (blessed (eq' i))) good), λ h. bad (h b second.0)))

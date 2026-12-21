@@ -1,0 +1,70 @@
+from ml.Base.Codes use Ω-coded
+from ml.Base.Explicit use Andᵖ, Falseᵖ, Notᵖ, Orᵖ, Trueᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Lemmas use eq_false, eq_true
+from ml.Base.Logic use Allᵖ
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use eq_iff_iff-simp_1, inst_inhabited_true
+from ml.Init.Prelude use inst_nonempty_of_inhabited
+from ml.Init.PropLemmas use forall_const-simp_1
+from ml.Init.SimpLemmas use and_true, false_or, iff_false, iff_true, not_true_eq_false, or_false
+from std.Path use ◌≡◌
+
+abbrev pub ne_of_ne_of_eq_left {ℓu} : (α : Type ℓu) (a b c : α) (h₁ : ◌≡◌ {ℓu} {A = α} a b) (h₂ : ◌≡◌ {ℓu}
+    {A = α} b c → ⊥) → ◌≡◌ {ℓu} {A = α} a c → ⊥
+ne_of_ne_of_eq_left α a b c h₁ h₂ = coe 1 0 (i. ◌≡◌ {ℓu} {A = α} (h₁ i) c → ⊥) h₂
+
+abbrev pub or_eq_of_eq_false_left : (a b : Ω) (h : ◌≡◌ {0} {A = Ω} a Falseᵖ) → ◌≡◌ {0} {A = Ω}
+    (Orᵖ a b) b
+or_eq_of_eq_false_left a b h = coe 1 0 (i. ◌≡◌ {0} {A = Ω} ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Orᵖ a
+  b) (false_or b i1)) (λ i1. Orᵖ (h i1) b)) i) b) (λ _. b)
+
+abbrev pub imp_eq_of_eq_true_left : (a : Ω) → (b : Ω) →
+    let s1 : Ω = Allᵖ {0} (El a) (λ _. b) in
+    (h : ◌≡◌ {0} {A = Ω} a Trueᵖ) → ◌≡◌ {0} {A = Ω} s1 b
+imp_eq_of_eq_true_left = λ a. λ b.
+  let s1 : Ω = Allᵖ {0} (El a) (λ _. b) in
+  λ h. coe 1 0 (i. ◌≡◌ {0} {A = Ω} ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s1 (forall_const-simp_1 {0} b (El
+  Trueᵖ) (inst_nonempty_of_inhabited {0} (El Trueᵖ) inst_inhabited_true) i1)) (λ i1. Allᵖ {0} (El (h i1))
+  (λ _. b))) i) b) (λ _. b)
+
+abbrev pub not_eq_of_eq_true : (a : Ω) → (h : ◌≡◌ {0} {A = Ω} a Trueᵖ) → ◌≡◌ {0} {A = Ω} (Notᵖ
+    a) Falseᵖ
+not_eq_of_eq_true = λ a. λ h. coe 1 0 (i. ◌≡◌ {0} {A = Ω} ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Notᵖ
+  a) (not_true_eq_false i1)) (λ i1. Notᵖ (h i1))) i) Falseᵖ) (λ _. Falseᵖ)
+
+abbrev pub eq_true_of_and_eq_true_right : (a : Ω) → (b : Ω) →
+    let s1 : Ω = Andᵖ a b in
+    (h : ◌≡◌ {0} {A = Ω} s1 Trueᵖ) → ◌≡◌ {0} {A = Ω} b Trueᵖ
+eq_true_of_and_eq_true_right = λ a. λ b.
+  let s1 : Ω = Andᵖ a b in
+  λ h. coe 1 0 (i. ◌≡◌ {0} {A = Ω} (eq_true {p = b} (∧ᵖ_right a b (coe 0 1 (i1. El (iff_true s1 i1))
+  (coe 0 1 (i1. El (eq_iff_iff-simp_1 s1 Trueᵖ i1)) (≡ᵖ_intro {0} Ω s1 Trueᵖ h)))) i) Trueᵖ) (λ _. Trueᵖ)
+
+abbrev pub eq_false_of_imp_eq_true : (a : Ω) → (b : Ω) →
+    let s1 : Ω = Allᵖ {0} (El a) (λ _. b) in
+    (h₁ : ◌≡◌ {0} {A = Ω} s1 Trueᵖ) → (h₂ : ◌≡◌ {0} {A = Ω} b Falseᵖ) → ◌≡◌ {0}
+    {A = Ω} a Falseᵖ
+eq_false_of_imp_eq_true = λ a. λ b.
+  let s1 : Ω = Allᵖ {0} (El a) (λ _. b) in
+  λ h₁. λ h₂.
+  let s2 = λ (a1 : Ω) (b1 : Ω). eq_iff_iff-simp_1 a1 b1 in
+  ≡ᵖ_elim {0} Ω Ω-coded a Falseᵖ (coe 1 0 (i. El (s2 a Falseᵖ i)) (coe 1 0 (i. El (iff_false a i)) (∀ᵖ_intro {0}
+  (El a) (λ _. Falseᵖ) (λ h. ∀ᵖ_elim {0} (El b) (λ _. Falseᵖ) (coe 0 1 (i. El (iff_false b i)) (coe 0 1 (i. El
+  (s2 b Falseᵖ i)) (≡ᵖ_intro {0} Ω b Falseᵖ h₂))) (∀ᵖ_elim {0} (El a) (λ _. b) (coe 0 1 (i. El (iff_true
+  s1 i)) (coe 0 1 (i. El (s2 s1 Trueᵖ i)) (≡ᵖ_intro {0} Ω s1 Trueᵖ h₁))) h)))))
+
+abbrev pub eq_false_of_not_eq_true : (a : Ω) → (h : ◌≡◌ {0} {A = Ω} (Notᵖ a) Trueᵖ) → ◌≡◌ {0}
+    {A = Ω} a Falseᵖ
+eq_false_of_not_eq_true = λ a. λ h. coe 1 0 (i. ◌≡◌ {0} {A = Ω} (eq_false {p = a} (¬ᵖ_elim a (coe 0 1 (i1. El
+  (iff_true (Notᵖ a) i1)) (coe 0 1 (i1. El (eq_iff_iff-simp_1 (Notᵖ a) Trueᵖ i1)) (≡ᵖ_intro {0} Ω (Notᵖ
+  a) Trueᵖ h)))) i) Falseᵖ) (λ _. Falseᵖ)
+
+abbrev pub or_eq_of_eq_false_right : (a b : Ω) (h : ◌≡◌ {0} {A = Ω} b Falseᵖ) → ◌≡◌ {0} {A = Ω}
+    (Orᵖ a b) a
+or_eq_of_eq_false_right a b h = coe 1 0 (i. ◌≡◌ {0} {A = Ω} ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Orᵖ
+  a b) (or_false a i1)) (λ i1. Orᵖ a (h i1))) i) a) (λ _. a)
+
+abbrev pub and_eq_of_eq_true_right : (a b : Ω) (h : ◌≡◌ {0} {A = Ω} b Trueᵖ) → ◌≡◌ {0} {A = Ω}
+    (Andᵖ a b) a
+and_eq_of_eq_true_right a b h = coe 1 0 (i. ◌≡◌ {0} {A = Ω} ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Andᵖ
+  a b) (and_true a i1)) (λ i1. Andᵖ a (h i1))) i) a) (λ _. a)

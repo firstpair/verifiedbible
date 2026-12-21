@@ -1,0 +1,656 @@
+from ml.Base.Data use false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Eqᵖ, Falseᵖ, ¬ᵖ_elim, Σ_coded', ≡ᵖ_elim, ≡ᵖ_intro, ⊥ᵖ_elim, ⊥ᵖ_intro
+from ml.Base.Inductive use ind_field, ind_nil, ind_tag, same_apart, same_field, same_refl
+from ml.Base.Iter use Coded, V⁰
+from ml.Base.Nat use Nat-ble
+from ml.Base.Primitives use Eq-ndrec
+from ml.Base.Prop use El, Prf, Ω
+from ml.Init.Prelude use Char, Char-of_nat, Decidable, Decidable-is_false, Decidable-is_true, DecidableEq, List-cons-con, List-nil-con, String, String-coded, String-of_list, dite', id, inst_decidable_eq_nat, inst_decidable_eq_string
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-judah, jacob, king_david, king_saul
+from ml.VerifiedTalmud.Person use Person
+from std.Path use ◌≡◌
+
+abbrev pub Bible-Catalog-paul : Person
+Bible-Catalog-paul = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat
+  105) (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 47) (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  117) (List-cons-con (Char-of_nat 108) List-nil-con)))))))))) }
+
+pub data Bible-Catalog-Kind : Type 0 where
+  Kind-people-con : Bible-Catalog-Kind
+  Kind-place-con : Bible-Catalog-Kind
+  Kind-spelling-con : Bible-Catalog-Kind
+  Kind-other-con : Bible-Catalog-Kind
+
+abbrev pub Bible-Catalog-Kind-vcode : Bible-Catalog-Kind → V⁰ {0}
+Bible-Catalog-Kind-vcode = λ x. elim x as (λ _. V⁰ {0}) [ Kind-people-con ↦ ind_tag {0} 0 (ind_nil {0}) | Kind-place-con ↦ ind_tag {0}
+  1 (ind_nil {0}) | Kind-spelling-con ↦ ind_tag {0} 2 (ind_nil {0}) | Kind-other-con ↦ ind_tag {0} 3 (ind_nil {0}) ]
+
+abbrev pub Bible-Catalog-Kind-vinj : (x : Bible-Catalog-Kind) → (x1 : Bible-Catalog-Kind) → Prf {1} (◌≡◌ {1}
+    {A = V⁰ {0}} (Bible-Catalog-Kind-vcode x) (Bible-Catalog-Kind-vcode x1)) → Id {0} Bible-Catalog-Kind x x1
+Bible-Catalog-Kind-vinj = λ x. elim x as (λ x1. (x2 : Bible-Catalog-Kind) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}}
+  (Bible-Catalog-Kind-vcode x1) (Bible-Catalog-Kind-vcode x2)) → Id {0} Bible-Catalog-Kind x1 x2) [ Kind-people-con ↦ λ x1. elim x1 as
+  (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Bible-Catalog-Kind-vcode Kind-people-con) (Bible-Catalog-Kind-vcode
+  x2)) → Id {0} Bible-Catalog-Kind Kind-people-con x2) [ Kind-people-con ↦ λ _. same_refl {0} Bible-Catalog-Kind
+  Kind-people-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Kind-place-con ↦ λ x1. elim x1 as (λ x2. Prf {1}
+  (◌≡◌ {1} {A = V⁰ {0}} (Bible-Catalog-Kind-vcode Kind-place-con) (Bible-Catalog-Kind-vcode x2)) → Id {0}
+  Bible-Catalog-Kind Kind-place-con x2) [ Kind-place-con ↦ λ _. same_refl {0} Bible-Catalog-Kind Kind-place-con
+  | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Kind-spelling-con ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1}
+  {A = V⁰ {0}} (Bible-Catalog-Kind-vcode Kind-spelling-con) (Bible-Catalog-Kind-vcode x2)) → Id {0} Bible-Catalog-Kind
+  Kind-spelling-con x2) [ Kind-spelling-con ↦ λ _. same_refl {0} Bible-Catalog-Kind Kind-spelling-con | _ ↦ λ p. same_apart
+  _ _ _ _ _ p tt ] | Kind-other-con ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Bible-Catalog-Kind-vcode
+  Kind-other-con) (Bible-Catalog-Kind-vcode x2)) → Id {0} Bible-Catalog-Kind Kind-other-con x2) [ Kind-other-con ↦ λ _. same_refl {0}
+  Bible-Catalog-Kind Kind-other-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] ]
+
+abbrev pub Bible-Catalog-Kind-coded : Coded {0} Bible-Catalog-Kind
+Bible-Catalog-Kind-coded = record { code = Bible-Catalog-Kind-vcode; inj = Bible-Catalog-Kind-vinj }
+
+abbrev pub Bible-Catalog-Kind-of_nat : (x : ℕ) → Bible-Catalog-Kind
+Bible-Catalog-Kind-of_nat x = elim (Nat-ble x 1) as (λ _. Bible-Catalog-Kind) [ false ↦ elim (Nat-ble x 2) as
+  (λ _. Bible-Catalog-Kind) [ false ↦ Kind-other-con | true ↦ Kind-spelling-con ] | true ↦ elim (Nat-ble
+  x 0) as (λ _. Bible-Catalog-Kind) [ false ↦ Kind-place-con | true ↦ Kind-people-con ] ]
+
+abbrev pub Bible-Catalog-Kind-cases_on {ℓu} : {motive : Bible-Catalog-Kind → Type ℓu} (t : Bible-Catalog-Kind)
+    (people : motive Kind-people-con) (place : motive Kind-place-con) (spelling : motive Kind-spelling-con) (other : motive
+    Kind-other-con) → motive t
+Bible-Catalog-Kind-cases_on {motive} t people place spelling other = elim t as (λ t1. motive t1) [ Kind-people-con ↦ people
+  | Kind-place-con ↦ place | Kind-spelling-con ↦ spelling | Kind-other-con ↦ other ]
+
+abbrev pub Bible-Catalog-Kind-ctor_idx : (x : Bible-Catalog-Kind) → ℕ
+Bible-Catalog-Kind-ctor_idx x = elim x as (λ _. ℕ) [ Kind-people-con ↦ 0 | Kind-place-con ↦ 1 | Kind-spelling-con ↦ 2
+  | Kind-other-con ↦ 3 ]
+
+abbrev pub Bible-Catalog-Kind-of_nat_ctor_idx : (x : Bible-Catalog-Kind) → ◌≡◌ {0} {A = Bible-Catalog-Kind}
+    (Bible-Catalog-Kind-of_nat (Bible-Catalog-Kind-ctor_idx x)) x
+Bible-Catalog-Kind-of_nat_ctor_idx = λ x. Bible-Catalog-Kind-cases_on {0} {motive = λ x1. ◌≡◌ {0} {A = Bible-Catalog-Kind}
+  (Bible-Catalog-Kind-of_nat (Bible-Catalog-Kind-ctor_idx x1)) x1} x (λ _. Kind-people-con) (λ _. Kind-place-con)
+  (λ _. Kind-spelling-con) (λ _. Kind-other-con)
+
+pub record Entry : Type 0 where
+  pub kind : Bible-Catalog-Kind
+  pub slug : String
+
+abbrev pub Entry-coded : Coded {0} Entry
+Entry-coded =
+  let s1 = Bible-Catalog-Kind × String in
+  let s2 = Σ_coded' {0, 0} Bible-Catalog-Kind (λ _. String) Bible-Catalog-Kind-coded (λ _. String-coded) in
+  record { code = λ s. ind_field {0, 0} s1 s2 (s.kind, s.slug); inj = λ s t p. J {0, 0} s1 (s.kind, s.slug) (λ w _. Id {0}
+  Entry s (record { kind = w.0; slug = w.1 })) (same_refl {0} Entry s) (t.kind, t.slug) (same_field {0, 0} s1 s2
+  (s.kind, s.slug) (t.kind, t.slug) p) }
+
+abbrev pub Entry-rec {ℓu} : {motive : Entry → Type ℓu} (mk : (kind : Bible-Catalog-Kind) → (slug : String) →
+    motive (record { kind = kind; slug = slug })) (t : Entry) → motive t
+Entry-rec {motive} mk t = mk t.kind t.slug
+
+abbrev pub sons_sceva : Entry
+sons_sceva =
+  let s1 : Char = Char-of_nat 115 in
+  record { kind = Kind-people-con; slug = String-of_list (List-cons-con s1 (List-cons-con (Char-of_nat 111) (List-cons-con
+  (Char-of_nat 110) (List-cons-con s1 (List-cons-con (Char-of_nat 45) (List-cons-con s1 (List-cons-con (Char-of_nat
+  99) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 118) (List-cons-con (Char-of_nat 97) List-nil-con)))))))))) }
+
+abbrev pub samaria : Entry
+samaria = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  114) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 97) List-nil-con))))))) }
+
+abbrev pub ananias_g0367i : Person
+ananias_g0367i =
+  let s1 : Char = Char-of_nat 105 in
+  let s2 : Char = Char-of_nat 97 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con s1 (List-cons-con (Char-of_nat 98)
+  (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con
+  s2 (List-cons-con (Char-of_nat 110) (List-cons-con s2 (List-cons-con (Char-of_nat 110) (List-cons-con s1 (List-cons-con
+  s2 (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat 103) (List-cons-con
+  (Char-of_nat 48) (List-cons-con (Char-of_nat 51) (List-cons-con (Char-of_nat 54) (List-cons-con (Char-of_nat 55)
+  (List-cons-con s1 List-nil-con)))))))))))))))))))) }
+
+abbrev pub paphos : Entry
+paphos = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat
+  97) (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat 111) (List-cons-con
+  (Char-of_nat 115) List-nil-con)))))) }
+
+abbrev pub Entry-cases_on {ℓu} : {motive : Entry → Type ℓu} (t : Entry) (mk : (kind : Bible-Catalog-Kind) →
+    (slug : String) → motive (record { kind = kind; slug = slug })) → motive t
+Entry-cases_on {motive} t mk = Entry-rec {ℓu} {motive = motive} (λ kind slug. mk kind slug) t
+
+abbrev pub Entry-NoConfusionType {ℓu} : (P : Type ℓu) (t t' : Entry) → Type ℓu
+Entry-NoConfusionType P t t' = (El (Eqᵖ {0} Bible-Catalog-Kind t.kind t'.kind) → El (Eqᵖ {0} String t.slug
+  t'.slug) → P) → P
+
+abbrev pub Entry-no_confusion {ℓu} : {P : Type ℓu} {t t' : Entry} (eq' : El (Eqᵖ {0} Entry t t')) → Entry-NoConfusionType {ℓu}
+    P t t'
+Entry-no_confusion {P} {t} {t'} eq' = Eq-ndrec {ℓu, 0} {α = Entry} ⦃cα = Entry-coded⦄ {a = t} {motive = λ t'1. Entry-NoConfusionType {ℓu}
+  P t t'1} (Entry-cases_on {ℓu} {motive = λ t1. Entry-NoConfusionType {ℓu} P t1 t1} t (λ kind slug k. k (≡ᵖ_intro {0}
+  Bible-Catalog-Kind kind kind (λ _. kind)) (≡ᵖ_intro {0} String slug slug (λ _. slug)))) {b = t'} eq'
+
+abbrev pub Entry-mk-no_confusion {ℓu} : {P : Type ℓu} {kind : Bible-Catalog-Kind} {slug : String} {kind' : Bible-Catalog-Kind}
+    {slug' : String} (eq' : El (Eqᵖ {0} Entry (record { kind = kind; slug = slug }) (record { kind = kind'; slug = slug' })))
+    (k : El (Eqᵖ {0} Bible-Catalog-Kind kind kind') → El (Eqᵖ {0} String slug slug') → P) → P
+Entry-mk-no_confusion {P} {kind} {slug} {kind'} {slug'} eq' k = id {ℓu} {α = P} (Entry-no_confusion {ℓu} {P = P}
+  {t = record { kind = kind; slug = slug }} {t' = record { kind = kind'; slug = slug' }} eq' k)
+
+abbrev pub inst_decidable_eq_entry-dec_eq-proof_2 : (a : Bible-Catalog-Kind) → (a' : String) → (b : String) →
+    (h : ◌≡◌ {0} {A = String} a' b → ⊥) → ◌≡◌ {0} {A = Entry} (record { kind = a; slug = a' })
+    (record { kind = a; slug = b }) → El Falseᵖ
+inst_decidable_eq_entry-dec_eq-proof_2 = λ a. λ a'. λ b. λ h. λ n. ⊥ᵖ_intro (Entry-mk-no_confusion {0}
+  {P = ⊥} {kind = a} {slug = a'} {kind' = a} {slug' = b} (≡ᵖ_intro {0} Entry (record { kind = a; slug = a' })
+  (record { kind = a; slug = b }) n) (λ _ slug_eq. h (≡ᵖ_elim {0} String String-coded a' b slug_eq)))
+
+abbrev pub gaius_g1050g : Person
+gaius_g1050g =
+  let s1 : Char = Char-of_nat 103 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con s1 (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat
+  117) (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 45) (List-cons-con s1 (List-cons-con (Char-of_nat
+  49) (List-cons-con (Char-of_nat 48) (List-cons-con (Char-of_nat 53) (List-cons-con (Char-of_nat 48) (List-cons-con
+  s1 List-nil-con)))))))))))))))))) }
+
+abbrev pub Bible-Catalog-asia : Entry
+Bible-Catalog-asia = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 97) (List-cons-con
+  (Char-of_nat 115) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 97) List-nil-con)))) }
+
+abbrev pub inst_decidable_eq_entry-dec_eq-proof_3 : (a : Bible-Catalog-Kind) → (a' : String) → (b : Bible-Catalog-Kind) →
+    (b' : String) → (h : ◌≡◌ {0} {A = Bible-Catalog-Kind} a b → ⊥) → ◌≡◌ {0} {A = Entry} (record {
+    kind = a; slug = a' }) (record { kind = b; slug = b' }) → El Falseᵖ
+inst_decidable_eq_entry-dec_eq-proof_3 = λ a. λ a'. λ b. λ b'. λ h. λ n. ⊥ᵖ_intro (Entry-mk-no_confusion {0}
+  {P = ⊥} {kind = a} {slug = a'} {kind' = b} {slug' = b'} (≡ᵖ_intro {0} Entry (record { kind = a; slug = a' })
+  (record { kind = b; slug = b' }) n) (λ kind_eq _. h (≡ᵖ_elim {0} Bible-Catalog-Kind Bible-Catalog-Kind-coded
+  a b kind_eq)))
+
+abbrev pub Bible-Catalog-mark : Person
+Bible-Catalog-mark = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat
+  105) (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 47) (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  114) (List-cons-con (Char-of_nat 107) List-nil-con)))))))))) }
+
+abbrev pub salamis : Entry
+salamis = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  109) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 115) List-nil-con))))))) }
+
+abbrev pub jesus : Person
+jesus = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 106) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 117) (List-cons-con (Char-of_nat 115) List-nil-con))))))))))) }
+
+abbrev pub manaen : Person
+manaen = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 110) List-nil-con)))))))))))) }
+
+abbrev pub herod : Person
+herod = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 114) (List-cons-con
+  (Char-of_nat 111) (List-cons-con (Char-of_nat 100) List-nil-con))))))))))) }
+
+abbrev pub Bible-Catalog-rome : Entry
+Bible-Catalog-rome = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 114) (List-cons-con
+  (Char-of_nat 111) (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat 101) List-nil-con)))) }
+
+abbrev pub caiaphas : Person
+caiaphas =
+  let s1 : Char = Char-of_nat 97 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 99) (List-cons-con s1 (List-cons-con (Char-of_nat 105) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 112) (List-cons-con (Char-of_nat 104) (List-cons-con s1 (List-cons-con (Char-of_nat 115) List-nil-con)))))))))))))) }
+
+abbrev pub peter : Person
+peter =
+  let s1 : Char = Char-of_nat 101 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con s1 (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 112) (List-cons-con s1 (List-cons-con (Char-of_nat 116) (List-cons-con s1 (List-cons-con (Char-of_nat
+  114) List-nil-con))))))))))) }
+
+abbrev pub inst_decidable_eq_kind-proof_2 : (x : Bible-Catalog-Kind) →
+    let s1 : ℕ = Bible-Catalog-Kind-ctor_idx x in
+    (y : Bible-Catalog-Kind) → (h : ◌≡◌ {0} {A = ℕ} s1 (Bible-Catalog-Kind-ctor_idx y) → ⊥) → ◌≡◌ {0}
+    {A = Bible-Catalog-Kind} x y → El Falseᵖ
+inst_decidable_eq_kind-proof_2 = λ x.
+  let s1 : ℕ = Bible-Catalog-Kind-ctor_idx x in
+  λ y. λ h. λ h1. ⊥ᵖ_intro ((coe 0 1 (i. (◌≡◌ {0} {A = ℕ} s1 (Bible-Catalog-Kind-ctor_idx (h1 i)) →
+  ⊥) → ⊥) (λ h2. h2 (λ _. s1))) h)
+
+abbrev pub inst_decidable_eq_kind : DecidableEq {0} Bible-Catalog-Kind
+inst_decidable_eq_kind = λ x y.
+  let s1 : ℕ = Bible-Catalog-Kind-ctor_idx x in
+  let s2 : Ω = Eqᵖ {0} Bible-Catalog-Kind x y in
+  let s3 : ℕ = Bible-Catalog-Kind-ctor_idx y in
+  let s4 : Ω = Eqᵖ {0} ℕ s1 s3 in
+  let s5 : Bible-Catalog-Kind = Bible-Catalog-Kind-of_nat s3 in
+  dite' {0} {α = Decidable s2} s4 ⦃h = inst_decidable_eq_nat s1 s3⦄ (λ h. Decidable-is_true {p = s2} (coe 0 1 (i. El
+  (Eqᵖ {0} Bible-Catalog-Kind x (Bible-Catalog-Kind-of_nat_ctor_idx y i))) (coe 0 1 (i. El (Eqᵖ {0} Bible-Catalog-Kind
+  (Bible-Catalog-Kind-of_nat_ctor_idx x i) s5)) (≡ᵖ_intro {0} Bible-Catalog-Kind (Bible-Catalog-Kind-of_nat
+  s1) s5 (λ i. Bible-Catalog-Kind-of_nat (≡ᵖ_elim {0} ℕ ℕ_coded s1 s3 h i)))))) (λ h. Decidable-is_false
+  {p = s2} (λ h1. ⊥ᵖ_elim (inst_decidable_eq_kind-proof_2 x y (λ x1. ¬ᵖ_elim s4 h (≡ᵖ_intro {0} ℕ
+  s1 s3 x1)) (≡ᵖ_elim {0} Bible-Catalog-Kind Bible-Catalog-Kind-coded x y h1))))
+
+abbrev pub inst_decidable_eq_entry-dec_eq-proof_1 : (a : Bible-Catalog-Kind) (a' : String) → El (Eqᵖ {0} Entry
+    (record { kind = a; slug = a' }) (record { kind = a; slug = a' }))
+inst_decidable_eq_entry-dec_eq-proof_1 a a' = ≡ᵖ_intro {0} Entry (record { kind = a; slug = a' }) (record {
+  kind = a; slug = a' }) (λ _. record { kind = a; slug = a' })
+
+abbrev pub inst_decidable_eq_entry-dec_eq : (x x' : Entry) → Decidable (Eqᵖ {0} Entry x x')
+inst_decidable_eq_entry-dec_eq x x' =
+  let s1 : Ω = Eqᵖ {0} Entry (record { kind = x.kind; slug = x.slug }) (record { kind = x'.kind; slug = x'.slug }) in
+  let s2 : Ω = Eqᵖ {0} Bible-Catalog-Kind x.kind x'.kind in
+  let s3 : Ω = Eqᵖ {0} Entry (record { kind = x.kind; slug = x.slug }) (record { kind = x.kind; slug = x'.slug }) in
+  let s4 : Ω = Eqᵖ {0} String x.slug x'.slug in
+  dite' {0} {α = Decidable s1} s2 ⦃h = inst_decidable_eq_kind x.kind x'.kind⦄ (Eq-ndrec {0, 0} {α = Bible-Catalog-Kind}
+  ⦃cα = Bible-Catalog-Kind-coded⦄ {a = x.kind} {motive = λ b. Decidable (Eqᵖ {0} Entry (record { kind = x.kind;
+  slug = x.slug }) (record { kind = b; slug = x'.slug }))} (dite' {0} {α = Decidable s3} s4 ⦃h = inst_decidable_eq_string
+  x.slug x'.slug⦄ (Eq-ndrec {0, 0} {α = String} ⦃cα = String-coded⦄ {a = x.slug} {motive = λ b. Decidable
+  (Eqᵖ {0} Entry (record { kind = x.kind; slug = x.slug }) (record { kind = x.kind; slug = b }))} (Decidable-is_true
+  {p = Eqᵖ {0} Entry (record { kind = x.kind; slug = x.slug }) (record { kind = x.kind; slug = x.slug })} (inst_decidable_eq_entry-dec_eq-proof_1
+  x.kind x.slug)) {b = x'.slug}) (λ h. Decidable-is_false {p = s3} (λ n. ⊥ᵖ_elim (inst_decidable_eq_entry-dec_eq-proof_2
+  x.kind x.slug x'.slug (λ x1. ¬ᵖ_elim s4 h (≡ᵖ_intro {0} String x.slug x'.slug x1)) (≡ᵖ_elim {0} Entry
+  Entry-coded (record { kind = x.kind; slug = x.slug }) (record { kind = x.kind; slug = x'.slug }) n))))) {b = x'.kind})
+  (λ h. Decidable-is_false {p = s1} (λ n. ⊥ᵖ_elim (inst_decidable_eq_entry-dec_eq-proof_3 x.kind x.slug x'.kind
+  x'.slug (λ x1. ¬ᵖ_elim s2 h (≡ᵖ_intro {0} Bible-Catalog-Kind x.kind x'.kind x1)) (≡ᵖ_elim {0} Entry
+  Entry-coded (record { kind = x.kind; slug = x.slug }) (record { kind = x'.kind; slug = x'.slug }) n))))
+
+abbrev pub inst_decidable_eq_entry : DecidableEq {0} Entry
+inst_decidable_eq_entry = inst_decidable_eq_entry-dec_eq
+
+abbrev pub antioch : Entry
+antioch = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  110) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 111) (List-cons-con
+  (Char-of_nat 99) (List-cons-con (Char-of_nat 104) List-nil-con))))))) }
+
+abbrev pub Bible-Catalog-saul : Person
+Bible-Catalog-saul = king_saul
+
+abbrev pub festus : Person
+festus = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 102) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 116) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 115) List-nil-con)))))))))))) }
+
+abbrev pub sergius_paulus : Person
+sergius_paulus =
+  let s1 : Char = Char-of_nat 115 in
+  let s2 : Char = Char-of_nat 117 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con s1 (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat
+  103) (List-cons-con (Char-of_nat 105) (List-cons-con s2 (List-cons-con s1 (List-cons-con (Char-of_nat 45) (List-cons-con
+  (Char-of_nat 112) (List-cons-con (Char-of_nat 97) (List-cons-con s2 (List-cons-con (Char-of_nat 108) (List-cons-con
+  s2 (List-cons-con s1 List-nil-con)))))))))))))))))))) }
+
+abbrev pub lucius : Person
+lucius = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 99) (List-cons-con
+  (Char-of_nat 105) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 115) List-nil-con)))))))))))) }
+
+abbrev pub tarsus : Entry
+tarsus = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat
+  97) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 117) (List-cons-con
+  (Char-of_nat 115) List-nil-con)))))) }
+
+abbrev pub jerusalem : Entry
+jerusalem = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 106) (List-cons-con
+  (Char-of_nat 101) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat
+  115) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 109) List-nil-con))))))))) }
+
+abbrev pub ananias_g0367g : Person
+ananias_g0367g =
+  let s1 : Char = Char-of_nat 97 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con s1 (List-cons-con (Char-of_nat 110) (List-cons-con s1 (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 105) (List-cons-con s1 (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 45) (List-cons-con
+  (Char-of_nat 103) (List-cons-con (Char-of_nat 48) (List-cons-con (Char-of_nat 51) (List-cons-con (Char-of_nat
+  54) (List-cons-con (Char-of_nat 55) (List-cons-con (Char-of_nat 103) List-nil-con)))))))))))))))))))) }
+
+abbrev pub drusilla : Person
+drusilla =
+  let s1 : Char = Char-of_nat 108 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con s1 (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 100) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat
+  115) (List-cons-con (Char-of_nat 105) (List-cons-con s1 (List-cons-con s1 (List-cons-con (Char-of_nat 97) List-nil-con)))))))))))))) }
+
+abbrev pub judea : Entry
+judea = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 106) (List-cons-con (Char-of_nat
+  117) (List-cons-con (Char-of_nat 100) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 97) List-nil-con))))) }
+
+abbrev pub alexander_g0223i : Person
+alexander_g0223i =
+  let s1 : Char = Char-of_nat 101 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con s1 (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 108) (List-cons-con s1 (List-cons-con (Char-of_nat 120) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 100) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 114) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat 103) (List-cons-con (Char-of_nat
+  48) (List-cons-con (Char-of_nat 50) (List-cons-con (Char-of_nat 50) (List-cons-con (Char-of_nat 51) (List-cons-con
+  (Char-of_nat 105) List-nil-con)))))))))))))))))))))) }
+
+abbrev pub ananias : Person
+ananias =
+  let s1 : Char = Char-of_nat 97 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con s1 (List-cons-con (Char-of_nat 110) (List-cons-con s1 (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 105) (List-cons-con s1 (List-cons-con (Char-of_nat 115) List-nil-con))))))))))))) }
+
+abbrev pub gamaliel_g1059 : Person
+gamaliel_g1059 =
+  let s1 : Char = Char-of_nat 108 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con s1 (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 103) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat
+  97) (List-cons-con s1 (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 101) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 45) (List-cons-con (Char-of_nat 103) (List-cons-con (Char-of_nat 49) (List-cons-con (Char-of_nat
+  48) (List-cons-con (Char-of_nat 53) (List-cons-con (Char-of_nat 57) List-nil-con)))))))))))))))))))) }
+
+abbrev pub sadducee : Entry
+sadducee = record { kind = Kind-people-con; slug = String-of_list (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 100) (List-cons-con (Char-of_nat 100) (List-cons-con (Char-of_nat
+  117) (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 101) List-nil-con)))))))) }
+
+abbrev pub israel : Person
+israel = jacob
+
+abbrev pub seleucia : Entry
+seleucia = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 101) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  117) (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 97) List-nil-con)))))))) }
+
+abbrev pub macedonia : Entry
+macedonia = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 109) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  100) (List-cons-con (Char-of_nat 111) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 97) List-nil-con))))))))) }
+
+abbrev pub lysias : Person
+lysias = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 121) (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 105) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 115) List-nil-con)))))))))))) }
+
+abbrev pub cyrene : Entry
+cyrene = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat
+  121) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 101) List-nil-con)))))) }
+
+abbrev pub john_g2491i : Person
+john_g2491i = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 106) (List-cons-con (Char-of_nat 111) (List-cons-con (Char-of_nat 104) (List-cons-con
+  (Char-of_nat 110) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat 103) (List-cons-con (Char-of_nat
+  50) (List-cons-con (Char-of_nat 52) (List-cons-con (Char-of_nat 57) (List-cons-con (Char-of_nat 49) (List-cons-con
+  (Char-of_nat 105) List-nil-con))))))))))))))))) }
+
+abbrev pub caesarea : Entry
+caesarea =
+  let s1 : Char = Char-of_nat 97 in
+  record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 99) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 101) (List-cons-con (Char-of_nat 115) (List-cons-con s1 (List-cons-con (Char-of_nat 114) (List-cons-con
+  (Char-of_nat 101) (List-cons-con s1 List-nil-con)))))))) }
+
+abbrev pub Bible-Catalog-zeus : Entry
+Bible-Catalog-zeus = record { kind = Kind-other-con; slug = String-of_list (List-cons-con (Char-of_nat 122) (List-cons-con
+  (Char-of_nat 101) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 115) List-nil-con)))) }
+
+abbrev pub felix : Person
+felix = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 102) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 108) (List-cons-con
+  (Char-of_nat 105) (List-cons-con (Char-of_nat 120) List-nil-con))))))))))) }
+
+abbrev pub judas_g2455l : Person
+judas_g2455l = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 106) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 100) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat
+  103) (List-cons-con (Char-of_nat 50) (List-cons-con (Char-of_nat 52) (List-cons-con (Char-of_nat 53) (List-cons-con
+  (Char-of_nat 53) (List-cons-con (Char-of_nat 108) List-nil-con)))))))))))))))))) }
+
+abbrev pub galilee : Entry
+galilee = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 103) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat
+  108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 101) List-nil-con))))))) }
+
+abbrev pub david : Person
+david = king_david
+
+abbrev pub Bible-Catalog-john : Person
+Bible-Catalog-john = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat
+  105) (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 47) (List-cons-con (Char-of_nat 106) (List-cons-con (Char-of_nat 111) (List-cons-con (Char-of_nat
+  104) (List-cons-con (Char-of_nat 110) List-nil-con)))))))))) }
+
+abbrev pub artemis : Entry
+artemis = record { kind = Kind-other-con; slug = String-of_list (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  114) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 109) (List-cons-con
+  (Char-of_nat 105) (List-cons-con (Char-of_nat 115) List-nil-con))))))) }
+
+abbrev pub Bible-Catalog-judah : Person
+Bible-Catalog-judah = Talmud-Catalog-judah
+
+abbrev pub demetrius : Person
+demetrius =
+  let s1 : Char = Char-of_nat 101 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con s1 (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 100) (List-cons-con s1 (List-cons-con (Char-of_nat 109) (List-cons-con s1 (List-cons-con (Char-of_nat
+  116) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 117) (List-cons-con
+  (Char-of_nat 115) List-nil-con))))))))))))))) }
+
+abbrev pub erastus : Person
+erastus = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 97) (List-cons-con
+  (Char-of_nat 115) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat
+  115) List-nil-con))))))))))))) }
+
+abbrev pub bar_jesus : Person
+bar_jesus =
+  let s1 : Char = Char-of_nat 98 in
+  record { slug = String-of_list (List-cons-con s1 (List-cons-con (Char-of_nat 105) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat
+  106) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 117) (List-cons-con
+  (Char-of_nat 115) List-nil-con))))))))))))))) }
+
+abbrev pub timothy : Person
+timothy = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 109) (List-cons-con
+  (Char-of_nat 111) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat
+  121) List-nil-con))))))))))))) }
+
+abbrev pub Bible-Catalog-barnabas : Person
+Bible-Catalog-barnabas =
+  let s1 : Char = Char-of_nat 98 in
+  let s2 : Char = Char-of_nat 97 in
+  record { slug = String-of_list (List-cons-con s1 (List-cons-con (Char-of_nat 105) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con s1 (List-cons-con
+  s2 (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 110) (List-cons-con s2 (List-cons-con s1 (List-cons-con
+  s2 (List-cons-con (Char-of_nat 115) List-nil-con)))))))))))))) }
+
+abbrev pub simeon_g4826i : Person
+simeon_g4826i =
+  let s1 : Char = Char-of_nat 105 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con s1 (List-cons-con (Char-of_nat 98)
+  (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 115) (List-cons-con s1 (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 111) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat
+  103) (List-cons-con (Char-of_nat 52) (List-cons-con (Char-of_nat 56) (List-cons-con (Char-of_nat 50) (List-cons-con
+  (Char-of_nat 54) (List-cons-con s1 List-nil-con))))))))))))))))))) }
+
+abbrev pub pisidia : Entry
+pisidia = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 112) (List-cons-con
+  (Char-of_nat 105) (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat
+  100) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 97) List-nil-con))))))) }
+
+abbrev pub john_g2491h : Person
+john_g2491h = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 106) (List-cons-con (Char-of_nat 111) (List-cons-con (Char-of_nat 104) (List-cons-con
+  (Char-of_nat 110) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat 103) (List-cons-con (Char-of_nat
+  50) (List-cons-con (Char-of_nat 52) (List-cons-con (Char-of_nat 57) (List-cons-con (Char-of_nat 49) (List-cons-con
+  (Char-of_nat 104) List-nil-con))))))))))))))))) }
+
+abbrev pub cilicia : Entry
+cilicia = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat
+  105) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 99) (List-cons-con
+  (Char-of_nat 105) (List-cons-con (Char-of_nat 97) List-nil-con))))))) }
+
+abbrev pub perga : Entry
+perga = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat
+  101) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 103) (List-cons-con (Char-of_nat 97) List-nil-con))))) }
+
+abbrev pub pamphylia : Entry
+pamphylia = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 112) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat
+  104) (List-cons-con (Char-of_nat 121) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 97) List-nil-con))))))))) }
+
+abbrev pub stephen : Person
+stephen =
+  let s1 : Char = Char-of_nat 101 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con s1 (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 115) (List-cons-con (Char-of_nat 116) (List-cons-con s1 (List-cons-con (Char-of_nat 112) (List-cons-con
+  (Char-of_nat 104) (List-cons-con s1 (List-cons-con (Char-of_nat 110) List-nil-con))))))))))))) }
+
+abbrev pub damascus : Entry
+damascus = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 100) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 109) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  115) (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 115) List-nil-con)))))))) }
+
+abbrev pub aristarchus : Person
+aristarchus = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 115) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  114) (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat 117) (List-cons-con
+  (Char-of_nat 115) List-nil-con))))))))))))))))) }
+
+abbrev pub annas : Person
+annas = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 115) List-nil-con))))))))))) }
+
+abbrev pub man_beautiful_gate : Person
+man_beautiful_gate =
+  let s1 : Char = Char-of_nat 98 in
+  let s2 : Char = Char-of_nat 101 in
+  let s3 : Char = Char-of_nat 97 in
+  record { slug = String-of_list (List-cons-con s1 (List-cons-con (Char-of_nat 105) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 108) (List-cons-con s2 (List-cons-con (Char-of_nat 47) (List-cons-con (Char-of_nat 109) (List-cons-con
+  s3 (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 45) (List-cons-con s1 (List-cons-con s2 (List-cons-con
+  s3 (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 102) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat
+  45) (List-cons-con (Char-of_nat 103) (List-cons-con s3 (List-cons-con (Char-of_nat 116) (List-cons-con s2 List-nil-con)))))))))))))))))))))))) }
+
+abbrev pub apollos : Person
+apollos =
+  let s1 : Char = Char-of_nat 108 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con s1 (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat 111) (List-cons-con s1 (List-cons-con
+  s1 (List-cons-con (Char-of_nat 111) (List-cons-con (Char-of_nat 115) List-nil-con))))))))))))) }
+
+abbrev pub ephesus : Entry
+ephesus = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 112) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  115) (List-cons-con (Char-of_nat 117) (List-cons-con (Char-of_nat 115) List-nil-con))))))) }
+
+abbrev pub tertullus : Person
+tertullus =
+  let s1 : Char = Char-of_nat 108 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con s1 (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 116) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat
+  116) (List-cons-con (Char-of_nat 117) (List-cons-con s1 (List-cons-con s1 (List-cons-con (Char-of_nat 117) (List-cons-con
+  (Char-of_nat 115) List-nil-con))))))))))))))) }
+
+abbrev pub sceva : Person
+sceva = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 118) (List-cons-con (Char-of_nat 97) List-nil-con))))))))))) }
+
+abbrev pub gentile : Entry
+gentile = record { kind = Kind-people-con; slug = String-of_list (List-cons-con (Char-of_nat 103) (List-cons-con
+  (Char-of_nat 101) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat
+  105) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) List-nil-con))))))) }
+
+abbrev pub alexander_g0223h : Person
+alexander_g0223h =
+  let s1 : Char = Char-of_nat 101 in
+  record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con s1 (List-cons-con (Char-of_nat 47) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 108) (List-cons-con s1 (List-cons-con (Char-of_nat 120) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 100) (List-cons-con s1 (List-cons-con
+  (Char-of_nat 114) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat 103) (List-cons-con (Char-of_nat
+  48) (List-cons-con (Char-of_nat 50) (List-cons-con (Char-of_nat 50) (List-cons-con (Char-of_nat 51) (List-cons-con
+  (Char-of_nat 104) List-nil-con)))))))))))))))))))))) }
+
+abbrev pub nazareth : Entry
+nazareth = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 122) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  114) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 104) List-nil-con)))))))) }
+
+abbrev pub tribe_levi : Entry
+tribe_levi = record { kind = Kind-people-con; slug = String-of_list (List-cons-con (Char-of_nat 116) (List-cons-con
+  (Char-of_nat 114) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat
+  101) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 118) (List-cons-con (Char-of_nat 105) List-nil-con)))))))))) }
+
+abbrev pub achaia : Entry
+achaia = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  99) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 97) List-nil-con)))))) }
+
+abbrev pub corinth : Entry
+corinth = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat
+  111) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 116) (List-cons-con (Char-of_nat 104) List-nil-con))))))) }
+
+abbrev pub greeks_nt : Entry
+greeks_nt = record { kind = Kind-people-con; slug = String-of_list (List-cons-con (Char-of_nat 103) (List-cons-con
+  (Char-of_nat 114) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  107) (List-cons-con (Char-of_nat 115) (List-cons-con (Char-of_nat 45) (List-cons-con (Char-of_nat 110) (List-cons-con
+  (Char-of_nat 116) List-nil-con))))))))) }
+
+abbrev pub straight : Entry
+straight = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 115) (List-cons-con
+  (Char-of_nat 116) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat
+  105) (List-cons-con (Char-of_nat 103) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat 116) List-nil-con)))))))) }
+
+abbrev pub antioch_g0490h : Entry
+antioch_g0490h = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 97) (List-cons-con
+  (Char-of_nat 110) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat
+  111) (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat 104) (List-cons-con (Char-of_nat 45) (List-cons-con
+  (Char-of_nat 103) (List-cons-con (Char-of_nat 48) (List-cons-con (Char-of_nat 52) (List-cons-con (Char-of_nat
+  57) (List-cons-con (Char-of_nat 48) (List-cons-con (Char-of_nat 104) List-nil-con)))))))))))))) }
+
+abbrev pub pilate : Person
+pilate = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 108) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 101) List-nil-con)))))))))))) }
+
+abbrev pub cyprus : Entry
+cyprus = record { kind = Kind-place-con; slug = String-of_list (List-cons-con (Char-of_nat 99) (List-cons-con (Char-of_nat
+  121) (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 117) (List-cons-con
+  (Char-of_nat 115) List-nil-con)))))) }
+
+abbrev pub tyrannus : Person
+tyrannus = record { slug = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 121) (List-cons-con (Char-of_nat 114) (List-cons-con
+  (Char-of_nat 97) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat 110) (List-cons-con (Char-of_nat
+  117) (List-cons-con (Char-of_nat 115) List-nil-con)))))))))))))) }

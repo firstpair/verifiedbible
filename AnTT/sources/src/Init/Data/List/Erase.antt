@@ -1,0 +1,753 @@
+from ml.Base.Cases use by_cases, ex_rec, ex_recᵖ, path-prop, trunc-prop, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, true, ℕ
+from ml.Base.Explicit use Andᵖ, El-coded', Eqᵖ, Existsᵖ, Falseᵖ, Notᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ∀ᵖ_elim, ∀ᵖ_intro, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊥ᵖ_elim, ⊥ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Ne-symm, congr_fun', eq_of_heq, eq_self, no_confusion_of_nat
+from ml.Base.Logic use Allᵖ, HEqᵖ
+from ml.Base.Notation use Membership
+from ml.Base.Primitives use And-intro, Exists-intro, HEq-refl, funext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∃ᵖ_of
+from ml.Init.Core use BEq-rfl, Bool-of_not_eq_true, LawfulBEq, beq_iff_eq-simp_1, ite-eq_right
+from ml.Init.Data.BEq use inst_equiv_b_eq_of_lawful_b_eq
+from ml.Init.Data.Bool use Bool-false_eq_true
+from ml.Init.Data.List.Basic use List-Mem, List-Mem-cases_on, List-Mem-head, List-Mem-tail, List-Memᵖ, List-cons-append, List-erase, List-erase-cons, List-erase_p, List-inst_membership
+from ml.Init.Data.List.Lemmas use List-forall_mem-cons, List-forall_mem-nil
+from ml.Init.Prelude use BEq, List, List-Below, List-append, List-brec_on, List-cases_on, List-coded, List-cons-con, List-cons-no_confusion, List-ctor_idx, List-nil-con, inst_decidable_eq_bool
+from ml.Init.SimpLemmas use beq_self_eq_true, ite-eq_left_of_eq_true, ite-eq_right_of_eq_false
+from std.Path use ◌≡◌
+
+abbrev pub List-erase_p-cons_of_pos {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (a : α) → (l : s1) → (p : α → Bool) → (h : ◌≡◌ {0} {A = Bool}
+    (p a) true) → ◌≡◌ {ℓu_1} {A = s1} (List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ p (List-cons-con
+    a l)) l
+List-erase_p-cons_of_pos = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα. λ a. λ l. λ p. λ h.
+  let s2 : Ω = Eqᵖ {0} Bool (p a) true in
+  coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} (ite-eq_left_of_eq_true {ℓu_1} s1 (List-coded {ℓu_1} {α = α} ⦃cα = cα⦄)
+  s2 (inst_decidable_eq_bool (p a) true) l (List-cons-con a (List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ p l))
+  (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s2 (eq_self {0} {α = Bool} true i1)) (λ i1. Eqᵖ {0} Bool (h i1) true))
+  i) l) (λ _. l)
+
+abbrev pub List-exists_erase-eq-match_1_1 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 = s1 → Ω in
+    let s3 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s4 : s1 → α → Ω = s3.mem in
+    let s5 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s3⦄ in
+    (cα : Coded {ℓu_1} α) →
+    let s6 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (i1 : BEq {ℓu_1} α) → (a : α) → (l : s1) →
+    let s7 : s1 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ (i1.beq a) l in
+    let s8 : α → Ω = λ a1. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1}
+    α (λ b. Allᵖ {0} (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b) true)))) (Andᵖ (Eqᵖ {0}
+    Bool (i1.beq a a1) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1
+    s7 (s6 l₁ l₂)))))) in
+    (motive : El (Existsᵖ {ℓu_1} α s8) → Ω) → (x : ∥◌∥₁ {ℓu_1} ((a1 : α) × ∥◌∥₁ {ℓu_1}
+    ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂ : s1) × (((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool}
+    (i1.beq a b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (i1.beq a a1) true) × ((◌≡◌ {ℓu_1} {A = s1}
+    l (s6 l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1} {A = s1} s7 (s6 l₁ l₂)))))))) →
+    let s9 = El (motive (∃ᵖ_intro {ℓu_1, ℓu_1} α s8 (λ a1. ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1}
+    ((l₂ : s1) × (((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → ⊥) × ((◌≡◌ {0}
+    {A = Bool} (i1.beq a a1) true) × ((◌≡◌ {ℓu_1} {A = s1} l (s6 l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1}
+    {A = s1} s7 (s6 l₁ l₂))))))) (λ a1 x1.
+    let s10 : Bool = i1.beq a a1 in
+    let s11 : Ω = Eqᵖ {0} Bool s10 true in
+    let s12 = ◌≡◌ {0} {A = Bool} s10 true in
+    ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+    (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b) true)))) (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1
+    l (s6 l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₁ l₂)))))) (λ l₁. ∥◌∥₁ {ℓu_1}
+    ((l₂ : s1) × (((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → ⊥) × (s12 ×
+    ((◌≡◌ {ℓu_1} {A = s1} l (s6 l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1} {A = s1} s7 (s6 l₁
+    l₂)))))) (λ l₁ x2.
+    let s13 : Ω = Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a
+    b) true))) in
+    ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₂. Andᵖ s13 (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₁ (List-cons-con
+    a1 l₂))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₁ l₂))))) (λ l₂. ((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool}
+    (i1.beq a b) true → ⊥) × (s12 × ((◌≡◌ {ℓu_1} {A = s1} l (s6 l₁ (List-cons-con a1 l₂))) ×
+    ◌≡◌ {ℓu_1} {A = s1} s7 (s6 l₁ l₂)))) (λ l₂ x3.
+    let s14 : s1 = s6 l₁ (List-cons-con a1 l₂) in
+    let s15 : Ω = Eqᵖ {ℓu_1} s1 l s14 in
+    let s16 : s1 = s6 l₁ l₂ in
+    let s17 : Ω = Eqᵖ {ℓu_1} s1 s7 s16 in
+    let s18 : Ω = Andᵖ s15 s17 in
+    ∧ᵖ_intro s13 (Andᵖ s11 s18) (∀ᵖ_intro {ℓu_1} α (λ b. Allᵖ {0} (El (s4 l₁ b)) (λ _. Notᵖ
+    (Eqᵖ {0} Bool (i1.beq a b) true))) (λ b.
+    let s19 : Ω = Eqᵖ {0} Bool (i1.beq a b) true in
+    ∀ᵖ_intro {0} (El (s4 l₁ b)) (λ _. Notᵖ s19) (λ a2. ¬ᵖ_intro s19 (λ x4. x3.0 b (record { out = a2 })
+    (≡ᵖ_elim {0} Bool Bool-coded (i1.beq a b) true x4))))) (∧ᵖ_intro s11 s18 (≡ᵖ_intro {0} Bool s10
+    true x3.1.0) (∧ᵖ_intro s15 s17 (≡ᵖ_intro {ℓu_1} s1 l s14 x3.1.1.0) (≡ᵖ_intro {ℓu_1} s1 s7 s16
+    x3.1.1.1)))) x2) x1) x)) in
+    (h_1 : (w : α) →
+    let s10 : Bool = i1.beq a w in
+    let s11 : Ω = Eqᵖ {0} Bool s10 true in
+    let s12 : s2 = λ l₂. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s4
+    l₂ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b) true)))) (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₂
+    (List-cons-con w l₂1))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₂ l₂1))))) in
+    (l₂ : s1) →
+    let s13 : Ω = Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s4 l₂ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a
+    b) true))) in
+    let s14 : s2 = λ l₂1. Andᵖ s13 (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₂ (List-cons-con w l₂1)))
+    (Eqᵖ {ℓu_1} s1 s7 (s6 l₂ l₂1)))) in
+    (l₂1 : s1) →
+    let s15 : s1 = s6 l₂ (List-cons-con w l₂1) in
+    let s16 : s1 = s6 l₂ l₂1 in
+    let s17 : Ω = Eqᵖ {ℓu_1} s1 l s15 in
+    let s18 : Ω = Eqᵖ {ℓu_1} s1 s7 s16 in
+    let s19 : Ω = Andᵖ s17 s18 in
+    let s20 : Ω = Andᵖ s11 s19 in
+    (h₁ : (b : α) → s5 l₂ b → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → ⊥) → (e : ◌≡◌ {0}
+    {A = Bool} s10 true) → (h₂ : ◌≡◌ {ℓu_1} {A = s1} l s15) → (h₃ : ◌≡◌ {ℓu_1} {A = s1}
+    s7 s16) →
+    let s21 : (El s17) × El s18 = And-intro {a = s17} {b = s18} (≡ᵖ_intro {ℓu_1} s1 l s15 h₂) (≡ᵖ_intro {ℓu_1}
+    s1 s7 s16 h₃) in
+    let s22 : (El s11) × El s19 = And-intro {a = s11} {b = s19} (≡ᵖ_intro {0} Bool s10 true e) (∧ᵖ_intro
+    s17 s18 s21.0 s21.1) in
+    let s23 : (El s13) × El s20 = And-intro {a = s13} {b = s20} (∀ᵖ_intro {ℓu_1} α (λ b. Allᵖ {0} (El
+    (s4 l₂ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b) true))) (λ b.
+    let s24 : Ω = Eqᵖ {0} Bool (i1.beq a b) true in
+    ∀ᵖ_intro {0} (El (s4 l₂ b)) (λ _. Notᵖ s24) (λ a1. ¬ᵖ_intro s24 (λ x1. h₁ b (record { out = a1 })
+    (≡ᵖ_elim {0} Bool Bool-coded (i1.beq a b) true x1))))) (∧ᵖ_intro s11 s19 s22.0 s22.1) in
+    El (motive (∃ᵖ_intro {ℓu_1, 0} α s8 (λ a1. El (Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1
+    (λ l₂2. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq
+    a b) true)))) (Andᵖ (Eqᵖ {0} Bool (i1.beq a a1) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₁ (List-cons-con
+    a1 l₂2))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₁ l₂2)))))))) (λ _ x1. x1) (Exists-intro {ℓu_1} {α = α} {p = s8}
+    w (∃ᵖ_intro {ℓu_1, 0} s1 s12 (λ l₂2. El (Existsᵖ {ℓu_1} s1 (λ l₂3. Andᵖ (Allᵖ {ℓu_1} α
+    (λ b. Allᵖ {0} (El (s4 l₂2 b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b) true)))) (Andᵖ s11 (Andᵖ
+    (Eqᵖ {ℓu_1} s1 l (s6 l₂2 (List-cons-con w l₂3))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₂2 l₂3))))))) (λ _ x1. x1)
+    (Exists-intro {ℓu_1} {α = s1} {p = s12} l₂ (∃ᵖ_intro {ℓu_1, 0} s1 s14 (λ l₂2. El (Andᵖ s13 (Andᵖ
+    s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₂ (List-cons-con w l₂2))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₂ l₂2))))))
+    (λ _ x1. x1) (Exists-intro {ℓu_1} {α = s1} {p = s14} l₂1 (∧ᵖ_intro s13 s20 s23.0 s23.1))))))))) →
+    s9
+List-exists_erase-eq-match_1_1 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 = s1 → Ω in
+  let s3 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s4 : s1 → α → Ω = s3.mem in
+  let s5 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s3⦄ in
+  λ cα.
+  let s6 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ i1. λ a. λ l.
+  let s7 : s1 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ (i1.beq a) l in
+  let s8 : α → Ω = λ a1. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1}
+  α (λ b. Allᵖ {0} (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b) true)))) (Andᵖ (Eqᵖ {0} Bool
+  (i1.beq a a1) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1 s7 (s6
+  l₁ l₂)))))) in
+  λ motive. λ x.
+  let s9 = El (motive (∃ᵖ_intro {ℓu_1, ℓu_1} α s8 (λ a1. ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1}
+  ((l₂ : s1) × (((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → ⊥) × ((◌≡◌ {0}
+  {A = Bool} (i1.beq a a1) true) × ((◌≡◌ {ℓu_1} {A = s1} l (s6 l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1}
+  {A = s1} s7 (s6 l₁ l₂))))))) (λ a1 x1.
+  let s10 : Bool = i1.beq a a1 in
+  let s11 : Ω = Eqᵖ {0} Bool s10 true in
+  let s12 = ◌≡◌ {0} {A = Bool} s10 true in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b) true)))) (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l
+  (s6 l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₁ l₂)))))) (λ l₁. ∥◌∥₁ {ℓu_1} ((l₂ : s1) ×
+  (((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → ⊥) × (s12 × ((◌≡◌ {ℓu_1}
+  {A = s1} l (s6 l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1} {A = s1} s7 (s6 l₁ l₂)))))) (λ l₁ x2.
+  let s13 : Ω = Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (i1.beq a b)
+  true))) in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₂. Andᵖ s13 (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l (s6 l₁ (List-cons-con
+  a1 l₂))) (Eqᵖ {ℓu_1} s1 s7 (s6 l₁ l₂))))) (λ l₂. ((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool}
+  (i1.beq a b) true → ⊥) × (s12 × ((◌≡◌ {ℓu_1} {A = s1} l (s6 l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1}
+  {A = s1} s7 (s6 l₁ l₂)))) (λ l₂ x3.
+  let s14 : s1 = s6 l₁ (List-cons-con a1 l₂) in
+  let s15 : Ω = Eqᵖ {ℓu_1} s1 l s14 in
+  let s16 : s1 = s6 l₁ l₂ in
+  let s17 : Ω = Eqᵖ {ℓu_1} s1 s7 s16 in
+  let s18 : Ω = Andᵖ s15 s17 in
+  ∧ᵖ_intro s13 (Andᵖ s11 s18) (∀ᵖ_intro {ℓu_1} α (λ b. Allᵖ {0} (El (s4 l₁ b)) (λ _. Notᵖ (Eqᵖ {0}
+  Bool (i1.beq a b) true))) (λ b.
+  let s19 : Ω = Eqᵖ {0} Bool (i1.beq a b) true in
+  ∀ᵖ_intro {0} (El (s4 l₁ b)) (λ _. Notᵖ s19) (λ a2. ¬ᵖ_intro s19 (λ x4. x3.0 b (record { out = a2 })
+  (≡ᵖ_elim {0} Bool Bool-coded (i1.beq a b) true x4))))) (∧ᵖ_intro s11 s18 (≡ᵖ_intro {0} Bool s10 true
+  x3.1.0) (∧ᵖ_intro s15 s17 (≡ᵖ_intro {ℓu_1} s1 l s14 x3.1.1.0) (≡ᵖ_intro {ℓu_1} s1 s7 s16 x3.1.1.1))))
+  x2) x1) x)) in
+  λ h_1. ex_rec {ℓu_1, ℓu_1, 0} α (λ a1. ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂ : s1) ×
+  (((b : α) → s5 l₁ b → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → ⊥) × ((◌≡◌ {0} {A = Bool}
+  (i1.beq a a1) true) × ((◌≡◌ {ℓu_1} {A = s1} l (s6 l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1}
+  {A = s1} s7 (s6 l₁ l₂))))))) s9 (λ x1 _ _. x1) x (λ b h.
+  let s10 = ◌≡◌ {0} {A = Bool} (i1.beq a b) true in
+  ex_rec {ℓu_1, ℓu_1, 0} s1 (λ l₁. ∥◌∥₁ {ℓu_1} ((w : s1) × (((b1 : α) → s5 l₁ b1 → ◌≡◌ {0}
+  {A = Bool} (i1.beq a b1) true → ⊥) × (s10 × ((◌≡◌ {ℓu_1} {A = s1} l (s6 l₁ (List-cons-con b w))) ×
+  ◌≡◌ {ℓu_1} {A = s1} s7 (s6 l₁ w)))))) s9 (λ x1 _ _. x1) h (λ w h1. ex_rec {ℓu_1, ℓu_1, 0} s1 (λ l₂. ((b1 : α) →
+  s5 w b1 → ◌≡◌ {0} {A = Bool} (i1.beq a b1) true → ⊥) × (s10 × ((◌≡◌ {ℓu_1} {A = s1} l (s6
+  w (List-cons-con b l₂))) × ◌≡◌ {ℓu_1} {A = s1} s7 (s6 w l₂)))) s9 (λ x1 _ _. x1) h1 (λ w1 h2. h_1
+  b w w1 h2.0 h2.1.0 h2.1.1.0 h2.1.1.1)))
+
+abbrev pub List-erase_p-cons_of_neg {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (a : α) → (l : s1) → (p : α → Bool) →
+    let s2 : s1 = List-cons-con a (List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ p l) in
+    (h : ◌≡◌ {0} {A = Bool} (p a) true → ⊥) → ◌≡◌ {ℓu_1} {A = s1} (List-erase_p {ℓu_1} {α = α}
+    ⦃cα = cα⦄ p (List-cons-con a l)) s2
+List-erase_p-cons_of_neg = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα. λ a. λ l. λ p.
+  let s2 : s1 = List-cons-con a (List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ p l) in
+  λ h.
+  let s3 : Ω = Eqᵖ {0} Bool (p a) true in
+  coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} (ite-eq_right_of_eq_false {ℓu_1} s1 (List-coded {ℓu_1} {α = α} ⦃cα = cα⦄)
+  s3 (inst_decidable_eq_bool (p a) true) l s2 (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s3 (Bool-false_eq_true i1)) (λ i1. Eqᵖ {0}
+  Bool (Bool-of_not_eq_true (p a) h i1) true)) i) s2) (λ _. s2)
+
+abbrev pub List-exists_of_erase_p-f {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 : s1 → α → Ω = s2.mem in
+    let s4 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+    (cα : Coded {ℓu_1} α) →
+    let s5 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    let s6 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (p : α → Bool) → (x : s1) → (f : List-Below {0, ℓu_1} {α = α} {motive = λ x1. El (Allᵖ {ℓu_1}
+    α (λ x2. Allᵖ {0} (El (s3 x1 x2)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p x2) true)) (λ _. Existsᵖ {ℓu_1}
+    α (λ x3. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+    (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p x3) true) (Andᵖ (Eqᵖ {ℓu_1}
+    s1 x1 (s5 l₁ (List-cons-con x3 l₂))) (Eqᵖ {ℓu_1} s1 (s6 p x1) (s5 l₁ l₂)))))))))))} ⦃cmotive = λ x1. El-coded'
+    (Allᵖ {ℓu_1} α (λ x2. Allᵖ {0} (El (s3 x1 x2)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p x2) true)) (λ _. Existsᵖ {ℓu_1}
+    α (λ x3. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+    (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p x3) true) (Andᵖ (Eqᵖ {ℓu_1}
+    s1 x1 (s5 l₁ (List-cons-con x3 l₂))) (Eqᵖ {ℓu_1} s1 (s6 p x1) (s5 l₁ l₂)))))))))))⦄ x) → (x' : α) →
+    (x'' : s4 x x') → (x''' : ◌≡◌ {0} {A = Bool} (p x') true) → ∥◌∥₁ {ℓu_1} ((x1 : α) × ∥◌∥₁ {ℓu_1}
+    ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂ : s1) × (((b : α) → s4 l₁ b → ◌≡◌ {0} {A = Bool}
+    (p b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p x1) true) × ((◌≡◌ {ℓu_1} {A = s1} x (s5 l₁ (List-cons-con
+    x1 l₂))) × ◌≡◌ {ℓu_1} {A = s1} (s6 p x) (s5 l₁ l₂)))))))
+List-exists_of_erase_p-f = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 : s1 → α → Ω = s2.mem in
+  let s4 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  λ cα.
+  let s5 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  let s6 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ p. λ x. λ f. λ x'. λ x''. λ x'''.
+  let s7 = List-Memᵖ {ℓu_1} {α = α} in
+  let s8 : s1 → ℕ = List-ctor_idx {ℓu_1} {α = α} in
+  let s9 = λ (a : α) (a1 : α) (l₁ : s1). List-Mem-tail {ℓu_1} {α = α} {a = a} a1 {as' = l₁} in
+  let s10 : Coded {ℓu_1} s1 = List-coded {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  let s11 : Ω = s3 List-nil-con x' in
+  let s12 = El s11 in
+  let s13 : Coded {0} s12 = El-coded' s11 in
+  let s14 : Ω = s7 x' List-nil-con in
+  let s15 = El (Eqᵖ {0} Bool (p x') true) in
+  List-cases_on {ℓu_1, ℓu_1} {α = α} {motive = λ l₂. s4 l₂ x' → List-Below {0, ℓu_1} {α = α} {motive = λ x1. El
+  (Allᵖ {ℓu_1} α (λ x2. Allᵖ {0} (El (s3 x1 x2)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p x2) true)) (λ _. Existsᵖ {ℓu_1}
+  α (λ x3. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p x3) true) (Andᵖ (Eqᵖ {ℓu_1}
+  s1 x1 (s5 l₁ (List-cons-con x3 l₂1))) (Eqᵖ {ℓu_1} s1 (s6 p x1) (s5 l₁ l₂1)))))))))))} ⦃cmotive = λ x1. El-coded'
+  (Allᵖ {ℓu_1} α (λ x2. Allᵖ {0} (El (s3 x1 x2)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p x2) true)) (λ _. Existsᵖ {ℓu_1}
+  α (λ x3. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p x3) true) (Andᵖ (Eqᵖ {ℓu_1}
+  s1 x1 (s5 l₁ (List-cons-con x3 l₂1))) (Eqᵖ {ℓu_1} s1 (s6 p x1) (s5 l₁ l₂1)))))))))))⦄ l₂ → ∥◌∥₁ {ℓu_1}
+  ((a : α) × ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂1 : s1) × (((b : α) → s4 l₁
+  b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a) true) × ((◌≡◌ {ℓu_1}
+  {A = s1} l₂ (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} (s6 p l₂) (s5 l₁ l₂1)))))))}
+  x (λ x1.
+  let s16 = El (HEqᵖ {0} {α = s12} ⦃c = s13⦄ x1.out {β = El s14} ⦃d = El-coded' s14⦄ x1.out) in
+  void {ℓu_1} (List-Below {0, ℓu_1} {α = α} {motive = λ x2. El (Allᵖ {ℓu_1} α (λ x3. Allᵖ {0} (El
+  (s3 x2 x3)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p x3) true)) (λ _. Existsᵖ {ℓu_1} α (λ x4. Existsᵖ {ℓu_1}
+  s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s3 l₁ b)) (λ _. Notᵖ
+  (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p x4) true) (Andᵖ (Eqᵖ {ℓu_1} s1 x2 (s5 l₁ (List-cons-con
+  x4 l₂))) (Eqᵖ {ℓu_1} s1 (s6 p x2) (s5 l₁ l₂)))))))))))} ⦃cmotive = λ x2. El-coded' (Allᵖ {ℓu_1}
+  α (λ x3. Allᵖ {0} (El (s3 x2 x3)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p x3) true)) (λ _. Existsᵖ {ℓu_1}
+  α (λ x4. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p x4) true) (Andᵖ (Eqᵖ {ℓu_1}
+  s1 x2 (s5 l₁ (List-cons-con x4 l₂))) (Eqᵖ {ℓu_1} s1 (s6 p x2) (s5 l₁ l₂)))))))))))⦄ List-nil-con →
+  ∥◌∥₁ {ℓu_1} ((a : α) × ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₁1 : s1) ×
+  (((x'1 : α) → s4 l₁ x'1 → ◌≡◌ {0} {A = Bool} (p x'1) true → ⊥) × ((◌≡◌ {0} {A = Bool}
+  (p a) true) × ((◌≡◌ {ℓu_1} {A = s1} List-nil-con (s5 l₁ (List-cons-con a l₁1))) × ◌≡◌ {ℓu_1}
+  {A = s1} (s6 p List-nil-con) (s5 l₁ l₁1)))))))) (⊥ᵖ_elim (∀ᵖ_elim {0} s16 (λ _. Falseᵖ) (∀ᵖ_elim {0}
+  (El (Eqᵖ {ℓu_1} s1 List-nil-con List-nil-con)) (λ _. Allᵖ {0} s16 (λ _. Falseᵖ)) (List-Mem-cases_on {ℓu_1}
+  α x' (λ a x2.
+  let s17 : Ω = s7 x' a in
+  Allᵖ {0} (El (Eqᵖ {ℓu_1} s1 List-nil-con a)) (λ _. Allᵖ {0} (El (HEqᵖ {0} {α = s12} ⦃c = s13⦄
+  x1.out {β = El s17} ⦃d = El-coded' s17⦄ x2)) (λ _. Falseᵖ))) List-nil-con (record { out = x1.out }) (λ a.
+  let s17 : Ω = s7 x' (List-cons-con x' a) in
+  let s18 : Ω = Allᵖ {0} (El (HEqᵖ {0} {α = s12} ⦃c = s13⦄ x1.out {β = El s17} ⦃d = El-coded' s17⦄
+  (List-Mem-head {ℓu_1} {α = α} {a = x'} a).out)) (λ _. Falseᵖ) in
+  ∀ᵖ_intro {0} (El (Eqᵖ {ℓu_1} s1 List-nil-con (List-cons-con x' a))) (λ _. s18) (λ h. void {0} (El s18)
+  (⊥ᵖ_elim (no_confusion_of_nat {ℓu_1} {α = s1} s8 {a = List-nil-con} {b = List-cons-con x' a} (≡ᵖ_elim {ℓu_1}
+  s1 s10 List-nil-con (List-cons-con x' a) h))))) (λ a l₁ a1.
+  let s17 : Ω = s7 x' (List-cons-con a l₁) in
+  let s18 : Ω = Allᵖ {0} (El (HEqᵖ {0} {α = s12} ⦃c = s13⦄ x1.out {β = El s17} ⦃d = El-coded' s17⦄
+  (s9 x' a l₁ a1).out)) (λ _. Falseᵖ) in
+  ∀ᵖ_intro {0} (El (Eqᵖ {ℓu_1} s1 List-nil-con (List-cons-con a l₁))) (λ _. s18) (λ h. void {0} (El
+  s18) (⊥ᵖ_elim (no_confusion_of_nat {ℓu_1} {α = s1} s8 {a = List-nil-con} {b = List-cons-con a l₁} (≡ᵖ_elim {ℓu_1}
+  s1 s10 List-nil-con (List-cons-con a l₁) h)))))) (≡ᵖ_intro {ℓu_1} s1 List-nil-con List-nil-con (λ _. List-nil-con)))
+  (HEq-refl {0} {α = s12} ⦃cα = s13⦄ x1.out)))) (λ head l₂ x1 x2.
+  let s16 : s1 = s6 p (List-cons-con head l₂) in
+  let s17 = (a : α) × ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂1 : s1) × (((b : α) →
+  s4 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a) true) × ((◌≡◌ {ℓu_1}
+  {A = s1} (List-cons-con head l₂) (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁
+  l₂1)))))) in
+  let s18 = ∥◌∥₁ {ℓu_1} s17 in
+  let s19 : α → Ω = λ a. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1}
+  α (λ b. Allᵖ {0} (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p
+  a) true) (Andᵖ (Eqᵖ {ℓu_1} s1 (List-cons-con head l₂) (s5 l₁ (List-cons-con a l₂1))) (Eqᵖ {ℓu_1}
+  s1 s16 (s5 l₁ l₂1)))))) in
+  let s20 : Ω = s3 (List-cons-con head l₂) x' in
+  let s21 = El s20 in
+  let s22 : Coded {0} s21 = El-coded' s20 in
+  let s23 : Ω = s7 x' (List-cons-con head l₂) in
+  let s24 : Ω = Existsᵖ {ℓu_1} α s19 in
+  let s25 = HEqᵖ {ℓu_1} {α = s1} ⦃c = s10⦄ l₂ {β = s1} ⦃d = s10⦄ in
+  let s26 : Ω = s3 (List-cons-con x' l₂) x' in
+  let s27 = ∥◌∥₁ {ℓu_1} ((a : α) × ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂1 : s1) ×
+  (((b : α) → s4 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a)
+  true) × ((◌≡◌ {ℓu_1} {A = s1} (List-cons-con x' l₂) (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1}
+  {A = s1} (s6 p (List-cons-con x' l₂)) (s5 l₁ l₂1))))))) in
+  let s28 : s1 = s6 p l₂ in
+  let s29 : α → Ω = λ a. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1}
+  α (λ b. Allᵖ {0} (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p
+  a) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l₂ (s5 l₁ (List-cons-con a l₂1))) (Eqᵖ {ℓu_1} s1 s28 (s5 l₁ l₂1)))))) in
+  let s30 = trunc-prop {ℓu_1} s17 in
+  let s31 : Ω = Existsᵖ {ℓu_1} α s29 in
+  let s32 = El (HEqᵖ {0} {α = s21} ⦃c = s22⦄ x1.out {β = El s23} ⦃d = El-coded' s23⦄ x1.out) in
+  by_cases {0, ℓu_1} (◌≡◌ {0} {A = Bool} (p head) true) (path-prop {0} Bool Bool-coded (p head) true) s18
+  (λ pb. ∣◌∣₁ (head, ∣◌∣₁ (List-nil-con, ∣◌∣₁ (l₂, (λ x3 a x4. ¬ᵖ_elim (Eqᵖ {0}
+  Bool (p x3) true) (List-forall_mem-nil {ℓu_1} α cα (λ a1. Notᵖ (Eqᵖ {0} Bool (p a1) true)) x3 a) (≡ᵖ_intro {0}
+  Bool (p x3) true x4), (pb, (λ _. List-cons-con head l₂, coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} (List-erase_p-cons_of_pos {ℓu_1}
+  α cα head l₂ p (coe 1 0 (i1. ◌≡◌ {0} {A = Bool} (pb i1) true) (λ _. true)) i) l₂) (λ _. l₂))))))))
+  (λ pb. ∃ᵖ_elim {ℓu_1, ℓu_1} α s19 (λ a. ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1}
+  ((l₂1 : s1) × (((b : α) → s4 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × ((◌≡◌ {0}
+  {A = Bool} (p a) true) × ((◌≡◌ {ℓu_1} {A = s1} (List-cons-con head l₂) (s5 l₁ (List-cons-con a l₂1))) ×
+  ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁ l₂1))))))) (λ a x3.
+  let s33 : Ω = Eqᵖ {0} Bool (p a) true in
+  let s34 = ◌≡◌ {0} {A = Bool} (p a) true in
+  ∃ᵖ_elim {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ s33 (Andᵖ (Eqᵖ {ℓu_1} s1 (List-cons-con
+  head l₂) (s5 l₁ (List-cons-con a l₂1))) (Eqᵖ {ℓu_1} s1 s16 (s5 l₁ l₂1)))))) (λ l₁. ∥◌∥₁ {ℓu_1}
+  ((l₂1 : s1) × (((b : α) → s4 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × (s34 × ((◌≡◌ {ℓu_1}
+  {A = s1} (List-cons-con head l₂) (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁
+  l₂1)))))) (λ l₁ x4.
+  let s35 : Ω = Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true))) in
+  ∃ᵖ_elim {ℓu_1, ℓu_1} s1 (λ l₂1. Andᵖ s35 (Andᵖ s33 (Andᵖ (Eqᵖ {ℓu_1} s1 (List-cons-con head
+  l₂) (s5 l₁ (List-cons-con a l₂1))) (Eqᵖ {ℓu_1} s1 s16 (s5 l₁ l₂1))))) (λ l₂1. ((b : α) → s4
+  l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × (s34 × ((◌≡◌ {ℓu_1} {A = s1} (List-cons-con
+  head l₂) (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁ l₂1)))) (λ l₂1 x5.
+  let s36 : s1 = s5 l₁ (List-cons-con a l₂1) in
+  let s37 : Ω = Eqᵖ {ℓu_1} s1 (List-cons-con head l₂) s36 in
+  let s38 : s1 = s5 l₁ l₂1 in
+  let s39 : Ω = Eqᵖ {ℓu_1} s1 s16 s38 in
+  let s40 : Ω = Andᵖ s37 s39 in
+  let s41 : Ω = Andᵖ s33 s40 in
+  let s42 = ∧ᵖ_right s35 s41 x5 in
+  let s43 = ∧ᵖ_right s33 s40 s42 in
+  (λ b a1 x6.
+  let s44 : Ω = Eqᵖ {0} Bool (p b) true in
+  ¬ᵖ_elim s44 (∀ᵖ_elim {0} (El (s3 l₁ b)) (λ _. Notᵖ s44) (∀ᵖ_elim {ℓu_1} α (λ b1. Allᵖ {0}
+  (El (s3 l₁ b1)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b1) true))) (∧ᵖ_left s35 s41 x5) b) a1.out) (≡ᵖ_intro {0}
+  Bool (p b) true x6), (≡ᵖ_elim {0} Bool Bool-coded (p a) true (∧ᵖ_left s33 s40 s42), (≡ᵖ_elim {ℓu_1}
+  s1 s10 (List-cons-con head l₂) s36 (∧ᵖ_left s37 s39 s43), ≡ᵖ_elim {ℓu_1} s1 s10 s16 s38 (∧ᵖ_right
+  s37 s39 s43))))) x4) x3) (∀ᵖ_elim {0} s32 (λ _. s24) (∀ᵖ_elim {0} (El (Eqᵖ {ℓu_1} s1 (List-cons-con
+  head l₂) (List-cons-con head l₂))) (λ _. Allᵖ {0} s32 (λ _. s24)) (List-Mem-cases_on {ℓu_1} α x' (λ l₁ x3.
+  let s33 : Ω = s7 x' l₁ in
+  Allᵖ {0} (El (Eqᵖ {ℓu_1} s1 (List-cons-con head l₂) l₁)) (λ _. Allᵖ {0} (El (HEqᵖ {0} {α = s21}
+  ⦃c = s22⦄ x1.out {β = El s33} ⦃d = El-coded' s33⦄ x3)) (λ _. s24))) (List-cons-con head l₂) (record {
+  out = x1.out }) (λ as'.
+  let s33 : Ω = s7 x' (List-cons-con x' as') in
+  let s34 = El s33 in
+  let s35 : Coded {0} s34 = El-coded' s33 in
+  let s36 : s34 = (List-Mem-head {ℓu_1} {α = α} {a = x'} as').out in
+  let s37 = El (HEqᵖ {0} {α = s21} ⦃c = s22⦄ x1.out {β = s34} ⦃d = s35⦄ s36) in
+  let s38 : Ω = Allᵖ {0} s37 (λ _. s24) in
+  ∀ᵖ_intro {0} (El (Eqᵖ {ℓu_1} s1 (List-cons-con head l₂) (List-cons-con x' as'))) (λ _. s38) (λ h. List-cons-no_confusion {0, ℓu_1}
+  {α = α} ⦃cα = cα⦄ {P = El s38} ⦃cP = El-coded' s38⦄ {head = head} {tail = l₂} {head' = x'} {tail' = as'}
+  h (λ head_eq tail_eq. ∀ᵖ_intro {0} s37 (λ _. s24) (λ h1. ∃ᵖ_intro {ℓu_1, ℓu_1} α s19 (λ a. ∥◌∥₁ {ℓu_1}
+  ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂1 : s1) × (((b : α) → s4 l₁ b → ◌≡◌ {0} {A = Bool} (p
+  b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a) true) × ((◌≡◌ {ℓu_1} {A = s1} (List-cons-con head
+  l₂) (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁ l₂1))))))) (λ a x3.
+  let s39 : Ω = Eqᵖ {0} Bool (p a) true in
+  let s40 = ◌≡◌ {0} {A = Bool} (p a) true in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ s39 (Andᵖ (Eqᵖ {ℓu_1} s1 (List-cons-con
+  head l₂) (s5 l₁ (List-cons-con a l₂1))) (Eqᵖ {ℓu_1} s1 s16 (s5 l₁ l₂1)))))) (λ l₁. ∥◌∥₁ {ℓu_1}
+  ((l₂1 : s1) × (((b : α) → s4 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × (s40 × ((◌≡◌ {ℓu_1}
+  {A = s1} (List-cons-con head l₂) (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁
+  l₂1)))))) (λ l₁ x4.
+  let s41 : Ω = Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true))) in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₂1. Andᵖ s41 (Andᵖ s39 (Andᵖ (Eqᵖ {ℓu_1} s1 (List-cons-con head
+  l₂) (s5 l₁ (List-cons-con a l₂1))) (Eqᵖ {ℓu_1} s1 s16 (s5 l₁ l₂1))))) (λ l₂1. ((b : α) → s4
+  l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × (s40 × ((◌≡◌ {ℓu_1} {A = s1} (List-cons-con
+  head l₂) (s5 l₁ (List-cons-con a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁ l₂1)))) (λ l₂1 x5.
+  let s42 : s1 = s5 l₁ (List-cons-con a l₂1) in
+  let s43 : Ω = Eqᵖ {ℓu_1} s1 (List-cons-con head l₂) s42 in
+  let s44 : s1 = s5 l₁ l₂1 in
+  let s45 : Ω = Eqᵖ {ℓu_1} s1 s16 s44 in
+  let s46 : Ω = Andᵖ s43 s45 in
+  ∧ᵖ_intro s41 (Andᵖ s39 s46) (∀ᵖ_intro {ℓu_1} α (λ b. Allᵖ {0} (El (s3 l₁ b)) (λ _. Notᵖ (Eqᵖ {0}
+  Bool (p b) true))) (λ b.
+  let s47 : Ω = Eqᵖ {0} Bool (p b) true in
+  ∀ᵖ_intro {0} (El (s3 l₁ b)) (λ _. Notᵖ s47) (λ a1. ¬ᵖ_intro s47 (λ x6. x5.0 b (record { out = a1 })
+  (≡ᵖ_elim {0} Bool Bool-coded (p b) true x6))))) (∧ᵖ_intro s39 s46 (≡ᵖ_intro {0} Bool (p a) true x5.1.0)
+  (∧ᵖ_intro s43 s45 (≡ᵖ_intro {ℓu_1} s1 (List-cons-con head l₂) s42 x5.1.1.0) (≡ᵖ_intro {ℓu_1}
+  s1 s16 s44 x5.1.1.1)))) x4) x3) ((coe 1 0 (i.
+  let s39 = eq_of_heq {ℓu_1} {α = α} ⦃cα = cα⦄ {a = head} {a' = x'} head_eq i in
+  let s40 : s1 = List-cons-con s39 l₂ in
+  let s41 = s3 s40 x' in
+  (al : s4 s40 x') → (◌≡◌ {0} {A = Bool} (p s39) true → ⊥) → El (s25 as') → El (HEqᵖ {0} {α = El
+  s41} ⦃c = El-coded' s41⦄ al.out {β = s34} ⦃d = s35⦄ s36) → ∥◌∥₁ {ℓu_1} ((a : α) × ∥◌∥₁ {ℓu_1}
+  ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂1 : s1) × (((b : α) → s4 l₁ b → ◌≡◌ {0} {A = Bool} (p
+  b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a) true) × ((◌≡◌ {ℓu_1} {A = s1} s40 (s5 l₁ (List-cons-con
+  a l₂1))) × ◌≡◌ {ℓu_1} {A = s1} (s6 p s40) (s5 l₁ l₂1)))))))) (λ al pb1 tail_eq1. coe 0 1 (i.
+  let s39 = eq_of_heq {ℓu_1} {α = s1} ⦃cα = s10⦄ {a = l₂} {a' = as'} tail_eq1 i in
+  let s40 = s7 x' (List-cons-con x' s39) in
+  El (HEqᵖ {0} {α = El s26} ⦃c = El-coded' s26⦄ al.out {β = El s40} ⦃d = El-coded' s40⦄ (List-Mem-head {ℓu_1}
+  {α = α} {a = x'} s39).out) → s27) (λ _. void {ℓu_1} s27 (pb1 x''')))) x1 pb tail_eq h1))))) (λ b x3 a.
+  let s33 : Ω = s7 x' (List-cons-con b x3) in
+  let s34 : Ω = s7 x' (List-cons-con head x3) in
+  let s35 : Ω = Allᵖ {0} (El (HEqᵖ {0} {α = s21} ⦃c = s22⦄ x1.out {β = El s33} ⦃d = El-coded' s33⦄
+  (s9 x' b x3 a).out)) (λ _. s24) in
+  ∀ᵖ_intro {0} (El (Eqᵖ {ℓu_1} s1 (List-cons-con head l₂) (List-cons-con b x3))) (λ _. s35) (λ h. List-cons-no_confusion {0, ℓu_1}
+  {α = α} ⦃cα = cα⦄ {P = El s35} ⦃cP = El-coded' s35⦄ {head = head} {tail = l₂} {head' = b} {tail' = x3}
+  h (λ head_eq. coe 0 1 (i.
+  let s36 = eq_of_heq {ℓu_1} {α = α} ⦃cα = cα⦄ {a = head} {a' = b} head_eq i in
+  let s37 = s7 x' (List-cons-con s36 x3) in
+  El (s25 x3) → El (Allᵖ {0} (El (HEqᵖ {0} {α = s21} ⦃c = s22⦄ x1.out {β = El s37} ⦃d = El-coded'
+  s37⦄ (s9 x' s36 x3 a).out)) (λ _. s24))) (λ tail_eq. ∀ᵖ_intro {0} (El (HEqᵖ {0} {α = s21} ⦃c = s22⦄
+  x1.out {β = El s34} ⦃d = El-coded' s34⦄ (s9 x' head x3 a).out)) (λ _. s24) (λ h1. ∃ᵖ_intro {ℓu_1, ℓu_1}
+  α s19 (λ a1. ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂1 : s1) × (((b1 : α) → s4
+  l₁ b1 → ◌≡◌ {0} {A = Bool} (p b1) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a1) true) × ((◌≡◌ {ℓu_1}
+  {A = s1} (List-cons-con head l₂) (s5 l₁ (List-cons-con a1 l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5
+  l₁ l₂1))))))) (λ a1 x4.
+  let s36 : Ω = Eqᵖ {0} Bool (p a1) true in
+  let s37 = ◌≡◌ {0} {A = Bool} (p a1) true in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂1. Andᵖ (Allᵖ {ℓu_1} α (λ b1. Allᵖ {0}
+  (El (s3 l₁ b1)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b1) true)))) (Andᵖ s36 (Andᵖ (Eqᵖ {ℓu_1} s1 (List-cons-con
+  head l₂) (s5 l₁ (List-cons-con a1 l₂1))) (Eqᵖ {ℓu_1} s1 s16 (s5 l₁ l₂1)))))) (λ l₁. ∥◌∥₁ {ℓu_1}
+  ((l₂1 : s1) × (((b1 : α) → s4 l₁ b1 → ◌≡◌ {0} {A = Bool} (p b1) true → ⊥) × (s37 × ((◌≡◌ {ℓu_1}
+  {A = s1} (List-cons-con head l₂) (s5 l₁ (List-cons-con a1 l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5
+  l₁ l₂1)))))) (λ l₁ x5.
+  let s38 : Ω = Allᵖ {ℓu_1} α (λ b1. Allᵖ {0} (El (s3 l₁ b1)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b1) true))) in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₂1. Andᵖ s38 (Andᵖ s36 (Andᵖ (Eqᵖ {ℓu_1} s1 (List-cons-con head
+  l₂) (s5 l₁ (List-cons-con a1 l₂1))) (Eqᵖ {ℓu_1} s1 s16 (s5 l₁ l₂1))))) (λ l₂1. ((b1 : α) →
+  s4 l₁ b1 → ◌≡◌ {0} {A = Bool} (p b1) true → ⊥) × (s37 × ((◌≡◌ {ℓu_1} {A = s1} (List-cons-con
+  head l₂) (s5 l₁ (List-cons-con a1 l₂1))) × ◌≡◌ {ℓu_1} {A = s1} s16 (s5 l₁ l₂1)))) (λ l₂1 x6.
+  let s39 : s1 = s5 l₁ (List-cons-con a1 l₂1) in
+  let s40 : Ω = Eqᵖ {ℓu_1} s1 (List-cons-con head l₂) s39 in
+  let s41 : s1 = s5 l₁ l₂1 in
+  let s42 : Ω = Eqᵖ {ℓu_1} s1 s16 s41 in
+  let s43 : Ω = Andᵖ s40 s42 in
+  ∧ᵖ_intro s38 (Andᵖ s36 s43) (∀ᵖ_intro {ℓu_1} α (λ b1. Allᵖ {0} (El (s3 l₁ b1)) (λ _. Notᵖ
+  (Eqᵖ {0} Bool (p b1) true))) (λ b1.
+  let s44 : Ω = Eqᵖ {0} Bool (p b1) true in
+  ∀ᵖ_intro {0} (El (s3 l₁ b1)) (λ _. Notᵖ s44) (λ a2. ¬ᵖ_intro s44 (λ x7. x6.0 b1 (record { out = a2 })
+  (≡ᵖ_elim {0} Bool Bool-coded (p b1) true x7))))) (∧ᵖ_intro s36 s43 (≡ᵖ_intro {0} Bool (p a1) true
+  x6.1.0) (∧ᵖ_intro s40 s42 (≡ᵖ_intro {ℓu_1} s1 (List-cons-con head l₂) s39 x6.1.1.0) (≡ᵖ_intro {ℓu_1}
+  s1 s16 s41 x6.1.1.1)))) x5) x4) ((coe 0 1 (i.
+  let s36 = eq_of_heq {ℓu_1} {α = s1} ⦃cα = s10⦄ {a = l₂} {a' = x3} tail_eq i in
+  let s37 = s7 x' (List-cons-con head s36) in
+  (a1 : List-Mem {ℓu_1} {α = α} x' s36) → El (HEqᵖ {0} {α = s21} ⦃c = s22⦄ x1.out {β = El s37} ⦃d = El-coded'
+  s37⦄ (s9 x' head s36 a1).out) → s18) (λ a1 _. ex_recᵖ {ℓu_1, ℓu_1} α s29 s18 s30 (∀ᵖ_elim {0}
+  s15 (λ _. s31) (∀ᵖ_elim {0} (El (s3 l₂ x')) (λ _. Allᵖ {0} s15 (λ _. s31)) (∀ᵖ_elim {ℓu_1} α
+  (λ a2. Allᵖ {0} (El (s3 l₂ a2)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p a2) true)) (λ _. s31))) x2.fst
+  x') a1.out) (≡ᵖ_intro {0} Bool (p x') true x''')) (λ b1 h2.
+  let s36 : Ω = Eqᵖ {0} Bool (p b1) true in
+  ex_recᵖ {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ w. Andᵖ (Allᵖ {ℓu_1} α (λ x4. Allᵖ {0}
+  (El (s3 l₁ x4)) (λ _. Notᵖ (Eqᵖ {0} Bool (p x4) true)))) (Andᵖ s36 (Andᵖ (Eqᵖ {ℓu_1} s1 l₂ (s5
+  l₁ (List-cons-con b1 w))) (Eqᵖ {ℓu_1} s1 s28 (s5 l₁ w)))))) s18 s30 h2 (λ w h3.
+  let s37 : Ω = Allᵖ {ℓu_1} α (λ a2. Allᵖ {0} (El (s3 w a2)) (λ _. Notᵖ (Eqᵖ {0} Bool (p a2) true))) in
+  ex_recᵖ {ℓu_1, ℓu_1} s1 (λ l₂1. Andᵖ s37 (Andᵖ s36 (Andᵖ (Eqᵖ {ℓu_1} s1 l₂ (s5 w (List-cons-con
+  b1 l₂1))) (Eqᵖ {ℓu_1} s1 s28 (s5 w l₂1))))) s18 s30 h3 (λ l₁ h4.
+  let s38 : s1 = s5 w (List-cons-con b1 l₁) in
+  let s39 : Ω = Eqᵖ {ℓu_1} s1 l₂ s38 in
+  let s40 : s1 = s5 w l₁ in
+  let s41 : Ω = Eqᵖ {ℓu_1} s1 s28 s40 in
+  let s42 : Ω = Andᵖ s39 s41 in
+  let s43 : Ω = Andᵖ s36 s42 in
+  let s44 : s1 = List-cons-con head s38 in
+  let s45 : s1 = List-cons-con head s40 in
+  let s46 : El s43 = ∧ᵖ_right s37 s43 h4 in
+  let s47 : El s42 = ∧ᵖ_right s36 s42 s46 in
+  ∣◌∣₁ (b1, ∣◌∣₁ (List-cons-con head w, ∣◌∣₁ (l₁, (λ b2 a2 x4. ¬ᵖ_elim (Eqᵖ {0}
+  Bool (p b2) true) ((List-forall_mem-cons {ℓu_1} α cα (λ a3. Notᵖ (Eqᵖ {0} Bool (p a3) true)) head w).1
+  (¬ᵖ_intro (Eqᵖ {0} Bool (p head) true) (λ x5. pb (≡ᵖ_elim {0} Bool Bool-coded (p head) true x5)), λ b3 a3. ∀ᵖ_elim {0}
+  (El (s3 w b3)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b3) true)) (∀ᵖ_elim {ℓu_1} α (λ a4. Allᵖ {0} (El (s3
+  w a4)) (λ _. Notᵖ (Eqᵖ {0} Bool (p a4) true))) (∧ᵖ_left s37 s43 h4) b3) a3.out) b2 a2) (≡ᵖ_intro {0}
+  Bool (p b2) true x4), (≡ᵖ_elim {0} Bool Bool-coded (p b1) true (∧ᵖ_left s36 s42 s46), (coe 1 0 (i. ◌≡◌ {ℓu_1}
+  {A = s1} (List-cons-con head (≡ᵖ_elim {ℓu_1} s1 s10 l₂ s38 (∧ᵖ_left s39 s41 s47) i)) (s5 (List-cons-con
+  head w) (List-cons-con b1 l₁))) (coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} s44 (List-cons-append {ℓu_1} α cα
+  head w (List-cons-con b1 l₁) i)) (λ _. s44)), coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} ((coe 0 1 (i1. ◌≡◌ {ℓu_1}
+  {A = s1} s16 (List-cons-con head (≡ᵖ_elim {ℓu_1} s1 s10 s28 s40 (∧ᵖ_right s39 s41 s47) i1))) (List-erase_p-cons_of_neg {ℓu_1}
+  α cα head l₂ p (λ x4. ⊥ᵖ_elim (coe 0 1 (i1. El (Bool-false_eq_true i1)) (coe 0 1 (i1. El (Eqᵖ {0} Bool
+  (Bool-of_not_eq_true (p head) pb i1) true)) (≡ᵖ_intro {0} Bool (p head) true x4)))))) i) s45) (λ _. s45))))))))))))
+  a h1))))))) (≡ᵖ_intro {ℓu_1} s1 (List-cons-con head l₂) (List-cons-con head l₂) (λ _. List-cons-con
+  head l₂))) (HEq-refl {0} {α = s21} ⦃cα = s22⦄ x1.out)))) x'' f
+
+abbrev pub List-exists_of_erase_p {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+    (cα : Coded {ℓu_1} α) →
+    let s4 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (p : α → Bool) → (l : s1) →
+    let s5 : s1 = s4 p l in
+    (a : α) → (x : s3 l a) → (x' : ◌≡◌ {0} {A = Bool} (p a) true) → ∥◌∥₁ {ℓu_1} ((a1 : α) ×
+    ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂ : s1) × (((b : α) → s3 l₁ b → ◌≡◌ {0}
+    {A = Bool} (p b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a1) true) × ((◌≡◌ {ℓu_1} {A = s1} l
+    (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1} {A = s1}
+    s5 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂)))))))
+List-exists_of_erase_p = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  λ cα.
+  let s4 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ p. λ l.
+  let s5 : s1 = s4 p l in
+  λ a. λ x. λ x'.
+  let s6 : s1 → α → Ω = s2.mem in
+  let s7 : Coded {ℓu_1} s1 = List-coded {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  let s8 : α → Ω = λ a1. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1}
+  α (λ b. Allᵖ {0} (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p
+  a1) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1
+  l₂))) (Eqᵖ {ℓu_1} s1 s5 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂)))))) in
+  let s9 : Ω = Existsᵖ {ℓu_1} α s8 in
+  let s10 = El (Eqᵖ {0} Bool (p a) true) in
+  ∃ᵖ_elim {ℓu_1, ℓu_1} α s8 (λ a1. ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂ : s1) ×
+  (((b : α) → s3 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a1)
+  true) × ((◌≡◌ {ℓu_1} {A = s1} l (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1
+  l₂))) × ◌≡◌ {ℓu_1} {A = s1} s5 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂))))))) (λ a1 x1.
+  let s11 : Ω = Eqᵖ {0} Bool (p a1) true in
+  let s12 = ◌≡◌ {0} {A = Bool} (p a1) true in
+  ∃ᵖ_elim {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l (List-append {ℓu_1}
+  {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1 s5 (List-append {ℓu_1} {α = α}
+  ⦃cα = cα⦄ l₁ l₂)))))) (λ l₁. ∥◌∥₁ {ℓu_1} ((l₂ : s1) × (((b : α) → s3 l₁ b → ◌≡◌ {0}
+  {A = Bool} (p b) true → ⊥) × (s12 × ((◌≡◌ {ℓu_1} {A = s1} l (List-append {ℓu_1} {α = α} ⦃cα = cα⦄
+  l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1} {A = s1} s5 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄
+  l₁ l₂)))))) (λ l₁ x2.
+  let s13 : Ω = Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true))) in
+  ∃ᵖ_elim {ℓu_1, ℓu_1} s1 (λ l₂. Andᵖ s13 (Andᵖ s11 (Andᵖ (Eqᵖ {ℓu_1} s1 l (List-append {ℓu_1}
+  {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1 s5 (List-append {ℓu_1} {α = α}
+  ⦃cα = cα⦄ l₁ l₂))))) (λ l₂. ((b : α) → s3 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) ×
+  (s12 × ((◌≡◌ {ℓu_1} {A = s1} l (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1
+  l₂))) × ◌≡◌ {ℓu_1} {A = s1} s5 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂)))) (λ l₂ x3.
+  let s14 : s1 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂) in
+  let s15 : Ω = Eqᵖ {ℓu_1} s1 l s14 in
+  let s16 : s1 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂ in
+  let s17 : Ω = Eqᵖ {ℓu_1} s1 s5 s16 in
+  let s18 : Ω = Andᵖ s15 s17 in
+  let s19 : Ω = Andᵖ s11 s18 in
+  let s20 = ∧ᵖ_right s13 s19 x3 in
+  let s21 = ∧ᵖ_right s11 s18 s20 in
+  (λ b a2 x4.
+  let s22 : Ω = Eqᵖ {0} Bool (p b) true in
+  ¬ᵖ_elim s22 (∀ᵖ_elim {0} (El (s6 l₁ b)) (λ _. Notᵖ s22) (∀ᵖ_elim {ℓu_1} α (λ b1. Allᵖ {0}
+  (El (s6 l₁ b1)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b1) true))) (∧ᵖ_left s13 s19 x3) b) a2.out) (≡ᵖ_intro {0}
+  Bool (p b) true x4), (≡ᵖ_elim {0} Bool Bool-coded (p a1) true (∧ᵖ_left s11 s18 s20), (≡ᵖ_elim {ℓu_1}
+  s1 s7 l s14 (∧ᵖ_left s15 s17 s21), ≡ᵖ_elim {ℓu_1} s1 s7 s5 s16 (∧ᵖ_right s15 s17 s21))))) x2) x1)
+  (∀ᵖ_elim {0} s10 (λ _. s9) (∀ᵖ_elim {0} (El (s6 l a)) (λ _. Allᵖ {0} s10 (λ _. s9)) (∀ᵖ_elim {ℓu_1}
+  α (λ a1. Allᵖ {0} (El (s6 l a1)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p a1) true)) (λ _. s9))) (List-brec_on {0, ℓu_1}
+  {α = α} {motive = λ l1. El (Allᵖ {ℓu_1} α (λ a1. Allᵖ {0} (El (s6 l1 a1)) (λ _. Allᵖ {0} (El (Eqᵖ {0}
+  Bool (p a1) true)) (λ _. Existsᵖ {ℓu_1} α (λ a2. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1
+  (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true))))
+  (Andᵖ (Eqᵖ {0} Bool (p a2) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l1 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄
+  l₁ (List-cons-con a2 l₂))) (Eqᵖ {ℓu_1} s1 (s4 p l1) (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁
+  l₂)))))))))))} ⦃cmotive = λ l1. El-coded' (Allᵖ {ℓu_1} α (λ a1. Allᵖ {0} (El (s6 l1 a1)) (λ _. Allᵖ {0}
+  (El (Eqᵖ {0} Bool (p a1) true)) (λ _. Existsᵖ {ℓu_1} α (λ a2. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1}
+  s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b)
+  true)))) (Andᵖ (Eqᵖ {0} Bool (p a2) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l1 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄
+  l₁ (List-cons-con a2 l₂))) (Eqᵖ {ℓu_1} s1 (s4 p l1) (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁
+  l₂)))))))))))⦄ l (λ l1 f.
+  let s11 : s1 = s4 p l1 in
+  let s12 : α → Ω = λ a1. Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1}
+  α (λ b. Allᵖ {0} (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ (Eqᵖ {0} Bool (p
+  a1) true) (Andᵖ (Eqᵖ {ℓu_1} s1 l1 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1
+  l₂))) (Eqᵖ {ℓu_1} s1 s11 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂)))))) in
+  let s13 : Ω = Existsᵖ {ℓu_1} α s12 in
+  ∀ᵖ_intro {ℓu_1} α (λ a1. Allᵖ {0} (El (s6 l1 a1)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Bool (p a1) true))
+  (λ _. s13))) (λ x1.
+  let s14 = El (Eqᵖ {0} Bool (p x1) true) in
+  ∀ᵖ_intro {0} (El (s6 l1 x1)) (λ _. Allᵖ {0} s14 (λ _. s13)) (λ x2. ∀ᵖ_intro {0} s14 (λ _. s13) (λ x3. ∃ᵖ_intro {ℓu_1, ℓu_1}
+  α s12 (λ a1. ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂ : s1) × (((b : α) → s3 l₁
+  b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) × ((◌≡◌ {0} {A = Bool} (p a1) true) × ((◌≡◌ {ℓu_1}
+  {A = s1} l1 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1}
+  {A = s1} s11 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂))))))) (λ a1 x4.
+  let s15 : Ω = Eqᵖ {0} Bool (p a1) true in
+  let s16 = ◌≡◌ {0} {A = Bool} (p a1) true in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Allᵖ {ℓu_1} α (λ b. Allᵖ {0}
+  (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true)))) (Andᵖ s15 (Andᵖ (Eqᵖ {ℓu_1} s1 l1 (List-append {ℓu_1}
+  {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1 s11 (List-append {ℓu_1} {α = α}
+  ⦃cα = cα⦄ l₁ l₂)))))) (λ l₁. ∥◌∥₁ {ℓu_1} ((l₂ : s1) × (((b : α) → s3 l₁ b → ◌≡◌ {0}
+  {A = Bool} (p b) true → ⊥) × (s16 × ((◌≡◌ {ℓu_1} {A = s1} l1 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄
+  l₁ (List-cons-con a1 l₂))) × ◌≡◌ {ℓu_1} {A = s1} s11 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄
+  l₁ l₂)))))) (λ l₁ x5.
+  let s17 : Ω = Allᵖ {ℓu_1} α (λ b. Allᵖ {0} (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0} Bool (p b) true))) in
+  ∃ᵖ_intro {ℓu_1, ℓu_1} s1 (λ l₂. Andᵖ s17 (Andᵖ s15 (Andᵖ (Eqᵖ {ℓu_1} s1 l1 (List-append {ℓu_1}
+  {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂))) (Eqᵖ {ℓu_1} s1 s11 (List-append {ℓu_1} {α = α}
+  ⦃cα = cα⦄ l₁ l₂))))) (λ l₂. ((b : α) → s3 l₁ b → ◌≡◌ {0} {A = Bool} (p b) true → ⊥) ×
+  (s16 × ((◌≡◌ {ℓu_1} {A = s1} l1 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1
+  l₂))) × ◌≡◌ {ℓu_1} {A = s1} s11 (List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂)))) (λ l₂ x6.
+  let s18 : s1 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ (List-cons-con a1 l₂) in
+  let s19 : Ω = Eqᵖ {ℓu_1} s1 l1 s18 in
+  let s20 : s1 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ l₂ in
+  let s21 : Ω = Eqᵖ {ℓu_1} s1 s11 s20 in
+  let s22 : Ω = Andᵖ s19 s21 in
+  ∧ᵖ_intro s17 (Andᵖ s15 s22) (∀ᵖ_intro {ℓu_1} α (λ b. Allᵖ {0} (El (s6 l₁ b)) (λ _. Notᵖ (Eqᵖ {0}
+  Bool (p b) true))) (λ b.
+  let s23 : Ω = Eqᵖ {0} Bool (p b) true in
+  ∀ᵖ_intro {0} (El (s6 l₁ b)) (λ _. Notᵖ s23) (λ a2. ¬ᵖ_intro s23 (λ x7. x6.0 b (record { out = a2 })
+  (≡ᵖ_elim {0} Bool Bool-coded (p b) true x7))))) (∧ᵖ_intro s15 s22 (≡ᵖ_intro {0} Bool (p a1) true x6.1.0)
+  (∧ᵖ_intro s19 s21 (≡ᵖ_intro {ℓu_1} s1 l1 s18 x6.1.1.0) (≡ᵖ_intro {ℓu_1} s1 s11 s20 x6.1.1.1))))
+  x5) x4) (List-exists_of_erase_p-f {ℓu_1} α cα p l1 f x1 (record { out = x2 }) (≡ᵖ_elim {0} Bool Bool-coded
+  (p x1) true x3))))))) a) x.out) (≡ᵖ_intro {0} Bool (p a) true x'))
+
+abbrev pub List-erase-cons-head {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (i1 : BEq {ℓu_1} α) → (i2 : LawfulBEq {ℓu_1} α ⦃i1 = i1⦄) → (a : α) →
+    (l : s1) →
+    let s2 : s1 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ (List-cons-con a l) a in
+    ◌≡◌ {ℓu_1} {A = s1} s2 l
+List-erase-cons-head = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα. λ i1. λ i2. λ a. λ l.
+  let s2 : s1 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ (List-cons-con a l) a in
+  let s3 : Ω = Eqᵖ {0} Bool (i1.beq a a) true in
+  coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} ((coe 0 1 (i3. ◌≡◌ {ℓu_1} {A = s1} s2 (ite-eq_left_of_eq_true {ℓu_1}
+  s1 (List-coded {ℓu_1} {α = α} ⦃cα = cα⦄) s3 (inst_decidable_eq_bool (i1.beq a a) true) l (List-cons-con
+  a (List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ l a)) (coe 0 1 (i4. ◌≡◌ {0} {A = Ω} s3 (eq_self {0}
+  {α = Bool} true i4)) (λ i4. Eqᵖ {0} Bool (BEq-rfl {ℓu_1} α i1 (inst_equiv_b_eq_of_lawful_b_eq {ℓu_1}
+  α cα i1 i2).to_refl_b_eq a i4) true)) i3)) (List-erase-cons {ℓu_1} α cα i1 a a l)) i) l) (λ _. l)
+
+abbrev pub List-erase-cons-tail {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (i1 : BEq {ℓu_1} α) → (a : α) → (b : α) →
+    let s2 : Bool = i1.beq b a in
+    (l : s1) →
+    let s3 : s1 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ (List-cons-con b l) a in
+    let s4 : s1 = List-cons-con b (List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ l a) in
+    (h : ◌≡◌ {0} {A = Bool} s2 true → ⊥) → ◌≡◌ {ℓu_1} {A = s1} s3 s4
+List-erase-cons-tail = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα. λ i1. λ a. λ b.
+  let s2 : Bool = i1.beq b a in
+  λ l.
+  let s3 : s1 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ (List-cons-con b l) a in
+  let s4 : s1 = List-cons-con b (List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ l a) in
+  λ h. coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} ((coe 0 1 (i2. ◌≡◌ {ℓu_1} {A = s1} s3 (ite-eq_right {ℓu_1}
+  (Eqᵖ {0} Bool s2 true) (inst_decidable_eq_bool s2 true) (λ x. h (≡ᵖ_elim {0} Bool Bool-coded s2 true x))
+  s1 (List-coded {ℓu_1} {α = α} ⦃cα = cα⦄) l s4 i2)) (List-erase-cons {ℓu_1} α cα i1 a b l)) i) s4)
+  (λ _. s4)
+
+abbrev pub List-erase-eq-erase_p-f {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) →
+    let s2 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (i1 : BEq {ℓu_1} α) →
+    let s3 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ in
+    (i2 : LawfulBEq {ℓu_1} α ⦃i1 = i1⦄) → (a : α) → (x : s1) → (f : List-Below {0, ℓu_1} {α = α}
+    {motive = λ x1. El (Eqᵖ {ℓu_1} s1 (s3 x1 a) (s2 (i1.beq a) x1))} ⦃cmotive = λ x1. El-coded' (Eqᵖ {ℓu_1}
+    s1 (s3 x1 a) (s2 (i1.beq a) x1))⦄ x) → ◌≡◌ {ℓu_1} {A = s1} (s3 x a) (s2 (i1.beq a) x)
+List-erase-eq-erase_p-f = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα.
+  let s2 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ i1.
+  let s3 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ in
+  λ i2. λ a. λ x. λ f. List-cases_on {ℓu_1, ℓu_1} {α = α} {motive = λ x1. List-Below {0, ℓu_1} {α = α}
+  {motive = λ x2. El (Eqᵖ {ℓu_1} s1 (s3 x2 a) (s2 (i1.beq a) x2))} ⦃cmotive = λ x2. El-coded' (Eqᵖ {ℓu_1}
+  s1 (s3 x2 a) (s2 (i1.beq a) x2))⦄ x1 → ◌≡◌ {ℓu_1} {A = s1} (s3 x1 a) (s2 (i1.beq a) x1)} x (λ _ _. s3
+  List-nil-con a) (λ b l x1.
+  let s4 : s1 = s3 (List-cons-con b l) a in
+  let s5 : s1 = s2 (i1.beq a) (List-cons-con b l) in
+  let s6 : s1 = s2 (i1.beq a) l in
+  by_cases {ℓu_1, ℓu_1} (◌≡◌ {ℓu_1} {A = α} a b) (path-prop {ℓu_1} α cα a b) (◌≡◌ {ℓu_1}
+  {A = s1} s4 s5) (λ h. coe 1 0 (i. ◌≡◌ {ℓu_1} {A = s1} ((coe 0 1 (i3. ◌≡◌ {ℓu_1} {A = s1} s4 (List-erase-cons-head {ℓu_1}
+  α cα i1 i2 b l i3)) (λ i3. s3 (List-cons-con b l) (h i3))) i) ((coe 0 1 (i3. ◌≡◌ {ℓu_1} {A = s1} s5
+  (List-erase_p-cons_of_pos {ℓu_1} α cα b l (i1.beq b) (coe 1 0 (i4. ◌≡◌ {0} {A = Bool} (BEq-rfl {ℓu_1}
+  α i1 (inst_equiv_b_eq_of_lawful_b_eq {ℓu_1} α cα i1 i2).to_refl_b_eq b i4) true) (λ _. true)) i3)) (λ i3. s2
+  (funext {ℓu_1, 0} {α = α} {β = λ _. Bool} {f = i1.beq a} {g = i1.beq b} (congr_fun' {ℓu_1, 0} {α = α}
+  {β = Bool} {f = i1.beq a} {g = i1.beq b} (λ i4. i1.beq (h i4))) i3) (List-cons-con b l))) i)) (λ _. l)) (λ h. coe 1 0 (i. ◌≡◌ {ℓu_1}
+  {A = s1} ((coe 0 1 (i3. ◌≡◌ {ℓu_1} {A = s1} s4 (List-cons-con b (≡ᵖ_elim {ℓu_1} s1 (List-coded {ℓu_1}
+  {α = α} ⦃cα = cα⦄) (s3 l a) s6 x1.fst i3))) (List-erase-cons-tail {ℓu_1} α cα i1 a b l (λ x2. Ne-symm {ℓu_1}
+  {α = α} {a = a} {b = b} h (≡ᵖ_elim {ℓu_1} α cα b a (coe 0 1 (i3. El (beq_iff_eq-simp_1 {ℓu_1} α cα
+  i1 i2 b a i3)) (≡ᵖ_intro {0} Bool (i1.beq b a) true x2)))))) i) (List-erase_p-cons_of_neg {ℓu_1} α cα
+  b l (i1.beq a) (λ x2. h (≡ᵖ_elim {ℓu_1} α cα a b (coe 0 1 (i3. El (beq_iff_eq-simp_1 {ℓu_1} α cα
+  i1 i2 a b i3)) (≡ᵖ_intro {0} Bool (i1.beq a b) true x2)))) i)) (λ _. List-cons-con b s6))) f
+
+abbrev pub List-erase-eq-erase_p {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) →
+    let s2 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (i1 : BEq {ℓu_1} α) →
+    let s3 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ in
+    (i2 : LawfulBEq {ℓu_1} α ⦃i1 = i1⦄) → (a : α) → (l : s1) →
+    let s4 : s1 = s3 l a in
+    let s5 : s1 = s2 (i1.beq a) l in
+    ◌≡◌ {ℓu_1} {A = s1} s4 s5
+List-erase-eq-erase_p = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα.
+  let s2 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ i1.
+  let s3 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ in
+  λ i2. λ a. λ l.
+  let s4 : s1 = s3 l a in
+  let s5 : s1 = s2 (i1.beq a) l in
+  ≡ᵖ_elim {ℓu_1} s1 (List-coded {ℓu_1} {α = α} ⦃cα = cα⦄) s4 s5 (List-brec_on {0, ℓu_1} {α = α}
+  {motive = λ l1. El (Eqᵖ {ℓu_1} s1 (s3 l1 a) (s2 (i1.beq a) l1))} ⦃cmotive = λ l1. El-coded' (Eqᵖ {ℓu_1}
+  s1 (s3 l1 a) (s2 (i1.beq a) l1))⦄ l (λ l1 x. ≡ᵖ_intro {ℓu_1} s1 (s3 l1 a) (s2 (i1.beq a) l1) (List-erase-eq-erase_p-f {ℓu_1}
+  α cα i1 i2 a l1 x)))
+
+abbrev pub List-exists_erase-eq {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+    (cα : Coded {ℓu_1} α) →
+    let s4 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (i1 : BEq {ℓu_1} α) → (i2 : LawfulBEq {ℓu_1} α ⦃i1 = i1⦄) → (a : α) → (l : s1) →
+    let s5 : s1 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ l a in
+    (h : s3 l a) → ∥◌∥₁ {ℓu_1} ((l₁ : s1) × ∥◌∥₁ {ℓu_1} ((l₂ : s1) × ((s3 l₁ a →
+    ⊥) × ((◌≡◌ {ℓu_1} {A = s1} l (s4 l₁ (List-cons-con a l₂))) × ◌≡◌ {ℓu_1} {A = s1} s5
+    (s4 l₁ l₂)))))
+List-exists_erase-eq = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  λ cα.
+  let s4 = List-append {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ i1. λ i2. λ a. λ l.
+  let s5 : s1 = List-erase {ℓu_1} {α = α} ⦃cα = cα⦄ ⦃i1 = i1⦄ l a in
+  λ h.
+  let s6 : s1 → α → Ω = s2.mem in
+  let s7 : Coded {ℓu_1} s1 = List-coded {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  let s8 : ◌≡◌ {0} {A = Bool} (i1.beq a a) true = beq_self_eq_true {ℓu_1} α i1 (inst_equiv_b_eq_of_lawful_b_eq {ℓu_1}
+  α cα i1 i2).to_refl_b_eq a in
+  let s9 : s1 → Ω = λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂. Andᵖ (Notᵖ (s6 l₁ a)) (Andᵖ (Eqᵖ {ℓu_1}
+  s1 l (s4 l₁ (List-cons-con a l₂))) (Eqᵖ {ℓu_1} s1 s5 (s4 l₁ l₂)))) in
+  let s10 : s1 = List-erase_p {ℓu_1} {α = α} ⦃cα = cα⦄ (i1.beq a) l in
+  ∃ᵖ_elim {ℓu_1, ℓu_1} s1 s9 (λ l₁. ∥◌∥₁ {ℓu_1} ((l₂ : s1) × ((s3 l₁ a → ⊥) × ((◌≡◌ {ℓu_1}
+  {A = s1} l (s4 l₁ (List-cons-con a l₂))) × ◌≡◌ {ℓu_1} {A = s1} s5 (s4 l₁ l₂))))) (λ l₁ x.
+  let s11 : Ω = s6 l₁ a in
+  let s12 : Ω = Notᵖ s11 in
+  ∃ᵖ_elim {ℓu_1, ℓu_1} s1 (λ l₂. Andᵖ s12 (Andᵖ (Eqᵖ {ℓu_1} s1 l (s4 l₁ (List-cons-con a l₂)))
+  (Eqᵖ {ℓu_1} s1 s5 (s4 l₁ l₂)))) (λ l₂. (s3 l₁ a → ⊥) × ((◌≡◌ {ℓu_1} {A = s1} l (s4 l₁
+  (List-cons-con a l₂))) × ◌≡◌ {ℓu_1} {A = s1} s5 (s4 l₁ l₂))) (λ l₂ x1.
+  let s13 : s1 = s4 l₁ (List-cons-con a l₂) in
+  let s14 : Ω = Eqᵖ {ℓu_1} s1 l s13 in
+  let s15 : s1 = s4 l₁ l₂ in
+  let s16 : Ω = Eqᵖ {ℓu_1} s1 s5 s15 in
+  let s17 : Ω = Andᵖ s14 s16 in
+  let s18 = ∧ᵖ_right s12 s17 x1 in
+  (λ x2. ¬ᵖ_elim s11 (∧ᵖ_left s12 s17 x1) x2.out, (≡ᵖ_elim {ℓu_1} s1 s7 l s13 (∧ᵖ_left s14 s16
+  s18), ≡ᵖ_elim {ℓu_1} s1 s7 s5 s15 (∧ᵖ_right s14 s16 s18)))) x) (List-exists_erase-eq-match_1_1 {ℓu_1}
+  α cα i1 a l (λ _. Existsᵖ {ℓu_1} s1 s9) (List-exists_of_erase_p {ℓu_1} α cα (i1.beq a) l a h s8) (λ w l₂ l₂1 h₁ e h₂ h₃.
+  let s11 : Ω = s6 l₂ a in
+  let s12 : Ω = Notᵖ s11 in
+  let s13 : Ω = Eqᵖ {ℓu_1} s1 l (s4 l₂ (List-cons-con a l₂1)) in
+  let s14 : s1 = s4 l₂ l₂1 in
+  let s15 : Ω = Eqᵖ {ℓu_1} s1 s10 s14 in
+  coe 1 0 (i. El (Existsᵖ {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂2. Andᵖ (Notᵖ (s6 l₁ a)) (Andᵖ
+  (Eqᵖ {ℓu_1} s1 l (s4 l₁ (List-cons-con a l₂2))) (Eqᵖ {ℓu_1} s1 (List-erase-eq-erase_p {ℓu_1} α
+  cα i1 i2 a l i) (s4 l₁ l₂2))))))) (∃ᵖ_of {ℓu_1} s1 (λ l₁. Existsᵖ {ℓu_1} s1 (λ l₂2. Andᵖ
+  (Notᵖ (s6 l₁ a)) (Andᵖ (Eqᵖ {ℓu_1} s1 l (s4 l₁ (List-cons-con a l₂2))) (Eqᵖ {ℓu_1} s1 s10 (s4
+  l₁ l₂2))))) l₂ (∃ᵖ_of {ℓu_1} s1 (λ l₂2. Andᵖ s12 (Andᵖ (Eqᵖ {ℓu_1} s1 l (s4 l₂ (List-cons-con
+  a l₂2))) (Eqᵖ {ℓu_1} s1 s10 (s4 l₂ l₂2)))) l₂1 (∧ᵖ_intro s12 (Andᵖ s13 s15) (∀ᵖ_intro {0}
+  (El s11) (λ _. Falseᵖ) (λ h1. ⊥ᵖ_intro (h₁ a (record { out = h1 }) s8))) (∧ᵖ_intro s13 s15 (coe 1 0 (i. El
+  (Eqᵖ {ℓu_1} s1 l (s4 l₂ (List-cons-con (≡ᵖ_elim {ℓu_1} α cα a w (i2.eq_of_beq a w e) i) l₂1))))
+  (≡ᵖ_intro {ℓu_1} s1 l (s4 l₂ (List-cons-con w l₂1)) h₂)) (≡ᵖ_intro {ℓu_1} s1 s10 s14 h₃)))))))

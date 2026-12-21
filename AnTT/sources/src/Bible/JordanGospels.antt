@@ -1,0 +1,70 @@
+from ml.Base.Cases use ex_rec
+from ml.Base.Data use ℕ
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Iff-rfl
+from ml.Base.Notation use ◌<◌, ◌≤◌
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.Nat.Basic use Nat-not_le_of_lt
+from ml.Init.Prelude use inst_le_nat, inst_lt_nat
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+pub signs : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (truthful sign : Person → Ω) (john : Person) (words : El
+    (truthful john)) (none' : El (sign john) → ⊥) → ((john1 : Person) → El (truthful john1) → El (sign
+    john1)) → ⊥
+signs {Person} ⦃cPerson⦄ truthful sign john words none' = λ rule. none' (rule john words)
+
+pub Bible-JordanGospels-order : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (arrival rank : Person → ℕ)
+    (john jesus : Person) (earlier : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (arrival john) (arrival jesus))
+    (greater : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (rank john) (rank jesus)) → ((john1 : Person) →
+    (jesus1 : Person) → ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (arrival john1) (arrival jesus1) → ◌≤◌ {0}
+    {α = ℕ} ⦃i = inst_le_nat⦄ (rank jesus1) (rank john1)) → ⊥
+Bible-JordanGospels-order {Person} ⦃cPerson⦄ arrival rank john jesus earlier greater = λ rule. Nat-not_le_of_lt
+  (rank john) (rank jesus) greater (rule john jesus earlier)
+
+pub voice : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (called preach voice' : Person → Ω) (john : Person)
+    (word : El (called john)) (message : El (preach john)) (reading : (john1 : Person) → El (called john1) →
+    El (preach john1) → El (voice' john1)) → ∥◌∥₁ {0} ((john1 : Person) × ((El (called john1)) × El
+    (voice' john1)))
+voice {Person} ⦃cPerson⦄ called preach voice' john word message reading = ∣◌∣₁ (john, (word, reading
+  john word message))
+
+pub travel : {Journey : Type 0} ⦃cJourney : Coded {0} Journey⦄ (source destination' : Journey → Ω) (a b : Journey)
+    (crowd : El (source a)) (visit : El (destination' b)) (outside : El (source b) → ⊥) → (∥◌∥₁ {0}
+    ((j : Journey) × El (source j))) × (((a1 : Journey) → El (destination' a1) → El (source a1)) → ⊥)
+travel {Journey} ⦃cJourney⦄ source destination' a b crowd visit outside = (∣◌∣₁ (a, crowd), λ rule. outside
+  (rule b visit))
+
+pub return_from_jordan : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (received led : Person → Ω) (jesus : Person)
+    (river : El (received jesus)) (desert : El (led jesus)) → ((jesus1 : Person) → El (received jesus1) →
+    El (led jesus1) → ⊥) → ⊥
+return_from_jordan {Person} ⦃cPerson⦄ received led jesus river desert = λ rule. rule jesus river desert
+
+pub address : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (beloved : Person → Ω) (thisOne hearer jesus : Person)
+    (pointed : ◌≡◌ {0} {A = Person} thisOne jesus) (addressed : ◌≡◌ {0} {A = Person} hearer jesus) →
+    ◌↔◌ {0, 0} (El (beloved thisOne)) (El (beloved hearer))
+address {Person} ⦃cPerson⦄ beloved thisOne hearer jesus pointed addressed = coe 1 0 (i. ◌↔◌ {0, 0} (El
+  (beloved (pointed i))) (El (beloved hearer))) (coe 1 0 (i. ◌↔◌ {0, 0} (El (beloved jesus)) (El (beloved
+  (addressed i)))) (Iff-rfl {a = beloved jesus}))
+
+pub testimony : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (descend remain baptize son : Person → Ω)
+    (jesus : Person) (h : (p : Person) → ((El (descend p)) × El (remain p)) → El (baptize p)) (seen : El (descend
+    jesus)) (stayed : El (remain jesus)) (witness : El (son jesus)) → ∥◌∥₁ {0} ((jesus1 : Person) × ((El
+    (baptize jesus1)) × El (son jesus1)))
+testimony {Person} ⦃cPerson⦄ descend remain baptize son jesus h seen stayed witness = ∣◌∣₁ (jesus, (h
+  jesus (seen, stayed), witness))
+
+pub prophecy : (region light fulfillment : Ω) (application : ((El region) × El light) → El fulfillment) (place : El
+    region) (a : El fulfillment → ⊥) → El light → ⊥
+prophecy region light fulfillment application place a = λ seen. a (application (place, seen))
+
+pub confession : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (confess baptized : Person → Ω) (crowd : ∥◌∥₁ {0}
+    ((p : Person) × ((El (confess p)) × El (baptized p)))) → ((p : Person) → El (baptized p) → El (confess
+    p) → ⊥) → ⊥
+confession {Person} ⦃cPerson⦄ confess baptized crowd = ex_rec {0, 0, 0} Person (λ p. (El (confess p)) × El
+  (baptized p)) (((p : Person) → El (baptized p) → El (confess p) → ⊥) → ⊥) (λ x _ _. x) crowd (λ p h rule. rule
+  p h.1 h.0)
+
+pub Bible-JordanGospels-report : (report arrival joy : Ω) (reading : El report → El arrival) (friend : El arrival →
+    El joy) (news : El report) → (El report → El joy → ⊥) → ⊥
+Bible-JordanGospels-report report arrival joy reading friend news = λ loss. loss news (friend (reading news))

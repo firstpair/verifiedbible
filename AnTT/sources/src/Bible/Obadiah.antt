@@ -1,0 +1,49 @@
+from ml.Base.Cases use ex_rec, or_rec
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-symm
+from ml.Base.Prop use El, Ω
+from ml.Init.Classical use by_contradiction
+from std.Logic use ◌↔◌, ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub inheritance : {Land : Type 0} ⦃cLand : Coded {0} Land⦄ {Holder : Type 0} ⦃cHolder : Coded {0} Holder⦄
+    {King : Type 0} ⦃cKing : Coded {0} King⦄ (holder : Land → Holder) (king : Land → King) (a b : Land)
+    (distinct : ◌≡◌ {0} {A = Holder} (holder a) (holder b) → ⊥) (one : (b1 : Land) → ◌≡◌ {0} {A = King}
+    (king b1) (king a)) → (◌≡◌ {0} {A = Land} a b → ⊥) × ◌≡◌ {0} {A = King} (king a) (king b)
+inheritance {Land} ⦃cLand⦄ {Holder} ⦃cHolder⦄ {King} ⦃cKing⦄ holder king a b distinct one = (λ h. distinct
+  (λ i. holder (h i)), Eq-symm {0} {α = King} {a = king b} {b = king a} (one b))
+
+pub survivors : {House : Type 0} ⦃cHouse : Coded {0} House⦄ (remains : House → Ω) (a b : House) (saved : El
+    (remains a)) (gone : El (remains b) → ⊥) → ◌≡◌ {0} {A = House} a b → ⊥
+survivors {House} ⦃cHouse⦄ remains a b saved gone = λ same. gone (coe 0 1 (i. El (remains (same i))) saved)
+
+pub Bible-Obadiah-cup : {People : Type 0} ⦃cPeople : Coded {0} People⦄ (nation drinks : People → Ω) (edom : People)
+    (included : El (nation edom)) (all : (edom1 : People) → El (nation edom1) → El (drinks edom1)) → El (drinks
+    edom)
+Bible-Obadiah-cup {People} ⦃cPeople⦄ nation drinks edom included all = all edom included
+
+pub support : (allies counsel courage' : Ω) (betrayed : El allies → ⊥) (lost : El counsel → ⊥) (fear : El
+    courage' → ⊥) → ◌∨₁◌ {0, 0} (El allies) (◌∨₁◌ {0, 0} (El counsel) (El courage')) → ⊥
+support allies counsel courage' betrayed lost fear = λ h. or_rec {0, 0, 0} (El allies) (◌∨₁◌ {0, 0} (El
+  counsel) (El courage')) ⊥ (λ x _ _. x) h betrayed (λ rest. or_rec {0, 0, 0} (El counsel) (El courage') ⊥
+  (λ x _ _. x) rest lost fear)
+
+pub gleaning : {Store : Type 0} ⦃cStore : Coded {0} Store⦄ (searched : Store → Ω) → ◌↔◌ {0, 0} ((s : Store) →
+    El (searched s)) (∥◌∥₁ {0} ((s : Store) × (El (searched s) → ⊥)) → ⊥)
+gleaning {Store} ⦃cStore⦄ searched = (λ all a. ex_rec {0, 0, 0} Store (λ s. El (searched s) → ⊥) ⊥ (λ x _ _. x)
+  a (λ s h. h (all s)), λ none' s. by_contradiction (searched s) (λ h. none' (∣◌∣₁ (s, h))))
+
+pub Bible-Obadiah-nest : {Place : Type 0} ⦃cPlace : Coded {0} Place⦄ (high reached : Place → Ω) (nest : Place)
+    (height : El (high nest)) (answer : El (reached nest)) → ((nest1 : Place) → El (high nest1) → El (reached
+    nest1) → ⊥) → ⊥
+Bible-Obadiah-nest {Place} ⦃cPlace⦄ high reached nest height answer = λ claim. claim nest height answer
+
+pub brother : (kin apart liable took : Ω) (duty : El kin → El apart → El liable) (relation : El kin) (stood : El
+    apart) (emptyHanded : El took → ⊥) → (El liable) × ((El liable → El took) → ⊥)
+brother kin apart liable took duty relation stood emptyHanded = (duty relation stood, λ only'. emptyHanded (only'
+  (duty relation stood)))
+
+pub crossing : (gloat enter loot block betray : Ω) (spared : El loot → ⊥) (closed : El block) → (El loot →
+    ⊥) × (((El gloat → ⊥) × ((El enter → ⊥) × ((El loot → ⊥) × ((El block → ⊥) × (El betray →
+    ⊥))))) → ⊥)
+crossing gloat enter loot block betray spared closed = (spared, λ kept. kept.1.1.1.0 closed)

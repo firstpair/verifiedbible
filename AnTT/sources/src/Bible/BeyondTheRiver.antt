@@ -1,0 +1,83 @@
+from ml.Base.Cases use by_cases, ex_rec, trunc-prop
+from ml.Base.Data use Bool, ℕ
+from ml.Base.Explicit use Eqᵖ, ¬ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Nat use Nat-add
+from ml.Base.Notation use ◌<◌, ◌≤◌
+from ml.Base.Primitives use Eq-refl, Or-inl, Or-inr
+from ml.Base.Prop use El, Ω
+from ml.Bible.Catalog use antiochus_eupator, lysias, lysias_regent
+from ml.Init.Data.Nat.Basic use Nat-not_lt_of_ge
+from ml.Init.Prelude use Bool-not, Decidable, Nat-not_succ-le_self, inst_decidable_not, inst_le_nat, inst_lt_nat, of_decide-eq_true
+from ml.VerifiedTalmud.Person use Person, inst_decidable_eq_person
+from std.Logic use ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub regent : (guardian : Person → Person → Ω) (writer : Person) (appointment : El (guardian lysias_regent antiochus_eupator))
+    (letter : ◌≡◌ {0} {A = Person} writer lysias) → ∥◌∥₁ {0} ((p : Person) × ((El (guardian p antiochus_eupator)) ×
+    (◌≡◌ {0} {A = Person} p writer → ⊥)))
+regent guardian writer appointment letter =
+  let s1 : Ω = Eqᵖ {0} Person lysias_regent lysias in
+  let s2 : Decidable s1 = inst_decidable_eq_person lysias_regent lysias in
+  coe 1 0 (i. ∥◌∥₁ {0} ((p : Person) × ((El (guardian p antiochus_eupator)) × (◌≡◌ {0} {A = Person}
+  p (letter i) → ⊥)))) (∣◌∣₁ (lysias_regent, (appointment, λ x. ¬ᵖ_elim s1 (of_decide-eq_true (◌≢ᵖ◌ {0}
+  {A = Person} lysias_regent lysias) (inst_decidable_not {p = s1} ⦃dp = s2⦄) (Eq-refl {0} {α = Bool} (Bool-not
+  s2.decide))) (≡ᵖ_intro {0} Person lysias_regent lysias x))))
+
+pub letters : {Person' : Type 0} ⦃cPerson' : Coded {0} Person'⦄ {Office : Type 0} ⦃cOffice : Coded {0} Office⦄
+    (office : Person' → Office) (a b c : Person') (governor : Office) (edict : ◌≡◌ {0} {A = Office} (office
+    a) governor) (letter : ◌≡◌ {0} {A = Office} (office b) governor) (building : ◌≡◌ {0} {A = Office}
+    (office c) governor) → (◌≡◌ {0} {A = Office} (office a) (office b)) × ◌≡◌ {0} {A = Office} (office
+    b) (office c)
+letters {Person'} ⦃cPerson'⦄ {Office} ⦃cOffice⦄ office a b c governor edict letter building = (coe 1 0 (i. ◌≡◌ {0}
+  {A = Office} (office a) (letter i)) edict, coe 1 0 (i. ◌≡◌ {0} {A = Office} (office b) (building i)) letter)
+
+pub Bible-BeyondTheRiver-limits : (silver wheat wine oil : ℕ) (a : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄
+    silver 100) (b : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ wheat 100) (c : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄
+    wine 100) (d : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ oil 100) → ∥◌∥₁ {0} ((cap' : ℕ) ×
+    ((salt : ℕ) → ((◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ silver 100) × ((◌≤◌ {0} {α = ℕ}
+    ⦃i = inst_le_nat⦄ wheat 100) × ((◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ wine 100) × ◌≤◌ {0}
+    {α = ℕ} ⦃i = inst_le_nat⦄ oil 100))) → ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ salt cap')) →
+    ⊥
+Bible-BeyondTheRiver-limits silver wheat wine oil a b c d =
+  let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+  λ a1. ex_rec {0, 0, 0} ℕ (λ cap'. (salt : ℕ) → ((s1 silver 100) × ((s1 wheat 100) × ((s1 wine 100) ×
+  s1 oil 100))) → s1 salt cap') ⊥ (λ x _ _. x) a1 (λ cap' rule. Nat-not_succ-le_self cap' (rule (Nat-add cap'
+  1) (a, (b, (c, d)))))
+
+pub assembly : {Person' : Type 0} ⦃cPerson' : Coded {0} Person'⦄ (levite early late : Person' → Ω) (none' : (p : Person') →
+    El (early p) → El (levite p) → ⊥) (arrival : ∥◌∥₁ {0} ((p : Person') × ((El (late p)) × El (levite
+    p)))) → ∥◌∥₁ {0} ((p : Person') × ((El (late p)) × (El (early p) → ⊥)))
+assembly {Person'} ⦃cPerson'⦄ levite early late none' arrival = ex_rec {0, 0, 0} Person' (λ p. (El (late p)) ×
+  El (levite p)) (∥◌∥₁ {0} ((p : Person') × ((El (late p)) × (El (early p) → ⊥)))) (trunc-prop {0}
+  ((p : Person') × ((El (late p)) × (El (early p) → ⊥)))) arrival (λ p h. ∣◌∣₁ (p, (h.0, λ here. none'
+  p here h.1)))
+
+pub judges : {Resident : Type 0} ⦃cResident : Coded {0} Resident⦄ (knows judged taught' : Resident → Ω) (court : (p : Resident) →
+    El (knows p) → El (judged p)) (h : (p : Resident) → (El (knows p) → ⊥) → El (taught' p)) (p : Resident) →
+    ◌∨₁◌ {0, 0} (El (judged p)) (El (taught' p))
+judges {Resident} ⦃cResident⦄ knows judged taught' court h p = by_cases {0, 0} (El (knows p)) (λ x _ _. x)
+  (◌∨₁◌ {0, 0} (El (judged p)) (El (taught' p))) (λ h1. Or-inl {a = judged p} {b = taught' p} (court p
+  h1)) (λ h1. Or-inr {a = judged p} {b = taught' p} (h p h1))
+
+pub decrees : (newOrder : ℕ) (halt proceed : ℕ → Ω) (temporary : (t : ℕ) → El (halt t) → ◌<◌ {0}
+    {α = ℕ} ⦃i = inst_lt_nat⦄ t newOrder) (later : (t : ℕ) → El (proceed t) → ◌≤◌ {0} {α = ℕ}
+    ⦃i = inst_le_nat⦄ newOrder t) (t : ℕ) (a : El (proceed t)) → El (halt t) → ⊥
+decrees newOrder halt proceed temporary later t a = λ stop. Nat-not_lt_of_ge newOrder t (record { out = (later
+  t a).out }) (temporary t stop)
+
+pub objection : (city walls authority : Ω) (warning' : ((El city) × El walls) → El authority → ⊥) (a : El
+    authority) (a' : El city) → El walls → ⊥
+objection city walls authority warning' a a' = λ repaired. warning' (a', repaired) a
+
+pub Bible-BeyondTheRiver-fast : (fast seek care : Ω) (testimony : El seek → El care) (petition : El fast →
+    El seek) (observed : El fast) → (El seek) × El care
+Bible-BeyondTheRiver-fast fast seek care testimony petition observed = (petition observed, testimony (petition observed))
+
+pub archive : {Place : Type 0} ⦃cPlace : Coded {0} Place⦄ (proposed found babylon' ecbatana : Place) (request : ◌≡◌ {0}
+    {A = Place} proposed babylon') (recordFound : ◌≡◌ {0} {A = Place} found ecbatana) (different : ◌≡◌ {0}
+    {A = Place} babylon' ecbatana → ⊥) → ◌≡◌ {0} {A = Place} proposed found → ⊥
+archive {Place} ⦃cPlace⦄ proposed found babylon' ecbatana request recordFound different = λ same. different
+  (coe 0 1 (i. ◌≡◌ {0} {A = Place} (request i) ecbatana) (coe 0 1 (i. ◌≡◌ {0} {A = Place} proposed (recordFound
+  i)) same))

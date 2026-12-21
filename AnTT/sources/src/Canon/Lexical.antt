@@ -1,0 +1,236 @@
+from ml.Base.Cases use ex_rec, ex_recᵖ, or_rec, or_recᵖ
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Existsᵖ, Iffᵖ, Orᵖ, ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ∨ᵖ_elim, ∨ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Iff-rfl
+from ml.Base.Notation use Membership
+from ml.Base.Primitives use Or-inl, Or-inr, propext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∃ᵖ_of, ∨ᵖ_left, ∨ᵖ_right
+from ml.Canon.Base use Bible-Canon-Key, Bible-Canon-Key-coded, Key-is_subject
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, TitleSource, TitleSource-coded, Verse, Verse-coded, Verse-text, by_name, indexed-lookup, indexed_key, lookup, mem-by_name, source-rows, source_rows
+from ml.Canon.Keys use Key-lord
+from ml.Canon.Library use all-indexed, all_retained, library
+from ml.Canon.TitleSources use title_sources
+from ml.Canon.Wording use Bible-Canon-Form, Wording-forms_for, Wording-keys, Wording-text, printed_word, wording-keys
+from ml.Init.Data.List.Basic use List-inst_membership
+from ml.Init.Data.List.Lemmas use List-mem-map
+from ml.Init.Data.String.Defs use String-append
+from ml.Init.Prelude use List, List-map, Option, Option-coded, Option-some-con, String
+from std.Logic use ◌↔◌, ◌∨₁◌
+from std.Path use ◌≡◌
+
+abbrev pub PrintedAtᵖ : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) → Ω
+PrintedAtᵖ key r = Existsᵖ {0} Verse (λ v. Andᵖ (Eqᵖ {0} (Option {0} Verse) (lookup library r) (Option-some-con
+  v)) (Existsᵖ {0} Bible-Canon-Form (λ f. Andᵖ ((List-inst_membership {0} {α = Bible-Canon-Form}).mem (Wording-forms_for
+  v.wording key) f) (Existsᵖ {0} String (λ left. Existsᵖ {0} String (λ right. Eqᵖ {0} String (Verse-text
+  v) (String-append (String-append left f.word) right)))))))
+
+pub record PrintedAt (key : Bible-Canon-Key) (r : Bible-Canon-Ref) : Type 0 where
+  pub out : El (PrintedAtᵖ key r)
+
+abbrev pub TitleAtᵖ : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) → Ω
+TitleAtᵖ key r = Andᵖ (Eqᵖ {0} Bible-Canon-Key key Key-lord) (Existsᵖ {0} TitleSource (λ t. Andᵖ ((List-inst_membership {0}
+  {α = TitleSource}).mem (title_sources r.book) t) (Eqᵖ {0} Bible-Canon-Ref t.douay r)))
+
+pub record TitleAt (key : Bible-Canon-Key) (r : Bible-Canon-Ref) : Type 0 where
+  pub out : El (TitleAtᵖ key r)
+
+pub retained_iff : (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (∥◌∥₁ {0} ((t : TitleSource) × ((Membership-mem {0, 0}
+    {α = TitleSource} {γ = List {0} TitleSource} ⦃i = List-inst_membership {0} {α = TitleSource}⦄ (title_sources
+    r.book) t) × ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay r))) (∥◌∥₁ {0} ((line : Verse) × ((◌≡◌ {0}
+    {A = Option {0} Verse} (lookup library r) (Option-some-con line)) × ◌≡◌ {0} {A = Bool} line.wording.source_title
+    true)))
+retained_iff r =
+  let s1 = Option {0} Verse in
+  let s2 : s1 = lookup library r in
+  let s3 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s1 s2 (Option-some-con line)) (Eqᵖ {0} Bool line.wording.source_title
+  true) in
+  let s4 : Coded {0} s1 = Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄ in
+  let s5 = (List-inst_membership {0} {α = TitleSource}).mem in
+  let s6 : List {0} TitleSource = title_sources r.book in
+  let s7 : TitleSource → Ω = λ t. Andᵖ (s5 s6 t) (Eqᵖ {0} Bible-Canon-Ref t.douay r) in
+  let s8 : Ω = Existsᵖ {0} TitleSource s7 in
+  let s9 : Ω = Existsᵖ {0} Verse s3 in
+  let s10 = List {0} Bible-Canon-Ref in
+  let s11 : Membership {0, 0} Bible-Canon-Ref s10 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s12 : s10 = List-map {0, 0} {α = TitleSource} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ self. self.douay)
+  s6 in
+  let s13 = Membership-mem {0, 0} {α = TitleSource} {γ = List {0} TitleSource} ⦃i = List-inst_membership {0}
+  {α = TitleSource}⦄ in
+  let s14 : ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s10} ⦃i = s11⦄ s12 r) (∥◌∥₁ {0}
+  ((t : TitleSource) × ((s13 s6 t) × ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay r))) = List-mem-map {0, 0} TitleSource
+  TitleSource-coded Bible-Canon-Ref Bible-Canon-Ref-coded r (λ self. self.douay) s6 in
+  let s15 = coe 0 1 (i. El (Iffᵖ (propext {a = s11.mem s12 r} {b = s8} (λ x. ∃ᵖ_intro {0, 0} TitleSource
+  s7 (λ t. (s13 s6 t) × ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay r) (λ t x1. ∧ᵖ_intro (s5 s6 t) (Eqᵖ {0}
+  Bible-Canon-Ref t.douay r) x1.0.out (≡ᵖ_intro {0} Bible-Canon-Ref t.douay r x1.1)) (s14.0 (record { out = x })),
+  λ x. (s14.1 (∃ᵖ_elim {0, 0} TitleSource s7 (λ t. (s13 s6 t) × ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay
+  r) (λ t x1.
+  let s16 : Ω = s5 s6 t in
+  let s17 : Ω = Eqᵖ {0} Bible-Canon-Ref t.douay r in
+  (record { out = ∧ᵖ_left s16 s17 x1 }, ≡ᵖ_elim {0} Bible-Canon-Ref Bible-Canon-Ref-coded t.douay r (∧ᵖ_right
+  s16 s17 x1))) x)).out) i) s9)) (coe 0 1 (i. El (Iffᵖ (s11.mem (all_retained r.book i) r) s9)) (coe 1 0 (i. El
+  (Iffᵖ (propext {a = s11.mem (source_rows r.book (library r.book)) r} {b = s9} (λ x. ∃ᵖ_intro {0, 0} Verse
+  s3 (λ line. (◌≡◌ {0} {A = s1} s2 (Option-some-con line)) × ◌≡◌ {0} {A = Bool} line.wording.source_title
+  true) (λ line x1.
+  let s16 : Bool = line.wording.source_title in
+  ∧ᵖ_intro (Eqᵖ {0} s1 s2 (Option-some-con line)) (Eqᵖ {0} Bool s16 true) (≡ᵖ_intro {0} s1 s2 (Option-some-con
+  line) x1.0) (≡ᵖ_intro {0} Bool s16 true x1.1)) ((source-rows library r).0 (record { out = x })), λ x. ((source-rows
+  library r).1 (∃ᵖ_elim {0, 0} Verse s3 (λ line. (◌≡◌ {0} {A = s1} s2 (Option-some-con line)) × ◌≡◌ {0}
+  {A = Bool} line.wording.source_title true) (λ line x1.
+  let s16 : Ω = Eqᵖ {0} s1 s2 (Option-some-con line) in
+  let s17 : Bool = line.wording.source_title in
+  let s18 : Ω = Eqᵖ {0} Bool s17 true in
+  (≡ᵖ_elim {0} s1 s4 s2 (Option-some-con line) (∧ᵖ_left s16 s18 x1), ≡ᵖ_elim {0} Bool Bool-coded s17
+  true (∧ᵖ_right s16 s18 x1))) x)).out) i) s9)) (↔ᵖ_intro s9 s9 (Iff-rfl {a = s9}).0 (Iff-rfl {a = s9}).1))) in
+  (λ x. ∃ᵖ_elim {0, 0} Verse s3 (λ line. (◌≡◌ {0} {A = s1} s2 (Option-some-con line)) × ◌≡◌ {0}
+  {A = Bool} line.wording.source_title true) (λ line x1.
+  let s16 : Ω = Eqᵖ {0} s1 s2 (Option-some-con line) in
+  let s17 : Bool = line.wording.source_title in
+  let s18 : Ω = Eqᵖ {0} Bool s17 true in
+  (≡ᵖ_elim {0} s1 s4 s2 (Option-some-con line) (∧ᵖ_left s16 s18 x1), ≡ᵖ_elim {0} Bool Bool-coded s17
+  true (∧ᵖ_right s16 s18 x1))) (↔ᵖ_mp s8 s9 s15 (∃ᵖ_intro {0, 0} TitleSource s7 (λ t. (s13 s6 t) ×
+  ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay r) (λ t x1. ∧ᵖ_intro (s5 s6 t) (Eqᵖ {0} Bible-Canon-Ref t.douay
+  r) x1.0.out (≡ᵖ_intro {0} Bible-Canon-Ref t.douay r x1.1)) x)), λ x. ∃ᵖ_elim {0, 0} TitleSource s7 (λ t. (s13
+  s6 t) × ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay r) (λ t x1.
+  let s16 : Ω = s5 s6 t in
+  let s17 : Ω = Eqᵖ {0} Bible-Canon-Ref t.douay r in
+  (record { out = ∧ᵖ_left s16 s17 x1 }, ≡ᵖ_elim {0} Bible-Canon-Ref Bible-Canon-Ref-coded t.douay r (∧ᵖ_right
+  s16 s17 x1))) (↔ᵖ_mpr s8 s9 s15 (∃ᵖ_intro {0, 0} Verse s3 (λ line. (◌≡◌ {0} {A = s1} s2 (Option-some-con
+  line)) × ◌≡◌ {0} {A = Bool} line.wording.source_title true) (λ line x1.
+  let s16 : Bool = line.wording.source_title in
+  ∧ᵖ_intro (Eqᵖ {0} s1 s2 (Option-some-con line)) (Eqᵖ {0} Bool s16 true) (≡ᵖ_intro {0} s1 s2 (Option-some-con
+  line) x1.0) (≡ᵖ_intro {0} Bool s16 true x1.1)) x)))
+
+pub lexical_iff : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} ((Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (by_name library key)
+    r) × ◌≡◌ {0} {A = Bool} (Key-is_subject key) false) (◌∨₁◌ {0, 0} (PrintedAt key r) (TitleAt key
+    r))
+lexical_iff key r =
+  let s1 : Ω = PrintedAtᵖ key r in
+  let s2 : Ω = TitleAtᵖ key r in
+  let s3 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (by_name library key) r in
+  let s4 : Bool = Key-is_subject key in
+  let s5 : Ω = Eqᵖ {0} Bool s4 false in
+  let s6 : Ω = Andᵖ s3 s5 in
+  let s7 : Ω = Orᵖ s1 s2 in
+  let s8 = Option {0} Verse in
+  let s9 : s8 = lookup library r in
+  let s10 = List {0} Bible-Canon-Key in
+  let s11 : Membership {0, 0} Bible-Canon-Key s10 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s12 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s8 s9 (Option-some-con line)) (s11.mem line.names key) in
+  let s13 : Ω = Existsᵖ {0} Verse s12 in
+  let s14 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s10} ⦃i = s11⦄ in
+  let s15 : Coded {0} s8 = Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄ in
+  let s16 : Ω = Andᵖ s13 s5 in
+  let s17 = El s7 in
+  let s18 = List {0} Bible-Canon-Form in
+  let s19 : Membership {0, 0} Bible-Canon-Form s18 = List-inst_membership {0} {α = Bible-Canon-Form} in
+  let s20 = Membership-mem {0, 0} {α = Bible-Canon-Form} {γ = s18} ⦃i = s19⦄ in
+  let s21 = ◌≡◌ {0} {A = Bible-Canon-Key} key Key-lord in
+  let s22 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s8 s9 (Option-some-con line)) (Existsᵖ {0} Bible-Canon-Form
+  (λ f. Andᵖ (s19.mem (Wording-forms_for line.wording key) f) (Existsᵖ {0} String (λ left. Existsᵖ {0} String
+  (λ left1. Eqᵖ {0} String (Verse-text line) (String-append (String-append left f.word) left1)))))) in
+  let s23 = Bible-Canon-Form → Ω in
+  let s24 : Ω = Eqᵖ {0} Bible-Canon-Key key Key-lord in
+  let s25 = (List-inst_membership {0} {α = TitleSource}).mem in
+  let s26 : List {0} TitleSource = title_sources r.book in
+  let s27 : TitleSource → Ω = λ t. Andᵖ (s25 s26 t) (Eqᵖ {0} Bible-Canon-Ref t.douay r) in
+  let s28 : Ω = Existsᵖ {0} TitleSource s27 in
+  let s29 = Membership-mem {0, 0} {α = TitleSource} {γ = List {0} TitleSource} ⦃i = List-inst_membership {0}
+  {α = TitleSource}⦄ in
+  let s30 = ◌≡◌ {0} {A = Bool} s4 false in
+  let s31 = (∥◌∥₁ {0} ((line : Verse) × ((◌≡◌ {0} {A = s8} s9 (Option-some-con line)) × s14 line.names
+  key))) × s30 in
+  let s32 = El s16 in
+  let s33 = coe 1 0 (i. El (Iffᵖ (Andᵖ (propext {a = s3} {b = s13} (λ x. ∃ᵖ_intro {0, 0} Verse s12 (λ line. (◌≡◌ {0}
+  {A = s8} s9 (Option-some-con line)) × s14 line.names key) (λ line x1. ∧ᵖ_intro (Eqᵖ {0} s8 s9 (Option-some-con
+  line)) (s11.mem line.names key) (≡ᵖ_intro {0} s8 s9 (Option-some-con line) x1.0) x1.1.out) ((mem-by_name library
+  key r).0 (record { out = x })), λ x. ((mem-by_name library key r).1 (∃ᵖ_elim {0, 0} Verse s12 (λ line. (◌≡◌ {0}
+  {A = s8} s9 (Option-some-con line)) × s14 line.names key) (λ line x1.
+  let s34 : Ω = Eqᵖ {0} s8 s9 (Option-some-con line) in
+  let s35 : Ω = s11.mem line.names key in
+  (≡ᵖ_elim {0} s8 s15 s9 (Option-some-con line) (∧ᵖ_left s34 s35 x1), record { out = ∧ᵖ_right s34 s35
+  x1 })) x)).out) i) s5) s7)) (↔ᵖ_intro s16 s7 (λ a. ex_recᵖ {0, 0} Verse s12 s17 (λ x _ _. x) (∧ᵖ_left
+  s13 s5 a) (λ v h.
+  let s34 : s18 = Wording-forms_for v.wording key in
+  let s35 : Ω = Eqᵖ {0} s8 s9 (Option-some-con v) in
+  let s36 : Ω = s11.mem v.names key in
+  let s37 : s23 = λ f. Andᵖ (s19.mem s34 f) (Existsᵖ {0} String (λ left. Existsᵖ {0} String (λ right. Eqᵖ {0}
+  String (Verse-text v) (String-append (String-append left f.word) right)))) in
+  let s38 : String = Wording-text v.wording in
+  let s39 : El s35 = ∧ᵖ_left s35 s36 h in
+  let s40 : ◌≡◌ {0} {A = s8} s9 (Option-some-con v) = ≡ᵖ_elim {0} s8 s15 s9 (Option-some-con v) s39 in
+  or_rec {0, 0, 0} (∥◌∥₁ {0} ((f : Bible-Canon-Form) × s20 s34 f)) (s21 × ◌≡◌ {0} {A = Bool} v.wording.source_title
+  true) s17 (λ x _ _. x) ((wording-keys v.wording key).0 ((indexed_key v (indexed-lookup library all-indexed r
+  v s40) key).1 (record { out = ∧ᵖ_right s35 s36 h }, ≡ᵖ_elim {0} Bool Bool-coded s4 false (∧ᵖ_right
+  s13 s5 a)))) (λ h1. ex_rec {0, 0, 0} Bible-Canon-Form (λ f. s20 s34 f) s17 (λ x _ _. x) h1 (λ f hf. ∨ᵖ_left
+  s1 s2 (∃ᵖ_of {0} Verse s22 v (∧ᵖ_intro s35 (Existsᵖ {0} Bible-Canon-Form s37) s39 (∃ᵖ_of {0} Bible-Canon-Form
+  s37 f (∧ᵖ_intro (s19.mem s34 f) (Existsᵖ {0} String (λ left. Existsᵖ {0} String (λ right. Eqᵖ {0}
+  String (Verse-text v) (String-append (String-append left f.word) right)))) hf.out (∃ᵖ_intro {0, 0} String
+  (λ left. Existsᵖ {0} String (λ right. Eqᵖ {0} String s38 (String-append (String-append left f.word) right)))
+  (λ left. ∥◌∥₁ {0} ((right : String) × ◌≡◌ {0} {A = String} s38 (String-append (String-append left
+  f.word) right))) (λ left x.
+  let s41 = String-append left f.word in
+  ∃ᵖ_intro {0, 0} String (λ right. Eqᵖ {0} String s38 (String-append s41 right)) (λ right. ◌≡◌ {0}
+  {A = String} s38 (String-append s41 right)) (λ right. ≡ᵖ_intro {0} String s38 (String-append s41 right))
+  x) (printed_word {w = v.wording} {key = key} {f = f} hf)))))))) (λ h1. ∨ᵖ_right s1 s2 (∧ᵖ_intro s24 s28
+  (≡ᵖ_intro {0} Bible-Canon-Key key Key-lord h1.0) (∃ᵖ_intro {0, 0} TitleSource s27 (λ t. (s29 s26 t) ×
+  ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay r) (λ t x. ∧ᵖ_intro (s25 s26 t) (Eqᵖ {0} Bible-Canon-Ref t.douay
+  r) x.0.out (≡ᵖ_intro {0} Bible-Canon-Ref t.douay r x.1)) ((retained_iff r).1 (∣◌∣₁ (v, (s40, h1.1)))))))))
+  (let indexed : (line : Verse) → ◌≡◌ {0} {A = s8} s9 (Option-some-con line) → s14 (Wording-keys line.wording)
+  key → s31 = λ line a h.
+  let s34 : (s14 line.names key) × s30 = (indexed_key line (indexed-lookup library all-indexed r line a) key).0
+  h in
+  (∣◌∣₁ (line, (a, s34.0)), s34.1) in λ a. or_recᵖ {0} s1 s2 s32 (λ x _ _. x) a (λ h. ex_recᵖ {0, 0}
+  Verse s22 s32 (λ x _ _. x) h (λ v h1.
+  let s34 : s18 = Wording-forms_for v.wording key in
+  let s35 : s23 = λ f. Andᵖ (s19.mem s34 f) (Existsᵖ {0} String (λ left. Existsᵖ {0} String (λ right. Eqᵖ {0}
+  String (Verse-text v) (String-append (String-append left f.word) right)))) in
+  let s36 : Ω = Eqᵖ {0} s8 s9 (Option-some-con v) in
+  let s37 : Ω = Existsᵖ {0} Bible-Canon-Form s35 in
+  let s38 : s23 = s19.mem s34 in
+  let s39 : Ω = Existsᵖ {0} Bible-Canon-Form s38 in
+  let s40 : Bool = v.wording.source_title in
+  let s41 : Ω = Eqᵖ {0} Bool s40 true in
+  let s42 : Ω = Andᵖ s24 s41 in
+  ex_recᵖ {0, 0} Bible-Canon-Form s35 s32 (λ x _ _. x) (∧ᵖ_right s36 s37 h1) (λ f h2.
+  let s43 : s31 = indexed v (≡ᵖ_elim {0} s8 s15 s9 (Option-some-con v) (∧ᵖ_left s36 s37 h1)) ((wording-keys
+  v.wording key).1 (∨ᵖ_elim {0, 0} s39 s42 (∥◌∥₁ {0} ((f1 : Bible-Canon-Form) × s20 s34 f1)) (s21 ×
+  ◌≡◌ {0} {A = Bool} s40 true) (λ x. ∃ᵖ_elim {0, 0} Bible-Canon-Form s38 (λ f1. s20 s34 f1) (λ f1 x1. record {
+  out = x1 }) x) (λ x. (≡ᵖ_elim {0} Bible-Canon-Key Bible-Canon-Key-coded key Key-lord (∧ᵖ_left s24 s41
+  x), ≡ᵖ_elim {0} Bool Bool-coded s40 true (∧ᵖ_right s24 s41 x))) (∨ᵖ_intro {0, 0} s39 s42 (El s39)
+  (El s42) (λ x. x) (λ x. x) (Or-inl {a = s39} {b = s42} (∃ᵖ_of {0} Bible-Canon-Form s38 f (∧ᵖ_left (s19.mem
+  s34 f) (Existsᵖ {0} String (λ right. Existsᵖ {0} String (λ right1. Eqᵖ {0} String (Verse-text v) (String-append
+  (String-append right f.word) right1)))) h2)))))) in
+  ∧ᵖ_intro s13 s5 (∃ᵖ_intro {0, 0} Verse s12 (λ line. (◌≡◌ {0} {A = s8} s9 (Option-some-con line)) ×
+  s14 line.names key) (λ line x. ∧ᵖ_intro (Eqᵖ {0} s8 s9 (Option-some-con line)) (s11.mem line.names key)
+  (≡ᵖ_intro {0} s8 s9 (Option-some-con line) x.0) x.1.out) s43.0) (≡ᵖ_intro {0} Bool s4 false s43.1))))
+  (λ h. ex_rec {0, 0, 0} Verse (λ line. (◌≡◌ {0} {A = s8} s9 (Option-some-con line)) × ◌≡◌ {0} {A = Bool}
+  line.wording.source_title true) s32 (λ x _ _. x) ((retained_iff r).0 (∃ᵖ_elim {0, 0} TitleSource s27 (λ t. (s29
+  s26 t) × ◌≡◌ {0} {A = Bible-Canon-Ref} t.douay r) (λ t x.
+  let s34 : Ω = s25 s26 t in
+  let s35 : Ω = Eqᵖ {0} Bible-Canon-Ref t.douay r in
+  (record { out = ∧ᵖ_left s34 s35 x }, ≡ᵖ_elim {0} Bible-Canon-Ref Bible-Canon-Ref-coded t.douay r (∧ᵖ_right
+  s34 s35 x))) (∧ᵖ_right s24 s28 h))) (λ v h1.
+  let s34 : s18 = Wording-forms_for v.wording key in
+  let s35 : s23 = s19.mem s34 in
+  let s36 : Ω = Existsᵖ {0} Bible-Canon-Form s35 in
+  let s37 : Bool = v.wording.source_title in
+  let s38 : Ω = Eqᵖ {0} Bool s37 true in
+  let s39 : Ω = Andᵖ s24 s38 in
+  let s40 : s31 = indexed v h1.0 ((wording-keys v.wording key).1 (∨ᵖ_elim {0, 0} s36 s39 (∥◌∥₁ {0} ((f : Bible-Canon-Form) ×
+  s20 s34 f)) (s21 × ◌≡◌ {0} {A = Bool} s37 true) (λ x. ∃ᵖ_elim {0, 0} Bible-Canon-Form s35 (λ f. s20
+  s34 f) (λ f x1. record { out = x1 }) x) (λ x. (≡ᵖ_elim {0} Bible-Canon-Key Bible-Canon-Key-coded key Key-lord
+  (∧ᵖ_left s24 s38 x), ≡ᵖ_elim {0} Bool Bool-coded s37 true (∧ᵖ_right s24 s38 x))) (∨ᵖ_intro {0, 0}
+  s36 s39 (El s36) (El s39) (λ x. x) (λ x. x) (Or-inr {a = s36} {b = s39} (∧ᵖ_intro s24 s38 (∧ᵖ_left s24
+  s28 h) (≡ᵖ_intro {0} Bool s37 true h1.1)))))) in
+  ∧ᵖ_intro s13 s5 (∃ᵖ_intro {0, 0} Verse s12 (λ line. (◌≡◌ {0} {A = s8} s9 (Option-some-con line)) ×
+  s14 line.names key) (λ line x. ∧ᵖ_intro (Eqᵖ {0} s8 s9 (Option-some-con line)) (s11.mem line.names key)
+  (≡ᵖ_intro {0} s8 s9 (Option-some-con line) x.0) x.1.out) s40.0) (≡ᵖ_intro {0} Bool s4 false s40.1))))) in
+  (λ x. ∨ᵖ_elim {0, 0} s1 s2 (PrintedAt key r) (TitleAt key r) (λ x1. record { out = x1 }) (λ x1. record {
+  out = x1 }) (↔ᵖ_mp s6 s7 s33 (∧ᵖ_intro s3 s5 x.0.out (≡ᵖ_intro {0} Bool s4 false x.1))), λ x.
+  let s34 = ↔ᵖ_mpr s6 s7 s33 (∨ᵖ_intro {0, 0} s1 s2 (PrintedAt key r) (TitleAt key r) (λ x1. x1.out) (λ x1. x1.out)
+  x) in
+  (record { out = ∧ᵖ_left s3 s5 s34 }, ≡ᵖ_elim {0} Bool Bool-coded s4 false (∧ᵖ_right s3 s5 s34)))

@@ -1,0 +1,43 @@
+from ml.Base.Data use true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.Nat.Basic use Nat-inst_max
+from ml.Init.Prelude use Decidable, Nat-dec_le, id, inst_decidable_and, inst_decidable_eq_nat, inst_le_nat, inst_min_nat, ite, of_decide-eq_true
+from std.Path use ◌≡◌
+
+pub record Inference : Type 0 where
+  pub baseline : ℕ
+  pub raw : ℕ
+  pub source : ℕ
+
+abbrev pub sages : (k : Inference) → ℕ
+sages k = (Nat-inst_max).max k.baseline ((inst_min_nat).min k.raw k.source)
+
+abbrev pub Talmud-KalVachomer-miriam : Inference
+Talmud-KalVachomer-miriam = record { baseline = 0; raw = 14; source = 7 }
+
+abbrev pub Defeatedᵖ : (k : Inference) → Ω
+Defeatedᵖ k = (inst_le_nat).le ((inst_min_nat).min k.raw k.source) k.baseline
+
+abbrev pub inst_decidable_defeated : (k : Inference) → Decidable (Defeatedᵖ k)
+inst_decidable_defeated k = id {0} {α = Decidable (Defeatedᵖ k)} (Nat-dec_le ((inst_min_nat).min k.raw k.source)
+  k.baseline)
+
+abbrev pub tarfon : (k : Inference) → ℕ
+tarfon k = ite {0} {α = ℕ} (Defeatedᵖ k) ⦃h = inst_decidable_defeated k⦄ ((Nat-inst_max).max k.baseline
+  k.raw) ((inst_min_nat).min k.raw k.source)
+
+abbrev pub miriam_seven_days :
+    let s1 : ℕ = sages Talmud-KalVachomer-miriam in
+    let s2 : ℕ = tarfon Talmud-KalVachomer-miriam in
+    (◌≡◌ {0} {A = ℕ} s1 7) × ◌≡◌ {0} {A = ℕ} s2 7
+miriam_seven_days =
+  let s1 : ℕ = sages Talmud-KalVachomer-miriam in
+  let s2 : ℕ = tarfon Talmud-KalVachomer-miriam in
+  let s3 : Ω = Eqᵖ {0} ℕ s1 7 in
+  let s4 : Ω = Eqᵖ {0} ℕ s2 7 in
+  let s5 : Ω = Andᵖ s3 s4 in
+  let s6 : El s5 = of_decide-eq_true s5 (inst_decidable_and {p = s3} {q = s4} ⦃dp = inst_decidable_eq_nat s1 7⦄
+  ⦃dq = inst_decidable_eq_nat s2 7⦄) (λ _. true) in
+  (≡ᵖ_elim {0} ℕ ℕ_coded s1 7 (∧ᵖ_left s3 s4 s6), ≡ᵖ_elim {0} ℕ ℕ_coded s2 7 (∧ᵖ_right s3
+  s4 s6))

@@ -1,0 +1,136 @@
+from ml.Base.Data use Bool, Bool-coded, Prod, false, true, ℕ
+from ml.Base.Explicit use Eqᵖ, Falseᵖ, Iffᵖ, Notᵖ, Trueᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Inductive use ind_field, ind_tag, same_apart, same_field, same_refl, same_untag
+from ml.Base.Iter use Coded, V⁰
+from ml.Base.Lemmas use eq_false, eq_self, no_confusion_of_nat
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Prop use El, Prf, Ω
+from ml.Init.Data.Bool use Bool-false_eq_true, Bool-true_eq_false
+from ml.Init.Prelude use Bool-cases_on, closed-79dd55c3905d, closed-f8bcf4286583, inst_decidable_eq_bool, ite
+from ml.Init.SimpLemmas use iff_self, ite-eq_left_of_eq_true, ite-eq_right_of_eq_false, not_false_eq_true, not_true_eq_false
+from ml.VerifiedTalmud.Catalog use king_david, king_saul
+from ml.VerifiedTalmud.Person use Person, Person-coded
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+pub data Query : Type 0 where
+  Query-descent-con : Person → Query
+  Query-surrender-con : Person → Query
+
+abbrev pub Query-vcode : Query → V⁰ {0}
+Query-vcode = λ x. elim x as (λ _. V⁰ {0}) [ Query-descent-con king ↦ ind_tag {0} 0 (ind_field {0, 0} Person
+  Person-coded king) | Query-surrender-con king ↦ ind_tag {0} 1 (ind_field {0, 0} Person Person-coded king) ]
+
+abbrev pub Query-vinj : (x : Query) → (x1 : Query) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Query-vcode x) (Query-vcode
+    x1)) → Id {0} Query x x1
+Query-vinj = λ x. elim x as (λ x1. (x2 : Query) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Query-vcode x1) (Query-vcode
+  x2)) → Id {0} Query x1 x2) [ Query-descent-con king ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}}
+  (Query-vcode (Query-descent-con king)) (Query-vcode x2)) → Id {0} Query (Query-descent-con king) x2) [ Query-descent-con king1 ↦ λ p. J {0, 0}
+  Person king (λ w _. Id {0} Query (Query-descent-con king) (Query-descent-con w)) (same_refl {0} Query (Query-descent-con
+  king)) king1 (same_field {0, 0} Person Person-coded king king1 (same_untag {0} _ _ _ p)) | _ ↦ λ p. same_apart
+  _ _ _ _ _ p tt ] | Query-surrender-con king ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}}
+  (Query-vcode (Query-surrender-con king)) (Query-vcode x2)) → Id {0} Query (Query-surrender-con king) x2) [ Query-surrender-con king1 ↦ λ p. J {0, 0}
+  Person king (λ w _. Id {0} Query (Query-surrender-con king) (Query-surrender-con w)) (same_refl {0} Query (Query-surrender-con
+  king)) king1 (same_field {0, 0} Person Person-coded king king1 (same_untag {0} _ _ _ p)) | _ ↦ λ p. same_apart
+  _ _ _ _ _ p tt ] ]
+
+abbrev pub Query-coded : Coded {0} Query
+Query-coded = record { code = Query-vcode; inj = Query-vinj }
+
+abbrev pub written : (speaker king : Person) → Prod {0, 0} Query Query
+written speaker king = record { 0 = Query-surrender-con speaker; 1 = Query-descent-con king }
+
+abbrev pub response : {α : Type 0} (first : Bool) (pair' : Prod {0, 0} α α) → α
+response {α} first pair' = ite {0} {α = α} (Eqᵖ {0} Bool first true) ⦃h = inst_decidable_eq_bool first true⦄
+  pair'.0 pair'.1
+
+abbrev pub Query-ctor_idx : (x : Query) → ℕ
+Query-ctor_idx x = elim x as (λ _. ℕ) [ Query-descent-con _ ↦ 0 | Query-surrender-con _ ↦ 1 ]
+
+abbrev pub ordered : (speaker king : Person) → Prod {0, 0} Query Query
+ordered speaker king = record { 0 = Query-descent-con king; 1 = Query-surrender-con speaker }
+
+abbrev pub observational_equivalence :
+    let s1 = response {α = Query} in
+    let s2 = Prod {0, 0} Query Query in
+    let s3 : s2 = written king_david king_saul in
+    let s4 : s2 = ordered king_david king_saul in
+    (first : Bool) → (second : Bool) →
+    let s5 : Query = s1 second s4 in
+    let s6 = ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query} (s1 first s3) s5) (◌≡◌ {0} {A = Bool} first second →
+    ⊥) in
+    s6
+observational_equivalence =
+  let s1 = response {α = Query} in
+  let s2 = Prod {0, 0} Query Query in
+  let s3 : s2 = written king_david king_saul in
+  let s4 : s2 = ordered king_david king_saul in
+  λ first. λ second.
+  let s5 : Query = s1 second s4 in
+  let s6 = ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query} (s1 first s3) s5) (◌≡◌ {0} {A = Bool} first second →
+  ⊥) in
+  let s7 : Query = s1 false s3 in
+  let s8 : Ω = Eqᵖ {0} Bool false false in
+  let s9 : Query = s1 false s4 in
+  let s10 : Ω = Eqᵖ {0} Query s7 s9 in
+  let s11 = ◌≢ᵖ◌ {0} {A = Bool} in
+  let s12 : Ω = s11 false false in
+  let s13 : Ω = Eqᵖ {0} Bool false true in
+  let s14 = ite-eq_right_of_eq_false {0} Query Query-coded s13 closed-f8bcf4286583 in
+  let s15 : Query = s3.0 in
+  let s16 : Query = s3.1 in
+  let s17 : Query = s4.0 in
+  let s18 : Query = s4.1 in
+  let s19 : El (Iffᵖ Falseᵖ Falseᵖ) = coe 1 0 (i. El (iff_self Falseᵖ i)) ⊤ᵖ_intro in
+  let s20 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s10 (eq_false {p = Eqᵖ {0} Query (Query-descent-con
+  king_saul) (Query-surrender-con king_david)} (λ h. ⊥ᵖ_elim (no_confusion_of_nat {0} {α = Query} Query-ctor_idx
+  {a = Query-descent-con king_saul} {b = Query-surrender-con king_david} (≡ᵖ_elim {0} Query Query-coded (Query-descent-con
+  king_saul) (Query-surrender-con king_david) h))) i1)) (λ i1. Eqᵖ {0} Query (s14 s15 s16 Bool-false_eq_true
+  i1) (s14 s17 s18 Bool-false_eq_true i1))) i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Notᵖ s8) (not_true_eq_false
+  i1)) (λ i1. Notᵖ (eq_self {0} {α = Bool} false i1))) i))) s19 in
+  let s21 : Query = s1 true s4 in
+  let s22 : Ω = Eqᵖ {0} Query s7 s21 in
+  let s23 : Ω = s11 false true in
+  let s24 : Ω = Eqᵖ {0} Bool true true in
+  let s25 = ite-eq_left_of_eq_true {0} Query Query-coded s24 closed-79dd55c3905d in
+  let s26 : ◌≡◌ {0} {A = Ω} s24 Trueᵖ = eq_self {0} {α = Bool} true in
+  let s27 : El (Iffᵖ Trueᵖ Trueᵖ) = coe 1 0 (i. El (iff_self Trueᵖ i)) ⊤ᵖ_intro in
+  let s28 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s22 (eq_self {0} {α = Query} (Query-descent-con
+  king_saul) i1)) (λ i1. Eqᵖ {0} Query (s14 s15 s16 Bool-false_eq_true i1) (s25 s17 s18 s26 i1))) i) ((coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} (Notᵖ s13) (not_false_eq_true i1)) (λ i1. Notᵖ (Bool-false_eq_true i1))) i))) s27 in
+  let s29 : Query = s1 true s3 in
+  let s30 : Ω = Eqᵖ {0} Bool true false in
+  let s31 : Ω = Eqᵖ {0} Query s29 s9 in
+  let s32 : Ω = s11 true false in
+  let s33 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s31 (eq_self {0} {α = Query} (Query-surrender-con
+  king_david) i1)) (λ i1. Eqᵖ {0} Query (s25 s15 s16 s26 i1) (s14 s17 s18 Bool-false_eq_true i1))) i) ((coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} (Notᵖ s30) (not_false_eq_true i1)) (λ i1. Notᵖ (Bool-true_eq_false i1))) i))) s27 in
+  let s34 : Ω = Eqᵖ {0} Query s29 s21 in
+  let s35 : Ω = s11 true true in
+  let s36 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s34 (eq_false {p = Eqᵖ {0} Query (Query-surrender-con
+  king_david) (Query-descent-con king_saul)} (λ h. ⊥ᵖ_elim (no_confusion_of_nat {0} {α = Query} Query-ctor_idx
+  {a = Query-surrender-con king_david} {b = Query-descent-con king_saul} (≡ᵖ_elim {0} Query Query-coded (Query-surrender-con
+  king_david) (Query-descent-con king_saul) h))) i1)) (λ i1. Eqᵖ {0} Query (s25 s15 s16 s26 i1) (s25 s17 s18
+  s26 i1))) i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Notᵖ s24) (not_true_eq_false i1)) (λ i1. Notᵖ (eq_self {0}
+  {α = Bool} true i1))) i))) s19 in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} first t → s6} first (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Query} (s1 (h i) s3) s5) (◌≡◌ {0} {A = Bool} (h i) second → ⊥)) (Bool-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bool} second t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query} s7 s5) (◌≡◌ {0}
+  {A = Bool} false second → ⊥)} second (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query} s7 (s1
+  (h1 i) s4)) (◌≡◌ {0} {A = Bool} false (h1 i) → ⊥)) (λ x x1. ¬ᵖ_elim s8 (↔ᵖ_mp s10 s12 s20 (≡ᵖ_intro {0}
+  Query s7 s9 x)) (≡ᵖ_intro {0} Bool false false x1), λ x. ≡ᵖ_elim {0} Query Query-coded s7 s9 (↔ᵖ_mpr
+  s10 s12 s20 (¬ᵖ_intro s8 (λ x1. x (≡ᵖ_elim {0} Bool Bool-coded false false x1)))))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Query} s7 (s1 (h1 i) s4)) (◌≡◌ {0} {A = Bool} false (h1 i) → ⊥)) (λ x x1. ¬ᵖ_elim
+  s13 (↔ᵖ_mp s22 s23 s28 (≡ᵖ_intro {0} Query s7 s21 x)) (≡ᵖ_intro {0} Bool false true x1), λ x. ≡ᵖ_elim {0}
+  Query Query-coded s7 s21 (↔ᵖ_mpr s22 s23 s28 (¬ᵖ_intro s13 (λ x1. x (≡ᵖ_elim {0} Bool Bool-coded false
+  true x1)))))) (λ _. second))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query} (s1 (h i) s3) s5)
+  (◌≡◌ {0} {A = Bool} (h i) second → ⊥)) (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} second
+  t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query} s29 s5) (◌≡◌ {0} {A = Bool} true second → ⊥)} second
+  (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query} s29 (s1 (h1 i) s4)) (◌≡◌ {0} {A = Bool}
+  true (h1 i) → ⊥)) (λ x x1. ¬ᵖ_elim s30 (↔ᵖ_mp s31 s32 s33 (≡ᵖ_intro {0} Query s29 s9 x)) (≡ᵖ_intro {0}
+  Bool true false x1), λ x. ≡ᵖ_elim {0} Query Query-coded s29 s9 (↔ᵖ_mpr s31 s32 s33 (¬ᵖ_intro s30 (λ x1. x
+  (≡ᵖ_elim {0} Bool Bool-coded true false x1)))))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Query}
+  s29 (s1 (h1 i) s4)) (◌≡◌ {0} {A = Bool} true (h1 i) → ⊥)) (λ x x1. ¬ᵖ_elim s24 (↔ᵖ_mp s34 s35
+  s36 (≡ᵖ_intro {0} Query s29 s21 x)) (≡ᵖ_intro {0} Bool true true x1), λ x. ≡ᵖ_elim {0} Query Query-coded
+  s29 s21 (↔ᵖ_mpr s34 s35 s36 (¬ᵖ_intro s24 (λ x1. x (≡ᵖ_elim {0} Bool Bool-coded true true x1))))))
+  (λ _. second))) (λ _. first)

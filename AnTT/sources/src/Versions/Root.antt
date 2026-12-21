@@ -1,0 +1,1659 @@
+from ml.Base.Cases use ex_rec, trunc-prop, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Notᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Logic use Allᵖ
+from ml.Base.Notation use Membership, ◌≤◌
+from ml.Base.Paths use El-cast, El-over
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Canon.Base use Bible-Canon-Key, Bible-Canon-Key-coded, Key-is_subject, inst_decidable_eq_key
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, closed-313e46e46c62, inst_decidable_eq_ref
+from ml.Canon.Keys use Key-tigris
+from ml.Canon.Kinds use Bible-Canon-Book, Bible-Canon-Book-cases_on, Book-act-con, Book-amo-con, Book-bar-con, Book-col-con, Book-dan-con, Book-deu-con, Book-ecc-con, Book-eph-con, Book-est-con, Book-exo-con, Book-ezk-con, Book-ezr-con, Book-gal-con, Book-gen-con, Book-hab-con, Book-hag-con, Book-heb-con, Book-hos-con, Book-isa-con, Book-jas-con, Book-jdg-con, Book-jdt-con, Book-jer-con, Book-jhn-con, Book-job-con, Book-jol-con, Book-jon-con, Book-jos-con, Book-jud-con, Book-lam-con, Book-lev-con, Book-luk-con, Book-mal-con, Book-mat-con, Book-mic-con, Book-mrk-con, Book-nam-con, Book-neh-con, Book-num-con, Book-oba-con, Book-phm-con, Book-php-con, Book-pro-con, Book-psa-con, Book-rev-con, Book-rom-con, Book-rut-con, Book-sir-con, Book-sng-con, Book-tit-con, Book-tob-con, Book-wis-con, Book-x1_ch-con, Book-x1_co-con, Book-x1_jn-con, Book-x1_ki-con, Book-x1_ma-con, Book-x1_pe-con, Book-x1_sa-con, Book-x1_th-con, Book-x1_ti-con, Book-x2_ch-con, Book-x2_co-con, Book-x2_jn-con, Book-x2_ki-con, Book-x2_ma-con, Book-x2_pe-con, Book-x2_sa-con, Book-x2_th-con, Book-x2_ti-con, Book-x3_jn-con, Book-zec-con, Book-zep-con, Topic, Topic-coded, Topic-ships_&_boats-con, inst_decidable_eq_topic
+from ml.Canon.Library use Bible-Canon-library
+from ml.Citations.Directory use directory
+from ml.Citations.Index use Citation, Citation-refs, Excerpt-Checks
+from ml.Citations.Root use Bible-Citations-companions
+from ml.Editions.Coverage use contextual
+from ml.Editions.Index use Bible-Editions-Line, Bible-Editions-find, Bible-Editions-gaps, Collection, Language, Language-el-con, Language-he-con, closed-7f6b51d8e20b, to_douay, valid_text
+from ml.Editions.Library use Bible-Editions-texts
+from ml.Init.Core use closed-9e3dc816f5d9, inst_lawful_b_eq
+from ml.Init.Data.List.Basic use List-all, List-drop, List-elem, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-mem-append_left, List-mem-append_right, List-take
+from ml.Init.Data.List.Lemmas use List-all-eq_true, List-mem-map
+from ml.Init.Prelude use Array, BEq, Bool-and, Bool-beq, Bool-not, Bool-or, Decidable, Lean-Name, List, List-coded, List-cons-con, List-length, List-map, List-nil-con, Option, Option-some-con, String, String-coded, closed-108d386c1fc5, inst_b_eq_of_decidable_eq, inst_decidable_and, inst_decidable_eq_bool, inst_decidable_eq_list, inst_decidable_not, inst_le_nat, ite, of_decide-eq_true
+from ml.Init.SimpLemmas use Bool-false_or, Bool-not_true, decide-eq_true_eq
+from ml.Register.Index use Bible-Register-Reading, Bible-Register-Reading-coded, Reading-Claim
+from ml.Register.Root use arguments, on_passages
+from ml.Versions.Alignment use Library-quotation_iff, Library-shared-translation, Translation, Translation-version, at_translation, verified_places, verified_places-nat, verified_places-nat_eq
+from ml.Versions.Coverage use Library-every_line, Library-proofs, Library-unpaired_iff
+from ml.Versions.Index use Bible-Versions-Note, Bible-Versions-returns, Note-anchors, Version, Version-cases_on, Version-el-con, Version-he-con, Version-it-con, Version-la-con, Version-ru-con, closed-0981231945b9, inst_decidable_eq_version, valid_notes
+from ml.Versions.Library use Bible-Versions-annotated, Bible-Versions-back, Bible-Versions-checked, Bible-Versions-texts, Bible-Versions-texts-nat, Bible-Versions-texts-nat_eq, Bible-Versions-valid, indexes
+from ml.Versions.Missing use Bible-Versions-unpaired
+from ml.Versions.Search use Library, Library-mem-names, Library-mem-waters, Library-mk, Library-names, Library-note, Library-parallels, Library-waters
+from ml.Versions.Supplement use Bible-Versions-supplement, additional, additional_iff, local_coverage
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub Bible-Versions-reader : Library
+Bible-Versions-reader = record { texts = Bible-Versions-texts; indexes = indexes; valid = λ lang b. ≡ᵖ_intro {0}
+  Bool (valid_text (Bible-Canon-library b) b (Bible-Versions-texts lang b)) true (Bible-Versions-valid lang b);
+  checked = λ lang b. ≡ᵖ_intro {0} (List {0} Bible-Canon-Ref) (Bible-Editions-gaps b (Bible-Versions-texts
+  lang b)) (Bible-Versions-unpaired lang b) (Bible-Versions-checked lang b); annotated = λ lang b. ≡ᵖ_intro {0}
+  Bool (valid_notes b (Bible-Versions-texts lang b) (indexes lang b)) true (Bible-Versions-annotated lang b); back = λ lang z b. ≡ᵖ_intro {0}
+  Bool (Bible-Versions-returns lang z (Bible-Versions-texts lang b) (Bible-Versions-texts z b) (indexes lang b)
+  (indexes z b) b) true (Bible-Versions-back lang z b) }
+
+abbrev pub all_translated-proof_1_14 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ch-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_14 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ch-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub all_translated-proof_1_22 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-pro-con) true)
+all_translated-proof_1_22 = of_decide-eq_true (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-pro-con)
+  true) (inst_decidable_eq_bool (verified_places Bible-Versions-reader Book-pro-con) true) (λ _. true)
+
+abbrev pub all_translated-proof_1_24 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-sng-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_24 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-sng-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_73 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-rev-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_73 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-rev-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_7 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jdg-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_7 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jdg-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_17 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-tob-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_17 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-tob-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_39 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-nam-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_39 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-nam-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub all_translated-proof_1_21 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-psa-con) true)
+all_translated-proof_1_21 = of_decide-eq_true (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-psa-con)
+  true) (inst_decidable_eq_bool (verified_places Bible-Versions-reader Book-psa-con) true) (λ _. true)
+
+abbrev pub all_translated-proof_1_69 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_jn-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_69 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_jn-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_13 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ch-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_13 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ch-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_56 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-eph-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_56 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-eph-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_34 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jol-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_34 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jol-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub Bible-Versions-hebrew : ◌≡◌ {0} {A = Bible-Canon-Book → Array {0} (Array {0} (Option {0} Bible-Editions-Line))}
+    ((Bible-Versions-reader).texts Version-he-con) (Bible-Editions-texts Language-he-con)
+Bible-Versions-hebrew =
+  let s1 = Array {0} (Array {0} (Option {0} Bible-Editions-Line)) in
+  let s2 = (Bible-Versions-reader).texts in
+  λ i b. Bible-Canon-Book-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Canon-Book} b t → ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con b) (Bible-Editions-texts Language-he-con b)} b (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1}
+  (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-gen-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-exo-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-lev-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-num-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-deu-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jos-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jdg-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-rut-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x1_sa-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x2_sa-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-x1_ki-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con
+  (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x2_ki-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x1_ch-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-x2_ch-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con
+  (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-ezr-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-neh-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-tob-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jdt-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-est-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-job-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-psa-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-pro-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-ecc-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-sng-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-wis-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-sir-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-isa-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jer-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-lam-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-bar-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-ezk-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-dan-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-hos-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jol-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-amo-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-oba-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jon-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-mic-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-nam-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-hab-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-zep-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-hag-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-zec-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-mal-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x1_ma-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x2_ma-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-mat-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-mrk-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-luk-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-jhn-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-act-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-rom-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-x1_co-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con
+  (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x2_co-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-gal-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-eph-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-php-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-col-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-x1_th-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con
+  (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x2_th-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x1_ti-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-x2_ti-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con
+  (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-tit-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-phm-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-heb-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h
+  i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jas-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x1_pe-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-x2_pe-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con
+  (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x1_jn-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-x2_jn-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h
+  i1))) (λ _. s2 Version-he-con Book-x3_jn-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-he-con
+  (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-jud-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-he-con (h i1)) (Bible-Editions-texts Language-he-con (h i1))) (λ _. s2 Version-he-con Book-rev-con))
+  (λ _. b) i
+
+pub verse_coverage : {lang : Version} {s : Bible-Canon-Ref} {l : Bible-Editions-Line} (found : ◌≡◌ {0} {A = Option {0}
+    Bible-Editions-Line} (Bible-Editions-find {α = Version} (Bible-Versions-reader).texts lang s) (Option-some-con
+    l)) → ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading}
+    {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Library-proofs
+    Bible-Versions-reader lang s) item) × Reading-Claim item))
+verse_coverage {lang} {s} {l} found = Library-every_line Bible-Versions-reader Bible-Versions-hebrew lang s l found
+
+pub Bible-Versions-at_water : {lang : Version} {s : Bible-Canon-Ref} {t : Topic} (h : Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Library-waters Bible-Versions-reader
+    lang t) s) → ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading}
+    {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Library-proofs
+    Bible-Versions-reader lang s) item) × Reading-Claim item))
+Bible-Versions-at_water {lang} {s} {t} h =
+  let s2 = (item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0}
+  Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Library-proofs Bible-Versions-reader
+  lang s) item) × Reading-Claim item) in
+  ex_rec {0, 0, 0} Bible-Editions-Line (λ l. ◌≡◌ {0} {A = Option {0} Bible-Editions-Line} (Bible-Editions-find
+  {α = Version} (Bible-Versions-reader).texts lang s) (Option-some-con l)) (∥◌∥₁ {0} s2) (trunc-prop {0}
+  s2) ((Library-mem-waters Bible-Versions-reader lang t s).0 h).0 (λ l. verse_coverage {lang = lang} {s = s} {l = l})
+
+pub all_translated-proof_1_27 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-isa-con) true)
+all_translated-proof_1_27 = of_decide-eq_true (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-isa-con)
+  true) (inst_decidable_eq_bool (verified_places Bible-Versions-reader Book-isa-con) true) (λ _. true)
+
+abbrev pub all_translated-proof_1_43 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-zec-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_43 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-zec-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_18 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jdt-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_18 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jdt-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub both_soundings-proof_1_1 :
+    let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-el-con (record { book = Book-act-con;
+    chapter = 27; verse = 27 })).stories in
+    let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+    List-nil-con) in
+    let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+    let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-el-con (record { book = Book-act-con;
+    chapter = 27; verse = 28 })).stories in
+    let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+    (El s3) × El s5
+both_soundings-proof_1_1 =
+  let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-el-con (record { book = Book-act-con;
+  chapter = 27; verse = 27 })).stories in
+  let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+  List-nil-con) in
+  let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+  let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-el-con (record { book = Book-act-con;
+  chapter = 27; verse = 28 })).stories in
+  let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+  let s6 : Ω = Andᵖ s3 s5 in
+  let s7 = inst_decidable_eq_list {0} {α = Prod {0, 0} ℕ ℕ} ⦃cα = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄
+  ℕ ⦃cβ = ℕ_coded⦄⦄ ⦃i1 = closed-9e3dc816f5d9⦄ in
+  let s8 : El s6 = of_decide-eq_true s6 (inst_decidable_and {p = s3} {q = s5} ⦃dp = s7 s1 s2⦄ ⦃dq = s7 s4
+  s2⦄) (λ _. true) in
+  (∧ᵖ_left s3 s5 s8, ∧ᵖ_right s3 s5 s8)
+
+abbrev pub both_soundings-proof_1_2 :
+    let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-act-con;
+    chapter = 27; verse = 27 })).stories in
+    let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+    List-nil-con) in
+    let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+    let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-act-con;
+    chapter = 27; verse = 28 })).stories in
+    let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+    (El s3) × El s5
+both_soundings-proof_1_2 =
+  let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-act-con;
+  chapter = 27; verse = 27 })).stories in
+  let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+  List-nil-con) in
+  let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+  let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-act-con;
+  chapter = 27; verse = 28 })).stories in
+  let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+  let s6 : Ω = Andᵖ s3 s5 in
+  let s7 = inst_decidable_eq_list {0} {α = Prod {0, 0} ℕ ℕ} ⦃cα = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄
+  ℕ ⦃cβ = ℕ_coded⦄⦄ ⦃i1 = closed-9e3dc816f5d9⦄ in
+  let s8 : El s6 = of_decide-eq_true s6 (inst_decidable_and {p = s3} {q = s5} ⦃dp = s7 s1 s2⦄ ⦃dq = s7 s4
+  s2⦄) (λ _. true) in
+  (∧ᵖ_left s3 s5 s8, ∧ᵖ_right s3 s5 s8)
+
+abbrev pub both_soundings-proof_1_3 :
+    let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-it-con (record { book = Book-act-con;
+    chapter = 27; verse = 27 })).stories in
+    let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+    List-nil-con) in
+    let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+    let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-it-con (record { book = Book-act-con;
+    chapter = 27; verse = 28 })).stories in
+    let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+    (El s3) × El s5
+both_soundings-proof_1_3 =
+  let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-it-con (record { book = Book-act-con;
+  chapter = 27; verse = 27 })).stories in
+  let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+  List-nil-con) in
+  let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+  let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-it-con (record { book = Book-act-con;
+  chapter = 27; verse = 28 })).stories in
+  let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+  let s6 : Ω = Andᵖ s3 s5 in
+  let s7 = inst_decidable_eq_list {0} {α = Prod {0, 0} ℕ ℕ} ⦃cα = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄
+  ℕ ⦃cβ = ℕ_coded⦄⦄ ⦃i1 = closed-9e3dc816f5d9⦄ in
+  let s8 : El s6 = of_decide-eq_true s6 (inst_decidable_and {p = s3} {q = s5} ⦃dp = s7 s1 s2⦄ ⦃dq = s7 s4
+  s2⦄) (λ _. true) in
+  (∧ᵖ_left s3 s5 s8, ∧ᵖ_right s3 s5 s8)
+
+abbrev pub both_soundings-proof_1_4 :
+    let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-act-con;
+    chapter = 27; verse = 27 })).stories in
+    let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+    List-nil-con) in
+    let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+    let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-act-con;
+    chapter = 27; verse = 28 })).stories in
+    let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+    (El s3) × El s5
+both_soundings-proof_1_4 =
+  let s1 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-act-con;
+  chapter = 27; verse = 27 })).stories in
+  let s2 : closed-108d386c1fc5 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 })
+  List-nil-con) in
+  let s3 : Ω = Eqᵖ {0} closed-108d386c1fc5 s1 s2 in
+  let s4 : closed-108d386c1fc5 = (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-act-con;
+  chapter = 27; verse = 28 })).stories in
+  let s5 : Ω = Eqᵖ {0} closed-108d386c1fc5 s4 s2 in
+  let s6 : Ω = Andᵖ s3 s5 in
+  let s7 = inst_decidable_eq_list {0} {α = Prod {0, 0} ℕ ℕ} ⦃cα = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄
+  ℕ ⦃cβ = ℕ_coded⦄⦄ ⦃i1 = closed-9e3dc816f5d9⦄ in
+  let s8 : El s6 = of_decide-eq_true s6 (inst_decidable_and {p = s3} {q = s5} ⦃dp = s7 s1 s2⦄ ⦃dq = s7 s4
+  s2⦄) (λ _. true) in
+  (∧ᵖ_left s3 s5 s8, ∧ᵖ_right s3 s5 s8)
+
+pub both_soundings : (lang : Version) (a : ◌≡◌ {0} {A = Version} lang Version-he-con → ⊥) → (◌≡◌ {0}
+    {A = List {0} (Prod {0, 0} ℕ ℕ)} (Library-note Bible-Versions-reader lang (record { book = Book-act-con;
+    chapter = 27; verse = 27 })).stories (List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27;
+    1 = 26 }) List-nil-con))) × ◌≡◌ {0} {A = List {0} (Prod {0, 0} ℕ ℕ)} (Library-note Bible-Versions-reader
+    lang (record { book = Book-act-con; chapter = 27; verse = 28 })).stories (List-cons-con (record { 0 = 27; 1 = 27 })
+    (List-cons-con (record { 0 = 27; 1 = 26 }) List-nil-con))
+both_soundings lang a =
+  let s1 = List {0} (Prod {0, 0} ℕ ℕ) in
+  let s2 : s1 = List-cons-con (record { 0 = 27; 1 = 27 }) (List-cons-con (record { 0 = 27; 1 = 26 }) List-nil-con) in
+  let s3 : Coded {0} s1 = List-coded {0} {α = Prod {0, 0} ℕ ℕ} ⦃cα = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄
+  ℕ ⦃cβ = ℕ_coded⦄⦄ in
+  Version-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Version} lang t → (◌≡◌ {0} {A = s1} (Library-note
+  Bible-Versions-reader lang (record { book = Book-act-con; chapter = 27; verse = 27 })).stories s2) × ◌≡◌ {0}
+  {A = s1} (Library-note Bible-Versions-reader lang (record { book = Book-act-con; chapter = 27; verse = 28 })).stories
+  s2} lang (λ h. (coe 1 0 (i. (◌≡◌ {0} {A = Version} (h i) Version-he-con → ⊥) → (◌≡◌ {0} {A = s1}
+  (Library-note Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27; verse = 27 })).stories
+  s2) × ◌≡◌ {0} {A = s1} (Library-note Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27;
+  verse = 28 })).stories s2) (λ h1. void {0} ((◌≡◌ {0} {A = s1} (Library-note Bible-Versions-reader Version-he-con
+  (record { book = Book-act-con; chapter = 27; verse = 27 })).stories s2) × ◌≡◌ {0} {A = s1} (Library-note
+  Bible-Versions-reader Version-he-con (record { book = Book-act-con; chapter = 27; verse = 28 })).stories s2) (h1
+  (λ _. Version-he-con)))) a) (λ h. coe 1 0 (i. (◌≡◌ {0} {A = s1} (Library-note Bible-Versions-reader (h
+  i) (record { book = Book-act-con; chapter = 27; verse = 27 })).stories s2) × ◌≡◌ {0} {A = s1} (Library-note
+  Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27; verse = 28 })).stories s2) (≡ᵖ_elim {0}
+  s1 s3 (Library-note Bible-Versions-reader Version-el-con (record { book = Book-act-con; chapter = 27; verse = 27 })).stories
+  s2 (both_soundings-proof_1_1).0, ≡ᵖ_elim {0} s1 s3 (Library-note Bible-Versions-reader Version-el-con (record {
+  book = Book-act-con; chapter = 27; verse = 28 })).stories s2 (both_soundings-proof_1_1).1)) (λ h. coe 1 0 (i. (◌≡◌ {0}
+  {A = s1} (Library-note Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27; verse = 27 })).stories
+  s2) × ◌≡◌ {0} {A = s1} (Library-note Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27;
+  verse = 28 })).stories s2) (≡ᵖ_elim {0} s1 s3 (Library-note Bible-Versions-reader Version-la-con (record {
+  book = Book-act-con; chapter = 27; verse = 27 })).stories s2 (both_soundings-proof_1_2).0, ≡ᵖ_elim {0} s1
+  s3 (Library-note Bible-Versions-reader Version-la-con (record { book = Book-act-con; chapter = 27; verse = 28 })).stories
+  s2 (both_soundings-proof_1_2).1)) (λ h. coe 1 0 (i. (◌≡◌ {0} {A = s1} (Library-note Bible-Versions-reader
+  (h i) (record { book = Book-act-con; chapter = 27; verse = 27 })).stories s2) × ◌≡◌ {0} {A = s1} (Library-note
+  Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27; verse = 28 })).stories s2) (≡ᵖ_elim {0}
+  s1 s3 (Library-note Bible-Versions-reader Version-it-con (record { book = Book-act-con; chapter = 27; verse = 27 })).stories
+  s2 (both_soundings-proof_1_3).0, ≡ᵖ_elim {0} s1 s3 (Library-note Bible-Versions-reader Version-it-con (record {
+  book = Book-act-con; chapter = 27; verse = 28 })).stories s2 (both_soundings-proof_1_3).1)) (λ h. coe 1 0 (i. (◌≡◌ {0}
+  {A = s1} (Library-note Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27; verse = 27 })).stories
+  s2) × ◌≡◌ {0} {A = s1} (Library-note Bible-Versions-reader (h i) (record { book = Book-act-con; chapter = 27;
+  verse = 28 })).stories s2) (≡ᵖ_elim {0} s1 s3 (Library-note Bible-Versions-reader Version-ru-con (record {
+  book = Book-act-con; chapter = 27; verse = 27 })).stories s2 (both_soundings-proof_1_4).0, ≡ᵖ_elim {0} s1
+  s3 (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-act-con; chapter = 27; verse = 28 })).stories
+  s2 (both_soundings-proof_1_4).1)) (λ _. lang)
+
+abbrev pub Bible-Versions-reader-nat : Library
+Bible-Versions-reader-nat =
+  let s1 = Version → Bible-Canon-Book → closed-7f6b51d8e20b in
+  let s2 = List {0} Bible-Canon-Ref in
+  record { texts = Bible-Versions-texts-nat; indexes = indexes; valid = λ lang b.
+  let s3 : closed-313e46e46c62 = Bible-Canon-library b in
+  let s4 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s5 : Bool = valid_text s3 b s4 in
+  let s6 : Ω = Eqᵖ {0} Bool s5 true in
+  let s7 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s8 : Bool = valid_text s3 b s7 in
+  let s9 : Ω = Eqᵖ {0} Bool s8 true in
+  El-cast s6 s9 (let a : ◌≡◌ {0} {A = Ω} s6 s9 = λ i.
+  let x : Bool = (let a1 : ◌≡◌ {0} {A = Bool} s5 s8 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a2 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s4 s7 = λ i2.
+  let x2 : s1 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a2) i1 in valid_text s3 b x1 in a1) i in Eqᵖ {0}
+  Bool x true in a) (≡ᵖ_intro {0} Bool s5 true (Bible-Versions-valid lang b)); checked = λ lang b.
+  let s3 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s4 : s2 = Bible-Editions-gaps b s3 in
+  let s5 : s2 = Bible-Versions-unpaired lang b in
+  let s6 : Ω = Eqᵖ {0} s2 s4 s5 in
+  let s7 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s8 : s2 = Bible-Editions-gaps b s7 in
+  let s9 : Ω = Eqᵖ {0} s2 s8 s5 in
+  El-cast s6 s9 (let a : ◌≡◌ {0} {A = Ω} s6 s9 = λ i.
+  let x : s2 = (let a1 : ◌≡◌ {0} {A = s2} s4 s8 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a2 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s3 s7 = λ i2.
+  let x2 : s1 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a2) i1 in Bible-Editions-gaps b x1 in a1) i in Eqᵖ {0}
+  s2 x s5 in a) (≡ᵖ_intro {0} s2 s4 s5 (Bible-Versions-checked lang b)); annotated = λ lang b.
+  let s3 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s4 : closed-0981231945b9 = indexes lang b in
+  let s5 : Bool = valid_notes b s3 s4 in
+  let s6 : Ω = Eqᵖ {0} Bool s5 true in
+  let s7 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s8 : Bool = valid_notes b s7 s4 in
+  let s9 : Ω = Eqᵖ {0} Bool s8 true in
+  El-cast s6 s9 (let a : ◌≡◌ {0} {A = Ω} s6 s9 = λ i.
+  let x : Bool = (let a1 : ◌≡◌ {0} {A = Bool} s5 s8 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a2 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s3 s7 = λ i2.
+  let x2 : s1 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a2) i1 in valid_notes b x1 s4 in a1) i in Eqᵖ {0}
+  Bool x true in a) (≡ᵖ_intro {0} Bool s5 true (Bible-Versions-annotated lang b)); back = λ lang z b.
+  let s3 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s4 : closed-7f6b51d8e20b = Bible-Versions-texts z b in
+  let s5 : closed-0981231945b9 = indexes lang b in
+  let s6 : closed-0981231945b9 = indexes z b in
+  let s7 : Bool = Bible-Versions-returns lang z s3 s4 s5 s6 b in
+  let s8 : Ω = Eqᵖ {0} Bool s7 true in
+  let s9 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s10 : closed-7f6b51d8e20b = Bible-Versions-texts-nat z b in
+  let s11 : Bool = Bible-Versions-returns lang z s9 s10 s5 s6 b in
+  let s12 : Ω = Eqᵖ {0} Bool s11 true in
+  El-cast s8 s12 (let a : ◌≡◌ {0} {A = Ω} s8 s12 = λ i.
+  let x : Bool = (let a1 : ◌≡◌ {0} {A = Bool} s7 s11 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a2 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s3 s9 = λ i2.
+  let x2 : s1 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a2) i1 in
+  let x2 : closed-7f6b51d8e20b = (let a2 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s4 s10 = λ i2.
+  let x3 : s1 = Bible-Versions-texts-nat_eq i2 in x3 z b in a2) i1 in Bible-Versions-returns lang z x1 x2 s5 s6
+  b in a1) i in Eqᵖ {0} Bool x true in a) (≡ᵖ_intro {0} Bool s7 true (Bible-Versions-back lang z b)) }
+
+abbrev pub Bible-Versions-reader-nat_eq : ◌≡◌ {0} {A = Library} Bible-Versions-reader Bible-Versions-reader-nat
+Bible-Versions-reader-nat_eq =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 = Version → Bible-Canon-Book → closed-7f6b51d8e20b in
+  let s3 = Collection Version in
+  let s4 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_text (Bible-Canon-library
+  b) b (Bible-Versions-texts lang b)) true)) in
+  let s5 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_text (Bible-Canon-library
+  b) b (Bible-Versions-texts-nat lang b)) true)) in
+  let s6 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} s1 (Bible-Editions-gaps
+  b (Bible-Versions-texts lang b)) (Bible-Versions-unpaired lang b))) in
+  let s7 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} s1 (Bible-Editions-gaps
+  b (Bible-Versions-texts-nat lang b)) (Bible-Versions-unpaired lang b))) in
+  let s8 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_notes b (Bible-Versions-texts
+  lang b) (indexes lang b)) true)) in
+  let s9 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_notes b (Bible-Versions-texts-nat
+  lang b) (indexes lang b)) true)) in
+  let s10 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Version (λ z. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0}
+  Bool (Bible-Versions-returns lang z (Bible-Versions-texts lang b) (Bible-Versions-texts z b) (indexes lang b)
+  (indexes z b) b) true))) in
+  let s11 : Ω = Allᵖ {0} Version (λ lang. Allᵖ {0} Version (λ z. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0}
+  Bool (Bible-Versions-returns lang z (Bible-Versions-texts-nat lang b) (Bible-Versions-texts-nat z b) (indexes
+  lang b) (indexes z b) b) true))) in
+  let a : ◌≡◌ {0} {A = Library} (Library-mk Bible-Versions-texts indexes (λ lang b. ≡ᵖ_intro {0} Bool
+  (valid_text (Bible-Canon-library b) b (Bible-Versions-texts lang b)) true (Bible-Versions-valid lang b)) (λ lang b. ≡ᵖ_intro {0}
+  s1 (Bible-Editions-gaps b (Bible-Versions-texts lang b)) (Bible-Versions-unpaired lang b) (Bible-Versions-checked
+  lang b)) (λ lang b. ≡ᵖ_intro {0} Bool (valid_notes b (Bible-Versions-texts lang b) (indexes lang b)) true
+  (Bible-Versions-annotated lang b)) (λ lang z b. ≡ᵖ_intro {0} Bool (Bible-Versions-returns lang z (Bible-Versions-texts
+  lang b) (Bible-Versions-texts z b) (indexes lang b) (indexes z b) b) true (Bible-Versions-back lang z b))) (Library-mk
+  Bible-Versions-texts-nat indexes (λ lang b.
+  let s12 : closed-313e46e46c62 = Bible-Canon-library b in
+  let s13 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s14 : Bool = valid_text s12 b s13 in
+  let s15 : Ω = Eqᵖ {0} Bool s14 true in
+  let s16 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s17 : Bool = valid_text s12 b s16 in
+  let s18 : Ω = Eqᵖ {0} Bool s17 true in
+  El-cast s15 s18 (let a1 : ◌≡◌ {0} {A = Ω} s15 s18 = λ i.
+  let x : Bool = (let a2 : ◌≡◌ {0} {A = Bool} s14 s17 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a3 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s13 s16 = λ i2.
+  let x2 : s2 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a3) i1 in valid_text s12 b x1 in a2) i in Eqᵖ {0}
+  Bool x true in a1) (≡ᵖ_intro {0} Bool s14 true (Bible-Versions-valid lang b))) (λ lang b.
+  let s12 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s13 : s1 = Bible-Editions-gaps b s12 in
+  let s14 : s1 = Bible-Versions-unpaired lang b in
+  let s15 : Ω = Eqᵖ {0} s1 s13 s14 in
+  let s16 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s17 : s1 = Bible-Editions-gaps b s16 in
+  let s18 : Ω = Eqᵖ {0} s1 s17 s14 in
+  El-cast s15 s18 (let a1 : ◌≡◌ {0} {A = Ω} s15 s18 = λ i.
+  let x : s1 = (let a2 : ◌≡◌ {0} {A = s1} s13 s17 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a3 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s12 s16 = λ i2.
+  let x2 : s2 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a3) i1 in Bible-Editions-gaps b x1 in a2) i in Eqᵖ {0}
+  s1 x s14 in a1) (≡ᵖ_intro {0} s1 s13 s14 (Bible-Versions-checked lang b))) (λ lang b.
+  let s12 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s13 : closed-0981231945b9 = indexes lang b in
+  let s14 : Bool = valid_notes b s12 s13 in
+  let s15 : Ω = Eqᵖ {0} Bool s14 true in
+  let s16 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s17 : Bool = valid_notes b s16 s13 in
+  let s18 : Ω = Eqᵖ {0} Bool s17 true in
+  El-cast s15 s18 (let a1 : ◌≡◌ {0} {A = Ω} s15 s18 = λ i.
+  let x : Bool = (let a2 : ◌≡◌ {0} {A = Bool} s14 s17 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a3 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s12 s16 = λ i2.
+  let x2 : s2 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a3) i1 in valid_notes b x1 s13 in a2) i in Eqᵖ {0}
+  Bool x true in a1) (≡ᵖ_intro {0} Bool s14 true (Bible-Versions-annotated lang b))) (λ lang z b.
+  let s12 : closed-7f6b51d8e20b = Bible-Versions-texts lang b in
+  let s13 : closed-7f6b51d8e20b = Bible-Versions-texts z b in
+  let s14 : closed-0981231945b9 = indexes lang b in
+  let s15 : closed-0981231945b9 = indexes z b in
+  let s16 : Bool = Bible-Versions-returns lang z s12 s13 s14 s15 b in
+  let s17 : Ω = Eqᵖ {0} Bool s16 true in
+  let s18 : closed-7f6b51d8e20b = Bible-Versions-texts-nat lang b in
+  let s19 : closed-7f6b51d8e20b = Bible-Versions-texts-nat z b in
+  let s20 : Bool = Bible-Versions-returns lang z s18 s19 s14 s15 b in
+  let s21 : Ω = Eqᵖ {0} Bool s20 true in
+  El-cast s17 s21 (let a1 : ◌≡◌ {0} {A = Ω} s17 s21 = λ i.
+  let x : Bool = (let a2 : ◌≡◌ {0} {A = Bool} s16 s20 = λ i1.
+  let x1 : closed-7f6b51d8e20b = (let a3 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s12 s18 = λ i2.
+  let x2 : s2 = Bible-Versions-texts-nat_eq i2 in x2 lang b in a3) i1 in
+  let x2 : closed-7f6b51d8e20b = (let a3 : ◌≡◌ {0} {A = closed-7f6b51d8e20b} s13 s19 = λ i2.
+  let x3 : s2 = Bible-Versions-texts-nat_eq i2 in x3 z b in a3) i1 in Bible-Versions-returns lang z x1 x2 s14 s15
+  b in a2) i in Eqᵖ {0} Bool x true in a1) (≡ᵖ_intro {0} Bool s16 true (Bible-Versions-back lang z b)))) = λ i.
+  let x : s3 = Bible-Versions-texts-nat_eq i in
+  let x1 : El (Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_text (Bible-Canon-library
+  b) b (x lang b)) true))) = El-over s4 s5 (let a1 : ◌≡◌ {0} {A = Ω} s4 s5 = λ i1.
+  let x2 : s3 = Bible-Versions-texts-nat_eq i1 in Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0}
+  Bool (valid_text (Bible-Canon-library b) b (x2 lang b)) true)) in a1) (∀ᵖ_intro {0} Version (λ lang. Allᵖ {0}
+  Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_text (Bible-Canon-library b) b (Bible-Versions-texts lang b)) true))
+  (λ lang. ∀ᵖ_intro {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_text (Bible-Canon-library b) b (Bible-Versions-texts
+  lang b)) true) (λ b. ≡ᵖ_intro {0} Bool (valid_text (Bible-Canon-library b) b (Bible-Versions-texts lang b))
+  true (Bible-Versions-valid lang b)))) i in
+  let x2 : El (Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} s1 (Bible-Editions-gaps
+  b (x lang b)) (Bible-Versions-unpaired lang b)))) = El-over s6 s7 (let a1 : ◌≡◌ {0} {A = Ω} s6 s7 = λ i1.
+  let x3 : s3 = Bible-Versions-texts-nat_eq i1 in Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0}
+  s1 (Bible-Editions-gaps b (x3 lang b)) (Bible-Versions-unpaired lang b))) in a1) (∀ᵖ_intro {0} Version (λ lang. Allᵖ {0}
+  Bible-Canon-Book (λ b. Eqᵖ {0} s1 (Bible-Editions-gaps b (Bible-Versions-texts lang b)) (Bible-Versions-unpaired
+  lang b))) (λ lang. ∀ᵖ_intro {0} Bible-Canon-Book (λ b. Eqᵖ {0} s1 (Bible-Editions-gaps b (Bible-Versions-texts
+  lang b)) (Bible-Versions-unpaired lang b)) (λ b. ≡ᵖ_intro {0} s1 (Bible-Editions-gaps b (Bible-Versions-texts
+  lang b)) (Bible-Versions-unpaired lang b) (Bible-Versions-checked lang b)))) i in
+  let x3 : El (Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_notes b (x
+  lang b) (indexes lang b)) true))) = El-over s8 s9 (let a1 : ◌≡◌ {0} {A = Ω} s8 s9 = λ i1.
+  let x4 : s3 = Bible-Versions-texts-nat_eq i1 in Allᵖ {0} Version (λ lang. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0}
+  Bool (valid_notes b (x4 lang b) (indexes lang b)) true)) in a1) (∀ᵖ_intro {0} Version (λ lang. Allᵖ {0}
+  Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_notes b (Bible-Versions-texts lang b) (indexes lang b)) true)) (λ lang. ∀ᵖ_intro {0}
+  Bible-Canon-Book (λ b. Eqᵖ {0} Bool (valid_notes b (Bible-Versions-texts lang b) (indexes lang b)) true) (λ b. ≡ᵖ_intro {0}
+  Bool (valid_notes b (Bible-Versions-texts lang b) (indexes lang b)) true (Bible-Versions-annotated lang b))))
+  i in
+  let x4 : El (Allᵖ {0} Version (λ lang. Allᵖ {0} Version (λ z. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0}
+  Bool (Bible-Versions-returns lang z (x lang b) (x z b) (indexes lang b) (indexes z b) b) true)))) = El-over s10
+  s11 (let a1 : ◌≡◌ {0} {A = Ω} s10 s11 = λ i1.
+  let x5 : s3 = Bible-Versions-texts-nat_eq i1 in Allᵖ {0} Version (λ lang. Allᵖ {0} Version (λ z. Allᵖ {0}
+  Bible-Canon-Book (λ b. Eqᵖ {0} Bool (Bible-Versions-returns lang z (x5 lang b) (x5 z b) (indexes lang b) (indexes
+  z b) b) true))) in a1) (∀ᵖ_intro {0} Version (λ lang. Allᵖ {0} Version (λ z. Allᵖ {0} Bible-Canon-Book
+  (λ b. Eqᵖ {0} Bool (Bible-Versions-returns lang z (Bible-Versions-texts lang b) (Bible-Versions-texts z b)
+  (indexes lang b) (indexes z b) b) true))) (λ lang. ∀ᵖ_intro {0} Version (λ z. Allᵖ {0} Bible-Canon-Book
+  (λ b. Eqᵖ {0} Bool (Bible-Versions-returns lang z (Bible-Versions-texts lang b) (Bible-Versions-texts z b)
+  (indexes lang b) (indexes z b) b) true)) (λ z. ∀ᵖ_intro {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (Bible-Versions-returns
+  lang z (Bible-Versions-texts lang b) (Bible-Versions-texts z b) (indexes lang b) (indexes z b) b) true) (λ b. ≡ᵖ_intro {0}
+  Bool (Bible-Versions-returns lang z (Bible-Versions-texts lang b) (Bible-Versions-texts z b) (indexes lang b)
+  (indexes z b) b) true (Bible-Versions-back lang z b))))) i in Library-mk x indexes (λ z b. ∀ᵖ_elim {0} Bible-Canon-Book
+  (λ b1. Eqᵖ {0} Bool (valid_text (Bible-Canon-library b1) b1 (x z b1)) true) (∀ᵖ_elim {0} Version (λ lang. Allᵖ {0}
+  Bible-Canon-Book (λ b1. Eqᵖ {0} Bool (valid_text (Bible-Canon-library b1) b1 (x lang b1)) true)) x1 z) b) (λ lang b. ∀ᵖ_elim {0}
+  Bible-Canon-Book (λ b1. Eqᵖ {0} s1 (Bible-Editions-gaps b1 (x lang b1)) (Bible-Versions-unpaired lang b1))
+  (∀ᵖ_elim {0} Version (λ lang1. Allᵖ {0} Bible-Canon-Book (λ b1. Eqᵖ {0} s1 (Bible-Editions-gaps b1 (x
+  lang1 b1)) (Bible-Versions-unpaired lang1 b1))) x2 lang) b) (λ lang b. ∀ᵖ_elim {0} Bible-Canon-Book (λ b1. Eqᵖ {0}
+  Bool (valid_notes b1 (x lang b1) (indexes lang b1)) true) (∀ᵖ_elim {0} Version (λ lang1. Allᵖ {0} Bible-Canon-Book
+  (λ b1. Eqᵖ {0} Bool (valid_notes b1 (x lang1 b1) (indexes lang1 b1)) true)) x3 lang) b) (λ a1 z. ∀ᵖ_elim {0}
+  Bible-Canon-Book (λ b. Eqᵖ {0} Bool (Bible-Versions-returns a1 z (x a1 b) (x z b) (indexes a1 b) (indexes z
+  b) b) true) (∀ᵖ_elim {0} Version (λ z1. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (Bible-Versions-returns
+  a1 z1 (x a1 b) (x z1 b) (indexes a1 b) (indexes z1 b) b) true)) (∀ᵖ_elim {0} Version (λ lang. Allᵖ {0}
+  Version (λ z1. Allᵖ {0} Bible-Canon-Book (λ b. Eqᵖ {0} Bool (Bible-Versions-returns lang z1 (x lang b) (x
+  z1 b) (indexes lang b) (indexes z1 b) b) true))) x4 a1) z)) in a
+
+pub all_translated-proof_1_5 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-deu-con) true)
+all_translated-proof_1_5 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-deu-con in
+  let s2 : Bool = verified_places-nat Bible-Versions-reader-nat Book-deu-con in
+  of_decide-eq_true (Eqᵖ {0} Bool s1 true) (inst_decidable_eq_bool s1 true) (let a : ◌≡◌ {0} {A = Bool}
+  (Bool-beq s1 true) (Bool-beq s2 true) = λ i.
+  let x : Bool = (let a1 : ◌≡◌ {0} {A = Bool} s1 s2 = λ i1.
+  let x1 : Library → Bible-Canon-Book → Bool = verified_places-nat_eq i1 in
+  let x2 : Library = Bible-Versions-reader-nat_eq i1 in x1 x2 Book-deu-con in a1) i in Bool-beq x true in a)
+
+abbrev pub Bible-Versions-storm-proof_1_1 :
+    let s1 = List {0} Bible-Canon-Ref in
+    let s2 : s1 = to_douay {α = Version} (Bible-Versions-reader).texts Version-la-con (record { book = Book-sir-con;
+    chapter = 33; verse = 1 }) in
+    let s3 : s1 = List-cons-con (record { book = Book-sir-con; chapter = 33; verse = 1 }) (List-cons-con (record {
+    book = Book-sir-con; chapter = 33; verse = 2 }) List-nil-con) in
+    let s4 : Ω = Eqᵖ {0} s1 s2 s3 in
+    let s5 = List {0} Topic in
+    let s6 : Membership {0, 0} Topic s5 = List-inst_membership {0} {α = Topic} in
+    let s7 = Membership-mem {0, 0} {α = Topic} {γ = s5} ⦃i = s6⦄ in
+    let s8 : s5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-sir-con; chapter = 33;
+    verse = 1 })).waters in
+    let s9 : s5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-sir-con; chapter = 33;
+    verse = 2 })).waters in
+    (El s4) × ((s7 s8 Topic-ships_&_boats-con → ⊥) × s7 s9 Topic-ships_&_boats-con)
+Bible-Versions-storm-proof_1_1 =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 : s1 = to_douay {α = Version} (Bible-Versions-reader).texts Version-la-con (record { book = Book-sir-con;
+  chapter = 33; verse = 1 }) in
+  let s3 : s1 = List-cons-con (record { book = Book-sir-con; chapter = 33; verse = 1 }) (List-cons-con (record {
+  book = Book-sir-con; chapter = 33; verse = 2 }) List-nil-con) in
+  let s4 : Ω = Eqᵖ {0} s1 s2 s3 in
+  let s5 = List {0} Topic in
+  let s6 : Membership {0, 0} Topic s5 = List-inst_membership {0} {α = Topic} in
+  let s7 = Membership-mem {0, 0} {α = Topic} {γ = s5} ⦃i = s6⦄ in
+  let s8 : s5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-sir-con; chapter = 33;
+  verse = 1 })).waters in
+  let s9 : s5 = (Library-note Bible-Versions-reader Version-la-con (record { book = Book-sir-con; chapter = 33;
+  verse = 2 })).waters in
+  let s10 : Ω = s6.mem s8 Topic-ships_&_boats-con in
+  let s11 : Ω = Notᵖ s10 in
+  let s12 : Ω = s6.mem s9 Topic-ships_&_boats-con in
+  let s13 : Ω = Andᵖ s11 s12 in
+  let s14 : Ω = Andᵖ s4 s13 in
+  let s15 = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Topic} ⦃cα = Topic-coded⦄ ⦃i1 = inst_b_eq_of_decidable_eq {0}
+  {α = Topic} ⦃i1 = inst_decidable_eq_topic⦄⦄ ⦃i2 = inst_lawful_b_eq {0} Topic Topic-coded inst_decidable_eq_topic⦄ in
+  let s16 : El s14 = of_decide-eq_true s14 (inst_decidable_and {p = s4} {q = s13} ⦃dp = inst_decidable_eq_list {0}
+  {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = inst_decidable_eq_ref⦄ s2 s3⦄ ⦃dq = inst_decidable_and
+  {p = s11} {q = s12} ⦃dp = inst_decidable_not {p = s10} ⦃dp = s15 Topic-ships_&_boats-con s8⦄⦄ ⦃dq = s15
+  Topic-ships_&_boats-con s9⦄⦄) (λ _. true) in
+  let s17 = ∧ᵖ_right s4 s13 s16 in
+  (∧ᵖ_left s4 s13 s16, (λ x. ¬ᵖ_elim s10 (∧ᵖ_left s11 s12 s17) x.out, record { out = ∧ᵖ_right s11
+  s12 s17 }))
+
+pub Bible-Versions-storm : (◌≡◌ {0} {A = List {0} Bible-Canon-Ref} (to_douay {α = Version} (Bible-Versions-reader).texts
+    Version-la-con (record { book = Book-sir-con; chapter = 33; verse = 1 })) (List-cons-con (record { book = Book-sir-con;
+    chapter = 33; verse = 1 }) (List-cons-con (record { book = Book-sir-con; chapter = 33; verse = 2 }) List-nil-con))) ×
+    ((Membership-mem {0, 0} {α = Topic} {γ = List {0} Topic} ⦃i = List-inst_membership {0} {α = Topic}⦄ (Library-note
+    Bible-Versions-reader Version-la-con (record { book = Book-sir-con; chapter = 33; verse = 1 })).waters Topic-ships_&_boats-con →
+    ⊥) × Membership-mem {0, 0} {α = Topic} {γ = List {0} Topic} ⦃i = List-inst_membership {0} {α = Topic}⦄
+    (Library-note Bible-Versions-reader Version-la-con (record { book = Book-sir-con; chapter = 33; verse = 2 })).waters
+    Topic-ships_&_boats-con)
+Bible-Versions-storm = (≡ᵖ_elim {0} (List {0} Bible-Canon-Ref) (List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄)
+  (to_douay {α = Version} (Bible-Versions-reader).texts Version-la-con (record { book = Book-sir-con; chapter = 33;
+  verse = 1 })) (List-cons-con (record { book = Book-sir-con; chapter = 33; verse = 1 }) (List-cons-con (record {
+  book = Book-sir-con; chapter = 33; verse = 2 }) List-nil-con)) (Bible-Versions-storm-proof_1_1).0, (Bible-Versions-storm-proof_1_1).1)
+
+abbrev pub all_translated-proof_1_38 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-mic-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_38 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-mic-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_36 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-oba-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_36 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-oba-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_54 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_co-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_54 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_co-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_15 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-ezr-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_15 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-ezr-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_47 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-mat-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_47 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-mat-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_55 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-gal-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_55 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-gal-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub all_translated-proof_1_1 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-gen-con) true)
+all_translated-proof_1_1 = of_decide-eq_true (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-gen-con)
+  true) (inst_decidable_eq_bool (verified_places Bible-Versions-reader Book-gen-con) true) (λ _. true)
+
+pub all_translated-proof_1_2 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-exo-con) true)
+all_translated-proof_1_2 = of_decide-eq_true (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-exo-con)
+  true) (inst_decidable_eq_bool (verified_places Bible-Versions-reader Book-exo-con) true) (λ _. true)
+
+pub all_translated-proof_1_3 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-lev-con) true)
+all_translated-proof_1_3 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-lev-con in
+  let s2 : Bool = verified_places-nat Bible-Versions-reader-nat Book-lev-con in
+  of_decide-eq_true (Eqᵖ {0} Bool s1 true) (inst_decidable_eq_bool s1 true) (let a : ◌≡◌ {0} {A = Bool}
+  (Bool-beq s1 true) (Bool-beq s2 true) = λ i.
+  let x : Bool = (let a1 : ◌≡◌ {0} {A = Bool} s1 s2 = λ i1.
+  let x1 : Library → Bible-Canon-Book → Bool = verified_places-nat_eq i1 in
+  let x2 : Library = Bible-Versions-reader-nat_eq i1 in x1 x2 Book-lev-con in a1) i in Bool-beq x true in a)
+
+pub all_translated-proof_1_4 : El (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-num-con) true)
+all_translated-proof_1_4 = of_decide-eq_true (Eqᵖ {0} Bool (verified_places Bible-Versions-reader Book-num-con)
+  true) (inst_decidable_eq_bool (verified_places Bible-Versions-reader Book-num-con) true) (λ _. true)
+
+abbrev pub all_translated-proof_1_6 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jos-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_6 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jos-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_8 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-rut-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_8 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-rut-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_9 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_sa-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_9 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_sa-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_10 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_sa-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_10 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_sa-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_11 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ki-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_11 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ki-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_12 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ki-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_12 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ki-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_16 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-neh-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_16 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-neh-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_19 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-est-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_19 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-est-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_20 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-job-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_20 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-job-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_23 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-ecc-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_23 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-ecc-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_25 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-wis-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_25 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-wis-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_26 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-sir-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_26 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-sir-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_28 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jer-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_28 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jer-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_29 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-lam-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_29 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-lam-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_30 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-bar-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_30 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-bar-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_31 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-ezk-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_31 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-ezk-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_32 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-dan-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_32 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-dan-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_33 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-hos-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_33 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-hos-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_35 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-amo-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_35 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-amo-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_37 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jon-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_37 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jon-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_40 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-hab-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_40 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-hab-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_41 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-zep-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_41 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-zep-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_42 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-hag-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_42 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-hag-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_44 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-mal-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_44 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-mal-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_45 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ma-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_45 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ma-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_46 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ma-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_46 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ma-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_48 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-mrk-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_48 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-mrk-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_49 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-luk-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_49 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-luk-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_50 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jhn-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_50 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jhn-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_51 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-act-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_51 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-act-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_52 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-rom-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_52 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-rom-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_53 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_co-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_53 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_co-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_57 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-php-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_57 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-php-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_58 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-col-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_58 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-col-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_59 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_th-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_59 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_th-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_60 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_th-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_60 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_th-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_61 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ti-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_61 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_ti-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_62 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ti-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_62 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_ti-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_63 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-tit-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_63 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-tit-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_64 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-phm-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_64 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-phm-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_65 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-heb-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_65 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-heb-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_66 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jas-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_66 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jas-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_67 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x1_pe-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_67 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x1_pe-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_68 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_pe-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_68 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_pe-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_70 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x2_jn-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_70 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x2_jn-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_71 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-x3_jn-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_71 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-x3_jn-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_translated-proof_1_72 :
+    let s1 : Bool = verified_places Bible-Versions-reader Book-jud-con in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_translated-proof_1_72 =
+  let s1 : Bool = verified_places Bible-Versions-reader Book-jud-con in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub all_translated : (b : Bible-Canon-Book) → ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+    b) true
+all_translated b = Bible-Canon-Book-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Canon-Book} b t → ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader b) true} b (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places
+  Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-gen-con)
+  true all_translated-proof_1_1)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-exo-con) true all_translated-proof_1_2))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-lev-con) true all_translated-proof_1_3)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-num-con) true all_translated-proof_1_4)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-deu-con) true all_translated-proof_1_5)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-jos-con) true all_translated-proof_1_6))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-jdg-con) true all_translated-proof_1_7)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-rut-con) true all_translated-proof_1_8)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-x1_sa-con) true all_translated-proof_1_9)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-x2_sa-con) true all_translated-proof_1_10))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-x1_ki-con) true all_translated-proof_1_11)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-x2_ki-con) true all_translated-proof_1_12)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-x1_ch-con) true all_translated-proof_1_13)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places
+  Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-x2_ch-con)
+  true all_translated-proof_1_14)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-ezr-con) true all_translated-proof_1_15))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-neh-con) true all_translated-proof_1_16)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-tob-con) true all_translated-proof_1_17)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-jdt-con) true all_translated-proof_1_18)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-est-con) true all_translated-proof_1_19))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-job-con) true all_translated-proof_1_20)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-psa-con) true all_translated-proof_1_21)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-pro-con) true all_translated-proof_1_22)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-ecc-con) true all_translated-proof_1_23))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-sng-con) true all_translated-proof_1_24)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-wis-con) true all_translated-proof_1_25)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-sir-con) true all_translated-proof_1_26)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-isa-con) true all_translated-proof_1_27))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-jer-con) true all_translated-proof_1_28)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-lam-con) true all_translated-proof_1_29)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-bar-con) true all_translated-proof_1_30)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-ezk-con) true all_translated-proof_1_31))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-dan-con) true all_translated-proof_1_32)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-hos-con) true all_translated-proof_1_33)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-jol-con) true all_translated-proof_1_34)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-amo-con) true all_translated-proof_1_35))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-oba-con) true all_translated-proof_1_36)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-jon-con) true all_translated-proof_1_37)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-mic-con) true all_translated-proof_1_38)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-nam-con) true all_translated-proof_1_39))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-hab-con) true all_translated-proof_1_40)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-zep-con) true all_translated-proof_1_41)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-hag-con) true all_translated-proof_1_42)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-zec-con) true all_translated-proof_1_43))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-mal-con) true all_translated-proof_1_44)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-x1_ma-con) true all_translated-proof_1_45)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-x2_ma-con) true all_translated-proof_1_46)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places
+  Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-mat-con)
+  true all_translated-proof_1_47)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-mrk-con) true all_translated-proof_1_48))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-luk-con) true all_translated-proof_1_49)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-jhn-con) true all_translated-proof_1_50)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-act-con) true all_translated-proof_1_51)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-rom-con) true all_translated-proof_1_52))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-x1_co-con) true all_translated-proof_1_53)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-x2_co-con) true all_translated-proof_1_54)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-gal-con) true all_translated-proof_1_55)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-eph-con) true all_translated-proof_1_56))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-php-con) true all_translated-proof_1_57)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-col-con) true all_translated-proof_1_58)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-x1_th-con) true all_translated-proof_1_59)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places
+  Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-x2_th-con)
+  true all_translated-proof_1_60)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-x1_ti-con) true all_translated-proof_1_61))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-x2_ti-con) true all_translated-proof_1_62)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-tit-con) true all_translated-proof_1_63)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-phm-con) true all_translated-proof_1_64)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-heb-con) true all_translated-proof_1_65))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-jas-con) true all_translated-proof_1_66)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-x1_pe-con) true all_translated-proof_1_67)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-x2_pe-con) true all_translated-proof_1_68)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places
+  Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-x1_jn-con)
+  true all_translated-proof_1_69)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader
+  (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader Book-x2_jn-con) true all_translated-proof_1_70))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (verified_places Bible-Versions-reader Book-x3_jn-con) true all_translated-proof_1_71)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places
+  Bible-Versions-reader Book-jud-con) true all_translated-proof_1_72)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (verified_places Bible-Versions-reader (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded (verified_places Bible-Versions-reader
+  Book-rev-con) true all_translated-proof_1_73)) (λ _. b)
+
+pub translation-reading : {lang : Translation} {s : Bible-Canon-Ref} {c : Citation} (h : Membership-mem {0, 0} {α = Citation}
+    {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ (at_translation lang s) c) → (Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Library-parallels Bible-Versions-reader Version-he-con (Translation-version lang) c.text.hebrew) s) × ((∥◌∥₁ {0}
+    ((l : Bible-Editions-Line) × ((◌≡◌ {0} {A = Option {0} Bible-Editions-Line} (Bible-Editions-find {α = Language}
+    Bible-Editions-texts Language-he-con c.text.hebrew) (Option-some-con l)) × ◌≡◌ {0} {A = List {0} String}
+    (List-take {0} {α = String} ⦃cα = String-coded⦄ c.text.length (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    c.text.offset l.words)) c.text.source_words))) × ((Excerpt-Checks c.text) × ((◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄
+    3 (List-length {0} {α = String} c.text.source_words)) × ∥◌∥₁ {0} ((r : Bible-Canon-Ref) × ((Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Citation-refs c) r) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (to_douay {α = Version} (Bible-Versions-reader).texts (Translation-version lang)
+    s) r) × ∥◌∥₁ {0} ((a : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading}
+    {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Bible-Citations-companions
+    c) a) × ∥◌∥₁ {0} ((link : Lean-Name) × ((Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name}
+    ⦃i = List-inst_membership {0} {α = Lean-Name}⦄ c.text.imports link) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) ×
+    ((Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name} ⦃i = List-inst_membership {0} {α = Lean-Name}⦄
+    item.imports link) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+    ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Library-proofs Bible-Versions-reader (Translation-version
+    lang) s) item) × Reading-Claim item)))))))))))))))
+translation-reading {lang} {s} {c} h =
+  let s2 = List {0} Bible-Canon-Ref in
+  let s3 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s2} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ in
+  let s4 : Version = Translation-version lang in
+  let s5 : s2 = to_douay {α = Version} (Bible-Versions-reader).texts s4 s in
+  let s6 = List {0} Bible-Register-Reading in
+  let s7 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s6} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ in
+  let s8 : s6 = Bible-Citations-companions c in
+  let s9 = Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name} ⦃i = List-inst_membership {0} {α = Lean-Name}⦄ in
+  let s10 : List {0} Lean-Name = c.text.imports in
+  let s11 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s12 = List {0} s11 in
+  let s13 = Membership-mem {0, 0} {α = s11} {γ = s12} ⦃i = List-inst_membership {0} {α = s11}⦄ in
+  let s14 : s12 = on_passages s5 in
+  let s15 = (l : Bible-Editions-Line) × ((◌≡◌ {0} {A = Option {0} Bible-Editions-Line} (Bible-Editions-find
+  {α = Language} Bible-Editions-texts Language-he-con c.text.hebrew) (Option-some-con l)) × ◌≡◌ {0} {A = List {0}
+  String} (List-take {0} {α = String} ⦃cα = String-coded⦄ c.text.length (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  c.text.offset l.words)) c.text.source_words) in
+  let s16 = (r : Bible-Canon-Ref) × ((s3 (Citation-refs c) r) × ((s3 s5 r) × ∥◌∥₁ {0} ((a : Bible-Register-Reading) ×
+  ((s7 s8 a) × ∥◌∥₁ {0} ((link : Lean-Name) × ((s9 s10 link) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+  ((s7 (arguments r) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((s9 item.imports link) × ((s7
+  (Library-proofs Bible-Versions-reader s4 s) item) × Reading-Claim item))))))))))) in
+  let s17 = (s3 (Library-parallels Bible-Versions-reader Version-he-con s4 c.text.hebrew) s) × ((∥◌∥₁ {0}
+  s15) × ((Excerpt-Checks c.text) × ((◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ 3 (List-length {0} {α = String}
+  c.text.source_words)) × ∥◌∥₁ {0} s16))) in
+  let s18 = List-map {0, 0} {α = s11} {β = Bible-Register-Reading} ⦃cβ = Bible-Register-Reading-coded⦄ in
+  ex_rec {0, 0, 0} Bible-Canon-Ref (λ r. (s3 (Citation-refs c) r) × ((s3 s5 r) × ∥◌∥₁ {0} ((a : Bible-Register-Reading) ×
+  ((s7 s8 a) × ∥◌∥₁ {0} ((link : Lean-Name) × ((s9 s10 link) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+  ((s7 (arguments r) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((s9 item.imports link) × ((s13
+  s14 (record { 0 = r; 1 = item })) × Reading-Claim item))))))))))) s17 (λ u v i. (u.0, (trunc-prop {0} s15 u.1.0
+  v.1.0 i, (u.1.1.0, (u.1.1.1.0, trunc-prop {0} s16 u.1.1.1.1 v.1.1.1.1 i))))) (Library-shared-translation Bible-Versions-reader
+  all_translated lang s c h).1.1.1.1 (λ r h1. ex_rec {0, 0, 0} Bible-Register-Reading (λ a. (s7 s8 a) × ∥◌∥₁ {0}
+  ((link : Lean-Name) × ((s9 s10 link) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((s7 (arguments
+  r) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((s9 item.imports link) × ((s13 s14 (record {
+  0 = r; 1 = item })) × Reading-Claim item)))))))) s17 (λ u v i. (u.0, (trunc-prop {0} s15 u.1.0 v.1.0 i, (u.1.1.0,
+  (u.1.1.1.0, trunc-prop {0} s16 u.1.1.1.1 v.1.1.1.1 i))))) h1.1.1 (λ item h2. ex_rec {0, 0, 0} Lean-Name (λ link. (s9
+  s10 link) × ∥◌∥₁ {0} ((item1 : Bible-Register-Reading) × ((s7 (arguments r) item1) × ((◌≡◌ {0}
+  {A = Lean-Name} item1.name item.name) × ((s9 item1.imports link) × ((s13 s14 (record { 0 = r; 1 = item1 })) ×
+  Reading-Claim item1)))))) s17 (λ u v i. (u.0, (trunc-prop {0} s15 u.1.0 v.1.0 i, (u.1.1.0, (u.1.1.1.0, trunc-prop {0}
+  s16 u.1.1.1.1 v.1.1.1.1 i))))) h2.1 (λ link h3. ex_rec {0, 0, 0} Bible-Register-Reading (λ item1. (s7 (arguments
+  r) item1) × ((◌≡◌ {0} {A = Lean-Name} item1.name item.name) × ((s9 item1.imports link) × ((s13 s14 (record {
+  0 = r; 1 = item1 })) × Reading-Claim item1)))) s17 (λ u v i. (u.0, (trunc-prop {0} s15 u.1.0 v.1.0 i, (u.1.1.0,
+  (u.1.1.1.0, trunc-prop {0} s16 u.1.1.1.1 v.1.1.1.1 i))))) h3.1 (λ item1 h4. ((Library-shared-translation Bible-Versions-reader
+  all_translated lang s c h).0, ((Library-shared-translation Bible-Versions-reader all_translated lang s c h).1.0,
+  ((Library-shared-translation Bible-Versions-reader all_translated lang s c h).1.1.0, ((Library-shared-translation
+  Bible-Versions-reader all_translated lang s c h).1.1.1.0, ∣◌∣₁ (r, (h1.0, (h1.1.0, ∣◌∣₁ (item,
+  (h2.0, ∣◌∣₁ (link, (h3.0, ∣◌∣₁ (item1, (h4.0, (h4.1.0, (h4.1.1.0, (List-mem-append_left {0} Bible-Register-Reading
+  Bible-Register-Reading-coded item1 (s18 (λ a. a.1) s14) (ite {0} {α = s6} (Eqᵖ {0} Version s4 Version-he-con)
+  ⦃h = inst_decidable_eq_version s4 Version-he-con⦄ (s18 (λ a. a.1) (contextual Language-he-con s)) (additional
+  s4 s)) ((List-mem-map {0, 0} s11 (Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading
+  ⦃cβ = Bible-Register-Reading-coded⦄) Bible-Register-Reading Bible-Register-Reading-coded item1 (λ a. a.1)
+  s14).1 (∣◌∣₁ (record { 0 = r; 1 = item1 }, (h4.1.1.1.0, λ _. item1)))), h4.1.1.1.1))))))))))))))))))))
+
+pub local_subjects : ◌≡◌ {0} {A = Bool} (List-all {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}
+    ⦃cα = Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading ⦃cβ = Bible-Register-Reading-coded⦄⦄
+    Bible-Versions-supplement (λ p. List-all {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ (Library-note
+    Bible-Versions-reader Version-ru-con p.0).names (λ k. Bool-or (Bool-not (Key-is_subject k)) (Bool-beq (List-elem {0}
+    {α = Bible-Canon-Key} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄⦄
+    k p.1.keys) true)))) true
+local_subjects =
+  let s1 = List-all {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} ⦃cα = Prod-coded {0, 0} Bible-Canon-Ref
+  ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading ⦃cβ = Bible-Register-Reading-coded⦄⦄ in
+  let s2 = List-all {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ in
+  let s3 = List-elem {0} {α = Bible-Canon-Key} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄⦄ in
+  let s4 : Bool = s1 Bible-Versions-supplement (λ p. s2 (Library-note Bible-Versions-reader Version-ru-con p.0).names
+  (λ k. Bool-or (Bool-not (Key-is_subject k)) (Bool-beq (s3 k p.1.keys) true))) in
+  ≡ᵖ_elim {0} Bool Bool-coded (s1 Bible-Versions-supplement (λ p. s2 (Library-note Bible-Versions-reader Version-ru-con
+  p.0).names (λ k. Bool-or (Bool-not (Key-is_subject k)) (Bool-beq (s3 k p.1.keys) true)))) true (of_decide-eq_true
+  (Eqᵖ {0} Bool s4 true) (inst_decidable_eq_bool s4 true) (Eq-refl {0} {α = Bool} (Bool-beq s4 true)))
+
+pub unpaired-name : {s : Bible-Canon-Ref} {k : Bible-Canon-Key} (hk : ◌≡◌ {0} {A = Bool} (Key-is_subject k)
+    true) (named : Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Library-names Bible-Versions-reader Version-ru-con k) s) (gap : ◌≡◌ {0} {A = List {0}
+    Bible-Canon-Ref} (to_douay {α = Version} (Bible-Versions-reader).texts Version-ru-con s) List-nil-con) →
+    ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0}
+    Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Library-proofs Bible-Versions-reader
+    Version-ru-con s) item) × ((Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Key}⦄ item.keys k) × Reading-Claim item)))
+unpaired-name {s} {k} hk named gap =
+  let s2 : Collection Version = (Bible-Versions-reader).texts in
+  let s3 = List {0} Bible-Register-Reading in
+  let s4 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s3} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ in
+  let s5 = (item : Bible-Register-Reading) × ((s4 (Library-proofs Bible-Versions-reader Version-ru-con s) item) ×
+  ((Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Key}⦄ item.keys k) × Reading-Claim item)) in
+  let s6 = ∥◌∥₁ {0} s5 in
+  let s7 = trunc-prop {0} s5 in
+  let s8 : s3 = additional Version-ru-con s in
+  let s9 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s10 = List-map {0, 0} {α = s9} {β = Bible-Register-Reading} ⦃cβ = Bible-Register-Reading-coded⦄ in
+  let s11 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s12 : Bool = Bool-not (Key-is_subject k) in
+  let s13 = List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s11⦄ in
+  ex_rec {0, 0, 0} Bible-Editions-Line (λ l. ◌≡◌ {0} {A = Option {0} Bible-Editions-Line} (Bible-Editions-find
+  {α = Version} s2 Version-ru-con s) (Option-some-con l)) s6 s7 ((Library-mem-names Bible-Versions-reader Version-ru-con
+  k s).0 named).0 (λ l found. ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s4 s8 item) × Reading-Claim item)
+  s6 s7 ((local_coverage s).1 ((Library-unpaired_iff Bible-Versions-reader Version-ru-con s l found).1 gap)) (λ item h.
+  let s14 : Bool = Bool-beq (s13 k item.keys) true in
+  let s15 : Bool = Bool-or s12 s14 in
+  ∣◌∣₁ (item, (List-mem-append_right {0} Bible-Register-Reading Bible-Register-Reading-coded item (s10 (λ a. a.1)
+  (on_passages (to_douay {α = Version} s2 Version-ru-con s))) (ite {0} {α = s3} (Eqᵖ {0} Version Version-ru-con
+  Version-he-con) ⦃h = inst_decidable_eq_version Version-ru-con Version-he-con⦄ (s10 (λ a. a.1) (contextual
+  Language-he-con s)) s8) h.0, (record { out = coe 0 1 (i. El (decide-eq_true_eq ((List-inst_membership {0} {α = Bible-Canon-Key}).mem
+  item.keys k) (List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄
+  ⦃i1 = s11⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key Bible-Canon-Key-coded inst_decidable_eq_key⦄ k item.keys)
+  i)) (coe 0 1 (i. El (Eqᵖ {0} Bool ((coe 0 1 (i1. ◌≡◌ {0} {A = Bool} s15 (Bool-false_or s14 i1)) (λ i1. Bool-or
+  ((coe 0 1 (i2. ◌≡◌ {0} {A = Bool} s12 (Bool-not_true i2)) (λ i2. Bool-not (hk i2))) i1) s14)) i) true))
+  (≡ᵖ_intro {0} Bool s15 true ((List-all-eq_true {0} Bible-Canon-Key Bible-Canon-Key-coded (λ k1. Bool-or (Bool-not
+  (Key-is_subject k1)) (Bool-beq (s13 k1 item.keys) true)) (Library-note Bible-Versions-reader Version-ru-con s).names).0
+  ((List-all-eq_true {0} s9 (Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading
+  ⦃cβ = Bible-Register-Reading-coded⦄) (λ a. List-all {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄
+  (Library-note Bible-Versions-reader Version-ru-con a.0).names (λ k1. Bool-or (Bool-not (Key-is_subject k1)) (Bool-beq
+  (s13 k1 a.1.keys) true))) Bible-Versions-supplement).0 local_subjects (record { 0 = s; 1 = item }) ((additional_iff
+  Version-ru-con s item).0 h.0).1) k ((Library-mem-names Bible-Versions-reader Version-ru-con k s).0 named).1))) },
+  h.1)))))
+
+abbrev pub Bible-Versions-tigris-proof_1_1 :
+    let s1 = List {0} Bible-Canon-Ref in
+    let s2 : s1 = Library-parallels Bible-Versions-reader Version-ru-con Version-la-con (record { book = Book-tob-con;
+    chapter = 6; verse = 2 }) in
+    let s3 : s1 = List-cons-con (record { book = Book-tob-con; chapter = 6; verse = 1 }) List-nil-con in
+    let s4 : Ω = Eqᵖ {0} s1 s2 s3 in
+    let s5 = List {0} Bible-Canon-Key in
+    let s6 : Membership {0, 0} Bible-Canon-Key s5 = List-inst_membership {0} {α = Bible-Canon-Key} in
+    let s7 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s5} ⦃i = s6⦄ in
+    let s8 : Bible-Versions-Note = Library-note Bible-Versions-reader Version-ru-con (record { book = Book-tob-con;
+    chapter = 6; verse = 2 }) in
+    let s9 : s5 = s8.names in
+    let s10 : s5 = (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-tob-con; chapter = 5;
+    verse = 17 })).names in
+    let s11 : s1 = Note-anchors s8 Book-tob-con in
+    let s12 : Ω = Eqᵖ {0} s1 s11 s3 in
+    (El s4) × ((s7 s9 Key-tigris) × ((s7 s10 Key-tigris → ⊥) × El s12))
+Bible-Versions-tigris-proof_1_1 =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 : s1 = Library-parallels Bible-Versions-reader Version-ru-con Version-la-con (record { book = Book-tob-con;
+  chapter = 6; verse = 2 }) in
+  let s3 : s1 = List-cons-con (record { book = Book-tob-con; chapter = 6; verse = 1 }) List-nil-con in
+  let s4 : Ω = Eqᵖ {0} s1 s2 s3 in
+  let s5 = List {0} Bible-Canon-Key in
+  let s6 : Membership {0, 0} Bible-Canon-Key s5 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s7 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s5} ⦃i = s6⦄ in
+  let s8 : Bible-Versions-Note = Library-note Bible-Versions-reader Version-ru-con (record { book = Book-tob-con;
+  chapter = 6; verse = 2 }) in
+  let s9 : s5 = s8.names in
+  let s10 : s5 = (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-tob-con; chapter = 5;
+  verse = 17 })).names in
+  let s11 : s1 = Note-anchors s8 Book-tob-con in
+  let s12 : Ω = Eqᵖ {0} s1 s11 s3 in
+  let s13 : Ω = s6.mem s9 Key-tigris in
+  let s14 : Ω = s6.mem s10 Key-tigris in
+  let s15 : Ω = Notᵖ s14 in
+  let s16 : Ω = Andᵖ s15 s12 in
+  let s17 : Ω = Andᵖ s13 s16 in
+  let s18 : Ω = Andᵖ s4 s17 in
+  let s19 = inst_decidable_eq_list {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s20 : Decidable s4 = s19 s2 s3 in
+  let s21 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s22 = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄
+  ⦃i1 = s21⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key Bible-Canon-Key-coded inst_decidable_eq_key⦄ in
+  let s23 : Decidable s12 = s19 s11 s3 in
+  let s24 : El s18 = of_decide-eq_true s18 (inst_decidable_and {p = s4} {q = s17} ⦃dp = s20⦄ ⦃dq = inst_decidable_and
+  {p = s13} {q = s16} ⦃dp = s22 Key-tigris s9⦄ ⦃dq = inst_decidable_and {p = s15} {q = s12} ⦃dp = inst_decidable_not
+  {p = s14} ⦃dp = s22 Key-tigris s10⦄⦄ ⦃dq = s23⦄⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and s20.decide
+  (Bool-and (Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s21⦄ Key-tigris s9) true) (Bool-and (Bool-not
+  (Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s21⦄ Key-tigris s10) true)) s23.decide)))) in
+  let s25 = ∧ᵖ_right s4 s17 s24 in
+  let s26 = ∧ᵖ_right s13 s16 s25 in
+  (∧ᵖ_left s4 s17 s24, (record { out = ∧ᵖ_left s13 s16 s25 }, (λ x. ¬ᵖ_elim s14 (∧ᵖ_left s15 s12
+  s26) x.out, ∧ᵖ_right s15 s12 s26)))
+
+pub Bible-Versions-greek : ◌≡◌ {0} {A = Bible-Canon-Book → Array {0} (Array {0} (Option {0} Bible-Editions-Line))}
+    ((Bible-Versions-reader).texts Version-el-con) (Bible-Editions-texts Language-el-con)
+Bible-Versions-greek =
+  let s1 = Array {0} (Array {0} (Option {0} Bible-Editions-Line)) in
+  let s2 = (Bible-Versions-reader).texts in
+  λ i b. Bible-Canon-Book-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Canon-Book} b t → ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con b) (Bible-Editions-texts Language-el-con b)} b (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1}
+  (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-gen-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-exo-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-lev-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-num-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-deu-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jos-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jdg-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-rut-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x1_sa-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x2_sa-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-x1_ki-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con
+  (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x2_ki-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x1_ch-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-x2_ch-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con
+  (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-ezr-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-neh-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-tob-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jdt-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-est-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-job-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-psa-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-pro-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-ecc-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-sng-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-wis-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-sir-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-isa-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jer-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-lam-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-bar-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-ezk-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-dan-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-hos-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jol-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-amo-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-oba-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jon-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-mic-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-nam-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-hab-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-zep-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-hag-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-zec-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-mal-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x1_ma-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x2_ma-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-mat-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-mrk-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-luk-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-jhn-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-act-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-rom-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-x1_co-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con
+  (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x2_co-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-gal-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-eph-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-php-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-col-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-x1_th-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con
+  (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x2_th-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x1_ti-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-x2_ti-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con
+  (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-tit-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-phm-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-heb-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h
+  i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jas-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x1_pe-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-x2_pe-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con
+  (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x1_jn-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-x2_jn-con))
+  (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h
+  i1))) (λ _. s2 Version-el-con Book-x3_jn-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0} {A = s1} (s2 Version-el-con
+  (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-jud-con)) (λ h. coe 1 0 (i1. ◌≡◌ {0}
+  {A = s1} (s2 Version-el-con (h i1)) (Bible-Editions-texts Language-el-con (h i1))) (λ _. s2 Version-el-con Book-rev-con))
+  (λ _. b) i
+
+pub quotation_complete : (lang : Translation) (c : Citation) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Citation}
+    {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ directory c) (∥◌∥₁ {0} ((s : Bible-Canon-Ref) ×
+    Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄
+    (at_translation lang s) c))
+quotation_complete lang c = Library-quotation_iff Bible-Versions-reader all_translated lang c
+
+pub Bible-Versions-tigris : (◌≡◌ {0} {A = List {0} Bible-Canon-Ref} (Library-parallels Bible-Versions-reader
+    Version-ru-con Version-la-con (record { book = Book-tob-con; chapter = 6; verse = 2 })) (List-cons-con (record {
+    book = Book-tob-con; chapter = 6; verse = 1 }) List-nil-con)) × ((Membership-mem {0, 0} {α = Bible-Canon-Key}
+    {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄ (Library-note Bible-Versions-reader
+    Version-ru-con (record { book = Book-tob-con; chapter = 6; verse = 2 })).names Key-tigris) × ((Membership-mem {0, 0}
+    {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄
+    (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-tob-con; chapter = 5; verse = 17 })).names
+    Key-tigris → ⊥) × ◌≡◌ {0} {A = List {0} Bible-Canon-Ref} (Note-anchors (Library-note Bible-Versions-reader
+    Version-ru-con (record { book = Book-tob-con; chapter = 6; verse = 2 })) Book-tob-con) (List-cons-con (record {
+    book = Book-tob-con; chapter = 6; verse = 1 }) List-nil-con)))
+Bible-Versions-tigris =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 : Coded {0} s1 = List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ in
+  let s3 : s1 = List-cons-con (record { book = Book-tob-con; chapter = 6; verse = 1 }) List-nil-con in
+  let s4 = (Bible-Versions-tigris-proof_1_1).1 in
+  let s5 = s4.1 in
+  (≡ᵖ_elim {0} s1 s2 (Library-parallels Bible-Versions-reader Version-ru-con Version-la-con (record { book = Book-tob-con;
+  chapter = 6; verse = 2 })) s3 (Bible-Versions-tigris-proof_1_1).0, (s4.0, (s5.0, ≡ᵖ_elim {0} s1 s2 (Note-anchors
+  (Library-note Bible-Versions-reader Version-ru-con (record { book = Book-tob-con; chapter = 6; verse = 2 })) Book-tob-con)
+  s3 s5.1)))

@@ -1,0 +1,59 @@
+from ml.Base.Cases use ex_rec, or_rec
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use Classical-em
+from ml.Base.Prop use El, Ω
+from ml.Bible.Catalog use jesus
+from ml.VerifiedTalmud.Person use Person
+from std.Logic use ◌∨₁◌
+
+pub account : (beforeSeat : ℕ → Person → Ω) (answers : ℕ → Ω) (judges : ℕ → ℕ → Ω) (all : (n : ℕ) →
+    El (beforeSeat n jesus)) (account' : (n : ℕ) → El (beforeSeat n jesus) → El (answers n)) (a b : ℕ) (a' : El
+    (judges a b)) → (El (answers a)) × El (answers b)
+account beforeSeat answers judges all account' a b a' = (account' a (all a), account' b (all b))
+
+pub offence : (clean harms refrain : ℕ → Ω) (all : (t : ℕ) → El (clean t)) (danger : ∥◌∥₁ {0} ((n : ℕ) ×
+    El (harms n))) (care : (item : ℕ) → El (harms item) → El (refrain item)) → ((item : ℕ) → El (clean
+    item) → El (refrain item) → ⊥) → ⊥
+offence clean harms refrain all danger care = ex_rec {0, 0, 0} ℕ (λ n. El (harms n)) (((item : ℕ) → El (clean
+  item) → El (refrain item) → ⊥) → ⊥) (λ x _ _. x) danger (λ item h allow. allow item (all item) (care
+  item h))
+
+pub lordship : (lives : ℕ → Ω) (belongs : ℕ → Person → Ω) (life : (n : ℕ) → El (lives n) → El
+    (belongs n jesus)) (death : (n : ℕ) → (El (lives n) → ⊥) → El (belongs n jesus)) (n : ℕ) → El
+    (belongs n jesus)
+lordship lives belongs life death n = or_rec {0, 0, 0} (El (lives n)) (El (lives n) → ⊥) (El (belongs n jesus))
+  (λ x _ _. x) (Classical-em (lives n)) (life n) (death n)
+
+pub doubt : (confident doubts eats fromFaith sin : ℕ → Ω) (a b : ℕ) (first : El (confident a)) (second : (El
+    (doubts b)) × El (eats b)) (limit : (n : ℕ) → El (doubts n) → El (eats n) → El (fromFaith n) → ⊥)
+    (rule : (a1 : ℕ) → El (eats a1) → (El (fromFaith a1) → ⊥) → El (sin a1)) → (El (sin b)) × ((El
+    (confident a) → El (fromFaith b)) → ⊥)
+doubt confident doubts eats fromFaith sin a b first second limit rule = let no' : El (fromFaith b) → ⊥ = limit
+  b second.0 second.1 in (rule b second.1 no', λ h. no' (h first))
+
+pub welcome : (eats : ℕ → Ω) (mayDespise mayJudge : ℕ → ℕ → Ω) (first : (a : ℕ) → (b : ℕ) →
+    El (eats a) → (El (eats b) → ⊥) → El (mayDespise a b) → ⊥) (second : (b : ℕ) → (a : ℕ) →
+    (El (eats b) → ⊥) → El (eats a) → El (mayJudge b a) → ⊥) (a b : ℕ) (a' : (El (eats a)) × (El
+    (eats b) → ⊥)) → ◌∨₁◌ {0, 0} (El (mayDespise a b)) (El (mayJudge b a)) → ⊥
+welcome eats mayDespise mayJudge first second a b a' = λ bad. or_rec {0, 0, 0} (El (mayDespise a b)) (El (mayJudge
+  b a)) ⊥ (λ x _ _. x) bad (first a b a'.0 a'.1) (second b a a'.1 a'.0)
+
+pub thanks : (eats thanks' : ℕ → Ω) (a b : ℕ) (one : (El (eats a)) × El (thanks' a)) (other : (El (eats
+    b) → ⊥) × El (thanks' b)) → (((a1 : ℕ) → El (thanks' a1) → El (eats a1)) → ⊥) × (((a1 : ℕ) →
+    El (thanks' a1) → El (eats a1) → ⊥) → ⊥)
+thanks eats thanks' a b one other = (λ h. other.0 (h b other.1), λ h. h a one.1 one.0)
+
+pub unclean : (confidenceIn : Person → Ω) (intrinsic : ℕ → Ω) (regards uncleanFor : ℕ → ℕ → Ω)
+    (n food : ℕ) (claim : (El (confidenceIn jesus)) × ((f : ℕ) → El (intrinsic f) → ⊥)) (rule : (n1 : ℕ) →
+    (food1 : ℕ) → El (regards n1 food1) → El (uncleanFor n1 food1)) (caseAtTable : El (regards n food)) →
+    (El (confidenceIn jesus)) × (((n1 : ℕ) → (food1 : ℕ) → El (uncleanFor n1 food1) → El (intrinsic food1)) →
+    ⊥)
+unclean confidenceIn intrinsic regards uncleanFor n food claim rule caseAtTable = (claim.0, λ h. claim.1 food (h
+  n food (rule n food caseAtTable)))
+
+pub grief : (diedFor : Person → ℕ → Ω) (serves : Person → Ω) (n : ℕ) (permitted grieves charitable pleases : Ω)
+    (person : El (diedFor jesus n)) (warning : El (diedFor jesus n) → El grieves → El charitable → ⊥) (service : El
+    (serves jesus) → El pleases) → (((El permitted) × El grieves) → (El permitted → El charitable) →
+    ⊥) × (El (serves jesus) → El pleases)
+grief diedFor serves n permitted grieves charitable pleases person warning service = (λ h enough. warning person
+  h.1 (enough h.0), service)

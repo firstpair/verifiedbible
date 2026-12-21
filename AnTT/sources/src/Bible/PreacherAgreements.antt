@@ -1,0 +1,596 @@
+from ml.Base.Cases use by_contra, or_rec, path-prop
+from ml.Base.Data use Bool, Bool-coded, Prod, false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Falseᵖ, Iffᵖ, Orᵖ, Trueᵖ, ↔ᵖ_mp, ↔ᵖ_mpr, ∀ᵖ_elim, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ∨ᵖ_elim, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim, ⊥ᵖ_intro
+from ml.Base.Int use ℤ
+from ml.Base.Lemmas use Eq-symm, Iff-rfl, Iff-symm, Iff-trans, eq_self, le_of_le_of_eq
+from ml.Base.Logic use Allᵖ
+from ml.Base.Nat use Nat-add, Nat-mul
+from ml.Base.Notation use ◌<◌, ◌≤◌
+from ml.Base.Prop use El, Ω
+from ml.Bible.Catalog use Bible-Catalog-haman, mordecai
+from ml.Init.Core use iff_of_true', inst_decidable_iff
+from ml.Init.Data.Bool use Bool-false_eq_true
+from ml.Init.Data.Cast use Nat-cast
+from ml.Init.Data.Int.Basic use Int-add, Int-inst_le_int, Int-neg, Int-sub, closed-3e09355e59e9, inst_nat_cast_int
+from ml.Init.Data.Int.Lemmas use Int-nat_cast-add
+from ml.Init.Data.Int.Order use Int-add-one-le_of_lt, Int-sub_nonneg_of_le
+from ml.Init.Data.Nat.Basic use Nat-le_of_add-le-add_right, Nat-lt-succ_of_lt, Nat-lt_or_eq_of_le, Nat-mul-one
+from ml.Init.Data.Nat.Gcd use Nat-gcd
+from ml.Init.Omega.Coeffs use Coeffs-of_list
+from ml.Init.Omega.Constraint use Constraint, Constraint-add_inequality_sat, Constraint-combine-sat', Constraint-is_impossible, Constraint-not_sat'_of_is_impossible, tidy-sat
+from ml.Init.Omega.Int use Int-of_nat-lt_of_lt
+from ml.Init.Omega.LinearCombo use LinearCombo, LinearCombo-add, LinearCombo-add-eval, LinearCombo-coordinate, LinearCombo-coordinate-eval_0, LinearCombo-coordinate-eval_1, LinearCombo-eval, LinearCombo-sub, LinearCombo-sub-eval
+from ml.Init.Prelude use Bool-cases_on, Bool-not, Char, Decidable, List, List-cons-con, List-length, List-nil-con, Nat-lt_of_not_le, Option-none-con, Option-some-con, inst_decidable_eq_bool, inst_decidable_eq_nat, inst_decidable_or, inst_le_nat, inst_lt_nat, of_decide-eq_true
+from ml.Init.PropLemmas use forall_prop_decidable
+from ml.Init.SimpLemmas use and_false, and_self, false_and, iff_self
+from ml.VerifiedTalmud.AherExcluded use Talmud-AherExcluded-textual_case, invited
+from ml.VerifiedTalmud.AkivaUnsureOfBeitHillelsDate use Talmud-AkivaUnsureOfBeitHillelsDate-fool, Talmud-AkivaUnsureOfBeitHillelsDate-textual_case
+from ml.VerifiedTalmud.AngelsAskAboutAdamsDeath use Talmud-AngelsAskAboutAdamsDeath-consequence, death_explained_by_sin
+from ml.VerifiedTalmud.AshmedaiPortionOfRavAndShmuel use Talmud-AshmedaiPortionOfRavAndShmuel-portion, Talmud-AshmedaiPortionOfRavAndShmuel-textual_case
+from ml.VerifiedTalmud.BenaiahAndTheTwoSensesOfLife use Talmud-BenaiahAndTheTwoSensesOfLife-textual_case, called_living
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-rabi, Talmud-Catalog-rava, mordekhai, rav_aha_b_yaakov, rav_yehudah_b_yechezkel
+from ml.VerifiedTalmud.ChallaAndUnfulfilledVows use Talmud-ChallaAndUnfulfilledVows-children_at_risk, Talmud-ChallaAndUnfulfilledVows-consequence
+from ml.VerifiedTalmud.DeedsOfYouthDarkenTheFace use Talmud-DeedsOfYouthDarkenTheFace-textual_case, darkens
+from ml.VerifiedTalmud.DemonsAndTheRingOfSolomon use Talmud-DemonsAndTheRingOfSolomon-consequence, thrown_parasangs
+from ml.VerifiedTalmud.EightyLoavesForTwoThanksOfferings use Talmud-EightyLoavesForTwoThanksOfferings-consequence, better
+from ml.VerifiedTalmud.FewWordsBeforeTheHolyOne use Talmud-FewWordsBeforeTheHolyOne-consequence, fitting
+from ml.VerifiedTalmud.FlyOrGrainOfWheat use Talmud-FlyOrGrainOfWheat-consequence, Talmud-FlyOrGrainOfWheat-image
+from ml.VerifiedTalmud.GreatKiddushOfMehoza use Talmud-GreatKiddushOfMehoza-consequence, continues_blessing
+from ml.VerifiedTalmud.LionBearAndWickedRulerOverPurim use Talmud-LionBearAndWickedRulerOverPurim-consequence, god_made_poor
+from ml.VerifiedTalmud.MajorityTipsTheScale use Talmud-MajorityTipsTheScale-consequence, Talmud-MajorityTipsTheScale-textual_case
+from ml.VerifiedTalmud.MasterOfMishnahAndGemara use Talmud-MasterOfMishnahAndGemara-consequence, hard_lot
+from ml.VerifiedTalmud.OfferingsNameOnly use Talmud-OfferingsNameOnly-textual_case
+from ml.VerifiedTalmud.Person use Person, Person-coded
+from ml.VerifiedTalmud.ProverbsWithVerses use Talmud-ProverbsWithVerses-consequence
+from ml.VerifiedTalmud.ShmuelTearsBoundary use ReturnsAt, Talmud-ShmuelTearsBoundary-textual_case
+from ml.VerifiedTalmud.SilenceRewardedAaronDavidSolomon use Talmud-SilenceRewardedAaronDavidSolomon-consequence, Talmud-SilenceRewardedAaronDavidSolomon-textual_case, rewarded_for_silence, rewarded_for_speech
+from ml.VerifiedTalmud.SolomonHandles use Talmud-SolomonHandles-consequence, has_handles
+from ml.VerifiedTalmud.StonesAndBuildersReading use Talmud-StonesAndBuildersReading-builders, Talmud-StonesAndBuildersReading-consequence, Talmud-StonesAndBuildersReading-stones
+from ml.VerifiedTalmud.StonesAndWoodReadings use Talmud-StonesAndWoodReadings-textual_case, mishnah
+from ml.VerifiedTalmud.SunBehindTheDomeAtNight use Talmud-SunBehindTheDomeAtNight-textual_case, passes_north
+from ml.VerifiedTalmud.TeachingATradeAndSwimming use Talmud-TeachingATradeAndSwimming-consequence, Talmud-TeachingATradeAndSwimming-textual_case, must_teach, trade_derived
+from ml.VerifiedTalmud.TeachingsWithoutNames use Talmud-TeachingsWithoutNames-textual_case, credited
+from ml.VerifiedTalmud.TheSuccessionFromAkivaToAshi use Succession, Talmud-TheSuccessionFromAkivaToAshi-textual_case
+from ml.VerifiedTalmud.TwoKindsOfSpeechObligation use Talmud-TwoKindsOfSpeechObligation-textual_case, classification
+from ml.VerifiedTalmud.TzipporetKeramimTalisman use Talmud-TzipporetKeramimTalisman-consequence, hung_on_arm
+from ml.VerifiedTalmud.VainOathFromHimAndTheWorld use Talmud-VainOathFromHimAndTheWorld-textual_case, cleared_by_repentance
+from ml.VerifiedTalmud.VowsAndTheHousehold use Talmud-VowsAndTheHousehold-children_at_risk, Talmud-VowsAndTheHousehold-consequence
+from ml.VerifiedTalmud.WisdomToMordecaiGatheringToHaman use Talmud-WisdomToMordecaiGatheringToHaman-textual_case, receives
+from ml.VerifiedTalmud.WorldCreatedForTheGodFearing use Talmud-WorldCreatedForTheGodFearing-textual_case, heeded
+from ml.VerifiedTalmud.YohananAndTheSunsOfEliAndSamuel use Overlaps, Talmud-YohananAndTheSunsOfEliAndSamuel-consequence
+from std.Logic use ◌↔◌, ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub invitation : (aher : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (invited aher) true) (◌≡◌ {0}
+    {A = Bool} aher false)
+invitation aher = (Talmud-AherExcluded-textual_case aher).1
+
+pub overlap : (rise sunset : ℕ) → ◌↔◌ {0, 0} (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ rise sunset)
+    (∥◌∥₁ {0} ((a : ℕ) × ∥◌∥₁ {0} ((b : ℕ) × ((Overlaps rise sunset a) × ((Overlaps rise
+    sunset b) × (◌≡◌ {0} {A = ℕ} a b → ⊥))))))
+overlap rise sunset = (Talmud-YohananAndTheSunsOfEliAndSamuel-consequence rise sunset).1
+
+pub sides : (left : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (hung_on_arm true left) true) (◌≡◌ {0}
+    {A = Bool} left true)
+sides left =
+  let s1 : Ω = Eqᵖ {0} Bool left true in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-TzipporetKeramimTalisman-consequence left).1 i)
+  true) (◌≡◌ {0} {A = Bool} left true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded left true ((Iff-rfl {a = s1}).0
+  (≡ᵖ_intro {0} Bool left true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded left true ((Iff-rfl {a = s1}).1 (≡ᵖ_intro {0}
+  Bool left true x)))
+
+pub boundary : (age : ℕ) → ◌↔◌ {0, 0} ((ReturnsAt age) × (ReturnsAt (Nat-add age 1) → ⊥)) (◌≡◌ {0}
+    {A = ℕ} age 39)
+boundary age = (Talmud-ShmuelTearsBoundary-textual_case age).1
+
+pub speech : (idle : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Prod {0, 0} Bool Bool} (classification Talmud-Catalog-rava
+    idle) (classification rav_aha_b_yaakov idle) → ⊥) (◌≡◌ {0} {A = Bool} idle true)
+speech idle = (Talmud-TwoKindsOfSpeechObligation-textual_case idle).1
+
+pub Bible-PreacherAgreements-vow : (made : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (better made false)
+    true) (◌≡◌ {0} {A = Bool} made false)
+Bible-PreacherAgreements-vow made =
+  let s1 : Ω = Eqᵖ {0} Bool true true in
+  let s2 : Ω = Eqᵖ {0} Bool false false in
+  let s3 : Ω = Iffᵖ s1 s2 in
+  let s4 : El s3 = of_decide-eq_true s3 (inst_decidable_iff {p = s1} {q = s2} ⦃dp = inst_decidable_eq_bool true
+  true⦄ ⦃dq = inst_decidable_eq_bool false false⦄) (λ _. true) in
+  let s5 : Ω = Eqᵖ {0} Bool false true in
+  let s6 : Ω = Eqᵖ {0} Bool true false in
+  let s7 : Ω = Iffᵖ s5 s6 in
+  let s8 : El s7 = of_decide-eq_true s7 (inst_decidable_iff {p = s5} {q = s6} ⦃dp = inst_decidable_eq_bool false
+  true⦄ ⦃dq = inst_decidable_eq_bool true false⦄) (λ _. true) in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} made t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool}
+  (better made false) true) (◌≡◌ {0} {A = Bool} made false)} made (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0}
+  {A = Bool} (better (h i) false) true) (◌≡◌ {0} {A = Bool} (h i) false)) (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0}
+  {A = Bool} ((Talmud-EightyLoavesForTwoThanksOfferings-consequence false).1.0 i) true) (◌≡◌ {0} {A = Bool}
+  false false)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded false false (↔ᵖ_mp s1 s2 s4 (≡ᵖ_intro {0} Bool true
+  true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded true true (↔ᵖ_mpr s1 s2 s4 (≡ᵖ_intro {0} Bool false false
+  x))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (better (h i) false) true) (◌≡◌ {0}
+  {A = Bool} (h i) false)) (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-EightyLoavesForTwoThanksOfferings-consequence
+  false).1.1 i) true) (◌≡◌ {0} {A = Bool} true false)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded true false (↔ᵖ_mp
+  s5 s6 s8 (≡ᵖ_intro {0} Bool false true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mpr s5
+  s6 s8 (≡ᵖ_intro {0} Bool true false x))))) (λ _. made)
+
+pub schools : (shammai hillel : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Talmud-AkivaUnsureOfBeitHillelsDate-fool
+    shammai hillel) true) ((◌≡◌ {0} {A = Bool} shammai true) × ◌≡◌ {0} {A = Bool} hillel true)
+schools shammai hillel = (Talmud-AkivaUnsureOfBeitHillelsDate-textual_case shammai hillel).1
+
+pub trade : (literal : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (trade_derived literal true true) true)
+    (◌≡◌ {0} {A = Bool} (trade_derived (Bool-not literal) true true) true)
+trade literal =
+  let s1 : Bool = trade_derived (Bool-not literal) true true in
+  let s2 : Bool = trade_derived literal true true in
+  let s3 : Ω = Eqᵖ {0} Bool s2 true in
+  let s4 : Ω = Eqᵖ {0} Bool s1 true in
+  let s5 : ◌↔◌ {0, 0} (El s3) (El s4) = iff_of_true' s3 s4 (≡ᵖ_intro {0} Bool s2 true (Talmud-TeachingATradeAndSwimming-textual_case
+  literal).1) (≡ᵖ_intro {0} Bool s1 true (Talmud-TeachingATradeAndSwimming-textual_case (Bool-not literal)).1) in
+  (λ x. ≡ᵖ_elim {0} Bool Bool-coded s1 true (s5.0 (≡ᵖ_intro {0} Bool s2 true x)), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s2 true (s5.1 (≡ᵖ_intro {0} Bool s1 true x)))
+
+pub Bible-PreacherAgreements-portion : (staff cloak : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion
+    staff cloak) true) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bool} staff true) (◌≡◌ {0} {A = Bool} cloak
+    true))
+Bible-PreacherAgreements-portion staff cloak =
+  let s1 : Bool = Talmud-AshmedaiPortionOfRavAndShmuel-portion staff cloak in
+  let s2 = ◌≡◌ {0} {A = Bool} s1 true in
+  let s3 = ◌≡◌ {0} {A = Bool} staff true in
+  let s4 = ◌≡◌ {0} {A = Bool} cloak true in
+  let s5 = ◌≡◌ {0} {A = Bool} false true in
+  let s6 : Ω = Eqᵖ {0} Bool false true in
+  let s7 = ≡ᵖ_elim {0} Bool Bool-coded false true in
+  let s8 : Bool = Talmud-AshmedaiPortionOfRavAndShmuel-portion false false in
+  let s9 : Ω = Eqᵖ {0} Bool s8 true in
+  let s10 = El s9 in
+  let s11 : s10 → Ω = λ _. Orᵖ s6 s6 in
+  let s12 : Decidable s6 = inst_decidable_eq_bool false true in
+  let s13 : Ω = Eqᵖ {0} Bool true true in
+  let s14 = ◌≡◌ {0} {A = Bool} true true in
+  let s15 = ≡ᵖ_elim {0} Bool Bool-coded true true in
+  let s16 : Bool = Talmud-AshmedaiPortionOfRavAndShmuel-portion false true in
+  let s17 : Ω = Eqᵖ {0} Bool s16 true in
+  let s18 = El s17 in
+  let s19 : s18 → Ω = λ _. Orᵖ s6 s13 in
+  let s20 : Decidable s13 = inst_decidable_eq_bool true true in
+  let s21 : Bool = Talmud-AshmedaiPortionOfRavAndShmuel-portion true false in
+  let s22 : Ω = Eqᵖ {0} Bool s21 true in
+  let s23 = El s22 in
+  let s24 : s23 → Ω = λ _. Orᵖ s13 s6 in
+  let s25 : Bool = Talmud-AshmedaiPortionOfRavAndShmuel-portion true true in
+  let s26 : Ω = Eqᵖ {0} Bool s25 true in
+  let s27 = El s26 in
+  let s28 : s27 → Ω = λ _. Orᵖ s13 s13 in
+  (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} staff t → s2 → ◌∨₁◌ {0, 0} s3 s4} staff
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion (h i) cloak) true →
+  ◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bool} (h i) true) s4) (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0}
+  {A = Bool} cloak t → ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion false cloak) true →
+  ◌∨₁◌ {0, 0} s5 s4} cloak (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion
+  false (h1 i)) true → ◌∨₁◌ {0, 0} s5 (◌≡◌ {0} {A = Bool} (h1 i) true)) (λ a. ∨ᵖ_elim {0, 0}
+  s6 s6 s5 s5 s7 s7 (∀ᵖ_elim {0} s10 s11 (of_decide-eq_true (Allᵖ {0} s10 s11) (forall_prop_decidable {p = s9}
+  s11 ⦃hp = inst_decidable_eq_bool s8 true⦄ ⦃hP = λ _. inst_decidable_or {p = s6} {q = s6} ⦃dp = s12⦄
+  ⦃dq = s12⦄⦄) (λ _. true)) (≡ᵖ_intro {0} Bool s8 true a)))) (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (Talmud-AshmedaiPortionOfRavAndShmuel-portion false (h1 i)) true → ◌∨₁◌ {0, 0} s5 (◌≡◌ {0} {A = Bool}
+  (h1 i) true)) (λ a. ∨ᵖ_elim {0, 0} s6 s13 s5 s14 s7 s15 (∀ᵖ_elim {0} s18 s19 (of_decide-eq_true (Allᵖ {0}
+  s18 s19) (forall_prop_decidable {p = s17} s19 ⦃hp = inst_decidable_eq_bool s16 true⦄ ⦃hP = λ _. inst_decidable_or
+  {p = s6} {q = s13} ⦃dp = s12⦄ ⦃dq = s20⦄⦄) (λ _. true)) (≡ᵖ_intro {0} Bool s16 true a)))) (λ _. cloak)))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion (h i) cloak) true →
+  ◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bool} (h i) true) s4) (Bool-cases_on {0} {motive = λ t. ◌≡◌ {0}
+  {A = Bool} cloak t → ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion true cloak) true →
+  ◌∨₁◌ {0, 0} s14 s4} cloak (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion
+  true (h1 i)) true → ◌∨₁◌ {0, 0} s14 (◌≡◌ {0} {A = Bool} (h1 i) true)) (λ a. ∨ᵖ_elim {0, 0}
+  s13 s6 s14 s5 s15 s7 (∀ᵖ_elim {0} s23 s24 (of_decide-eq_true (Allᵖ {0} s23 s24) (forall_prop_decidable {p = s22}
+  s24 ⦃hp = inst_decidable_eq_bool s21 true⦄ ⦃hP = λ _. inst_decidable_or {p = s13} {q = s6} ⦃dp = s20⦄
+  ⦃dq = s12⦄⦄) (λ _. true)) (≡ᵖ_intro {0} Bool s21 true a)))) (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (Talmud-AshmedaiPortionOfRavAndShmuel-portion true (h1 i)) true → ◌∨₁◌ {0, 0} s14 (◌≡◌ {0} {A = Bool}
+  (h1 i) true)) (λ a. ∨ᵖ_elim {0, 0} s13 s13 s14 s14 s15 s15 (∀ᵖ_elim {0} s27 s28 (of_decide-eq_true (Allᵖ {0}
+  s27 s28) (forall_prop_decidable {p = s26} s28 ⦃hp = inst_decidable_eq_bool s25 true⦄ ⦃hP = λ _. inst_decidable_or
+  {p = s13} {q = s13} ⦃dp = s20⦄ ⦃dq = s20⦄⦄) (λ _. true)) (≡ᵖ_intro {0} Bool s25 true a)))) (λ _. cloak)))
+  (λ _. staff), λ a. or_rec {0, 0, 0} s3 s4 s2 (path-prop {0} Bool Bool-coded s1 true) a (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion (h i) cloak) true) (Talmud-AshmedaiPortionOfRavAndShmuel-textual_case
+  cloak).1.0) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion staff (h
+  i)) true) (Bool-cases_on {0} {motive = λ cloak1. ◌≡◌ {0} {A = Bool} staff cloak1 → ◌≡◌ {0} {A = Bool}
+  (Talmud-AshmedaiPortionOfRavAndShmuel-portion staff true) true} staff (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (Talmud-AshmedaiPortionOfRavAndShmuel-portion (h1 i) true) true) (Talmud-AshmedaiPortionOfRavAndShmuel-textual_case
+  true).1.1.0) (λ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (Talmud-AshmedaiPortionOfRavAndShmuel-portion (h1 i)
+  true) true) (Talmud-AshmedaiPortionOfRavAndShmuel-textual_case true).1.0) (λ _. staff))))
+
+pub neglect : (lazy neglected : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (god_made_poor lazy neglected)
+    true) ((◌≡◌ {0} {A = Bool} lazy true) × ◌≡◌ {0} {A = Bool} neglected true)
+neglect lazy neglected = (Talmud-LionBearAndWickedRulerOverPurim-consequence lazy neglected).1
+
+pub memory : (named : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (credited true named) true) (◌≡◌ {0}
+    {A = Bool} named true)
+memory named =
+  let s1 : Ω = Eqᵖ {0} Bool named true in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-TeachingsWithoutNames-textual_case named).1 i)
+  true) (◌≡◌ {0} {A = Bool} named true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded named true ((Iff-rfl {a = s1}).0
+  (≡ᵖ_intro {0} Bool named true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded named true ((Iff-rfl {a = s1}).1
+  (≡ᵖ_intro {0} Bool named true x)))
+
+pub mortality : (sinned : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (death_explained_by_sin sinned true)
+    true) (◌≡◌ {0} {A = Bool} sinned true)
+mortality sinned =
+  let s1 : Ω = Eqᵖ {0} Bool sinned true in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-AngelsAskAboutAdamsDeath-consequence sinned).1
+  i) true) (◌≡◌ {0} {A = Bool} sinned true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded sinned true ((Iff-rfl
+  {a = s1}).0 (≡ᵖ_intro {0} Bool sinned true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded sinned true ((Iff-rfl
+  {a = s1}).1 (≡ᵖ_intro {0} Bool sinned true x)))
+
+pub balance-proof_1_1 : (merits debts : ℕ) (a : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ debts (Nat-add merits
+    1)) → (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ debts merits → ⊥) → El Falseᵖ
+unfolding Nat-gcd
+balance-proof_1_1 merits debts a =
+  let s1 = ℤ.of_nat 0 in
+  let s2 = ℤ.of_nat 1 in
+  let s3 : ℤ = Int-neg s2 in
+  let s4 : Constraint = record { lower_bound = Option-some-con s1; upper_bound = Option-some-con s3 } in
+  let s5 : Bool = Constraint-is_impossible s4 in
+  let s6 = List {0} ℤ in
+  let s7 : s6 = List-cons-con s2 (List-cons-con s3 List-nil-con) in
+  let s8 = Nat-cast {0} {R = ℤ} ⦃i1 = inst_nat_cast_int⦄ in
+  let s9 : ℤ = s8 merits in
+  let s10 : ℤ = s8 debts in
+  let s11 : s6 = List-cons-con s10 List-nil-con in
+  let s12 : s6 = Coeffs-of_list (List-cons-con s9 s11) in
+  let s13 : s6 = List-cons-con s3 (List-cons-con s2 List-nil-con) in
+  let s14 : ℤ = Int-add s9 s2 in
+  let s15 : ℤ = Int-sub s10 s14 in
+  let s16 : s6 = List-cons-con s1 (List-cons-con s2 List-nil-con) in
+  let s17 : LinearCombo = record { const = s1; coeffs = s16 } in
+  let s18 : LinearCombo = record { const = s2; coeffs = List-cons-con s2 List-nil-con } in
+  let s19 = Eq-symm {0} {α = ℤ} {a = LinearCombo-eval (LinearCombo-coordinate 1) s12} {b = s10} in
+  let s20 = LinearCombo-coordinate-eval_1 s9 s10 List-nil-con in
+  let s21 : LinearCombo = record { const = s1; coeffs = List-cons-con s2 List-nil-con } in
+  let s22 = Eq-symm {0} {α = ℤ} {a = LinearCombo-eval (LinearCombo-coordinate 0) s12} {b = s9} in
+  let s23 = LinearCombo-coordinate-eval_0 s9 s11 in
+  let s24 : ℤ = s8 (Nat-add merits 1) in
+  let s25 : ℤ = Int-add s10 s2 in
+  let s26 : ℤ = Int-sub s24 s25 in
+  let s27 : LinearCombo = record { const = s2; coeffs = s16 } in
+  λ a1. ⊥ᵖ_intro (Constraint-not_sat'_of_is_impossible s4 (≡ᵖ_elim {0} Bool Bool-coded s5 true (of_decide-eq_true
+  (Eqᵖ {0} Bool s5 true) (inst_decidable_eq_bool s5 true) (λ _. true))) s7 s12 (Constraint-combine-sat' (record {
+  lower_bound = Option-none-con; upper_bound = Option-some-con s3 }) (record { lower_bound = Option-some-con s1;
+  upper_bound = Option-none-con }) s7 s12 (tidy-sat (record { lower_bound = Option-some-con s2; upper_bound = Option-none-con })
+  s13 s12 (Constraint-add_inequality_sat s3 s13 s12 (record { out = (le_of_le_of_eq {0} {α = ℤ} {a = s1} {b = s15}
+  {c = LinearCombo-eval (LinearCombo-sub s17 s18) s12} ⦃i = Int-inst_le_int⦄ (Int-sub_nonneg_of_le s10 s14 (Int-add-one-le_of_lt
+  s9 s10 (Int-of_nat-lt_of_lt merits debts (Nat-lt_of_not_le debts merits a1)))) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ}
+  s15 (LinearCombo-sub-eval s17 s18 s12 i)) (λ i. Int-sub (s19 s20 i) ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} s14
+  (LinearCombo-add-eval s21 (record { const = s2; coeffs = List-nil-con }) s12 i1)) (λ i1. Int-add (s22 s23 i1)
+  s2)) i)))).out }))) (Constraint-add_inequality_sat s1 s7 s12 (record { out = (le_of_le_of_eq {0} {α = ℤ} {a = s1}
+  {b = s26} {c = LinearCombo-eval (LinearCombo-sub s18 s27) s12} ⦃i = Int-inst_le_int⦄ (Int-sub_nonneg_of_le
+  s24 s25 (Int-add-one-le_of_lt s10 s24 (Int-of_nat-lt_of_lt debts (Nat-add merits 1) a))) (coe 1 0 (i. ◌≡◌ {0}
+  {A = ℤ} s26 (LinearCombo-sub-eval s18 s27 s12 i)) (λ i. Int-sub ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} (Int-nat_cast-add
+  merits 1 i1) (LinearCombo-eval (LinearCombo-add s21 (record { const = s2; coeffs = List-nil-con })) s12)) (coe 1 0 (i1. ◌≡◌ {0}
+  {A = ℤ} (Int-add s9 closed-3e09355e59e9) (LinearCombo-add-eval s21 (record { const = s2; coeffs = List-nil-con })
+  s12 i1)) (λ i1. Int-add (s22 s23 i1) closed-3e09355e59e9))) i) ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} s25 (LinearCombo-add-eval
+  s17 (record { const = s2; coeffs = List-nil-con }) s12 i1)) (λ i1. Int-add (s19 s20 i1) s2)) i)))).out }))))
+
+pub balance : (merits debts : ℕ) → ◌↔◌ {0, 0} (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ debts (Nat-add
+    merits 1)) (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ debts merits)
+balance merits debts =
+  let s1 = ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ in
+  (λ a. by_contra {0} (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ debts merits) (λ x _ _. x) (λ a1. ⊥ᵖ_elim
+  (balance-proof_1_1 merits debts a a1)), λ h. or_rec {0, 0, 0} (s1 debts merits) (◌≡◌ {0} {A = ℕ} debts
+  merits) (s1 debts (Nat-add merits 1)) (λ x _ _. x) (Nat-lt_or_eq_of_le debts merits h) (Nat-lt-succ_of_lt debts
+  merits) (λ equal. (Talmud-MajorityTipsTheScale-textual_case merits debts).1 (Eq-symm {0} {α = ℕ} {a = debts}
+  {b = merits} equal)))
+
+pub pause : (drank : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (continues_blessing true drank) false)
+    (◌≡◌ {0} {A = Bool} drank true)
+pause drank =
+  let s1 : Ω = Eqᵖ {0} Bool true false in
+  let s2 : Ω = Eqᵖ {0} Bool false true in
+  let s3 : Ω = Iffᵖ s1 s2 in
+  let s4 : El s3 = of_decide-eq_true s3 (inst_decidable_iff {p = s1} {q = s2} ⦃dp = inst_decidable_eq_bool true
+  false⦄ ⦃dq = inst_decidable_eq_bool false true⦄) (λ _. true) in
+  let s5 : Ω = Eqᵖ {0} Bool false false in
+  let s6 : Ω = Eqᵖ {0} Bool true true in
+  let s7 : Ω = Iffᵖ s5 s6 in
+  let s8 : El s7 = of_decide-eq_true s7 (inst_decidable_iff {p = s5} {q = s6} ⦃dp = inst_decidable_eq_bool false
+  false⦄ ⦃dq = inst_decidable_eq_bool true true⦄) (λ _. true) in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} drank t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool}
+  (continues_blessing true drank) false) (◌≡◌ {0} {A = Bool} drank true)} drank (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (continues_blessing true (h i)) false) (◌≡◌ {0} {A = Bool} (h i) true)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} ((Talmud-GreatKiddushOfMehoza-consequence true).1.1 i) false) (◌≡◌ {0} {A = Bool}
+  false true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mp s1 s2 s4 (≡ᵖ_intro {0} Bool true
+  false x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded true false (↔ᵖ_mpr s1 s2 s4 (≡ᵖ_intro {0} Bool false
+  true x))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (continues_blessing true (h i)) false)
+  (◌≡◌ {0} {A = Bool} (h i) true)) (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-GreatKiddushOfMehoza-consequence
+  true).1.0 i) false) (◌≡◌ {0} {A = Bool} true true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded true true (↔ᵖ_mp
+  s5 s6 s8 (≡ᵖ_intro {0} Bool false false x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded false false (↔ᵖ_mpr
+  s5 s6 s8 (≡ᵖ_intro {0} Bool true true x))))) (λ _. drank)
+
+pub youth : (earlier : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (darkens earlier true) true) (◌≡◌ {0}
+    {A = Bool} earlier true)
+youth earlier =
+  let s1 : Ω = Eqᵖ {0} Bool earlier true in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-DeedsOfYouthDarkenTheFace-textual_case earlier).1
+  i) true) (◌≡◌ {0} {A = Bool} earlier true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded earlier true ((Iff-rfl
+  {a = s1}).0 (≡ᵖ_intro {0} Bool earlier true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded earlier true ((Iff-rfl
+  {a = s1}).1 (≡ᵖ_intro {0} Bool earlier true x)))
+
+pub Bible-PreacherAgreements-ring : (given : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = ℕ} (thrown_parasangs
+    given) 400) (◌≡◌ {0} {A = Bool} given true)
+Bible-PreacherAgreements-ring given =
+  let s1 : Ω = Eqᵖ {0} ℕ 0 400 in
+  let s2 : Ω = Eqᵖ {0} Bool false true in
+  let s3 : Ω = Iffᵖ s1 s2 in
+  let s4 : El s3 = of_decide-eq_true s3 (inst_decidable_iff {p = s1} {q = s2} ⦃dp = inst_decidable_eq_nat 0 400⦄
+  ⦃dq = inst_decidable_eq_bool false true⦄) (λ _. true) in
+  let s5 : Ω = Eqᵖ {0} ℕ 400 400 in
+  let s6 : Ω = Eqᵖ {0} Bool true true in
+  let s7 : Ω = Iffᵖ s5 s6 in
+  let s8 : El s7 = of_decide-eq_true s7 (inst_decidable_iff {p = s5} {q = s6} ⦃dp = inst_decidable_eq_nat 400
+  400⦄ ⦃dq = inst_decidable_eq_bool true true⦄) (λ _. true) in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} given t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = ℕ}
+  (thrown_parasangs given) 400) (◌≡◌ {0} {A = Bool} given true)} given (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} (thrown_parasangs (h i)) 400) (◌≡◌ {0} {A = Bool} (h i) true)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} ((Talmud-DemonsAndTheRingOfSolomon-consequence).1.1 i) 400) (◌≡◌ {0} {A = Bool}
+  false true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mp s1 s2 s4 (≡ᵖ_intro {0} ℕ 0 400
+  x)), λ x. ≡ᵖ_elim {0} ℕ ℕ_coded 0 400 (↔ᵖ_mpr s1 s2 s4 (≡ᵖ_intro {0} Bool false true x))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} (thrown_parasangs (h i)) 400) (◌≡◌ {0} {A = Bool} (h i) true)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} ((Talmud-DemonsAndTheRingOfSolomon-consequence).1.0 i) 400) (◌≡◌ {0} {A = Bool}
+  true true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded true true (↔ᵖ_mp s5 s6 s8 (≡ᵖ_intro {0} ℕ 400 400
+  x)), λ x. ≡ᵖ_elim {0} ℕ ℕ_coded 400 400 (↔ᵖ_mpr s5 s6 s8 (≡ᵖ_intro {0} Bool true true x)))))
+  (λ _. given)
+
+pub heard : (fear : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (heeded true fear) true) (◌≡◌ {0}
+    {A = Bool} fear true)
+heard fear =
+  let s1 : Ω = Eqᵖ {0} Bool fear true in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-WorldCreatedForTheGodFearing-textual_case true
+  fear).1.0 i) true) (◌≡◌ {0} {A = Bool} fear true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded fear true ((Iff-rfl
+  {a = s1}).0 (≡ᵖ_intro {0} Bool fear true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded fear true ((Iff-rfl {a = s1}).1
+  (≡ᵖ_intro {0} Bool fear true x)))
+
+pub north : (enclosed night : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (passes_north enclosed night)
+    true) ((◌≡◌ {0} {A = Bool} enclosed true) × ◌≡◌ {0} {A = Bool} night true)
+north enclosed night =
+  let s1 = ◌≡◌ {0} {A = Bool} night true in
+  let s2 = ◌≡◌ {0} {A = Bool} false true in
+  let s3 : Ω = Eqᵖ {0} Bool false true in
+  let s4 : Ω = Eqᵖ {0} Bool night true in
+  let s5 : Ω = Andᵖ s3 s4 in
+  let s6 : El (Iffᵖ Falseᵖ Falseᵖ) = coe 1 0 (i. El (iff_self Falseᵖ i)) ⊤ᵖ_intro in
+  let s7 = coe 1 0 (i. El (Iffᵖ (Bool-false_eq_true i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s5 (false_and s4
+  i1)) (λ i1. Andᵖ (Bool-false_eq_true i1) s4)) i))) s6 in
+  let s8 = ◌≡◌ {0} {A = Bool} true true in
+  let s9 : Ω = Eqᵖ {0} Bool true true in
+  let s10 : Ω = Andᵖ s9 s3 in
+  let s11 = eq_self {0} {α = Bool} in
+  let s12 = coe 1 0 (i. El (Iffᵖ (Bool-false_eq_true i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s10 (and_false Trueᵖ
+  i1)) (λ i1. Andᵖ (s11 true i1) (Bool-false_eq_true i1))) i))) s6 in
+  let s13 : Ω = Andᵖ s9 s9 in
+  let s14 = coe 1 0 (i. El (Iffᵖ (s11 true i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s13 (and_self Trueᵖ i1))
+  (λ i1.
+  let s15 = s11 true i1 in
+  Andᵖ s15 s15)) i))) (coe 1 0 (i. El (iff_self Trueᵖ i)) ⊤ᵖ_intro) in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} enclosed t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool}
+  (passes_north enclosed night) true) ((◌≡◌ {0} {A = Bool} enclosed true) × s1)} enclosed (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (passes_north (h i) night) true) ((◌≡◌ {0} {A = Bool} (h i) true) × s1)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} ((Talmud-SunBehindTheDomeAtNight-textual_case night false).1.0 i) true) (s2 × s1))
+  (λ x.
+  let s15 = ↔ᵖ_mp s3 s5 s7 (≡ᵖ_intro {0} Bool false true x) in
+  (≡ᵖ_elim {0} Bool Bool-coded false true (∧ᵖ_left s3 s4 s15), ≡ᵖ_elim {0} Bool Bool-coded night true
+  (∧ᵖ_right s3 s4 s15)), λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mpr s3 s5 s7 (∧ᵖ_intro
+  s3 s4 (≡ᵖ_intro {0} Bool false true x.0) (≡ᵖ_intro {0} Bool night true x.1)))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (passes_north (h i) night) true) ((◌≡◌ {0} {A = Bool} (h i) true) × s1)) (Bool-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bool} night t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (passes_north
+  true night) true) (s8 × s1)} night (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (passes_north
+  true (h1 i)) true) (s8 × ◌≡◌ {0} {A = Bool} (h1 i) true)) (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0}
+  {A = Bool} ((Talmud-SunBehindTheDomeAtNight-textual_case false true).1.1.1 i) true) (s8 × s2)) (λ x.
+  let s15 = ↔ᵖ_mp s3 s10 s12 (≡ᵖ_intro {0} Bool false true x) in
+  (≡ᵖ_elim {0} Bool Bool-coded true true (∧ᵖ_left s9 s3 s15), ≡ᵖ_elim {0} Bool Bool-coded false true
+  (∧ᵖ_right s9 s3 s15)), λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mpr s3 s10 s12 (∧ᵖ_intro
+  s9 s3 (≡ᵖ_intro {0} Bool true true x.0) (≡ᵖ_intro {0} Bool false true x.1)))))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (passes_north true (h1 i)) true) (s8 × ◌≡◌ {0} {A = Bool} (h1 i) true)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} ((Talmud-SunBehindTheDomeAtNight-textual_case true true).1.1.0 i) true) (s8 × s8))
+  (λ x.
+  let s15 = ↔ᵖ_mp s9 s13 s14 (≡ᵖ_intro {0} Bool true true x) in
+  (≡ᵖ_elim {0} Bool Bool-coded true true (∧ᵖ_left s9 s9 s15), ≡ᵖ_elim {0} Bool Bool-coded true true
+  (∧ᵖ_right s9 s9 s15)), λ x. ≡ᵖ_elim {0} Bool Bool-coded true true (↔ᵖ_mpr s9 s13 s14 (∧ᵖ_intro
+  s9 s9 (≡ᵖ_intro {0} Bool true true x.0) (≡ᵖ_intro {0} Bool true true x.1)))))) (λ _. night))) (λ _. enclosed)
+
+pub increase : (a b k : ℕ) → ◌↔◌ {0, 0} (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (Nat-add a k)
+    (Nat-add b k)) (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ a b)
+increase a b k = (Nat-le_of_add-le-add_right a k b, (Talmud-OfferingsNameOnly-textual_case a b k).1)
+
+pub parallels : (citations sayings : ℕ) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = ℕ} citations (Nat-mul sayings
+    1)) (◌≡◌ {0} {A = ℕ} citations sayings)
+parallels citations sayings = ((Talmud-ProverbsWithVerses-consequence citations sayings).1, λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = ℕ} (h i) (Nat-mul sayings 1)) (coe 1 0 (i. ◌≡◌ {0} {A = ℕ} sayings (Nat-mul-one sayings i)) (λ _. sayings)))
+
+pub Bible-PreacherAgreements-image : (shmuel : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = ℕ} (Talmud-FlyOrGrainOfWheat-image
+    shmuel) 2) (◌≡◌ {0} {A = Bool} shmuel true)
+Bible-PreacherAgreements-image shmuel =
+  let s1 : Ω = Eqᵖ {0} ℕ 1 2 in
+  let s2 : Ω = Eqᵖ {0} Bool false true in
+  let s3 : Ω = Iffᵖ s1 s2 in
+  let s4 : El s3 = of_decide-eq_true s3 (inst_decidable_iff {p = s1} {q = s2} ⦃dp = inst_decidable_eq_nat 1 2⦄
+  ⦃dq = inst_decidable_eq_bool false true⦄) (λ _. true) in
+  let s5 : Ω = Eqᵖ {0} ℕ 2 2 in
+  let s6 : Ω = Eqᵖ {0} Bool true true in
+  let s7 : Ω = Iffᵖ s5 s6 in
+  let s8 : El s7 = of_decide-eq_true s7 (inst_decidable_iff {p = s5} {q = s6} ⦃dp = inst_decidable_eq_nat 2 2⦄
+  ⦃dq = inst_decidable_eq_bool true true⦄) (λ _. true) in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} shmuel t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = ℕ}
+  (Talmud-FlyOrGrainOfWheat-image shmuel) 2) (◌≡◌ {0} {A = Bool} shmuel true)} shmuel (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} (Talmud-FlyOrGrainOfWheat-image (h i)) 2) (◌≡◌ {0} {A = Bool} (h i) true)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} ((Talmud-FlyOrGrainOfWheat-consequence).1.0 i) 2) (◌≡◌ {0} {A = Bool} false true))
+  (λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mp s1 s2 s4 (≡ᵖ_intro {0} ℕ 1 2 x)), λ x. ≡ᵖ_elim {0}
+  ℕ ℕ_coded 1 2 (↔ᵖ_mpr s1 s2 s4 (≡ᵖ_intro {0} Bool false true x))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} (Talmud-FlyOrGrainOfWheat-image (h i)) 2) (◌≡◌ {0} {A = Bool} (h i) true)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = ℕ} ((Talmud-FlyOrGrainOfWheat-consequence).1.1 i) 2) (◌≡◌ {0} {A = Bool} true true))
+  (λ x. ≡ᵖ_elim {0} Bool Bool-coded true true (↔ᵖ_mp s5 s6 s8 (≡ᵖ_intro {0} ℕ 2 2 x)), λ x. ≡ᵖ_elim {0}
+  ℕ ℕ_coded 2 2 (↔ᵖ_mpr s5 s6 s8 (≡ᵖ_intro {0} Bool true true x))))) (λ _. shmuel)
+
+pub house : (p : Person) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Person} p (receives Bible-Catalog-haman)) (◌≡◌ {0}
+    {A = Person} p mordecai)
+house p =
+  let s1 : Ω = Eqᵖ {0} Person p mordekhai in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Person} p ((Talmud-WisdomToMordecaiGatheringToHaman-textual_case).1.0
+  i)) (◌≡◌ {0} {A = Person} p mordekhai)) (λ x. ≡ᵖ_elim {0} Person Person-coded p mordekhai ((Iff-rfl
+  {a = s1}).0 (≡ᵖ_intro {0} Person p mordekhai x)), λ x. ≡ᵖ_elim {0} Person Person-coded p mordekhai ((Iff-rfl
+  {a = s1}).1 (≡ᵖ_intro {0} Person p mordekhai x)))
+
+pub household : (paid : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Talmud-ChallaAndUnfulfilledVows-children_at_risk
+    true paid) true) (◌≡◌ {0} {A = Bool} (Talmud-VowsAndTheHousehold-children_at_risk true paid) true)
+household paid =
+  let s1 : Bool = Talmud-VowsAndTheHousehold-children_at_risk true paid in
+  let s2 : Bool = Talmud-ChallaAndUnfulfilledVows-children_at_risk true paid in
+  let s3 : Ω = Eqᵖ {0} Bool s2 true in
+  let s4 : Ω = Eqᵖ {0} Bool s1 true in
+  let s5 : Ω = Eqᵖ {0} Bool paid false in
+  let s6 = ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} s2 true) (◌≡◌ {0} {A = Bool} paid false) in
+  let s7 : Ω = Eqᵖ {0} Bool true true in
+  let s8 : Ω = Eqᵖ {0} Bool false false in
+  let s9 : Ω = Iffᵖ s7 s8 in
+  let s10 : El s9 = of_decide-eq_true s9 (inst_decidable_iff {p = s7} {q = s8} ⦃dp = inst_decidable_eq_bool true
+  true⦄ ⦃dq = inst_decidable_eq_bool false false⦄) (λ _. true) in
+  let s11 : Ω = Eqᵖ {0} Bool false true in
+  let s12 : Ω = Eqᵖ {0} Bool true false in
+  let s13 : Ω = Iffᵖ s11 s12 in
+  let s14 : El s13 = of_decide-eq_true s13 (inst_decidable_iff {p = s11} {q = s12} ⦃dp = inst_decidable_eq_bool
+  false true⦄ ⦃dq = inst_decidable_eq_bool true false⦄) (λ _. true) in
+  let s15 : s6 = Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} paid t → s6} paid (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Talmud-ChallaAndUnfulfilledVows-children_at_risk true (h i)) true) (◌≡◌ {0} {A = Bool}
+  (h i) false)) (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-ChallaAndUnfulfilledVows-consequence).1.0
+  i) true) (◌≡◌ {0} {A = Bool} false false)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded false false (↔ᵖ_mp
+  s7 s8 s10 (≡ᵖ_intro {0} Bool true true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded true true (↔ᵖ_mpr s7
+  s8 s10 (≡ᵖ_intro {0} Bool false false x))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool}
+  (Talmud-ChallaAndUnfulfilledVows-children_at_risk true (h i)) true) (◌≡◌ {0} {A = Bool} (h i) false)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} ((Talmud-ChallaAndUnfulfilledVows-consequence).1.1 i) true) (◌≡◌ {0} {A = Bool}
+  true false)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded true false (↔ᵖ_mp s11 s12 s14 (≡ᵖ_intro {0} Bool false
+  true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mpr s11 s12 s14 (≡ᵖ_intro {0} Bool true
+  false x))))) (λ _. paid) in
+  let s16 : ◌↔◌ {0, 0} (El s3) (El s4) = Iff-trans {a = s3} {b = s5} {c = s4} (λ x. ≡ᵖ_intro {0} Bool
+  paid false (s15.0 (≡ᵖ_elim {0} Bool Bool-coded s2 true x)), λ x. ≡ᵖ_intro {0} Bool s2 true (s15.1 (≡ᵖ_elim {0}
+  Bool Bool-coded paid false x))) (Iff-symm {a = s4} {b = s5} (λ x. ≡ᵖ_intro {0} Bool paid false ((Talmud-VowsAndTheHousehold-consequence
+  paid).1.0 (≡ᵖ_elim {0} Bool Bool-coded s1 true x)), λ x. ≡ᵖ_intro {0} Bool s1 true ((Talmud-VowsAndTheHousehold-consequence
+  paid).1.1 (≡ᵖ_elim {0} Bool Bool-coded paid false x)))) in
+  (λ x. ≡ᵖ_elim {0} Bool Bool-coded s1 true (s16.0 (≡ᵖ_intro {0} Bool s2 true x)), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s2 true (s16.1 (≡ᵖ_intro {0} Bool s1 true x)))
+
+pub living : (alive righteous : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (called_living alive righteous)
+    alive → ⊥) ((◌≡◌ {0} {A = Bool} alive false) × ◌≡◌ {0} {A = Bool} righteous true)
+living alive righteous = (Talmud-BenaiahAndTheTwoSensesOfLife-textual_case alive righteous).1
+
+pub handles : (first second : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (has_handles first) (has_handles
+    second) → ⊥) (◌≡◌ {0} {A = Bool} first second → ⊥)
+handles first second = (Talmud-SolomonHandles-consequence first second).1
+
+pub Bible-PreacherAgreements-oath : (empty : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (cleared_by_repentance
+    empty true) true) (◌≡◌ {0} {A = Bool} empty false)
+Bible-PreacherAgreements-oath empty =
+  let s1 : Ω = Eqᵖ {0} Bool true true in
+  let s2 : Ω = Eqᵖ {0} Bool false false in
+  let s3 : Ω = Iffᵖ s1 s2 in
+  let s4 : El s3 = of_decide-eq_true s3 (inst_decidable_iff {p = s1} {q = s2} ⦃dp = inst_decidable_eq_bool true
+  true⦄ ⦃dq = inst_decidable_eq_bool false false⦄) (λ _. true) in
+  let s5 : Ω = Eqᵖ {0} Bool false true in
+  let s6 : Ω = Eqᵖ {0} Bool true false in
+  let s7 : Ω = Iffᵖ s5 s6 in
+  let s8 : El s7 = of_decide-eq_true s7 (inst_decidable_iff {p = s5} {q = s6} ⦃dp = inst_decidable_eq_bool false
+  true⦄ ⦃dq = inst_decidable_eq_bool true false⦄) (λ _. true) in
+  Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} empty t → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool}
+  (cleared_by_repentance empty true) true) (◌≡◌ {0} {A = Bool} empty false)} empty (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (cleared_by_repentance (h i) true) true) (◌≡◌ {0} {A = Bool} (h i) false)) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} ((Talmud-VainOathFromHimAndTheWorld-textual_case true).1.1 i) true) (◌≡◌ {0} {A = Bool}
+  false false)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded false false (↔ᵖ_mp s1 s2 s4 (≡ᵖ_intro {0} Bool true
+  true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded true true (↔ᵖ_mpr s1 s2 s4 (≡ᵖ_intro {0} Bool false false
+  x))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (cleared_by_repentance (h i) true) true)
+  (◌≡◌ {0} {A = Bool} (h i) false)) (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} ((Talmud-VainOathFromHimAndTheWorld-textual_case
+  true).1.0 i) true) (◌≡◌ {0} {A = Bool} true false)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded true false (↔ᵖ_mp
+  s5 s6 s8 (≡ᵖ_intro {0} Bool false true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded false true (↔ᵖ_mpr s5
+  s6 s8 (≡ᵖ_intro {0} Bool true false x))))) (λ _. empty)
+
+pub seasons : (acceptance timely : Bool) → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} (rewarded_for_silence true
+    acceptance) true) × ◌≡◌ {0} {A = Bool} (rewarded_for_speech true timely) true) ((◌≡◌ {0} {A = Bool}
+    acceptance true) × ◌≡◌ {0} {A = Bool} timely true)
+seasons acceptance timely =
+  let s1 = ◌≡◌ {0} {A = Bool} acceptance true in
+  let s2 = s1 × ◌≡◌ {0} {A = Bool} timely true in
+  let s3 : Ω = Eqᵖ {0} Bool acceptance true in
+  let s4 : Ω = Eqᵖ {0} Bool timely true in
+  let s5 : Ω = Andᵖ s3 s4 in
+  let s6 = El s5 in
+  let s7 : ◌↔◌ {0, 0} s6 s6 = Iff-rfl {a = s5} in
+  coe 1 0 (i. ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} ((Talmud-SilenceRewardedAaronDavidSolomon-textual_case
+  acceptance).1 i) true) × ◌≡◌ {0} {A = Bool} (rewarded_for_speech true timely) true) s2) (coe 1 0 (i. ◌↔◌ {0, 0}
+  (s1 × ◌≡◌ {0} {A = Bool} ((Talmud-SilenceRewardedAaronDavidSolomon-consequence timely).1 i) true) s2) (λ x.
+  let s8 = s7.0 (∧ᵖ_intro s3 s4 (≡ᵖ_intro {0} Bool acceptance true x.0) (≡ᵖ_intro {0} Bool timely true
+  x.1)) in
+  (≡ᵖ_elim {0} Bool Bool-coded acceptance true (∧ᵖ_left s3 s4 s8), ≡ᵖ_elim {0} Bool Bool-coded timely
+  true (∧ᵖ_right s3 s4 s8)), λ x.
+  let s8 = s7.1 (∧ᵖ_intro s3 s4 (≡ᵖ_intro {0} Bool acceptance true x.0) (≡ᵖ_intro {0} Bool timely true
+  x.1)) in
+  (≡ᵖ_elim {0} Bool Bool-coded acceptance true (∧ᵖ_left s3 s4 s8), ≡ᵖ_elim {0} Bool Bool-coded timely
+  true (∧ᵖ_right s3 s4 s8))))
+
+pub succession : (p : Person) → ◌↔◌ {0, 0} ((Succession Talmud-Catalog-rabi p) × Succession p Talmud-Catalog-rava)
+    (◌≡◌ {0} {A = Person} p rav_yehudah_b_yechezkel)
+succession p = (Talmud-TheSuccessionFromAkivaToAshi-textual_case p).1
+
+pub majority : (merits debts : ℕ) → ◌↔◌ {0, 0} (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ debts merits)
+    (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (Nat-add merits debts) (Nat-mul 2 merits))
+majority merits debts = (Talmud-MajorityTipsTheScale-consequence merits debts (Nat-add merits debts)).1 (λ _. Nat-add
+  merits debts)
+
+pub swimming : (additional : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (must_teach true additional) true)
+    (◌≡◌ {0} {A = Bool} additional true)
+swimming additional = (Talmud-TeachingATradeAndSwimming-consequence additional).1
+
+pub Bible-PreacherAgreements-stones : (gemara : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (hard_lot gemara
+    true) true) (◌≡◌ {0} {A = Bool} (mishnah (Bool-not gemara)) true)
+Bible-PreacherAgreements-stones gemara =
+  let s1 : Bool = Bool-not gemara in
+  let s2 : Bool = mishnah s1 in
+  let s3 : Bool = hard_lot gemara true in
+  let s4 : Ω = Eqᵖ {0} Bool s3 true in
+  let s5 : Ω = Eqᵖ {0} Bool s2 true in
+  let s6 : Ω = Eqᵖ {0} Bool gemara false in
+  let s7 : Ω = Eqᵖ {0} Bool s1 true in
+  let s8 = ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} gemara false) (◌≡◌ {0} {A = Bool} s1 true) in
+  let s9 : Bool = Bool-not false in
+  let s10 : Ω = Eqᵖ {0} Bool false false in
+  let s11 : Ω = Eqᵖ {0} Bool s9 true in
+  let s12 : Ω = Iffᵖ s10 s11 in
+  let s13 : El s12 = of_decide-eq_true s12 (inst_decidable_iff {p = s10} {q = s11} ⦃dp = inst_decidable_eq_bool
+  false false⦄ ⦃dq = inst_decidable_eq_bool s9 true⦄) (λ _. true) in
+  let s14 : Bool = Bool-not true in
+  let s15 : Ω = Eqᵖ {0} Bool true false in
+  let s16 : Ω = Eqᵖ {0} Bool s14 true in
+  let s17 : Ω = Iffᵖ s15 s16 in
+  let s18 : El s17 = of_decide-eq_true s17 (inst_decidable_iff {p = s15} {q = s16} ⦃dp = inst_decidable_eq_bool
+  true false⦄ ⦃dq = inst_decidable_eq_bool s14 true⦄) (λ _. true) in
+  let s19 : s8 = Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} gemara t → s8} gemara (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (h i) false) (◌≡◌ {0} {A = Bool} (Bool-not (h i)) true)) (λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s9 true (↔ᵖ_mp s10 s11 s13 (≡ᵖ_intro {0} Bool false false x)), λ x. ≡ᵖ_elim {0} Bool
+  Bool-coded false false (↔ᵖ_mpr s10 s11 s13 (≡ᵖ_intro {0} Bool s9 true x)))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (h i) false) (◌≡◌ {0} {A = Bool} (Bool-not (h i)) true)) (λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s14 true (↔ᵖ_mp s15 s16 s18 (≡ᵖ_intro {0} Bool true false x)), λ x. ≡ᵖ_elim {0} Bool
+  Bool-coded true false (↔ᵖ_mpr s15 s16 s18 (≡ᵖ_intro {0} Bool s14 true x)))) (λ _. gemara) in
+  let s20 : ◌↔◌ {0, 0} (El s4) (El s5) = Iff-trans {a = s4} {b = s6} {c = s5} (λ x. ≡ᵖ_intro {0} Bool
+  gemara false ((Talmud-MasterOfMishnahAndGemara-consequence gemara).1.0 (≡ᵖ_elim {0} Bool Bool-coded s3 true
+  x)), λ x. ≡ᵖ_intro {0} Bool s3 true ((Talmud-MasterOfMishnahAndGemara-consequence gemara).1.1 (≡ᵖ_elim {0}
+  Bool Bool-coded gemara false x))) (Iff-trans {a = s6} {b = s7} {c = s5} (λ x. ≡ᵖ_intro {0} Bool s1 true (s19.0
+  (≡ᵖ_elim {0} Bool Bool-coded gemara false x)), λ x. ≡ᵖ_intro {0} Bool gemara false (s19.1 (≡ᵖ_elim {0}
+  Bool Bool-coded s1 true x))) (Iff-symm {a = s5} {b = s7} (λ x. ≡ᵖ_intro {0} Bool s1 true ((Talmud-StonesAndWoodReadings-textual_case
+  s1).1.0 (≡ᵖ_elim {0} Bool Bool-coded s2 true x)), λ x. ≡ᵖ_intro {0} Bool s2 true ((Talmud-StonesAndWoodReadings-textual_case
+  s1).1.1 (≡ᵖ_elim {0} Bool Bool-coded s1 true x))))) in
+  (λ x. ≡ᵖ_elim {0} Bool Bool-coded s2 true (s20.0 (≡ᵖ_intro {0} Bool s3 true x)), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s3 true (s20.1 (≡ᵖ_intro {0} Bool s2 true x)))
+
+pub Bible-PreacherAgreements-few : (brief beforeGod : Bool) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (fitting
+    brief beforeGod) false) ((◌≡◌ {0} {A = Bool} brief false) × ◌≡◌ {0} {A = Bool} beforeGod true)
+Bible-PreacherAgreements-few brief beforeGod = (Talmud-FewWordsBeforeTheHolyOne-consequence brief beforeGod).1
+
+pub Bible-PreacherAgreements-builders : (n : ℕ) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = ℕ} n (List-length {0}
+    {α = Char} Talmud-StonesAndBuildersReading-builders)) (◌≡◌ {0} {A = ℕ} n (List-length {0} {α = Char}
+    Talmud-StonesAndBuildersReading-stones))
+Bible-PreacherAgreements-builders n =
+  let s1 : ℕ = List-length {0} {α = Char} Talmud-StonesAndBuildersReading-stones in
+  let s2 : Ω = Eqᵖ {0} ℕ n s1 in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = ℕ} n ((Talmud-StonesAndBuildersReading-consequence).1.1 i))
+  (◌≡◌ {0} {A = ℕ} n s1)) (λ x. ≡ᵖ_elim {0} ℕ ℕ_coded n s1 ((Iff-rfl {a = s2}).0 (≡ᵖ_intro {0}
+  ℕ n s1 x)), λ x. ≡ᵖ_elim {0} ℕ ℕ_coded n s1 ((Iff-rfl {a = s2}).1 (≡ᵖ_intro {0} ℕ n s1 x)))

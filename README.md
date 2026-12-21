@@ -1,5 +1,7 @@
 # Verified Bible
 
+[Explore and replay 19,225 AnTT proofs](AnTT/README.md) · [Theorem index](AnTT/theorems.json)
+
 Lean 4 models for [Bible.yachts](https://bible.yachts). A checked theorem establishes a consequence of its premises. The choice of premises, interpretation, names and passage references still require editorial judgment.
 
 ## Check from source

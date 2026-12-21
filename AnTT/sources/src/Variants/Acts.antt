@@ -1,0 +1,124 @@
+from ml.Base.Cases use ex_rec, path-prop, trunc-prop
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use ℕ
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Falseᵖ, Orᵖ, ∀ᵖ_elim, ∧ᵖ_intro, ≡ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-symm
+from ml.Base.Logic use Allᵖ
+from ml.Base.Notation use Membership
+from ml.Base.Prop use El, Ω
+from ml.Bible.Catalog use Bible-Catalog-asia, Bible-Catalog-paul, Entry, Entry-coded, ephesus, father_of_timothy, gentile, greeks_nt, jerusalem, jesus, malta, sabbath, silas, timothy
+from ml.Bible.VoyageToRome use landfall
+from ml.Init.Data.List.Basic use List-inst_membership
+from ml.Init.Data.List.Lemmas use List-mem-cons-simp_1, List-not_mem-nil-simp_1
+from ml.Init.Prelude use List, List-cons-con, List-nil-con, id
+from ml.Init.PropLemmas use forall_eq-simp_1, forall_eq_or_imp-simp_1
+from ml.Init.SimpLemmas use or_false
+from ml.VerifiedTalmud.Person use Person, Person-coded
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+pub province : (Person' : Type 0) ⦃cPerson' : Coded {0} Person'⦄ (resident member : Person' → Entry → Ω)
+    (heard : Person' → ℕ → Ω) (years : ℕ) (duration : ◌≡◌ {0} {A = ℕ} years 2) (reach : (p : Person') →
+    El (resident p Bible-Catalog-asia) → El (heard p years)) → ∥◌∥₁ {0} ((p : Person') × ((El (member
+    p greeks_nt)) × ((El (resident p Bible-Catalog-asia)) × (El (heard p 2) → ⊥)))) → ⊥
+province Person' ⦃cPerson'⦄ resident member heard years duration reach = λ a. ex_rec {0, 0, 0} Person' (λ p. (El
+  (member p greeks_nt)) × ((El (resident p Bible-Catalog-asia)) × (El (heard p 2) → ⊥))) ⊥ (λ x _ _. x)
+  a (λ p h. h.1.1 (coe 0 1 (i. El (heard p (duration i))) (reach p h.1.0)))
+
+pub island : (shores : Person → Entry) (withPerson : Person → Person → Ω) (recognizes : Person → Entry →
+    Ω) (destination : Entry) (arrival : ◌≡◌ {0} {A = Entry} destination (shores Bible-Catalog-paul)) (company : ∥◌∥₁ {0}
+    ((p : Person) × El (withPerson p Bible-Catalog-paul))) (landing : (p : Person) → El (withPerson p Bible-Catalog-paul) →
+    ◌≡◌ {0} {A = Entry} (shores p) (shores Bible-Catalog-paul)) (report' : (p : Person) → El (withPerson
+    p Bible-Catalog-paul) → (El (recognizes p malta)) × ◌≡◌ {0} {A = Entry} (shores p) malta) → (◌≡◌ {0}
+    {A = Entry} destination malta) × ∥◌∥₁ {0} ((p : Person) × ((El (withPerson p Bible-Catalog-paul)) ×
+    El (recognizes p destination)))
+island shores withPerson recognizes destination arrival company landing report' =
+  let s1 = ◌≡◌ {0} {A = Entry} destination malta in
+  let s2 = (p : Person) × ((El (withPerson p Bible-Catalog-paul)) × El (recognizes p destination)) in
+  let s3 : Entry = shores Bible-Catalog-paul in
+  ex_rec {0, 0, 0} Person (λ p. El (withPerson p Bible-Catalog-paul)) (s1 × ∥◌∥₁ {0} s2) (λ u v i. (path-prop {0}
+  Entry Entry-coded destination malta u.0 v.0 i, trunc-prop {0} s2 u.1 v.1 i)) company (λ p friend.
+  let discovery : (El (recognizes p malta)) × ◌≡◌ {0} {A = Entry} (shores p) malta = report' p friend in
+  let result : s1 = landfall destination s3 arrival (coe 0 1 (i. ◌≡◌ {0} {A = Entry} s3 (discovery.1 i)) (Eq-symm {0}
+  {α = Entry} {a = shores p} {b = s3} (landing p friend))) in (result, ∣◌∣₁ (p, (friend, coe 1 0 (i. El
+  (recognizes p (result i))) discovery.0))))
+
+pub report : (Person' : Type 0) ⦃cPerson' : Coded {0} Person'⦄ (resident member : Person' → Entry → Ω)
+    (knows fears : Person' → Ω) (heard : (p : Person') → El (resident p ephesus) → El (member p greeks_nt) →
+    El (knows p)) (fear : (p : Person') → El (resident p ephesus) → El (fears p)) (p : Person') (a : El (member
+    p greeks_nt)) (a' : El (resident p ephesus)) → (El (knows p)) × El (fears p)
+report Person' ⦃cPerson'⦄ resident member knows fears heard fear p a a' = (heard p a' a, fear p a')
+
+pub bereans : (Person' : Type 0) ⦃cPerson' : Coded {0} Person'⦄ (community : Person' → Entry → Ω) (women distinguished believes : Person' →
+    Ω) (report' : ∥◌∥₁ {0} ((p : Person') × ((El (community p greeks_nt)) × ((El (women p)) × ((El (distinguished
+    p)) × El (believes p)))))) → ((p : Person') → El (women p) → El (distinguished p) → El (believes p) →
+    El (community p greeks_nt) → ⊥) → ⊥
+bereans Person' ⦃cPerson'⦄ community women distinguished believes report' = ex_rec {0, 0, 0} Person' (λ p. (El
+  (community p greeks_nt)) × ((El (women p)) × ((El (distinguished p)) × El (believes p)))) (((p : Person') →
+  El (women p) → El (distinguished p) → El (believes p) → El (community p greeks_nt) → ⊥) → ⊥) (λ x _ _. x)
+  report' (λ p h all. all p h.1.0 h.1.1.0 h.1.1.1 h.0)
+
+pub testimony : (repentance : Entry → Ω) (faith : Entry → Person → Ω) (both : (El (repentance greeks_nt)) ×
+    El (faith greeks_nt jesus)) → ◌↔◌ {0, 0} (El (repentance greeks_nt)) (El (faith greeks_nt jesus) →
+    ⊥) → ⊥
+testimony repentance faith both = λ opposite. opposite.0 both.0 both.1
+
+pub father : (parent : Person → Person) (origin : Person → Entry) (known : Person → Entry → Ω) (family : ◌≡◌ {0}
+    {A = Person} (parent timothy) father_of_timothy) (greek : ◌≡◌ {0} {A = Entry} (origin father_of_timothy)
+    greeks_nt) (notice : El (known (parent timothy) greeks_nt)) → (◌≡◌ {0} {A = Entry} (origin (parent timothy))
+    greeks_nt) × ∥◌∥₁ {0} ((p : Person) × ((◌≡◌ {0} {A = Person} (parent timothy) p) × El (known
+    p (origin p))))
+father parent origin known family greek notice = coe 1 0 (i. (◌≡◌ {0} {A = Entry} (origin (family i)) greeks_nt) ×
+  ∥◌∥₁ {0} ((p : Person) × ((◌≡◌ {0} {A = Person} (family i) p) × El (known p (origin p))))) (greek,
+  ∣◌∣₁ (father_of_timothy, (λ _. father_of_timothy, coe 1 0 (i. El (known father_of_timothy (greek i)))
+  (coe 0 1 (i. El (known (family i) greeks_nt)) notice))))
+
+pub accusation : ∥◌∥₁ {0} ((charged : Person → Entry → Ω) × ∥◌∥₁ {0} ((broughtInside : Person →
+    Entry → Ω) × ((El (charged Bible-Catalog-paul greeks_nt)) × (El (broughtInside Bible-Catalog-paul greeks_nt) →
+    ⊥))))
+accusation = ∣◌∣₁ (λ a people. Andᵖ (Eqᵖ {0} Person a Bible-Catalog-paul) (Eqᵖ {0} Entry people greeks_nt),
+  ∣◌∣₁ (λ _ _. Falseᵖ, (∧ᵖ_intro (Eqᵖ {0} Person Bible-Catalog-paul Bible-Catalog-paul) (Eqᵖ {0}
+  Entry greeks_nt greeks_nt) (≡ᵖ_intro {0} Person Bible-Catalog-paul Bible-Catalog-paul (λ _. Bible-Catalog-paul))
+  (≡ᵖ_intro {0} Entry greeks_nt greeks_nt (λ _. greeks_nt)), λ x. ⊥ᵖ_elim (id {0} {α = El Falseᵖ} x))))
+
+pub again : (Words : Type 0) ⦃cWords : Coded {0} Words⦄ (Day : Type 0) ⦃cDay : Coded {0} Day⦄ (today : Day)
+    (next : Day → Day) (observance : Day → Entry) (requested : Entry → Day → Words → Ω) (message : Words)
+    (petition : El (requested gentile (next today) message)) (day : ◌≡◌ {0} {A = Entry} (observance (next
+    today)) sabbath) (later : ◌≡◌ {0} {A = Day} (next today) today → ⊥) → ∥◌∥₁ {0} ((d : Day) ×
+    ((◌≡◌ {0} {A = Day} d today → ⊥) × ((◌≡◌ {0} {A = Entry} (observance d) sabbath) × El (requested
+    gentile d message))))
+again Words ⦃cWords⦄ Day ⦃cDay⦄ today next observance requested message petition day later = ∣◌∣₁
+  (next today, (later, (day, petition)))
+
+pub farewell : (intends returns : Person → Entry → Ω) (permitted : Ω) (feast : El (intends Bible-Catalog-paul
+    jerusalem)) (promise : El permitted → El (returns Bible-Catalog-paul ephesus)) → (El (intends Bible-Catalog-paul
+    jerusalem)) × ((El (returns Bible-Catalog-paul ephesus) → ⊥) → El permitted → ⊥)
+farewell intends returns permitted feast promise = (feast, λ missing yes'. missing (promise yes'))
+
+pub companions : (group : Person → Entry → Ω) (worships : Person → Ω) (joins : Person → Person → Ω)
+    (people : ∥◌∥₁ {0} ((p : Person) × ((El (group p greeks_nt)) × ((El (worships p)) × ((El (joins p
+    Bible-Catalog-paul)) × El (joins p silas)))))) → ∥◌∥₁ {0} ((p : Person) × ((El (group p greeks_nt)) ×
+    ((El (worships p)) × ((leader : Person) → Membership-mem {0, 0} {α = Person} {γ = List {0} Person} ⦃i = List-inst_membership {0}
+    {α = Person}⦄ (List-cons-con Bible-Catalog-paul (List-cons-con silas List-nil-con)) leader → El (joins
+    p leader)))))
+companions group worships joins people =
+  let s1 : Membership {0, 0} Person (List {0} Person) = List-inst_membership {0} {α = Person} in
+  let s2 = (p : Person) × ((El (group p greeks_nt)) × ((El (worships p)) × ((leader : Person) → Membership-mem {0, 0}
+  {α = Person} {γ = List {0} Person} ⦃i = s1⦄ (List-cons-con Bible-Catalog-paul (List-cons-con silas List-nil-con))
+  leader → El (joins p leader)))) in
+  ex_rec {0, 0, 0} Person (λ p. (El (group p greeks_nt)) × ((El (worships p)) × ((El (joins p Bible-Catalog-paul)) ×
+  El (joins p silas)))) (∥◌∥₁ {0} s2) (trunc-prop {0} s2) people (λ leader h. ∣◌∣₁ (leader, (h.0,
+  (h.1.0, λ leader1 x.
+  let s3 : Ω = Eqᵖ {0} Person leader1 Bible-Catalog-paul in
+  let s4 : Ω = Eqᵖ {0} Person leader1 silas in
+  ∀ᵖ_elim {0} (El (Orᵖ s3 s4)) (λ _. joins leader leader1) (∀ᵖ_elim {0} Person (λ leader2. Allᵖ {0}
+  (El (Orᵖ (Eqᵖ {0} Person leader2 Bible-Catalog-paul) (Eqᵖ {0} Person leader2 silas))) (λ _. joins leader
+  leader2)) (coe 1 0 (i. El (forall_eq_or_imp-simp_1 {0} Person Person-coded Bible-Catalog-paul (joins leader) (λ a. Eqᵖ {0}
+  Person a silas) i)) (∧ᵖ_intro (joins leader Bible-Catalog-paul) (Allᵖ {0} Person (λ leader2. Allᵖ {0}
+  (El (Eqᵖ {0} Person leader2 silas)) (λ _. joins leader leader2))) h.1.1.0 (coe 1 0 (i. El (forall_eq-simp_1 {0}
+  Person Person-coded (joins leader) silas i)) h.1.1.1))) leader1) (coe 0 1 (i. El (Orᵖ s3 ((coe 1 0 (i1. ◌≡◌ {0}
+  {A = Ω} (List-mem-cons-simp_1 {0} Person Person-coded silas List-nil-con leader1 i1) s4) (coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} (Orᵖ s4 (s1.mem List-nil-con leader1)) (or_false s4 i1)) (λ i1. Orᵖ s4 (List-not_mem-nil-simp_1 {0}
+  Person Person-coded leader1 i1)))) i))) (coe 0 1 (i. El (List-mem-cons-simp_1 {0} Person Person-coded Bible-Catalog-paul
+  (List-cons-con silas List-nil-con) leader1 i)) x.out))))))

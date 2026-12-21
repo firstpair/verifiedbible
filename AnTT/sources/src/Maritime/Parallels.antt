@@ -1,0 +1,230 @@
+from ml.Base.Cases use by_cases, ex_rec, or_recᵖ, path-prop, trunc-prop, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Falseᵖ, Iffᵖ, Orᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∀ᵖ_elim, ∀ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Logic use Allᵖ, ◌≢ᵖ◌
+from ml.Base.Notation use Membership
+from ml.Base.Primitives use propext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∨ᵖ_left, ∨ᵖ_right
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, closed-45c4c6168da1, inst_decidable_eq_ref
+from ml.Canon.Kinds use Bible-Canon-Book
+from ml.Editions.Index use Bible-Editions-Line, Bible-Editions-find, Line-douay, mem-to_douay, to_douay
+from ml.Init.Core use inst_lawful_b_eq
+from ml.Init.Data.List.Basic use List-all, List-elem, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-is_empty
+from ml.Init.Data.List.Lemmas use List-all-eq_true, List-exists_mem_of_ne-nil, List-is_empty-eq_false_iff, List-is_empty_iff, List-ne-nil_of_mem
+from ml.Init.Prelude use BEq, Bool-and, Bool-beq, Bool-not, Bool-or, Lean-Name, List, List-coded, List-nil-con, Option, Option-some-con, inst_b_eq_of_decidable_eq, inst_decidable_and, inst_decidable_eq_bool, of_decide-eq_true
+from ml.Init.SimpLemmas use Bool-not_eq_true', Bool-or_eq_true, decide-eq_true_eq
+from ml.Maritime.Index use Selection, Selection-coded, Selection-focus, Selection-projected, Selection-projection, Selection-shared-argument, Selection-supports
+from ml.Maritime.Questions use Bible-Maritime-checked, Bible-Maritime-questions
+from ml.Register.Index use Bible-Register-Reading, Reading-Claim
+from ml.Register.Root use arguments
+from ml.Versions.Coverage use Library-proofs
+from ml.Versions.Index use Note-anchors, Version, Version-cases_on, Version-el-con, Version-he-con, Version-it-con, Version-la-con, Version-ru-con
+from ml.Versions.Root use Bible-Versions-reader
+from ml.Versions.Search use Library, Library-mem-story, Library-note, Library-story
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub Bible-Maritime-covers : (d : Library) (lang : Version) (e : Selection) → Bool
+Bible-Maritime-covers d lang e =
+  let s1 = List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = closed-45c4c6168da1⦄ in
+  let s2 : Bible-Canon-Ref = Selection-focus e in
+  elim (elim (elim (Bool-beq (s1 e.anchor (Note-anchors (Library-note d lang s2) s2.book)) true) as (λ _. Bool)
+  [ false ↦ false | true ↦ Bool-beq (s1 s2 (to_douay {α = Version} d.texts lang s2)) true ]) as (λ _. Bool)
+  [ false ↦ List-is_empty {0} {α = Bible-Canon-Ref} (Library-story d lang e.anchor) | true ↦ true ]) as (λ _. Bool)
+  [ false ↦ elim (List-is_empty {0} {α = Bible-Canon-Ref} (Selection-projection e d lang)) as (λ _. Bool) [
+  false ↦ true | true ↦ false ] | true ↦ true ]
+
+abbrev pub all_editions-proof_1_4 :
+    let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+    Bible-Versions-reader Version-it-con) in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_editions-proof_1_4 =
+  let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+  Bible-Versions-reader Version-it-con) in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub covers_iff-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (l : s1) →
+    let s2 : Bool = List-is_empty {ℓu_1} {α = α} l in
+    let s3 : Ω = Eqᵖ {0} Bool s2 true in
+    let s4 : Ω = Eqᵖ {ℓu_1} s1 l List-nil-con in
+    ◌≡◌ {0} {A = Ω} s3 s4
+covers_iff-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα. λ l.
+  let s2 : Bool = List-is_empty {ℓu_1} {α = α} l in
+  let s3 : Ω = Eqᵖ {0} Bool s2 true in
+  let s4 : Ω = Eqᵖ {ℓu_1} s1 l List-nil-con in
+  propext {a = s3} {b = s4} (λ x. ≡ᵖ_intro {ℓu_1} s1 l List-nil-con ((List-is_empty_iff {ℓu_1} α cα l).0
+  (≡ᵖ_elim {0} Bool Bool-coded s2 true x)), λ x. ≡ᵖ_intro {0} Bool s2 true ((List-is_empty_iff {ℓu_1}
+  α cα l).1 (≡ᵖ_elim {ℓu_1} s1 (List-coded {ℓu_1} {α = α} ⦃cα = cα⦄) l List-nil-con x)))
+
+abbrev pub all_editions-proof_1_2 :
+    let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+    Bible-Versions-reader Version-el-con) in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_editions-proof_1_2 =
+  let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+  Bible-Versions-reader Version-el-con) in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+abbrev pub all_editions-proof_1_3 :
+    let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+    Bible-Versions-reader Version-la-con) in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    El s2
+all_editions-proof_1_3 =
+  let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+  Bible-Versions-reader Version-la-con) in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  of_decide-eq_true s2 (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub all_editions-proof_1_1 : El (Eqᵖ {0} Bool (List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions
+    (Bible-Maritime-covers Bible-Versions-reader Version-he-con)) true)
+all_editions-proof_1_1 =
+  let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+  Bible-Versions-reader Version-he-con) in
+  of_decide-eq_true (Eqᵖ {0} Bool s1 true) (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub all_editions-proof_1_5 : El (Eqᵖ {0} Bool (List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions
+    (Bible-Maritime-covers Bible-Versions-reader Version-ru-con)) true)
+all_editions-proof_1_5 =
+  let s1 : Bool = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ Bible-Maritime-questions (Bible-Maritime-covers
+  Bible-Versions-reader Version-ru-con) in
+  of_decide-eq_true (Eqᵖ {0} Bool s1 true) (inst_decidable_eq_bool s1 true) (λ _. true)
+
+pub all_editions : (lang : Version) → ◌≡◌ {0} {A = Bool} (List-all {0} {α = Selection} ⦃cα = Selection-coded⦄
+    Bible-Maritime-questions (Bible-Maritime-covers Bible-Versions-reader lang)) true
+all_editions lang =
+  let s1 = List-all {0} {α = Selection} ⦃cα = Selection-coded⦄ in
+  Version-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Version} lang t → ◌≡◌ {0} {A = Bool} (s1 Bible-Maritime-questions
+  (Bible-Maritime-covers Bible-Versions-reader lang)) true} lang (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1
+  Bible-Maritime-questions (Bible-Maritime-covers Bible-Versions-reader (h i))) true) (≡ᵖ_elim {0} Bool Bool-coded
+  (s1 Bible-Maritime-questions (Bible-Maritime-covers Bible-Versions-reader Version-he-con)) true all_editions-proof_1_1))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 Bible-Maritime-questions (Bible-Maritime-covers Bible-Versions-reader
+  (h i))) true) (≡ᵖ_elim {0} Bool Bool-coded (s1 Bible-Maritime-questions (Bible-Maritime-covers Bible-Versions-reader
+  Version-el-con)) true all_editions-proof_1_2)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 Bible-Maritime-questions
+  (Bible-Maritime-covers Bible-Versions-reader (h i))) true) (≡ᵖ_elim {0} Bool Bool-coded (s1 Bible-Maritime-questions
+  (Bible-Maritime-covers Bible-Versions-reader Version-la-con)) true all_editions-proof_1_3)) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 Bible-Maritime-questions (Bible-Maritime-covers Bible-Versions-reader (h i))) true) (≡ᵖ_elim {0}
+  Bool Bool-coded (s1 Bible-Maritime-questions (Bible-Maritime-covers Bible-Versions-reader Version-it-con)) true
+  all_editions-proof_1_4)) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 Bible-Maritime-questions (Bible-Maritime-covers
+  Bible-Versions-reader (h i))) true) (≡ᵖ_elim {0} Bool Bool-coded (s1 Bible-Maritime-questions (Bible-Maritime-covers
+  Bible-Versions-reader Version-ru-con)) true all_editions-proof_1_5)) (λ _. lang)
+
+abbrev pub covers_iff-simp_1_3 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (l : s1) →
+    let s2 : Bool = List-is_empty {ℓu_1} {α = α} l in
+    let s3 : Ω = Eqᵖ {0} Bool s2 false in
+    let s4 : Ω = ◌≢ᵖ◌ {ℓu_1} {A = s1} l List-nil-con in
+    ◌≡◌ {0} {A = Ω} s3 s4
+covers_iff-simp_1_3 = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα. λ l.
+  let s2 : Bool = List-is_empty {ℓu_1} {α = α} l in
+  let s3 : Ω = Eqᵖ {0} Bool s2 false in
+  let s4 : Ω = ◌≢ᵖ◌ {ℓu_1} {A = s1} l List-nil-con in
+  let s5 : Ω = Eqᵖ {ℓu_1} s1 l List-nil-con in
+  propext {a = s3} {b = s4} (λ x. ¬ᵖ_intro s5 (λ x1. (List-is_empty-eq_false_iff {ℓu_1} α cα l).0 (≡ᵖ_elim {0}
+  Bool Bool-coded s2 false x) (≡ᵖ_elim {ℓu_1} s1 (List-coded {ℓu_1} {α = α} ⦃cα = cα⦄) l List-nil-con
+  x1)), λ x. ≡ᵖ_intro {0} Bool s2 false ((List-is_empty-eq_false_iff {ℓu_1} α cα l).1 (λ x1. ¬ᵖ_elim
+  s5 x (≡ᵖ_intro {ℓu_1} s1 l List-nil-con x1))))
+
+pub covers_iff : (d : Library) (lang : Version) (e : Selection) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Maritime-covers
+    d lang e) true) ((◌≡◌ {0} {A = List {0} Bible-Canon-Ref} (Library-story d lang e.anchor) List-nil-con →
+    ⊥) → ◌≡◌ {0} {A = List {0} Bible-Canon-Ref} (Selection-projection e d lang) List-nil-con → ⊥)
+covers_iff d lang e =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 : s1 = Selection-projection e d lang in
+  let s3 : Ω = Eqᵖ {0} s1 s2 List-nil-con in
+  let s4 : s1 = Library-story d lang e.anchor in
+  let s5 = El (◌≢ᵖ◌ {0} {A = s1} s4 List-nil-con) in
+  let s6 : Ω = ◌≢ᵖ◌ {0} {A = s1} s2 List-nil-con in
+  let s7 : Bool = Bible-Maritime-covers d lang e in
+  let s8 : Ω = Eqᵖ {0} Bool s7 true in
+  let s9 : Ω = Allᵖ {0} s5 (λ _. s6) in
+  let s10 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s11 : Bible-Canon-Ref = Selection-focus e in
+  let s12 : Bible-Canon-Book = s11.book in
+  let s13 : s1 = Note-anchors (Library-note d lang s11) s12 in
+  let s14 : s1 = to_douay {α = Version} d.texts lang s11 in
+  let s15 : Bool = Bool-and (Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s10⦄ e.anchor s13) true) (Bool-beq
+  (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s10⦄ s11 s14) true) in
+  let s16 : Bool = List-is_empty {0} {α = Bible-Canon-Ref} s4 in
+  let s17 : Bool = Bool-or s15 s16 in
+  let s18 : Bool = List-is_empty {0} {α = Bible-Canon-Ref} s2 in
+  let s19 : Bool = Bool-not s18 in
+  let s20 : Membership {0, 0} Bible-Canon-Ref s1 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s21 : Ω = s20.mem s13 e.anchor in
+  let s22 : Ω = s20.mem s14 s11 in
+  let s23 : Ω = Andᵖ s21 s22 in
+  let s24 : Ω = Eqᵖ {0} s1 s4 List-nil-con in
+  let s25 : Ω = Orᵖ s23 s24 in
+  let s26 : Ω = Orᵖ s25 s6 in
+  let s27 = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  ⦃i1 = s10⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref Bible-Canon-Ref-coded inst_decidable_eq_ref⦄ in
+  let s28 = El s9 in
+  let s29 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s1} ⦃i = s20⦄ in
+  let s30 = El s6 in
+  let s31 : Coded {0} s1 = List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ in
+  let s32 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Eqᵖ {0} Bool (Bool-or s17 s19) true)
+  (Orᵖ ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Eqᵖ {0} Bool s17 true) (Orᵖ (decide-eq_true_eq s23 (inst_decidable_and
+  {p = s21} {q = s22} ⦃dp = s27 e.anchor s13⦄ ⦃dq = s27 s11 s14⦄) i2) (covers_iff-simp_1_2 {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded s4 i2))) (Bool-or_eq_true s15 s16)) i1) ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Eqᵖ {0}
+  Bool s19 true) (covers_iff-simp_1_3 {0} Bible-Canon-Ref Bible-Canon-Ref-coded s2 i2)) (Bool-not_eq_true' s18))
+  i1))) (Bool-or_eq_true s17 s19)) i) s9)) (↔ᵖ_intro s26 s9 (λ a. or_recᵖ {0} s25 s6 s28 (λ x _ _. x) a
+  (λ h. or_recᵖ {0} s23 s24 s28 (λ x _ _. x) h (λ h1.
+  let s33 : s29 s14 s11 = record { out = ∧ᵖ_right s21 s22 h1 } in
+  ∀ᵖ_intro {0} s5 (λ _. s6) (λ _. ex_rec {0, 0, 0} Bible-Editions-Line (λ l. (◌≡◌ {0} {A = Option {0}
+  Bible-Editions-Line} (Bible-Editions-find {α = Version} d.texts lang s11) (Option-some-con l)) × s29 (Line-douay
+  l s12) s11) s30 (λ x _ _. x) ((mem-to_douay Version d.texts lang s11 s11).0 s33) (λ l h2. ¬ᵖ_intro s3 (λ x. List-ne-nil_of_mem {0}
+  Bible-Canon-Ref Bible-Canon-Ref-coded s11 s2 ((Selection-projected e d lang s11).1 ((Library-mem-story d lang
+  e.anchor s11).1 (∣◌∣₁ (l, h2.0), (λ _. s12, record { out = ∧ᵖ_left s21 s22 h1 })), s33)) (≡ᵖ_elim {0}
+  s1 s31 s2 List-nil-con x))))) (λ empty. ∀ᵖ_intro {0} s5 (λ _. s6) (λ hs. void {0} s30 (⊥ᵖ_elim (∀ᵖ_elim {0}
+  (El s24) (λ _. Falseᵖ) hs empty))))) (λ projected. ∀ᵖ_intro {0} s5 (λ _. s6) (λ _. projected))) (λ h. by_cases {0, 0}
+  (◌≡◌ {0} {A = s1} s4 List-nil-con) (path-prop {0} s1 s31 s4 List-nil-con) (El s26) (λ empty. ∨ᵖ_left
+  s25 s6 (∨ᵖ_right s23 s24 (≡ᵖ_intro {0} s1 s4 List-nil-con empty))) (λ empty. ∨ᵖ_right s25 s6 (∀ᵖ_elim {0}
+  s5 (λ _. s6) h (¬ᵖ_intro s24 (λ empty1. empty (≡ᵖ_elim {0} s1 s31 s4 List-nil-con empty1))))))) in
+  (λ x a x1. ¬ᵖ_elim s3 (∀ᵖ_elim {0} s5 (λ _. s6) (↔ᵖ_mp s8 s9 s32 (≡ᵖ_intro {0} Bool s7 true x))
+  (¬ᵖ_intro s24 (λ x2. a (≡ᵖ_elim {0} s1 s31 s4 List-nil-con x2)))) (≡ᵖ_intro {0} s1 s2 List-nil-con
+  x1), λ x. ≡ᵖ_elim {0} Bool Bool-coded s7 true (↔ᵖ_mpr s8 s9 s32 (∀ᵖ_intro {0} s5 (λ _. s6) (λ a. ¬ᵖ_intro
+  s3 (λ x1. x (λ x2. ¬ᵖ_elim s24 a (≡ᵖ_intro {0} s1 s4 List-nil-con x2)) (≡ᵖ_elim {0} s1 s31 s2 List-nil-con
+  x1))))))
+
+pub shared_question : {lang : Version} {e : Selection} (h : Membership-mem {0, 0} {α = Selection} {γ = List {0}
+    Selection} ⦃i = List-inst_membership {0} {α = Selection}⦄ Bible-Maritime-questions e) (available' : ◌≡◌ {0}
+    {A = List {0} Bible-Canon-Ref} (Library-story Bible-Versions-reader lang e.anchor) List-nil-con → ⊥) →
+    ∥◌∥₁ {0} ((s : Bible-Canon-Ref) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Selection-projection e Bible-Versions-reader lang)
+    s) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Library-story Bible-Versions-reader lang e.anchor) s) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (Library-proofs Bible-Versions-reader lang s) item) × ((Membership-mem {0, 0}
+    {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄
+    (arguments (Selection-focus e)) item) × ((◌≡◌ {0} {A = Lean-Name} item.name e.model) × Reading-Claim
+    item)))))))
+shared_question {lang} {e} h available' =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s1} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ in
+  let s3 : s1 = Selection-projection e Bible-Versions-reader lang in
+  let s4 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+  {α = Bible-Register-Reading}⦄ in
+  let s5 = (s : Bible-Canon-Ref) × ((s2 s3 s) × ((s2 (Library-story Bible-Versions-reader lang e.anchor) s) ×
+  ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((s4 (Library-proofs Bible-Versions-reader lang s) item) ×
+  ((s4 (arguments (Selection-focus e)) item) × ((◌≡◌ {0} {A = Lean-Name} item.name e.model) × Reading-Claim
+  item)))))) in
+  ex_rec {0, 0, 0} Bible-Canon-Ref (λ s. s2 s3 s) (∥◌∥₁ {0} s5) (trunc-prop {0} s5) (List-exists_mem_of_ne-nil {0}
+  Bible-Canon-Ref Bible-Canon-Ref-coded s3 ((covers_iff Bible-Versions-reader lang e).0 ((List-all-eq_true {0} Selection
+  Selection-coded (Bible-Maritime-covers Bible-Versions-reader lang) Bible-Maritime-questions).0 (all_editions lang)
+  e h) available')) (λ s site. ∣◌∣₁ (s, (site, Selection-shared-argument {e = e} {d = Bible-Versions-reader}
+  {lang = lang} {s = s} ((List-all-eq_true {0} Selection Selection-coded Selection-supports Bible-Maritime-questions).0
+  Bible-Maritime-checked e h) site)))

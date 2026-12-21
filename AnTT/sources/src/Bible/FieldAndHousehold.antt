@@ -1,0 +1,76 @@
+from ml.Base.Cases use ex_rec, or_rec
+from ml.Base.Explicit use Notᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ∨ᵖ_elim, ∨ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Classical-em
+from ml.Base.Primitives use Or-inl, Or-inr
+from ml.Base.Prop use El, Ω
+from std.Logic use ◌↔◌, ◌∨₁◌
+
+pub any_act : {Act : Type 0} ⦃cAct : Coded {0} Act⦄ (listed done : Act → Ω) (penalty : Ω) (warning' : ∥◌∥₁ {0}
+    ((a : Act) × ((El (listed a)) × El (done a))) → El penalty) (a : Act) (a' : El (listed a)) (a'' : El (done
+    a)) → El penalty
+any_act {Act} ⦃cAct⦄ listed done penalty warning' a a' a'' = warning' (∣◌∣₁ (a, (a', a'')))
+
+pub affinity : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (blood listed sonsWife : Person → Ω) (rule : (p : Person) →
+    El (sonsWife p) → El (listed p)) (exampleCase : ∥◌∥₁ {0} ((p : Person) × ((El (sonsWife p)) × (El
+    (blood p) → ⊥)))) → ((p : Person) → El (listed p) → El (blood p)) → ⊥
+affinity {Person} ⦃cPerson⦄ blood listed sonsWife rule exampleCase = ex_rec {0, 0, 0} Person (λ p. (El (sonsWife
+  p)) × (El (blood p) → ⊥)) (((p : Person) → El (listed p) → El (blood p)) → ⊥) (λ x _ _. x) exampleCase
+  (λ p h only'. h.1 (only' p (rule p h.0)))
+
+pub resident : (native' guest outside eats penalty : Ω) (offering : ◌∨₁◌ {0, 0} (El native') (El guest) →
+    El outside → El penalty) (blood : ◌∨₁◌ {0, 0} (El native') (El guest) → El eats → El penalty)
+    (resident' : El guest) (a : ◌∨₁◌ {0, 0} (El outside) (El eats)) → El penalty
+resident native' guest outside eats penalty offering blood resident' a = or_rec {0, 0, 0} (El outside) (El eats)
+  (El penalty) (λ x _ _. x) a (offering (Or-inr {a = native'} {b = guest} resident')) (blood (Or-inr {a = native'}
+  {b = guest} resident'))
+
+pub sister : (father mother home : Ω) (paternal : El father) (away : El home → ⊥) → ((◌∨₁◌ {0, 0}
+    (El father) (El mother)) × ◌∨₁◌ {0, 0} (El home) (El home → ⊥)) × ((◌∨₁◌ {0, 0} (El father)
+    (El mother) → El home) → ⊥)
+sister father mother home paternal away =
+  let s1 : ◌∨₁◌ {0, 0} (El father) (El mother) = Or-inl {a = father} {b = mother} paternal in
+  ((s1, ∨ᵖ_elim {0, 0} home (Notᵖ home) (El home) (El home → ⊥) (λ x. x) (¬ᵖ_elim home) (∨ᵖ_intro {0, 0}
+  home (Notᵖ home) (El home) (El (Notᵖ home)) (λ x. x) (λ x. x) (Or-inr {a = home} {b = Notᵖ home} (¬ᵖ_intro
+  home away)))), λ rule. away (rule s1))
+
+pub Bible-FieldAndHousehold-camp : (inside presented charge : Ω) (rule : ◌∨₁◌ {0, 0} (El inside) (El inside →
+    ⊥) → (El presented → ⊥) → El charge) (omitted : El presented → ⊥) → El charge
+Bible-FieldAndHousehold-camp inside presented charge rule omitted = rule (Classical-em inside) omitted
+
+pub Bible-FieldAndHousehold-game : (edible life eatBlood cover : Ω) (allowed : El edible) (living : El life) (ban : El
+    life → El eatBlood → ⊥) (hunting : El edible → El cover) → (El cover) × ((El edible → El eatBlood) →
+    ⊥)
+Bible-FieldAndHousehold-game edible life eatBlood cover allowed living ban hunting = (hunting allowed, λ unrestricted. ban
+  living (unrestricted allowed))
+
+pub customs : (egypt canaan keep live : Ω) (depart : El keep → El egypt → ⊥) (arrive : El keep → El canaan →
+    ⊥) (promise : El keep → El live) (obey : El keep) → (◌∨₁◌ {0, 0} (El egypt) (El canaan) → ⊥) ×
+    El live
+customs egypt canaan keep live depart arrive promise obey = (λ choice. or_rec {0, 0, 0} (El egypt) (El canaan)
+  ⊥ (λ x _ _. x) choice (depart obey) (arrive obey), promise obey)
+
+pub descendant : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (child daughter : Person → Person → Ω)
+    (father mother middle girl : Person) (p : El (child father middle)) (m : El (child mother middle)) (g : El (daughter
+    middle girl)) → (∥◌∥₁ {0} ((x : Person) × ((El (child father x)) × El (daughter x girl)))) × ∥◌∥₁ {0}
+    ((x : Person) × ((El (child mother x)) × El (daughter x girl)))
+descendant {Person} ⦃cPerson⦄ child daughter father mother middle girl p m g = (∣◌∣₁ (middle, (p, g)),
+  ∣◌∣₁ (middle, (m, g)))
+
+pub Bible-FieldAndHousehold-washing : (clothes body evening : Ω) (washed : El body) → ◌↔◌ {0, 0} ((El clothes) ×
+    ((El body) × El evening)) ((El clothes) × El evening)
+Bible-FieldAndHousehold-washing clothes body evening washed = (λ all. (all.0, all.1.1), λ done. (done.0, (washed,
+  done.1)))
+
+pub lifetime : (sister' living restricted : Ω) (rule : El sister' → El living → El restricted) (tie : El sister')
+    (a : El restricted → ⊥) → El living → ⊥
+lifetime sister' living restricted rule tie a = λ alive. a (rule tie alive)
+
+pub altar : (brought poured burned : Ω) (delivery : El brought) (blood : El poured) → ◌↔◌ {0, 0} ((El brought) ×
+    ((El poured) × El burned)) (El burned)
+altar brought poured burned delivery blood = (λ all. all.1.1, λ fat. (delivery, (blood, fat)))
+
+pub Bible-FieldAndHousehold-land : (repeatActs defiled expelled : Ω) (precedent : El repeatActs → El defiled)
+    (warning' : El defiled → El expelled) (a : El expelled → ⊥) → El repeatActs → ⊥
+Bible-FieldAndHousehold-land repeatActs defiled expelled precedent warning' a = λ repeatCase. a (warning' (precedent
+  repeatCase))

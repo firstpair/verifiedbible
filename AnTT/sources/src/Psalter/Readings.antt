@@ -1,0 +1,275 @@
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Notᵖ, ¬ᵖ_elim, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Nat use Nat-beq
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Bible.Catalog use Entry, Entry-coded, abaddon, al_taschith, alamoth, alleluia, gittith, higgaion, jonath_elem_rechokim, maskil, miktam, muth_labben, selah, sheminith, sheol, shiggaion, shushan_eduth
+from ml.Bible.PausesInThePsalms use Bible-PausesInThePsalms-cue, sites
+from ml.Bible.PsalmInscriptions use opening, phrase
+from ml.Bible.PsalmsOfRelease use Bible-PsalmsOfRelease-words, breath, readings
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, inst_decidable_eq_ref
+from ml.Init.Core use bne, inst_decidable_eq_prod, inst_lawful_b_eq_string
+from ml.Init.Data.List.Basic use List-all, List-any, List-contains, List-count, List-drop, List-drop_while, List-elem, List-filter, List-filter_map, List-get_last?, List-head?, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-range, List-reverse, List-sum, List-take, List-zip
+from ml.Init.Data.List.Lemmas use List-all-eq_true
+from ml.Init.Data.List.Sublist use List-inst_decidable_sublist_of_decidable_eq
+from ml.Init.Data.Nat.Basic use Nat-inst_lawful_b_eq
+from ml.Init.Data.Option.Basic use Option-any, Option-inst_b_eq, Option-inst_decidable_eq
+from ml.Init.Data.Zero use Zero-of_of_nat0
+from ml.Init.GetElem use Array-inst_get_elem?nat_lt_size, List-get?internal
+from ml.Init.Prelude use Array, BEq, Bool-and, Bool-beq, Bool-not, Char, Char-of_nat, Decidable, List, List-append, List-coded, List-cons-con, List-length, List-map, List-nil-con, Option, Option-coded, Option-get_d, Option-map, Option-none-con, Option-some-con, String, String-coded, String-of_list, inst_add_nat, inst_b_eq_of_decidable_eq, inst_decidable_and, inst_decidable_eq_bool, inst_decidable_eq_list, inst_decidable_eq_nat, inst_decidable_eq_string, inst_decidable_not, inst_of_nat_nat, ite, of_decide-eq_true
+from ml.Psalter.Index use Bible-Psalter-Line, Bible-Psalter-Line-coded, Bible-Psalter-Part, Bible-Psalter-Part-coded, Bible-Psalter-ps, Clause, Clause-coded, Line-clauses, find_line, verses
+from ml.Psalter.Verses use Bible-Psalter-book
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-rava, rav_huna
+from ml.VerifiedTalmud.RecitationOpinions use support
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub inscriptions : List {0} Entry
+inscriptions = List-cons-con maskil (List-cons-con miktam (List-cons-con al_taschith (List-cons-con gittith (List-cons-con
+  sheminith (List-cons-con shiggaion (List-cons-con shushan_eduth (List-cons-con jonath_elem_rechokim (List-cons-con
+  alamoth (List-cons-con muth_labben List-nil-con)))))))))
+
+abbrev pub Line-closing : (l : Bible-Psalter-Line) → Bible-Canon-Ref
+Line-closing l = (Option-get_d {0} {α = Bible-Psalter-Part} (List-get_last? {0} {α = Bible-Psalter-Part} ⦃cα = Bible-Psalter-Part-coded⦄
+  l.further) l.first).douay
+
+abbrev pub Line-marker : (l : Bible-Psalter-Line) → Prod {0, 0} ℕ ℕ
+Line-marker l = record { 0 = (Line-closing l).chapter; 1 = (Line-closing l).verse }
+
+abbrev pub marked : (key : Entry) → List {0} Bible-Psalter-Line
+marked key = List-filter {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄ (λ l. List-contains {0}
+  {α = String} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄ l.words
+  (Bible-PausesInThePsalms-cue key)) (verses Bible-Psalter-book)
+
+pub middle_pauses : ◌≡◌ {0} {A = List {0} (Prod {0, 0} (Prod {0, 0} ℕ ℕ) (Option {0} String))} (List-map {0, 0}
+    {α = Bible-Psalter-Line} {β = Prod {0, 0} (Prod {0, 0} ℕ ℕ) (Option {0} String)} ⦃cβ = Prod-coded {0, 0}
+    (Prod {0, 0} ℕ ℕ) ⦃cα = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄ ℕ ⦃cβ = ℕ_coded⦄⦄ (Option {0}
+    String) ⦃cβ = Option-coded {0} {α = String} ⦃cα = String-coded⦄⦄⦄ (λ l. record { 0 = Line-marker
+    l; 1 = List-get?internal {0} {α = String} ⦃cα = String-coded⦄ (List-drop_while {0} {α = String} ⦃cα = String-coded⦄
+    (λ x. bne {0} {α = String} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄
+    x (Bible-PausesInThePsalms-cue selah)) l.words) 1 }) (List-filter {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄
+    (λ l. bne {0} {α = Option {0} String} ⦃i1 = Option-inst_b_eq {0} {α = String} ⦃i1 = inst_b_eq_of_decidable_eq {0}
+    {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄⦄ (List-get_last? {0} {α = String} ⦃cα = String-coded⦄
+    l.words) (Option-some-con (Bible-PausesInThePsalms-cue selah))) (marked selah))) (List-cons-con (record { 0 = record {
+    0 = 54; 1 = 20 }; 1 = Option-some-con (String-of_list (List-cons-con (Char-of_nat 1488) (List-cons-con (Char-of_nat
+    1513) (List-cons-con (Char-of_nat 1512) List-nil-con)))) }) (List-cons-con (record { 0 = record { 0 = 56; 1 = 4 };
+    1 = Option-some-con (String-of_list (List-cons-con (Char-of_nat 1497) (List-cons-con (Char-of_nat 1513) (List-cons-con
+    (Char-of_nat 1500) (List-cons-con (Char-of_nat 1495) List-nil-con))))) }) List-nil-con))
+middle_pauses =
+  let s1 = Prod {0, 0} ℕ ℕ in
+  let s2 = Option {0} String in
+  let s3 = Prod {0, 0} s1 s2 in
+  let s4 = List {0} s3 in
+  let s5 : Coded {0} s1 = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄ ℕ ⦃cβ = ℕ_coded⦄ in
+  let s6 : Coded {0} s2 = Option-coded {0} {α = String} ⦃cα = String-coded⦄ in
+  let s7 : Coded {0} s3 = Prod-coded {0, 0} s1 ⦃cα = s5⦄ s2 ⦃cβ = s6⦄ in
+  let s8 : BEq {0} String = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄ in
+  let s9 : String = Bible-PausesInThePsalms-cue selah in
+  let s10 : s4 = List-map {0, 0} {α = Bible-Psalter-Line} {β = s3} ⦃cβ = s7⦄ (λ l. record { 0 = Line-marker
+  l; 1 = List-get?internal {0} {α = String} ⦃cα = String-coded⦄ (List-drop_while {0} {α = String} ⦃cα = String-coded⦄
+  (λ x. bne {0} {α = String} ⦃i1 = s8⦄ x s9) l.words) 1 }) (List-filter {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄
+  (λ l. bne {0} {α = s2} ⦃i1 = Option-inst_b_eq {0} {α = String} ⦃i1 = s8⦄⦄ (List-get_last? {0} {α = String}
+  ⦃cα = String-coded⦄ l.words) (Option-some-con s9)) (marked selah)) in
+  let s11 : s4 = List-cons-con (record { 0 = record { 0 = 54; 1 = 20 }; 1 = Option-some-con (String-of_list (List-cons-con
+  (Char-of_nat 1488) (List-cons-con (Char-of_nat 1513) (List-cons-con (Char-of_nat 1512) List-nil-con)))) }) (List-cons-con
+  (record { 0 = record { 0 = 56; 1 = 4 }; 1 = Option-some-con (String-of_list (List-cons-con (Char-of_nat 1497)
+  (List-cons-con (Char-of_nat 1513) (List-cons-con (Char-of_nat 1500) (List-cons-con (Char-of_nat 1495) List-nil-con))))) })
+  List-nil-con) in
+  let s12 : Ω = Eqᵖ {0} s4 s10 s11 in
+  let s13 : Decidable s12 = inst_decidable_eq_list {0} {α = s3} ⦃cα = s7⦄ ⦃i1 = inst_decidable_eq_prod {0, 0}
+  {α = s1} ⦃cα = s5⦄ {β = s2} ⦃cβ = s6⦄ ⦃h = inst_decidable_eq_prod {0, 0} {α = ℕ} ⦃cα = ℕ_coded⦄
+  {β = ℕ} ⦃cβ = ℕ_coded⦄ ⦃h = inst_decidable_eq_nat⦄ ⦃h' = inst_decidable_eq_nat⦄⦄ ⦃h' = Option-inst_decidable_eq {0}
+  {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄⦄⦄ s10 s11 in
+  ≡ᵖ_elim {0} s4 (List-coded {0} {α = s3} ⦃cα = s7⦄) s10 s11 (of_decide-eq_true s12 s13 (Eq-refl {0} {α = Bool}
+  s13.decide))
+
+abbrev pub in_order : (pattern' words : List {0} String) → Bool
+in_order pattern' words = List-any {0} {α = ℕ} ⦃cα = ℕ_coded⦄ (List-range (List-length {0} {α = String}
+  words)) (λ start. (inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  (List-take {0} {α = String} ⦃cα = String-coded⦄ (List-length {0} {α = String} pattern') (List-drop {0}
+  {α = String} ⦃cα = String-coded⦄ start words)) pattern').decide)
+
+abbrev pub openings_for : (key : Entry) → List {0} ℕ
+openings_for key = List-filter_map {0, 0} {α = Bible-Psalter-Line} {β = ℕ} ⦃cβ = ℕ_coded⦄ (λ l.
+  let s1 : Bool = in_order (phrase key) l.words in
+  ite {0} {α = Option {0} ℕ} (Eqᵖ {0} Bool s1 true) ⦃h = inst_decidable_eq_bool s1 true⦄ (Option-some-con
+  l.first.douay.chapter) Option-none-con) (List-filter_map {0, 0} {α = Array {0} Bible-Psalter-Line} {β = Bible-Psalter-Line}
+  ⦃cβ = Bible-Psalter-Line-coded⦄ (λ ch. (Array-inst_get_elem?nat_lt_size {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄).get_elem?
+  ch 0) (Bible-Psalter-book).to_list)
+
+pub titles : ◌≡◌ {0} {A = Bool} (List-all {0} {α = Entry} ⦃cα = Entry-coded⦄ inscriptions (λ k. (inst_decidable_eq_list {0}
+    {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = inst_decidable_eq_nat⦄ (openings_for k) (opening k)).decide)) true
+titles =
+  let s1 : Bool = List-all {0} {α = Entry} ⦃cα = Entry-coded⦄ inscriptions (λ k. (inst_decidable_eq_list {0}
+  {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = inst_decidable_eq_nat⦄ (openings_for k) (opening k)).decide) in
+  ≡ᵖ_elim {0} Bool Bool-coded s1 true (of_decide-eq_true (Eqᵖ {0} Bool s1 true) (inst_decidable_eq_bool s1
+  true) (Eq-refl {0} {α = Bool} (Bool-beq s1 true)))
+
+pub all_pauses : (◌≡◌ {0} {A = List {0} (Prod {0, 0} ℕ ℕ)} (List-map {0, 0} {α = Bible-Psalter-Line}
+    {β = Prod {0, 0} ℕ ℕ} ⦃cβ = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄ ℕ ⦃cβ = ℕ_coded⦄⦄
+    Line-marker (marked selah)) (sites selah)) × ◌≡◌ {0} {A = ℕ} (List-sum {0} {α = ℕ} ⦃cα = ℕ_coded⦄
+    ⦃i1 = inst_add_nat⦄ ⦃i2 = Zero-of_of_nat0 {0} {α = ℕ} ⦃i1 = inst_of_nat_nat 0⦄⦄ (List-map {0, 0}
+    {α = Bible-Psalter-Line} {β = ℕ} ⦃cβ = ℕ_coded⦄ (λ l. List-count {0} {α = String} ⦃i1 = inst_b_eq_of_decidable_eq {0}
+    {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄ (Bible-PausesInThePsalms-cue selah) l.words) (verses Bible-Psalter-book)))
+    71
+all_pauses =
+  let s1 = Prod {0, 0} ℕ ℕ in
+  let s2 = List {0} s1 in
+  let s3 : Coded {0} s1 = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄ ℕ ⦃cβ = ℕ_coded⦄ in
+  let s4 : s2 = List-map {0, 0} {α = Bible-Psalter-Line} {β = s1} ⦃cβ = s3⦄ Line-marker (marked selah) in
+  let s5 : Ω = Eqᵖ {0} s2 s4 (sites selah) in
+  let s6 : ℕ = List-sum {0} {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = inst_add_nat⦄ ⦃i2 = Zero-of_of_nat0 {0}
+  {α = ℕ} ⦃i1 = inst_of_nat_nat 0⦄⦄ (List-map {0, 0} {α = Bible-Psalter-Line} {β = ℕ} ⦃cβ = ℕ_coded⦄
+  (λ l. List-count {0} {α = String} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄
+  (Bible-PausesInThePsalms-cue selah) l.words) (verses Bible-Psalter-book)) in
+  let s7 : Ω = Eqᵖ {0} ℕ s6 71 in
+  let s8 : Ω = Andᵖ s5 s7 in
+  let s9 : Decidable s5 = inst_decidable_eq_list {0} {α = s1} ⦃cα = s3⦄ ⦃i1 = inst_decidable_eq_prod {0, 0}
+  {α = ℕ} ⦃cα = ℕ_coded⦄ {β = ℕ} ⦃cβ = ℕ_coded⦄ ⦃h = inst_decidable_eq_nat⦄ ⦃h' = inst_decidable_eq_nat⦄⦄
+  s4 (sites selah) in
+  let s10 : El s8 = of_decide-eq_true s8 (inst_decidable_and {p = s5} {q = s7} ⦃dp = s9⦄ ⦃dq = inst_decidable_eq_nat
+  s6 71⦄) (Eq-refl {0} {α = Bool} (Bool-and s9.decide (Nat-beq s6 71))) in
+  (≡ᵖ_elim {0} s2 (List-coded {0} {α = s1} ⦃cα = s3⦄) s4 (sites selah) (∧ᵖ_left s5 s7 s10), ≡ᵖ_elim {0}
+  ℕ ℕ_coded s6 71 (∧ᵖ_right s5 s7 s10))
+
+abbrev pub concordant : (r : Bible-Canon-Ref) (entry : Prod {0, 0} (Prod {0, 0} ℕ ℕ) (List {0} String)) →
+    Bool
+concordant r entry = Option-any {0} {α = Bible-Psalter-Line} (λ l. elim (elim (inst_decidable_eq_ref l.ref r).decide as
+  (λ _. Bool) [ false ↦ false | true ↦ List-any {0} {α = Clause} ⦃cα = Clause-coded⦄ (Line-clauses l)
+  (λ row. (inst_decidable_eq_ref row.part.douay (Bible-Psalter-ps entry.0.0 entry.0.1)).decide) ]) as (λ _. Bool)
+  [ false ↦ false | true ↦ (List-inst_decidable_sublist_of_decidable_eq {0} {α = String} ⦃cα = String-coded⦄
+  ⦃i1 = inst_decidable_eq_string⦄ entry.1 l.words).decide ]) (find_line Bible-Psalter-book r)
+
+abbrev pub attested : (key : Entry) (refs : List {0} Bible-Canon-Ref) → Bool
+attested key refs =
+  let s1 = Prod {0, 0} (Prod {0, 0} ℕ ℕ) (List {0} String) in
+  let s2 : Coded {0} s1 = Prod-coded {0, 0} (Prod {0, 0} ℕ ℕ) ⦃cα = Prod-coded {0, 0} ℕ ⦃cα = ℕ_coded⦄
+  ℕ ⦃cβ = ℕ_coded⦄⦄ (List {0} String) ⦃cβ = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ in
+  elim (Nat-beq (List-length {0} {α = s1} (readings key)) (List-length {0} {α = Bible-Canon-Ref} refs)) as (λ _. Bool)
+  [ false ↦ false | true ↦ List-all {0} {α = Prod {0, 0} Bible-Canon-Ref s1} ⦃cα = Prod-coded {0, 0} Bible-Canon-Ref
+  ⦃cα = Bible-Canon-Ref-coded⦄ s1 ⦃cβ = s2⦄⦄ (List-zip {0, 0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  {β = s1} ⦃cβ = s2⦄ refs (readings key)) (λ x. concordant x.0 x.1) ]
+
+pub underworld : (◌≡◌ {0} {A = Bool} (attested sheol (List-cons-con (Bible-Psalter-ps 6 6) (List-cons-con
+    (Bible-Psalter-ps 9 18) (List-cons-con (Bible-Psalter-ps 16 10) (List-cons-con (Bible-Psalter-ps 18 6) (List-cons-con
+    (Bible-Psalter-ps 30 4) (List-cons-con (Bible-Psalter-ps 30 10) (List-cons-con (Bible-Psalter-ps 31 18) (List-cons-con
+    (Bible-Psalter-ps 49 10) (List-cons-con (Bible-Psalter-ps 49 15) (List-cons-con (Bible-Psalter-ps 49 16) (List-cons-con
+    (Bible-Psalter-ps 55 16) (List-cons-con (Bible-Psalter-ps 55 24) (List-cons-con (Bible-Psalter-ps 86 13) (List-cons-con
+    (Bible-Psalter-ps 88 4) (List-cons-con (Bible-Psalter-ps 89 49) (List-cons-con (Bible-Psalter-ps 103 4) (List-cons-con
+    (Bible-Psalter-ps 116 3) (List-cons-con (Bible-Psalter-ps 139 8) (List-cons-con (Bible-Psalter-ps 141 7) List-nil-con))))))))))))))))))))
+    true) × ◌≡◌ {0} {A = Bool} (attested abaddon (List-cons-con (Bible-Psalter-ps 88 12) List-nil-con)) true
+underworld =
+  let s1 : Bool = attested sheol (List-cons-con (Bible-Psalter-ps 6 6) (List-cons-con (Bible-Psalter-ps 9 18) (List-cons-con
+  (Bible-Psalter-ps 16 10) (List-cons-con (Bible-Psalter-ps 18 6) (List-cons-con (Bible-Psalter-ps 30 4) (List-cons-con
+  (Bible-Psalter-ps 30 10) (List-cons-con (Bible-Psalter-ps 31 18) (List-cons-con (Bible-Psalter-ps 49 10) (List-cons-con
+  (Bible-Psalter-ps 49 15) (List-cons-con (Bible-Psalter-ps 49 16) (List-cons-con (Bible-Psalter-ps 55 16) (List-cons-con
+  (Bible-Psalter-ps 55 24) (List-cons-con (Bible-Psalter-ps 86 13) (List-cons-con (Bible-Psalter-ps 88 4) (List-cons-con
+  (Bible-Psalter-ps 89 49) (List-cons-con (Bible-Psalter-ps 103 4) (List-cons-con (Bible-Psalter-ps 116 3) (List-cons-con
+  (Bible-Psalter-ps 139 8) (List-cons-con (Bible-Psalter-ps 141 7) List-nil-con))))))))))))))))))) in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  let s3 : Bool = attested abaddon (List-cons-con (Bible-Psalter-ps 88 12) List-nil-con) in
+  let s4 : Ω = Eqᵖ {0} Bool s3 true in
+  let s5 : Ω = Andᵖ s2 s4 in
+  let s6 : El s5 = of_decide-eq_true s5 (inst_decidable_and {p = s2} {q = s4} ⦃dp = inst_decidable_eq_bool s1
+  true⦄ ⦃dq = inst_decidable_eq_bool s3 true⦄) (Eq-refl {0} {α = Bool} (Bool-and (Bool-beq s1 true) (Bool-beq
+  s3 true))) in
+  (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s2 s4 s6), ≡ᵖ_elim {0} Bool Bool-coded s3 true (∧ᵖ_right
+  s2 s4 s6))
+
+abbrev pub words_at : (r : Bible-Canon-Ref) → List {0} String
+words_at r = Option-get_d {0} {α = List {0} String} (Option-map {0, 0} {α = Bible-Psalter-Line} {β = List {0}
+  String} (λ self. self.words) (find_line Bible-Psalter-book r)) List-nil-con
+
+pub closing_call : (ending : List {0} String) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = List {0} String} (List-append {0}
+    {α = String} ⦃cα = String-coded⦄ (support Talmud-Catalog-rava rav_huna) ending) (words_at (Bible-Psalter-ps
+    150 6))) (◌≡◌ {0} {A = List {0} String} ending (Bible-PsalmsOfRelease-words alleluia))
+closing_call ending =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at (Bible-Psalter-ps 150 6) in
+  let s3 : Char = Char-of_nat 1500 in
+  let s4 : Char = Char-of_nat 1492 in
+  let s5 : String = String-of_list (List-cons-con (Char-of_nat 1497) (List-cons-con s4 List-nil-con)) in
+  let s6 : s1 = List-cons-con (String-of_list (List-cons-con (Char-of_nat 1499) (List-cons-con s3 List-nil-con)))
+  (List-cons-con (String-of_list (List-cons-con s4 (List-cons-con (Char-of_nat 1504) (List-cons-con (Char-of_nat
+  1513) (List-cons-con (Char-of_nat 1502) (List-cons-con s4 List-nil-con)))))) (List-cons-con (String-of_list (List-cons-con
+  (Char-of_nat 1514) (List-cons-con s4 (List-cons-con s3 (List-cons-con s3 List-nil-con))))) (List-cons-con s5 (List-cons-con
+  (String-of_list (List-cons-con s4 (List-cons-con s3 (List-cons-con s3 (List-cons-con (Char-of_nat 1493) List-nil-con)))))
+  (List-cons-con s5 List-nil-con))))) in
+  let s7 : Ω = Eqᵖ {0} s1 s2 s6 in
+  let s8 : Decidable s7 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s2 s6 in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = s1} (List-append {0} {α = String} ⦃cα = String-coded⦄ (support
+  Talmud-Catalog-rava rav_huna) ending) (≡ᵖ_elim {0} s1 (List-coded {0} {α = String} ⦃cα = String-coded⦄)
+  s2 s6 (of_decide-eq_true s7 s8 (Eq-refl {0} {α = Bool} s8.decide)) i)) (◌≡◌ {0} {A = s1} ending (Bible-PsalmsOfRelease-words
+  alleluia))) (breath ending)
+
+pub double_direction : (◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String} ⦃cα = String-coded⦄
+    2 (List-reverse {0} {α = String} ⦃cα = String-coded⦄ (words_at (Bible-Psalter-ps 9 17)))) (List-cons-con
+    (Bible-PausesInThePsalms-cue selah) (List-cons-con (Bible-PausesInThePsalms-cue higgaion) List-nil-con))) ×
+    ((◌≡◌ {0} {A = Option {0} String} (List-get_last? {0} {α = String} ⦃cα = String-coded⦄ (words_at
+    (Bible-Psalter-ps 9 21))) (Option-some-con (Bible-PausesInThePsalms-cue selah))) × (Membership-mem {0, 0} {α = String}
+    {γ = List {0} String} ⦃i = List-inst_membership {0} {α = String}⦄ (words_at (Bible-Psalter-ps 9 21)) (Bible-PausesInThePsalms-cue
+    higgaion) → ⊥))
+double_direction =
+  let s1 = List {0} String in
+  let s2 : s1 = List-take {0} {α = String} ⦃cα = String-coded⦄ 2 (List-reverse {0} {α = String} ⦃cα = String-coded⦄
+  (words_at (Bible-Psalter-ps 9 17))) in
+  let s3 : String = Bible-PausesInThePsalms-cue selah in
+  let s4 : String = Bible-PausesInThePsalms-cue higgaion in
+  let s5 : s1 = List-cons-con s3 (List-cons-con s4 List-nil-con) in
+  let s6 : Ω = Eqᵖ {0} s1 s2 s5 in
+  let s7 = Option {0} String in
+  let s8 : s1 = words_at (Bible-Psalter-ps 9 21) in
+  let s9 : s7 = List-get_last? {0} {α = String} ⦃cα = String-coded⦄ s8 in
+  let s10 : Ω = Eqᵖ {0} s7 s9 (Option-some-con s3) in
+  let s11 : Ω = (List-inst_membership {0} {α = String}).mem s8 s4 in
+  let s12 : Ω = Notᵖ s11 in
+  let s13 : Ω = Andᵖ s10 s12 in
+  let s14 : Ω = Andᵖ s6 s13 in
+  let s15 : Decidable s6 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s2 s5 in
+  let s16 : Decidable s10 = Option-inst_decidable_eq {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s9 (Option-some-con s3) in
+  let s17 : BEq {0} String = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄ in
+  let s18 : El s14 = of_decide-eq_true s14 (inst_decidable_and {p = s6} {q = s13} ⦃dp = s15⦄ ⦃dq = inst_decidable_and
+  {p = s10} {q = s12} ⦃dp = s16⦄ ⦃dq = inst_decidable_not {p = s11} ⦃dp = List-inst_decidable_mem_of_lawful_b_eq {0}
+  {α = String} ⦃cα = String-coded⦄ ⦃i1 = s17⦄ ⦃i2 = inst_lawful_b_eq_string⦄ s4 s8⦄⦄⦄) (Eq-refl {0}
+  {α = Bool} (Bool-and s15.decide (Bool-and s16.decide (Bool-not (Bool-beq (List-elem {0} {α = String} ⦃i1 = s17⦄
+  s4 s8) true))))) in
+  let s19 = ∧ᵖ_right s6 s13 s18 in
+  (≡ᵖ_elim {0} s1 (List-coded {0} {α = String} ⦃cα = String-coded⦄) s2 s5 (∧ᵖ_left s6 s13 s18), (≡ᵖ_elim {0}
+  s7 (Option-coded {0} {α = String} ⦃cα = String-coded⦄) s9 (Option-some-con s3) (∧ᵖ_left s10 s12 s19),
+  λ x. ¬ᵖ_elim s11 (∧ᵖ_right s10 s12 s19) x.out))
+
+pub sung_in_body : (◌≡◌ {0} {A = Option {0} String} (List-get_last? {0} {α = String} ⦃cα = String-coded⦄
+    (words_at (Bible-Psalter-ps 47 8))) (List-head? {0} {α = String} (phrase maskil))) × (Membership-mem {0, 0}
+    {α = ℕ} {γ = List {0} ℕ} ⦃i = List-inst_membership {0} {α = ℕ}⦄ (openings_for maskil) 46 → ⊥)
+sung_in_body =
+  let s1 = Option {0} String in
+  let s2 : s1 = List-get_last? {0} {α = String} ⦃cα = String-coded⦄ (words_at (Bible-Psalter-ps 47 8)) in
+  let s3 : s1 = List-head? {0} {α = String} (phrase maskil) in
+  let s4 : Ω = Eqᵖ {0} s1 s2 s3 in
+  let s5 : List {0} ℕ = openings_for maskil in
+  let s6 : Ω = (List-inst_membership {0} {α = ℕ}).mem s5 46 in
+  let s7 : Ω = Notᵖ s6 in
+  let s8 : Ω = Andᵖ s4 s7 in
+  let s9 : Decidable s4 = Option-inst_decidable_eq {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  s2 s3 in
+  let s10 : BEq {0} ℕ = inst_b_eq_of_decidable_eq {0} {α = ℕ} ⦃i1 = inst_decidable_eq_nat⦄ in
+  let s11 : El s8 = of_decide-eq_true s8 (inst_decidable_and {p = s4} {q = s7} ⦃dp = s9⦄ ⦃dq = inst_decidable_not
+  {p = s6} ⦃dp = List-inst_decidable_mem_of_lawful_b_eq {0} {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = s10⦄ ⦃i2 = Nat-inst_lawful_b_eq⦄
+  46 s5⦄⦄) (Eq-refl {0} {α = Bool} (Bool-and s9.decide (Bool-not (Bool-beq (List-elem {0} {α = ℕ} ⦃i1 = s10⦄
+  46 s5) true)))) in
+  (≡ᵖ_elim {0} s1 (Option-coded {0} {α = String} ⦃cα = String-coded⦄) s2 s3 (∧ᵖ_left s4 s7 s11), λ x. ¬ᵖ_elim
+  s6 (∧ᵖ_right s4 s7 s11) x.out)
+
+pub inscription_sites : {k : Entry} (h : Membership-mem {0, 0} {α = Entry} {γ = List {0} Entry} ⦃i = List-inst_membership {0}
+    {α = Entry}⦄ inscriptions k) → ◌≡◌ {0} {A = List {0} ℕ} (openings_for k) (opening k)
+inscription_sites {k} h =
+  let s1 : List {0} ℕ = openings_for k in
+  let s2 = inst_decidable_eq_list {0} {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = inst_decidable_eq_nat⦄ in
+  ≡ᵖ_elim {0} (List {0} ℕ) (List-coded {0} {α = ℕ} ⦃cα = ℕ_coded⦄) s1 (opening k) (of_decide-eq_true
+  (Eqᵖ {0} (List {0} ℕ) s1 (opening k)) (s2 s1 (opening k)) ((List-all-eq_true {0} Entry Entry-coded (λ k1. (s2
+  (openings_for k1) (opening k1)).decide) inscriptions).0 titles k h))

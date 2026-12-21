@@ -1,0 +1,23 @@
+from ml.Base.Data use suc, zero, ℕ
+from ml.Base.Explicit use El-coded', Π_coded'
+from ml.Base.Iter use Coded
+from ml.Base.Notation use ◌≤◌
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.Nat.Basic use Nat-le_of_lt
+from ml.Init.Prelude use Fin, Nat-Below, Nat-le_refl, PProd, PUnit-unit, inst_le_nat
+
+abbrev pub Fin-foldr-loop {ℓu_1} : {α : Type ℓu_1} ⦃cα : Coded {ℓu_1} α⦄ (n : ℕ) (f : Fin n → α →
+    α) (i : ℕ) (a : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ i n) (a' : α) → α
+Fin-foldr-loop {α} ⦃cα⦄ n f i a a' =
+  let s1 : ℕ → ℕ → Ω = (inst_le_nat).le in
+  (elim i as (λ t. PProd {ℓu_1, ℓu_1} (El (s1 t n) → α → α) (Nat-Below {ℓu_1} {motive = λ i1. El (s1
+  i1 n) → α → α} ⦃cmotive = λ i1.
+  let s2 : Ω = s1 i1 n in
+  Π_coded' {0, ℓu_1} (El s2) (λ _. α → α) (El-coded' s2) (λ _. Π_coded' {ℓu_1, ℓu_1} α (λ _. α)
+  cα (λ _. cα))⦄ t)) [ zero ↦ record { fst = λ _ a1. a1; snd = PUnit-unit {ℓu_1} } | suc (t → n_ih) ↦ record {
+  fst = λ a1 a2. n_ih.fst (Nat-le_of_lt t n (record { out = a1 })).out (f (record { val = t; is_lt = record { out = a1 } })
+  a2); snd = n_ih } ]).fst a.out a'
+
+abbrev pub Fin-foldr {ℓu_1} : {α : Type ℓu_1} ⦃cα : Coded {ℓu_1} α⦄ (n : ℕ) (f : Fin n → α →
+    α) (init : α) → α
+Fin-foldr {α} ⦃cα⦄ n f init = Fin-foldr-loop {ℓu_1} {α = α} ⦃cα = cα⦄ n f n (Nat-le_refl n) init

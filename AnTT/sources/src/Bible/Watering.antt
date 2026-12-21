@@ -1,0 +1,30 @@
+from ml.Base.Data use true, ℕ
+from ml.Base.Explicit use Eqᵖ, ¬ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Notation use ◌>ᵖ◌, ◌>◌
+from ml.Base.Prop use El, Ω
+from ml.Init.Prelude use Nat-dec_lt, id, inst_decidable_eq_nat, inst_decidable_not, inst_lt_nat, of_decide-eq_true
+from std.Path use ◌≡◌
+
+pub workers : ∥◌∥₁ {0} ((reward : ℕ → ℕ) × ∥◌∥₁ {0} ((planting : ℕ) × ∥◌∥₁ {0}
+    ((watering : ℕ) × ((◌>◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ planting 0) × ((◌>◌ {0} {α = ℕ}
+    ⦃i = inst_lt_nat⦄ watering 0) × (◌≡◌ {0} {A = ℕ} (reward planting) (reward watering) → ⊥))))))
+workers =
+  let s1 : ℕ → ℕ = id {0} {α = ℕ} in
+  let s2 : ℕ = s1 1 in
+  let s3 = ◌>ᵖ◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ in
+  let s4 : ℕ = s1 2 in
+  let s5 : Ω = Eqᵖ {0} ℕ s2 s4 in
+  ∣◌∣₁ (s1, ∣◌∣₁ (1, ∣◌∣₁ (2, (record { out = of_decide-eq_true (s3 1 0) (Nat-dec_lt 0 1)
+  (λ _. true) }, (record { out = of_decide-eq_true (s3 2 0) (Nat-dec_lt 0 2) (λ _. true) }, λ x. ¬ᵖ_elim s5
+  (of_decide-eq_true (◌≢ᵖ◌ {0} {A = ℕ} s2 s4) (inst_decidable_not {p = s5} ⦃dp = inst_decidable_eq_nat
+  s2 s4⦄) (λ _. true)) (≡ᵖ_intro {0} ℕ s2 s4 x))))))
+
+pub hills : (watered grass plants cattle people : Ω) (growth : El watered → (El grass) × El plants) (forCattle : El
+    grass → El cattle) (forPeople : El plants → El people) (rain : El watered) → (El cattle) × El people
+hills watered grass plants cattle people growth forCattle forPeople rain = (forCattle (growth rain).0, forPeople
+  (growth rain).1)
+
+pub garden : (gathered flourishing hungry : Ω) (promise : El gathered → (El flourishing) × (El hungry → ⊥)) →
+    (El gathered → El flourishing) × (El hungry → El gathered → ⊥)
+garden gathered flourishing hungry promise = (λ g. (promise g).0, λ h g. (promise g).1 h)

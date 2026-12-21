@@ -1,0 +1,214 @@
+from ml.Base.Data use suc, ℕ, ℕ_coded
+from ml.Base.Explicit use Eqᵖ, Trueᵖ, ∀ᵖ_elim, ∀ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro
+from ml.Base.Lemmas use Iff-rfl, eq_true
+from ml.Base.Logic use Allᵖ
+from ml.Base.Nat use Nat-add, Nat-ble, Nat-sub
+from ml.Base.Notation use LE, LT, ◌<◌, ◌≤◌
+from ml.Base.Primitives use propext
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.ByteArray.Basic use ByteArray-get
+from ml.Init.Data.Nat.Basic use Nat-zero-add
+from ml.Init.Data.Nat.Order use Nat-inst_is_linear_order
+from ml.Init.Data.Order.Classes use IsLinearOrder-to_is_linear_preorder
+from ml.Init.Data.Order.Lemmas use inst_refl_le_of_is_preorder, le_refl-simp_1
+from ml.Init.Data.String.Bootstrap use String-inst_of_nat_raw
+from ml.Init.Prelude use Char, Char-utf8_size, Decidable, HAdd, HSub, Nat-dec_le-proof_1, Nat-lt_of_lt_of_le, String, String-Pos-Raw, String-Pos-Raw-coded, String-raw_end_pos, String-utf8_byte_size, UInt8, inst_le_nat, inst_lt_nat
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub String-inst_le_raw : LE {0} String-Pos-Raw
+String-inst_le_raw = record { le = λ p₁ p₂. (inst_le_nat).le p₁.byte_idx p₂.byte_idx }
+
+abbrev pub String-Pos-Raw-le_iff : (i₁ : String-Pos-Raw) → (i₂ : String-Pos-Raw) → ◌↔◌ {0, 0} (◌≤◌ {0}
+    {α = String-Pos-Raw} ⦃i = String-inst_le_raw⦄ i₁ i₂) (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄
+    i₁.byte_idx i₂.byte_idx)
+String-Pos-Raw-le_iff = λ i₁. λ i₂.
+  let s1 : Ω = (String-inst_le_raw).le i₁ i₂ in
+  (λ x. record { out = (Iff-rfl {a = s1}).0 x.out }, λ x. record { out = (Iff-rfl {a = s1}).1 x.out })
+
+abbrev pub String-Pos-Raw-le_refl-simp_1_1 : (i₁ : String-Pos-Raw) → (i₂ : String-Pos-Raw) →
+    let s1 : Ω = (String-inst_le_raw).le i₁ i₂ in
+    let s2 : Ω = (inst_le_nat).le i₁.byte_idx i₂.byte_idx in
+    ◌≡◌ {0} {A = Ω} s1 s2
+String-Pos-Raw-le_refl-simp_1_1 = λ i₁. λ i₂.
+  let s1 : Ω = (String-inst_le_raw).le i₁ i₂ in
+  let s2 : Ω = (inst_le_nat).le i₁.byte_idx i₂.byte_idx in
+  propext {a = s1} {b = s2} (λ x. ((String-Pos-Raw-le_iff i₁ i₂).0 (record { out = x })).out, λ x. ((String-Pos-Raw-le_iff
+  i₁ i₂).1 (record { out = x })).out)
+
+abbrev pub String-Pos-Raw-le_refl : (p : String-Pos-Raw) → ◌≤◌ {0} {α = String-Pos-Raw} ⦃i = String-inst_le_raw⦄
+    p p
+String-Pos-Raw-le_refl = λ p. record { out = coe 1 0 (i. El (String-Pos-Raw-le_refl-simp_1_1 p p i)) (coe 1 0 (i. El
+  (le_refl-simp_1 {0} ℕ inst_le_nat (inst_refl_le_of_is_preorder {0} ℕ inst_le_nat (IsLinearOrder-to_is_linear_preorder {0}
+  ℕ inst_le_nat Nat-inst_is_linear_order).to_is_preorder) p.byte_idx i)) ⊤ᵖ_intro) }
+
+abbrev pub String-Pos-Raw-offset_by : (p offset : String-Pos-Raw) → String-Pos-Raw
+String-Pos-Raw-offset_by p offset = record { byte_idx = Nat-add offset.byte_idx p.byte_idx }
+
+abbrev pub String-Pos-Raw-ext-match_1 : (motive : String-Pos-Raw → Ω) (h : String-Pos-Raw) (h_1 : (byteIdx : ℕ) →
+    El (motive (record { byte_idx = byteIdx }))) → El (motive h)
+String-Pos-Raw-ext-match_1 motive h h_1 = h_1 h.byte_idx
+
+abbrev pub String-Pos-Raw-ext : (x : String-Pos-Raw) →
+    let s1 : ℕ = x.byte_idx in
+    (y : String-Pos-Raw) → (byteIdx : ◌≡◌ {0} {A = ℕ} s1 y.byte_idx) → ◌≡◌ {0} {A = String-Pos-Raw}
+    x y
+String-Pos-Raw-ext = λ x.
+  let s1 : ℕ = x.byte_idx in
+  λ y. λ byteIdx. ≡ᵖ_elim {0} String-Pos-Raw String-Pos-Raw-coded x y (∀ᵖ_elim {0} (El (Eqᵖ {0} ℕ
+  s1 y.byte_idx)) (λ _. Eqᵖ {0} String-Pos-Raw x y) (∀ᵖ_elim {0} String-Pos-Raw (λ y1. Allᵖ {0} (El (Eqᵖ {0}
+  ℕ s1 y1.byte_idx)) (λ _. Eqᵖ {0} String-Pos-Raw x y1)) (String-Pos-Raw-ext-match_1 (λ x1. Allᵖ {0} String-Pos-Raw
+  (λ y1. Allᵖ {0} (El (Eqᵖ {0} ℕ x1.byte_idx y1.byte_idx)) (λ _. Eqᵖ {0} String-Pos-Raw x1 y1))) x (λ byteIdx1.
+  let s2 : String-Pos-Raw → Ω = λ y1. Allᵖ {0} (El (Eqᵖ {0} ℕ byteIdx1 y1.byte_idx)) (λ _. Eqᵖ {0}
+  String-Pos-Raw (record { byte_idx = byteIdx1 }) y1) in
+  ∀ᵖ_intro {0} String-Pos-Raw s2 (λ y1. String-Pos-Raw-ext-match_1 s2 y1 (λ byteIdx2. ∀ᵖ_intro {0} (El
+  (Eqᵖ {0} ℕ byteIdx1 byteIdx2)) (λ _. Eqᵖ {0} String-Pos-Raw (record { byte_idx = byteIdx1 }) (record {
+  byte_idx = byteIdx2 })) (λ byteIdx3. ≡ᵖ_intro {0} String-Pos-Raw (record { byte_idx = byteIdx1 }) (record {
+  byte_idx = byteIdx2 }) (λ i. record { byte_idx = ≡ᵖ_elim {0} ℕ ℕ_coded byteIdx1 byteIdx2 byteIdx3 i }))))))
+  y) (≡ᵖ_intro {0} ℕ s1 y.byte_idx byteIdx))
+
+abbrev pub String-Pos-Raw-ext_iff : (x y : String-Pos-Raw) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = String-Pos-Raw}
+    x y) (◌≡◌ {0} {A = ℕ} x.byte_idx y.byte_idx)
+String-Pos-Raw-ext_iff x y = (λ h i. (h i).byte_idx, String-Pos-Raw-ext x y)
+
+abbrev pub String-Pos-Raw-offset_by-zero-simp_1_1 : (x : String-Pos-Raw) → (y : String-Pos-Raw) →
+    let s1 : Ω = Eqᵖ {0} String-Pos-Raw x y in
+    let s2 : Ω = Eqᵖ {0} ℕ x.byte_idx y.byte_idx in
+    ◌≡◌ {0} {A = Ω} s1 s2
+String-Pos-Raw-offset_by-zero-simp_1_1 = λ x. λ y.
+  let s1 : Ω = Eqᵖ {0} String-Pos-Raw x y in
+  let s2 : Ω = Eqᵖ {0} ℕ x.byte_idx y.byte_idx in
+  propext {a = s1} {b = s2} (λ x1. ≡ᵖ_intro {0} ℕ x.byte_idx y.byte_idx ((String-Pos-Raw-ext_iff x y).0 (≡ᵖ_elim {0}
+  String-Pos-Raw String-Pos-Raw-coded x y x1)), λ byteIdx. ≡ᵖ_intro {0} String-Pos-Raw x y ((String-Pos-Raw-ext_iff
+  x y).1 (≡ᵖ_elim {0} ℕ ℕ_coded x.byte_idx y.byte_idx byteIdx)))
+
+abbrev pub String-Pos-Raw-byte_idx-offset_by : (p offset : String-Pos-Raw) → ◌≡◌ {0} {A = ℕ} (String-Pos-Raw-offset_by
+    p offset).byte_idx (Nat-add offset.byte_idx p.byte_idx)
+String-Pos-Raw-byte_idx-offset_by p offset = λ _. (String-Pos-Raw-offset_by p offset).byte_idx
+
+abbrev pub String-Pos-Raw-offset_by-zero :
+    let s1 : String-Pos-Raw = (String-inst_of_nat_raw).of_nat in
+    (p : String-Pos-Raw) →
+    let s2 : String-Pos-Raw = String-Pos-Raw-offset_by p s1 in
+    ◌≡◌ {0} {A = String-Pos-Raw} s2 p
+String-Pos-Raw-offset_by-zero =
+  let s1 : String-Pos-Raw = (String-inst_of_nat_raw).of_nat in
+  λ p.
+  let s2 : String-Pos-Raw = String-Pos-Raw-offset_by p s1 in
+  let s3 : ℕ = p.byte_idx in
+  ≡ᵖ_elim {0} String-Pos-Raw String-Pos-Raw-coded s2 p (coe 1 0 (i. El (String-Pos-Raw-offset_by-zero-simp_1_1
+  s2 p i)) (coe 1 0 (i. El (Eqᵖ {0} ℕ ((coe 0 1 (i1. ◌≡◌ {0} {A = ℕ} s2.byte_idx (Nat-zero-add s3 i1))
+  (String-Pos-Raw-byte_idx-offset_by p s1)) i) s3)) (≡ᵖ_intro {0} ℕ s3 s3 (λ _. s3))))
+
+abbrev pub String-Pos-Raw-eq-zero_iff : (p : String-Pos-Raw) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = String-Pos-Raw}
+    p (String-inst_of_nat_raw).of_nat) (◌≡◌ {0} {A = ℕ} p.byte_idx 0)
+String-Pos-Raw-eq-zero_iff p = String-Pos-Raw-ext_iff p (String-inst_of_nat_raw).of_nat
+
+abbrev pub String-Pos-Raw-eq-zero_iff-simp_1 :
+    let s1 : String-Pos-Raw = (String-inst_of_nat_raw).of_nat in
+    (p : String-Pos-Raw) →
+    let s2 : Ω = Eqᵖ {0} String-Pos-Raw p s1 in
+    let s3 : Ω = Eqᵖ {0} ℕ p.byte_idx 0 in
+    ◌≡◌ {0} {A = Ω} s2 s3
+String-Pos-Raw-eq-zero_iff-simp_1 =
+  let s1 : String-Pos-Raw = (String-inst_of_nat_raw).of_nat in
+  λ p.
+  let s2 : Ω = Eqᵖ {0} String-Pos-Raw p s1 in
+  let s3 : Ω = Eqᵖ {0} ℕ p.byte_idx 0 in
+  propext {a = s2} {b = s3} (λ x. ≡ᵖ_intro {0} ℕ p.byte_idx 0 ((String-Pos-Raw-eq-zero_iff p).0 (≡ᵖ_elim {0}
+  String-Pos-Raw String-Pos-Raw-coded p s1 x)), λ x. ≡ᵖ_intro {0} String-Pos-Raw p s1 ((String-Pos-Raw-eq-zero_iff
+  p).1 (≡ᵖ_elim {0} ℕ ℕ_coded p.byte_idx 0 x)))
+
+abbrev pub String-Pos-Raw-byte_distance : (lo hi : String-Pos-Raw) → ℕ
+String-Pos-Raw-byte_distance lo hi = Nat-sub hi.byte_idx lo.byte_idx
+
+abbrev pub String-inst_lt_raw : LT {0} String-Pos-Raw
+String-inst_lt_raw = record { lt = λ p₁ p₂. (inst_lt_nat).lt p₁.byte_idx p₂.byte_idx }
+
+abbrev pub String-inst_decidable_lt_raw : (p₁ p₂ : String-Pos-Raw) → Decidable ((String-inst_lt_raw).lt p₁
+    p₂)
+String-inst_decidable_lt_raw p₁ p₂ = record { decide = Nat-ble (suc p₁.byte_idx) p₂.byte_idx; reflects_decide = Nat-dec_le-proof_1
+  (suc p₁.byte_idx) p₂.byte_idx }
+
+abbrev pub String-inst_h_sub_raw : HSub {0, 0, 0} String-Pos-Raw String String-Pos-Raw
+String-inst_h_sub_raw = record { h_sub = λ p s. record { byte_idx = Nat-sub p.byte_idx (String-utf8_byte_size s) } }
+
+abbrev pub String-Pos-Raw-offset_by-zero_left-simp_1_1 : (x : String-Pos-Raw) → (y : String-Pos-Raw) →
+    let s1 : Ω = Eqᵖ {0} String-Pos-Raw x y in
+    let s2 : Ω = Eqᵖ {0} ℕ x.byte_idx y.byte_idx in
+    ◌≡◌ {0} {A = Ω} s1 s2
+String-Pos-Raw-offset_by-zero_left-simp_1_1 = λ x. λ y.
+  let s1 : Ω = Eqᵖ {0} String-Pos-Raw x y in
+  let s2 : Ω = Eqᵖ {0} ℕ x.byte_idx y.byte_idx in
+  propext {a = s1} {b = s2} (λ x1. ≡ᵖ_intro {0} ℕ x.byte_idx y.byte_idx ((String-Pos-Raw-ext_iff x y).0 (≡ᵖ_elim {0}
+  String-Pos-Raw String-Pos-Raw-coded x y x1)), λ byteIdx. ≡ᵖ_intro {0} String-Pos-Raw x y ((String-Pos-Raw-ext_iff
+  x y).1 (≡ᵖ_elim {0} ℕ ℕ_coded x.byte_idx y.byte_idx byteIdx)))
+
+abbrev pub String-Pos-Raw-inc : (p : String-Pos-Raw) → String-Pos-Raw
+String-Pos-Raw-inc p = record { byte_idx = Nat-add p.byte_idx 1 }
+
+abbrev pub String-inst_h_add_raw_char : HAdd {0, 0, 0} String-Pos-Raw Char String-Pos-Raw
+String-inst_h_add_raw_char = record { h_add = λ p c. record { byte_idx = Nat-add p.byte_idx (Char-utf8_size c) } }
+
+abbrev pub String-Pos-Raw-offset_by-zero_left :
+    let s1 : String-Pos-Raw = (String-inst_of_nat_raw).of_nat in
+    (p : String-Pos-Raw) →
+    let s2 : String-Pos-Raw = String-Pos-Raw-offset_by s1 p in
+    ◌≡◌ {0} {A = String-Pos-Raw} s2 p
+String-Pos-Raw-offset_by-zero_left =
+  let s1 : String-Pos-Raw = (String-inst_of_nat_raw).of_nat in
+  λ p.
+  let s2 : String-Pos-Raw = String-Pos-Raw-offset_by s1 p in
+  let s3 : ℕ = p.byte_idx in
+  ≡ᵖ_elim {0} String-Pos-Raw String-Pos-Raw-coded s2 p (coe 1 0 (i. El (String-Pos-Raw-offset_by-zero_left-simp_1_1
+  s2 p i)) (coe 1 0 (i. El (Eqᵖ {0} ℕ (String-Pos-Raw-byte_idx-offset_by s1 p i) s3)) (≡ᵖ_intro {0} ℕ
+  (Nat-add s3 0) s3 (λ _. s3))))
+
+abbrev pub String-Pos-Raw-byte_idx-inc : (p : String-Pos-Raw) → ◌≡◌ {0} {A = ℕ} (String-Pos-Raw-inc p).byte_idx
+    (Nat-add p.byte_idx 1)
+String-Pos-Raw-byte_idx-inc p = λ _. (String-Pos-Raw-inc p).byte_idx
+
+abbrev pub String-Pos-Raw-lt_of_lt_of_le-simp_1_1 : (i₁ : String-Pos-Raw) → (i₂ : String-Pos-Raw) →
+    let s1 : Ω = (String-inst_le_raw).le i₁ i₂ in
+    let s2 : Ω = (inst_le_nat).le i₁.byte_idx i₂.byte_idx in
+    ◌≡◌ {0} {A = Ω} s1 s2
+String-Pos-Raw-lt_of_lt_of_le-simp_1_1 = λ i₁. λ i₂.
+  let s1 : Ω = (String-inst_le_raw).le i₁ i₂ in
+  let s2 : Ω = (inst_le_nat).le i₁.byte_idx i₂.byte_idx in
+  propext {a = s1} {b = s2} (λ x. ((String-Pos-Raw-le_iff i₁ i₂).0 (record { out = x })).out, λ x. ((String-Pos-Raw-le_iff
+  i₁ i₂).1 (record { out = x })).out)
+
+abbrev pub String-Pos-Raw-lt_iff : (i₁ : String-Pos-Raw) → (i₂ : String-Pos-Raw) → ◌↔◌ {0, 0} (◌<◌ {0}
+    {α = String-Pos-Raw} ⦃i = String-inst_lt_raw⦄ i₁ i₂) (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄
+    i₁.byte_idx i₂.byte_idx)
+String-Pos-Raw-lt_iff = λ i₁. λ i₂.
+  let s1 : Ω = (String-inst_lt_raw).lt i₁ i₂ in
+  (λ x. record { out = (Iff-rfl {a = s1}).0 x.out }, λ x. record { out = (Iff-rfl {a = s1}).1 x.out })
+
+abbrev pub String-Pos-Raw-lt_of_lt_of_le-simp_1_2 : (i₁ : String-Pos-Raw) → (i₂ : String-Pos-Raw) →
+    let s1 : Ω = (String-inst_lt_raw).lt i₁ i₂ in
+    let s2 : Ω = (inst_lt_nat).lt i₁.byte_idx i₂.byte_idx in
+    ◌≡◌ {0} {A = Ω} s1 s2
+String-Pos-Raw-lt_of_lt_of_le-simp_1_2 = λ i₁. λ i₂.
+  let s1 : Ω = (String-inst_lt_raw).lt i₁ i₂ in
+  let s2 : Ω = (inst_lt_nat).lt i₁.byte_idx i₂.byte_idx in
+  propext {a = s1} {b = s2} (λ x. ((String-Pos-Raw-lt_iff i₁ i₂).0 (record { out = x })).out, λ x. ((String-Pos-Raw-lt_iff
+  i₁ i₂).1 (record { out = x })).out)
+
+abbrev pub String-Pos-Raw-lt_of_lt_of_le :
+    let s1 = ◌<◌ {0} {α = String-Pos-Raw} ⦃i = String-inst_lt_raw⦄ in
+    (a : String-Pos-Raw) → (b : String-Pos-Raw) → (c : String-Pos-Raw) → (a' : s1 a b) → (a'' : ◌≤◌ {0}
+    {α = String-Pos-Raw} ⦃i = String-inst_le_raw⦄ b c) → s1 a c
+String-Pos-Raw-lt_of_lt_of_le =
+  let s1 = ◌<◌ {0} {α = String-Pos-Raw} ⦃i = String-inst_lt_raw⦄ in
+  λ a. λ b. λ c. λ a'. λ a''. record { out = coe 1 0 (i. El (String-Pos-Raw-lt_of_lt_of_le-simp_1_2 a c i))
+  (Nat-lt_of_lt_of_le a.byte_idx b.byte_idx c.byte_idx (record { out = coe 0 1 (i. El (String-Pos-Raw-lt_of_lt_of_le-simp_1_2
+  a b i)) a'.out }) (record { out = coe 0 1 (i. El (String-Pos-Raw-lt_of_lt_of_le-simp_1_1 b c i)) a''.out })).out }
+
+abbrev pub String-get_utf8_byte : (s : String) (p : String-Pos-Raw) (h : ◌<◌ {0} {α = String-Pos-Raw} ⦃i = String-inst_lt_raw⦄
+    p (String-raw_end_pos s)) → UInt8
+String-get_utf8_byte s p h = ByteArray-get s.to_byte_array p.byte_idx (record { out = h.out })
+
+abbrev pub String-Pos-Raw-le_refl-simp_1 : (p : String-Pos-Raw) → ◌≡◌ {0} {A = Ω} ((String-inst_le_raw).le
+    p p) Trueᵖ
+String-Pos-Raw-le_refl-simp_1 p = eq_true {p = (String-inst_le_raw).le p p} (String-Pos-Raw-le_refl p).out

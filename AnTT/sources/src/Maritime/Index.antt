@@ -1,0 +1,343 @@
+from ml.Base.Cases use ex_rec, ex_recᵖ, trunc-prop
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Existsᵖ, Iffᵖ, Σ_coded', ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro
+from ml.Base.Inductive use ind_field, same_field, same_refl
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Iff-rfl
+from ml.Base.Nat use Nat-add, Nat-sub
+from ml.Base.NatLaws use Nat-add-nat, Nat-add-nat_eq, Nat-sub-nat, Nat-sub-nat_eq
+from ml.Base.Notation use Membership
+from ml.Base.Paths use P-funext
+from ml.Base.Primitives use propext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∃ᵖ_of
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, Ref-mk, closed-45c4c6168da1, inst_decidable_eq_ref
+from ml.Canon.Kinds use Bible-Canon-Book
+from ml.Editions.Coverage use contextual
+from ml.Editions.Index use Language-he-con, from_douay, parallel_iff, to_douay
+from ml.Init.Core use inst_lawful_b_eq
+from ml.Init.Data.List.Basic use List-any, List-elem, List-filter, List-head?, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-mem-append_left, List-range
+from ml.Init.Data.List.Lemmas use List-any-eq_true, List-mem-filter, List-mem-map
+from ml.Init.Data.Option.Basic use Option-inst_decidable_eq
+from ml.Init.Meta.Defs use Name-inst_decidable_eq
+from ml.Init.Prelude use BEq, Bool-and, Bool-beq, Decidable, Lean-Name, Lean-Name-coded, List, List-map, Option, Option-coded, Option-some-con, inst_b_eq_of_decidable_eq, inst_decidable_and, ite
+from ml.Init.SimpLemmas use Bool-and_eq_true, decide-eq_true_eq, iff_self
+from ml.Register.Index use Bible-Register-Reading, Bible-Register-Reading-coded, Reading-Claim
+from ml.Register.Root use arguments, mem-on_passages, on_passages
+from ml.Versions.Coverage use Library-proofs
+from ml.Versions.Index use Version, Version-he-con, inst_decidable_eq_version
+from ml.Versions.Search use Library, Library-story
+from ml.Versions.Supplement use Bible-Versions-additional
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+pub record Selection : Type 0 where
+  pub anchor : Bible-Canon-Ref
+  pub stop : ℕ
+  pub verse : ℕ
+  pub model : Lean-Name
+
+abbrev pub Selection-coded : Coded {0} Selection
+Selection-coded =
+  let s1 = ℕ × (ℕ × Lean-Name) in
+  let s2 = Bible-Canon-Ref × s1 in
+  let s3 = Σ_coded' {0, 0} Bible-Canon-Ref (λ _. s1) Bible-Canon-Ref-coded (λ _. Σ_coded' {0, 0} ℕ (λ _. ℕ ×
+  Lean-Name) ℕ_coded (λ _. Σ_coded' {0, 0} ℕ (λ _. Lean-Name) ℕ_coded (λ _. Lean-Name-coded))) in
+  record { code = λ s. ind_field {0, 0} s2 s3 (s.anchor, (s.stop, (s.verse, s.model))); inj = λ s t p. J {0, 0}
+  s2 (s.anchor, (s.stop, (s.verse, s.model))) (λ w _. Id {0} Selection s (record { anchor = w.0; stop = w.1.0;
+  verse = w.1.1.0; model = w.1.1.1 })) (same_refl {0} Selection s) (t.anchor, (t.stop, (t.verse, t.model))) (same_field {0, 0}
+  s2 s3 (s.anchor, (s.stop, (s.verse, s.model))) (t.anchor, (t.stop, (t.verse, t.model))) p) }
+
+abbrev pub Selection-refs : (e : Selection) → List {0} Bible-Canon-Ref
+Selection-refs e = List-map {0, 0} {α = ℕ} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ i. Ref-mk
+  e.anchor.book e.anchor.chapter (Nat-add e.anchor.verse i)) (List-range (Nat-sub (Nat-add e.stop 1) e.anchor.verse))
+
+abbrev pub Selection-supports_iff-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 = s2.mem in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (l : s1) →
+    let s4 : Bool = List-any {ℓu_1} {α = α} ⦃cα = cα⦄ l p in
+    let s5 : Ω = Eqᵖ {0} Bool s4 true in
+    let s6 : α → Ω = λ x. Andᵖ (s3 l x) (Eqᵖ {0} Bool (p x) true) in
+    let s7 : Ω = Existsᵖ {ℓu_1} α s6 in
+    ◌≡◌ {0} {A = Ω} s5 s7
+Selection-supports_iff-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 = s2.mem in
+  λ cα. λ p. λ l.
+  let s4 : Bool = List-any {ℓu_1} {α = α} ⦃cα = cα⦄ l p in
+  let s5 : Ω = Eqᵖ {0} Bool s4 true in
+  let s6 : α → Ω = λ x. Andᵖ (s3 l x) (Eqᵖ {0} Bool (p x) true) in
+  let s7 : Ω = Existsᵖ {ℓu_1} α s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  propext {a = s5} {b = s7} (λ x. ∃ᵖ_intro {ℓu_1, 0} α s6 (λ x1. (s8 l x1) × ◌≡◌ {0} {A = Bool}
+  (p x1) true) (λ x1 x2. ∧ᵖ_intro (s3 l x1) (Eqᵖ {0} Bool (p x1) true) x2.0.out (≡ᵖ_intro {0} Bool (p
+  x1) true x2.1)) ((List-any-eq_true {ℓu_1} α cα p l).0 (≡ᵖ_elim {0} Bool Bool-coded s4 true x)), λ x. ≡ᵖ_intro {0}
+  Bool s4 true ((List-any-eq_true {ℓu_1} α cα p l).1 (∃ᵖ_elim {ℓu_1, 0} α s6 (λ x1. (s8 l x1) × ◌≡◌ {0}
+  {A = Bool} (p x1) true) (λ x1 x2.
+  let s9 : Ω = s3 l x1 in
+  let s10 : Ω = Eqᵖ {0} Bool (p x1) true in
+  (record { out = ∧ᵖ_left s9 s10 x2 }, ≡ᵖ_elim {0} Bool Bool-coded (p x1) true (∧ᵖ_right s9 s10 x2)))
+  x)))
+
+abbrev pub Selection-focus : (e : Selection) → Bible-Canon-Ref
+Selection-focus e = Ref-mk e.anchor.book e.anchor.chapter e.verse
+
+abbrev pub Selection-supports : (e : Selection) → Bool
+Selection-supports e = elim (elim (Option-inst_decidable_eq {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  ⦃i1 = inst_decidable_eq_ref⦄ (List-head? {0} {α = Bible-Canon-Ref} (Selection-refs e)) (Option-some-con e.anchor)).decide as
+  (λ _. Bool) [ false ↦ false | true ↦ Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = closed-45c4c6168da1⦄
+  (Selection-focus e) (Selection-refs e)) true ]) as (λ _. Bool) [ false ↦ false | true ↦ List-any {0} {α = Bible-Register-Reading}
+  ⦃cα = Bible-Register-Reading-coded⦄ (arguments (Selection-focus e)) (λ item. (Name-inst_decidable_eq item.name
+  e.model).decide) ]
+
+abbrev pub Selection-projection : (e : Selection) (d : Library) (lang : Version) → List {0} Bible-Canon-Ref
+Selection-projection e d lang = List-filter {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ (λ s. Bool-beq
+  (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = closed-45c4c6168da1⦄ (Selection-focus e) (to_douay {α = Version}
+  d.texts lang s)) true) (Library-story d lang e.anchor)
+
+abbrev pub Selection-projected-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (as' : s1) →
+    let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+    (x : α) →
+    let s4 : Ω = s2.mem s3 x in
+    let s5 : Ω = s2.mem as' x in
+    let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+    let s7 : Ω = Andᵖ s5 s6 in
+    ◌≡◌ {0} {A = Ω} s4 s7
+Selection-projected-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ p. λ as'.
+  let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+  λ x.
+  let s4 : Ω = s2.mem s3 x in
+  let s5 : Ω = s2.mem as' x in
+  let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+  let s7 : Ω = Andᵖ s5 s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s9 : ◌↔◌ {0, 0} (s8 s3 x) ((s8 as' x) × ◌≡◌ {0} {A = Bool} (p x) true) = List-mem-filter {ℓu_1}
+  α cα p as' x in
+  propext {a = s4} {b = s7} (λ x1.
+  let s10 = s9.0 (record { out = x1 }) in
+  ∧ᵖ_intro s5 s6 s10.0.out (≡ᵖ_intro {0} Bool (p x) true s10.1), λ x1. (s9.1 (record { out = ∧ᵖ_left
+  s5 s6 x1 }, ≡ᵖ_elim {0} Bool Bool-coded (p x) true (∧ᵖ_right s5 s6 x1))).out)
+
+pub Selection-projected : (e : Selection) (d : Library) (lang : Version) (s : Bible-Canon-Ref) → ◌↔◌ {0, 0}
+    (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Selection-projection e d lang) s) ((Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Library-story d lang
+    e.anchor) s) × Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (to_douay {α = Version} d.texts lang s) (Selection-focus e))
+Selection-projected e d lang s =
+  let s2 = List {0} Bible-Canon-Ref in
+  let s3 : Membership {0, 0} Bible-Canon-Ref s2 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s4 : s2 = Library-story d lang e.anchor in
+  let s5 : Ω = s3.mem s4 s in
+  let s6 = to_douay {α = Version} in
+  let s7 : s2 = s6 d.texts lang s in
+  let s8 : Bible-Canon-Ref = Selection-focus e in
+  let s9 : Ω = s3.mem s7 s8 in
+  let s10 : Ω = s3.mem (Selection-projection e d lang) s in
+  let s11 : Ω = Andᵖ s5 s9 in
+  let s12 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s13 : Bible-Canon-Ref → Bool = λ s14. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s12⦄ s8
+  (s6 d.texts lang s14)) true in
+  let s14 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s3.mem (List-filter {0} {α = Bible-Canon-Ref}
+  ⦃cα = Bible-Canon-Ref-coded⦄ s13 s4) s) (Andᵖ s5 (decide-eq_true_eq s9 (List-inst_decidable_mem_of_lawful_b_eq {0}
+  {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = s12⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded inst_decidable_eq_ref⦄ s8 s7) i1))) (Selection-projected-simp_1_2 {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded s13 s4 s)) i) s11)) (coe 1 0 (i. El (iff_self s11 i)) ⊤ᵖ_intro) in
+  (λ x.
+  let s15 = ↔ᵖ_mp s10 s11 s14 x.out in
+  (record { out = ∧ᵖ_left s5 s9 s15 }, record { out = ∧ᵖ_right s5 s9 s15 }), λ x. record { out = ↔ᵖ_mpr
+  s10 s11 s14 (∧ᵖ_intro s5 s9 x.0.out x.1.out) })
+
+pub Selection-supports_iff : (e : Selection) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Selection-supports
+    e) true) ((◌≡◌ {0} {A = Option {0} Bible-Canon-Ref} (List-head? {0} {α = Bible-Canon-Ref} (Selection-refs
+    e)) (Option-some-con e.anchor)) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Selection-refs e) (Selection-focus e)) × ∥◌∥₁ {0}
+    ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+    ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (arguments (Selection-focus e)) item) × ((◌≡◌ {0}
+    {A = Lean-Name} item.name e.model) × Reading-Claim item)))))
+Selection-supports_iff e =
+  let s1 = Option {0} Bible-Canon-Ref in
+  let s2 : List {0} Bible-Canon-Ref = Selection-refs e in
+  let s3 : s1 = List-head? {0} {α = Bible-Canon-Ref} s2 in
+  let s4 : Ω = Eqᵖ {0} s1 s3 (Option-some-con e.anchor) in
+  let s5 : Bible-Canon-Ref = Selection-focus e in
+  let s6 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem s2 s5 in
+  let s7 = Bible-Register-Reading → Ω in
+  let s8 = List {0} Bible-Register-Reading in
+  let s9 : Membership {0, 0} Bible-Register-Reading s8 = List-inst_membership {0} {α = Bible-Register-Reading} in
+  let s10 : s8 = arguments s5 in
+  let s11 : s7 = λ item. Andᵖ (s9.mem s10 item) (Andᵖ (Eqᵖ {0} Lean-Name item.name e.model) item.claim) in
+  let s12 : Ω = Existsᵖ {0} Bible-Register-Reading s11 in
+  let s13 : Ω = Andᵖ s6 s12 in
+  let s14 : Bool = Selection-supports e in
+  let s15 : Ω = Eqᵖ {0} Bool s14 true in
+  let s16 : Ω = Andᵖ s4 s13 in
+  let s17 : Decidable s4 = Option-inst_decidable_eq {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  ⦃i1 = inst_decidable_eq_ref⦄ s3 (Option-some-con e.anchor) in
+  let s18 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s19 : Bool = Bool-and s17.decide (Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s18⦄ s5 s2) true) in
+  let s20 : Bool = List-any {0} {α = Bible-Register-Reading} ⦃cα = Bible-Register-Reading-coded⦄ s10 (λ item. (Name-inst_decidable_eq
+  item.name e.model).decide) in
+  let s21 : Ω = Andᵖ s4 s6 in
+  let s22 : s7 = λ item. Andᵖ (s9.mem s10 item) (Eqᵖ {0} Lean-Name item.name e.model) in
+  let s23 : Ω = Existsᵖ {0} Bible-Register-Reading s22 in
+  let s24 : Ω = Andᵖ s21 s23 in
+  let s25 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Eqᵖ {0} Bool (Bool-and s19 s20) true)
+  (Andᵖ (decide-eq_true_eq s21 (inst_decidable_and {p = s4} {q = s6} ⦃dp = s17⦄ ⦃dq = List-inst_decidable_mem_of_lawful_b_eq {0}
+  {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = s18⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded inst_decidable_eq_ref⦄ s5 s2⦄) i1) ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Eqᵖ {0}
+  Bool s20 true) (Existsᵖ {0} Bible-Register-Reading (λ x. Andᵖ (s9.mem s10 x) (decide-eq_true_eq (Eqᵖ {0}
+  Lean-Name x.name e.model) (Name-inst_decidable_eq x.name e.model) i2)))) (Selection-supports_iff-simp_1_2 {0}
+  Bible-Register-Reading Bible-Register-Reading-coded (λ item. (Name-inst_decidable_eq item.name e.model).decide)
+  s10)) i1))) (Bool-and_eq_true s19 s20)) i) s16)) (↔ᵖ_intro s24 s16 (λ a.
+  let s26 : El s21 = ∧ᵖ_left s21 s23 a in
+  ex_recᵖ {0, 0} Bible-Register-Reading s22 (El s16) (λ x _ _. x) (∧ᵖ_right s21 s23 a) (λ x h.
+  let s27 : Ω = s9.mem s10 x in
+  let s28 : Ω = Eqᵖ {0} Lean-Name x.name e.model in
+  ∧ᵖ_intro s4 s13 (∧ᵖ_left s4 s6 s26) (∧ᵖ_intro s6 s12 (∧ᵖ_right s4 s6 s26) (∃ᵖ_of {0} Bible-Register-Reading
+  s11 x (∧ᵖ_intro s27 (Andᵖ s28 x.claim) (∧ᵖ_left s27 s28 h) (∧ᵖ_intro s28 x.claim (∧ᵖ_right s27
+  s28 h) x.proof)))))) (λ a.
+  let s26 : El s13 = ∧ᵖ_right s4 s13 a in
+  ex_recᵖ {0, 0} Bible-Register-Reading s11 (El s24) (λ x _ _. x) (∧ᵖ_right s6 s12 s26) (λ x h.
+  let s27 : Ω = s9.mem s10 x in
+  let s28 : Ω = Eqᵖ {0} Lean-Name x.name e.model in
+  let s29 : Ω = Andᵖ s28 x.claim in
+  ∧ᵖ_intro s21 s23 (∧ᵖ_intro s4 s6 (∧ᵖ_left s4 s13 a) (∧ᵖ_left s6 s12 s26)) (∃ᵖ_of {0} Bible-Register-Reading
+  s22 x (∧ᵖ_intro s27 s28 (∧ᵖ_left s27 s29 h) (∧ᵖ_left s28 x.claim (∧ᵖ_right s27 s29 h))))))) in
+  let s26 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s8} ⦃i = s9⦄ in
+  (λ x.
+  let s27 = ↔ᵖ_mp s15 s16 s25 (≡ᵖ_intro {0} Bool s14 true x) in
+  let s28 = ∧ᵖ_right s4 s13 s27 in
+  (≡ᵖ_elim {0} s1 (Option-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄) s3 (Option-some-con
+  e.anchor) (∧ᵖ_left s4 s13 s27), (record { out = ∧ᵖ_left s6 s12 s28 }, ∃ᵖ_elim {0, 0} Bible-Register-Reading
+  s11 (λ item. (s26 s10 item) × ((◌≡◌ {0} {A = Lean-Name} item.name e.model) × Reading-Claim item)) (λ item x1.
+  let s29 : Ω = s9.mem s10 item in
+  let s30 : Ω = Eqᵖ {0} Lean-Name item.name e.model in
+  let s31 : Ω = Andᵖ s30 item.claim in
+  let s32 = ∧ᵖ_right s29 s31 x1 in
+  (record { out = ∧ᵖ_left s29 s31 x1 }, (≡ᵖ_elim {0} Lean-Name Lean-Name-coded item.name e.model (∧ᵖ_left
+  s30 item.claim s32), record { out = ∧ᵖ_right s30 item.claim s32 }))) (∧ᵖ_right s6 s12 s28))), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s14 true (↔ᵖ_mpr s15 s16 s25 (∧ᵖ_intro s4 s13 (≡ᵖ_intro {0} s1 s3 (Option-some-con
+  e.anchor) x.0) (∧ᵖ_intro s6 s12 x.1.0.out (∃ᵖ_intro {0, 0} Bible-Register-Reading s11 (λ item. (s26 s10
+  item) × ((◌≡◌ {0} {A = Lean-Name} item.name e.model) × Reading-Claim item)) (λ item x1.
+  let s27 : Ω = Eqᵖ {0} Lean-Name item.name e.model in
+  ∧ᵖ_intro (s9.mem s10 item) (Andᵖ s27 item.claim) x1.0.out (∧ᵖ_intro s27 item.claim (≡ᵖ_intro {0}
+  Lean-Name item.name e.model x1.1.0) x1.1.1.out)) x.1.1)))))
+
+pub Selection-shared-argument : {e : Selection} {d : Library} {lang : Version} {s : Bible-Canon-Ref} (valid : ◌≡◌ {0}
+    {A = Bool} (Selection-supports e) true) (site : Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Selection-projection e d lang) s) →
+    (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Library-story d lang e.anchor) s) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (Library-proofs d lang s) item) × ((Membership-mem {0, 0} {α = Bible-Register-Reading}
+    {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (arguments
+    (Selection-focus e)) item) × ((◌≡◌ {0} {A = Lean-Name} item.name e.model) × Reading-Claim item))))
+Selection-shared-argument {e} {d} {lang} {s} valid site =
+  let s2 = List {0} Bible-Register-Reading in
+  let s3 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s2} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ in
+  let s4 : Bible-Canon-Ref = Selection-focus e in
+  let s5 : s2 = arguments s4 in
+  let s6 = List {0} Bible-Canon-Ref in
+  let s7 = (item : Bible-Register-Reading) × ((s3 (Library-proofs d lang s) item) × ((s3 s5 item) × ((◌≡◌ {0}
+  {A = Lean-Name} item.name e.model) × Reading-Claim item))) in
+  let s8 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s9 = List-map {0, 0} {α = s8} {β = Bible-Register-Reading} ⦃cβ = Bible-Register-Reading-coded⦄ in
+  let s10 : s6 = to_douay {α = Version} d.texts lang s in
+  let s11 : List {0} s8 = on_passages s10 in
+  ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s3 s5 item) × ((◌≡◌ {0} {A = Lean-Name} item.name e.model) ×
+  Reading-Claim item)) ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s6} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Ref}⦄ (Library-story d lang e.anchor) s) × ∥◌∥₁ {0} s7) (λ u v i. (u.0, trunc-prop {0}
+  s7 u.1 v.1 i)) ((Selection-supports_iff e).0 valid).1.1 (λ item h. (((Selection-projected e d lang s).0 site).0,
+  ∣◌∣₁ (item, (List-mem-append_left {0} Bible-Register-Reading Bible-Register-Reading-coded item (s9 (λ a. a.1)
+  s11) (ite {0} {α = s2} (Eqᵖ {0} Version lang Version-he-con) ⦃h = inst_decidable_eq_version lang Version-he-con⦄
+  (s9 (λ a. a.1) (contextual Language-he-con s)) (Bible-Versions-additional lang s)) ((List-mem-map {0, 0} s8 (Prod-coded {0, 0}
+  Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading ⦃cβ = Bible-Register-Reading-coded⦄)
+  Bible-Register-Reading Bible-Register-Reading-coded item (λ a. a.1) s11).1 (∣◌∣₁ (record { 0 = s4; 1 = item },
+  ((mem-on_passages s10 s4 item).1 (((Selection-projected e d lang s).0 site).1, h.0), λ _. item)))), (h.0, (h.1.0,
+  h.1.1))))))
+
+pub Selection-reciprocal : (e : Selection) (d : Library) (lang : Version) (s : Bible-Canon-Ref) → ◌↔◌ {0, 0}
+    (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Selection-projection e d lang) s) ((Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Library-story d lang
+    e.anchor) s) × Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (from_douay {α = Version} d.texts lang (Selection-focus e)) s)
+Selection-reciprocal e d lang s =
+  let s2 = List {0} Bible-Canon-Ref in
+  let s3 : Membership {0, 0} Bible-Canon-Ref s2 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s4 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s2} ⦃i = s3⦄ in
+  let s5 : s2 = Library-story d lang e.anchor in
+  let s6 : Ω = s3.mem s5 s in
+  let s7 : Bible-Canon-Ref = Selection-focus e in
+  let s8 : s2 = from_douay {α = Version} d.texts lang s7 in
+  let s9 : Ω = s3.mem s8 s in
+  let s10 : s2 = Selection-projection e d lang in
+  let s11 : Ω = s3.mem s10 s in
+  let s12 : Ω = Andᵖ s6 s9 in
+  let s13 : s2 = to_douay {α = Version} d.texts lang s in
+  let s14 : Ω = s3.mem s13 s7 in
+  let s15 : Ω = Andᵖ s6 s14 in
+  let s16 = s4 s13 s7 in
+  let s17 : ◌↔◌ {0, 0} (s4 s10 s) ((s4 s5 s) × s16) = Selection-projected e d lang s in
+  let s18 : ◌↔◌ {0, 0} (s4 s8 s) s16 = parallel_iff Version d.texts lang s s7 in
+  let s19 = coe 1 0 (i. El (Iffᵖ (propext {a = s11} {b = s15} (λ a.
+  let s20 = s17.0 (record { out = a }) in
+  ∧ᵖ_intro s6 s14 s20.0.out s20.1.out, λ x. (s17.1 (record { out = ∧ᵖ_left s6 s14 x }, record { out = ∧ᵖ_right
+  s6 s14 x })).out) i) s12)) (coe 1 0 (i. El (Iffᵖ s15 (Andᵖ s6 (propext {a = s9} {b = s14} (λ x. (s18.0 (record {
+  out = x })).out, λ x. (s18.1 (record { out = x })).out) i)))) (↔ᵖ_intro s15 s15 (Iff-rfl {a = s15}).0 (Iff-rfl
+  {a = s15}).1)) in
+  (λ x.
+  let s20 = ↔ᵖ_mp s11 s12 s19 x.out in
+  (record { out = ∧ᵖ_left s6 s9 s20 }, record { out = ∧ᵖ_right s6 s9 s20 }), λ x. record { out = ↔ᵖ_mpr
+  s11 s12 s19 (∧ᵖ_intro s6 s9 x.0.out x.1.out) })
+
+abbrev pub Selection-refs-nat : (e : Selection) → List {0} Bible-Canon-Ref
+Selection-refs-nat e = List-map {0, 0} {α = ℕ} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ i. Ref-mk
+  e.anchor.book e.anchor.chapter (Nat-add-nat e.anchor.verse i)) (List-range (Nat-sub-nat (Nat-add-nat e.stop 1)
+  e.anchor.verse))
+
+abbrev pub Selection-refs-nat_eq :
+    let s1 = List {0} Bible-Canon-Ref in
+    ◌≡◌ {0} {A = Selection → s1} Selection-refs Selection-refs-nat
+Selection-refs-nat_eq =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 = List-map {0, 0} {α = ℕ} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ in
+  let s3 = List {0} ℕ in
+  let s4 = ℕ → ℕ → ℕ in
+  P-funext {0, 0} Selection (λ _. s1) (λ e. s2 (λ i. Ref-mk e.anchor.book e.anchor.chapter (Nat-add e.anchor.verse
+  i)) (List-range (Nat-sub (Nat-add e.stop 1) e.anchor.verse))) (λ e. s2 (λ i. Ref-mk e.anchor.book e.anchor.chapter
+  (Nat-add-nat e.anchor.verse i)) (List-range (Nat-sub-nat (Nat-add-nat e.stop 1) e.anchor.verse))) (λ e.
+  let s5 : Bible-Canon-Book = e.anchor.book in
+  let s6 : ℕ = e.anchor.chapter in
+  let s7 : ℕ = e.anchor.verse in
+  let s8 : ℕ = Nat-sub (Nat-add e.stop 1) s7 in
+  let s9 : s3 = List-range s8 in
+  let s10 : ℕ = Nat-add-nat e.stop 1 in
+  let s11 : ℕ = Nat-sub-nat s10 s7 in
+  let s12 : s3 = List-range s11 in
+  let a : ◌≡◌ {0} {A = s1} (s2 (λ i. Ref-mk s5 s6 (Nat-add s7 i)) s9) (s2 (λ i. Ref-mk s5 s6 (Nat-add-nat
+  s7 i)) s12) = λ i.
+  let x : ℕ → Bible-Canon-Ref = P-funext {0, 0} ℕ (λ _. Bible-Canon-Ref) (λ i1. Ref-mk s5 s6 (Nat-add s7
+  i1)) (λ i1. Ref-mk s5 s6 (Nat-add-nat s7 i1)) (λ i1.
+  let s13 : ℕ = Nat-add s7 i1 in
+  let s14 : ℕ = Nat-add-nat s7 i1 in
+  let a1 : ◌≡◌ {0} {A = Bible-Canon-Ref} (Ref-mk s5 s6 s13) (Ref-mk s5 s6 s14) = λ i2.
+  let x1 : ℕ = (let a2 : ◌≡◌ {0} {A = ℕ} s13 s14 = λ i3.
+  let x2 : s4 = Nat-add-nat_eq i3 in x2 s7 i1 in a2) i2 in Ref-mk s5 s6 x1 in a1) i in
+  let x1 : s3 = (let a1 : ◌≡◌ {0} {A = s3} s9 s12 = λ i1.
+  let x2 : ℕ = (let a2 : ◌≡◌ {0} {A = ℕ} s8 s11 = λ i2.
+  let x3 : s4 = Nat-sub-nat_eq i2 in
+  let x4 : ℕ = (let a3 : ◌≡◌ {0} {A = ℕ} (Nat-add e.stop 1) s10 = λ i3.
+  let x5 : s4 = Nat-add-nat_eq i3 in x5 e.stop 1 in a3) i2 in x3 x4 s7 in a2) i1 in List-range x2 in a1) i in s2
+  x x1 in a)

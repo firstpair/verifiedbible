@@ -1,0 +1,40 @@
+from ml.Base.Cases use ex_rec
+from ml.Base.Data use ℕ
+from ml.Base.Iter use Coded
+from ml.Base.Notation use ◌<◌
+from ml.Base.Primitives use Or-inr
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.Nat.Basic use Nat-ne_of_lt
+from ml.Init.Prelude use inst_lt_nat
+from std.Logic use ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub inclination : {Time : Type 0} ⦃cTime : Coded {0} Time⦄ (inclined repeatFlood : Time → Ω) (before after : Time)
+    (earlier : El (inclined before)) (later : El (inclined after)) (promise : El (repeatFlood after) → ⊥) →
+    (El (inclined before)) × (((before1 : Time) → El (inclined before1) → El (repeatFlood before1)) → ⊥)
+inclination {Time} ⦃cTime⦄ inclined repeatFlood before after earlier later promise = (earlier, λ rule. promise
+  (rule after later))
+
+pub Bible-Covenant-generations : {Person : Type 0} ⦃cPerson : Coded {0} Person⦄ (present descendant' included : Person →
+    Ω) (scope : (p : Person) → ◌∨₁◌ {0, 0} (El (present p)) (El (descendant' p)) → El (included p))
+    (future : ∥◌∥₁ {0} ((p : Person) × ((El (descendant' p)) × (El (present p) → ⊥)))) → ((p : Person) →
+    El (included p) → El (present p)) → ⊥
+Bible-Covenant-generations {Person} ⦃cPerson⦄ present descendant' included scope future = ex_rec {0, 0, 0} Person
+  (λ p. (El (descendant' p)) × (El (present p) → ⊥)) (((p : Person) → El (included p) → El (present p)) →
+  ⊥) (λ x _ _. x) future (λ p h restriction. h.1 (restriction p (scope p (Or-inr {a = present p} {b = descendant'
+  p} h.0))))
+
+pub Bible-Covenant-bow : {Occasion : Type 0} ⦃cOccasion : Coded {0} Occasion⦄ (cloud sign seen remembered : Occasion →
+    Ω) (appears : (t : Occasion) → El (cloud t) → El (sign t)) (visible : (t : Occasion) → El (sign t) →
+    El (seen t)) (remember' : (t : Occasion) → El (seen t) → El (remembered t)) (t : Occasion) (a : El (cloud
+    t)) → (El (sign t)) × El (remembered t)
+Bible-Covenant-bow {Occasion} ⦃cOccasion⦄ cloud sign seen remembered appears visible remember' t a = (appears
+  t a, remember' t (visible t (appears t a)))
+
+pub surprise : {Event : Type 0} ⦃cEvent : Coded {0} Event⦄ (unexpected : Event → Ω) (date : Event → ℕ)
+    (flood coming : Event) (past : El (unexpected flood)) (comparison' : El (unexpected flood) → El (unexpected
+    coming)) (later : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (date flood) (date coming)) → (El (unexpected
+    coming)) × (((flood1 : Event) → (coming1 : Event) → El (unexpected flood1) → El (unexpected coming1) →
+    ◌≡◌ {0} {A = ℕ} (date flood1) (date coming1)) → ⊥)
+surprise {Event} ⦃cEvent⦄ unexpected date flood coming past comparison' later = (comparison' past, λ same. Nat-ne_of_lt
+  (date flood) (date coming) later (same flood coming past (comparison' past)))

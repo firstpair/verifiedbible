@@ -1,0 +1,68 @@
+from ml.Base.Cases use ex_rec
+from ml.Base.Explicit use Andᵖ, Falseᵖ, Notᵖ, ¬ᵖ_elim, ∧ᵖ_left, ∧ᵖ_right, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use False-elim⁰
+from ml.Base.Prop use El, Ω
+from ml.Init.Prelude use id
+
+pub place : (localMeal chosen offering : Ω) (eat : El localMeal) (restriction : El offering → El chosen) (elsewhere : El
+    chosen → ⊥) → (El localMeal) × (El offering → ⊥)
+place localMeal chosen offering eat restriction elsewhere = (eat, λ h. elsewhere (restriction h))
+
+pub signs : {A : Type 0} ⦃cA : Coded {0} A⦄ (hoof cud : A → Ω) (first : ∥◌∥₁ {0} ((x : A) × ((El
+    (hoof x)) × (El (cud x) → ⊥)))) (second : ∥◌∥₁ {0} ((x : A) × ((El (cud x)) × (El (hoof x) →
+    ⊥)))) → (((x : A) → El (hoof x) → (El (hoof x)) × El (cud x)) → ⊥) × (((x : A) → El (cud x) →
+    (El (hoof x)) × El (cud x)) → ⊥)
+signs {A} ⦃cA⦄ hoof cud first second =
+  let s1 = (((x : A) → El (hoof x) → (El (hoof x)) × El (cud x)) → ⊥) × (((x : A) → El (cud x) → (El
+  (hoof x)) × El (cud x)) → ⊥) in
+  ex_rec {0, 0, 0} A (λ x. (El (hoof x)) × (El (cud x) → ⊥)) s1 (λ x _ _. x) first (λ x h. ex_rec {0, 0, 0}
+  A (λ x1. (El (cud x1)) × (El (hoof x1) → ⊥)) s1 (λ x1 _ _. x1) second (λ y h1. (λ all. h.1 (all x h.0).1,
+  λ all. h1.1 (all y h1.0).0)))
+
+pub converse : ∥◌∥₁ {0} ((turn : Ω) × ∥◌∥₁ {0} ((rain : Ω) × ∥◌∥₁ {0} ((harvest : Ω) ×
+    ((El turn → (El rain → ⊥) × (El harvest → ⊥)) × ((El rain → ⊥) × ((El harvest → ⊥) × (El
+    turn → ⊥)))))))
+converse =
+  let s1 : Ω = Notᵖ Falseᵖ in
+  let s2 = id {0} {α = ⊥} in
+  ∣◌∣₁ (Falseᵖ, ∣◌∣₁ (Falseᵖ, ∣◌∣₁ (Falseᵖ, (λ a.
+  let s3 = False-elim⁰ {C = Andᵖ s1 s1} (⊥ᵖ_elim a) in
+  (¬ᵖ_elim Falseᵖ (∧ᵖ_left s1 s1 s3), ¬ᵖ_elim Falseᵖ (∧ᵖ_right s1 s1 s3)), (λ a. s2 (⊥ᵖ_elim
+  a), (λ a. s2 (⊥ᵖ_elim a), λ a. s2 (⊥ᵖ_elim a)))))))
+
+pub distance : (far convert carry purchase meal : Ω) (difficulty : El far) (exchange : El far → El convert) (journey : El
+    convert → El carry) (market : El carry → El purchase) (table : El purchase → El meal) → (El carry) ×
+    El meal
+distance far convert carry purchase meal difficulty exchange journey market table = let moved : El carry = journey
+  (exchange difficulty) in (moved, table (market moved))
+
+pub precedent : {A : Type 0} ⦃cA : Coded {0} A⦄ (observed permitted : A → Ω) (caseFound : ∥◌∥₁ {0}
+    ((x : A) × ((El (observed x)) × (El (permitted x) → ⊥)))) → ((x : A) → El (observed x) → El (permitted
+    x)) → ⊥
+precedent {A} ⦃cA⦄ observed permitted caseFound = ex_rec {0, 0, 0} A (λ x. (El (observed x)) × (El (permitted
+  x) → ⊥)) (((x : A) → El (observed x) → El (permitted x)) → ⊥) (λ x _ _. x) caseFound (λ x h all. h.1
+  (all x h.0))
+
+pub seasons : (obey early late : Ω) (promise : El obey → (El early) × El late) → (El obey → El late) ×
+    ((El late → ⊥) → El obey → ⊥)
+seasons obey early late promise = (λ h. (promise h).1, λ lacking h. lacking (promise h).1)
+
+pub portion : {P : Type 0} ⦃cP : Coded {0} P⦄ (levite land eats : P → Ω) (l : P) (member : El (levite l))
+    (assignment : (p : P) → El (levite p) → El (land p) → ⊥) (provision : (l1 : P) → El (levite l1) →
+    El (eats l1)) → (El (eats l)) × ((El (land l) → ⊥) × (((l1 : P) → El (eats l1) → El (land l1)) →
+    ⊥))
+portion {P} ⦃cP⦄ levite land eats l member assignment provision = let meal : El (eats l) = provision l member in
+  let noLand : El (land l) → ⊥ = assignment l member in (meal, (noLand, λ claim. noLand (claim l meal)))
+
+pub alternatives : (obey turn : Ω) → ((El obey) × ((El obey → ⊥) × El turn)) → ⊥
+alternatives obey turn = λ h. h.1.0 h.0
+
+pub strangers : (onceStrangers : Ω) {P : Type 0} ⦃cP : Coded {0} P⦄ (stranger owedCare : P → Ω) (memory' : El
+    onceStrangers) (rule : El onceStrangers → (x : P) → El (stranger x) → El (owedCare x)) (p : P) (a : El
+    (stranger p)) → El (owedCare p)
+strangers onceStrangers {P} ⦃cP⦄ stranger owedCare memory' rule p a = rule memory' p a
+
+pub crossing : (faithful possess cross observe : Ω) (promise : El faithful → El possess) (h : El cross → El
+    observe) (h' : (El faithful) × El cross) → (El possess) × El observe
+crossing faithful possess cross observe promise h h' = (promise h'.0, h h'.1)

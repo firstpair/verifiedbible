@@ -1,0 +1,678 @@
+from ml.Base.Cases use ex_rec
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Existsᵖ, Iffᵖ, ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-symm, Iff-rfl
+from ml.Base.Notation use Membership
+from ml.Base.Primitives use And-intro, Eq-refl, Exists-intro, propext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∃ᵖ_of
+from ml.Bible.Catalog use Bible-Catalog-selah
+from ml.Bible.PausesInThePsalms use Bible-PausesInThePsalms-cue, sites
+from ml.Canon.Base use Bible-Canon-Key, closed-56bea7c0ebeb, inst_decidable_eq_key
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, Bible-Canon-by_name, Bible-Canon-by_name-eq_1, Bible-Canon-by_water, Corpus, Verse, Verse-coded, closed-fc70650795e4, inst_decidable_eq_ref, lookup, mem-select, select
+from ml.Canon.Keys use Key-selah
+from ml.Canon.Kinds use Bible-Canon-Book, Bible-Canon-Book-coded, Book-psa-con, Topic, inst_decidable_eq_book, inst_decidable_eq_topic
+from ml.Canon.Library use Bible-Canon-library
+from ml.Citations.Directory use citations_psa
+from ml.Citations.Index use Citation, Citation-coded
+from ml.Citations.Root use at_hebrew, mem-at_hebrew
+from ml.Init.Core use inst_lawful_b_eq, inst_lawful_b_eq_string
+from ml.Init.Data.List.Basic use List-all, List-elem, List-filter, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership
+from ml.Init.Data.List.Lemmas use List-all-eq_true, List-contains-eq-mem, List-map-map, List-map_congr_left, List-mem-filter, List-mem-filter-simp_1, List-mem-map, List-mem-map-simp_1
+from ml.Init.Data.Option.Basic use Option-any
+from ml.Init.Data.Option.Lemmas use Option-any-eq_true
+from ml.Init.Prelude use BEq, Bool-beq, Decidable, Function-comp, List, List-coded, List-cons-con, List-map, List-nil-con, Option, Option-coded, Option-some-con, String, String-coded, inst_b_eq_of_decidable_eq, inst_decidable_eq_bool, inst_decidable_eq_list, inst_decidable_eq_string, of_decide-eq_true
+from ml.Init.SimpLemmas use and_assoc, decide-eq_true_eq, iff_self
+from ml.Psalter.Coverage use douay, mem-douay
+from ml.Psalter.Images use Bible-Psalter-images
+from ml.Psalter.Index use Bible-Psalter-Image, Bible-Psalter-Image-coded, Bible-Psalter-Line, Bible-Psalter-Line-coded, Bible-Psalter-parallels, Bible-Psalter-ps, Bible-Psalter-verses, Edition, Edition-he-con
+from ml.Psalter.Quotations use Bible-Psalter-locations, in_directory, quotation_parallel
+from ml.Psalter.Readings use Bible-Psalter-marked, Line-closing, Line-marker, all-pauses
+from ml.Psalter.Verses use Bible-Psalter-book, Bible-Psalter-rows
+from ml.Psalter.Waters use water_topic
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub Bible-Psalter-matching : (predicate : Verse → Bool) → List {0} Bible-Canon-Ref
+Bible-Psalter-matching predicate = List-filter {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ (λ r. Option-any {0}
+  {α = Verse} predicate (lookup Bible-Canon-library r)) (douay Bible-Canon-library)
+
+abbrev pub pauses : List {0} Bible-Canon-Ref
+pauses = Bible-Psalter-matching (λ v. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = closed-56bea7c0ebeb⦄
+  Key-selah v.names) true)
+
+abbrev pub Bible-Psalter-cues : List {0} Bible-Canon-Ref
+Bible-Psalter-cues = List-map {0, 0} {α = Prod {0, 0} ℕ ℕ} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄
+  (λ p. Bible-Psalter-ps p.0 p.1) (sites Bible-Catalog-selah)
+
+pub indexed_marks-proof_1_1 : El (Eqᵖ {0} (List {0} Bible-Canon-Ref) pauses Bible-Psalter-cues)
+indexed_marks-proof_1_1 =
+  let s1 : Ω = Eqᵖ {0} (List {0} Bible-Canon-Ref) pauses Bible-Psalter-cues in
+  let s2 : Decidable s1 = inst_decidable_eq_list {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = inst_decidable_eq_ref⦄
+  pauses Bible-Psalter-cues in
+  of_decide-eq_true s1 s2 (Eq-refl {0} {α = Bool} s2.decide)
+
+pub indexed_marks : ◌≡◌ {0} {A = List {0} Bible-Canon-Ref} pauses Bible-Psalter-cues
+indexed_marks = ≡ᵖ_elim {0} (List {0} Bible-Canon-Ref) (List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄)
+  pauses Bible-Psalter-cues indexed_marks-proof_1_1
+
+pub all-selah-proof_1_2 : El (Eqᵖ {0} Bool (List-all {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄
+    (Bible-Psalter-marked Bible-Catalog-selah) (λ m. (inst_decidable_eq_book (Line-closing m).book Book-psa-con).decide))
+    true)
+all-selah-proof_1_2 =
+  let s1 : Bool = List-all {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄ (Bible-Psalter-marked
+  Bible-Catalog-selah) (λ m. (inst_decidable_eq_book (Line-closing m).book Book-psa-con).decide) in
+  of_decide-eq_true (Eqᵖ {0} Bool s1 true) (inst_decidable_eq_bool s1 true) (Eq-refl {0} {α = Bool} (Bool-beq
+  s1 true))
+
+abbrev pub Bible-Psalter-mem-matching-match_1_8 :
+    let s1 = Option {0} Verse in
+    (predicate : Verse → Bool) → (r : Bible-Canon-Ref) →
+    let s2 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+    let s3 : s1 = lookup Bible-Canon-library r in
+    let s4 : Verse → Ω = λ y. Andᵖ (Eqᵖ {0} s1 s3 (Option-some-con y)) (Eqᵖ {0} Bool (predicate y) true) in
+    let s5 : Ω = Existsᵖ {0} Verse s4 in
+    let s6 = ◌≡◌ {0} {A = Bible-Canon-Book} r.book Book-psa-con in
+    (motive : El (Andᵖ s2 s5) → Ω) → (x : s6 × ∥◌∥₁ {0} ((y : Verse) × ((◌≡◌ {0} {A = s1}
+    s3 (Option-some-con y)) × ◌≡◌ {0} {A = Bool} (predicate y) true))) →
+    let s7 = El (motive (∧ᵖ_intro s2 s5 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con x.0) (∃ᵖ_intro {0, 0}
+    Verse s4 (λ y. (◌≡◌ {0} {A = s1} s3 (Option-some-con y)) × ◌≡◌ {0} {A = Bool} (predicate y) true)
+    (λ y x1. ∧ᵖ_intro (Eqᵖ {0} s1 s3 (Option-some-con y)) (Eqᵖ {0} Bool (predicate y) true) (≡ᵖ_intro {0}
+    s1 s3 (Option-some-con y) x1.0) (≡ᵖ_intro {0} Bool (predicate y) true x1.1)) x.1))) in
+    (h_1 : (b : s6) → (l : Verse) →
+    let s8 : Ω = Eqᵖ {0} s1 s3 (Option-some-con l) in
+    let s9 : Ω = Eqᵖ {0} Bool (predicate l) true in
+    (h : ◌≡◌ {0} {A = s1} s3 (Option-some-con l)) → (ok : ◌≡◌ {0} {A = Bool} (predicate l) true) →
+    let s10 : (El s8) × El s9 = And-intro {a = s8} {b = s9} (≡ᵖ_intro {0} s1 s3 (Option-some-con l) h) (≡ᵖ_intro {0}
+    Bool (predicate l) true ok) in
+    let s11 : (El s2) × El s5 = And-intro {a = s2} {b = s5} (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con
+    b) (∃ᵖ_intro {0, 0} Verse s4 (λ y. El (Andᵖ (Eqᵖ {0} s1 s3 (Option-some-con y)) (Eqᵖ {0} Bool (predicate
+    y) true))) (λ _ x1. x1) (Exists-intro {0} {α = Verse} {p = s4} l (∧ᵖ_intro s8 s9 s10.0 s10.1))) in
+    El (motive (∧ᵖ_intro s2 s5 s11.0 s11.1))) → s7
+Bible-Psalter-mem-matching-match_1_8 =
+  let s1 = Option {0} Verse in
+  λ predicate. λ r.
+  let s2 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+  let s3 : s1 = lookup Bible-Canon-library r in
+  let s4 : Verse → Ω = λ y. Andᵖ (Eqᵖ {0} s1 s3 (Option-some-con y)) (Eqᵖ {0} Bool (predicate y) true) in
+  let s5 : Ω = Existsᵖ {0} Verse s4 in
+  let s6 = ◌≡◌ {0} {A = Bible-Canon-Book} r.book Book-psa-con in
+  λ motive. λ x.
+  let s7 = El (motive (∧ᵖ_intro s2 s5 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con x.0) (∃ᵖ_intro {0, 0}
+  Verse s4 (λ y. (◌≡◌ {0} {A = s1} s3 (Option-some-con y)) × ◌≡◌ {0} {A = Bool} (predicate y) true)
+  (λ y x1. ∧ᵖ_intro (Eqᵖ {0} s1 s3 (Option-some-con y)) (Eqᵖ {0} Bool (predicate y) true) (≡ᵖ_intro {0}
+  s1 s3 (Option-some-con y) x1.0) (≡ᵖ_intro {0} Bool (predicate y) true x1.1)) x.1))) in
+  λ h_1. ex_rec {0, 0, 0} Verse (λ y. (◌≡◌ {0} {A = s1} s3 (Option-some-con y)) × ◌≡◌ {0} {A = Bool}
+  (predicate y) true) s7 (λ x1 _ _. x1) x.1 (λ w h. h_1 x.0 w h.0 h.1)
+
+abbrev pub Bible-Psalter-cues-eq_1 : ◌≡◌ {0} {A = List {0} Bible-Canon-Ref} Bible-Psalter-cues (List-map {0, 0}
+    {α = Prod {0, 0} ℕ ℕ} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ p. Bible-Psalter-ps
+    p.0 p.1) (sites Bible-Catalog-selah))
+Bible-Psalter-cues-eq_1 = λ _. Bible-Psalter-cues
+
+abbrev pub Bible-Psalter-mem-matching-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (as' : s1) →
+    let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+    (x : α) →
+    let s4 : Ω = s2.mem s3 x in
+    let s5 : Ω = s2.mem as' x in
+    let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+    let s7 : Ω = Andᵖ s5 s6 in
+    ◌≡◌ {0} {A = Ω} s4 s7
+Bible-Psalter-mem-matching-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ p. λ as'.
+  let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+  λ x.
+  let s4 : Ω = s2.mem s3 x in
+  let s5 : Ω = s2.mem as' x in
+  let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+  let s7 : Ω = Andᵖ s5 s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s9 : ◌↔◌ {0, 0} (s8 s3 x) ((s8 as' x) × ◌≡◌ {0} {A = Bool} (p x) true) = List-mem-filter {ℓu_1}
+  α cα p as' x in
+  propext {a = s4} {b = s7} (λ x1.
+  let s10 = s9.0 (record { out = x1 }) in
+  ∧ᵖ_intro s5 s6 s10.0.out (≡ᵖ_intro {0} Bool (p x) true s10.1), λ x1. (s9.1 (record { out = ∧ᵖ_left
+  s5 s6 x1 }, ≡ᵖ_elim {0} Bool Bool-coded (p x) true (∧ᵖ_right s5 s6 x1))).out)
+
+abbrev pub Bible-Psalter-mem-matching-simp_1_3 :
+    let s1 = Option {0} Verse in
+    (library : Corpus) → (r : Bible-Canon-Ref) →
+    let s2 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (douay library) r in
+    let s3 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+    let s4 : s1 = lookup library r in
+    let s5 : Verse → Ω = λ line. Eqᵖ {0} s1 s4 (Option-some-con line) in
+    let s6 : Ω = Existsᵖ {0} Verse s5 in
+    let s7 : Ω = Andᵖ s3 s6 in
+    ◌≡◌ {0} {A = Ω} s2 s7
+Bible-Psalter-mem-matching-simp_1_3 =
+  let s1 = Option {0} Verse in
+  λ library. λ r.
+  let s2 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (douay library) r in
+  let s3 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+  let s4 : s1 = lookup library r in
+  let s5 : Verse → Ω = λ line. Eqᵖ {0} s1 s4 (Option-some-con line) in
+  let s6 : Ω = Existsᵖ {0} Verse s5 in
+  let s7 : Ω = Andᵖ s3 s6 in
+  propext {a = s2} {b = s7} (λ x.
+  let s8 = (mem-douay library r).0 (record { out = x }) in
+  ∧ᵖ_intro s3 s6 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con s8.0) (∃ᵖ_intro {0, 0} Verse s5
+  (λ line. ◌≡◌ {0} {A = s1} s4 (Option-some-con line)) (λ line. ≡ᵖ_intro {0} s1 s4 (Option-some-con
+  line)) s8.1), λ x. ((mem-douay library r).1 (≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded r.book Book-psa-con
+  (∧ᵖ_left s3 s6 x), ∃ᵖ_elim {0, 0} Verse s5 (λ line. ◌≡◌ {0} {A = s1} s4 (Option-some-con line))
+  (λ line. ≡ᵖ_elim {0} s1 closed-fc70650795e4 s4 (Option-some-con line)) (∧ᵖ_right s3 s6 x))).out)
+
+abbrev pub Bible-Psalter-mem-matching-simp_1_4 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = Option {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (x : s1) →
+    let s2 : Bool = Option-any {ℓu_1} {α = α} p x in
+    let s3 : Ω = Eqᵖ {0} Bool s2 true in
+    let s4 : α → Ω = λ y. Andᵖ (Eqᵖ {ℓu_1} s1 x (Option-some-con y)) (Eqᵖ {0} Bool (p y) true) in
+    let s5 : Ω = Existsᵖ {ℓu_1} α s4 in
+    ◌≡◌ {0} {A = Ω} s3 s5
+Bible-Psalter-mem-matching-simp_1_4 = λ α.
+  let s1 = Option {ℓu_1} α in
+  λ cα. λ p. λ x.
+  let s2 : Bool = Option-any {ℓu_1} {α = α} p x in
+  let s3 : Ω = Eqᵖ {0} Bool s2 true in
+  let s4 : α → Ω = λ y. Andᵖ (Eqᵖ {ℓu_1} s1 x (Option-some-con y)) (Eqᵖ {0} Bool (p y) true) in
+  let s5 : Ω = Existsᵖ {ℓu_1} α s4 in
+  propext {a = s3} {b = s5} (λ x1. ∃ᵖ_intro {ℓu_1, ℓu_1} α s4 (λ y. (◌≡◌ {ℓu_1} {A = s1} x (Option-some-con
+  y)) × ◌≡◌ {0} {A = Bool} (p y) true) (λ y x2. ∧ᵖ_intro (Eqᵖ {ℓu_1} s1 x (Option-some-con y)) (Eqᵖ {0}
+  Bool (p y) true) (≡ᵖ_intro {ℓu_1} s1 x (Option-some-con y) x2.0) (≡ᵖ_intro {0} Bool (p y) true x2.1))
+  ((Option-any-eq_true {ℓu_1} α cα p x).0 (≡ᵖ_elim {0} Bool Bool-coded s2 true x1)), λ x1. ≡ᵖ_intro {0}
+  Bool s2 true ((Option-any-eq_true {ℓu_1} α cα p x).1 (∃ᵖ_elim {ℓu_1, ℓu_1} α s4 (λ y. (◌≡◌ {ℓu_1}
+  {A = s1} x (Option-some-con y)) × ◌≡◌ {0} {A = Bool} (p y) true) (λ y x2.
+  let s6 : Ω = Eqᵖ {ℓu_1} s1 x (Option-some-con y) in
+  let s7 : Ω = Eqᵖ {0} Bool (p y) true in
+  (≡ᵖ_elim {ℓu_1} s1 (Option-coded {ℓu_1} {α = α} ⦃cα = cα⦄) x (Option-some-con y) (∧ᵖ_left
+  s6 s7 x2), ≡ᵖ_elim {0} Bool Bool-coded (p y) true (∧ᵖ_right s6 s7 x2))) x1)))
+
+abbrev pub Bible-Psalter-mem-matching-simp_1_5 :
+    let s1 = Option {0} Verse in
+    (corpus : Corpus) → (test : Verse → Bool) → (r : Bible-Canon-Ref) →
+    let s2 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (select corpus test) r in
+    let s3 : s1 = lookup corpus r in
+    let s4 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s1 s3 (Option-some-con line)) (Eqᵖ {0} Bool (test line)
+    true) in
+    let s5 : Ω = Existsᵖ {0} Verse s4 in
+    ◌≡◌ {0} {A = Ω} s2 s5
+Bible-Psalter-mem-matching-simp_1_5 =
+  let s1 = Option {0} Verse in
+  λ corpus. λ test. λ r.
+  let s2 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (select corpus test) r in
+  let s3 : s1 = lookup corpus r in
+  let s4 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s1 s3 (Option-some-con line)) (Eqᵖ {0} Bool (test line) true) in
+  let s5 : Ω = Existsᵖ {0} Verse s4 in
+  propext {a = s2} {b = s5} (λ x. ∃ᵖ_intro {0, 0} Verse s4 (λ line. (◌≡◌ {0} {A = s1} s3 (Option-some-con
+  line)) × ◌≡◌ {0} {A = Bool} (test line) true) (λ line x1. ∧ᵖ_intro (Eqᵖ {0} s1 s3 (Option-some-con
+  line)) (Eqᵖ {0} Bool (test line) true) (≡ᵖ_intro {0} s1 s3 (Option-some-con line) x1.0) (≡ᵖ_intro {0}
+  Bool (test line) true x1.1)) ((mem-select corpus test r).0 (record { out = x })), λ x. ((mem-select corpus test
+  r).1 (∃ᵖ_elim {0, 0} Verse s4 (λ line. (◌≡◌ {0} {A = s1} s3 (Option-some-con line)) × ◌≡◌ {0}
+  {A = Bool} (test line) true) (λ line x1.
+  let s6 : Ω = Eqᵖ {0} s1 s3 (Option-some-con line) in
+  let s7 : Ω = Eqᵖ {0} Bool (test line) true in
+  (≡ᵖ_elim {0} s1 closed-fc70650795e4 s3 (Option-some-con line) (∧ᵖ_left s6 s7 x1), ≡ᵖ_elim {0} Bool
+  Bool-coded (test line) true (∧ᵖ_right s6 s7 x1))) x)).out)
+
+abbrev pub Bible-Psalter-mem-matching-match_1_6 : (predicate : Verse → Bool) (r : Bible-Canon-Ref) (motive : El
+    (Andᵖ (Andᵖ (Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con) (Existsᵖ {0} Verse (λ line. Eqᵖ {0} (Option {0}
+    Verse) (lookup Bible-Canon-library r) (Option-some-con line)))) (Existsᵖ {0} Verse (λ line. Andᵖ (Eqᵖ {0}
+    (Option {0} Verse) (lookup Bible-Canon-library r) (Option-some-con line)) (Eqᵖ {0} Bool (predicate line) true)))) →
+    Ω) (x : ((◌≡◌ {0} {A = Bible-Canon-Book} r.book Book-psa-con) × ∥◌∥₁ {0} ((line : Verse) ×
+    ◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library r) (Option-some-con line))) × ∥◌∥₁ {0}
+    ((line : Verse) × ((◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library r) (Option-some-con line)) ×
+    ◌≡◌ {0} {A = Bool} (predicate line) true))) (h_1 :
+    let s1 = Option {0} Verse in
+    let s2 : s1 = lookup Bible-Canon-library r in
+    let s3 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+    let s4 : Verse → Ω = λ line. Eqᵖ {0} s1 s2 (Option-some-con line) in
+    let s5 : Ω = Existsᵖ {0} Verse s4 in
+    let s6 : Ω = Andᵖ s3 s5 in
+    let s7 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s1 s2 (Option-some-con line)) (Eqᵖ {0} Bool (predicate
+    line) true) in
+    let s8 : Ω = Existsᵖ {0} Verse s7 in
+    (b : ◌≡◌ {0} {A = Bible-Canon-Book} r.book Book-psa-con) → (right : ∥◌∥₁ {0} ((line : Verse) ×
+    ◌≡◌ {0} {A = s1} s2 (Option-some-con line))) →
+    let s9 : (El s3) × El s5 = And-intro {a = s3} {b = s5} (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con
+    b) (∃ᵖ_intro {0, 0} Verse s4 (λ line. ◌≡◌ {0} {A = s1} s2 (Option-some-con line)) (λ line x1. ≡ᵖ_intro {0}
+    s1 s2 (Option-some-con line) x1) right) in
+    (hit : ∥◌∥₁ {0} ((line : Verse) × ((◌≡◌ {0} {A = s1} s2 (Option-some-con line)) × ◌≡◌ {0}
+    {A = Bool} (predicate line) true))) →
+    let s10 : (El s6) × El s8 = And-intro {a = s6} {b = s8} (∧ᵖ_intro s3 s5 s9.0 s9.1) (∃ᵖ_intro {0, 0}
+    Verse s7 (λ line. (◌≡◌ {0} {A = s1} s2 (Option-some-con line)) × ◌≡◌ {0} {A = Bool} (predicate
+    line) true) (λ line x1. ∧ᵖ_intro (Eqᵖ {0} s1 s2 (Option-some-con line)) (Eqᵖ {0} Bool (predicate line)
+    true) (≡ᵖ_intro {0} s1 s2 (Option-some-con line) x1.0) (≡ᵖ_intro {0} Bool (predicate line) true x1.1))
+    hit) in
+    El (motive (∧ᵖ_intro s6 s8 s10.0 s10.1))) → El (motive (∧ᵖ_intro (Andᵖ (Eqᵖ {0} Bible-Canon-Book
+    r.book Book-psa-con) (Existsᵖ {0} Verse (λ line. Eqᵖ {0} (Option {0} Verse) (lookup Bible-Canon-library
+    r) (Option-some-con line)))) (Existsᵖ {0} Verse (λ line. Andᵖ (Eqᵖ {0} (Option {0} Verse) (lookup Bible-Canon-library
+    r) (Option-some-con line)) (Eqᵖ {0} Bool (predicate line) true))) (∧ᵖ_intro (Eqᵖ {0} Bible-Canon-Book
+    r.book Book-psa-con) (Existsᵖ {0} Verse (λ line. Eqᵖ {0} (Option {0} Verse) (lookup Bible-Canon-library
+    r) (Option-some-con line))) (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con x.0.0) (∃ᵖ_intro {0, 0}
+    Verse (λ line. Eqᵖ {0} (Option {0} Verse) (lookup Bible-Canon-library r) (Option-some-con line)) (λ line. ◌≡◌ {0}
+    {A = Option {0} Verse} (lookup Bible-Canon-library r) (Option-some-con line)) (λ line x1. ≡ᵖ_intro {0}
+    (Option {0} Verse) (lookup Bible-Canon-library r) (Option-some-con line) x1) x.0.1)) (∃ᵖ_intro {0, 0} Verse
+    (λ line. Andᵖ (Eqᵖ {0} (Option {0} Verse) (lookup Bible-Canon-library r) (Option-some-con line)) (Eqᵖ {0}
+    Bool (predicate line) true)) (λ line. (◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library r)
+    (Option-some-con line)) × ◌≡◌ {0} {A = Bool} (predicate line) true) (λ line x1. ∧ᵖ_intro (Eqᵖ {0}
+    (Option {0} Verse) (lookup Bible-Canon-library r) (Option-some-con line)) (Eqᵖ {0} Bool (predicate line) true)
+    (≡ᵖ_intro {0} (Option {0} Verse) (lookup Bible-Canon-library r) (Option-some-con line) x1.0) (≡ᵖ_intro {0}
+    Bool (predicate line) true x1.1)) x.1)))
+Bible-Psalter-mem-matching-match_1_6 predicate r motive x h_1 = h_1 x.0.0 x.0.1 x.1
+
+pub Bible-Psalter-mem-matching : (predicate : Verse → Bool) (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Bible-Psalter-matching predicate) r) ((◌≡◌ {0} {A = Bible-Canon-Book} r.book Book-psa-con) × Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (select Bible-Canon-library predicate) r)
+Bible-Psalter-mem-matching predicate r =
+  let s1 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+  let s2 = List {0} Bible-Canon-Ref in
+  let s3 : Membership {0, 0} Bible-Canon-Ref s2 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s4 : Ω = s3.mem (select Bible-Canon-library predicate) r in
+  let s5 : Ω = s3.mem (Bible-Psalter-matching predicate) r in
+  let s6 : Ω = Andᵖ s1 s4 in
+  let s7 = Option {0} Verse in
+  let s8 : Bible-Canon-Ref → Bool = λ r1. Option-any {0} {α = Verse} predicate (lookup Bible-Canon-library r1) in
+  let s9 : s2 = douay Bible-Canon-library in
+  let s10 : s7 = lookup Bible-Canon-library r in
+  let s11 : Verse → Ω = λ line. Eqᵖ {0} s7 s10 (Option-some-con line) in
+  let s12 : Ω = Existsᵖ {0} Verse s11 in
+  let s13 : Ω = Andᵖ s1 s12 in
+  let s14 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s7 s10 (Option-some-con line)) (Eqᵖ {0} Bool (predicate
+  line) true) in
+  let s15 : Ω = Existsᵖ {0} Verse s14 in
+  let s16 : Ω = Andᵖ s13 s15 in
+  let s17 : Ω = Andᵖ s1 s15 in
+  let s18 : Coded {0} s7 = Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄ in
+  let s19 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s3.mem (List-filter {0} {α = Bible-Canon-Ref}
+  ⦃cα = Bible-Canon-Ref-coded⦄ s8 s9) r) (Andᵖ (Bible-Psalter-mem-matching-simp_1_3 Bible-Canon-library r
+  i1) (Bible-Psalter-mem-matching-simp_1_4 {0} Verse Verse-coded predicate s10 i1))) (Bible-Psalter-mem-matching-simp_1_2 {0}
+  Bible-Canon-Ref Bible-Canon-Ref-coded s8 s9 r)) i) (Andᵖ s1 (Bible-Psalter-mem-matching-simp_1_5 Bible-Canon-library
+  predicate r i)))) (↔ᵖ_intro s16 s17 (λ x.
+  let s20 = ∧ᵖ_left s13 s15 x in
+  Bible-Psalter-mem-matching-match_1_6 predicate r (λ _. s17) ((≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded
+  r.book Book-psa-con (∧ᵖ_left s1 s12 s20), ∃ᵖ_elim {0, 0} Verse s11 (λ line. ◌≡◌ {0} {A = s7} s10
+  (Option-some-con line)) (λ line. ≡ᵖ_elim {0} s7 s18 s10 (Option-some-con line)) (∧ᵖ_right s1 s12 s20)),
+  ∃ᵖ_elim {0, 0} Verse s14 (λ line. (◌≡◌ {0} {A = s7} s10 (Option-some-con line)) × ◌≡◌ {0} {A = Bool}
+  (predicate line) true) (λ line x1.
+  let s21 : Ω = Eqᵖ {0} s7 s10 (Option-some-con line) in
+  let s22 : Ω = Eqᵖ {0} Bool (predicate line) true in
+  (≡ᵖ_elim {0} s7 s18 s10 (Option-some-con line) (∧ᵖ_left s21 s22 x1), ≡ᵖ_elim {0} Bool Bool-coded (predicate
+  line) true (∧ᵖ_right s21 s22 x1))) (∧ᵖ_right s13 s15 x)) (λ b _ hit.
+  let s21 = And-intro {a = s1} {b = s15} (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con b) (∃ᵖ_intro {0, 0}
+  Verse s14 (λ line. (◌≡◌ {0} {A = s7} s10 (Option-some-con line)) × ◌≡◌ {0} {A = Bool} (predicate
+  line) true) (λ line x1. ∧ᵖ_intro (Eqᵖ {0} s7 s10 (Option-some-con line)) (Eqᵖ {0} Bool (predicate line)
+  true) (≡ᵖ_intro {0} s7 s10 (Option-some-con line) x1.0) (≡ᵖ_intro {0} Bool (predicate line) true x1.1))
+  hit) in
+  ∧ᵖ_intro s1 s15 s21.0 s21.1)) (λ x. Bible-Psalter-mem-matching-match_1_8 predicate r (λ _. s16) (≡ᵖ_elim {0}
+  Bible-Canon-Book Bible-Canon-Book-coded r.book Book-psa-con (∧ᵖ_left s1 s15 x), ∃ᵖ_elim {0, 0} Verse s14
+  (λ line. (◌≡◌ {0} {A = s7} s10 (Option-some-con line)) × ◌≡◌ {0} {A = Bool} (predicate line) true)
+  (λ line x1.
+  let s20 : Ω = Eqᵖ {0} s7 s10 (Option-some-con line) in
+  let s21 : Ω = Eqᵖ {0} Bool (predicate line) true in
+  (≡ᵖ_elim {0} s7 s18 s10 (Option-some-con line) (∧ᵖ_left s20 s21 x1), ≡ᵖ_elim {0} Bool Bool-coded (predicate
+  line) true (∧ᵖ_right s20 s21 x1))) (∧ᵖ_right s1 s15 x)) (λ b l h ok.
+  let s20 : Ω = Eqᵖ {0} s7 s10 (Option-some-con l) in
+  let s21 : El s20 = ≡ᵖ_intro {0} s7 s10 (Option-some-con l) h in
+  ∧ᵖ_intro s13 s15 (∧ᵖ_intro s1 s12 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con b) (∃ᵖ_of {0}
+  Verse s11 l s21)) (∃ᵖ_of {0} Verse s14 l (∧ᵖ_intro s20 (Eqᵖ {0} Bool (predicate l) true) s21 (≡ᵖ_intro {0}
+  Bool (predicate l) true ok)))))) in
+  (λ x.
+  let s20 = ↔ᵖ_mp s5 s6 s19 x.out in
+  (≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded r.book Book-psa-con (∧ᵖ_left s1 s4 s20), record {
+  out = ∧ᵖ_right s1 s4 s20 }), λ x. record { out = ↔ᵖ_mpr s5 s6 s19 (∧ᵖ_intro s1 s4 (≡ᵖ_intro {0}
+  Bible-Canon-Book r.book Book-psa-con x.0) x.1.out) })
+
+abbrev pub all-selah-simp_1_4 : (a : Ω) → (b : Ω) →
+    let s1 : Ω = Andᵖ a b in
+    (c : Ω) →
+    let s2 : Ω = Andᵖ s1 c in
+    let s3 : Ω = Andᵖ b c in
+    let s4 : Ω = Andᵖ a s3 in
+    ◌≡◌ {0} {A = Ω} s2 s4
+all-selah-simp_1_4 = λ a. λ b.
+  let s1 : Ω = Andᵖ a b in
+  λ c.
+  let s2 : Ω = Andᵖ s1 c in
+  let s3 : Ω = Andᵖ b c in
+  let s4 : Ω = Andᵖ a s3 in
+  let s5 : ◌↔◌ {0, 0} (((El a) × El b) × El c) ((El a) × ((El b) × El c)) = and_assoc a b c in
+  propext {a = s2} {b = s4} (λ x.
+  let s6 = ∧ᵖ_left s1 c x in
+  let s7 = s5.0 ((∧ᵖ_left a b s6, ∧ᵖ_right a b s6), ∧ᵖ_right s1 c x) in
+  let s8 = s7.1 in
+  ∧ᵖ_intro a s3 s7.0 (∧ᵖ_intro b c s8.0 s8.1), λ x.
+  let s6 = ∧ᵖ_right a s3 x in
+  let s7 = s5.1 (∧ᵖ_left a s3 x, (∧ᵖ_left b c s6, ∧ᵖ_right b c s6)) in
+  let s8 = s7.0 in
+  ∧ᵖ_intro s1 c (∧ᵖ_intro a b s8.0 s8.1) s7.1)
+
+pub all-selah : (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (∥◌∥₁ {0} ((l : Bible-Psalter-Line) × ((Membership-mem {0, 0}
+    {α = Bible-Psalter-Line} {γ = List {0} Bible-Psalter-Line} ⦃i = List-inst_membership {0} {α = Bible-Psalter-Line}⦄
+    (Bible-Psalter-verses Bible-Psalter-book) l) × ((Membership-mem {0, 0} {α = String} {γ = List {0} String}
+    ⦃i = List-inst_membership {0} {α = String}⦄ l.words (Bible-PausesInThePsalms-cue Bible-Catalog-selah)) ×
+    ◌≡◌ {0} {A = Bible-Canon-Ref} (Line-closing l) r)))) ((◌≡◌ {0} {A = Bible-Canon-Book} r.book Book-psa-con) ×
+    Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library Key-selah) r)
+all-selah r =
+  let s1 = List {0} Bible-Psalter-Line in
+  let s2 : Membership {0, 0} Bible-Psalter-Line s1 = List-inst_membership {0} {α = Bible-Psalter-Line} in
+  let s3 = Membership-mem {0, 0} {α = Bible-Psalter-Line} {γ = s1} ⦃i = s2⦄ in
+  let s4 : s1 = Bible-Psalter-verses Bible-Psalter-book in
+  let s5 : Membership {0, 0} String (List {0} String) = List-inst_membership {0} {α = String} in
+  let s6 = Membership-mem {0, 0} {α = String} {γ = List {0} String} ⦃i = s5⦄ in
+  let s7 : String = Bible-PausesInThePsalms-cue Bible-Catalog-selah in
+  let s8 = List {0} Bible-Canon-Ref in
+  let s9 : Membership {0, 0} Bible-Canon-Ref s8 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s10 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+  let s11 : s8 → Bible-Canon-Ref → Ω = s9.mem in
+  let s12 : Verse → Bool = λ v. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = inst_b_eq_of_decidable_eq {0}
+  {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄⦄ Key-selah v.names) true in
+  let s13 : Ω = s11 (select Bible-Canon-library s12) r in
+  let s14 : Bible-Psalter-Line → Ω = λ l. Andᵖ (s2.mem s4 l) (Andᵖ (s5.mem l.words s7) (Eqᵖ {0} Bible-Canon-Ref
+  (Line-closing l) r)) in
+  let s15 : Ω = Existsᵖ {0} Bible-Psalter-Line s14 in
+  let s16 : Ω = Andᵖ s10 s13 in
+  let s17 : s8 = Bible-Psalter-matching s12 in
+  let s18 = List-map {0, 0} {α = Bible-Psalter-Line} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ in
+  let s19 : s1 = Bible-Psalter-marked Bible-Catalog-selah in
+  let s20 : s8 = s18 Line-closing s19 in
+  let s21 = Prod {0, 0} ℕ ℕ in
+  let s22 = Function-comp {0, 0, 0} {α = Bible-Psalter-Line} {β = s21} {δ = Bible-Canon-Ref} in
+  let s23 = Bible-Psalter-Line → Bool in
+  let s24 : s23 = λ l. (inst_decidable_eq_book (Line-closing l).book Book-psa-con).decide in
+  let s25 : Ω = s11 s20 r in
+  let s26 : BEq {0} String = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄ in
+  let s27 : s23 = λ l. Bool-beq (List-elem {0} {α = String} ⦃i1 = s26⦄ s7 l.words) true in
+  let s28 : s1 = List-filter {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄ s27 s4 in
+  let s29 = coe 0 1 (i. El (Iffᵖ s15 (propext {a = s11 s17 r} {b = s16} (λ x.
+  let s30 = (Bible-Psalter-mem-matching s12 r).0 (record { out = x }) in
+  ∧ᵖ_intro s10 s13 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con s30.0) s30.1.out, λ x. ((Bible-Psalter-mem-matching
+  s12 r).1 (≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded r.book Book-psa-con (∧ᵖ_left s10 s13 x),
+  record { out = ∧ᵖ_right s10 s13 x })).out) i))) (coe 1 0 (i. El (Iffᵖ s15 (s11 ((let a : ◌≡◌ {0} {A = s8}
+  s17 pauses = λ _. s17 in a) i) r))) (coe 0 1 (i. El (Iffᵖ s15 (s11 ((coe 1 0 (i1. ◌≡◌ {0} {A = s8} s20
+  (indexed_marks i1)) (coe 1 0 (i1. ◌≡◌ {0} {A = s8} s20 (Bible-Psalter-cues-eq_1 i1)) (coe 0 1 (i1. ◌≡◌ {0}
+  {A = s8} s20 (List-map {0, 0} {α = s21} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ p. Bible-Psalter-ps
+  p.0 p.1) ((all-pauses).0 i1))) (coe 1 0 (i1. ◌≡◌ {0} {A = s8} s20 (List-map-map {0, 0, 0} s21 (Prod-coded {0, 0}
+  ℕ ⦃cα = ℕ_coded⦄ ℕ ⦃cβ = ℕ_coded⦄) Bible-Canon-Ref Bible-Canon-Ref-coded Bible-Psalter-Line
+  (λ p. Bible-Psalter-ps p.0 p.1) Line-marker s19 i1)) (List-map_congr_left {0, 0} Bible-Psalter-Line Bible-Psalter-Line-coded
+  s19 Bible-Canon-Ref Bible-Canon-Ref-coded Line-closing (s22 (λ p. Bible-Psalter-ps p.0 p.1) Line-marker) (λ l hl.
+  let s30 : Bible-Canon-Ref = Line-closing l in
+  let s31 : Bible-Canon-Book = s30.book in
+  coe 1 0 (i1. ◌≡◌ {0} {A = Bible-Canon-Ref} s30 (s22 (λ p. record { book = Eq-symm {0} {α = Bible-Canon-Book}
+  {a = s31} {b = Book-psa-con} (≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded s31 Book-psa-con (of_decide-eq_true
+  (Eqᵖ {0} Bible-Canon-Book s31 Book-psa-con) (inst_decidable_eq_book s31 Book-psa-con) ((List-all-eq_true {0}
+  Bible-Psalter-Line Bible-Psalter-Line-coded s24 s19).0 (≡ᵖ_elim {0} Bool Bool-coded (List-all {0} {α = Bible-Psalter-Line}
+  ⦃cα = Bible-Psalter-Line-coded⦄ s19 s24) true all-selah-proof_1_2) l hl))) i1; chapter = p.0; verse = p.1 })
+  Line-marker l)) (λ _. s30))))))) i) r))) (coe 1 0 (i. El (Iffᵖ s15 ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s25
+  (Existsᵖ {0} Bible-Psalter-Line (λ a.
+  let s30 : Ω = s2.mem s28 a in
+  let s31 : Ω = Eqᵖ {0} Bible-Canon-Ref (Line-closing a) r in
+  let s32 : Ω = s2.mem s4 a in
+  let s33 : Ω = s5.mem a.words s7 in
+  (coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Andᵖ s30 s31) (all-selah-simp_1_4 s32 s33 s31 i2)) (λ i2. Andᵖ ((coe 0 1 (i3. ◌≡◌ {0}
+  {A = Ω} s30 (Andᵖ s32 (decide-eq_true_eq s33 (List-inst_decidable_mem_of_lawful_b_eq {0} {α = String} ⦃cα = String-coded⦄
+  ⦃i1 = s26⦄ ⦃i2 = inst_lawful_b_eq_string⦄ s7 a.words) i3))) (List-mem-filter-simp_1 {0} Bible-Psalter-Line
+  Bible-Psalter-Line-coded s27 s4 a)) i2) s31)) i1))) (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s25 (List-mem-map-simp_1 {0, 0}
+  Bible-Psalter-Line Bible-Psalter-Line-coded Bible-Canon-Ref Bible-Canon-Ref-coded r Line-closing s28 i1)) (λ i1. s11
+  (s18 Line-closing (List-filter {0} {α = Bible-Psalter-Line} ⦃cα = Bible-Psalter-Line-coded⦄ (λ a. List-contains-eq-mem {0}
+  String String-coded s26 inst_lawful_b_eq_string s7 a.words i1) s4)) r))) i))) (coe 1 0 (i. El (iff_self s15 i))
+  ⊤ᵖ_intro)))) in
+  coe 1 0 (i. ◌↔◌ {0, 0} (∥◌∥₁ {0} ((l : Bible-Psalter-Line) × ((s3 s4 l) × ((s6 l.words s7) ×
+  ◌≡◌ {0} {A = Bible-Canon-Ref} (Line-closing l) r)))) ((◌≡◌ {0} {A = Bible-Canon-Book} r.book Book-psa-con) ×
+  Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s8} ⦃i = s9⦄ (Bible-Canon-by_name-eq_1 Bible-Canon-library
+  Key-selah i) r)) (λ x.
+  let s30 = ↔ᵖ_mp s15 s16 s29 (∃ᵖ_intro {0, 0} Bible-Psalter-Line s14 (λ l. (s3 s4 l) × ((s6 l.words s7) ×
+  ◌≡◌ {0} {A = Bible-Canon-Ref} (Line-closing l) r)) (λ l x1.
+  let s31 : Ω = s5.mem l.words s7 in
+  let s32 : Ω = Eqᵖ {0} Bible-Canon-Ref (Line-closing l) r in
+  ∧ᵖ_intro (s2.mem s4 l) (Andᵖ s31 s32) x1.0.out (∧ᵖ_intro s31 s32 x1.1.0.out (≡ᵖ_intro {0} Bible-Canon-Ref
+  (Line-closing l) r x1.1.1))) x) in
+  (≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded r.book Book-psa-con (∧ᵖ_left s10 s13 s30), record {
+  out = ∧ᵖ_right s10 s13 s30 }), λ x. ∃ᵖ_elim {0, 0} Bible-Psalter-Line s14 (λ l. (s3 s4 l) × ((s6 l.words
+  s7) × ◌≡◌ {0} {A = Bible-Canon-Ref} (Line-closing l) r)) (λ l x1.
+  let s30 : Ω = s2.mem s4 l in
+  let s31 : Ω = s5.mem l.words s7 in
+  let s32 : Ω = Eqᵖ {0} Bible-Canon-Ref (Line-closing l) r in
+  let s33 : Ω = Andᵖ s31 s32 in
+  let s34 = ∧ᵖ_right s30 s33 x1 in
+  (record { out = ∧ᵖ_left s30 s33 x1 }, (record { out = ∧ᵖ_left s31 s32 s34 }, ≡ᵖ_elim {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded (Line-closing l) r (∧ᵖ_right s31 s32 s34)))) (↔ᵖ_mpr s15 s16 s29 (∧ᵖ_intro s10
+  s13 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con x.0) x.1.out)))
+
+abbrev pub Bible-Psalter-water : List {0} Bible-Canon-Ref
+Bible-Psalter-water = Bible-Psalter-matching (λ v. Bool-beq (List-elem {0} {α = Topic} ⦃i1 = inst_b_eq_of_decidable_eq {0}
+  {α = Topic} ⦃i1 = inst_decidable_eq_topic⦄⦄ water_topic v.waters) true)
+
+pub indexed_water : ◌≡◌ {0} {A = List {0} Bible-Canon-Ref} (List-map {0, 0} {α = Bible-Psalter-Image} {β = Bible-Canon-Ref}
+    ⦃cβ = Bible-Canon-Ref-coded⦄ (λ a. a.douay) Bible-Psalter-images) Bible-Psalter-water
+indexed_water =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 = List-map {0, 0} {α = Bible-Psalter-Image} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ in
+  let s3 : s1 = s2 (λ a. a.douay) Bible-Psalter-images in
+  ≡ᵖ_elim {0} s1 (List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄) (s2 (λ a. a.douay)
+  Bible-Psalter-images) Bible-Psalter-water (of_decide-eq_true (Eqᵖ {0} s1 s3 Bible-Psalter-water) (inst_decidable_eq_list {0}
+  {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = inst_decidable_eq_ref⦄ s3 Bible-Psalter-water)
+  (λ _. true))
+
+abbrev pub Bible-Psalter-water-eq_1 : ◌≡◌ {0} {A = List {0} Bible-Canon-Ref} Bible-Psalter-water (Bible-Psalter-matching
+    (λ v. Bool-beq (List-elem {0} {α = Topic} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Topic} ⦃i1 = inst_decidable_eq_topic⦄⦄
+    water_topic v.waters) true))
+Bible-Psalter-water-eq_1 = λ _. Bible-Psalter-water
+
+pub all-water : (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (∥◌∥₁ {0} ((a : Bible-Psalter-Image) × ((Membership-mem {0, 0}
+    {α = Bible-Psalter-Image} {γ = List {0} Bible-Psalter-Image} ⦃i = List-inst_membership {0} {α = Bible-Psalter-Image}⦄
+    Bible-Psalter-images a) × ◌≡◌ {0} {A = Bible-Canon-Ref} a.douay r))) ((◌≡◌ {0} {A = Bible-Canon-Book}
+    r.book Book-psa-con) × Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_water Bible-Canon-library water_topic) r)
+all-water r =
+  let s1 : Ω = Eqᵖ {0} Bible-Canon-Book r.book Book-psa-con in
+  let s2 = List {0} Bible-Canon-Ref in
+  let s3 : s2 → Bible-Canon-Ref → Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem in
+  let s4 : Ω = s3 (Bible-Canon-by_water Bible-Canon-library water_topic) r in
+  let s5 = (List-inst_membership {0} {α = Bible-Psalter-Image}).mem in
+  let s6 : Bible-Psalter-Image → Ω = λ a. Andᵖ (s5 Bible-Psalter-images a) (Eqᵖ {0} Bible-Canon-Ref a.douay
+  r) in
+  let s7 : Ω = Existsᵖ {0} Bible-Psalter-Image s6 in
+  let s8 : Ω = Andᵖ s1 s4 in
+  let s9 : s2 = List-map {0, 0} {α = Bible-Psalter-Image} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄
+  (λ a. a.douay) Bible-Psalter-images in
+  let s10 = Membership-mem {0, 0} {α = Bible-Psalter-Image} {γ = List {0} Bible-Psalter-Image} ⦃i = List-inst_membership {0}
+  {α = Bible-Psalter-Image}⦄ in
+  let s11 : ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s2} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Ref}⦄ s9 r) (∥◌∥₁ {0} ((a : Bible-Psalter-Image) × ((s10 Bible-Psalter-images a) ×
+  ◌≡◌ {0} {A = Bible-Canon-Ref} a.douay r))) = List-mem-map {0, 0} Bible-Psalter-Image Bible-Psalter-Image-coded
+  Bible-Canon-Ref Bible-Canon-Ref-coded r (λ a. a.douay) Bible-Psalter-images in
+  let s12 : Verse → Bool = λ v. Bool-beq (List-elem {0} {α = Topic} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Topic}
+  ⦃i1 = inst_decidable_eq_topic⦄⦄ water_topic v.waters) true in
+  let s13 : Ω = s3 (select Bible-Canon-library s12) r in
+  let s14 : Ω = Andᵖ s1 s13 in
+  let s15 = coe 0 1 (i. El (Iffᵖ (propext {a = s3 s9 r} {b = s7} (λ x. ∃ᵖ_intro {0, 0} Bible-Psalter-Image
+  s6 (λ a. (s10 Bible-Psalter-images a) × ◌≡◌ {0} {A = Bible-Canon-Ref} a.douay r) (λ a x1. ∧ᵖ_intro
+  (s5 Bible-Psalter-images a) (Eqᵖ {0} Bible-Canon-Ref a.douay r) x1.0.out (≡ᵖ_intro {0} Bible-Canon-Ref a.douay
+  r x1.1)) (s11.0 (record { out = x })), λ x. (s11.1 (∃ᵖ_elim {0, 0} Bible-Psalter-Image s6 (λ a. (s10 Bible-Psalter-images
+  a) × ◌≡◌ {0} {A = Bible-Canon-Ref} a.douay r) (λ a x1.
+  let s16 : Ω = s5 Bible-Psalter-images a in
+  let s17 : Ω = Eqᵖ {0} Bible-Canon-Ref a.douay r in
+  (record { out = ∧ᵖ_left s16 s17 x1 }, ≡ᵖ_elim {0} Bible-Canon-Ref Bible-Canon-Ref-coded a.douay r (∧ᵖ_right
+  s16 s17 x1))) x)).out) i) s8)) (coe 1 0 (i. El (Iffᵖ (s3 (indexed_water i) r) s8)) (coe 1 0 (i. El (Iffᵖ (s3
+  (Bible-Psalter-water-eq_1 i) r) s8)) (coe 1 0 (i. El (Iffᵖ (propext {a = s3 (Bible-Psalter-matching s12) r}
+  {b = s14} (λ x.
+  let s16 = (Bible-Psalter-mem-matching s12 r).0 (record { out = x }) in
+  ∧ᵖ_intro s1 s13 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con s16.0) s16.1.out, λ x. ((Bible-Psalter-mem-matching
+  s12 r).1 (≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded r.book Book-psa-con (∧ᵖ_left s1 s13 x),
+  record { out = ∧ᵖ_right s1 s13 x })).out) i) s8)) (↔ᵖ_intro s14 s14 (Iff-rfl {a = s14}).0 (Iff-rfl {a = s14}).1)))) in
+  (λ x.
+  let s16 = ↔ᵖ_mp s7 s8 s15 (∃ᵖ_intro {0, 0} Bible-Psalter-Image s6 (λ a. (s10 Bible-Psalter-images a) ×
+  ◌≡◌ {0} {A = Bible-Canon-Ref} a.douay r) (λ a x1. ∧ᵖ_intro (s5 Bible-Psalter-images a) (Eqᵖ {0} Bible-Canon-Ref
+  a.douay r) x1.0.out (≡ᵖ_intro {0} Bible-Canon-Ref a.douay r x1.1)) x) in
+  (≡ᵖ_elim {0} Bible-Canon-Book Bible-Canon-Book-coded r.book Book-psa-con (∧ᵖ_left s1 s4 s16), record {
+  out = ∧ᵖ_right s1 s4 s16 }), λ x. ∃ᵖ_elim {0, 0} Bible-Psalter-Image s6 (λ a. (s10 Bible-Psalter-images
+  a) × ◌≡◌ {0} {A = Bible-Canon-Ref} a.douay r) (λ a x1.
+  let s16 : Ω = s5 Bible-Psalter-images a in
+  let s17 : Ω = Eqᵖ {0} Bible-Canon-Ref a.douay r in
+  (record { out = ∧ᵖ_left s16 s17 x1 }, ≡ᵖ_elim {0} Bible-Canon-Ref Bible-Canon-Ref-coded a.douay r (∧ᵖ_right
+  s16 s17 x1))) (↔ᵖ_mpr s7 s8 s15 (∧ᵖ_intro s1 s4 (≡ᵖ_intro {0} Bible-Canon-Book r.book Book-psa-con
+  x.0) x.1.out)))
+
+abbrev pub mem-quotations_at-simp_1_3 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = Option {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (x : s1) →
+    let s2 : Bool = Option-any {ℓu_1} {α = α} p x in
+    let s3 : Ω = Eqᵖ {0} Bool s2 true in
+    let s4 : α → Ω = λ y. Andᵖ (Eqᵖ {ℓu_1} s1 x (Option-some-con y)) (Eqᵖ {0} Bool (p y) true) in
+    let s5 : Ω = Existsᵖ {ℓu_1} α s4 in
+    ◌≡◌ {0} {A = Ω} s3 s5
+mem-quotations_at-simp_1_3 = λ α.
+  let s1 = Option {ℓu_1} α in
+  λ cα. λ p. λ x.
+  let s2 : Bool = Option-any {ℓu_1} {α = α} p x in
+  let s3 : Ω = Eqᵖ {0} Bool s2 true in
+  let s4 : α → Ω = λ y. Andᵖ (Eqᵖ {ℓu_1} s1 x (Option-some-con y)) (Eqᵖ {0} Bool (p y) true) in
+  let s5 : Ω = Existsᵖ {ℓu_1} α s4 in
+  propext {a = s3} {b = s5} (λ x1. ∃ᵖ_intro {ℓu_1, ℓu_1} α s4 (λ y. (◌≡◌ {ℓu_1} {A = s1} x (Option-some-con
+  y)) × ◌≡◌ {0} {A = Bool} (p y) true) (λ y x2. ∧ᵖ_intro (Eqᵖ {ℓu_1} s1 x (Option-some-con y)) (Eqᵖ {0}
+  Bool (p y) true) (≡ᵖ_intro {ℓu_1} s1 x (Option-some-con y) x2.0) (≡ᵖ_intro {0} Bool (p y) true x2.1))
+  ((Option-any-eq_true {ℓu_1} α cα p x).0 (≡ᵖ_elim {0} Bool Bool-coded s2 true x1)), λ x1. ≡ᵖ_intro {0}
+  Bool s2 true ((Option-any-eq_true {ℓu_1} α cα p x).1 (∃ᵖ_elim {ℓu_1, ℓu_1} α s4 (λ y. (◌≡◌ {ℓu_1}
+  {A = s1} x (Option-some-con y)) × ◌≡◌ {0} {A = Bool} (p y) true) (λ y x2.
+  let s6 : Ω = Eqᵖ {ℓu_1} s1 x (Option-some-con y) in
+  let s7 : Ω = Eqᵖ {0} Bool (p y) true in
+  (≡ᵖ_elim {ℓu_1} s1 (Option-coded {ℓu_1} {α = α} ⦃cα = cα⦄) x (Option-some-con y) (∧ᵖ_left
+  s6 s7 x2), ≡ᵖ_elim {0} Bool Bool-coded (p y) true (∧ᵖ_right s6 s7 x2))) x1)))
+
+abbrev pub quotations_at : (edition : Edition) (r : Bible-Canon-Ref) → List {0} Citation
+quotations_at edition r = List-filter {0} {α = Citation} ⦃cα = Citation-coded⦄ (λ c. Option-any {0} {α = List {0}
+  Bible-Canon-Ref} (λ localRefs. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = inst_b_eq_of_decidable_eq {0}
+  {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄⦄ r localRefs) true) (Bible-Psalter-locations c.text
+  edition)) citations_psa
+
+abbrev pub mem-quotations_at-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (as' : s1) →
+    let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+    (x : α) →
+    let s4 : Ω = s2.mem s3 x in
+    let s5 : Ω = s2.mem as' x in
+    let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+    let s7 : Ω = Andᵖ s5 s6 in
+    ◌≡◌ {0} {A = Ω} s4 s7
+mem-quotations_at-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ p. λ as'.
+  let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+  λ x.
+  let s4 : Ω = s2.mem s3 x in
+  let s5 : Ω = s2.mem as' x in
+  let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+  let s7 : Ω = Andᵖ s5 s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s9 : ◌↔◌ {0, 0} (s8 s3 x) ((s8 as' x) × ◌≡◌ {0} {A = Bool} (p x) true) = List-mem-filter {ℓu_1}
+  α cα p as' x in
+  propext {a = s4} {b = s7} (λ x1.
+  let s10 = s9.0 (record { out = x1 }) in
+  ∧ᵖ_intro s5 s6 s10.0.out (≡ᵖ_intro {0} Bool (p x) true s10.1), λ x1. (s9.1 (record { out = ∧ᵖ_left
+  s5 s6 x1 }, ≡ᵖ_elim {0} Bool Bool-coded (p x) true (∧ᵖ_right s5 s6 x1))).out)
+
+pub mem-quotations_at : (edition : Edition) (r : Bible-Canon-Ref) (c : Citation) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ (quotations_at edition
+    r) c) ((Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄
+    citations_psa c) × ∥◌∥₁ {0} ((rs : List {0} Bible-Canon-Ref) × ((◌≡◌ {0} {A = Option {0} (List {0}
+    Bible-Canon-Ref)} (Bible-Psalter-locations c.text edition) (Option-some-con rs)) × Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ rs r)))
+mem-quotations_at edition r c =
+  let s1 : Membership {0, 0} Citation (List {0} Citation) = List-inst_membership {0} {α = Citation} in
+  let s2 : Ω = s1.mem citations_psa c in
+  let s3 = List {0} Bible-Canon-Ref in
+  let s4 = Option {0} s3 in
+  let s5 : s4 = Bible-Psalter-locations c.text edition in
+  let s6 : Membership {0, 0} Bible-Canon-Ref s3 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s7 : s3 → Ω = λ rs. Andᵖ (Eqᵖ {0} s4 s5 (Option-some-con rs)) (s6.mem rs r) in
+  let s8 : Ω = Existsᵖ {0} s3 s7 in
+  let s9 : Ω = s1.mem (quotations_at edition r) c in
+  let s10 : Ω = Andᵖ s2 s8 in
+  let s11 = Option-any {0} {α = s3} in
+  let s12 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s13 : s3 → Bool = λ localRefs. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s12⦄ r localRefs)
+  true in
+  let s14 : Coded {0} s3 = List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ in
+  let s15 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s1.mem (List-filter {0} {α = Citation}
+  ⦃cα = Citation-coded⦄ (λ c1. s11 s13 (Bible-Psalter-locations c1.text edition)) citations_psa) c) (Andᵖ
+  s2 ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Eqᵖ {0} Bool (s11 s13 s5) true) (Existsᵖ {0} s3 (λ y. Andᵖ (Eqᵖ {0}
+  s4 s5 (Option-some-con y)) (decide-eq_true_eq (s6.mem y r) (List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Ref}
+  ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = s12⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref Bible-Canon-Ref-coded
+  inst_decidable_eq_ref⦄ r y) i2)))) (mem-quotations_at-simp_1_3 {0} s3 s14 s13 s5)) i1))) (mem-quotations_at-simp_1_2 {0}
+  Citation Citation-coded (λ c1. s11 s13 (Bible-Psalter-locations c1.text edition)) citations_psa c)) i) s10))
+  (coe 1 0 (i. El (iff_self s10 i)) ⊤ᵖ_intro) in
+  let s16 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s3} ⦃i = s6⦄ in
+  (λ x.
+  let s17 = ↔ᵖ_mp s9 s10 s15 x.out in
+  (record { out = ∧ᵖ_left s2 s8 s17 }, ∃ᵖ_elim {0, 0} s3 s7 (λ rs. (◌≡◌ {0} {A = s4} s5 (Option-some-con
+  rs)) × s16 rs r) (λ rs x1.
+  let s18 : Ω = Eqᵖ {0} s4 s5 (Option-some-con rs) in
+  let s19 : Ω = s6.mem rs r in
+  (≡ᵖ_elim {0} s4 (Option-coded {0} {α = s3} ⦃cα = s14⦄) s5 (Option-some-con rs) (∧ᵖ_left s18 s19
+  x1), record { out = ∧ᵖ_right s18 s19 x1 })) (∧ᵖ_right s2 s8 s17)), λ x. record { out = ↔ᵖ_mpr s9
+  s10 s15 (∧ᵖ_intro s2 s8 x.0.out (∃ᵖ_intro {0, 0} s3 s7 (λ rs. (◌≡◌ {0} {A = s4} s5 (Option-some-con
+  rs)) × s16 rs r) (λ rs x1. ∧ᵖ_intro (Eqᵖ {0} s4 s5 (Option-some-con rs)) (s6.mem rs r) (≡ᵖ_intro {0}
+  s4 s5 (Option-some-con rs) x1.0) x1.1.out) x.1)) })
+
+pub marked-water-proof_1_1 : El (Eqᵖ {0} (List {0} Bible-Canon-Ref) (List-filter {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+    (λ r. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref}
+    ⦃i1 = inst_decidable_eq_ref⦄⦄ r Bible-Psalter-cues) true) (List-map {0, 0} {α = Bible-Psalter-Image}
+    {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ a. a.douay) Bible-Psalter-images)) (List-cons-con
+    (Bible-Psalter-ps 45 4) (List-cons-con (Bible-Psalter-ps 61 5) (List-cons-con (Bible-Psalter-ps 80 8) (List-cons-con
+    (Bible-Psalter-ps 87 8) (List-cons-con (Bible-Psalter-ps 142 6) List-nil-con))))))
+marked-water-proof_1_1 =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 : s1 = List-filter {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ (λ r. Bool-beq (List-elem {0}
+  {α = Bible-Canon-Ref} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄⦄
+  r Bible-Psalter-cues) true) (List-map {0, 0} {α = Bible-Psalter-Image} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄
+  (λ a. a.douay) Bible-Psalter-images) in
+  let s3 : s1 = List-cons-con (Bible-Psalter-ps 45 4) (List-cons-con (Bible-Psalter-ps 61 5) (List-cons-con (Bible-Psalter-ps
+  80 8) (List-cons-con (Bible-Psalter-ps 87 8) (List-cons-con (Bible-Psalter-ps 142 6) List-nil-con)))) in
+  let s4 : Ω = Eqᵖ {0} s1 s2 s3 in
+  let s5 : Decidable s4 = inst_decidable_eq_list {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = inst_decidable_eq_ref⦄
+  s2 s3 in
+  of_decide-eq_true s4 s5 (Eq-refl {0} {α = Bool} s5.decide)
+
+pub marked-water : ◌≡◌ {0} {A = List {0} Bible-Canon-Ref} (List-filter {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+    (λ r. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref}
+    ⦃i1 = inst_decidable_eq_ref⦄⦄ r Bible-Psalter-cues) true) (List-map {0, 0} {α = Bible-Psalter-Image}
+    {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ a. a.douay) Bible-Psalter-images)) (List-cons-con
+    (Bible-Psalter-ps 45 4) (List-cons-con (Bible-Psalter-ps 61 5) (List-cons-con (Bible-Psalter-ps 80 8) (List-cons-con
+    (Bible-Psalter-ps 87 8) (List-cons-con (Bible-Psalter-ps 142 6) List-nil-con)))))
+marked-water = ≡ᵖ_elim {0} (List {0} Bible-Canon-Ref) (List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄)
+  (List-filter {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ (λ r. Bool-beq (List-elem {0} {α = Bible-Canon-Ref}
+  ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄⦄ r Bible-Psalter-cues)
+  true) (List-map {0, 0} {α = Bible-Psalter-Image} {β = Bible-Canon-Ref} ⦃cβ = Bible-Canon-Ref-coded⦄ (λ a. a.douay)
+  Bible-Psalter-images)) (List-cons-con (Bible-Psalter-ps 45 4) (List-cons-con (Bible-Psalter-ps 61 5) (List-cons-con
+  (Bible-Psalter-ps 80 8) (List-cons-con (Bible-Psalter-ps 87 8) (List-cons-con (Bible-Psalter-ps 142 6) List-nil-con)))))
+  marked-water-proof_1_1
+
+pub quotation_at_passage : {edition : Edition} {r : Bible-Canon-Ref} {c : Citation} (h : Membership-mem {0, 0} {α = Citation}
+    {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ (quotations_at edition r) c) →
+    (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Bible-Psalter-parallels Bible-Psalter-rows edition Edition-he-con r) c.text.hebrew) ×
+    Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄
+    (at_hebrew c.text.hebrew) c
+quotation_at_passage {edition} {r} {c} h =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s1} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ in
+  let s3 : Bible-Canon-Ref = c.text.hebrew in
+  ex_rec {0, 0, 0} s1 (λ rs. (◌≡◌ {0} {A = Option {0} s1} (Bible-Psalter-locations c.text edition) (Option-some-con
+  rs)) × s2 rs r) ((s2 (Bible-Psalter-parallels Bible-Psalter-rows edition Edition-he-con r) s3) × Membership-mem {0, 0}
+  {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ (at_hebrew s3) c)
+  (λ x _ _. x) ((mem-quotations_at edition r c).0 h).1 (λ rs h1. (quotation_parallel c ((mem-quotations_at edition
+  r c).0 h).0 edition rs h1.0 r h1.1, (mem-at_hebrew c s3).1 (in_directory c ((mem-quotations_at edition r c).0
+  h).0, λ _. s3)))

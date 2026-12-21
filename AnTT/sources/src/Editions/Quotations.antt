@@ -1,0 +1,390 @@
+from ml.Base.Cases use ex_rec, trunc-prop, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, false, true, ℕ
+from ml.Base.Explicit use Andᵖ, Eqᵖ, ∀ᵖ_elim, ∀ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Lemmas use no_confusion_of_nat
+from ml.Base.Logic use Allᵖ
+from ml.Base.Notation use Membership, ◌≤◌
+from ml.Base.Primitives use And-intro, Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, inst_decidable_eq_ref
+from ml.Canon.Kinds use Bible-Canon-Book, Bible-Canon-Book-cases_on, Bible-Canon-Book-coded, Book-act-con, Book-all, Book-amo-con, Book-bar-con, Book-col-con, Book-dan-con, Book-deu-con, Book-ecc-con, Book-eph-con, Book-est-con, Book-exo-con, Book-ezk-con, Book-ezr-con, Book-gal-con, Book-gen-con, Book-hab-con, Book-hag-con, Book-heb-con, Book-hos-con, Book-isa-con, Book-jas-con, Book-jdg-con, Book-jdt-con, Book-jer-con, Book-jhn-con, Book-job-con, Book-jol-con, Book-jon-con, Book-jos-con, Book-jud-con, Book-lam-con, Book-lev-con, Book-luk-con, Book-mal-con, Book-mat-con, Book-mic-con, Book-mrk-con, Book-nam-con, Book-neh-con, Book-num-con, Book-oba-con, Book-phm-con, Book-php-con, Book-pro-con, Book-psa-con, Book-rev-con, Book-rom-con, Book-rut-con, Book-sir-con, Book-sng-con, Book-tit-con, Book-tob-con, Book-wis-con, Book-x1_ch-con, Book-x1_co-con, Book-x1_jn-con, Book-x1_ki-con, Book-x1_ma-con, Book-x1_pe-con, Book-x1_sa-con, Book-x1_th-con, Book-x1_ti-con, Book-x2_ch-con, Book-x2_co-con, Book-x2_jn-con, Book-x2_ki-con, Book-x2_ma-con, Book-x2_pe-con, Book-x2_sa-con, Book-x2_th-con, Book-x2_ti-con, Book-x3_jn-con, Book-zec-con, Book-zep-con
+from ml.Citations.Directory use directory, for_book
+from ml.Citations.Index use Citation, Citation-coded, Citation-refs, Excerpt-Checks, Excerpt-agreement
+from ml.Citations.Root use Bible-Citations-companions, shared-proof
+from ml.Editions.Index use Bible-Editions-Line, Bible-Editions-find, Language, Language-he-con, Line-douay, from_douay, mem-to_douay, parallel_iff
+from ml.Editions.Library use texts
+from ml.Init.Core use inst_lawful_b_eq
+from ml.Init.Data.List.Basic use List-all, List-drop, List-elem, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-take
+from ml.Init.Data.List.Lemmas use List-all-eq_true, List-mem-flat_map
+from ml.Init.Prelude use BEq, Bool-and, Bool-beq, Bool-ctor_idx, Decidable, Lean-Name, List, List-coded, List-length, Option, Option-cases_on, Option-none-con, Option-some-con, PUnit, String, String-coded, Unit-unit, inst_b_eq_of_decidable_eq, inst_decidable_eq_bool, inst_decidable_eq_list, inst_decidable_eq_string, inst_le_nat, of_decide-eq_true
+from ml.Init.SimpLemmas use Bool-and_eq_true, decide-eq_true_eq
+from ml.Register.Index use Bible-Register-Reading, Reading-Claim
+from ml.Register.Root use arguments
+from std.Path use ◌≡◌
+
+abbrev pub agrees-match_1 {ℓu_1} : (motive : Option {0} Bible-Editions-Line → Type ℓu_1) (x : Option {0} Bible-Editions-Line)
+    (h_1 : PUnit {0} → motive Option-none-con) (h_2 : (l : Bible-Editions-Line) → motive (Option-some-con l)) →
+    motive x
+agrees-match_1 motive x h_1 h_2 = Option-cases_on {ℓu_1, 0} {α = Bible-Editions-Line} {motive = motive} x (h_1
+  Unit-unit) h_2
+
+abbrev pub agrees : (c : Citation) → Bool
+agrees c = elim (Bible-Editions-find {α = Language} texts Language-he-con c.text.hebrew) as (λ _. Bool) [ Option-none-con ↦ false
+  | Option-some-con val ↦ elim (inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄
+  (List-take {0} {α = String} ⦃cα = String-coded⦄ c.text.length (List-drop {0} {α = String} ⦃cα = String-coded⦄
+  c.text.offset val.words)) c.text.words).decide as (λ _. Bool) [ false ↦ false | true ↦ List-all {0} {α = Bible-Canon-Ref}
+  ⦃cα = Bible-Canon-Ref-coded⦄ (Citation-refs c) (λ r. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = inst_b_eq_of_decidable_eq {0}
+  {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄⦄ r (Line-douay val c.text.hebrew.book)) true) ] ]
+
+pub all-matched : (b : Bible-Canon-Book) → ◌≡◌ {0} {A = Bool} (List-all {0} {α = Citation} ⦃cα = Citation-coded⦄
+    (for_book b) agrees) true
+all-matched b =
+  let s1 = List-all {0} {α = Citation} ⦃cα = Citation-coded⦄ in
+  let s2 : Bool = s1 (for_book Book-gen-con) agrees in
+  let s3 = Eq-refl {0} {α = Bool} in
+  let s4 : Bool = s1 (for_book Book-exo-con) agrees in
+  let s5 : Bool = s1 (for_book Book-lev-con) agrees in
+  let s6 : Bool = s1 (for_book Book-num-con) agrees in
+  let s7 : Bool = s1 (for_book Book-deu-con) agrees in
+  let s8 : Bool = s1 (for_book Book-jos-con) agrees in
+  let s9 : Bool = s1 (for_book Book-jdg-con) agrees in
+  let s10 : Bool = s1 (for_book Book-rut-con) agrees in
+  let s11 : Bool = s1 (for_book Book-x1_sa-con) agrees in
+  let s12 : Bool = s1 (for_book Book-x2_sa-con) agrees in
+  let s13 : Bool = s1 (for_book Book-x1_ki-con) agrees in
+  let s14 : Bool = s1 (for_book Book-x2_ki-con) agrees in
+  let s15 : Bool = s1 (for_book Book-x1_ch-con) agrees in
+  let s16 : Bool = s1 (for_book Book-x2_ch-con) agrees in
+  let s17 : Bool = s1 (for_book Book-ezr-con) agrees in
+  let s18 : Bool = s1 (for_book Book-neh-con) agrees in
+  let s19 : Bool = s1 (for_book Book-tob-con) agrees in
+  let s20 : Bool = s1 (for_book Book-jdt-con) agrees in
+  let s21 : Bool = s1 (for_book Book-est-con) agrees in
+  let s22 : Bool = s1 (for_book Book-job-con) agrees in
+  let s23 : Bool = s1 (for_book Book-psa-con) agrees in
+  let s24 : Bool = s1 (for_book Book-pro-con) agrees in
+  let s25 : Bool = s1 (for_book Book-ecc-con) agrees in
+  let s26 : Bool = s1 (for_book Book-sng-con) agrees in
+  let s27 : Bool = s1 (for_book Book-wis-con) agrees in
+  let s28 : Bool = s1 (for_book Book-sir-con) agrees in
+  let s29 : Bool = s1 (for_book Book-isa-con) agrees in
+  let s30 : Bool = s1 (for_book Book-jer-con) agrees in
+  let s31 : Bool = s1 (for_book Book-lam-con) agrees in
+  let s32 : Bool = s1 (for_book Book-bar-con) agrees in
+  let s33 : Bool = s1 (for_book Book-ezk-con) agrees in
+  let s34 : Bool = s1 (for_book Book-dan-con) agrees in
+  let s35 : Bool = s1 (for_book Book-hos-con) agrees in
+  let s36 : Bool = s1 (for_book Book-jol-con) agrees in
+  let s37 : Bool = s1 (for_book Book-amo-con) agrees in
+  let s38 : Bool = s1 (for_book Book-oba-con) agrees in
+  let s39 : Bool = s1 (for_book Book-jon-con) agrees in
+  let s40 : Bool = s1 (for_book Book-mic-con) agrees in
+  let s41 : Bool = s1 (for_book Book-nam-con) agrees in
+  let s42 : Bool = s1 (for_book Book-hab-con) agrees in
+  let s43 : Bool = s1 (for_book Book-zep-con) agrees in
+  let s44 : Bool = s1 (for_book Book-hag-con) agrees in
+  let s45 : Bool = s1 (for_book Book-zec-con) agrees in
+  let s46 : Bool = s1 (for_book Book-mal-con) agrees in
+  let s47 : Bool = s1 (for_book Book-x1_ma-con) agrees in
+  let s48 : Bool = s1 (for_book Book-x2_ma-con) agrees in
+  let s49 : Bool = s1 (for_book Book-mat-con) agrees in
+  let s50 : Bool = s1 (for_book Book-mrk-con) agrees in
+  let s51 : Bool = s1 (for_book Book-luk-con) agrees in
+  let s52 : Bool = s1 (for_book Book-jhn-con) agrees in
+  let s53 : Bool = s1 (for_book Book-act-con) agrees in
+  let s54 : Bool = s1 (for_book Book-rom-con) agrees in
+  let s55 : Bool = s1 (for_book Book-x1_co-con) agrees in
+  let s56 : Bool = s1 (for_book Book-x2_co-con) agrees in
+  let s57 : Bool = s1 (for_book Book-gal-con) agrees in
+  let s58 : Bool = s1 (for_book Book-eph-con) agrees in
+  let s59 : Bool = s1 (for_book Book-php-con) agrees in
+  let s60 : Bool = s1 (for_book Book-col-con) agrees in
+  let s61 : Bool = s1 (for_book Book-x1_th-con) agrees in
+  let s62 : Bool = s1 (for_book Book-x2_th-con) agrees in
+  let s63 : Bool = s1 (for_book Book-x1_ti-con) agrees in
+  let s64 : Bool = s1 (for_book Book-x2_ti-con) agrees in
+  let s65 : Bool = s1 (for_book Book-tit-con) agrees in
+  let s66 : Bool = s1 (for_book Book-phm-con) agrees in
+  let s67 : Bool = s1 (for_book Book-heb-con) agrees in
+  let s68 : Bool = s1 (for_book Book-jas-con) agrees in
+  let s69 : Bool = s1 (for_book Book-x1_pe-con) agrees in
+  let s70 : Bool = s1 (for_book Book-x2_pe-con) agrees in
+  let s71 : Bool = s1 (for_book Book-x1_jn-con) agrees in
+  let s72 : Bool = s1 (for_book Book-x2_jn-con) agrees in
+  let s73 : Bool = s1 (for_book Book-x3_jn-con) agrees in
+  let s74 : Bool = s1 (for_book Book-jud-con) agrees in
+  let s75 : Bool = s1 (for_book Book-rev-con) agrees in
+  Bible-Canon-Book-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Canon-Book} b t → ◌≡◌ {0} {A = Bool}
+  (s1 (for_book b) agrees) true} b (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s2 true (of_decide-eq_true (Eqᵖ {0} Bool s2 true) (inst_decidable_eq_bool s2
+  true) (s3 (Bool-beq s2 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s4 true (of_decide-eq_true (Eqᵖ {0} Bool s4 true) (inst_decidable_eq_bool s4
+  true) (s3 (Bool-beq s4 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s5 true (of_decide-eq_true (Eqᵖ {0} Bool s5 true) (inst_decidable_eq_bool s5
+  true) (s3 (Bool-beq s5 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s6 true (of_decide-eq_true (Eqᵖ {0} Bool s6 true) (inst_decidable_eq_bool s6
+  true) (s3 (Bool-beq s6 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s7 true (of_decide-eq_true (Eqᵖ {0} Bool s7 true) (inst_decidable_eq_bool s7
+  true) (s3 (Bool-beq s7 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s8 true (of_decide-eq_true (Eqᵖ {0} Bool s8 true) (inst_decidable_eq_bool s8
+  true) (s3 (Bool-beq s8 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s9 true (of_decide-eq_true (Eqᵖ {0} Bool s9 true) (inst_decidable_eq_bool s9
+  true) (s3 (Bool-beq s9 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s10 true (of_decide-eq_true (Eqᵖ {0} Bool s10 true) (inst_decidable_eq_bool
+  s10 true) (s3 (Bool-beq s10 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s11 true (of_decide-eq_true (Eqᵖ {0} Bool s11 true) (inst_decidable_eq_bool
+  s11 true) (s3 (Bool-beq s11 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s12 true (of_decide-eq_true (Eqᵖ {0} Bool s12 true) (inst_decidable_eq_bool
+  s12 true) (s3 (Bool-beq s12 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s13 true (of_decide-eq_true (Eqᵖ {0} Bool s13 true) (inst_decidable_eq_bool
+  s13 true) (s3 (Bool-beq s13 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s14 true (of_decide-eq_true (Eqᵖ {0} Bool s14 true) (inst_decidable_eq_bool
+  s14 true) (s3 (Bool-beq s14 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s15 true (of_decide-eq_true (Eqᵖ {0} Bool s15 true) (inst_decidable_eq_bool
+  s15 true) (s3 (Bool-beq s15 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s16 true (of_decide-eq_true (Eqᵖ {0} Bool s16 true) (inst_decidable_eq_bool
+  s16 true) (s3 (Bool-beq s16 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s17 true (of_decide-eq_true (Eqᵖ {0} Bool s17 true) (inst_decidable_eq_bool
+  s17 true) (s3 (Bool-beq s17 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s18 true (of_decide-eq_true (Eqᵖ {0} Bool s18 true) (inst_decidable_eq_bool
+  s18 true) (s3 (Bool-beq s18 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s19 true (of_decide-eq_true (Eqᵖ {0} Bool s19 true) (inst_decidable_eq_bool
+  s19 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0}
+  Bool Bool-coded s20 true (of_decide-eq_true (Eqᵖ {0} Bool s20 true) (inst_decidable_eq_bool s20 true) (λ _. true))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s21 true (of_decide-eq_true (Eqᵖ {0} Bool s21 true) (inst_decidable_eq_bool s21 true) (s3 (Bool-beq s21 true)))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s22 true (of_decide-eq_true (Eqᵖ {0} Bool s22 true) (inst_decidable_eq_bool s22 true) (s3 (Bool-beq s22 true)))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s23 true (of_decide-eq_true (Eqᵖ {0} Bool s23 true) (inst_decidable_eq_bool s23 true) (s3 (Bool-beq s23 true)))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s24 true (of_decide-eq_true (Eqᵖ {0} Bool s24 true) (inst_decidable_eq_bool s24 true) (s3 (Bool-beq s24 true)))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s25 true (of_decide-eq_true (Eqᵖ {0} Bool s25 true) (inst_decidable_eq_bool s25 true) (s3 (Bool-beq s25 true)))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s26 true (of_decide-eq_true (Eqᵖ {0} Bool s26 true) (inst_decidable_eq_bool s26 true) (s3 (Bool-beq s26 true)))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s27 true (of_decide-eq_true (Eqᵖ {0} Bool s27 true) (inst_decidable_eq_bool s27 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s28 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s28 true) (inst_decidable_eq_bool s28 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1
+  (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s29 true (of_decide-eq_true (Eqᵖ {0} Bool s29
+  true) (inst_decidable_eq_bool s29 true) (s3 (Bool-beq s29 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s30 true (of_decide-eq_true (Eqᵖ {0} Bool
+  s30 true) (inst_decidable_eq_bool s30 true) (s3 (Bool-beq s30 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s31 true (of_decide-eq_true (Eqᵖ {0} Bool
+  s31 true) (inst_decidable_eq_bool s31 true) (s3 (Bool-beq s31 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool}
+  (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s32 true (of_decide-eq_true (Eqᵖ {0} Bool
+  s32 true) (inst_decidable_eq_bool s32 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book
+  (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s33 true (of_decide-eq_true (Eqᵖ {0} Bool s33 true) (inst_decidable_eq_bool
+  s33 true) (s3 (Bool-beq s33 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s34 true (of_decide-eq_true (Eqᵖ {0} Bool s34 true) (inst_decidable_eq_bool
+  s34 true) (s3 (Bool-beq s34 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s35 true (of_decide-eq_true (Eqᵖ {0} Bool s35 true) (inst_decidable_eq_bool
+  s35 true) (s3 (Bool-beq s35 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s36 true (of_decide-eq_true (Eqᵖ {0} Bool s36 true) (inst_decidable_eq_bool
+  s36 true) (s3 (Bool-beq s36 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s37 true (of_decide-eq_true (Eqᵖ {0} Bool s37 true) (inst_decidable_eq_bool
+  s37 true) (s3 (Bool-beq s37 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s38 true (of_decide-eq_true (Eqᵖ {0} Bool s38 true) (inst_decidable_eq_bool
+  s38 true) (s3 (Bool-beq s38 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s39 true (of_decide-eq_true (Eqᵖ {0} Bool s39 true) (inst_decidable_eq_bool
+  s39 true) (s3 (Bool-beq s39 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s40 true (of_decide-eq_true (Eqᵖ {0} Bool s40 true) (inst_decidable_eq_bool
+  s40 true) (s3 (Bool-beq s40 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s41 true (of_decide-eq_true (Eqᵖ {0} Bool s41 true) (inst_decidable_eq_bool
+  s41 true) (s3 (Bool-beq s41 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s42 true (of_decide-eq_true (Eqᵖ {0} Bool s42 true) (inst_decidable_eq_bool
+  s42 true) (s3 (Bool-beq s42 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s43 true (of_decide-eq_true (Eqᵖ {0} Bool s43 true) (inst_decidable_eq_bool
+  s43 true) (s3 (Bool-beq s43 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s44 true (of_decide-eq_true (Eqᵖ {0} Bool s44 true) (inst_decidable_eq_bool
+  s44 true) (s3 (Bool-beq s44 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s45 true (of_decide-eq_true (Eqᵖ {0} Bool s45 true) (inst_decidable_eq_bool
+  s45 true) (s3 (Bool-beq s45 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s46 true (of_decide-eq_true (Eqᵖ {0} Bool s46 true) (inst_decidable_eq_bool
+  s46 true) (s3 (Bool-beq s46 true))))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees)
+  true) (≡ᵖ_elim {0} Bool Bool-coded s47 true (of_decide-eq_true (Eqᵖ {0} Bool s47 true) (inst_decidable_eq_bool
+  s47 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0}
+  Bool Bool-coded s48 true (of_decide-eq_true (Eqᵖ {0} Bool s48 true) (inst_decidable_eq_bool s48 true) (λ _. true))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s49 true (of_decide-eq_true (Eqᵖ {0} Bool s49 true) (inst_decidable_eq_bool s49 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s50 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s50 true) (inst_decidable_eq_bool s50 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1
+  (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s51 true (of_decide-eq_true (Eqᵖ {0} Bool s51
+  true) (inst_decidable_eq_bool s51 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book
+  (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s52 true (of_decide-eq_true (Eqᵖ {0} Bool s52 true) (inst_decidable_eq_bool
+  s52 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0}
+  Bool Bool-coded s53 true (of_decide-eq_true (Eqᵖ {0} Bool s53 true) (inst_decidable_eq_bool s53 true) (λ _. true))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s54 true (of_decide-eq_true (Eqᵖ {0} Bool s54 true) (inst_decidable_eq_bool s54 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s55 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s55 true) (inst_decidable_eq_bool s55 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1
+  (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s56 true (of_decide-eq_true (Eqᵖ {0} Bool s56
+  true) (inst_decidable_eq_bool s56 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book
+  (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s57 true (of_decide-eq_true (Eqᵖ {0} Bool s57 true) (inst_decidable_eq_bool
+  s57 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0}
+  Bool Bool-coded s58 true (of_decide-eq_true (Eqᵖ {0} Bool s58 true) (inst_decidable_eq_bool s58 true) (λ _. true))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s59 true (of_decide-eq_true (Eqᵖ {0} Bool s59 true) (inst_decidable_eq_bool s59 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s60 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s60 true) (inst_decidable_eq_bool s60 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1
+  (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s61 true (of_decide-eq_true (Eqᵖ {0} Bool s61
+  true) (inst_decidable_eq_bool s61 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book
+  (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s62 true (of_decide-eq_true (Eqᵖ {0} Bool s62 true) (inst_decidable_eq_bool
+  s62 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0}
+  Bool Bool-coded s63 true (of_decide-eq_true (Eqᵖ {0} Bool s63 true) (inst_decidable_eq_bool s63 true) (λ _. true))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s64 true (of_decide-eq_true (Eqᵖ {0} Bool s64 true) (inst_decidable_eq_bool s64 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s65 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s65 true) (inst_decidable_eq_bool s65 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1
+  (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s66 true (of_decide-eq_true (Eqᵖ {0} Bool s66
+  true) (inst_decidable_eq_bool s66 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book
+  (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s67 true (of_decide-eq_true (Eqᵖ {0} Bool s67 true) (inst_decidable_eq_bool
+  s67 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0}
+  Bool Bool-coded s68 true (of_decide-eq_true (Eqᵖ {0} Bool s68 true) (inst_decidable_eq_bool s68 true) (λ _. true))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s69 true (of_decide-eq_true (Eqᵖ {0} Bool s69 true) (inst_decidable_eq_bool s69 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s70 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s70 true) (inst_decidable_eq_bool s70 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1
+  (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s71 true (of_decide-eq_true (Eqᵖ {0} Bool s71
+  true) (inst_decidable_eq_bool s71 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book
+  (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s72 true (of_decide-eq_true (Eqᵖ {0} Bool s72 true) (inst_decidable_eq_bool
+  s72 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0}
+  Bool Bool-coded s73 true (of_decide-eq_true (Eqᵖ {0} Bool s73 true) (inst_decidable_eq_bool s73 true) (λ _. true))))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded
+  s74 true (of_decide-eq_true (Eqᵖ {0} Bool s74 true) (inst_decidable_eq_bool s74 true) (λ _. true)))) (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (s1 (for_book (h i)) agrees) true) (≡ᵖ_elim {0} Bool Bool-coded s75 true (of_decide-eq_true (Eqᵖ {0}
+  Bool s75 true) (inst_decidable_eq_bool s75 true) (λ _. true)))) (λ _. b)
+
+abbrev pub agrees-match_1-splitter {ℓu_1} : (motive : Option {0} Bible-Editions-Line → Type ℓu_1) (x : Option {0}
+    Bible-Editions-Line) (h_1 : PUnit {0} → motive Option-none-con) (h_2 : (l : Bible-Editions-Line) → motive
+    (Option-some-con l)) → motive x
+agrees-match_1-splitter motive x h_1 h_2 = agrees-match_1 {ℓu_1} motive x h_1 h_2
+
+pub matching : {c : Citation} (hc : Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0}
+    {α = Citation}⦄ directory c) → ∥◌∥₁ {0} ((l : Bible-Editions-Line) × ((◌≡◌ {0} {A = Option {0}
+    Bible-Editions-Line} (Bible-Editions-find {α = Language} texts Language-he-con c.text.hebrew) (Option-some-con
+    l)) × ((◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String} ⦃cα = String-coded⦄ c.text.length
+    (List-drop {0} {α = String} ⦃cα = String-coded⦄ c.text.offset l.words)) c.text.source_words) × ((r : Bible-Canon-Ref) →
+    Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Citation-refs c) r → Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (from_douay {α = Language} texts
+    Language-he-con r) c.text.hebrew))))
+matching {c} hc =
+  let s1 = Option {0} Bible-Editions-Line in
+  let s2 : Bible-Canon-Ref = c.text.hebrew in
+  let s3 : s1 = Bible-Editions-find {α = Language} texts Language-he-con s2 in
+  let s4 = List {0} String in
+  let s5 = List-take {0} {α = String} ⦃cα = String-coded⦄ in
+  let s6 = c.text.length in
+  let s7 = List-drop {0} {α = String} ⦃cα = String-coded⦄ in
+  let s8 = c.text.offset in
+  let s9 = List {0} Bible-Canon-Ref in
+  let s10 : Membership {0, 0} Bible-Canon-Ref s9 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s11 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s9} ⦃i = s10⦄ in
+  let s12 : s9 = Citation-refs c in
+  let s13 = (l : Bible-Editions-Line) × ((◌≡◌ {0} {A = s1} s3 (Option-some-con l)) × ((◌≡◌ {0} {A = s4}
+  (s5 s6 (s7 s8 l.words)) c.text.source_words) × ((r : Bible-Canon-Ref) → s11 s12 r → s11 (from_douay {α = Language}
+  texts Language-he-con r) s2))) in
+  let s14 = ∥◌∥₁ {0} s13 in
+  let s15 : s4 = c.text.words in
+  let s16 = inst_decidable_eq_list {0} {α = String} ⦃cα = String-coded⦄ ⦃i1 = inst_decidable_eq_string⦄ in
+  let s17 = List-all {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ in
+  let s18 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s19 = List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s18⦄ in
+  let s20 : Bible-Editions-Line → Bool = λ l. Bool-and (s16 (s5 s6 (s7 s8 l.words)) s15).decide (s17 s12 (λ r. Bool-beq
+  (s19 r (Line-douay l s2.book)) true)) in
+  ex_rec {0, 0, 0} Bible-Canon-Book (λ a. (Membership-mem {0, 0} {α = Bible-Canon-Book} {γ = List {0} Bible-Canon-Book}
+  ⦃i = List-inst_membership {0} {α = Bible-Canon-Book}⦄ Book-all a) × Membership-mem {0, 0} {α = Citation}
+  {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ (for_book a) c) s14 (trunc-prop {0}
+  s13) ((List-mem-flat_map {0, 0} Bible-Canon-Book Bible-Canon-Book-coded Citation Citation-coded for_book c Book-all).0
+  hc) (λ b h. agrees-match_1-splitter {0} (λ x. ◌≡◌ {0} {A = s1} s3 x → ◌≡◌ {0} {A = Bool} (agrees-match_1 {0}
+  (λ _. Bool) s3 (λ _. false) s20) true → s14) s3 (λ _ h1. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (agrees-match_1 {0}
+  (λ _. Bool) (h1 i) (λ _. false) s20) true → s14) (λ ok. void {0} s14 (⊥ᵖ_elim (no_confusion_of_nat {0}
+  {α = Bool} Bool-ctor_idx {a = false} {b = true} ok)))) (λ l h1.
+  let s21 : s4 = s5 s6 (s7 s8 l.words) in
+  let s22 : Ω = Eqᵖ {0} s4 s21 s15 in
+  let s23 : s9 = Line-douay l s2.book in
+  let s24 : Ω = Allᵖ {0} Bible-Canon-Ref (λ r. Allᵖ {0} (El (s10.mem s12 r)) (λ _. Eqᵖ {0} Bool (Bool-beq
+  (s19 r s23) true) true)) in
+  let s25 : Decidable s22 = s16 s21 s15 in
+  let s26 : Bool = s25.decide in
+  let s27 : Ω = Eqᵖ {0} Bool s26 true in
+  let s28 : Bool = s17 s12 (λ r. Bool-beq (s19 r s23) true) in
+  let s29 : Ω = Eqᵖ {0} Bool s28 true in
+  (coe 1 0 (i. ◌≡◌ {0} {A = s1} s3 (h1 i) → ◌≡◌ {0} {A = Bool} (agrees-match_1 {0} (λ _. Bool) (h1
+  i) (λ _. false) s20) true → s14) (λ h2 ok.
+  let s30 : El (Andᵖ s27 s29) = coe 0 1 (i. El (Bool-and_eq_true s26 s28 i)) (≡ᵖ_intro {0} Bool (agrees-match_1 {0}
+  (λ _. Bool) (Option-some-con l) (λ _. false) s20) true ok) in
+  let s31 : (El s22) × El s24 = And-intro {a = s22} {b = s24} (coe 0 1 (i. El (decide-eq_true_eq s22 s25 i)) (∧ᵖ_left
+  s27 s29 s30)) (∀ᵖ_intro {0} Bible-Canon-Ref (λ r. Allᵖ {0} (El (s10.mem s12 r)) (λ _. Eqᵖ {0} Bool (Bool-beq
+  (s19 r s23) true) true)) (λ x.
+  let s32 : Bool = Bool-beq (s19 x s23) true in
+  ∀ᵖ_intro {0} (El (s10.mem s12 x)) (λ _. Eqᵖ {0} Bool s32 true) (λ a. ≡ᵖ_intro {0} Bool s32 true ((List-all-eq_true {0}
+  Bible-Canon-Ref Bible-Canon-Ref-coded (λ r. Bool-beq (s19 r s23) true) s12).0 (≡ᵖ_elim {0} Bool Bool-coded
+  s28 true (∧ᵖ_right s27 s29 s30)) x (record { out = a }))))) in
+  ∣◌∣₁ (l, (h2, (coe 1 0 (i. ◌≡◌ {0} {A = s4} s21 ((Excerpt-agreement c.text).0 i)) (≡ᵖ_elim {0}
+  s4 (List-coded {0} {α = String} ⦃cα = String-coded⦄) s21 s15 s31.0), λ r hr.
+  let s32 : Bool = Bool-beq (s19 r s23) true in
+  (parallel_iff Language texts Language-he-con s2 r).1 ((mem-to_douay Language texts Language-he-con s2 r).1 (∣◌∣₁
+  (l, (h2, record { out = of_decide-eq_true (s10.mem s23 r) (List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Ref}
+  ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = s18⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref Bible-Canon-Ref-coded
+  inst_decidable_eq_ref⦄ r s23) (≡ᵖ_elim {0} Bool Bool-coded s32 true (∀ᵖ_elim {0} (El (s10.mem s12 r))
+  (λ _. Eqᵖ {0} Bool s32 true) (∀ᵖ_elim {0} Bible-Canon-Ref (λ r1. Allᵖ {0} (El (s10.mem s12 r1)) (λ _. Eqᵖ {0}
+  Bool (Bool-beq (s19 r1 s23) true) true)) s31.1 r) hr.out)) }))))))))) (λ _. s3)) (λ _. s3) ((List-all-eq_true {0}
+  Citation Citation-coded agrees (for_book b)).0 (all-matched b) c h.1))
+
+pub shared-reading : {c : Citation} (hc : Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0}
+    {α = Citation}⦄ directory c) → ∥◌∥₁ {0} ((l : Bible-Editions-Line) × ((◌≡◌ {0} {A = Option {0}
+    Bible-Editions-Line} (Bible-Editions-find {α = Language} texts Language-he-con c.text.hebrew) (Option-some-con
+    l)) × ((◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String} ⦃cα = String-coded⦄ c.text.length
+    (List-drop {0} {α = String} ⦃cα = String-coded⦄ c.text.offset l.words)) c.text.source_words) × ((Excerpt-Checks
+    c.text) × ((◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ 3 (List-length {0} {α = String} c.text.source_words)) ×
+    ∥◌∥₁ {0} ((a : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0}
+    Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Bible-Citations-companions
+    c) a) × ∥◌∥₁ {0} ((link : Lean-Name) × ((Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name}
+    ⦃i = List-inst_membership {0} {α = Lean-Name}⦄ c.text.imports link) × ((r : Bible-Canon-Ref) → Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Citation-refs c) r → (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (from_douay {α = Language} texts Language-he-con r) c.text.hebrew) × ∥◌∥₁ {0}
+    ((b : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+    ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (arguments r) b) × ((◌≡◌ {0} {A = Lean-Name}
+    b.name a.name) × ((Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name} ⦃i = List-inst_membership {0}
+    {α = Lean-Name}⦄ b.imports link) × Reading-Claim b))))))))))))))
+shared-reading {c} hc =
+  let s1 = Option {0} Bible-Editions-Line in
+  let s2 : Bible-Canon-Ref = c.text.hebrew in
+  let s3 : s1 = Bible-Editions-find {α = Language} texts Language-he-con s2 in
+  let s4 = List {0} String in
+  let s5 = List-take {0} {α = String} ⦃cα = String-coded⦄ in
+  let s6 = List-drop {0} {α = String} ⦃cα = String-coded⦄ in
+  let s7 : s4 = c.text.source_words in
+  let s8 = List {0} Bible-Canon-Ref in
+  let s9 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s8} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ in
+  let s10 : s8 = Citation-refs c in
+  let s11 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+  let s12 = List {0} Bible-Register-Reading in
+  let s13 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s12} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ in
+  let s14 : s12 = Bible-Citations-companions c in
+  let s15 = Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name} ⦃i = List-inst_membership {0} {α = Lean-Name}⦄ in
+  let s16 : List {0} Lean-Name = c.text.imports in
+  let s17 = (l : Bible-Editions-Line) × ((◌≡◌ {0} {A = s1} s3 (Option-some-con l)) × ((◌≡◌ {0} {A = s4}
+  (s5 c.text.length (s6 c.text.offset l.words)) s7) × ((Excerpt-Checks c.text) × ((s11 3 (List-length {0} {α = String}
+  s7)) × ∥◌∥₁ {0} ((a : Bible-Register-Reading) × ((s13 s14 a) × ∥◌∥₁ {0} ((link : Lean-Name) ×
+  ((s15 s16 link) × ((r : Bible-Canon-Ref) → s9 s10 r → (s9 (from_douay {α = Language} texts Language-he-con
+  r) s2) × ∥◌∥₁ {0} ((b : Bible-Register-Reading) × ((s13 (arguments r) b) × ((◌≡◌ {0} {A = Lean-Name}
+  b.name a.name) × ((s15 b.imports link) × Reading-Claim b))))))))))))) in
+  let s18 = ∥◌∥₁ {0} s17 in
+  let s19 = trunc-prop {0} s17 in
+  ex_rec {0, 0, 0} Bible-Editions-Line (λ l. (◌≡◌ {0} {A = s1} s3 (Option-some-con l)) × ((◌≡◌ {0}
+  {A = s4} (s5 c.text.length (s6 c.text.offset l.words)) s7) × ((r : Bible-Canon-Ref) → s9 s10 r → s9 (from_douay
+  {α = Language} texts Language-he-con r) s2))) s18 s19 (matching {c = c} hc) (λ l h. ex_rec {0, 0, 0} Bible-Register-Reading
+  (λ a. (s13 s14 a) × ∥◌∥₁ {0} ((link : Lean-Name) × ((s15 s16 link) × ((r : Bible-Canon-Ref) → s9
+  s10 r → ∥◌∥₁ {0} ((b : Bible-Register-Reading) × ((s13 (arguments r) b) × ((◌≡◌ {0} {A = Lean-Name}
+  b.name a.name) × ((s15 b.imports link) × Reading-Claim b)))))))) s18 s19 (shared-proof c hc).1.1.1 (λ b h1. ex_rec {0, 0, 0}
+  Lean-Name (λ link. (s15 s16 link) × ((r : Bible-Canon-Ref) → s9 s10 r → ∥◌∥₁ {0} ((b1 : Bible-Register-Reading) ×
+  ((s13 (arguments r) b1) × ((◌≡◌ {0} {A = Lean-Name} b1.name b.name) × ((s15 b1.imports link) × Reading-Claim
+  b1)))))) s18 s19 h1.1 (λ link h2. ∣◌∣₁ (l, (h.0, (h.1.0, ((shared-proof c hc).1.0, (coe 1 0 (i. s11 3
+  (List-length {0} {α = String} ((shared-proof c hc).0 i))) (shared-proof c hc).1.1.0, ∣◌∣₁ (b, (h1.0,
+  ∣◌∣₁ (link, (h2.0, λ r hr. (h.1.1 r hr, h2.1 r hr)))))))))))))

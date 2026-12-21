@@ -1,0 +1,275 @@
+from ml.Base.Cases use ex_rec, trunc-prop
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, false, true
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Existsᵖ, Falseᵖ, Iffᵖ, Notᵖ, Orᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use eq_false, eq_self, no_confusion_of_nat
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Notation use Membership
+from ml.Base.Prop use El, Ω
+from ml.Canon.Base use Bible-Canon-Key, Bible-Canon-Key-coded, inst_decidable_eq_key
+from ml.Canon.Index use Bible-Canon-Ref
+from ml.Canon.Keys use Key-lord
+from ml.Canon.Wording use Bible-Canon-Form, Bible-Canon-Form-coded, Form-title, Wording-forms_for, mem-forms_for, printed_word
+from ml.Editions.Index use Bible-Editions-Line, Bible-Editions-Line-coded, Bible-Editions-find, Collection, Line-text
+from ml.Init.Core use Option-some-inj_eq
+from ml.Init.Data.Bool use Bool-false_eq_true
+from ml.Init.Data.List.Basic use List-any, List-inst_membership
+from ml.Init.Data.List.Lemmas use List-any-eq_true-simp_1, List-any-map, List-mem-cons-simp_1, List-mem-ite-nil_right-simp_1, List-mem-map-simp_1, List-not_mem-nil-simp_1
+from ml.Init.Data.Option.Basic use Option-any, Option-inst_decidable_eq, Option-to_list
+from ml.Init.Data.Prod use Prod-exists-simp_1
+from ml.Init.Data.String.Defs use String-append
+from ml.Init.Prelude use Bool-and, Bool-not, Decidable, Function-comp, List, List-append, List-cons-con, List-map, List-nil-con, Option, Option-cases_on, Option-coded, Option-ctor_idx, Option-none-con, Option-some-con, String, String-coded, String-of_list, inst_decidable_eq_bool, inst_decidable_eq_string, inst_decidable_not, ite
+from ml.Init.PropLemmas use exists_and_right-simp_1, exists_eq_left'-simp_1, exists_eq_right-simp_1, exists_false-simp_1
+from ml.Init.SimpLemmas use Bool-and_eq_true, Bool-not_eq-eq-eq_not-simp_1, Bool-not_true, decide-eq_false_iff_not-simp_1, decide-eq_true_eq, decide_not, false_and, iff_self, or_false, true_or
+from ml.Versions.Index use Version
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub contains_form : (l : Bible-Editions-Line) (key : Bible-Canon-Key) → Bool
+contains_form l key = List-any {0} {α = Bible-Canon-Form} ⦃cα = Bible-Canon-Form-coded⦄ (List-map {0, 0} {α = Prod {0, 0}
+  Bible-Canon-Form String} {β = Bible-Canon-Form} ⦃cβ = Bible-Canon-Form-coded⦄ (λ a. a.0) l.wording.rest)
+  (λ f. elim (Option-inst_decidable_eq {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ ⦃i1 = inst_decidable_eq_key⦄
+  f.spelling (Option-some-con key)).decide as (λ _. Bool) [ false ↦ false | true ↦ elim (inst_decidable_eq_string
+  f.word (String-of_list List-nil-con)).decide as (λ _. Bool) [ false ↦ true | true ↦ false ] ])
+
+abbrev pub recorded : (texts : Collection Version) (lang : Version) (pair' : Prod {0, 0} Bible-Canon-Ref Bible-Canon-Key) →
+    Bool
+recorded texts lang pair' = Option-any {0} {α = Bible-Editions-Line} (λ l. contains_form l pair'.1) (Bible-Editions-find
+  {α = Version} texts lang pair'.0)
+
+pub recorded_iff : (texts : Collection Version) (lang : Version) (s : Bible-Canon-Ref) (k : Bible-Canon-Key) →
+    ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (recorded texts lang (record { 0 = s; 1 = k })) true) (∥◌∥₁ {0}
+    ((l : Bible-Editions-Line) × ((◌≡◌ {0} {A = Option {0} Bible-Editions-Line} (Bible-Editions-find {α = Version}
+    texts lang s) (Option-some-con l)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) × ((Membership-mem {0, 0} {α = Bible-Canon-Form}
+    {γ = List {0} Bible-Canon-Form} ⦃i = List-inst_membership {0} {α = Bible-Canon-Form}⦄ (List-map {0, 0}
+    {α = Prod {0, 0} Bible-Canon-Form String} {β = Bible-Canon-Form} ⦃cβ = Bible-Canon-Form-coded⦄ (λ a. a.0)
+    l.wording.rest) f) × ((◌≡◌ {0} {A = Option {0} Bible-Canon-Key} f.spelling (Option-some-con k)) × (◌≡◌ {0}
+    {A = String} f.word (String-of_list List-nil-con) → ⊥)))))))
+recorded_iff texts lang s k =
+  let s2 = Option {0} Bible-Editions-Line in
+  let s3 : s2 = Bible-Editions-find {α = Version} texts lang s in
+  let s4 = Option-any {0} {α = Bible-Editions-Line} in
+  let s5 = List {0} Bible-Canon-Form in
+  let s6 : Membership {0, 0} Bible-Canon-Form s5 = List-inst_membership {0} {α = Bible-Canon-Form} in
+  let s7 = Membership-mem {0, 0} {α = Bible-Canon-Form} {γ = s5} ⦃i = s6⦄ in
+  let s8 = Prod {0, 0} Bible-Canon-Form String in
+  let s9 = List-map {0, 0} {α = s8} {β = Bible-Canon-Form} ⦃cβ = Bible-Canon-Form-coded⦄ in
+  let s10 = List {0} s8 in
+  let s11 = Option {0} Bible-Canon-Key in
+  let s12 : String = String-of_list List-nil-con in
+  let s13 = Bible-Editions-Line → Ω in
+  let s14 = Bible-Canon-Form → Ω in
+  let s15 : s13 = λ l. Andᵖ (Eqᵖ {0} s2 Option-none-con (Option-some-con l)) (Existsᵖ {0} Bible-Canon-Form
+  (λ f. Andᵖ (s6.mem (s9 (λ a. a.0) l.wording.rest) f) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k))
+  (◌≢ᵖ◌ {0} {A = String} f.word s12)))) in
+  let s16 : Coded {0} s2 = Option-coded {0} {α = Bible-Editions-Line} ⦃cα = Bible-Editions-Line-coded⦄ in
+  let s17 : Coded {0} s11 = Option-coded {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ in
+  let s18 : Bool = s4 (λ l. contains_form l k) Option-none-con in
+  let s19 : Ω = Eqᵖ {0} Bool s18 true in
+  let s20 : Ω = Existsᵖ {0} Bible-Editions-Line s15 in
+  let s21 = s8 → Ω in
+  let s22 : s10 → s21 = (List-inst_membership {0} {α = s8}).mem in
+  let s23 : Coded {0} s8 = Prod-coded {0, 0} Bible-Canon-Form ⦃cα = Bible-Canon-Form-coded⦄ String ⦃cβ = String-coded⦄ in
+  let s24 = λ (p : s21). Prod-exists-simp_1 {0, 0} Bible-Canon-Form String p in
+  let s25 = λ (p : String → Ω) (x : Ω). exists_and_right-simp_1 {0} String p x in
+  let s26 = coe 1 0 (i. El (Iffᵖ (Bool-false_eq_true i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s20 (exists_false-simp_1 {0}
+  Bible-Editions-Line i1)) (λ i1. Existsᵖ {0} Bible-Editions-Line (λ l.
+  let s27 : Ω = Eqᵖ {0} s2 Option-none-con (Option-some-con l) in
+  let s28 : s10 = l.wording.rest in
+  (coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Andᵖ s27 (Existsᵖ {0} Bible-Canon-Form (λ f. Andᵖ (s6.mem (s9 (λ a. a.0)
+  s28) f) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (◌≢ᵖ◌ {0} {A = String} f.word s12)))))
+  (false_and (Existsᵖ {0} Bible-Canon-Form (λ f. Andᵖ (Existsᵖ {0} String (λ x. s22 s28 (record { 0 = f;
+  1 = x }))) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (Notᵖ (Eqᵖ {0} String f.word s12))))) i2))
+  (λ i2. Andᵖ (eq_false {p = s27} (λ h. ⊥ᵖ_elim (no_confusion_of_nat {0} {α = s2} (Option-ctor_idx {0}
+  {α = Bible-Editions-Line}) {a = Option-none-con} {b = Option-some-con l} (≡ᵖ_elim {0} s2 s16 Option-none-con
+  (Option-some-con l) h))) i2) (Existsᵖ {0} Bible-Canon-Form (λ f.
+  let s29 : Ω = Existsᵖ {0} String (λ x. s22 s28 (record { 0 = f; 1 = x })) in
+  Andᵖ ((coe 1 0 (i3. ◌≡◌ {0} {A = Ω} (List-mem-map-simp_1 {0, 0} s8 s23 Bible-Canon-Form Bible-Canon-Form-coded
+  f (λ a. a.0) s28 i3) s29) (coe 1 0 (i3. ◌≡◌ {0} {A = Ω} (s24 (λ a. Andᵖ (s22 s28 a) (Eqᵖ {0} Bible-Canon-Form
+  a.0 f)) i3) s29) (coe 0 1 (i3. ◌≡◌ {0} {A = Ω} (Existsᵖ {0} Bible-Canon-Form (λ x. Existsᵖ {0} String
+  (λ x1. Andᵖ (s22 s28 (record { 0 = x; 1 = x1 })) (Eqᵖ {0} Bible-Canon-Form x f)))) (exists_eq_right-simp_1 {0}
+  Bible-Canon-Form Bible-Canon-Form-coded (λ f1. Existsᵖ {0} String (λ x. s22 s28 (record { 0 = f1; 1 = x })))
+  f i3)) (λ i3. Existsᵖ {0} Bible-Canon-Form (λ a. s25 (λ x. s22 s28 (record { 0 = a; 1 = x })) (Eqᵖ {0}
+  Bible-Canon-Form a f) i3))))) i2) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (Notᵖ (Eqᵖ {0} String
+  f.word s12))))))) i1))) i))) (coe 1 0 (i. El (iff_self Falseᵖ i)) ⊤ᵖ_intro) in
+  let s27 = Function-comp {0, 0, 0} {α = s8} {β = Bible-Canon-Form} {δ = Bool} in
+  let s28 = Option-inst_decidable_eq {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ ⦃i1 = inst_decidable_eq_key⦄ in
+  let s29 : Bible-Canon-Form → Bool = λ f. Bool-and (s28 f.spelling (Option-some-con k)).decide (Bool-not (inst_decidable_eq_string
+  f.word s12).decide) in
+  Option-cases_on {0, 0} {α = Bible-Editions-Line} {motive = λ t. ◌≡◌ {0} {A = s2} s3 t → ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (s4 (λ l. contains_form l k) s3) true) (∥◌∥₁ {0} ((l : Bible-Editions-Line) ×
+  ((◌≡◌ {0} {A = s2} s3 (Option-some-con l)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) × ((s7 (s9 (λ a. a.0)
+  l.wording.rest) f) × ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String}
+  f.word s12 → ⊥)))))))} s3 (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (s4 (λ l. contains_form
+  l k) (h i)) true) (∥◌∥₁ {0} ((l : Bible-Editions-Line) × ((◌≡◌ {0} {A = s2} (h i) (Option-some-con
+  l)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) × ((s7 (s9 (λ a. a.0) l.wording.rest) f) × ((◌≡◌ {0}
+  {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String} f.word s12 → ⊥)))))))) (λ x. ∃ᵖ_elim {0, 0}
+  Bible-Editions-Line s15 (λ l. (◌≡◌ {0} {A = s2} Option-none-con (Option-some-con l)) × ∥◌∥₁ {0}
+  ((f : Bible-Canon-Form) × ((s7 (s9 (λ a. a.0) l.wording.rest) f) × ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con
+  k)) × (◌≡◌ {0} {A = String} f.word s12 → ⊥))))) (λ l x1.
+  let s30 : Ω = Eqᵖ {0} s2 Option-none-con (Option-some-con l) in
+  let s31 : s5 = s9 (λ a. a.0) l.wording.rest in
+  let s32 : s14 = λ f. Andᵖ (s6.mem s31 f) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (◌≢ᵖ◌ {0}
+  {A = String} f.word s12)) in
+  let s33 : Ω = Existsᵖ {0} Bible-Canon-Form s32 in
+  (≡ᵖ_elim {0} s2 s16 Option-none-con (Option-some-con l) (∧ᵖ_left s30 s33 x1), ∃ᵖ_elim {0, 0} Bible-Canon-Form
+  s32 (λ f. (s7 s31 f) × ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String}
+  f.word s12 → ⊥))) (λ f x2.
+  let s34 : Ω = s6.mem s31 f in
+  let s35 : Ω = Eqᵖ {0} s11 f.spelling (Option-some-con k) in
+  let s36 : Ω = ◌≢ᵖ◌ {0} {A = String} f.word s12 in
+  let s37 : Ω = Andᵖ s35 s36 in
+  let s38 = ∧ᵖ_right s34 s37 x2 in
+  (record { out = ∧ᵖ_left s34 s37 x2 }, (≡ᵖ_elim {0} s11 s17 f.spelling (Option-some-con k) (∧ᵖ_left
+  s35 s36 s38), λ x3. ¬ᵖ_elim (Eqᵖ {0} String f.word s12) (∧ᵖ_right s35 s36 s38) (≡ᵖ_intro {0} String
+  f.word s12 x3)))) (∧ᵖ_right s30 s33 x1))) (↔ᵖ_mp s19 s20 s26 (≡ᵖ_intro {0} Bool s18 true x)), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s18 true (↔ᵖ_mpr s19 s20 s26 (∃ᵖ_intro {0, 0} Bible-Editions-Line s15 (λ l. (◌≡◌ {0}
+  {A = s2} Option-none-con (Option-some-con l)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) × ((s7 (s9 (λ a. a.0)
+  l.wording.rest) f) × ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String}
+  f.word s12 → ⊥))))) (λ l x1.
+  let s30 : s5 = s9 (λ a. a.0) l.wording.rest in
+  let s31 : s14 = λ f. Andᵖ (s6.mem s30 f) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (◌≢ᵖ◌ {0}
+  {A = String} f.word s12)) in
+  ∧ᵖ_intro (Eqᵖ {0} s2 Option-none-con (Option-some-con l)) (Existsᵖ {0} Bible-Canon-Form s31) (≡ᵖ_intro {0}
+  s2 Option-none-con (Option-some-con l) x1.0) (∃ᵖ_intro {0, 0} Bible-Canon-Form s31 (λ f. (s7 s30 f) × ((◌≡◌ {0}
+  {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String} f.word s12 → ⊥))) (λ f x2.
+  let s32 : Ω = Eqᵖ {0} s11 f.spelling (Option-some-con k) in
+  let s33 : Ω = ◌≢ᵖ◌ {0} {A = String} f.word s12 in
+  ∧ᵖ_intro (s6.mem s30 f) (Andᵖ s32 s33) x2.0.out (∧ᵖ_intro s32 s33 (≡ᵖ_intro {0} s11 f.spelling (Option-some-con
+  k) x2.1.0) (¬ᵖ_intro (Eqᵖ {0} String f.word s12) (λ x3. x2.1.1 (≡ᵖ_elim {0} String String-coded f.word
+  s12 x3))))) x1.1)) x)))) (λ l h.
+  let s30 : s13 = λ l1. Andᵖ (Eqᵖ {0} s2 (Option-some-con l) (Option-some-con l1)) (Existsᵖ {0} Bible-Canon-Form
+  (λ f. Andᵖ (s6.mem (s9 (λ a. a.0) l1.wording.rest) f) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k))
+  (◌≢ᵖ◌ {0} {A = String} f.word s12)))) in
+  let s31 : Bool = s4 (λ l1. contains_form l1 k) (Option-some-con l) in
+  let s32 : Ω = Eqᵖ {0} Bool s31 true in
+  let s33 : Ω = Existsᵖ {0} Bible-Editions-Line s30 in
+  let s34 : s10 = l.wording.rest in
+  let s35 : Ω = Existsᵖ {0} Bible-Canon-Form (λ f. Andᵖ (Existsᵖ {0} String (λ x. s22 s34 (record { 0 = f;
+  1 = x }))) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (Notᵖ (Eqᵖ {0} String f.word s12)))) in
+  let s36 : s5 = s9 (λ a. a.0) s34 in
+  let s37 : Ω = Existsᵖ {0} s8 (λ x. Andᵖ (s22 s34 x) (Eqᵖ {0} Bool (s27 s29 (λ a. a.0) x) true)) in
+  let s38 = coe 1 0 (i. El (Iffᵖ ((coe 1 0 (i1. ◌≡◌ {0} {A = Ω} ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} s32
+  (List-any-eq_true-simp_1 {0} s8 s23 (s27 s29 (λ a. a.0)) s34 i2)) (λ i2. Eqᵖ {0} Bool ((coe 0 1 (i3. ◌≡◌ {0}
+  {A = Bool} (List-any {0} {α = Bible-Canon-Form} ⦃cα = Bible-Canon-Form-coded⦄ s36 s29) (List-any-map {0, 0}
+  s8 s23 Bible-Canon-Form Bible-Canon-Form-coded (λ a. a.0) s34 s29 i3)) (λ i3. List-any {0} {α = Bible-Canon-Form}
+  ⦃cα = Bible-Canon-Form-coded⦄ s36 (λ f.
+  let s39 : Ω = Eqᵖ {0} String f.word s12 in
+  let s40 : Decidable s39 = inst_decidable_eq_string f.word s12 in
+  Bool-and (s28 f.spelling (Option-some-con k)).decide (decide_not s39 s40 (inst_decidable_not {p = s39} ⦃dp = s40⦄)
+  i3)))) i2) true)) i1) s35) (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s37 (Existsᵖ {0} Bible-Canon-Form (λ f. s25
+  (λ x. s22 s34 (record { 0 = f; 1 = x })) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (Notᵖ (Eqᵖ {0}
+  String f.word s12))) i1))) (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s37 (s24 (λ x. Andᵖ (s22 s34 x) (Andᵖ (Eqᵖ {0}
+  s11 x.0.spelling (Option-some-con k)) (Notᵖ (Eqᵖ {0} String x.0.word s12)))) i1)) (λ i1. Existsᵖ {0} s8
+  (λ x.
+  let s39 : Ω = Eqᵖ {0} s11 x.0.spelling (Option-some-con k) in
+  let s40 : Decidable s39 = s28 x.0.spelling (Option-some-con k) in
+  let s41 : Bool = s40.decide in
+  let s42 : Ω = Eqᵖ {0} String x.0.word s12 in
+  let s43 : Decidable s42 = inst_decidable_eq_string x.0.word s12 in
+  let s44 : Bool = s43.decide in
+  let s45 : Bool = Bool-not s44 in
+  Andᵖ (s22 s34 x) ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Eqᵖ {0} Bool (Bool-and s41 s45) true) (Andᵖ (decide-eq_true_eq
+  s39 s40 i2) ((coe 1 0 (i3. ◌≡◌ {0} {A = Ω} (Bool-not_eq-eq-eq_not-simp_1 s44 true i3) (Notᵖ s42)) (coe 0 1 (i3. ◌≡◌ {0}
+  {A = Ω} (Eqᵖ {0} Bool s44 (Bool-not true)) (decide-eq_false_iff_not-simp_1 s42 s43 i3)) (λ i3. Eqᵖ {0} Bool
+  s44 (Bool-not_true i3)))) i2))) (Bool-and_eq_true s41 s45)) i1)))))) i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω}
+  s33 (exists_eq_left'-simp_1 {0} Bible-Editions-Line Bible-Editions-Line-coded (λ l1. Existsᵖ {0} Bible-Canon-Form
+  (λ f. Andᵖ (Existsᵖ {0} String (λ x. s22 l1.wording.rest (record { 0 = f; 1 = x }))) (Andᵖ (Eqᵖ {0}
+  s11 f.spelling (Option-some-con k)) (Notᵖ (Eqᵖ {0} String f.word s12))))) l i1)) (λ i1. Existsᵖ {0} Bible-Editions-Line
+  (λ l1.
+  let s39 : s10 = l1.wording.rest in
+  Andᵖ (Option-some-inj_eq {0} Bible-Editions-Line Bible-Editions-Line-coded l l1 i1) (Existsᵖ {0} Bible-Canon-Form
+  (λ f.
+  let s40 : Ω = Existsᵖ {0} String (λ x. s22 s39 (record { 0 = f; 1 = x })) in
+  Andᵖ ((coe 1 0 (i2. ◌≡◌ {0} {A = Ω} (List-mem-map-simp_1 {0, 0} s8 s23 Bible-Canon-Form Bible-Canon-Form-coded
+  f (λ a. a.0) s39 i2) s40) (coe 1 0 (i2. ◌≡◌ {0} {A = Ω} (s24 (λ a. Andᵖ (s22 s39 a) (Eqᵖ {0} Bible-Canon-Form
+  a.0 f)) i2) s40) (coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Existsᵖ {0} Bible-Canon-Form (λ x. Existsᵖ {0} String
+  (λ x1. Andᵖ (s22 s39 (record { 0 = x; 1 = x1 })) (Eqᵖ {0} Bible-Canon-Form x f)))) (exists_eq_right-simp_1 {0}
+  Bible-Canon-Form Bible-Canon-Form-coded (λ a. Existsᵖ {0} String (λ x. s22 s39 (record { 0 = a; 1 = x })))
+  f i2)) (λ i2. Existsᵖ {0} Bible-Canon-Form (λ a. s25 (λ x. s22 s39 (record { 0 = a; 1 = x })) (Eqᵖ {0}
+  Bible-Canon-Form a f) i2))))) i1) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (Notᵖ (Eqᵖ {0} String
+  f.word s12)))))))) i))) (coe 1 0 (i. El (iff_self s35 i)) ⊤ᵖ_intro) in
+  coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (s4 (λ l1. contains_form l1 k) (h i)) true) (∥◌∥₁ {0}
+  ((l1 : Bible-Editions-Line) × ((◌≡◌ {0} {A = s2} (h i) (Option-some-con l1)) × ∥◌∥₁ {0} ((x : Bible-Canon-Form) ×
+  ((s7 (s9 (λ a. a.0) l1.wording.rest) x) × ((◌≡◌ {0} {A = s11} x.spelling (Option-some-con k)) × (◌≡◌ {0}
+  {A = String} x.word s12 → ⊥)))))))) (λ x. ∃ᵖ_elim {0, 0} Bible-Editions-Line s30 (λ l1. (◌≡◌ {0}
+  {A = s2} (Option-some-con l) (Option-some-con l1)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) × ((s7 (s9 (λ a. a.0)
+  l1.wording.rest) f) × ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String}
+  f.word s12 → ⊥))))) (λ l1 x1.
+  let s39 : Ω = Eqᵖ {0} s2 (Option-some-con l) (Option-some-con l1) in
+  let s40 : s5 = s9 (λ a. a.0) l1.wording.rest in
+  let s41 : s14 = λ f. Andᵖ (s6.mem s40 f) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (◌≢ᵖ◌ {0}
+  {A = String} f.word s12)) in
+  let s42 : Ω = Existsᵖ {0} Bible-Canon-Form s41 in
+  (≡ᵖ_elim {0} s2 s16 (Option-some-con l) (Option-some-con l1) (∧ᵖ_left s39 s42 x1), ∃ᵖ_elim {0, 0}
+  Bible-Canon-Form s41 (λ f. (s7 s40 f) × ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0}
+  {A = String} f.word s12 → ⊥))) (λ f x2.
+  let s43 : Ω = s6.mem s40 f in
+  let s44 : Ω = Eqᵖ {0} s11 f.spelling (Option-some-con k) in
+  let s45 : Ω = ◌≢ᵖ◌ {0} {A = String} f.word s12 in
+  let s46 : Ω = Andᵖ s44 s45 in
+  let s47 = ∧ᵖ_right s43 s46 x2 in
+  (record { out = ∧ᵖ_left s43 s46 x2 }, (≡ᵖ_elim {0} s11 s17 f.spelling (Option-some-con k) (∧ᵖ_left
+  s44 s45 s47), λ x3. ¬ᵖ_elim (Eqᵖ {0} String f.word s12) (∧ᵖ_right s44 s45 s47) (≡ᵖ_intro {0} String
+  f.word s12 x3)))) (∧ᵖ_right s39 s42 x1))) (↔ᵖ_mp s32 s33 s38 (≡ᵖ_intro {0} Bool s31 true x)), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s31 true (↔ᵖ_mpr s32 s33 s38 (∃ᵖ_intro {0, 0} Bible-Editions-Line s30 (λ l1. (◌≡◌ {0}
+  {A = s2} (Option-some-con l) (Option-some-con l1)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) × ((s7 (s9 (λ a. a.0)
+  l1.wording.rest) f) × ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String}
+  f.word s12 → ⊥))))) (λ l1 x1.
+  let s39 : s5 = s9 (λ a. a.0) l1.wording.rest in
+  let s40 : s14 = λ f. Andᵖ (s6.mem s39 f) (Andᵖ (Eqᵖ {0} s11 f.spelling (Option-some-con k)) (◌≢ᵖ◌ {0}
+  {A = String} f.word s12)) in
+  ∧ᵖ_intro (Eqᵖ {0} s2 (Option-some-con l) (Option-some-con l1)) (Existsᵖ {0} Bible-Canon-Form s40) (≡ᵖ_intro {0}
+  s2 (Option-some-con l) (Option-some-con l1) x1.0) (∃ᵖ_intro {0, 0} Bible-Canon-Form s40 (λ f. (s7 s39 f) ×
+  ((◌≡◌ {0} {A = s11} f.spelling (Option-some-con k)) × (◌≡◌ {0} {A = String} f.word s12 → ⊥)))
+  (λ f x2.
+  let s41 : Ω = Eqᵖ {0} s11 f.spelling (Option-some-con k) in
+  let s42 : Ω = ◌≢ᵖ◌ {0} {A = String} f.word s12 in
+  ∧ᵖ_intro (s6.mem s39 f) (Andᵖ s41 s42) x2.0.out (∧ᵖ_intro s41 s42 (≡ᵖ_intro {0} s11 f.spelling (Option-some-con
+  k) x2.1.0) (¬ᵖ_intro (Eqᵖ {0} String f.word s12) (λ x3. x2.1.1 (≡ᵖ_elim {0} String String-coded f.word
+  s12 x3))))) x1.1)) x)))) (λ _. s3)
+
+pub exact_word : {texts : Collection Version} {lang : Version} {s : Bible-Canon-Ref} {k : Bible-Canon-Key} (h : ◌≡◌ {0}
+    {A = Bool} (recorded texts lang (record { 0 = s; 1 = k })) true) → ∥◌∥₁ {0} ((l : Bible-Editions-Line) ×
+    ((◌≡◌ {0} {A = Option {0} Bible-Editions-Line} (Bible-Editions-find {α = Version} texts lang s) (Option-some-con
+    l)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) × ((Membership-mem {0, 0} {α = Bible-Canon-Form} {γ = List {0}
+    Bible-Canon-Form} ⦃i = List-inst_membership {0} {α = Bible-Canon-Form}⦄ (Wording-forms_for l.wording k)
+    f) × ((◌≡◌ {0} {A = Option {0} Bible-Canon-Key} f.spelling (Option-some-con k)) × ((◌≡◌ {0} {A = String}
+    f.word (String-of_list List-nil-con) → ⊥) × ∥◌∥₁ {0} ((left : String) × ∥◌∥₁ {0} ((right : String) ×
+    ◌≡◌ {0} {A = String} (Line-text l) (String-append (String-append left f.word) right)))))))))
+exact_word {texts} {lang} {s} {k} h =
+  let s2 = Option {0} Bible-Editions-Line in
+  let s3 : s2 = Bible-Editions-find {α = Version} texts lang s in
+  let s4 = Membership-mem {0, 0} {α = Bible-Canon-Form} {γ = List {0} Bible-Canon-Form} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Form}⦄ in
+  let s5 = List-map {0, 0} {α = Prod {0, 0} Bible-Canon-Form String} {β = Bible-Canon-Form} ⦃cβ = Bible-Canon-Form-coded⦄ in
+  let s6 = Option {0} Bible-Canon-Key in
+  let s7 : String = String-of_list List-nil-con in
+  let s8 = (l : Bible-Editions-Line) × ((◌≡◌ {0} {A = s2} s3 (Option-some-con l)) × ∥◌∥₁ {0} ((f : Bible-Canon-Form) ×
+  ((s4 (Wording-forms_for l.wording k) f) × ((◌≡◌ {0} {A = s6} f.spelling (Option-some-con k)) × ((◌≡◌ {0}
+  {A = String} f.word s7 → ⊥) × ∥◌∥₁ {0} ((left : String) × ∥◌∥₁ {0} ((right : String) ×
+  ◌≡◌ {0} {A = String} (Line-text l) (String-append (String-append left f.word) right)))))))) in
+  let s9 = ∥◌∥₁ {0} s8 in
+  let s10 = trunc-prop {0} s8 in
+  let s11 = List {0} Bible-Canon-Key in
+  let s12 : Membership {0, 0} Bible-Canon-Key s11 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s13 : Ω = Eqᵖ {0} Bible-Canon-Key k Key-lord in
+  ex_rec {0, 0, 0} Bible-Editions-Line (λ l. (◌≡◌ {0} {A = s2} s3 (Option-some-con l)) × ∥◌∥₁ {0}
+  ((f : Bible-Canon-Form) × ((s4 (s5 (λ a. a.0) l.wording.rest) f) × ((◌≡◌ {0} {A = s6} f.spelling (Option-some-con
+  k)) × (◌≡◌ {0} {A = String} f.word s7 → ⊥))))) s9 s10 ((recorded_iff texts lang s k).0 h) (λ l h1. ex_rec {0, 0, 0}
+  Bible-Canon-Form (λ f. (s4 (s5 (λ a. a.0) l.wording.rest) f) × ((◌≡◌ {0} {A = s6} f.spelling (Option-some-con
+  k)) × (◌≡◌ {0} {A = String} f.word s7 → ⊥))) s9 s10 h1.1 (λ f h2.
+  let s14 : Ω = Eqᵖ {0} Bool (Form-title f) true in
+  let s15 : Decidable s14 = inst_decidable_eq_bool (Form-title f) true in
+  let s16 : s11 = ite {0} {α = s11} s14 ⦃h = s15⦄ (List-cons-con Key-lord List-nil-con) List-nil-con in
+  let shown : s4 (Wording-forms_for l.wording k) f = (mem-forms_for l.wording k f).1 (h2.0, coe 1 0 (i. Membership-mem {0, 0}
+  {α = Bible-Canon-Key} {γ = s11} ⦃i = s12⦄ (List-append {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄
+  (Option-to_list {0} {α = Bible-Canon-Key} (h2.1.0 i)) s16) k) (record { out = coe 1 0 (i. El (List-mem-cons-simp_1 {0}
+  Bible-Canon-Key Bible-Canon-Key-coded k s16 k i)) (coe 1 0 (i. El (Orᵖ (eq_self {0} {α = Bible-Canon-Key} k
+  i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s12.mem s16 k) (Andᵖ s14 ((coe 1 0 (i2. ◌≡◌ {0} {A = Ω} (List-mem-cons-simp_1 {0}
+  Bible-Canon-Key Bible-Canon-Key-coded Key-lord List-nil-con k i2) s13) (coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Orᵖ
+  s13 (s12.mem List-nil-con k)) (or_false s13 i2)) (λ i2. Orᵖ s13 (List-not_mem-nil-simp_1 {0} Bible-Canon-Key
+  Bible-Canon-Key-coded k i2)))) i1))) (List-mem-ite-nil_right-simp_1 {0} Bible-Canon-Key Bible-Canon-Key-coded
+  s14 k s15 (List-cons-con Key-lord List-nil-con))) i))) (coe 1 0 (i. El (true_or (Andᵖ s14 s13) i)) ⊤ᵖ_intro)) })) in
+  ∣◌∣₁ (l, (h1.0, ∣◌∣₁ (f, (shown, (h2.1.0, (h2.1.1, printed_word l.wording k f shown))))))))

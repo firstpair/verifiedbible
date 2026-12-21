@@ -1,0 +1,171 @@
+from ml.Base.Data use ℕ
+from ml.Base.Paths use P-funext
+from ml.Init.Data.BitVec.Basic use BitVec-and, BitVec-and-nat, BitVec-and-nat_eq, BitVec-neg, BitVec-neg-nat, BitVec-neg-nat_eq, BitVec-or, BitVec-or-nat, BitVec-or-nat_eq, BitVec-shift_left, BitVec-shift_left-nat, BitVec-shift_left-nat_eq, BitVec-umod, BitVec-umod-nat, BitVec-umod-nat_eq, BitVec-ushift_right
+from ml.Init.Data.BitVec.BasicAux use BitVec-add, BitVec-add-nat, BitVec-add-nat_eq
+from ml.Init.Data.UInt.BasicAux use UInt32-of_nat, UInt32-of_nat-nat, UInt32-of_nat-nat_eq
+from ml.Init.Prelude use BitVec, BitVec-to_nat, BitVec-to_nat-nat, BitVec-to_nat-nat_eq, UInt32, UInt32-of_bit_vec, UInt8, UInt8-of_bit_vec
+from std.Path use ◌≡◌
+
+abbrev pub UInt32-mod : (a b : UInt32) → UInt32
+UInt32-mod a b = record { to_bit_vec = BitVec-umod {n = 32} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt32-shift_right : (a b : UInt32) → UInt32
+UInt32-shift_right a b = record { to_bit_vec = BitVec-ushift_right {n = 32} a.to_bit_vec (BitVec-to_nat {w = 32}
+  (UInt32-mod b (UInt32-of_nat 32)).to_bit_vec) }
+
+abbrev pub UInt32-lor : (a b : UInt32) → UInt32
+UInt32-lor a b = record { to_bit_vec = BitVec-or {n = 32} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt8-neg : (a : UInt8) → UInt8
+UInt8-neg a = record { to_bit_vec = BitVec-neg {n = 8} a.to_bit_vec }
+
+abbrev pub UInt8-lor : (a b : UInt8) → UInt8
+UInt8-lor a b = record { to_bit_vec = BitVec-or {n = 8} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt8-add : (a b : UInt8) → UInt8
+UInt8-add a b = record { to_bit_vec = BitVec-add {n = 8} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt8-land : (a b : UInt8) → UInt8
+UInt8-land a b = record { to_bit_vec = BitVec-and {n = 8} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt32-shift_left : (a b : UInt32) → UInt32
+UInt32-shift_left a b = record { to_bit_vec = BitVec-shift_left {n = 32} a.to_bit_vec (BitVec-to_nat {w = 32} (UInt32-mod
+  b (UInt32-of_nat 32)).to_bit_vec) }
+
+abbrev pub UInt32-land : (a b : UInt32) → UInt32
+UInt32-land a b = record { to_bit_vec = BitVec-and {n = 32} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt32-mod-nat : (a b : UInt32) → UInt32
+UInt32-mod-nat a b = record { to_bit_vec = BitVec-umod-nat {n = 32} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt32-mod-nat_eq : ◌≡◌ {0} {A = UInt32 → UInt32 → UInt32} UInt32-mod UInt32-mod-nat
+UInt32-mod-nat_eq =
+  let s1 = BitVec-umod {n = 32} in
+  let s2 = BitVec-umod-nat {n = 32} in
+  P-funext {0, 0} UInt32 (λ _. UInt32 → UInt32) (λ a b. UInt32-of_bit_vec (s1 a.to_bit_vec b.to_bit_vec)) (λ a b. UInt32-of_bit_vec
+  (s2 a.to_bit_vec b.to_bit_vec)) (λ a.
+  let s3 : BitVec 32 = a.to_bit_vec in
+  P-funext {0, 0} UInt32 (λ _. UInt32) (λ b. UInt32-of_bit_vec (s1 s3 b.to_bit_vec)) (λ b. UInt32-of_bit_vec
+  (s2 s3 b.to_bit_vec)) (λ b.
+  let s4 : BitVec 32 = b.to_bit_vec in
+  let s5 : BitVec 32 = s1 s3 s4 in
+  let s6 : BitVec 32 = s2 s3 s4 in
+  let a1 : ◌≡◌ {0} {A = UInt32} (UInt32-of_bit_vec s5) (UInt32-of_bit_vec s6) = λ i.
+  let x : BitVec 32 = (let a2 : ◌≡◌ {0} {A = BitVec 32} s5 s6 = λ i1.
+  let x1 : (n : ℕ) → BitVec n → BitVec n → BitVec n = BitVec-umod-nat_eq i1 in x1 32 s3 s4 in a2) i in UInt32-of_bit_vec
+  x in a1))
+
+abbrev pub UInt32-lor-nat : (a b : UInt32) → UInt32
+UInt32-lor-nat a b = record { to_bit_vec = BitVec-or-nat {n = 32} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt8-neg-nat : (a : UInt8) → UInt8
+UInt8-neg-nat a = record { to_bit_vec = BitVec-neg-nat {n = 8} a.to_bit_vec }
+
+abbrev pub UInt8-neg-nat_eq : ◌≡◌ {0} {A = UInt8 → UInt8} UInt8-neg UInt8-neg-nat
+UInt8-neg-nat_eq =
+  let s1 = BitVec-neg-nat {n = 8} in
+  P-funext {0, 0} UInt8 (λ _. UInt8) (λ a. UInt8-of_bit_vec (BitVec-neg {n = 8} a.to_bit_vec)) (λ a. UInt8-of_bit_vec
+  (s1 a.to_bit_vec)) (λ a.
+  let s2 : BitVec 8 = a.to_bit_vec in
+  let s3 : BitVec 8 = BitVec-neg {n = 8} s2 in
+  let s4 : BitVec 8 = s1 s2 in
+  let a1 : ◌≡◌ {0} {A = UInt8} (UInt8-of_bit_vec s3) (UInt8-of_bit_vec s4) = λ i.
+  let x : BitVec 8 = (let a2 : ◌≡◌ {0} {A = BitVec 8} s3 s4 = λ i1.
+  let x1 : (n : ℕ) → BitVec n → BitVec n = BitVec-neg-nat_eq i1 in x1 8 s2 in a2) i in UInt8-of_bit_vec x in a1)
+
+abbrev pub UInt8-add-nat : (a b : UInt8) → UInt8
+UInt8-add-nat a b = record { to_bit_vec = BitVec-add-nat {n = 8} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt8-add-nat_eq : ◌≡◌ {0} {A = UInt8 → UInt8 → UInt8} UInt8-add UInt8-add-nat
+UInt8-add-nat_eq =
+  let s1 = BitVec-add {n = 8} in
+  let s2 = BitVec-add-nat {n = 8} in
+  P-funext {0, 0} UInt8 (λ _. UInt8 → UInt8) (λ a b. UInt8-of_bit_vec (s1 a.to_bit_vec b.to_bit_vec)) (λ a b. UInt8-of_bit_vec
+  (s2 a.to_bit_vec b.to_bit_vec)) (λ a.
+  let s3 : BitVec 8 = a.to_bit_vec in
+  P-funext {0, 0} UInt8 (λ _. UInt8) (λ b. UInt8-of_bit_vec (s1 s3 b.to_bit_vec)) (λ b. UInt8-of_bit_vec (s2
+  s3 b.to_bit_vec)) (λ b.
+  let s4 : BitVec 8 = b.to_bit_vec in
+  let s5 : BitVec 8 = s1 s3 s4 in
+  let s6 : BitVec 8 = s2 s3 s4 in
+  let a1 : ◌≡◌ {0} {A = UInt8} (UInt8-of_bit_vec s5) (UInt8-of_bit_vec s6) = λ i.
+  let x : BitVec 8 = (let a2 : ◌≡◌ {0} {A = BitVec 8} s5 s6 = λ i1.
+  let x1 : (n : ℕ) → BitVec n → BitVec n → BitVec n = BitVec-add-nat_eq i1 in x1 8 s3 s4 in a2) i in UInt8-of_bit_vec
+  x in a1))
+
+abbrev pub UInt8-land-nat : (a b : UInt8) → UInt8
+UInt8-land-nat a b = record { to_bit_vec = BitVec-and-nat {n = 8} a.to_bit_vec b.to_bit_vec }
+
+abbrev pub UInt8-land-nat_eq : ◌≡◌ {0} {A = UInt8 → UInt8 → UInt8} UInt8-land UInt8-land-nat
+UInt8-land-nat_eq =
+  let s1 = BitVec-and {n = 8} in
+  let s2 = BitVec-and-nat {n = 8} in
+  P-funext {0, 0} UInt8 (λ _. UInt8 → UInt8) (λ a b. UInt8-of_bit_vec (s1 a.to_bit_vec b.to_bit_vec)) (λ a b. UInt8-of_bit_vec
+  (s2 a.to_bit_vec b.to_bit_vec)) (λ a.
+  let s3 : BitVec 8 = a.to_bit_vec in
+  P-funext {0, 0} UInt8 (λ _. UInt8) (λ b. UInt8-of_bit_vec (s1 s3 b.to_bit_vec)) (λ b. UInt8-of_bit_vec (s2
+  s3 b.to_bit_vec)) (λ b.
+  let s4 : BitVec 8 = b.to_bit_vec in
+  let s5 : BitVec 8 = s1 s3 s4 in
+  let s6 : BitVec 8 = s2 s3 s4 in
+  let a1 : ◌≡◌ {0} {A = UInt8} (UInt8-of_bit_vec s5) (UInt8-of_bit_vec s6) = λ i.
+  let x : BitVec 8 = (let a2 : ◌≡◌ {0} {A = BitVec 8} s5 s6 = λ i1.
+  let x1 : (n : ℕ) → BitVec n → BitVec n → BitVec n = BitVec-and-nat_eq i1 in x1 8 s3 s4 in a2) i in UInt8-of_bit_vec
+  x in a1))
+
+abbrev pub UInt32-shift_left-nat : (a b : UInt32) → UInt32
+UInt32-shift_left-nat a b = record { to_bit_vec = BitVec-shift_left-nat {n = 32} a.to_bit_vec (BitVec-to_nat-nat
+  {w = 32} (UInt32-mod-nat b (UInt32-of_nat-nat 32)).to_bit_vec) }
+
+abbrev pub UInt32-lor-nat_eq : ◌≡◌ {0} {A = UInt32 → UInt32 → UInt32} UInt32-lor UInt32-lor-nat
+UInt32-lor-nat_eq =
+  let s1 = BitVec-or {n = 32} in
+  let s2 = BitVec-or-nat {n = 32} in
+  P-funext {0, 0} UInt32 (λ _. UInt32 → UInt32) (λ a b. UInt32-of_bit_vec (s1 a.to_bit_vec b.to_bit_vec)) (λ a b. UInt32-of_bit_vec
+  (s2 a.to_bit_vec b.to_bit_vec)) (λ a.
+  let s3 : BitVec 32 = a.to_bit_vec in
+  P-funext {0, 0} UInt32 (λ _. UInt32) (λ b. UInt32-of_bit_vec (s1 s3 b.to_bit_vec)) (λ b. UInt32-of_bit_vec
+  (s2 s3 b.to_bit_vec)) (λ b.
+  let s4 : BitVec 32 = b.to_bit_vec in
+  let s5 : BitVec 32 = s1 s3 s4 in
+  let s6 : BitVec 32 = s2 s3 s4 in
+  let a1 : ◌≡◌ {0} {A = UInt32} (UInt32-of_bit_vec s5) (UInt32-of_bit_vec s6) = λ i.
+  let x : BitVec 32 = (let a2 : ◌≡◌ {0} {A = BitVec 32} s5 s6 = λ i1.
+  let x1 : (n : ℕ) → BitVec n → BitVec n → BitVec n = BitVec-or-nat_eq i1 in x1 32 s3 s4 in a2) i in UInt32-of_bit_vec
+  x in a1))
+
+abbrev pub UInt32-shift_left-nat_eq :
+    let s1 = UInt32 → UInt32 → UInt32 in
+    ◌≡◌ {0} {A = s1} UInt32-shift_left UInt32-shift_left-nat
+UInt32-shift_left-nat_eq =
+  let s1 = UInt32 → UInt32 → UInt32 in
+  let s2 = BitVec-shift_left {n = 32} in
+  let s3 = BitVec-to_nat {w = 32} in
+  let s4 : UInt32 = UInt32-of_nat 32 in
+  let s5 = BitVec-shift_left-nat {n = 32} in
+  let s6 = BitVec-to_nat-nat {w = 32} in
+  let s7 : UInt32 = UInt32-of_nat-nat 32 in
+  P-funext {0, 0} UInt32 (λ _. UInt32 → UInt32) (λ a b. UInt32-of_bit_vec (s2 a.to_bit_vec (s3 (UInt32-mod b
+  s4).to_bit_vec))) (λ a b. UInt32-of_bit_vec (s5 a.to_bit_vec (s6 (UInt32-mod-nat b s7).to_bit_vec))) (λ a.
+  let s8 : BitVec 32 = a.to_bit_vec in
+  P-funext {0, 0} UInt32 (λ _. UInt32) (λ b. UInt32-of_bit_vec (s2 s8 (s3 (UInt32-mod b s4).to_bit_vec))) (λ b. UInt32-of_bit_vec
+  (s5 s8 (s6 (UInt32-mod-nat b s7).to_bit_vec))) (λ b.
+  let s9 : UInt32 = UInt32-mod b s4 in
+  let s10 : BitVec 32 = s9.to_bit_vec in
+  let s11 : ℕ = s3 s10 in
+  let s12 : BitVec 32 = s2 s8 s11 in
+  let s13 : UInt32 = UInt32-mod-nat b s7 in
+  let s14 : BitVec 32 = s13.to_bit_vec in
+  let s15 : ℕ = s6 s14 in
+  let s16 : BitVec 32 = s5 s8 s15 in
+  let a1 : ◌≡◌ {0} {A = UInt32} (UInt32-of_bit_vec s12) (UInt32-of_bit_vec s16) = λ i.
+  let x : BitVec 32 = (let a2 : ◌≡◌ {0} {A = BitVec 32} s12 s16 = λ i1.
+  let x1 : (n : ℕ) → BitVec n → ℕ → BitVec n = BitVec-shift_left-nat_eq i1 in
+  let x2 : ℕ = (let a3 : ◌≡◌ {0} {A = ℕ} s11 s15 = λ i2.
+  let x3 : (n : ℕ) → BitVec n → ℕ = BitVec-to_nat-nat_eq i2 in
+  let x4 : BitVec 32 = (let a4 : ◌≡◌ {0} {A = BitVec 32} s10 s14 = λ i3.
+  let x5 : UInt32 = (let a5 : ◌≡◌ {0} {A = UInt32} s9 s13 = λ i4.
+  let x6 : s1 = UInt32-mod-nat_eq i4 in
+  let x7 : UInt32 = (let a6 : ◌≡◌ {0} {A = UInt32} s4 s7 = λ i5.
+  let x8 : ℕ → UInt32 = UInt32-of_nat-nat_eq i5 in x8 32 in a6) i4 in x6 b x7 in a5) i3 in x5.to_bit_vec in a4)
+  i2 in x3 32 x4 in a3) i1 in x1 32 s8 x2 in a2) i in UInt32-of_bit_vec x in a1))

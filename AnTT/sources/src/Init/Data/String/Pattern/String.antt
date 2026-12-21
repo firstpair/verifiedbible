@@ -1,0 +1,68 @@
+from ml.Base.Data use Bool, false, true, ℕ
+from ml.Base.Explicit use Eqᵖ, ⊤ᵖ_intro
+from ml.Base.Notation use ◌≤◌
+from ml.Base.Primitives use propext
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.String.Basic use String-Slice-pos!
+from ml.Init.Data.String.Defs use String-Slice, String-Slice-Pos, String-Slice-byte_idx-raw_end_pos, String-Slice-offset-start_pos, String-Slice-raw_end_pos, String-Slice-start_pos, String-Slice-utf8_byte_size, String-to_slice
+from ml.Init.Data.String.Pattern.Basic use String-Slice-ForwardPattern, String-Slice-memcmp_slice
+from ml.Init.Data.String.PosRaw use String-Pos-Raw-le_iff, String-Pos-Raw-le_refl-simp_1, String-Pos-Raw-offset_by, String-Pos-Raw-offset_by-zero, String-inst_le_raw
+from ml.Init.Prelude use Nat-dec_le, Option, Option-none-con, Option-some-con, String, String-Pos-Raw, dite', inst_decidable_eq_bool, inst_le_nat, ite
+from std.Path use ◌≡◌
+
+abbrev pub String-Slice-pattern-forward_slice_searcher-inst_iterator_id_search_step-simp_11 : (i₁ : String-Pos-Raw) →
+    (i₂ : String-Pos-Raw) →
+    let s1 : Ω = (String-inst_le_raw).le i₁ i₂ in
+    let s2 : Ω = (inst_le_nat).le i₁.byte_idx i₂.byte_idx in
+    ◌≡◌ {0} {A = Ω} s1 s2
+String-Slice-pattern-forward_slice_searcher-inst_iterator_id_search_step-simp_11 = λ i₁. λ i₂.
+  let s1 : Ω = (String-inst_le_raw).le i₁ i₂ in
+  let s2 : Ω = (inst_le_nat).le i₁.byte_idx i₂.byte_idx in
+  propext {a = s1} {b = s2} (λ x. ((String-Pos-Raw-le_iff i₁ i₂).0 (record { out = x })).out, λ x. ((String-Pos-Raw-le_iff
+  i₁ i₂).1 (record { out = x })).out)
+
+abbrev pub String-Slice-Pattern-ForwardSliceSearcher-starts_with-proof_1 :
+    let s2 = ◌≤◌ {0} {α = String-Pos-Raw} ⦃i = String-inst_le_raw⦄ in
+    (pat : String-Slice) →
+    let s3 : String-Pos-Raw = String-Slice-raw_end_pos pat in
+    (s : String-Slice) →
+    let s4 : String-Pos-Raw = String-Pos-Raw-offset_by s3 (String-Slice-start_pos s).offset in
+    let s5 : String-Pos-Raw = String-Slice-raw_end_pos s in
+    (h : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (String-Slice-utf8_byte_size pat) (String-Slice-utf8_byte_size
+    s)) → s2 s4 s5
+String-Slice-Pattern-ForwardSliceSearcher-starts_with-proof_1 =
+  let s2 = ◌≤◌ {0} {α = String-Pos-Raw} ⦃i = String-inst_le_raw⦄ in
+  λ pat.
+  let s3 : String-Pos-Raw = String-Slice-raw_end_pos pat in
+  λ s.
+  let s4 : String-Pos-Raw = String-Pos-Raw-offset_by s3 (String-Slice-start_pos s).offset in
+  let s5 : String-Pos-Raw = String-Slice-raw_end_pos s in
+  λ h. coe 1 0 (i. s2 ((coe 0 1 (i1. ◌≡◌ {0} {A = String-Pos-Raw} s4 (String-Pos-Raw-offset_by-zero s3 i1))
+  (λ i1. String-Pos-Raw-offset_by s3 (String-Slice-offset-start_pos s i1))) i) s5) (record { out = coe 1 0 (i. El
+  (String-Slice-pattern-forward_slice_searcher-inst_iterator_id_search_step-simp_11 s3 s5 i)) (coe 1 0 (i. El ((inst_le_nat).le
+  (String-Slice-byte_idx-raw_end_pos pat i) (String-Slice-byte_idx-raw_end_pos s i))) h.out) })
+
+abbrev pub String-Slice-Pattern-ForwardSliceSearcher-starts_with : (pat s : String-Slice) → Bool
+String-Slice-Pattern-ForwardSliceSearcher-starts_with pat s =
+  let s2 : ℕ = String-Slice-utf8_byte_size pat in
+  let s3 : ℕ = String-Slice-utf8_byte_size s in
+  let s4 = (String-Slice-start_pos pat).offset in
+  let s5 = String-Slice-raw_end_pos pat in
+  dite' {0} {α = Bool} ((inst_le_nat).le s2 s3) ⦃h = Nat-dec_le s2 s3⦄ (λ h. String-Slice-memcmp_slice s pat
+  (String-Slice-start_pos s).offset s4 s5 (String-Slice-Pattern-ForwardSliceSearcher-starts_with-proof_1 pat s (record {
+  out = h })) (coe 1 0 (i. ◌≤◌ {0} {α = String-Pos-Raw} ⦃i = String-inst_le_raw⦄ ((coe 0 1 (i1. ◌≡◌ {0}
+  {A = String-Pos-Raw} (String-Pos-Raw-offset_by s5 s4) (String-Pos-Raw-offset_by-zero s5 i1)) (λ i1. String-Pos-Raw-offset_by
+  s5 (String-Slice-offset-start_pos pat i1))) i) s5) (record { out = coe 1 0 (i. El (String-Pos-Raw-le_refl-simp_1
+  s5 i)) ⊤ᵖ_intro }))) (λ _. false)
+
+abbrev pub String-Slice-skip_prefix? : (pat s : String-Slice) → Option {0} (String-Slice-Pos s)
+String-Slice-skip_prefix? pat s =
+  let s2 : Bool = String-Slice-Pattern-ForwardSliceSearcher-starts_with pat s in
+  ite {0} {α = Option {0} (String-Slice-Pos s)} (Eqᵖ {0} Bool s2 true) ⦃h = inst_decidable_eq_bool s2 true⦄
+  (Option-some-con (String-Slice-pos! s (String-Pos-Raw-offset_by (String-Slice-raw_end_pos pat) (String-Slice-start_pos
+  s).offset))) Option-none-con
+
+abbrev pub String-Slice-inst_forward_pattern_1 : {pat : String} → String-Slice-ForwardPattern {ρ = String} pat
+String-Slice-inst_forward_pattern_1 {pat} = record { skip_prefix? = String-Slice-skip_prefix? (String-to_slice pat);
+  skip_prefix_of_nonempty? = λ s _. String-Slice-skip_prefix? (String-to_slice pat) s; starts_with = String-Slice-Pattern-ForwardSliceSearcher-starts_with
+  (String-to_slice pat) }

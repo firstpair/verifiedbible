@@ -1,0 +1,777 @@
+from ml.Base.Cases use by_cases, ex_recᵖ, path-prop, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, Prod-mk, true, ℕ
+from ml.Base.Explicit use Andᵖ, El-coded', Eqᵖ, Existsᵖ, Falseᵖ, Iffᵖ, Notᵖ, Orᵖ, ¬ᵖ_elim, ¬ᵖ_intro, Σ_coded', ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∀ᵖ_elim, ∀ᵖ_intro, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Inductive use ind_field, same_field, same_refl
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use eq_self, no_confusion_of_nat
+from ml.Base.Logic use Allᵖ, HEqᵖ
+from ml.Base.Notation use Membership
+from ml.Base.Primitives use HEq-refl, propext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∃ᵖ_of
+from ml.Bible.Catalog use Entry
+from ml.Canon.Base use Bible-Canon-Key, Bible-Canon-Key-cases_on, Bible-Canon-Key-coded, Key-entry-con, Key-id, Key-person-con, inst_decidable_eq_key
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, Bible-Canon-by_name, Corpus, Verse, Verse-coded, inst_decidable_eq_ref, lookup, mem-by_name
+from ml.Init.Core use Option-some-inj, Prod-mk-inj_eq, bne, inst_lawful_b_eq, inst_lawful_b_eq_string, ite-eq_left, ite-eq_right
+from ml.Init.Data.Bool use Bool-false_eq_true
+from ml.Init.Data.List.Basic use List-Mem-cases_on, List-Mem-head, List-Mem-tail, List-Memᵖ, List-elem, List-filter, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership
+from ml.Init.Data.List.Lemmas use List-eq-nil_iff_forall_not_mem, List-mem-append-simp_1, List-mem-cons-simp_1, List-mem-filter, List-mem-filter-simp_1, List-mem-flat_map, List-mem-map
+from ml.Init.Data.Option.Basic use Option-inst_decidable_eq, Option-to_list
+from ml.Init.Data.Option.Lemmas use Option-map-eq-some_iff-simp_1
+from ml.Init.Data.Option.List use Option-mem-to_list-simp_1
+from ml.Init.Data.String.Defs use String-append
+from ml.Init.Data.String.Lemmas.Basic use String-empty-eq_iff-simp_1
+from ml.Init.Prelude use BEq, Bool-beq, Char-of_nat, Decidable, List, List-append, List-coded, List-cons-con, List-ctor_idx, List-flat_map, List-map, List-nil-con, Option, Option-coded, Option-ctor_idx, Option-map, Option-none-con, Option-some-con, String, String-coded, String-of_list, closed-0fe371a88be9, closed-39c2807e7529, inst_b_eq_of_decidable_eq, inst_decidable_eq_string, ite
+from ml.Init.SimpLemmas use and_false, bne_self_eq_false, decide-eq_true_eq, iff_self, ite-eq_left_of_eq_true, not_false_eq_true
+from ml.VerifiedTalmud.Person use Person, Person-coded, inst_decidable_eq_person
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+pub record Profile : Type 0 where
+  pub key : Bible-Canon-Key
+  pub english : String
+  pub hebrew : String
+  pub greek : String
+  pub strong : String
+  pub aliases : List {0} String
+  pub kind : String
+  pub era : String
+  pub summary : String
+  pub detail : String
+  pub relations : List {0} (Prod {0, 0} String (List {0} Bible-Canon-Key))
+
+abbrev pub Profile-coded : Coded {0} Profile
+Profile-coded =
+  let s1 = List {0} Bible-Canon-Key in
+  let s2 = Prod {0, 0} String s1 in
+  let s3 = List {0} s2 in
+  let s4 = String × s3 in
+  let s5 = String × s4 in
+  let s6 = String × s5 in
+  let s7 = String × s6 in
+  let s8 = (List {0} String) × s7 in
+  let s9 = String × s8 in
+  let s10 = String × s9 in
+  let s11 = String × s10 in
+  let s12 = String × s11 in
+  let s13 = Bible-Canon-Key × s12 in
+  let s14 = Σ_coded' {0, 0} Bible-Canon-Key (λ _. s12) Bible-Canon-Key-coded (λ _. Σ_coded' {0, 0} String (λ _. s11)
+  String-coded (λ _. Σ_coded' {0, 0} String (λ _. s10) String-coded (λ _. Σ_coded' {0, 0} String (λ _. s9)
+  String-coded (λ _. Σ_coded' {0, 0} String (λ _. s8) String-coded (λ _. Σ_coded' {0, 0} (List {0} String)
+  (λ _. s7) closed-0fe371a88be9 (λ _. Σ_coded' {0, 0} String (λ _. s6) String-coded (λ _. Σ_coded' {0, 0}
+  String (λ _. s5) String-coded (λ _. Σ_coded' {0, 0} String (λ _. s4) String-coded (λ _. Σ_coded' {0, 0}
+  String (λ _. s3) String-coded (λ _. List-coded {0} {α = s2} ⦃cα = Prod-coded {0, 0} String ⦃cα = String-coded⦄
+  s1 ⦃cβ = List-coded {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄⦄⦄)))))))))) in
+  record { code = λ s. ind_field {0, 0} s13 s14 (s.key, (s.english, (s.hebrew, (s.greek, (s.strong, (s.aliases,
+  (s.kind, (s.era, (s.summary, (s.detail, s.relations)))))))))); inj = λ s t p. J {0, 0} s13 (s.key, (s.english,
+  (s.hebrew, (s.greek, (s.strong, (s.aliases, (s.kind, (s.era, (s.summary, (s.detail, s.relations)))))))))) (λ w _.
+  let s16 = w.1.1.1.1.1 in
+  let s17 = s16.1.1 in
+  let s18 = s17.1 in
+  let s19 = s18.1 in
+  Id {0} Profile s (record { key = w.0; english = w.1.0; hebrew = w.1.1.0; greek = w.1.1.1.0; strong = w.1.1.1.1.0;
+  aliases = s16.0; kind = s16.1.0; era = s17.0; summary = s18.0; detail = s19.0; relations = s19.1 })) (same_refl {0}
+  Profile s) (t.key, (t.english, (t.hebrew, (t.greek, (t.strong, (t.aliases, (t.kind, (t.era, (t.summary, (t.detail,
+  t.relations)))))))))) (same_field {0, 0} s13 s14 (s.key, (s.english, (s.hebrew, (s.greek, (s.strong, (s.aliases,
+  (s.kind, (s.era, (s.summary, (s.detail, s.relations)))))))))) (t.key, (t.english, (t.hebrew, (t.greek, (t.strong,
+  (t.aliases, (t.kind, (t.era, (t.summary, (t.detail, t.relations)))))))))) p) }
+
+abbrev pub mem-occurrences-simp_1_5 :
+    let s1 = Option {0} Verse in
+    let s2 = (List-inst_membership {0} {α = Bible-Canon-Key}).mem in
+    (corpus : Corpus) → (key : Bible-Canon-Key) → (r : Bible-Canon-Ref) →
+    let s3 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name corpus key) r in
+    let s4 : s1 = lookup corpus r in
+    let s5 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s1 s4 (Option-some-con line)) (s2 line.names key) in
+    let s6 : Ω = Existsᵖ {0} Verse s5 in
+    ◌≡◌ {0} {A = Ω} s3 s6
+mem-occurrences-simp_1_5 =
+  let s1 = Option {0} Verse in
+  let s2 = (List-inst_membership {0} {α = Bible-Canon-Key}).mem in
+  λ corpus. λ key. λ r.
+  let s3 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name corpus key) r in
+  let s4 : s1 = lookup corpus r in
+  let s5 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s1 s4 (Option-some-con line)) (s2 line.names key) in
+  let s6 : Ω = Existsᵖ {0} Verse s5 in
+  let s7 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Key}⦄ in
+  propext {a = s3} {b = s6} (λ x. ∃ᵖ_intro {0, 0} Verse s5 (λ line. (◌≡◌ {0} {A = s1} s4 (Option-some-con
+  line)) × s7 line.names key) (λ line x1. ∧ᵖ_intro (Eqᵖ {0} s1 s4 (Option-some-con line)) (s2 line.names
+  key) (≡ᵖ_intro {0} s1 s4 (Option-some-con line) x1.0) x1.1.out) ((mem-by_name corpus key r).0 (record { out = x })),
+  λ x. ((mem-by_name corpus key r).1 (∃ᵖ_elim {0, 0} Verse s5 (λ line. (◌≡◌ {0} {A = s1} s4 (Option-some-con
+  line)) × s7 line.names key) (λ line x1.
+  let s8 : Ω = Eqᵖ {0} s1 s4 (Option-some-con line) in
+  let s9 : Ω = s2 line.names key in
+  (≡ᵖ_elim {0} s1 (Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄) s4 (Option-some-con line) (∧ᵖ_left
+  s8 s9 x1), record { out = ∧ᵖ_right s8 s9 x1 })) x)).out)
+
+abbrev pub Profile-shared?-match_1 {ℓu_1} : (motive : Bible-Canon-Key → Type ℓu_1) (x : Bible-Canon-Key) (h_1 : (id' : String) →
+    (value : Person) → motive (Key-person-con id' value)) (h_2 : (value : Entry) → motive (Key-entry-con value)) →
+    motive x
+Profile-shared?-match_1 motive x h_1 h_2 = Bible-Canon-Key-cases_on {ℓu_1} {motive = motive} x h_1 h_2
+
+abbrev pub Profile-shared? : (p : Profile) → Option {0} Person
+Profile-shared? p = elim p.key as (λ _. Option {0} Person) [ Key-person-con id' value ↦
+  let s1 : String = String-append (String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105)
+  (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con
+  (Char-of_nat 47) List-nil-con))))))) id' in
+  ite {0} {α = Option {0} Person} (Eqᵖ {0} String value.slug s1) ⦃h = inst_decidable_eq_string value.slug s1⦄
+  Option-none-con (Option-some-con value) | Key-entry-con _ ↦ Option-none-con ]
+
+abbrev pub Profile-terms : (p : Profile) → List {0} String
+Profile-terms p = List-filter {0} {α = String} ⦃cα = String-coded⦄ (λ x. bne {0} {α = String} ⦃i1 = closed-39c2807e7529⦄
+  x (String-of_list List-nil-con)) (List-append {0} {α = String} ⦃cα = String-coded⦄ (List-append {0} {α = String}
+  ⦃cα = String-coded⦄ (List-cons-con (Key-id p.key) (List-cons-con p.english (List-cons-con p.hebrew (List-cons-con
+  p.greek (List-cons-con p.strong List-nil-con))))) p.aliases) (Option-to_list {0} {α = String} (Option-map {0, 0}
+  {α = Person} {β = String} (λ self. self.slug) (Profile-shared? p))))
+
+abbrev pub by_identity : (profiles : List {0} Profile) (value : Person) → List {0} Profile
+by_identity profiles value = List-filter {0} {α = Profile} ⦃cα = Profile-coded⦄ (λ p. (Option-inst_decidable_eq {0}
+  {α = Person} ⦃cα = Person-coded⦄ ⦃i1 = inst_decidable_eq_person⦄ (Profile-shared? p) (Option-some-con
+  value)).decide) profiles
+
+pub mem-by_identity : (profiles : List {0} Profile) (value : Person) (p : Profile) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Profile} {γ = List {0} Profile} ⦃i = List-inst_membership {0} {α = Profile}⦄ (by_identity profiles
+    value) p) ((Membership-mem {0, 0} {α = Profile} {γ = List {0} Profile} ⦃i = List-inst_membership {0} {α = Profile}⦄
+    profiles p) × ◌≡◌ {0} {A = Option {0} Person} (Profile-shared? p) (Option-some-con value))
+mem-by_identity profiles value p =
+  let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+  let s2 : Ω = s1.mem profiles p in
+  let s3 = Option {0} Person in
+  let s4 : s3 = Profile-shared? p in
+  let s5 : Ω = Eqᵖ {0} s3 s4 (Option-some-con value) in
+  let s6 : Ω = s1.mem (by_identity profiles value) p in
+  let s7 : Ω = Andᵖ s2 s5 in
+  let s8 = Option-inst_decidable_eq {0} {α = Person} ⦃cα = Person-coded⦄ ⦃i1 = inst_decidable_eq_person⦄ in
+  let s9 : Profile → Bool = λ p1. (s8 (Profile-shared? p1) (Option-some-con value)).decide in
+  let s10 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s1.mem (List-filter {0} {α = Profile}
+  ⦃cα = Profile-coded⦄ s9 profiles) p) (Andᵖ s2 (decide-eq_true_eq s5 (s8 s4 (Option-some-con value)) i1)))
+  (List-mem-filter-simp_1 {0} Profile Profile-coded s9 profiles p)) i) s7)) (coe 1 0 (i. El (iff_self s7 i)) ⊤ᵖ_intro) in
+  (λ x.
+  let s11 = ↔ᵖ_mp s6 s7 s10 x.out in
+  (record { out = ∧ᵖ_left s2 s5 s11 }, ≡ᵖ_elim {0} s3 (Option-coded {0} {α = Person} ⦃cα = Person-coded⦄)
+  s4 (Option-some-con value) (∧ᵖ_right s2 s5 s11)), λ x. record { out = ↔ᵖ_mpr s6 s7 s10 (∧ᵖ_intro
+  s2 s5 x.0.out (≡ᵖ_intro {0} s3 s4 (Option-some-con value) x.1)) })
+
+abbrev pub Profile-targets : (p : Profile) (label : String) → List {0} Bible-Canon-Key
+Profile-targets p label = List-flat_map {0, 0} {α = Prod {0, 0} String (List {0} Bible-Canon-Key)} {β = Bible-Canon-Key}
+  ⦃cβ = Bible-Canon-Key-coded⦄ (λ x. ite {0} {α = List {0} Bible-Canon-Key} (Eqᵖ {0} String x.0 label)
+  ⦃h = inst_decidable_eq_string x.0 label⦄ x.1 List-nil-con) p.relations
+
+abbrev pub mem-targets-simp_1_2 {ℓu_1 ℓu_2} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 = s2.mem in
+    (cα : Coded {ℓu_1} α) → (β : Type ℓu_2) →
+    let s4 = List {ℓu_2} β in
+    let s5 : Membership {ℓu_2, ℓu_2} β s4 = List-inst_membership {ℓu_2} {α = β} in
+    (cβ : Coded {ℓu_2} β) → (f : α → s4) → (b : β) → (l : s1) →
+    let s6 : s4 = List-flat_map {ℓu_1, ℓu_2} {α = α} {β = β} ⦃cβ = cβ⦄ f l in
+    let s7 : Ω = s5.mem s6 b in
+    let s8 : α → Ω = λ a. Andᵖ (s3 l a) (s5.mem (f a) b) in
+    let s9 : Ω = Existsᵖ {ℓu_1} α s8 in
+    ◌≡◌ {0} {A = Ω} s7 s9
+mem-targets-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 = s2.mem in
+  λ cα. λ β.
+  let s4 = List {ℓu_2} β in
+  let s5 : Membership {ℓu_2, ℓu_2} β s4 = List-inst_membership {ℓu_2} {α = β} in
+  λ cβ. λ f. λ b. λ l.
+  let s6 : s4 = List-flat_map {ℓu_1, ℓu_2} {α = α} {β = β} ⦃cβ = cβ⦄ f l in
+  let s7 : Ω = s5.mem s6 b in
+  let s8 : α → Ω = λ a. Andᵖ (s3 l a) (s5.mem (f a) b) in
+  let s9 : Ω = Existsᵖ {ℓu_1} α s8 in
+  let s10 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s11 = Membership-mem {ℓu_2, ℓu_2} {α = β} {γ = s4} ⦃i = s5⦄ in
+  let s12 : ◌↔◌ {0, ℓu_1} (s11 s6 b) (∥◌∥₁ {ℓu_1} ((a : α) × ((s10 l a) × s11 (f a) b))) = List-mem-flat_map {ℓu_1, ℓu_2}
+  α cα β cβ f b l in
+  propext {a = s7} {b = s9} (λ x. ∃ᵖ_intro {ℓu_1, 0} α s8 (λ a. (s10 l a) × s11 (f a) b) (λ a x1. ∧ᵖ_intro
+  (s3 l a) (s5.mem (f a) b) x1.0.out x1.1.out) (s12.0 (record { out = x })), λ x. (s12.1 (∃ᵖ_elim {ℓu_1, 0}
+  α s8 (λ a. (s10 l a) × s11 (f a) b) (λ a x1.
+  let s13 : Ω = s3 l a in
+  let s14 : Ω = s5.mem (f a) b in
+  (record { out = ∧ᵖ_left s13 s14 x1 }, record { out = ∧ᵖ_right s13 s14 x1 })) x)).out)
+
+pub mem-targets : (p : Profile) (label : String) (key : Bible-Canon-Key) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄
+    (Profile-targets p label) key) (∥◌∥₁ {0} ((targets : List {0} Bible-Canon-Key) × ((Membership-mem {0, 0}
+    {α = Prod {0, 0} String (List {0} Bible-Canon-Key)} {γ = List {0} (Prod {0, 0} String (List {0} Bible-Canon-Key))}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} String (List {0} Bible-Canon-Key)}⦄ p.relations (record {
+    0 = label; 1 = targets })) × Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Key}⦄ targets key)))
+mem-targets p label key =
+  let s1 = List {0} Bible-Canon-Key in
+  let s2 = Prod {0, 0} String s1 in
+  let s3 = List {0} s2 in
+  let s4 = s2 → Ω in
+  let s5 : s3 → s4 = (List-inst_membership {0} {α = s2}).mem in
+  let s6 : s3 = p.relations in
+  let s7 : Membership {0, 0} Bible-Canon-Key s1 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s8 : s1 → Bible-Canon-Key → Ω = s7.mem in
+  let s9 : s1 → Ω = λ targets. Andᵖ (s5 s6 (record { 0 = label; 1 = targets })) (s8 targets key) in
+  let s10 = Membership-mem {0, 0} {α = s2} {γ = s3} ⦃i = List-inst_membership {0} {α = s2}⦄ in
+  let s11 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s1} ⦃i = s7⦄ in
+  let s12 : Ω = s8 (Profile-targets p label) key in
+  let s13 : Ω = Existsᵖ {0} s1 s9 in
+  let s14 : Coded {0} s1 = List-coded {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ in
+  let s15 : s4 = λ a. Andᵖ (s5 s6 a) (s8 (ite {0} {α = s1} (Eqᵖ {0} String a.0 label) ⦃h = inst_decidable_eq_string
+  a.0 label⦄ a.1 List-nil-con) key) in
+  let s16 : Ω = Existsᵖ {0} s2 s15 in
+  let s17 = ∥◌∥₁ {0} ((targets : s1) × ((s10 s6 (record { 0 = label; 1 = targets })) × s11 targets key)) in
+  let s18 : Ω = s8 List-nil-con key in
+  let s19 = El s18 in
+  let s20 : Coded {0} s19 = El-coded' s18 in
+  let s21 = List-Memᵖ {0} {α = Bible-Canon-Key} in
+  let s22 : Ω = s21 key List-nil-con in
+  let s23 : s1 → ℕ = List-ctor_idx {0} {α = Bible-Canon-Key} in
+  let s24 = coe 1 0 (i. El (Iffᵖ (mem-targets-simp_1_2 {0, 0} s2 (Prod-coded {0, 0} String ⦃cα = String-coded⦄
+  s1 ⦃cβ = s14⦄) Bible-Canon-Key Bible-Canon-Key-coded (λ x. ite {0} {α = s1} (Eqᵖ {0} String x.0 label)
+  ⦃h = inst_decidable_eq_string x.0 label⦄ x.1 List-nil-con) key s6 i) s13)) (↔ᵖ_intro s16 s13 (λ a. ex_recᵖ {0, 0}
+  s2 s15 (El s13) (λ x _ _. x) a (λ w h.
+  let s25 : Ω = Eqᵖ {0} String w.0 label in
+  let s26 : Decidable s25 = inst_decidable_eq_string w.0 label in
+  let s27 : s1 = ite {0} {α = s1} s25 ⦃h = s26⦄ w.1 List-nil-con in
+  let s28 : Ω = s5 s6 w in
+  let s29 : Ω = s8 s27 key in
+  ∃ᵖ_intro {0, 0} s1 s9 (λ targets. (s10 s6 (record { 0 = label; 1 = targets })) × s11 targets key) (λ targets x. ∧ᵖ_intro
+  (s5 s6 (record { 0 = label; 1 = targets })) (s8 targets key) x.0.out x.1.out) ((let a1 : s11 s27 key → s17 = λ member'. by_cases {0, 0}
+  (◌≡◌ {0} {A = String} w.0 label) (path-prop {0} String String-coded w.0 label) s17 (λ h1. (coe 1 0 (i. s10
+  s6 (record { 0 = h1 i; 1 = w.1 }) → s17) (λ h2. ∣◌∣₁ (w.1, (h2, coe 0 1 (i. s11 (ite-eq_left {0} s25
+  s26 (≡ᵖ_intro {0} String w.0 label h1) s1 s14 w.1 List-nil-con i) key) member')))) (record { out = ∧ᵖ_left
+  s28 s29 h })) (λ h1.
+  let s30 : s19 = coe 0 1 (i. El (s8 (ite-eq_right {0} s25 s26 (λ x. h1 (≡ᵖ_elim {0} String String-coded w.0
+  label x)) s1 s14 w.1 List-nil-con i) key)) member'.out in
+  let s31 = El (HEqᵖ {0} {α = s19} ⦃c = s20⦄ s30 {β = El s22} ⦃d = El-coded' s22⦄ s30) in
+  void {0} s17 (⊥ᵖ_elim (∀ᵖ_elim {0} s31 (λ _. Falseᵖ) (∀ᵖ_elim {0} (El (Eqᵖ {0} s1 List-nil-con
+  List-nil-con)) (λ _. Allᵖ {0} s31 (λ _. Falseᵖ)) (List-Mem-cases_on {0} Bible-Canon-Key key (λ a2 x.
+  let s32 : Ω = s21 key a2 in
+  Allᵖ {0} (El (Eqᵖ {0} s1 List-nil-con a2)) (λ _. Allᵖ {0} (El (HEqᵖ {0} {α = s19} ⦃c = s20⦄ s30
+  {β = El s32} ⦃d = El-coded' s32⦄ x)) (λ _. Falseᵖ))) List-nil-con (record { out = s30 }) (λ a2.
+  let s32 : Ω = s21 key (List-cons-con key a2) in
+  let s33 : Ω = Allᵖ {0} (El (HEqᵖ {0} {α = s19} ⦃c = s20⦄ s30 {β = El s32} ⦃d = El-coded' s32⦄ (List-Mem-head {0}
+  {α = Bible-Canon-Key} {a = key} a2).out)) (λ _. Falseᵖ) in
+  ∀ᵖ_intro {0} (El (Eqᵖ {0} s1 List-nil-con (List-cons-con key a2))) (λ _. s33) (λ h2. void {0} (El s33)
+  (⊥ᵖ_elim (no_confusion_of_nat {0} {α = s1} s23 {a = List-nil-con} {b = List-cons-con key a2} (≡ᵖ_elim {0}
+  s1 s14 List-nil-con (List-cons-con key a2) h2))))) (λ b x a2.
+  let s32 : Ω = s21 key (List-cons-con b x) in
+  let s33 : Ω = Allᵖ {0} (El (HEqᵖ {0} {α = s19} ⦃c = s20⦄ s30 {β = El s32} ⦃d = El-coded' s32⦄ (List-Mem-tail {0}
+  {α = Bible-Canon-Key} {a = key} b {as' = x} a2).out)) (λ _. Falseᵖ) in
+  ∀ᵖ_intro {0} (El (Eqᵖ {0} s1 List-nil-con (List-cons-con b x))) (λ _. s33) (λ h2. void {0} (El s33) (⊥ᵖ_elim
+  (no_confusion_of_nat {0} {α = s1} s23 {a = List-nil-con} {b = List-cons-con b x} (≡ᵖ_elim {0} s1 s14 List-nil-con
+  (List-cons-con b x) h2)))))) (≡ᵖ_intro {0} s1 List-nil-con List-nil-con (λ _. List-nil-con))) (HEq-refl {0}
+  {α = s19} ⦃cα = s20⦄ s30)))) in a1) (record { out = ∧ᵖ_right s28 s29 h })))) (λ a. ex_recᵖ {0, 0}
+  s1 s9 (El s16) (λ x _ _. x) a (λ keys h.
+  let s25 : Ω = s5 s6 (record { 0 = label; 1 = keys }) in
+  let s26 : s2 = Prod-mk {0, 0} {α = String} {β = s1} label keys in
+  let s27 : String = s26.0 in
+  let s28 : Ω = s8 keys key in
+  ∃ᵖ_of {0} s2 s15 (record { 0 = label; 1 = keys }) (∧ᵖ_intro s25 (s8 (ite {0} {α = s1} (Eqᵖ {0} String
+  s27 label) ⦃h = inst_decidable_eq_string s27 label⦄ s26.1 List-nil-con) key) (∧ᵖ_left s25 s28 h) (coe 1 0 (i. El
+  (s8 (ite-eq_left_of_eq_true {0} s1 s14 (Eqᵖ {0} String label label) (inst_decidable_eq_string label label) keys
+  List-nil-con (eq_self {0} {α = String} label) i) key)) (∧ᵖ_right s25 s28 h)))))) in
+  (λ x. ∃ᵖ_elim {0, 0} s1 s9 (λ targets. (s10 s6 (record { 0 = label; 1 = targets })) × s11 targets key)
+  (λ targets x1.
+  let s25 : Ω = s5 s6 (record { 0 = label; 1 = targets }) in
+  let s26 : Ω = s8 targets key in
+  (record { out = ∧ᵖ_left s25 s26 x1 }, record { out = ∧ᵖ_right s25 s26 x1 })) (↔ᵖ_mp s12 s13 s24 x.out),
+  λ x. record { out = ↔ᵖ_mpr s12 s13 s24 (∃ᵖ_intro {0, 0} s1 s9 (λ targets. (s10 s6 (record { 0 = label;
+  1 = targets })) × s11 targets key) (λ targets x1. ∧ᵖ_intro (s5 s6 (record { 0 = label; 1 = targets })) (s8
+  targets key) x1.0.out x1.1.out) x) })
+
+abbrev pub mem-pointing_to-simp_1_3 :
+    let s1 = List {0} Bible-Canon-Key in
+    let s2 : Membership {0, 0} Bible-Canon-Key s1 = List-inst_membership {0} {α = Bible-Canon-Key} in
+    let s3 = Prod {0, 0} String s1 in
+    let s4 = (List-inst_membership {0} {α = s3}).mem in
+    let s5 = List {0} s3 in
+    (p : Profile) →
+    let s6 : s5 = p.relations in
+    (label : String) → (key : Bible-Canon-Key) →
+    let s7 : Ω = s2.mem (Profile-targets p label) key in
+    let s8 : s1 → Ω = λ targets. Andᵖ (s4 s6 (record { 0 = label; 1 = targets })) (s2.mem targets key) in
+    let s9 : Ω = Existsᵖ {0} s1 s8 in
+    ◌≡◌ {0} {A = Ω} s7 s9
+mem-pointing_to-simp_1_3 =
+  let s1 = List {0} Bible-Canon-Key in
+  let s2 : Membership {0, 0} Bible-Canon-Key s1 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s3 = Prod {0, 0} String s1 in
+  let s4 = (List-inst_membership {0} {α = s3}).mem in
+  let s5 = List {0} s3 in
+  λ p.
+  let s6 : s5 = p.relations in
+  λ label. λ key.
+  let s7 : Ω = s2.mem (Profile-targets p label) key in
+  let s8 : s1 → Ω = λ targets. Andᵖ (s4 s6 (record { 0 = label; 1 = targets })) (s2.mem targets key) in
+  let s9 : Ω = Existsᵖ {0} s1 s8 in
+  let s10 = Membership-mem {0, 0} {α = s3} {γ = s5} ⦃i = List-inst_membership {0} {α = s3}⦄ in
+  let s11 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s1} ⦃i = s2⦄ in
+  propext {a = s7} {b = s9} (λ x. ∃ᵖ_intro {0, 0} s1 s8 (λ targets. (s10 s6 (record { 0 = label; 1 = targets })) ×
+  s11 targets key) (λ targets x1. ∧ᵖ_intro (s4 s6 (record { 0 = label; 1 = targets })) (s2.mem targets key)
+  x1.0.out x1.1.out) ((mem-targets p label key).0 (record { out = x })), λ x. ((mem-targets p label key).1 (∃ᵖ_elim {0, 0}
+  s1 s8 (λ targets. (s10 s6 (record { 0 = label; 1 = targets })) × s11 targets key) (λ targets x1.
+  let s12 : Ω = s4 s6 (record { 0 = label; 1 = targets }) in
+  let s13 : Ω = s2.mem targets key in
+  (record { out = ∧ᵖ_left s12 s13 x1 }, record { out = ∧ᵖ_right s12 s13 x1 })) x)).out)
+
+pub record Episode : Type 0 where
+  pub title : String
+  pub refs : List {0} Bible-Canon-Ref
+
+abbrev pub Episode-coded : Coded {0} Episode
+Episode-coded =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 = String × s1 in
+  let s3 = Σ_coded' {0, 0} String (λ _. s1) String-coded (λ _. List-coded {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄) in
+  record { code = λ s. ind_field {0, 0} s2 s3 (s.title, s.refs); inj = λ s t p. J {0, 0} s2 (s.title, s.refs)
+  (λ w _. Id {0} Episode s (record { title = w.0; refs = w.1 })) (same_refl {0} Episode s) (t.title, t.refs) (same_field {0, 0}
+  s2 s3 (s.title, s.refs) (t.title, t.refs) p) }
+
+abbrev pub matching : (profiles : List {0} Profile) (term : String) → List {0} Profile
+matching profiles term = List-filter {0} {α = Profile} ⦃cα = Profile-coded⦄ (λ p. Bool-beq (List-elem {0}
+  {α = String} ⦃i1 = closed-39c2807e7529⦄ term (Profile-terms p)) true) profiles
+
+abbrev pub occurrences : (corpus : Corpus) (profiles : List {0} Profile) (term : String) → List {0} (Prod {0, 0}
+    Profile Bible-Canon-Ref)
+occurrences corpus profiles term =
+  let s1 = Prod {0, 0} Profile Bible-Canon-Ref in
+  let s2 : Coded {0} s1 = Prod-coded {0, 0} Profile ⦃cα = Profile-coded⦄ Bible-Canon-Ref ⦃cβ = Bible-Canon-Ref-coded⦄ in
+  List-flat_map {0, 0} {α = Profile} {β = s1} ⦃cβ = s2⦄ (λ p. List-map {0, 0} {α = Bible-Canon-Ref} {β = s1}
+  ⦃cβ = s2⦄ (Prod-mk {0, 0} {α = Profile} {β = Bible-Canon-Ref} p) (Bible-Canon-by_name corpus p.key)) (matching
+  profiles term)
+
+abbrev pub mem-occurrences-simp_1_2 {ℓu_1 ℓu_2} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 = s2.mem in
+    (cα : Coded {ℓu_1} α) → (β : Type ℓu_2) →
+    let s4 = List {ℓu_2} β in
+    let s5 : Membership {ℓu_2, ℓu_2} β s4 = List-inst_membership {ℓu_2} {α = β} in
+    (cβ : Coded {ℓu_2} β) → (f : α → s4) → (b : β) → (l : s1) →
+    let s6 : s4 = List-flat_map {ℓu_1, ℓu_2} {α = α} {β = β} ⦃cβ = cβ⦄ f l in
+    let s7 : Ω = s5.mem s6 b in
+    let s8 : α → Ω = λ a. Andᵖ (s3 l a) (s5.mem (f a) b) in
+    let s9 : Ω = Existsᵖ {ℓu_1} α s8 in
+    ◌≡◌ {0} {A = Ω} s7 s9
+mem-occurrences-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 = s2.mem in
+  λ cα. λ β.
+  let s4 = List {ℓu_2} β in
+  let s5 : Membership {ℓu_2, ℓu_2} β s4 = List-inst_membership {ℓu_2} {α = β} in
+  λ cβ. λ f. λ b. λ l.
+  let s6 : s4 = List-flat_map {ℓu_1, ℓu_2} {α = α} {β = β} ⦃cβ = cβ⦄ f l in
+  let s7 : Ω = s5.mem s6 b in
+  let s8 : α → Ω = λ a. Andᵖ (s3 l a) (s5.mem (f a) b) in
+  let s9 : Ω = Existsᵖ {ℓu_1} α s8 in
+  let s10 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s11 = Membership-mem {ℓu_2, ℓu_2} {α = β} {γ = s4} ⦃i = s5⦄ in
+  let s12 : ◌↔◌ {0, ℓu_1} (s11 s6 b) (∥◌∥₁ {ℓu_1} ((a : α) × ((s10 l a) × s11 (f a) b))) = List-mem-flat_map {ℓu_1, ℓu_2}
+  α cα β cβ f b l in
+  propext {a = s7} {b = s9} (λ x. ∃ᵖ_intro {ℓu_1, 0} α s8 (λ a. (s10 l a) × s11 (f a) b) (λ a x1. ∧ᵖ_intro
+  (s3 l a) (s5.mem (f a) b) x1.0.out x1.1.out) (s12.0 (record { out = x })), λ x. (s12.1 (∃ᵖ_elim {ℓu_1, 0}
+  α s8 (λ a. (s10 l a) × s11 (f a) b) (λ a x1.
+  let s13 : Ω = s3 l a in
+  let s14 : Ω = s5.mem (f a) b in
+  (record { out = ∧ᵖ_left s13 s14 x1 }, record { out = ∧ᵖ_right s13 s14 x1 })) x)).out)
+
+pub mem-matching : (profiles : List {0} Profile) (term : String) (p : Profile) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Profile} {γ = List {0} Profile} ⦃i = List-inst_membership {0} {α = Profile}⦄ (matching profiles
+    term) p) ((Membership-mem {0, 0} {α = Profile} {γ = List {0} Profile} ⦃i = List-inst_membership {0} {α = Profile}⦄
+    profiles p) × Membership-mem {0, 0} {α = String} {γ = List {0} String} ⦃i = List-inst_membership {0} {α = String}⦄
+    (Profile-terms p) term)
+mem-matching profiles term p =
+  let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+  let s2 : Ω = s1.mem profiles p in
+  let s3 : Ω = (List-inst_membership {0} {α = String}).mem (Profile-terms p) term in
+  let s4 : Ω = s1.mem (matching profiles term) p in
+  let s5 : Ω = Andᵖ s2 s3 in
+  let s6 : BEq {0} String = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄ in
+  let s7 : Profile → Bool = λ p1. Bool-beq (List-elem {0} {α = String} ⦃i1 = s6⦄ term (Profile-terms p1))
+  true in
+  let s8 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s1.mem (List-filter {0} {α = Profile}
+  ⦃cα = Profile-coded⦄ s7 profiles) p) (Andᵖ s2 (decide-eq_true_eq s3 (List-inst_decidable_mem_of_lawful_b_eq {0}
+  {α = String} ⦃cα = String-coded⦄ ⦃i1 = s6⦄ ⦃i2 = inst_lawful_b_eq_string⦄ term (Profile-terms p))
+  i1))) (List-mem-filter-simp_1 {0} Profile Profile-coded s7 profiles p)) i) s5)) (coe 1 0 (i. El (iff_self s5 i))
+  ⊤ᵖ_intro) in
+  (λ x.
+  let s9 = ↔ᵖ_mp s4 s5 s8 x.out in
+  (record { out = ∧ᵖ_left s2 s3 s9 }, record { out = ∧ᵖ_right s2 s3 s9 }), λ x. record { out = ↔ᵖ_mpr
+  s4 s5 s8 (∧ᵖ_intro s2 s3 x.0.out x.1.out) })
+
+abbrev pub mem-occurrences-simp_1_4 :
+    let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+    (profiles : List {0} Profile) → (term : String) → (p : Profile) →
+    let s2 : Ω = s1.mem (matching profiles term) p in
+    let s3 : Ω = s1.mem profiles p in
+    let s4 : Ω = (List-inst_membership {0} {α = String}).mem (Profile-terms p) term in
+    let s5 : Ω = Andᵖ s3 s4 in
+    ◌≡◌ {0} {A = Ω} s2 s5
+mem-occurrences-simp_1_4 =
+  let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+  λ profiles. λ term. λ p.
+  let s2 : Ω = s1.mem (matching profiles term) p in
+  let s3 : Ω = s1.mem profiles p in
+  let s4 : Ω = (List-inst_membership {0} {α = String}).mem (Profile-terms p) term in
+  let s5 : Ω = Andᵖ s3 s4 in
+  propext {a = s2} {b = s5} (λ x.
+  let s6 = (mem-matching profiles term p).0 (record { out = x }) in
+  ∧ᵖ_intro s3 s4 s6.0.out s6.1.out, λ x. ((mem-matching profiles term p).1 (record { out = ∧ᵖ_left s3 s4
+  x }, record { out = ∧ᵖ_right s3 s4 x })).out)
+
+abbrev pub empty_query-simp_1_2 :
+    let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+    (profiles : List {0} Profile) → (term : String) → (p : Profile) →
+    let s2 : Ω = s1.mem (matching profiles term) p in
+    let s3 : Ω = s1.mem profiles p in
+    let s4 : Ω = (List-inst_membership {0} {α = String}).mem (Profile-terms p) term in
+    let s5 : Ω = Andᵖ s3 s4 in
+    ◌≡◌ {0} {A = Ω} s2 s5
+empty_query-simp_1_2 =
+  let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+  λ profiles. λ term. λ p.
+  let s2 : Ω = s1.mem (matching profiles term) p in
+  let s3 : Ω = s1.mem profiles p in
+  let s4 : Ω = (List-inst_membership {0} {α = String}).mem (Profile-terms p) term in
+  let s5 : Ω = Andᵖ s3 s4 in
+  propext {a = s2} {b = s5} (λ x.
+  let s6 = (mem-matching profiles term p).0 (record { out = x }) in
+  ∧ᵖ_intro s3 s4 s6.0.out s6.1.out, λ x. ((mem-matching profiles term p).1 (record { out = ∧ᵖ_left s3 s4
+  x }, record { out = ∧ᵖ_right s3 s4 x })).out)
+
+pub shared_is_person : (p : Profile) (value : Person) (h : ◌≡◌ {0} {A = Option {0} Person} (Profile-shared?
+    p) (Option-some-con value)) → ◌≡◌ {0} {A = Bible-Canon-Key} p.key (Key-person-con (Key-id p.key) value)
+shared_is_person p value h =
+  let s1 : String = String-of_list (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 105) (List-cons-con
+  (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat
+  47) List-nil-con)))))) in
+  let s2 = Option {0} Person in
+  let s3 : s2 → ℕ = Option-ctor_idx {0} {α = Person} in
+  let s4 : Coded {0} s2 = Option-coded {0} {α = Person} ⦃cα = Person-coded⦄ in
+  let s5 : String → Person → s2 = λ id' value1.
+  let s6 : String = String-append s1 id' in
+  ite {0} {α = s2} (Eqᵖ {0} String value1.slug s6) ⦃h = inst_decidable_eq_string value1.slug s6⦄ Option-none-con
+  (Option-some-con value1) in
+  Bible-Canon-Key-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Canon-Key} p.key t → ◌≡◌ {0} {A = Bible-Canon-Key}
+  p.key (Key-person-con (Key-id p.key) value)} p.key (λ id' person h1.
+  let s6 : String = String-append s1 id' in
+  let s7 = ◌≡◌ {0} {A = Bible-Canon-Key} (Key-person-con id' person) (Key-person-con (Key-id (Key-person-con
+  id' person)) value) in
+  let s8 : Ω = Eqᵖ {0} String person.slug s6 in
+  let s9 : Decidable s8 = inst_decidable_eq_string person.slug s6 in
+  (coe 1 0 (i. ◌≡◌ {0} {A = Bible-Canon-Key} p.key (h1 i) → ◌≡◌ {0} {A = Bible-Canon-Key} (h1 i) (Key-person-con
+  (Key-id (h1 i)) value)) (λ h2.
+  let s10 : ◌≡◌ {0} {A = s2} (ite {0} {α = s2} s8 ⦃h = s9⦄ Option-none-con (Option-some-con person))
+  (Option-some-con value) = coe 0 1 (i. ◌≡◌ {0} {A = s2} (Profile-shared?-match_1 {0} (λ _. s2) (h2 i) s5
+  (λ _. Option-none-con)) (Option-some-con value)) h in
+  by_cases {0, 0} (◌≡◌ {0} {A = String} person.slug s6) (path-prop {0} String String-coded person.slug s6)
+  s7 (λ h3. void {0} s7 (⊥ᵖ_elim (no_confusion_of_nat {0} {α = s2} s3 {a = Option-none-con} {b = Option-some-con
+  value} (coe 0 1 (i. ◌≡◌ {0} {A = s2} (ite-eq_left {0} s8 s9 (≡ᵖ_intro {0} String person.slug s6 h3)
+  s2 s4 Option-none-con (Option-some-con person) i) (Option-some-con value)) s10)))) (λ h3. coe 1 0 (i.
+  let s11 : Bible-Canon-Key = Key-person-con id' (Option-some-inj {0} Person Person-coded person value (coe 0 1 (i1. ◌≡◌ {0}
+  {A = s2} (ite-eq_right {0} s8 s9 (λ x. h3 (≡ᵖ_elim {0} String String-coded person.slug s6 x)) s2 s4 Option-none-con
+  (Option-some-con person) i1) (Option-some-con value)) s10) i) in
+  ◌≡◌ {0} {A = Bible-Canon-Key} s11 (Key-person-con (Key-id s11) value)) (λ _. Key-person-con id' value))))
+  (λ _. p.key)) (λ e h1. (coe 1 0 (i. ◌≡◌ {0} {A = Bible-Canon-Key} p.key (h1 i) → ◌≡◌ {0} {A = Bible-Canon-Key}
+  (h1 i) (Key-person-con (Key-id (h1 i)) value)) (λ h2. void {0} (◌≡◌ {0} {A = Bible-Canon-Key} (Key-entry-con
+  e) (Key-person-con (Key-id (Key-entry-con e)) value)) (⊥ᵖ_elim (no_confusion_of_nat {0} {α = s2} s3 {a = Option-none-con}
+  {b = Option-some-con value} (coe 0 1 (i. ◌≡◌ {0} {A = s2} (Profile-shared?-match_1 {0} (λ _. s2) (h2 i)
+  s5 (λ _. Option-none-con)) (Option-some-con value)) h))))) (λ _. p.key)) (λ _. p.key)
+
+abbrev pub at_address : (items : List {0} Episode) (r : Bible-Canon-Ref) → List {0} Episode
+at_address items r = List-filter {0} {α = Episode} ⦃cα = Episode-coded⦄ (λ item. Bool-beq (List-elem {0}
+  {α = Bible-Canon-Ref} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄⦄
+  r item.refs) true) items
+
+abbrev pub pointing_to : (profiles : List {0} Profile) (label : String) (target : Bible-Canon-Key) → List {0}
+    Profile
+pointing_to profiles label target = List-filter {0} {α = Profile} ⦃cα = Profile-coded⦄ (λ p. Bool-beq (List-elem {0}
+  {α = Bible-Canon-Key} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄⦄
+  target (Profile-targets p label)) true) profiles
+
+abbrev pub mem-pointing_to-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (as' : s1) →
+    let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+    (x : α) →
+    let s4 : Ω = s2.mem s3 x in
+    let s5 : Ω = s2.mem as' x in
+    let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+    let s7 : Ω = Andᵖ s5 s6 in
+    ◌≡◌ {0} {A = Ω} s4 s7
+mem-pointing_to-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ p. λ as'.
+  let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+  λ x.
+  let s4 : Ω = s2.mem s3 x in
+  let s5 : Ω = s2.mem as' x in
+  let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+  let s7 : Ω = Andᵖ s5 s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s9 : ◌↔◌ {0, 0} (s8 s3 x) ((s8 as' x) × ◌≡◌ {0} {A = Bool} (p x) true) = List-mem-filter {ℓu_1}
+  α cα p as' x in
+  propext {a = s4} {b = s7} (λ x1.
+  let s10 = s9.0 (record { out = x1 }) in
+  ∧ᵖ_intro s5 s6 s10.0.out (≡ᵖ_intro {0} Bool (p x) true s10.1), λ x1. (s9.1 (record { out = ∧ᵖ_left
+  s5 s6 x1 }, ≡ᵖ_elim {0} Bool Bool-coded (p x) true (∧ᵖ_right s5 s6 x1))).out)
+
+pub mem-pointing_to : (profiles : List {0} Profile) (label : String) (target : Bible-Canon-Key) (p : Profile) →
+    ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Profile} {γ = List {0} Profile} ⦃i = List-inst_membership {0}
+    {α = Profile}⦄ (pointing_to profiles label target) p) ((Membership-mem {0, 0} {α = Profile} {γ = List {0}
+    Profile} ⦃i = List-inst_membership {0} {α = Profile}⦄ profiles p) × ∥◌∥₁ {0} ((targets : List {0}
+    Bible-Canon-Key) × ((Membership-mem {0, 0} {α = Prod {0, 0} String (List {0} Bible-Canon-Key)} {γ = List {0}
+    (Prod {0, 0} String (List {0} Bible-Canon-Key))} ⦃i = List-inst_membership {0} {α = Prod {0, 0} String (List {0}
+    Bible-Canon-Key)}⦄ p.relations (record { 0 = label; 1 = targets })) × Membership-mem {0, 0} {α = Bible-Canon-Key}
+    {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄ targets target)))
+mem-pointing_to profiles label target p =
+  let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+  let s2 : Ω = s1.mem profiles p in
+  let s3 = List {0} Bible-Canon-Key in
+  let s4 = Prod {0, 0} String s3 in
+  let s5 = (List-inst_membership {0} {α = s4}).mem in
+  let s6 = List {0} s4 in
+  let s7 : s6 = p.relations in
+  let s8 : Membership {0, 0} Bible-Canon-Key s3 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s9 : s3 → Ω = λ targets. Andᵖ (s5 s7 (record { 0 = label; 1 = targets })) (s8.mem targets target) in
+  let s10 : Ω = Existsᵖ {0} s3 s9 in
+  let s11 : Ω = s1.mem (pointing_to profiles label target) p in
+  let s12 : Ω = Andᵖ s2 s10 in
+  let s13 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s14 = List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s13⦄ in
+  let s15 : s3 = Profile-targets p label in
+  let s16 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s1.mem (List-filter {0} {α = Profile}
+  ⦃cα = Profile-coded⦄ (λ p1. Bool-beq (s14 target (Profile-targets p1 label)) true) profiles) p) (Andᵖ
+  s2 ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Eqᵖ {0} Bool (Bool-beq (s14 target s15) true) true) (mem-pointing_to-simp_1_3
+  p label target i2)) (decide-eq_true_eq (s8.mem s15 target) (List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Key}
+  ⦃cα = Bible-Canon-Key-coded⦄ ⦃i1 = s13⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key Bible-Canon-Key-coded
+  inst_decidable_eq_key⦄ target s15))) i1))) (mem-pointing_to-simp_1_2 {0} Profile Profile-coded (λ p1. Bool-beq
+  (s14 target (Profile-targets p1 label)) true) profiles p)) i) s12)) (coe 1 0 (i. El (iff_self s12 i)) ⊤ᵖ_intro) in
+  let s17 = Membership-mem {0, 0} {α = s4} {γ = s6} ⦃i = List-inst_membership {0} {α = s4}⦄ in
+  let s18 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s3} ⦃i = s8⦄ in
+  (λ x.
+  let s19 = ↔ᵖ_mp s11 s12 s16 x.out in
+  (record { out = ∧ᵖ_left s2 s10 s19 }, ∃ᵖ_elim {0, 0} s3 s9 (λ targets. (s17 s7 (record { 0 = label; 1 = targets })) ×
+  s18 targets target) (λ targets x1.
+  let s20 : Ω = s5 s7 (record { 0 = label; 1 = targets }) in
+  let s21 : Ω = s8.mem targets target in
+  (record { out = ∧ᵖ_left s20 s21 x1 }, record { out = ∧ᵖ_right s20 s21 x1 })) (∧ᵖ_right s2 s10 s19)),
+  λ x. record { out = ↔ᵖ_mpr s11 s12 s16 (∧ᵖ_intro s2 s10 x.0.out (∃ᵖ_intro {0, 0} s3 s9 (λ targets. (s17
+  s7 (record { 0 = label; 1 = targets })) × s18 targets target) (λ targets x1. ∧ᵖ_intro (s5 s7 (record { 0 = label;
+  1 = targets })) (s8.mem targets target) x1.0.out x1.1.out) x.1)) })
+
+abbrev pub mem-occurrences-simp_1_3 {ℓu_1 ℓu_2} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 = s2.mem in
+    (cα : Coded {ℓu_1} α) → (β : Type ℓu_2) → (cβ : Coded {ℓu_2} β) → (b : β) → (f : α →
+    β) → (l : s1) →
+    let s4 : Ω = (List-inst_membership {ℓu_2} {α = β}).mem (List-map {ℓu_1, ℓu_2} {α = α} {β = β} ⦃cβ = cβ⦄
+    f l) b in
+    let s5 : α → Ω = λ a. Andᵖ (s3 l a) (Eqᵖ {ℓu_2} β (f a) b) in
+    let s6 : Ω = Existsᵖ {ℓu_1} α s5 in
+    ◌≡◌ {0} {A = Ω} s4 s6
+mem-occurrences-simp_1_3 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 = s2.mem in
+  λ cα. λ β. λ cβ. λ b. λ f. λ l.
+  let s4 : Ω = (List-inst_membership {ℓu_2} {α = β}).mem (List-map {ℓu_1, ℓu_2} {α = α} {β = β} ⦃cβ = cβ⦄
+  f l) b in
+  let s5 : α → Ω = λ a. Andᵖ (s3 l a) (Eqᵖ {ℓu_2} β (f a) b) in
+  let s6 : Ω = Existsᵖ {ℓu_1} α s5 in
+  let s7 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  propext {a = s4} {b = s6} (λ x. ∃ᵖ_intro {ℓu_1, ℓu_2} α s5 (λ a. (s7 l a) × ◌≡◌ {ℓu_2} {A = β}
+  (f a) b) (λ a x1. ∧ᵖ_intro (s3 l a) (Eqᵖ {ℓu_2} β (f a) b) x1.0.out (≡ᵖ_intro {ℓu_2} β (f a)
+  b x1.1)) ((List-mem-map {ℓu_1, ℓu_2} α cα β cβ b f l).0 (record { out = x })), λ x. ((List-mem-map {ℓu_1, ℓu_2}
+  α cα β cβ b f l).1 (∃ᵖ_elim {ℓu_1, ℓu_2} α s5 (λ a. (s7 l a) × ◌≡◌ {ℓu_2} {A = β} (f a)
+  b) (λ a x1.
+  let s8 : Ω = s3 l a in
+  let s9 : Ω = Eqᵖ {ℓu_2} β (f a) b in
+  (record { out = ∧ᵖ_left s8 s9 x1 }, ≡ᵖ_elim {ℓu_2} β cβ (f a) b (∧ᵖ_right s8 s9 x1))) x)).out)
+
+pub mem-at_address : (items : List {0} Episode) (r : Bible-Canon-Ref) (item : Episode) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Episode} {γ = List {0} Episode} ⦃i = List-inst_membership {0} {α = Episode}⦄ (at_address items r)
+    item) ((Membership-mem {0, 0} {α = Episode} {γ = List {0} Episode} ⦃i = List-inst_membership {0} {α = Episode}⦄
+    items item) × Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ item.refs r)
+mem-at_address items r item =
+  let s1 : Membership {0, 0} Episode (List {0} Episode) = List-inst_membership {0} {α = Episode} in
+  let s2 : Ω = s1.mem items item in
+  let s3 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem item.refs r in
+  let s4 : Ω = s1.mem (at_address items r) item in
+  let s5 : Ω = Andᵖ s2 s3 in
+  let s6 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s7 : Episode → Bool = λ item1. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s6⦄ r item1.refs)
+  true in
+  let s8 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s1.mem (List-filter {0} {α = Episode}
+  ⦃cα = Episode-coded⦄ s7 items) item) (Andᵖ s2 (decide-eq_true_eq s3 (List-inst_decidable_mem_of_lawful_b_eq {0}
+  {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ ⦃i1 = s6⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded inst_decidable_eq_ref⦄ r item.refs) i1))) (List-mem-filter-simp_1 {0} Episode Episode-coded
+  s7 items item)) i) s5)) (coe 1 0 (i. El (iff_self s5 i)) ⊤ᵖ_intro) in
+  (λ x.
+  let s9 = ↔ᵖ_mp s4 s5 s8 x.out in
+  (record { out = ∧ᵖ_left s2 s3 s9 }, record { out = ∧ᵖ_right s2 s3 s9 }), λ x. record { out = ↔ᵖ_mpr
+  s4 s5 s8 (∧ᵖ_intro s2 s3 x.0.out x.1.out) })
+
+pub mem-occurrences : (corpus : Corpus) (profiles : List {0} Profile) (term : String) (p : Profile) (r : Bible-Canon-Ref) →
+    ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Prod {0, 0} Profile Bible-Canon-Ref} {γ = List {0} (Prod {0, 0}
+    Profile Bible-Canon-Ref)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Profile Bible-Canon-Ref}⦄ (occurrences
+    corpus profiles term) (record { 0 = p; 1 = r })) ((Membership-mem {0, 0} {α = Profile} {γ = List {0} Profile}
+    ⦃i = List-inst_membership {0} {α = Profile}⦄ profiles p) × ((Membership-mem {0, 0} {α = String} {γ = List {0}
+    String} ⦃i = List-inst_membership {0} {α = String}⦄ (Profile-terms p) term) × ∥◌∥₁ {0} ((line : Verse) ×
+    ((◌≡◌ {0} {A = Option {0} Verse} (lookup corpus r) (Option-some-con line)) × Membership-mem {0, 0} {α = Bible-Canon-Key}
+    {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄ line.names p.key))))
+mem-occurrences corpus profiles term p r =
+  let s1 : Membership {0, 0} Profile (List {0} Profile) = List-inst_membership {0} {α = Profile} in
+  let s2 : Ω = s1.mem profiles p in
+  let s3 : Membership {0, 0} String (List {0} String) = List-inst_membership {0} {α = String} in
+  let s4 : Ω = s3.mem (Profile-terms p) term in
+  let s5 = Option {0} Verse in
+  let s6 : s5 = lookup corpus r in
+  let s7 = List {0} Bible-Canon-Key in
+  let s8 : s7 → Bible-Canon-Key → Ω = (List-inst_membership {0} {α = Bible-Canon-Key}).mem in
+  let s9 : Verse → Ω = λ line. Andᵖ (Eqᵖ {0} s5 s6 (Option-some-con line)) (s8 line.names p.key) in
+  let s10 : Ω = Existsᵖ {0} Verse s9 in
+  let s11 : Ω = Andᵖ s4 s10 in
+  let s12 = Prod {0, 0} Profile Bible-Canon-Ref in
+  let s13 = List {0} s12 in
+  let s14 : Membership {0, 0} s12 s13 = List-inst_membership {0} {α = s12} in
+  let s15 : Ω = s14.mem (occurrences corpus profiles term) (record { 0 = p; 1 = r }) in
+  let s16 : Ω = Andᵖ s2 s11 in
+  let s17 : Coded {0} s12 = Prod-coded {0, 0} Profile ⦃cα = Profile-coded⦄ Bible-Canon-Ref ⦃cβ = Bible-Canon-Ref-coded⦄ in
+  let s18 = List-map {0, 0} {α = Bible-Canon-Ref} {β = s12} ⦃cβ = s17⦄ in
+  let s19 : Profile → s13 = λ p1. s18 (Prod-mk {0, 0} {α = Profile} {β = Bible-Canon-Ref} p1) (Bible-Canon-by_name
+  corpus p1.key) in
+  let s20 : Profile → Ω = λ a. Andᵖ (Andᵖ (s1.mem profiles a) (s3.mem (Profile-terms a) term)) (Existsᵖ {0}
+  Bible-Canon-Ref (λ a1. Andᵖ (Existsᵖ {0} Verse (λ line. Andᵖ (Eqᵖ {0} s5 (lookup corpus a1) (Option-some-con
+  line)) (s8 line.names a.key))) (Andᵖ (Eqᵖ {0} Profile a p) (Eqᵖ {0} Bible-Canon-Ref a1 r)))) in
+  let s21 = El s16 in
+  let s22 = Bible-Canon-Ref → Ω in
+  let s23 : Ω = Eqᵖ {0} Profile p p in
+  let s24 : s22 = λ a. Andᵖ (Existsᵖ {0} Verse (λ line. Andᵖ (Eqᵖ {0} s5 (lookup corpus a) (Option-some-con
+  line)) (s8 line.names p.key))) (Andᵖ s23 (Eqᵖ {0} Bible-Canon-Ref a r)) in
+  let s25 : Ω = Eqᵖ {0} Bible-Canon-Ref r r in
+  let s26 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s14.mem (List-flat_map {0, 0} {α = Profile}
+  {β = s12} ⦃cβ = s17⦄ s19 (matching profiles term)) (record { 0 = p; 1 = r })) (Existsᵖ {0} Profile (λ a.
+  let s27 : Bible-Canon-Ref → s12 = Prod-mk {0, 0} {α = Profile} {β = Bible-Canon-Ref} a in
+  let s28 : List {0} Bible-Canon-Ref = Bible-Canon-by_name corpus a.key in
+  Andᵖ (mem-occurrences-simp_1_4 profiles term a i1) ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (s14.mem (s18 s27 s28)
+  (record { 0 = p; 1 = r })) (Existsᵖ {0} Bible-Canon-Ref (λ a1. Andᵖ (mem-occurrences-simp_1_5 corpus a.key
+  a1 i2) (Prod-mk-inj_eq {0, 0} Profile Profile-coded Bible-Canon-Ref Bible-Canon-Ref-coded a a1 p r i2)))) (mem-occurrences-simp_1_3 {0, 0}
+  Bible-Canon-Ref Bible-Canon-Ref-coded s12 s17 (record { 0 = p; 1 = r }) s27 s28)) i1)))) (mem-occurrences-simp_1_2 {0, 0}
+  Profile Profile-coded s12 s17 s19 (record { 0 = p; 1 = r }) (matching profiles term))) i) s16)) (↔ᵖ_intro
+  (Existsᵖ {0} Profile s20) s16 (λ a. ex_recᵖ {0, 0} Profile s20 s21 (λ x _ _. x) a (λ a1 h.
+  let s27 : Ω = Eqᵖ {0} Profile a1 p in
+  let s28 : s22 = λ a2. Andᵖ (Existsᵖ {0} Verse (λ line. Andᵖ (Eqᵖ {0} s5 (lookup corpus a2) (Option-some-con
+  line)) (s8 line.names a1.key))) (Andᵖ s27 (Eqᵖ {0} Bible-Canon-Ref a2 r)) in
+  let s29 : Ω = s1.mem profiles a1 in
+  let s30 : Ω = s3.mem (Profile-terms a1) term in
+  let s31 : Ω = Andᵖ s29 s30 in
+  let s32 : Ω = Existsᵖ {0} Bible-Canon-Ref s28 in
+  let s33 : El s31 = ∧ᵖ_left s31 s32 h in
+  ex_recᵖ {0, 0} Bible-Canon-Ref s28 s21 (λ x _ _. x) (∧ᵖ_right s31 s32 h) (λ a2 h1.
+  let s34 : Ω = Eqᵖ {0} Bible-Canon-Ref a2 r in
+  let s35 : Ω = Andᵖ s27 s34 in
+  let s36 : Ω = Existsᵖ {0} Verse (λ line. Andᵖ (Eqᵖ {0} s5 (lookup corpus a2) (Option-some-con line)) (s8
+  line.names a1.key)) in
+  let s37 : El s35 = ∧ᵖ_right s36 s35 h1 in
+  coe 0 1 (i.
+  let s38 = ≡ᵖ_elim {0} Profile Profile-coded a1 p (∧ᵖ_left s27 s34 s37) i in
+  El (Andᵖ (s1.mem profiles s38) (Andᵖ (s3.mem (Profile-terms s38) term) (Existsᵖ {0} Verse (λ line. Andᵖ
+  (Eqᵖ {0} s5 s6 (Option-some-con line)) (s8 line.names s38.key)))))) (coe 0 1 (i. El (Andᵖ s29 (Andᵖ s30
+  (Existsᵖ {0} Verse (λ line. Andᵖ (Eqᵖ {0} s5 (lookup corpus (≡ᵖ_elim {0} Bible-Canon-Ref Bible-Canon-Ref-coded
+  a2 r (∧ᵖ_right s27 s34 s37) i)) (Option-some-con line)) (s8 line.names a1.key)))))) (∧ᵖ_intro s29 (Andᵖ
+  s30 s36) (∧ᵖ_left s29 s30 s33) (∧ᵖ_intro s30 s36 (∧ᵖ_right s29 s30 s33) (∧ᵖ_left s36 s35 h1)))))))
+  (λ a.
+  let s27 : El s11 = ∧ᵖ_right s2 s11 a in
+  ∃ᵖ_of {0} Profile s20 p (∧ᵖ_intro (Andᵖ s2 s4) (Existsᵖ {0} Bible-Canon-Ref s24) (∧ᵖ_intro s2
+  s4 (∧ᵖ_left s2 s11 a) (∧ᵖ_left s4 s10 s27)) (∃ᵖ_of {0} Bible-Canon-Ref s24 r (∧ᵖ_intro s10 (Andᵖ
+  s23 s25) (∧ᵖ_right s4 s10 s27) (∧ᵖ_intro s23 s25 (≡ᵖ_intro {0} Profile p p (λ _. p)) (≡ᵖ_intro {0}
+  Bible-Canon-Ref r r (λ _. r)))))))) in
+  let s27 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s7} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄ in
+  (λ x.
+  let s28 = ↔ᵖ_mp s15 s16 s26 x.out in
+  let s29 = ∧ᵖ_right s2 s11 s28 in
+  (record { out = ∧ᵖ_left s2 s11 s28 }, (record { out = ∧ᵖ_left s4 s10 s29 }, ∃ᵖ_elim {0, 0} Verse s9
+  (λ line. (◌≡◌ {0} {A = s5} s6 (Option-some-con line)) × s27 line.names p.key) (λ line x1.
+  let s30 : Ω = Eqᵖ {0} s5 s6 (Option-some-con line) in
+  let s31 : Ω = s8 line.names p.key in
+  (≡ᵖ_elim {0} s5 (Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄) s6 (Option-some-con line) (∧ᵖ_left
+  s30 s31 x1), record { out = ∧ᵖ_right s30 s31 x1 })) (∧ᵖ_right s4 s10 s29))), λ x. record { out = ↔ᵖ_mpr
+  s15 s16 s26 (∧ᵖ_intro s2 s11 x.0.out (∧ᵖ_intro s4 s10 x.1.0.out (∃ᵖ_intro {0, 0} Verse s9 (λ line. (◌≡◌ {0}
+  {A = s5} s6 (Option-some-con line)) × s27 line.names p.key) (λ line x1. ∧ᵖ_intro (Eqᵖ {0} s5 s6 (Option-some-con
+  line)) (s8 line.names p.key) (≡ᵖ_intro {0} s5 s6 (Option-some-con line) x1.0) x1.1.out) x.1.1))) })
+
+abbrev pub empty_query-simp_1_1 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (l : s1) →
+    let s3 : Ω = Eqᵖ {ℓu_1} s1 l List-nil-con in
+    let s4 : Ω = Allᵖ {ℓu_1} α (λ a. Notᵖ (s2.mem l a)) in
+    ◌≡◌ {0} {A = Ω} s3 s4
+empty_query-simp_1_1 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ l.
+  let s3 : Ω = Eqᵖ {ℓu_1} s1 l List-nil-con in
+  let s4 : Ω = Allᵖ {ℓu_1} α (λ a. Notᵖ (s2.mem l a)) in
+  propext {a = s3} {b = s4} (λ x. ∀ᵖ_intro {ℓu_1} α (λ a. Notᵖ (s2.mem l a)) (λ a. ¬ᵖ_intro (s2.mem
+  l a) (λ x1. (List-eq-nil_iff_forall_not_mem {ℓu_1} α cα l).0 (≡ᵖ_elim {ℓu_1} s1 (List-coded {ℓu_1}
+  {α = α} ⦃cα = cα⦄) l List-nil-con x) a (record { out = x1 }))), λ x. ≡ᵖ_intro {ℓu_1} s1 l List-nil-con
+  ((List-eq-nil_iff_forall_not_mem {ℓu_1} α cα l).1 (λ a x1. ¬ᵖ_elim (s2.mem l a) (∀ᵖ_elim {ℓu_1}
+  α (λ a1. Notᵖ (s2.mem l a1)) x a) x1.out)))
+
+pub empty_query : (profiles : List {0} Profile) → ◌≡◌ {0} {A = List {0} Profile} (matching profiles (String-of_list
+    List-nil-con)) List-nil-con
+empty_query profiles =
+  let s1 = List {0} Profile in
+  let s2 : String = String-of_list List-nil-con in
+  let s3 : s1 = matching profiles s2 in
+  let s4 : s1 → Profile → Ω = (List-inst_membership {0} {α = Profile}).mem in
+  let s5 = List {0} String in
+  let s6 : s5 → String → Ω = (List-inst_membership {0} {α = String}).mem in
+  let s7 = λ (x : String). String-empty-eq_iff-simp_1 x in
+  let s8 = λ (x : String) (l : s5) (a : String). List-mem-cons-simp_1 {0} String String-coded x l a in
+  let s9 : BEq {0} String = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄ in
+  let s10 = bne {0} {α = String} ⦃i1 = s9⦄ in
+  let s11 : Ω = Eqᵖ {0} Bool (s10 s2 s2) true in
+  ≡ᵖ_elim {0} s1 (List-coded {0} {α = Profile} ⦃cα = Profile-coded⦄) s3 List-nil-con (coe 1 0 (i. El (empty_query-simp_1_1 {0}
+  Profile Profile-coded s3 i)) (∀ᵖ_intro {0} Profile (λ a. Notᵖ (s4 s3 a)) (λ a.
+  let s12 : Ω = s4 profiles a in
+  let s13 : Ω = s6 (Profile-terms a) s2 in
+  let s14 : String = Key-id a.key in
+  let s15 : Ω = s6 a.aliases s2 in
+  let s16 : Option {0} Person = Profile-shared? a in
+  let s17 : Ω = Orᵖ (Eqᵖ {0} String s14 s2) (Orᵖ (Eqᵖ {0} String a.english s2) (Orᵖ (Eqᵖ {0} String
+  a.hebrew s2) (Orᵖ (Eqᵖ {0} String a.greek s2) (Orᵖ (Eqᵖ {0} String a.strong s2) (Orᵖ s15 (Existsᵖ {0}
+  Person (λ a1. Andᵖ (Eqᵖ {0} (Option {0} Person) s16 (Option-some-con a1)) (Eqᵖ {0} String a1.slug s2)))))))) in
+  let s18 : Option {0} String = Option-map {0, 0} {α = Person} {β = String} (λ self. self.slug) s16 in
+  let s19 : s5 = Option-to_list {0} {α = String} s18 in
+  let s20 : s5 = List-append {0} {α = String} ⦃cα = String-coded⦄ a.aliases s19 in
+  let s21 : s5 = List-cons-con a.strong s20 in
+  let s22 : s5 = List-cons-con a.greek s21 in
+  let s23 : s5 = List-cons-con a.hebrew s22 in
+  let s24 : s5 = List-cons-con a.english s23 in
+  let s25 : s5 = List-cons-con s14 s24 in
+  let s26 : Ω = s6 s25 s2 in
+  ∀ᵖ_intro {0} (El (s4 s3 a)) (λ _. Falseᵖ) (λ x.
+  let s27 : El (Andᵖ s12 s13) = coe 0 1 (i. El (empty_query-simp_1_2 profiles s2 a i)) x in
+  let s28 : El (Andᵖ s26 s11) = coe 0 1 (i. El (List-mem-filter-simp_1 {0} String String-coded (λ x1. s10 x1
+  s2) s25 s2 i)) (∧ᵖ_right s12 s13 s27) in
+  ∀ᵖ_elim {0} (El Falseᵖ) (λ _. Falseᵖ) (coe 1 0 (i. El (not_false_eq_true i)) ⊤ᵖ_intro) (coe 0 1 (i. El
+  (and_false s12 i)) (∧ᵖ_intro s12 Falseᵖ (∧ᵖ_left s12 s13 s27) (coe 0 1 (i. El (and_false s17 i)) (∧ᵖ_intro
+  s17 Falseᵖ (coe 0 1 (i. El (Orᵖ (s7 s14 i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s6 s24 s2) (Orᵖ (s7 a.english
+  i1) ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (s6 s23 s2) (Orᵖ (s7 a.hebrew i2) ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω}
+  (s6 s22 s2) (Orᵖ (s7 a.greek i3) ((coe 0 1 (i4. ◌≡◌ {0} {A = Ω} (s6 s21 s2) (Orᵖ (s7 a.strong i4) ((coe 0 1 (i5. ◌≡◌ {0}
+  {A = Ω} (s6 s20 s2) (Orᵖ s15 ((coe 0 1 (i6. ◌≡◌ {0} {A = Ω} (s6 s19 s2) (Option-map-eq-some_iff-simp_1 {0, 0}
+  String String-coded s2 Person Person-coded s16 (λ self. self.slug) i6)) (Option-mem-to_list-simp_1 {0} String
+  String-coded s2 s18)) i5))) (List-mem-append-simp_1 {0} String String-coded s2 a.aliases s19)) i4))) (s8 a.strong
+  s20 s2)) i3))) (s8 a.greek s21 s2)) i2))) (s8 a.hebrew s22 s2)) i1))) (s8 a.english s23 s2)) i))) (coe 0 1 (i. El
+  (s8 s14 s24 s2 i)) (∧ᵖ_left s26 s11 s28))) (coe 0 1 (i. El (Bool-false_eq_true i)) (coe 0 1 (i. El (Eqᵖ {0}
+  Bool (bne_self_eq_false {0} String s9 inst_lawful_b_eq_string s2 i) true)) (∧ᵖ_right s26 s11 s28)))))))))))

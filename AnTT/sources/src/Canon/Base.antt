@@ -1,0 +1,172 @@
+from ml.Base.Cases use void
+from ml.Base.Codes use U
+from ml.Base.Data use Bool, false, true, ℕ
+from ml.Base.Explicit use El-coded', Eqᵖ, Falseᵖ, ¬ᵖ_elim, Π_coded', Σ_coded', ≡ᵖ_elim, ≡ᵖ_intro, ⊥ᵖ_elim, ⊥ᵖ_intro
+from ml.Base.Inductive use ind_field, ind_tag, same_apart, same_field, same_refl, same_untag
+from ml.Base.Iter use Coded, V⁰
+from ml.Base.Lemmas use no_confusion_of_nat
+from ml.Base.Primitives use Eq-ndrec
+from ml.Base.Prop use El, Prf, Ω
+from ml.Bible.Catalog use Bible-Catalog-lord, Entry, Entry-coded, Kind-other-con, Kind-people-con, Kind-place-con, Kind-spelling-con, inst_decidable_eq_entry
+from ml.Init.Prelude use Decidable, Decidable-is_false, Decidable-is_true, DecidableEq, String, String-coded, dite', id, inst_decidable_eq_string
+from ml.VerifiedTalmud.Person use Person, Person-coded, inst_decidable_eq_person
+from std.Path use ◌≡◌
+
+pub data Bible-Canon-Key : Type 0 where
+  Key-person-con : String → Person → Bible-Canon-Key
+  Key-entry-con : Entry → Bible-Canon-Key
+
+abbrev pub Bible-Canon-Key-vcode : Bible-Canon-Key → V⁰ {0}
+Bible-Canon-Key-vcode = λ x. elim x as (λ _. V⁰ {0}) [ Key-person-con id' value ↦ ind_tag {0} 0 (ind_field {0, 0}
+  (String × Person) (Σ_coded' {0, 0} String (λ _. Person) String-coded (λ _. Person-coded)) (id', value)) | Key-entry-con value ↦ ind_tag {0}
+  1 (ind_field {0, 0} Entry Entry-coded value) ]
+
+abbrev pub Bible-Canon-Key-vinj : (x : Bible-Canon-Key) → (x1 : Bible-Canon-Key) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}}
+    (Bible-Canon-Key-vcode x) (Bible-Canon-Key-vcode x1)) → Id {0} Bible-Canon-Key x x1
+Bible-Canon-Key-vinj = λ x. elim x as (λ x1. (x2 : Bible-Canon-Key) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}}
+  (Bible-Canon-Key-vcode x1) (Bible-Canon-Key-vcode x2)) → Id {0} Bible-Canon-Key x1 x2) [ Key-person-con id' value ↦ λ x1. elim x1 as
+  (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Bible-Canon-Key-vcode (Key-person-con id' value)) (Bible-Canon-Key-vcode
+  x2)) → Id {0} Bible-Canon-Key (Key-person-con id' value) x2) [ Key-person-con id'1 value1 ↦ λ p.
+  let p1 = same_untag {0} _ _ _ p in J {0, 0} (String × Person) (id', value) (λ w _. Id {0} Bible-Canon-Key (Key-person-con
+  id' value) (Key-person-con w.0 w.1)) (same_refl {0} Bible-Canon-Key (Key-person-con id' value)) (id'1, value1)
+  (same_field {0, 0} (String × Person) (Σ_coded' {0, 0} String (λ _. Person) String-coded (λ _. Person-coded))
+  (id', value) (id'1, value1) p1) | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Key-entry-con value ↦ λ x1. elim x1 as
+  (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Bible-Canon-Key-vcode (Key-entry-con value)) (Bible-Canon-Key-vcode
+  x2)) → Id {0} Bible-Canon-Key (Key-entry-con value) x2) [ Key-entry-con value1 ↦ λ p. J {0, 0} Entry value
+  (λ w _. Id {0} Bible-Canon-Key (Key-entry-con value) (Key-entry-con w)) (same_refl {0} Bible-Canon-Key (Key-entry-con
+  value)) value1 (same_field {0, 0} Entry Entry-coded value value1 (same_untag {0} _ _ _ p)) | _ ↦ λ p. same_apart
+  _ _ _ _ _ p tt ] ]
+
+abbrev pub Bible-Canon-Key-coded : Coded {0} Bible-Canon-Key
+Bible-Canon-Key-coded = record { code = Bible-Canon-Key-vcode; inj = Bible-Canon-Key-vinj }
+
+abbrev pub Bible-Canon-Key-rec {ℓu} : {motive : Bible-Canon-Key → Type ℓu} (person : (id' : String) → (value : Person) →
+    motive (Key-person-con id' value)) (entry : (value : Entry) → motive (Key-entry-con value)) (t : Bible-Canon-Key) →
+    motive t
+Bible-Canon-Key-rec {motive} person entry t = elim t as (λ t1. motive t1) [ Key-person-con id' value ↦ person
+  id' value | Key-entry-con value ↦ entry value ]
+
+abbrev pub Bible-Canon-Key-cases_on {ℓu} : {motive : Bible-Canon-Key → Type ℓu} (t : Bible-Canon-Key) (person : (id' : String) →
+    (value : Person) → motive (Key-person-con id' value)) (entry : (value : Entry) → motive (Key-entry-con value)) →
+    motive t
+Bible-Canon-Key-cases_on {motive} t person entry = elim t as (λ t1. motive t1) [ Key-person-con id' value ↦ person
+  id' value | Key-entry-con value ↦ entry value ]
+
+abbrev pub Bible-Canon-Key-NoConfusionType {ℓu} : (P : Type ℓu) ⦃cP : Coded {ℓu} P⦄ (t t' : Bible-Canon-Key) →
+    Type ℓu
+Bible-Canon-Key-NoConfusionType P ⦃cP⦄ t t' = (Bible-Canon-Key-rec {ℓu + 1} {motive = λ _. U {ℓu}} (λ id' value. Bible-Canon-Key-rec {ℓu + 1}
+  {motive = λ _. U {ℓu}} (λ id'1 value1.
+  let s1 : Ω = Eqᵖ {0} String id' id'1 in
+  let s2 = El s1 in
+  let s3 : Ω = Eqᵖ {0} Person value value1 in
+  let s4 = El s3 in
+  let s5 = s4 → P in
+  let s6 = s2 → s5 in
+  record { carrier = s6 → P; coded = Π_coded' {ℓu, ℓu} s6 (λ _. P) (Π_coded' {0, ℓu} s2 (λ _. s5) (El-coded'
+  s1) (λ _. Π_coded' {0, ℓu} s4 (λ _. P) (El-coded' s3) (λ _. cP))) (λ _. cP) }) (λ _. record { carrier = P;
+  coded = cP }) t') (λ value. Bible-Canon-Key-rec {ℓu + 1} {motive = λ _. U {ℓu}} (λ _ _. record { carrier = P;
+  coded = cP }) (λ value1.
+  let s1 : Ω = Eqᵖ {0} Entry value value1 in
+  let s2 = El s1 in
+  let s3 = s2 → P in
+  record { carrier = s3 → P; coded = Π_coded' {ℓu, ℓu} s3 (λ _. P) (Π_coded' {0, ℓu} s2 (λ _. P) (El-coded'
+  s1) (λ _. cP)) (λ _. cP) }) t') t).carrier
+
+abbrev pub Bible-Canon-Key-no_confusion {ℓu} : {P : Type ℓu} ⦃cP : Coded {ℓu} P⦄ {t t' : Bible-Canon-Key}
+    (eq' : El (Eqᵖ {0} Bible-Canon-Key t t')) → Bible-Canon-Key-NoConfusionType {ℓu} P ⦃cP = cP⦄ t t'
+Bible-Canon-Key-no_confusion {P} ⦃cP⦄ {t} {t'} eq' =
+  let s1 = Bible-Canon-Key-NoConfusionType {ℓu} P ⦃cP = cP⦄ in
+  Eq-ndrec {ℓu, 0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ {a = t} {motive = λ t'1. s1 t t'1}
+  (Bible-Canon-Key-cases_on {ℓu} {motive = λ t1. s1 t1 t1} t (λ id' value k. k (≡ᵖ_intro {0} String id'
+  id' (λ _. id')) (≡ᵖ_intro {0} Person value value (λ _. value))) (λ value k. k (≡ᵖ_intro {0} Entry value
+  value (λ _. value)))) {b = t'} eq'
+
+abbrev pub Key-entry-no_confusion {ℓu} : {P : Type ℓu} ⦃cP : Coded {ℓu} P⦄ {value value' : Entry} (eq' : El
+    (Eqᵖ {0} Bible-Canon-Key (Key-entry-con value) (Key-entry-con value'))) (k : El (Eqᵖ {0} Entry value value') →
+    P) → P
+Key-entry-no_confusion {P} ⦃cP⦄ {value} {value'} eq' k = id {ℓu} {α = P} (Bible-Canon-Key-no_confusion {ℓu}
+  {P = P} ⦃cP = cP⦄ {t = Key-entry-con value} {t' = Key-entry-con value'} eq' k)
+
+abbrev pub Key-person-no_confusion {ℓu} : {P : Type ℓu} ⦃cP : Coded {ℓu} P⦄ {id' : String} {value : Person}
+    {id'' : String} {value' : Person} (eq' : El (Eqᵖ {0} Bible-Canon-Key (Key-person-con id' value) (Key-person-con
+    id'' value'))) (k : El (Eqᵖ {0} String id' id'') → El (Eqᵖ {0} Person value value') → P) → P
+Key-person-no_confusion {P} ⦃cP⦄ {id'} {value} {id''} {value'} eq' k = id {ℓu} {α = P} (Bible-Canon-Key-no_confusion {ℓu}
+  {P = P} ⦃cP = cP⦄ {t = Key-person-con id' value} {t' = Key-person-con id'' value'} eq' k)
+
+abbrev pub inst_decidable_eq_key-dec_eq-proof_7 : (a : Entry) → (b : Entry) → (h : ◌≡◌ {0} {A = Entry}
+    a b → ⊥) → ◌≡◌ {0} {A = Bible-Canon-Key} (Key-entry-con a) (Key-entry-con b) → El Falseᵖ
+inst_decidable_eq_key-dec_eq-proof_7 = λ a. λ b. λ h. λ n. Key-entry-no_confusion {0} {P = El Falseᵖ} ⦃cP = El-coded'
+  Falseᵖ⦄ {value = a} {value' = b} (≡ᵖ_intro {0} Bible-Canon-Key (Key-entry-con a) (Key-entry-con b) n)
+  (λ value_eq. ⊥ᵖ_intro (h (≡ᵖ_elim {0} Entry Entry-coded a b value_eq)))
+
+abbrev pub Bible-Canon-Key-ctor_idx : (x : Bible-Canon-Key) → ℕ
+Bible-Canon-Key-ctor_idx x = elim x as (λ _. ℕ) [ Key-person-con _ _ ↦ 0 | Key-entry-con _ ↦ 1 ]
+
+abbrev pub inst_decidable_eq_key-dec_eq-proof_2 : (a : String) → (a' : Person) → (b : Person) → (h : ◌≡◌ {0}
+    {A = Person} a' b → ⊥) → ◌≡◌ {0} {A = Bible-Canon-Key} (Key-person-con a a') (Key-person-con a b) →
+    El Falseᵖ
+inst_decidable_eq_key-dec_eq-proof_2 = λ a. λ a'. λ b. λ h. λ n. Key-person-no_confusion {0} {P = El Falseᵖ}
+  ⦃cP = El-coded' Falseᵖ⦄ {id' = a} {value = a'} {id'' = a} {value' = b} (≡ᵖ_intro {0} Bible-Canon-Key
+  (Key-person-con a a') (Key-person-con a b) n) (λ _ value_eq. ⊥ᵖ_intro (h (≡ᵖ_elim {0} Person Person-coded
+  a' b value_eq)))
+
+abbrev pub inst_decidable_eq_key-dec_eq-proof_3 : (a : String) → (a' : Person) → (b : String) → (b' : Person) →
+    (h : ◌≡◌ {0} {A = String} a b → ⊥) → ◌≡◌ {0} {A = Bible-Canon-Key} (Key-person-con a a') (Key-person-con
+    b b') → El Falseᵖ
+inst_decidable_eq_key-dec_eq-proof_3 = λ a. λ a'. λ b. λ b'. λ h. λ n. Key-person-no_confusion {0} {P = El
+  Falseᵖ} ⦃cP = El-coded' Falseᵖ⦄ {id' = a} {value = a'} {id'' = b} {value' = b'} (≡ᵖ_intro {0} Bible-Canon-Key
+  (Key-person-con a a') (Key-person-con b b') n) (λ id_eq _. ⊥ᵖ_intro (h (≡ᵖ_elim {0} String String-coded
+  a b id_eq)))
+
+abbrev pub inst_decidable_eq_key-dec_eq-proof_4 : (id' : String) → (value : Person) → (value' : Entry) → (h : ◌≡◌ {0}
+    {A = Bible-Canon-Key} (Key-person-con id' value) (Key-entry-con value')) → El Falseᵖ
+inst_decidable_eq_key-dec_eq-proof_4 = λ id'. λ value. λ value'. λ h. void {0} (El Falseᵖ) (⊥ᵖ_elim (no_confusion_of_nat {0}
+  {α = Bible-Canon-Key} Bible-Canon-Key-ctor_idx {a = Key-person-con id' value} {b = Key-entry-con value'} h))
+
+abbrev pub inst_decidable_eq_key-dec_eq-proof_5 : (value : Entry) → (id' : String) → (value' : Person) → (h : ◌≡◌ {0}
+    {A = Bible-Canon-Key} (Key-entry-con value) (Key-person-con id' value')) → El Falseᵖ
+inst_decidable_eq_key-dec_eq-proof_5 = λ value. λ id'. λ value'. λ h. void {0} (El Falseᵖ) (⊥ᵖ_elim (no_confusion_of_nat {0}
+  {α = Bible-Canon-Key} Bible-Canon-Key-ctor_idx {a = Key-entry-con value} {b = Key-person-con id' value'} h))
+
+abbrev pub inst_decidable_eq_key-dec_eq : (x x' : Bible-Canon-Key) → Decidable (Eqᵖ {0} Bible-Canon-Key x x')
+inst_decidable_eq_key-dec_eq x x' = elim x as (λ t. Decidable (Eqᵖ {0} Bible-Canon-Key t x')) [ Key-person-con id' value ↦ elim x' as
+  (λ t. Decidable (Eqᵖ {0} Bible-Canon-Key (Key-person-con id' value) t)) [ Key-person-con id'1 value1 ↦
+  let s1 : Ω = Eqᵖ {0} String id' id'1 in
+  let s2 : Ω = Eqᵖ {0} Bible-Canon-Key (Key-person-con id' value) (Key-person-con id'1 value1) in
+  let s3 : Ω = Eqᵖ {0} Bible-Canon-Key (Key-person-con id' value) (Key-person-con id' value1) in
+  let s4 : Ω = Eqᵖ {0} Person value value1 in
+  dite' {0} {α = Decidable s2} s1 ⦃h = inst_decidable_eq_string id' id'1⦄ (Eq-ndrec {0, 0} {α = String} ⦃cα = String-coded⦄
+  {a = id'} {motive = λ b. Decidable (Eqᵖ {0} Bible-Canon-Key (Key-person-con id' value) (Key-person-con b value1))}
+  (dite' {0} {α = Decidable s3} s4 ⦃h = inst_decidable_eq_person value value1⦄ (Eq-ndrec {0, 0} {α = Person}
+  ⦃cα = Person-coded⦄ {a = value} {motive = λ b. Decidable (Eqᵖ {0} Bible-Canon-Key (Key-person-con id'
+  value) (Key-person-con id' b))} (Decidable-is_true {p = Eqᵖ {0} Bible-Canon-Key (Key-person-con id' value) (Key-person-con
+  id' value)} (≡ᵖ_intro {0} Bible-Canon-Key (Key-person-con id' value) (Key-person-con id' value) (λ _. Key-person-con
+  id' value))) {b = value1}) (λ h. Decidable-is_false {p = s3} (λ n. ⊥ᵖ_elim (inst_decidable_eq_key-dec_eq-proof_2
+  id' value value1 (λ x1. ¬ᵖ_elim s4 h (≡ᵖ_intro {0} Person value value1 x1)) (≡ᵖ_elim {0} Bible-Canon-Key
+  Bible-Canon-Key-coded (Key-person-con id' value) (Key-person-con id' value1) n))))) {b = id'1}) (λ h. Decidable-is_false
+  {p = s2} (λ n. ⊥ᵖ_elim (inst_decidable_eq_key-dec_eq-proof_3 id' value id'1 value1 (λ x1. ¬ᵖ_elim s1
+  h (≡ᵖ_intro {0} String id' id'1 x1)) (≡ᵖ_elim {0} Bible-Canon-Key Bible-Canon-Key-coded (Key-person-con
+  id' value) (Key-person-con id'1 value1) n)))) | Key-entry-con value1 ↦ Decidable-is_false {p = Eqᵖ {0} Bible-Canon-Key
+  (Key-person-con id' value) (Key-entry-con value1)} (λ h. ⊥ᵖ_elim (inst_decidable_eq_key-dec_eq-proof_4 id'
+  value value1 (≡ᵖ_elim {0} Bible-Canon-Key Bible-Canon-Key-coded (Key-person-con id' value) (Key-entry-con
+  value1) h))) ] | Key-entry-con value ↦ elim x' as (λ t. Decidable (Eqᵖ {0} Bible-Canon-Key (Key-entry-con
+  value) t)) [ Key-person-con id' value1 ↦ Decidable-is_false {p = Eqᵖ {0} Bible-Canon-Key (Key-entry-con value)
+  (Key-person-con id' value1)} (λ h. ⊥ᵖ_elim (inst_decidable_eq_key-dec_eq-proof_5 value id' value1 (≡ᵖ_elim {0}
+  Bible-Canon-Key Bible-Canon-Key-coded (Key-entry-con value) (Key-person-con id' value1) h))) | Key-entry-con value1 ↦
+  let s1 : Ω = Eqᵖ {0} Bible-Canon-Key (Key-entry-con value) (Key-entry-con value1) in
+  let s2 : Ω = Eqᵖ {0} Entry value value1 in
+  dite' {0} {α = Decidable s1} s2 ⦃h = inst_decidable_eq_entry value value1⦄ (Eq-ndrec {0, 0} {α = Entry}
+  ⦃cα = Entry-coded⦄ {a = value} {motive = λ b. Decidable (Eqᵖ {0} Bible-Canon-Key (Key-entry-con value)
+  (Key-entry-con b))} (Decidable-is_true {p = Eqᵖ {0} Bible-Canon-Key (Key-entry-con value) (Key-entry-con value)}
+  (≡ᵖ_intro {0} Bible-Canon-Key (Key-entry-con value) (Key-entry-con value) (λ _. Key-entry-con value))) {b = value1})
+  (λ h. Decidable-is_false {p = s1} (λ n. ⊥ᵖ_elim (inst_decidable_eq_key-dec_eq-proof_7 value value1 (λ x1. ¬ᵖ_elim
+  s2 h (≡ᵖ_intro {0} Entry value value1 x1)) (≡ᵖ_elim {0} Bible-Canon-Key Bible-Canon-Key-coded (Key-entry-con
+  value) (Key-entry-con value1) n)))) ] ]
+
+abbrev pub inst_decidable_eq_key : DecidableEq {0} Bible-Canon-Key
+inst_decidable_eq_key = inst_decidable_eq_key-dec_eq
+
+abbrev pub Key-is_subject : (a : Bible-Canon-Key) → Bool
+Key-is_subject a = elim a as (λ _. Bool) [ Key-person-con _ _ ↦ true | Key-entry-con value ↦ elim value.kind as
+  (λ _. Bool) [ Kind-people-con ↦ true | Kind-place-con ↦ true | Kind-spelling-con ↦ false | Kind-other-con ↦ elim (inst_decidable_eq_string
+  value.slug (Bible-Catalog-lord).slug).decide as (λ _. Bool) [ false ↦ true | true ↦ false ] ] ]

@@ -1,0 +1,367 @@
+from ml.Base.Cases use ex_rec, path-prop, trunc-prop, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Existsᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∃ᵖ_elim, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Logic use Allᵖ
+from ml.Base.Nat use Nat-beq
+from ml.Base.Notation use Membership, ◌≤◌
+from ml.Base.Primitives use And-intro
+from ml.Base.Prop use El, Ω
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, book-complete, inst_decidable_eq_ref
+from ml.Canon.Kinds use Bible-Canon-Book, Bible-Canon-Book-coded, Book-all
+from ml.Citations.Directory use directory, for_book
+from ml.Citations.Index use Citation, Citation-coded, Citation-refs, Excerpt-Checks
+from ml.Citations.Root use Bible-Citations-companions
+from ml.Editions.Index use Bible-Editions-Line, Bible-Editions-find, Language, Language-he-con, from_douay, to_douay
+from ml.Editions.Library use texts
+from ml.Editions.Quotations use shared-reading
+from ml.Init.Core use inst_lawful_b_eq
+from ml.Init.Data.Bool use Bool-and_eq_true_iff
+from ml.Init.Data.List.Basic use List-all, List-any, List-drop, List-elem, List-filter, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership, List-is_empty, List-take, List-zip
+from ml.Init.Data.List.Lemmas use List-all-eq_true, List-all-eq_true-simp_1, List-any-eq_true-simp_1, List-is_empty-eq_false_iff-simp_1, List-mem-cons_self, List-mem-filter, List-mem-flat_map, List-mem-map
+from ml.Init.Data.List.Zip use List-map-fst-zip
+from ml.Init.Data.Nat.Basic use Nat-le_of_eq
+from ml.Init.Prelude use BEq, Bool-and, Bool-beq, Bool-not, Lean-Name, List, List-cases_on, List-flat_map, List-length, List-map, List-nil-con, Option, Option-some-con, String, String-coded, decide-eq_true, inst_b_eq_of_decidable_eq, inst_decidable_eq_nat, inst_le_nat, of_decide-eq_true
+from ml.Init.SimpLemmas use Bool-and_eq_true, Bool-not_eq-eq-eq_not-simp_1, Bool-not_true, decide-eq_true_eq
+from ml.Register.Index use Bible-Register-Reading, Reading-Claim
+from ml.Register.Root use arguments, mem-on_passages, on_passages
+from ml.Versions.Index use Version, Version-he-con, Version-it-con, Version-la-con, Version-ru-con, points
+from ml.Versions.Locations use Bible-Versions-locations, Locations, Locations-coded
+from ml.Versions.Search use Library, Library-parallels, Library-reciprocal
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub placed : (b : Bible-Canon-Book) → List {0} (Prod {0, 0} Citation Locations)
+placed b = List-zip {0, 0} {α = Citation} ⦃cα = Citation-coded⦄ {β = Locations} ⦃cβ = Locations-coded⦄
+  (for_book b) (Bible-Versions-locations b)
+
+pub data Translation : Type 0 where
+  Translation-la-con : Translation
+  Translation-it-con : Translation
+  Translation-ru-con : Translation
+
+abbrev pub Translation-cases_on {ℓu} : {motive : Translation → Type ℓu} (t : Translation) (la : motive Translation-la-con)
+    (it : motive Translation-it-con) (ru : motive Translation-ru-con) → motive t
+Translation-cases_on {motive} t la it ru = elim t as (λ t1. motive t1) [ Translation-la-con ↦ la | Translation-it-con ↦ it
+  | Translation-ru-con ↦ ru ]
+
+abbrev pub Bible-Versions-places : (b : Bible-Canon-Book) (loc : Locations) (a : Translation) → List {0} Bible-Canon-Ref
+Bible-Versions-places b loc a = elim a as (λ _. List {0} Bible-Canon-Ref) [ Translation-la-con ↦ points b loc.la
+  | Translation-it-con ↦ points b loc.it | Translation-ru-con ↦ points b loc.ru ]
+
+abbrev pub Translation-version : (a : Translation) → Version
+Translation-version a = elim a as (λ _. Version) [ Translation-la-con ↦ Version-la-con | Translation-it-con ↦ Version-it-con
+  | Translation-ru-con ↦ Version-ru-con ]
+
+abbrev pub aligned_line : (d : Library) (c : Citation) (lang : Translation) (s : Bible-Canon-Ref) → Bool
+aligned_line d c lang s =
+  let s2 = List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄⦄ in
+  let s3 : Version = Translation-version lang in
+  elim (Bool-beq (s2 c.text.hebrew (Library-parallels d s3 Version-he-con s)) true) as (λ _. Bool) [ false ↦ false
+  | true ↦ List-any {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ (Citation-refs c) (λ r. Bool-beq
+  (s2 r (to_douay {α = Version} d.texts s3 s)) true) ]
+
+abbrev pub aligns : (d : Library) (b : Bible-Canon-Book) (c : Citation) (loc : Locations) (lang : Translation) →
+    Bool
+aligns d b c loc lang =
+  let s1 : List {0} Bible-Canon-Ref = Bible-Versions-places b loc lang in
+  elim (elim (List-is_empty {0} {α = Bible-Canon-Ref} s1) as (λ _. Bool) [ false ↦ true | true ↦ false ]) as
+  (λ _. Bool) [ false ↦ false | true ↦ List-all {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  s1 (aligned_line d c lang) ]
+
+abbrev pub verified_places : (d : Library) (b : Bible-Canon-Book) → Bool
+verified_places d b = elim (Nat-beq (List-length {0} {α = Citation} (for_book b)) (List-length {0} {α = Locations}
+  (Bible-Versions-locations b))) as (λ _. Bool) [ false ↦ false | true ↦ List-all {0} {α = Prod {0, 0} Citation
+  Locations} ⦃cα = Prod-coded {0, 0} Citation ⦃cα = Citation-coded⦄ Locations ⦃cβ = Locations-coded⦄⦄
+  (placed b) (λ p. elim (elim (aligns d b p.0 p.1 Translation-la-con) as (λ _. Bool) [ false ↦ false | true ↦ aligns
+  d b p.0 p.1 Translation-it-con ]) as (λ _. Bool) [ false ↦ false | true ↦ aligns d b p.0 p.1 Translation-ru-con ]) ]
+
+abbrev pub at_translation : (lang : Translation) (s : Bible-Canon-Ref) → List {0} Citation
+at_translation lang s =
+  let s2 = Prod {0, 0} Citation Locations in
+  List-map {0, 0} {α = s2} {β = Citation} ⦃cβ = Citation-coded⦄ (λ a. a.0) (List-filter {0} {α = s2} ⦃cα = Prod-coded {0, 0}
+  Citation ⦃cα = Citation-coded⦄ Locations ⦃cβ = Locations-coded⦄⦄ (λ p. Bool-beq (List-elem {0} {α = Bible-Canon-Ref}
+  ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄⦄ s (Bible-Versions-places
+  s.book p.1 lang)) true) (placed s.book))
+
+pub Library-placed-all : {d : Library} (ok : (b : Bible-Canon-Book) → ◌≡◌ {0} {A = Bool} (verified_places
+    d b) true) (b : Bible-Canon-Book) → ◌≡◌ {0} {A = List {0} Citation} (List-map {0, 0} {α = Prod {0, 0}
+    Citation Locations} {β = Citation} ⦃cβ = Citation-coded⦄ (λ a. a.0) (placed b)) (for_book b)
+Library-placed-all {d} ok b =
+  let s1 : List {0} Locations = Bible-Versions-locations b in
+  let s2 : ℕ = List-length {0} {α = Citation} (for_book b) in
+  let s3 : ℕ = List-length {0} {α = Locations} s1 in
+  List-map-fst-zip {0, 0} Citation Citation-coded Locations Locations-coded (for_book b) s1 (Nat-le_of_eq s2 s3
+  (≡ᵖ_elim {0} ℕ ℕ_coded s2 s3 (of_decide-eq_true (Eqᵖ {0} ℕ s2 s3) (inst_decidable_eq_nat s2 s3) ((Bool-and_eq_true_iff
+  (Nat-beq s2 s3) (List-all {0} {α = Prod {0, 0} Citation Locations} ⦃cα = Prod-coded {0, 0} Citation ⦃cα = Citation-coded⦄
+  Locations ⦃cβ = Locations-coded⦄⦄ (placed b) (λ p. Bool-and (Bool-and (aligns d b p.0 p.1 Translation-la-con)
+  (aligns d b p.0 p.1 Translation-it-con)) (aligns d b p.0 p.1 Translation-ru-con)))).0 (ok b)).0)))
+
+pub Library-placed-good : {d : Library} (ok : (b : Bible-Canon-Book) → ◌≡◌ {0} {A = Bool} (verified_places
+    d b) true) {b : Bible-Canon-Book} {c : Citation} {loc : Locations} (mem : Membership-mem {0, 0} {α = Prod {0, 0}
+    Citation Locations} {γ = List {0} (Prod {0, 0} Citation Locations)} ⦃i = List-inst_membership {0} {α = Prod {0, 0}
+    Citation Locations}⦄ (placed b) (record { 0 = c; 1 = loc })) (lang : Translation) → (◌≡◌ {0} {A = List {0}
+    Bible-Canon-Ref} (Bible-Versions-places b loc lang) List-nil-con → ⊥) × ((s : Bible-Canon-Ref) → Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Bible-Versions-places b loc lang) s → (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Library-parallels d (Translation-version lang) Version-he-con
+    s) c.text.hebrew) × ∥◌∥₁ {0} ((r : Bible-Canon-Ref) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Citation-refs c)
+    r) × Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (to_douay {α = Version} d.texts (Translation-version lang) s) r)))
+Library-placed-good {d} ok {b} {c} {loc} mem lang =
+  let s1 : Bool = aligns d b c loc Translation-la-con in
+  let s2 : Bool = aligns d b c loc Translation-it-con in
+  let s3 : Bool = Bool-and s1 s2 in
+  let s4 : Bool = aligns d b c loc Translation-ru-con in
+  let s5 : Bool = Bool-and s3 s4 in
+  let s6 = Prod {0, 0} Citation Locations in
+  let s7 : Coded {0} s6 = Prod-coded {0, 0} Citation ⦃cα = Citation-coded⦄ Locations ⦃cβ = Locations-coded⦄ in
+  let s8 : s6 → Bool = λ p. Bool-and (Bool-and (aligns d b p.0 p.1 Translation-la-con) (aligns d b p.0 p.1 Translation-it-con))
+  (aligns d b p.0 p.1 Translation-ru-con) in
+  let s9 = List {0} Bible-Canon-Ref in
+  let s10 : s9 = Bible-Versions-places b loc lang in
+  let s11 : Bool = List-is_empty {0} {α = Bible-Canon-Ref} s10 in
+  let s12 : Bool = Bool-not s11 in
+  let s13 : Ω = Eqᵖ {0} Bool s12 true in
+  let s14 = Bible-Canon-Ref → Bool in
+  let s15 : s14 = aligned_line d c lang in
+  let s16 : Bool = List-all {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ s10 s15 in
+  let s17 : Ω = Eqᵖ {0} Bool s16 true in
+  let s18 : Bool = aligns d b c loc lang in
+  let s19 : Ω = Eqᵖ {0} Bool s1 true in
+  let s20 : Ω = Eqᵖ {0} Bool s2 true in
+  let s21 : Ω = Andᵖ s19 s20 in
+  let s22 : Ω = Eqᵖ {0} Bool s4 true in
+  let s23 : Ω = Eqᵖ {0} Bool s3 true in
+  let s24 : Membership {0, 0} Bible-Canon-Ref s9 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s25 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s9} ⦃i = s24⦄ in
+  let s26 : Version = Translation-version lang in
+  let s27 : Bible-Canon-Ref = c.text.hebrew in
+  let s28 : s9 → Bible-Canon-Ref → Ω = s24.mem in
+  let s29 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s30 = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  ⦃i1 = s29⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref Bible-Canon-Ref-coded inst_decidable_eq_ref⦄ in
+  let s31 : s9 = Citation-refs c in
+  let all : ◌≡◌ {0} {A = Bool} s5 true = (List-all-eq_true {0} s6 s7 s8 (placed b)).0 ((Bool-and_eq_true_iff
+  (Nat-beq (List-length {0} {α = Citation} (for_book b)) (List-length {0} {α = Locations} (Bible-Versions-locations
+  b))) (List-all {0} {α = s6} ⦃cα = s7⦄ (placed b) s8)).0 (ok b)).1 (record { 0 = c; 1 = loc }) mem in
+  let s32 : El (Andᵖ s23 s22) = coe 0 1 (i. El (Bool-and_eq_true s3 s4 i)) (≡ᵖ_intro {0} Bool s5 true all) in
+  let s33 : (El s21) × El s22 = And-intro {a = s21} {b = s22} (coe 0 1 (i. El (Bool-and_eq_true s1 s2 i)) (∧ᵖ_left
+  s23 s22 s32)) (∧ᵖ_right s23 s22 s32) in
+  let s34 : El (Andᵖ s13 s17) = coe 0 1 (i. El (Bool-and_eq_true s12 s16 i)) (≡ᵖ_intro {0} Bool s18 true (Translation-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Translation} lang t → ◌≡◌ {0} {A = Bool} s18 true} lang (λ h. coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} (aligns d b c loc (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded s1 true (∧ᵖ_left s19 s20 s33.0)))
+  (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (aligns d b c loc (h i)) true) (≡ᵖ_elim {0} Bool Bool-coded s2
+  true (∧ᵖ_right s19 s20 s33.0))) (λ h. coe 1 0 (i. ◌≡◌ {0} {A = Bool} (aligns d b c loc (h i)) true)
+  (≡ᵖ_elim {0} Bool Bool-coded s4 true s33.1)) (λ _. lang))) in
+  (λ x. ¬ᵖ_elim (Eqᵖ {0} s9 s10 List-nil-con) (coe 0 1 (i. El (List-is_empty-eq_false_iff-simp_1 {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded s10 i)) (coe 0 1 (i. El (Eqᵖ {0} Bool s11 (Bool-not_true i))) (coe 0 1 (i. El (Bool-not_eq-eq-eq_not-simp_1
+  s11 true i)) (∧ᵖ_left s13 s17 s34)))) (≡ᵖ_intro {0} s9 s10 List-nil-con x), λ r x.
+  let s35 : s9 = Library-parallels d s26 Version-he-con r in
+  let s36 : Bool = Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s29⦄ s27 s35) true in
+  let s37 : Ω = Eqᵖ {0} Bool s36 true in
+  let s38 : s9 = to_douay {α = Version} d.texts s26 r in
+  let s39 : s14 = λ r1. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s29⦄ r1 s38) true in
+  let s40 : Bool = List-any {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄ s31 s39 in
+  let s41 : Ω = Eqᵖ {0} Bool s40 true in
+  let s42 : El (Andᵖ s37 s41) = coe 0 1 (i. El (Bool-and_eq_true s36 s40 i)) (∀ᵖ_elim {0} (El (s28 s10 r))
+  (λ _. Eqᵖ {0} Bool (aligned_line d c lang r) true) (∀ᵖ_elim {0} Bible-Canon-Ref (λ s. Allᵖ {0} (El (s28
+  s10 s)) (λ _. Eqᵖ {0} Bool (aligned_line d c lang s) true)) (coe 0 1 (i. El (List-all-eq_true-simp_1 {0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded s15 s10 i)) (∧ᵖ_right s13 s17 s34)) r) x.out) in
+  (record { out = coe 0 1 (i. El (decide-eq_true_eq (s28 s35 s27) (s30 s27 s35) i)) (∧ᵖ_left s37 s41 s42) },
+  ∃ᵖ_elim {0, 0} Bible-Canon-Ref (λ r1. Andᵖ (s28 s31 r1) (s28 s38 r1)) (λ r1. (s25 s31 r1) × s25 s38 r1)
+  (λ r1 x1.
+  let s43 : Ω = s28 s31 r1 in
+  let s44 : Ω = s28 s38 r1 in
+  (record { out = ∧ᵖ_left s43 s44 x1 }, record { out = ∧ᵖ_right s43 s44 x1 })) (coe 0 1 (i. El (Existsᵖ {0}
+  Bible-Canon-Ref (λ x1. Andᵖ (s28 s31 x1) (decide-eq_true_eq (s28 s38 x1) (s30 x1 s38) i)))) (coe 0 1 (i. El
+  (List-any-eq_true-simp_1 {0} Bible-Canon-Ref Bible-Canon-Ref-coded s39 s31 i)) (∧ᵖ_right s37 s41 s42)))))
+
+pub mem-at_translation : (lang : Translation) (s : Bible-Canon-Ref) (c : Citation) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ (at_translation
+    lang s) c) (∥◌∥₁ {0} ((loc : Locations) × ((Membership-mem {0, 0} {α = Prod {0, 0} Citation Locations}
+    {γ = List {0} (Prod {0, 0} Citation Locations)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Citation
+    Locations}⦄ (placed s.book) (record { 0 = c; 1 = loc })) × Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Versions-places s.book loc
+    lang) s)))
+mem-at_translation lang s c =
+  let s2 = Prod {0, 0} Citation Locations in
+  let s3 = List {0} s2 in
+  let s4 = Membership-mem {0, 0} {α = s2} {γ = s3} ⦃i = List-inst_membership {0} {α = s2}⦄ in
+  let s5 : Coded {0} s2 = Prod-coded {0, 0} Citation ⦃cα = Citation-coded⦄ Locations ⦃cβ = Locations-coded⦄ in
+  let s6 : BEq {0} Bible-Canon-Ref = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Ref} ⦃i1 = inst_decidable_eq_ref⦄ in
+  let s7 : s2 → Bool = λ p. Bool-beq (List-elem {0} {α = Bible-Canon-Ref} ⦃i1 = s6⦄ s (Bible-Versions-places
+  s.book p.1 lang)) true in
+  let s8 : s3 = placed s.book in
+  let s9 : s3 = List-filter {0} {α = s2} ⦃cα = s5⦄ s7 s8 in
+  let s10 = List {0} Bible-Canon-Ref in
+  let s11 : Membership {0, 0} Bible-Canon-Ref s10 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s12 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s10} ⦃i = s11⦄ in
+  let s13 = (loc : Locations) × ((s4 s8 (record { 0 = c; 1 = loc })) × s12 (Bible-Versions-places s.book loc lang)
+  s) in
+  let s14 = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  ⦃i1 = s6⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Ref Bible-Canon-Ref-coded inst_decidable_eq_ref⦄ in
+  (λ h. ex_rec {0, 0, 0} s2 (λ a. (s4 s9 a) × ◌≡◌ {0} {A = Citation} a.0 c) (∥◌∥₁ {0} s13) (trunc-prop {0}
+  s13) ((List-mem-map {0, 0} s2 s5 Citation Citation-coded c (λ a. a.0) s9).0 h) (λ w h1.
+  let s15 : s10 = Bible-Versions-places s.book w.1 lang in
+  let s16 : (s4 s8 (record { 0 = w.0; 1 = w.1 })) × ◌≡◌ {0} {A = Bool} (Bool-beq (List-elem {0} {α = Bible-Canon-Ref}
+  ⦃i1 = s6⦄ s s15) true) true = (List-mem-filter {0} s2 s5 s7 s8 (record { 0 = w.0; 1 = w.1 })).0 h1.0 in
+  coe 0 1 (i. ∥◌∥₁ {0} ((loc : Locations) × ((s4 s8 (record { 0 = h1.1 i; 1 = loc })) × s12 (Bible-Versions-places
+  s.book loc lang) s))) (∣◌∣₁ (w.1, (s16.0, record { out = of_decide-eq_true (s11.mem s15 s) (s14 s s15)
+  s16.1 })))), λ a. ex_rec {0, 0, 0} Locations (λ loc. (s4 s8 (record { 0 = c; 1 = loc })) × s12 (Bible-Versions-places
+  s.book loc lang) s) (Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0}
+  {α = Citation}⦄ (at_translation lang s) c) (λ x _ _. x) a (λ loc h.
+  let s15 : s10 = Bible-Versions-places s.book loc lang in
+  (List-mem-map {0, 0} s2 s5 Citation Citation-coded c (λ a1. a1.0) s9).1 (∣◌∣₁ (record { 0 = c; 1 = loc },
+  ((List-mem-filter {0} s2 s5 s7 s8 (record { 0 = c; 1 = loc })).1 (h.0, decide-eq_true (s11.mem s15 s) (s14 s s15)
+  h.1.out), λ _. c)))))
+
+pub Library-quotation_iff : {d : Library} (ok : (b : Bible-Canon-Book) → ◌≡◌ {0} {A = Bool} (verified_places
+    d b) true) (lang : Translation) (c : Citation) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Citation} {γ = List {0}
+    Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ directory c) (∥◌∥₁ {0} ((s : Bible-Canon-Ref) ×
+    Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄
+    (at_translation lang s) c))
+Library-quotation_iff {d} ok lang c =
+  let s1 = Membership-mem {0, 0} {α = Bible-Canon-Book} {γ = List {0} Bible-Canon-Book} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Book}⦄ in
+  let s2 = Membership-mem {0, 0} {α = Citation} {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ in
+  let s3 = (s : Bible-Canon-Ref) × s2 (at_translation lang s) c in
+  let s4 = ∥◌∥₁ {0} s3 in
+  let s5 = trunc-prop {0} s3 in
+  let s6 : ◌↔◌ {0, 0} (s2 (List-flat_map {0, 0} {α = Bible-Canon-Book} {β = Citation} ⦃cβ = Citation-coded⦄
+  for_book Book-all) c) (∥◌∥₁ {0} ((a : Bible-Canon-Book) × ((s1 Book-all a) × s2 (for_book a) c))) = List-mem-flat_map {0, 0}
+  Bible-Canon-Book Bible-Canon-Book-coded Citation Citation-coded for_book c Book-all in
+  let s7 = Prod {0, 0} Citation Locations in
+  let s8 = Membership-mem {0, 0} {α = s7} {γ = List {0} s7} ⦃i = List-inst_membership {0} {α = s7}⦄ in
+  let s9 : Coded {0} s7 = Prod-coded {0, 0} Citation ⦃cα = Citation-coded⦄ Locations ⦃cβ = Locations-coded⦄ in
+  let s10 = List {0} Bible-Canon-Ref in
+  let s11 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s10} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ in
+  let s12 = Prod {0, 0} ℕ ℕ in
+  let s13 = List {0} s12 in
+  let s14 = Membership-mem {0, 0} {α = s12} {γ = s13} ⦃i = List-inst_membership {0} {α = s12}⦄ in
+  let s15 = λ (s : Bible-Canon-Ref) (f : s12 → Bible-Canon-Ref) (l : s13). List-mem-map {0, 0} s12 (Prod-coded {0, 0}
+  ℕ ⦃cα = ℕ_coded⦄ ℕ ⦃cβ = ℕ_coded⦄) Bible-Canon-Ref Bible-Canon-Ref-coded s f l in
+  let s16 = s2 directory c in
+  (λ hc. ex_rec {0, 0, 0} Bible-Canon-Book (λ a. (s1 Book-all a) × s2 (for_book a) c) s4 s5 (s6.0 hc) (λ b h. ex_rec {0, 0, 0}
+  s7 (λ a. (s8 (placed b) a) × ◌≡◌ {0} {A = Citation} a.0 c) s4 s5 ((List-mem-map {0, 0} s7 s9 Citation
+  Citation-coded c (λ a. a.0) (placed b)).0 (coe 1 0 (i. s2 (Library-placed-all {d = d} ok b i) c) h.1)) (λ w h1.
+  let s17 : s10 = Bible-Versions-places b w.1 lang in
+  let s18 = (s : Bible-Canon-Ref) × s2 (at_translation lang s) w.0 in
+  let s19 = (s : Bible-Canon-Ref) × ((s11 s17 s) × ◌≡◌ {0} {A = Bible-Canon-Book} s.book b) in
+  coe 0 1 (i. ∥◌∥₁ {0} ((s : Bible-Canon-Ref) × s2 (at_translation lang s) (h1.1 i))) (let nonempty : ◌≡◌ {0}
+  {A = s10} s17 List-nil-con → ⊥ = (Library-placed-good {d = d} ok {b = b} {c = w.0} {loc = w.1} h1.0 lang).0 in
+  ex_rec {0, 0, 0} Bible-Canon-Ref (λ s. (s11 s17 s) × ◌≡◌ {0} {A = Bible-Canon-Book} s.book b) (∥◌∥₁ {0}
+  s18) (trunc-prop {0} s18) (ex_rec {0, 0, 0} Bible-Canon-Ref (λ s. s11 s17 s) (∥◌∥₁ {0} s19) (trunc-prop {0}
+  s19) (List-cases_on {0, 0} {α = Bible-Canon-Ref} {motive = λ t. ◌≡◌ {0} {A = s10} s17 t → ∥◌∥₁ {0}
+  ((s : Bible-Canon-Ref) × s11 s17 s)} s17 (λ h2. (coe 1 0 (i. ◌≡◌ {0} {A = s10} s17 (h2 i) → ∥◌∥₁ {0}
+  ((s : Bible-Canon-Ref) × s11 (h2 i) s)) (λ h3. void {0} (∥◌∥₁ {0} ((s : Bible-Canon-Ref) × s11 List-nil-con
+  s)) (nonempty h3))) (λ _. s17)) (λ s rest h2. coe 1 0 (i. ∥◌∥₁ {0} ((s20 : Bible-Canon-Ref) × s11 (h2
+  i) s20)) (∣◌∣₁ (s, List-mem-cons_self {0} Bible-Canon-Ref s rest))) (λ _. s17)) (λ s hs.
+  let s21 = ◌≡◌ {0} {A = Bible-Canon-Book} s.book b in
+  let s22 = path-prop {0} Bible-Canon-Book Bible-Canon-Book-coded s.book b in
+  ∣◌∣₁ (s, (hs, Translation-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Translation} lang t → s21}
+  lang (λ h2. (coe 1 0 (i. s11 (Bible-Versions-places b w.1 (h2 i)) s → s21) (λ hs1. ex_rec {0, 0, 0} s12 (λ a. (s14
+  w.1.la a) × ◌≡◌ {0} {A = Bible-Canon-Ref} (record { book = b; chapter = a.0; verse = a.1 }) s) s21 s22
+  ((s15 s (λ p. record { book = b; chapter = p.0; verse = p.1 }) w.1.la).0 hs1) (λ _ h3. coe 0 1 (i. ◌≡◌ {0}
+  {A = Bible-Canon-Book} (h3.1 i).book b) (λ _. b)))) hs) (λ h2. (coe 1 0 (i. s11 (Bible-Versions-places b w.1
+  (h2 i)) s → s21) (λ hs1. ex_rec {0, 0, 0} s12 (λ a. (s14 w.1.it a) × ◌≡◌ {0} {A = Bible-Canon-Ref}
+  (record { book = b; chapter = a.0; verse = a.1 }) s) s21 s22 ((s15 s (λ p. record { book = b; chapter = p.0;
+  verse = p.1 }) w.1.it).0 hs1) (λ _ h3. coe 0 1 (i. ◌≡◌ {0} {A = Bible-Canon-Book} (h3.1 i).book b) (λ _. b))))
+  hs) (λ h2. (coe 1 0 (i. s11 (Bible-Versions-places b w.1 (h2 i)) s → s21) (λ hs1. ex_rec {0, 0, 0} s12 (λ a. (s14
+  w.1.ru a) × ◌≡◌ {0} {A = Bible-Canon-Ref} (record { book = b; chapter = a.0; verse = a.1 }) s) s21 s22
+  ((s15 s (λ p. record { book = b; chapter = p.0; verse = p.1 }) w.1.ru).0 hs1) (λ _ h3. coe 0 1 (i. ◌≡◌ {0}
+  {A = Bible-Canon-Book} (h3.1 i).book b) (λ _. b)))) hs) (λ _. lang))))) (λ s h2. ∣◌∣₁ (s, (mem-at_translation
+  lang s w.0).1 (∣◌∣₁ (w.1, (coe 1 0 (i. s8 (placed (h2.1 i)) (record { 0 = w.0; 1 = w.1 })) h1.0, coe 1 0 (i. s11
+  (Bible-Versions-places (h2.1 i) w.1 lang) s) h2.0)))))))), λ a. ex_rec {0, 0, 0} Bible-Canon-Ref (λ s. s2 (at_translation
+  lang s) c) s16 (λ x _ _. x) a (λ s hs. ex_rec {0, 0, 0} Locations (λ loc. (s8 (placed s.book) (record { 0 = c;
+  1 = loc })) × s11 (Bible-Versions-places s.book loc lang) s) s16 (λ x _ _. x) ((mem-at_translation lang s c).0
+  hs) (λ loc h. s6.1 (∣◌∣₁ (s.book, (book-complete s.book, coe 0 1 (i. s2 (Library-placed-all {d = d} ok
+  s.book i) c) ((List-mem-map {0, 0} s7 s9 Citation Citation-coded c (λ a1. a1.0) (placed s.book)).1 (∣◌∣₁
+  (record { 0 = c; 1 = loc }, (h.0, λ _. c))))))))))
+
+pub Library-shared-translation : {d : Library} (ok : (b : Bible-Canon-Book) → ◌≡◌ {0} {A = Bool} (verified_places
+    d b) true) {lang : Translation} {s : Bible-Canon-Ref} {c : Citation} (h : Membership-mem {0, 0} {α = Citation}
+    {γ = List {0} Citation} ⦃i = List-inst_membership {0} {α = Citation}⦄ (at_translation lang s) c) → (Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Library-parallels d Version-he-con (Translation-version lang) c.text.hebrew) s) × ((∥◌∥₁ {0} ((l : Bible-Editions-Line) ×
+    ((◌≡◌ {0} {A = Option {0} Bible-Editions-Line} (Bible-Editions-find {α = Language} texts Language-he-con
+    c.text.hebrew) (Option-some-con l)) × ◌≡◌ {0} {A = List {0} String} (List-take {0} {α = String} ⦃cα = String-coded⦄
+    c.text.length (List-drop {0} {α = String} ⦃cα = String-coded⦄ c.text.offset l.words)) c.text.source_words))) ×
+    ((Excerpt-Checks c.text) × ((◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ 3 (List-length {0} {α = String}
+    c.text.source_words)) × ∥◌∥₁ {0} ((r : Bible-Canon-Ref) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Citation-refs c)
+    r) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (to_douay {α = Version} d.texts (Translation-version lang) s) r) × ∥◌∥₁ {0}
+    ((a : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+    ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (Bible-Citations-companions c) a) × ∥◌∥₁ {0}
+    ((link : Lean-Name) × ((Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name} ⦃i = List-inst_membership {0}
+    {α = Lean-Name}⦄ c.text.imports link) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0}
+    {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄
+    (arguments r) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((Membership-mem {0, 0} {α = Lean-Name}
+    {γ = List {0} Lean-Name} ⦃i = List-inst_membership {0} {α = Lean-Name}⦄ item.imports link) × ((Membership-mem {0, 0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (on_passages (to_douay
+    {α = Version} d.texts (Translation-version lang) s)) (record { 0 = r; 1 = item })) × Reading-Claim item)))))))))))))))
+Library-shared-translation {d} ok {lang} {s} {c} h =
+  let s2 = Prod {0, 0} Citation Locations in
+  let s3 = List {0} Bible-Canon-Ref in
+  let s4 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s3} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ in
+  let s5 : Version = Translation-version lang in
+  let s6 : Bible-Canon-Ref = c.text.hebrew in
+  let s7 = Option {0} Bible-Editions-Line in
+  let s8 : s7 = Bible-Editions-find {α = Language} texts Language-he-con s6 in
+  let s9 = List {0} String in
+  let s10 = List-take {0} {α = String} ⦃cα = String-coded⦄ in
+  let s11 = List-drop {0} {α = String} ⦃cα = String-coded⦄ in
+  let s12 : s9 = c.text.source_words in
+  let s13 = (l : Bible-Editions-Line) × ((◌≡◌ {0} {A = s7} s8 (Option-some-con l)) × ◌≡◌ {0} {A = s9}
+  (s10 c.text.length (s11 c.text.offset l.words)) s12) in
+  let s14 = Excerpt-Checks c.text in
+  let s15 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ 3 (List-length {0} {α = String} s12) in
+  let s16 : s3 = Citation-refs c in
+  let s17 : s3 = to_douay {α = Version} d.texts s5 s in
+  let s18 = List {0} Bible-Register-Reading in
+  let s19 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s18} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ in
+  let s20 : s18 = Bible-Citations-companions c in
+  let s21 = Membership-mem {0, 0} {α = Lean-Name} {γ = List {0} Lean-Name} ⦃i = List-inst_membership {0} {α = Lean-Name}⦄ in
+  let s22 : List {0} Lean-Name = c.text.imports in
+  let s23 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s24 = (r : Bible-Canon-Ref) × ((s4 s16 r) × ((s4 s17 r) × ∥◌∥₁ {0} ((a : Bible-Register-Reading) ×
+  ((s19 s20 a) × ∥◌∥₁ {0} ((link : Lean-Name) × ((s21 s22 link) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+  ((s19 (arguments r) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((s21 item.imports link) ×
+  ((Membership-mem {0, 0} {α = s23} {γ = List {0} s23} ⦃i = List-inst_membership {0} {α = s23}⦄ (on_passages
+  s17) (record { 0 = r; 1 = item })) × Reading-Claim item))))))))))) in
+  let s25 = (s4 (Library-parallels d Version-he-con s5 s6) s) × ((∥◌∥₁ {0} s13) × (s14 × (s15 × ∥◌∥₁ {0}
+  s24))) in
+  ex_rec {0, 0, 0} Locations (λ loc. (Membership-mem {0, 0} {α = s2} {γ = List {0} s2} ⦃i = List-inst_membership {0}
+  {α = s2}⦄ (placed s.book) (record { 0 = c; 1 = loc })) × s4 (Bible-Versions-places s.book loc lang) s) s25
+  (λ u v i. (u.0, (trunc-prop {0} s13 u.1.0 v.1.0 i, (u.1.1.0, (u.1.1.1.0, trunc-prop {0} s24 u.1.1.1.1 v.1.1.1.1
+  i))))) ((mem-at_translation lang s c).0 h) (λ loc h1.
+  let s26 : (s4 (Library-parallels d s5 Version-he-con s) s6) × ∥◌∥₁ {0} ((r : Bible-Canon-Ref) × ((s4
+  s16 r) × s4 s17 r)) = (Library-placed-good {d = d} ok {b = s.book} {c = c} {loc = loc} h1.0 lang).1 s h1.1 in
+  ex_rec {0, 0, 0} Bible-Canon-Ref (λ r. (s4 s16 r) × s4 s17 r) s25 (λ u v i. (u.0, (trunc-prop {0} s13 u.1.0
+  v.1.0 i, (u.1.1.0, (u.1.1.1.0, trunc-prop {0} s24 u.1.1.1.1 v.1.1.1.1 i))))) s26.1 (λ r h2. ex_rec {0, 0, 0}
+  Bible-Editions-Line (λ l. (◌≡◌ {0} {A = s7} s8 (Option-some-con l)) × ((◌≡◌ {0} {A = s9} (s10 c.text.length
+  (s11 c.text.offset l.words)) s12) × (s14 × (s15 × ∥◌∥₁ {0} ((a : Bible-Register-Reading) × ((s19 s20
+  a) × ∥◌∥₁ {0} ((link : Lean-Name) × ((s21 s22 link) × ((r1 : Bible-Canon-Ref) → s4 s16 r1 → (s4
+  (from_douay {α = Language} texts Language-he-con r1) s6) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+  ((s19 (arguments r1) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((s21 item.imports link) ×
+  Reading-Claim item))))))))))))) s25 (λ u v i. (u.0, (trunc-prop {0} s13 u.1.0 v.1.0 i, (u.1.1.0, (u.1.1.1.0,
+  trunc-prop {0} s24 u.1.1.1.1 v.1.1.1.1 i))))) (shared-reading c ((Library-quotation_iff {d = d} ok lang c).1 (∣◌∣₁
+  (s, h)))) (λ l h3. ex_rec {0, 0, 0} Bible-Register-Reading (λ a. (s19 s20 a) × ∥◌∥₁ {0} ((link : Lean-Name) ×
+  ((s21 s22 link) × ((r1 : Bible-Canon-Ref) → s4 s16 r1 → (s4 (from_douay {α = Language} texts Language-he-con
+  r1) s6) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((s19 (arguments r1) item) × ((◌≡◌ {0}
+  {A = Lean-Name} item.name a.name) × ((s21 item.imports link) × Reading-Claim item)))))))) s25 (λ u v i. (u.0,
+  (trunc-prop {0} s13 u.1.0 v.1.0 i, (u.1.1.0, (u.1.1.1.0, trunc-prop {0} s24 u.1.1.1.1 v.1.1.1.1 i))))) h3.1.1.1.1
+  (λ a h4. ex_rec {0, 0, 0} Lean-Name (λ link. (s21 s22 link) × ((r1 : Bible-Canon-Ref) → s4 s16 r1 → (s4
+  (from_douay {α = Language} texts Language-he-con r1) s6) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+  ((s19 (arguments r1) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((s21 item.imports link) ×
+  Reading-Claim item)))))) s25 (λ u v i. (u.0, (trunc-prop {0} s13 u.1.0 v.1.0 i, (u.1.1.0, (u.1.1.1.0, trunc-prop {0}
+  s24 u.1.1.1.1 v.1.1.1.1 i))))) h4.1 (λ link h5. ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s19 (arguments
+  r) item) × ((◌≡◌ {0} {A = Lean-Name} item.name a.name) × ((s21 item.imports link) × Reading-Claim item)))
+  s25 (λ u v i. (u.0, (trunc-prop {0} s13 u.1.0 v.1.0 i, (u.1.1.0, (u.1.1.1.0, trunc-prop {0} s24 u.1.1.1.1 v.1.1.1.1
+  i))))) (h5.1 r h2.0).1 (λ item h6. ((Library-reciprocal d s5 Version-he-con s s6).0 s26.0, (∣◌∣₁ (l,
+  (h3.0, h3.1.0)), (h3.1.1.0, (h3.1.1.1.0, ∣◌∣₁ (r, (h2.0, (h2.1, ∣◌∣₁ (a, (h4.0, ∣◌∣₁ (link,
+  (h5.0, ∣◌∣₁ (item, (h6.0, (h6.1.0, (h6.1.1.0, ((mem-on_passages s17 r item).1 (h2.1, h6.0), h6.1.1.1))))))))))))))))))))))

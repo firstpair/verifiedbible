@@ -1,0 +1,1829 @@
+from ml.Base.Cases use by_cases, ex_rec, ex_recᵖ, or_rec, or_recᵖ, path-prop, trunc-prop
+from ml.Base.Classes use Membership-mem
+from ml.Base.Codes use U
+from ml.Base.Data use Bool, Bool-coded, Prod, Prod-coded, Prod-mk, false, true, ℕ
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Existsᵖ, Falseᵖ, Iffᵖ, Notᵖ, Orᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∀ᵖ_elim, ∀ᵖ_intro, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ∨ᵖ_elim, ∨ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Iff-rfl, eq_false, eq_true, no_confusion_of_nat
+from ml.Base.Logic use Allᵖ, ◌≢ᵖ◌
+from ml.Base.Notation use Membership
+from ml.Base.Primitives use And-intro, Eq-refl, Or-inl, Or-inr, funext, propext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∃ᵖ_of, ∨ᵖ_left, ∨ᵖ_right
+from ml.Bible.Catalog use Bible-Catalog-jonah, Bible-Catalog-nineveh, Bible-Catalog-tarshish, Entry, Entry-coded, amittai, hebrews, joppa
+from ml.Bible.Fleets use Bible-Fleets-fare
+from ml.Bible.Jonah use Bible-Jonah-direction
+from ml.Bible.ShipAccounts use Bible-ShipAccounts-lot
+from ml.Bible.ShipNames use Bible-ShipNames-destination
+from ml.Bible.StormWitnesses use Bible-StormWitnesses-charge
+from ml.Bible.TwoWarnings use Bible-TwoWarnings-turn
+from ml.Canon.Base use Bible-Canon-Key, Bible-Canon-Key-coded, Key-entry-con, Key-is_subject, Key-person-con, inst_decidable_eq_key
+from ml.Canon.Episodes use episodes
+from ml.Canon.Index use Bible-Canon-Ref, Bible-Canon-Ref-coded, Bible-Canon-by_name, Bible-Canon-by_water, Bible-Canon-rows, Corpus, Verse, Verse-coded, at_water, lookup, mem-by_name, mem-by_water, mem-rows, same_verse
+from ml.Canon.Keys use Key-jonah
+from ml.Canon.Kinds use Book-jon-con, Topic, Topic-ships_&_boats-con, Topic-story_passages-con
+from ml.Canon.Lexical use PrintedAt, PrintedAtᵖ, TitleAt, TitleAtᵖ, lexical_iff
+from ml.Canon.Library use Bible-Canon-library
+from ml.Canon.Maritime use episode_tag, episodes_for, name_in_story
+from ml.Canon.Root use Bible-Canon-embarkation
+from ml.Init.Core use Option-some-inj_eq, Prod-mk-inj_eq, inst_lawful_b_eq
+from ml.Init.Data.Bool use Bool-false_eq_true
+from ml.Init.Data.List.Basic use List-all, List-any, List-elem, List-filter, List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership
+from ml.Init.Data.List.Lemmas use List-all-eq_true, List-any-eq_true, List-mem-cons_of_mem, List-mem-cons_self, List-mem-filter, List-mem-filter-simp_1, List-mem-flat_map-simp_1, List-mem-map-simp_1, List-not_mem-nil-simp_1
+from ml.Init.Prelude use Array, Array-coded, Array-get_internal, Array-size, BEq, Bool-beq, Bool-cases_on, Bool-not, Bool-or, Char, Char-of_nat, Decidable, List, List-coded, List-cons-con, List-flat_map, List-map, List-nil-con, Name-mk_str3, Nat-dec_lt, Option, Option-cases_on, Option-coded, Option-ctor_idx, Option-none-con, Option-some-con, PUnit, String, String-of_list, Unit-unit, inst_b_eq_of_decidable_eq, inst_decidable_not, ite, of_decide-eq_true
+from ml.Init.PropLemmas use and_iff_left, exists_eq_left'-simp_1, exists_eq_right_right-simp_1, exists_false-simp_1
+from ml.Init.SimpLemmas use Bool-false_or, Bool-not_true, and_assoc, decide-eq_true_eq, false_and, iff_self, ite-eq_left_of_eq_true, ite-eq_right_of_eq_false, true_and
+from ml.Register.Index use Bible-Register-Reading, Bible-Register-Reading-coded, Bible-Register-evidence, Bible-Register-readings, Bundle, Bundle-coded, Reading-Claim, closed-5d49204b28da, closed-8b648a3c9ef6, closed-ae8fd4b6f6ef, covers_lookup, geographic_or_personal, names_covered, personal_is_subject, readings_iff
+from ml.Register.Library use Bible-Register-aligned, Bible-Register-covered, Bible-Register-table
+from ml.VerifiedTalmud.Person use Person, Person-coded
+from std.Logic use ◌↔◌, ◌∨₁◌
+from std.Path use ◌≡◌
+
+abbrev pub arguments : (r : Bible-Canon-Ref) → List {0} Bible-Register-Reading
+arguments r = Bible-Register-readings Bible-Register-table r
+
+abbrev pub on_passages : (refs : List {0} Bible-Canon-Ref) → closed-5d49204b28da
+on_passages refs =
+  let s1 : Coded {0} closed-ae8fd4b6f6ef = Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading
+  ⦃cβ = Bible-Register-Reading-coded⦄ in
+  List-flat_map {0, 0} {α = Bible-Canon-Ref} {β = closed-ae8fd4b6f6ef} ⦃cβ = s1⦄ (λ r. List-map {0, 0} {α = Bible-Register-Reading}
+  {β = closed-ae8fd4b6f6ef} ⦃cβ = s1⦄ (Prod-mk {0, 0} {α = Bible-Canon-Ref} {β = Bible-Register-Reading}
+  r) (arguments r)) refs
+
+abbrev pub Bible-Register-named : (key : Bible-Canon-Key) → closed-5d49204b28da
+Bible-Register-named key = on_passages (Bible-Canon-by_name Bible-Canon-library key)
+
+pub mem-on_passages : (refs : List {0} Bible-Canon-Ref) (r : Bible-Canon-Ref) (item : Bible-Register-Reading) →
+    ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0}
+    (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref
+    Bible-Register-Reading}⦄ (on_passages refs) (record { 0 = r; 1 = item })) ((Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ refs r) × Membership-mem {0, 0}
+    {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄
+    (arguments r) item)
+mem-on_passages refs r item =
+  let s1 = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem in
+  let s2 : Ω = s1 refs r in
+  let s3 = List {0} Bible-Register-Reading in
+  let s4 : Membership {0, 0} Bible-Register-Reading s3 = List-inst_membership {0} {α = Bible-Register-Reading} in
+  let s5 : Ω = s4.mem (arguments r) item in
+  let s6 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s7 : Membership {0, 0} s6 (List {0} s6) = List-inst_membership {0} {α = s6} in
+  let s8 : Ω = s7.mem (on_passages refs) (record { 0 = r; 1 = item }) in
+  let s9 : Ω = Andᵖ s2 s5 in
+  let s10 : Coded {0} s6 = Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading
+  ⦃cβ = Bible-Register-Reading-coded⦄ in
+  let s11 = List-map {0, 0} {α = Bible-Register-Reading} {β = s6} ⦃cβ = s10⦄ in
+  let s12 = Prod-mk {0, 0} {α = Bible-Canon-Ref} {β = Bible-Register-Reading} in
+  let s13 = coe 1 0 (i. El (Iffᵖ ((coe 1 0 (i1. ◌≡◌ {0} {A = Ω} (List-mem-flat_map-simp_1 {0, 0} Bible-Canon-Ref
+  Bible-Canon-Ref-coded s6 s10 (λ r1. s11 (s12 r1) (arguments r1)) (record { 0 = r; 1 = item }) refs i1) s9) (coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} (Existsᵖ {0} Bible-Canon-Ref (λ a. Andᵖ (s1 refs a) (s7.mem (s11 (s12 a) (arguments a)) (record {
+  0 = r; 1 = item })))) (exists_eq_right_right-simp_1 {0} Bible-Canon-Ref Bible-Canon-Ref-coded (s1 refs) (λ a. s4.mem
+  (arguments a) item) r i1)) (λ i1. Existsᵖ {0} Bible-Canon-Ref (λ a.
+  let s14 : s3 = arguments a in
+  let s15 : Ω = Eqᵖ {0} Bible-Canon-Ref a r in
+  Andᵖ (s1 refs a) ((coe 1 0 (i2. ◌≡◌ {0} {A = Ω} (List-mem-map-simp_1 {0, 0} Bible-Register-Reading Bible-Register-Reading-coded
+  s6 s10 (record { 0 = r; 1 = item }) (s12 a) s14 i2) (Andᵖ (s4.mem s14 item) s15)) (coe 0 1 (i2. ◌≡◌ {0}
+  {A = Ω} (Existsᵖ {0} Bible-Register-Reading (λ a1. Andᵖ (s4.mem s14 a1) (Eqᵖ {0} s6 (record { 0 = a; 1 = a1 })
+  (record { 0 = r; 1 = item })))) (exists_eq_right_right-simp_1 {0} Bible-Register-Reading Bible-Register-Reading-coded
+  (s4.mem s14) (λ _. s15) item i2)) (λ i2. Existsᵖ {0} Bible-Register-Reading (λ a1. Andᵖ (s4.mem s14 a1)
+  (Prod-mk-inj_eq {0, 0} Bible-Canon-Ref Bible-Canon-Ref-coded Bible-Register-Reading Bible-Register-Reading-coded
+  a a1 r item i2))))) i1))))) i) s9)) (coe 1 0 (i. El (iff_self s9 i)) ⊤ᵖ_intro) in
+  (λ x.
+  let s14 = ↔ᵖ_mp s8 s9 s13 x.out in
+  (record { out = ∧ᵖ_left s2 s5 s14 }, record { out = ∧ᵖ_right s2 s5 s14 }), λ x. record { out = ↔ᵖ_mpr
+  s8 s9 s13 (∧ᵖ_intro s2 s5 x.0.out x.1.out) })
+
+pub named_iff : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) (item : Bible-Register-Reading) → ◌↔◌ {0, 0}
+    (Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄
+    (Bible-Register-named key) (record { 0 = r; 1 = item })) ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library
+    key) r) × Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item)
+named_iff key r item = mem-on_passages (Bible-Canon-by_name Bible-Canon-library key) r item
+
+abbrev pub direct_at-match_1 {ℓu_1} : (motive : Option {0} Verse → Type ℓu_1) (x : Option {0} Verse) (h_1 : PUnit {0} →
+    motive Option-none-con) (h_2 : (v : Verse) → motive (Option-some-con v)) → motive x
+direct_at-match_1 motive x h_1 h_2 = Option-cases_on {ℓu_1, 0} {α = Verse} {motive = motive} x (h_1 Unit-unit)
+  h_2
+
+abbrev pub direct_at : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) → List {0} Bible-Register-Reading
+direct_at key r =
+  let s1 = List {0} Bible-Register-Reading in
+  let s2 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  elim (lookup Bible-Canon-library r) as (λ _. s1) [ Option-none-con ↦ List-nil-con | Option-some-con val ↦ ite {0}
+  {α = s1} ((List-inst_membership {0} {α = Bible-Canon-Key}).mem val.names key) ⦃h = List-inst_decidable_mem_of_lawful_b_eq {0}
+  {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ ⦃i1 = s2⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key
+  Bible-Canon-Key-coded inst_decidable_eq_key⦄ key val.names⦄ (List-filter {0} {α = Bible-Register-Reading}
+  ⦃cα = Bible-Register-Reading-coded⦄ (λ x. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s2⦄ key
+  x.keys) true) (arguments r)) List-nil-con ]
+
+abbrev pub direct_named : (key : Bible-Canon-Key) → closed-5d49204b28da
+direct_named key = List-filter {0} {α = closed-ae8fd4b6f6ef} ⦃cα = Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄
+  Bible-Register-Reading ⦃cβ = Bible-Register-Reading-coded⦄⦄ (λ hit. Bool-beq (List-elem {0} {α = Bible-Canon-Key}
+  ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄⦄ key hit.1.keys)
+  true) (Bible-Register-named key)
+
+abbrev pub direct_named_iff-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (as' : s1) →
+    let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+    (x : α) →
+    let s4 : Ω = s2.mem s3 x in
+    let s5 : Ω = s2.mem as' x in
+    let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+    let s7 : Ω = Andᵖ s5 s6 in
+    ◌≡◌ {0} {A = Ω} s4 s7
+direct_named_iff-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ p. λ as'.
+  let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+  λ x.
+  let s4 : Ω = s2.mem s3 x in
+  let s5 : Ω = s2.mem as' x in
+  let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+  let s7 : Ω = Andᵖ s5 s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s9 : ◌↔◌ {0, 0} (s8 s3 x) ((s8 as' x) × ◌≡◌ {0} {A = Bool} (p x) true) = List-mem-filter {ℓu_1}
+  α cα p as' x in
+  propext {a = s4} {b = s7} (λ x1.
+  let s10 = s9.0 (record { out = x1 }) in
+  ∧ᵖ_intro s5 s6 s10.0.out (≡ᵖ_intro {0} Bool (p x) true s10.1), λ x1. (s9.1 (record { out = ∧ᵖ_left
+  s5 s6 x1 }, ≡ᵖ_elim {0} Bool Bool-coded (p x) true (∧ᵖ_right s5 s6 x1))).out)
+
+abbrev pub direct_named_iff-simp_1_3 : (key : Bible-Canon-Key) → (r : Bible-Canon-Ref) →
+    let s1 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library
+    key) r in
+    (item : Bible-Register-Reading) →
+    let s2 : Ω = (closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item }) in
+    let s3 : Ω = (List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item in
+    let s4 : Ω = Andᵖ s1 s3 in
+    ◌≡◌ {0} {A = Ω} s2 s4
+direct_named_iff-simp_1_3 = λ key. λ r.
+  let s1 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key)
+  r in
+  λ item.
+  let s2 : Ω = (closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item }) in
+  let s3 : Ω = (List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item in
+  let s4 : Ω = Andᵖ s1 s3 in
+  propext {a = s2} {b = s4} (λ x.
+  let s5 = (named_iff key r item).0 (record { out = x }) in
+  ∧ᵖ_intro s1 s3 s5.0.out s5.1.out, λ x. ((named_iff key r item).1 (record { out = ∧ᵖ_left s1 s3 x }, record {
+  out = ∧ᵖ_right s1 s3 x })).out)
+
+abbrev pub direct_named_iff-simp_1_4 : (a : Ω) → (b : Ω) →
+    let s1 : Ω = Andᵖ a b in
+    (c : Ω) →
+    let s2 : Ω = Andᵖ s1 c in
+    let s3 : Ω = Andᵖ b c in
+    let s4 : Ω = Andᵖ a s3 in
+    ◌≡◌ {0} {A = Ω} s2 s4
+direct_named_iff-simp_1_4 = λ a. λ b.
+  let s1 : Ω = Andᵖ a b in
+  λ c.
+  let s2 : Ω = Andᵖ s1 c in
+  let s3 : Ω = Andᵖ b c in
+  let s4 : Ω = Andᵖ a s3 in
+  let s5 : ◌↔◌ {0, 0} (((El a) × El b) × El c) ((El a) × ((El b) × El c)) = and_assoc a b c in
+  propext {a = s2} {b = s4} (λ x.
+  let s6 = ∧ᵖ_left s1 c x in
+  let s7 = s5.0 ((∧ᵖ_left a b s6, ∧ᵖ_right a b s6), ∧ᵖ_right s1 c x) in
+  let s8 = s7.1 in
+  ∧ᵖ_intro a s3 s7.0 (∧ᵖ_intro b c s8.0 s8.1), λ x.
+  let s6 = ∧ᵖ_right a s3 x in
+  let s7 = s5.1 (∧ᵖ_left a s3 x, (∧ᵖ_left b c s6, ∧ᵖ_right b c s6)) in
+  let s8 = s7.0 in
+  ∧ᵖ_intro s1 c (∧ᵖ_intro a b s8.0 s8.1) s7.1)
+
+pub direct_named_iff : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) (item : Bible-Register-Reading) → ◌↔◌ {0, 0}
+    (Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄
+    (direct_named key) (record { 0 = r; 1 = item })) ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library
+    key) r) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item) × Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0}
+    Bible-Canon-Key} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄ item.keys key))
+direct_named_iff key r item =
+  let s1 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key)
+  r in
+  let s2 : Ω = (List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item in
+  let s3 : Ω = (List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key in
+  let s4 : Ω = Andᵖ s2 s3 in
+  let s5 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s6 = List {0} s5 in
+  let s7 : Membership {0, 0} s5 s6 = List-inst_membership {0} {α = s5} in
+  let s8 : Ω = s7.mem (direct_named key) (record { 0 = r; 1 = item }) in
+  let s9 : Ω = Andᵖ s1 s4 in
+  let s10 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s11 : s6 = Bible-Register-named key in
+  let s12 = coe 1 0 (i. El (Iffᵖ ((coe 1 0 (i1. ◌≡◌ {0} {A = Ω} (direct_named_iff-simp_1_2 {0} s5 (Prod-coded {0, 0}
+  Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading ⦃cβ = Bible-Register-Reading-coded⦄)
+  (λ hit. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s10⦄ key hit.1.keys) true) s11 (record { 0 = r;
+  1 = item }) i1) s9) (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Andᵖ (s7.mem s11 (record { 0 = r; 1 = item })) (Eqᵖ {0}
+  Bool (Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s10⦄ key item.keys) true) true)) (direct_named_iff-simp_1_4
+  s1 s2 s3 i1)) (λ i1. Andᵖ (direct_named_iff-simp_1_3 key r item i1) (decide-eq_true_eq s3 (List-inst_decidable_mem_of_lawful_b_eq {0}
+  {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄ ⦃i1 = s10⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key
+  Bible-Canon-Key-coded inst_decidable_eq_key⦄ key item.keys) i1)))) i) s9)) (coe 1 0 (i. El (iff_self s9 i))
+  ⊤ᵖ_intro) in
+  (λ x.
+  let s13 = ↔ᵖ_mp s8 s9 s12 x.out in
+  let s14 = ∧ᵖ_right s1 s4 s13 in
+  (record { out = ∧ᵖ_left s1 s4 s13 }, (record { out = ∧ᵖ_left s2 s3 s14 }, record { out = ∧ᵖ_right
+  s2 s3 s14 })), λ x. record { out = ↔ᵖ_mpr s8 s9 s12 (∧ᵖ_intro s1 s4 x.0.out (∧ᵖ_intro s2 s3 x.1.0.out
+  x.1.1.out)) })
+
+pub direct_at_iff : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) (item : Bible-Register-Reading) → ◌↔◌ {0, 0}
+    (Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (direct_at key r) item) (Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref
+    Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_named key) (record { 0 = r; 1 = item }))
+direct_at_iff key r item =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = List {0} Bible-Register-Reading in
+  let s3 : Membership {0, 0} Bible-Register-Reading s2 = List-inst_membership {0} {α = Bible-Register-Reading} in
+  let s4 : s2 → Bible-Register-Reading → Ω = s3.mem in
+  let s5 : Ω = s4 (direct_at key r) item in
+  let s6 : Ω = (List-inst_membership {0} {α = s1}).mem (direct_named key) (record { 0 = r; 1 = item }) in
+  let s7 = List {0} Bible-Canon-Ref in
+  let s8 : s7 = Bible-Canon-by_name Bible-Canon-library key in
+  let s9 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem s8 r in
+  let s10 : s2 = arguments r in
+  let s11 : Ω = s4 s10 item in
+  let s12 = List {0} Bible-Canon-Key in
+  let s13 : s12 → Bible-Canon-Key → Ω = (List-inst_membership {0} {α = Bible-Canon-Key}).mem in
+  let s14 : Ω = s13 item.keys key in
+  let s15 : Ω = Andᵖ s11 s14 in
+  let s16 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s2} ⦃i = s3⦄ in
+  let s17 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s12} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄ in
+  let s18 = (s16 s10 item) × s17 item.keys key in
+  let s19 : ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = s1} {γ = List {0} s1} ⦃i = List-inst_membership {0}
+  {α = s1}⦄ (direct_named key) (record { 0 = r; 1 = item })) ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s7}
+  ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ s8 r) × s18) = direct_named_iff key r item in
+  let s20 = Verse → Ω in
+  let s21 = Option {0} Verse in
+  let s22 : s21 = lookup Bible-Canon-library r in
+  let s23 : s20 = λ line. Andᵖ (Eqᵖ {0} s21 s22 (Option-some-con line)) (s13 line.names key) in
+  let s24 : Ω = Existsᵖ {0} Verse s23 in
+  let s25 : Coded {0} s21 = Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄ in
+  let s26 = s16 (direct_at key r) item in
+  let s27 = ◌↔◌ {0, 0} s26 ((∥◌∥₁ {0} ((line : Verse) × ((◌≡◌ {0} {A = s21} s22 (Option-some-con
+  line)) × s17 line.names key))) × s18) in
+  let s28 : s20 = λ line. Andᵖ (Eqᵖ {0} s21 Option-none-con (Option-some-con line)) (s13 line.names key) in
+  let s29 : Ω = Existsᵖ {0} Verse s28 in
+  let s30 : Ω = Andᵖ s29 s15 in
+  let s31 : ◌≡◌ {0} {A = Ω} (s4 List-nil-con item) Falseᵖ = List-not_mem-nil-simp_1 {0} Bible-Register-Reading
+  Bible-Register-Reading-coded item in
+  let s32 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s33 = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄
+  ⦃i1 = s32⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key Bible-Canon-Key-coded inst_decidable_eq_key⦄ in
+  let s34 : Bible-Register-Reading → Bool = λ x. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s32⦄
+  key x.keys) true in
+  let s35 : s2 = List-filter {0} {α = Bible-Register-Reading} ⦃cα = Bible-Register-Reading-coded⦄ s34 s10 in
+  let s36 : Verse → s2 = λ line. ite {0} {α = s2} (s13 line.names key) ⦃h = s33 key line.names⦄ s35 List-nil-con in
+  let s37 : El (Iffᵖ Falseᵖ Falseᵖ) = coe 1 0 (i. El (iff_self Falseᵖ i)) ⊤ᵖ_intro in
+  let s38 : s2 = direct_at-match_1 {0} (λ _. s2) s22 (λ _. List-nil-con) s36 in
+  let s39 : Coded {0} s2 = List-coded {0} {α = Bible-Register-Reading} ⦃cα = Bible-Register-Reading-coded⦄ in
+  let s40 : s27 = Option-cases_on {0, 0} {α = Verse} {motive = λ t. ◌≡◌ {0} {A = s21} s22 t → s27} s22
+  (λ h. (coe 1 0 (i. ◌≡◌ {0} {A = s21} s22 (h i) → ◌↔◌ {0, 0} s26 ((∥◌∥₁ {0} ((line : Verse) ×
+  ((◌≡◌ {0} {A = s21} (h i) (Option-some-con line)) × s17 line.names key))) × s18)) (λ h1.
+  let s41 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s5 (s31 i1)) (λ i1. s4 (direct_at-match_1 {0}
+  (λ _. s2) (h1 i1) (λ _. List-nil-con) s36) item)) i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s30 (false_and s15
+  i1)) (λ i1. Andᵖ ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} s29 (exists_false-simp_1 {0} Verse i2)) (λ i2. Existsᵖ {0}
+  Verse (λ line.
+  let s42 : Ω = Eqᵖ {0} s21 Option-none-con (Option-some-con line) in
+  let s43 : Ω = s13 line.names key in
+  (coe 0 1 (i3. ◌≡◌ {0} {A = Ω} (Andᵖ s42 s43) (false_and s43 i3)) (λ i3. Andᵖ (eq_false {p = s42} (λ h2. ⊥ᵖ_elim
+  (no_confusion_of_nat {0} {α = s21} (Option-ctor_idx {0} {α = Verse}) {a = Option-none-con} {b = Option-some-con
+  line} (≡ᵖ_elim {0} s21 s25 Option-none-con (Option-some-con line) h2))) i3) s43)) i2))) i1) s15)) i))) s37 in
+  (λ x.
+  let s42 = ↔ᵖ_mp s5 s30 s41 x.out in
+  let s43 = ∧ᵖ_right s29 s15 s42 in
+  (∃ᵖ_elim {0, 0} Verse s28 (λ line. (◌≡◌ {0} {A = s21} Option-none-con (Option-some-con line)) × s17
+  line.names key) (λ line x1.
+  let s44 : Ω = Eqᵖ {0} s21 Option-none-con (Option-some-con line) in
+  let s45 : Ω = s13 line.names key in
+  (≡ᵖ_elim {0} s21 s25 Option-none-con (Option-some-con line) (∧ᵖ_left s44 s45 x1), record { out = ∧ᵖ_right
+  s44 s45 x1 })) (∧ᵖ_left s29 s15 s42), (record { out = ∧ᵖ_left s11 s14 s43 }, record { out = ∧ᵖ_right
+  s11 s14 s43 })), λ x. record { out = ↔ᵖ_mpr s5 s30 s41 (∧ᵖ_intro s29 s15 (∃ᵖ_intro {0, 0} Verse s28
+  (λ line. (◌≡◌ {0} {A = s21} Option-none-con (Option-some-con line)) × s17 line.names key) (λ line x1. ∧ᵖ_intro
+  (Eqᵖ {0} s21 Option-none-con (Option-some-con line)) (s13 line.names key) (≡ᵖ_intro {0} s21 Option-none-con
+  (Option-some-con line) x1.0) x1.1.out) x.0) (∧ᵖ_intro s11 s14 x.1.0.out x.1.1.out)) }))) (λ _. s22)) (λ v h.
+  let s41 : s20 = λ line. Andᵖ (Eqᵖ {0} s21 (Option-some-con v) (Option-some-con line)) (s13 line.names key) in
+  let s42 : Ω = Existsᵖ {0} Verse s41 in
+  let s43 : Ω = Andᵖ s42 s15 in
+  let s44 : Ω = s13 v.names key in
+  let s45 : Decidable s44 = s33 key v.names in
+  let s46 = eq_true {p = s44} in
+  let s47 : ◌≡◌ {0} {A = Ω} s42 s44 = coe 0 1 (i. ◌≡◌ {0} {A = Ω} s42 (exists_eq_left'-simp_1 {0}
+  Verse Verse-coded (λ line. s13 line.names key) v i)) (λ i. Existsᵖ {0} Verse (λ line. Andᵖ (Option-some-inj_eq {0}
+  Verse Verse-coded v line i) (s13 line.names key))) in
+  let s48 = eq_false {p = s44} in
+  (coe 1 0 (i. ◌≡◌ {0} {A = s21} s22 (h i) → ◌↔◌ {0, 0} s26 ((∥◌∥₁ {0} ((line : Verse) ×
+  ((◌≡◌ {0} {A = s21} (h i) (Option-some-con line)) × s17 line.names key))) × s18)) (λ h1. by_cases {0, 0}
+  (s17 v.names key) (λ x _ _. x) (◌↔◌ {0, 0} s26 ((∥◌∥₁ {0} ((line : Verse) × ((◌≡◌ {0} {A = s21}
+  (Option-some-con v) (Option-some-con line)) × s17 line.names key))) × s18)) (λ hkey.
+  let s49 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s5 (Andᵖ s11 (decide-eq_true_eq s14 (s33
+  key item.keys) i1))) (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s5 (List-mem-filter-simp_1 {0} Bible-Register-Reading
+  Bible-Register-Reading-coded s34 s10 item i1)) (λ i1. s4 ((coe 0 1 (i2. ◌≡◌ {0} {A = s2} s38 (ite-eq_left_of_eq_true {0}
+  s2 s39 s44 s45 s35 List-nil-con (s46 hkey.out) i2)) (λ i2. direct_at-match_1 {0} (λ _. s2) (h1 i2) (λ _. List-nil-con)
+  s36)) i1) item))) i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s43 (true_and s15 i1)) (λ i1. Andᵖ ((coe 0 1 (i2. ◌≡◌ {0}
+  {A = Ω} s42 (s46 hkey.out i2)) s47) i1) s15)) i))) (coe 1 0 (i. El (iff_self s15 i)) ⊤ᵖ_intro) in
+  (λ x.
+  let s50 = ↔ᵖ_mp s5 s43 s49 x.out in
+  let s51 = ∧ᵖ_right s42 s15 s50 in
+  (∃ᵖ_elim {0, 0} Verse s41 (λ line. (◌≡◌ {0} {A = s21} (Option-some-con v) (Option-some-con line)) ×
+  s17 line.names key) (λ line x1.
+  let s52 : Ω = Eqᵖ {0} s21 (Option-some-con v) (Option-some-con line) in
+  let s53 : Ω = s13 line.names key in
+  (≡ᵖ_elim {0} s21 s25 (Option-some-con v) (Option-some-con line) (∧ᵖ_left s52 s53 x1), record { out = ∧ᵖ_right
+  s52 s53 x1 })) (∧ᵖ_left s42 s15 s50), (record { out = ∧ᵖ_left s11 s14 s51 }, record { out = ∧ᵖ_right
+  s11 s14 s51 })), λ x. record { out = ↔ᵖ_mpr s5 s43 s49 (∧ᵖ_intro s42 s15 (∃ᵖ_intro {0, 0} Verse s41
+  (λ line. (◌≡◌ {0} {A = s21} (Option-some-con v) (Option-some-con line)) × s17 line.names key) (λ line x1. ∧ᵖ_intro
+  (Eqᵖ {0} s21 (Option-some-con v) (Option-some-con line)) (s13 line.names key) (≡ᵖ_intro {0} s21 (Option-some-con
+  v) (Option-some-con line) x1.0) x1.1.out) x.0) (∧ᵖ_intro s11 s14 x.1.0.out x.1.1.out)) })) (λ hkey.
+  let s49 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s5 (s31 i1)) (λ i1. s4 ((coe 0 1 (i2. ◌≡◌ {0}
+  {A = s2} s38 (ite-eq_right_of_eq_false {0} s2 s39 s44 s45 s35 List-nil-con (s48 (λ x. hkey (record { out = x })))
+  i2)) (λ i2. direct_at-match_1 {0} (λ _. s2) (h1 i2) (λ _. List-nil-con) s36)) i1) item)) i) ((coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} s43 (false_and s15 i1)) (λ i1. Andᵖ ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} s42 (s48 (λ x. hkey (record {
+  out = x })) i2)) s47) i1) s15)) i))) s37 in
+  (λ x.
+  let s50 = ↔ᵖ_mp s5 s43 s49 x.out in
+  let s51 = ∧ᵖ_right s42 s15 s50 in
+  (∃ᵖ_elim {0, 0} Verse s41 (λ line. (◌≡◌ {0} {A = s21} (Option-some-con v) (Option-some-con line)) ×
+  s17 line.names key) (λ line x1.
+  let s52 : Ω = Eqᵖ {0} s21 (Option-some-con v) (Option-some-con line) in
+  let s53 : Ω = s13 line.names key in
+  (≡ᵖ_elim {0} s21 s25 (Option-some-con v) (Option-some-con line) (∧ᵖ_left s52 s53 x1), record { out = ∧ᵖ_right
+  s52 s53 x1 })) (∧ᵖ_left s42 s15 s50), (record { out = ∧ᵖ_left s11 s14 s51 }, record { out = ∧ᵖ_right
+  s11 s14 s51 })), λ x. record { out = ↔ᵖ_mpr s5 s43 s49 (∧ᵖ_intro s42 s15 (∃ᵖ_intro {0, 0} Verse s41
+  (λ line. (◌≡◌ {0} {A = s21} (Option-some-con v) (Option-some-con line)) × s17 line.names key) (λ line x1. ∧ᵖ_intro
+  (Eqᵖ {0} s21 (Option-some-con v) (Option-some-con line)) (s13 line.names key) (≡ᵖ_intro {0} s21 (Option-some-con
+  v) (Option-some-con line) x1.0) x1.1.out) x.0) (∧ᵖ_intro s11 s14 x.1.0.out x.1.1.out)) })))) (λ _. s22))
+  (λ _. s22) in
+  let s41 = coe 1 0 (i. El (Iffᵖ s5 (propext {a = s6} {b = Andᵖ s9 s15} (λ x.
+  let s42 = s19.0 (record { out = x }) in
+  let s43 = s42.1 in
+  ∧ᵖ_intro s9 s15 s42.0.out (∧ᵖ_intro s11 s14 s43.0.out s43.1.out), λ x.
+  let s42 = ∧ᵖ_right s9 s15 x in
+  (s19.1 (record { out = ∧ᵖ_left s9 s15 x }, (record { out = ∧ᵖ_left s11 s14 s42 }, record { out = ∧ᵖ_right
+  s11 s14 s42 }))).out) i))) (coe 1 0 (i. El (Iffᵖ s5 (Andᵖ (propext {a = s9} {b = s24} (λ x. ∃ᵖ_intro {0, 0}
+  Verse s23 (λ line. (◌≡◌ {0} {A = s21} s22 (Option-some-con line)) × s17 line.names key) (λ line x1. ∧ᵖ_intro
+  (Eqᵖ {0} s21 s22 (Option-some-con line)) (s13 line.names key) (≡ᵖ_intro {0} s21 s22 (Option-some-con line)
+  x1.0) x1.1.out) ((mem-by_name Bible-Canon-library key r).0 (record { out = x })), λ x. ((mem-by_name Bible-Canon-library
+  key r).1 (∃ᵖ_elim {0, 0} Verse s23 (λ line. (◌≡◌ {0} {A = s21} s22 (Option-some-con line)) × s17 line.names
+  key) (λ line x1.
+  let s42 : Ω = Eqᵖ {0} s21 s22 (Option-some-con line) in
+  let s43 : Ω = s13 line.names key in
+  (≡ᵖ_elim {0} s21 s25 s22 (Option-some-con line) (∧ᵖ_left s42 s43 x1), record { out = ∧ᵖ_right s42
+  s43 x1 })) x)).out) i) s15))) (↔ᵖ_intro s5 (Andᵖ s24 s15) (λ x.
+  let s42 = s40.0 (record { out = x }) in
+  let s43 = s42.1 in
+  ∧ᵖ_intro s24 s15 (∃ᵖ_intro {0, 0} Verse s23 (λ line. (◌≡◌ {0} {A = s21} s22 (Option-some-con line)) ×
+  s17 line.names key) (λ line x1. ∧ᵖ_intro (Eqᵖ {0} s21 s22 (Option-some-con line)) (s13 line.names key)
+  (≡ᵖ_intro {0} s21 s22 (Option-some-con line) x1.0) x1.1.out) s42.0) (∧ᵖ_intro s11 s14 s43.0.out s43.1.out))
+  (λ x.
+  let s42 = ∧ᵖ_right s24 s15 x in
+  (s40.1 (∃ᵖ_elim {0, 0} Verse s23 (λ line. (◌≡◌ {0} {A = s21} s22 (Option-some-con line)) × s17 line.names
+  key) (λ line x1.
+  let s43 : Ω = Eqᵖ {0} s21 s22 (Option-some-con line) in
+  let s44 : Ω = s13 line.names key in
+  (≡ᵖ_elim {0} s21 s25 s22 (Option-some-con line) (∧ᵖ_left s43 s44 x1), record { out = ∧ᵖ_right s43
+  s44 x1 })) (∧ᵖ_left s24 s15 x), (record { out = ∧ᵖ_left s11 s14 s42 }, record { out = ∧ᵖ_right s11
+  s14 s42 }))).out))) in
+  (λ x. record { out = ↔ᵖ_mp s5 s6 s41 x.out }, λ x. record { out = ↔ᵖ_mpr s5 s6 s41 x.out })
+
+abbrev pub named_at_water : (key : Bible-Canon-Key) (topic' : Topic) → closed-5d49204b28da
+named_at_water key topic' = on_passages (at_water Bible-Canon-library key topic')
+
+abbrev pub maritime : (topic' : Topic) → closed-5d49204b28da
+maritime topic' = on_passages (Bible-Canon-by_water Bible-Canon-library topic')
+
+abbrev pub same_direct-argument-match_1_7 : (key : Bible-Canon-Key) (topic' : Topic) (r : Bible-Canon-Ref) (item : Bible-Register-Reading)
+    (motive : El (Andᵖ (Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item }))
+    ((List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key)) ((closed-8b648a3c9ef6).mem (maritime
+    topic') (record { 0 = r; 1 = item }))) → Ω) (x : ((Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef} {γ = closed-5d49204b28da}
+    ⦃i = closed-8b648a3c9ef6⦄ (Bible-Register-named key) (record { 0 = r; 1 = item })) × Membership-mem {0, 0}
+    {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0} {α = Bible-Canon-Key}⦄
+    item.keys key) × Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef} {γ = closed-5d49204b28da} ⦃i = closed-8b648a3c9ef6⦄
+    (maritime topic') (record { 0 = r; 1 = item })) (h_1 : (n : Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef}
+    {γ = closed-5d49204b28da} ⦃i = closed-8b648a3c9ef6⦄ (Bible-Register-named key) (record { 0 = r; 1 = item })) →
+    (d : Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Key}⦄ item.keys key) → (t : Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef} {γ = closed-5d49204b28da}
+    ⦃i = closed-8b648a3c9ef6⦄ (maritime topic') (record { 0 = r; 1 = item })) → El (motive (∧ᵖ_intro (Andᵖ
+    ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item })) ((List-inst_membership {0}
+    {α = Bible-Canon-Key}).mem item.keys key)) ((closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item }))
+    (And-intro {a = Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item })) ((List-inst_membership {0}
+    {α = Bible-Canon-Key}).mem item.keys key)} {b = (closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r;
+    1 = item })} (∧ᵖ_intro ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item }))
+    ((List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key) (And-intro {a = (closed-8b648a3c9ef6).mem
+    (Bible-Register-named key) (record { 0 = r; 1 = item })} {b = (List-inst_membership {0} {α = Bible-Canon-Key}).mem
+    item.keys key} n.out d.out).0 (And-intro {a = (closed-8b648a3c9ef6).mem (Bible-Register-named key) (record {
+    0 = r; 1 = item })} {b = (List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key} n.out d.out).1)
+    t.out).0 (And-intro {a = Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item }))
+    ((List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key)} {b = (closed-8b648a3c9ef6).mem (maritime
+    topic') (record { 0 = r; 1 = item })} (∧ᵖ_intro ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record {
+    0 = r; 1 = item })) ((List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key) (And-intro {a = (closed-8b648a3c9ef6).mem
+    (Bible-Register-named key) (record { 0 = r; 1 = item })} {b = (List-inst_membership {0} {α = Bible-Canon-Key}).mem
+    item.keys key} n.out d.out).0 (And-intro {a = (closed-8b648a3c9ef6).mem (Bible-Register-named key) (record {
+    0 = r; 1 = item })} {b = (List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key} n.out d.out).1)
+    t.out).1))) → El (motive (∧ᵖ_intro (Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record {
+    0 = r; 1 = item })) ((List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key)) ((closed-8b648a3c9ef6).mem
+    (maritime topic') (record { 0 = r; 1 = item })) (∧ᵖ_intro ((closed-8b648a3c9ef6).mem (Bible-Register-named
+    key) (record { 0 = r; 1 = item })) ((List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key) x.0.0.out
+    x.0.1.out) x.1.out))
+same_direct-argument-match_1_7 key topic' r item motive x h_1 = h_1 x.0.0 x.0.1 x.1
+
+abbrev pub direct_at_water : (key : Bible-Canon-Key) (topic' : Topic) → closed-5d49204b28da
+direct_at_water key topic' = List-filter {0} {α = closed-ae8fd4b6f6ef} ⦃cα = Prod-coded {0, 0} Bible-Canon-Ref
+  ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading ⦃cβ = Bible-Register-Reading-coded⦄⦄ (λ hit. Bool-beq
+  (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄⦄
+  key hit.1.keys) true) (named_at_water key topic')
+
+abbrev pub named_proofs_at : (r : Bible-Canon-Ref) → Bool
+named_proofs_at r = elim (lookup Bible-Canon-library r) as (λ _. Bool) [ Option-none-con ↦ false | Option-some-con val ↦ names_covered
+  val (arguments r) ]
+
+abbrev pub subject_at_indexed-simp_1_2 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    let s3 = s2.mem in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (l : s1) →
+    let s4 : Bool = List-any {ℓu_1} {α = α} ⦃cα = cα⦄ l p in
+    let s5 : Ω = Eqᵖ {0} Bool s4 true in
+    let s6 : α → Ω = λ x. Andᵖ (s3 l x) (Eqᵖ {0} Bool (p x) true) in
+    let s7 : Ω = Existsᵖ {ℓu_1} α s6 in
+    ◌≡◌ {0} {A = Ω} s5 s7
+subject_at_indexed-simp_1_2 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  let s3 = s2.mem in
+  λ cα. λ p. λ l.
+  let s4 : Bool = List-any {ℓu_1} {α = α} ⦃cα = cα⦄ l p in
+  let s5 : Ω = Eqᵖ {0} Bool s4 true in
+  let s6 : α → Ω = λ x. Andᵖ (s3 l x) (Eqᵖ {0} Bool (p x) true) in
+  let s7 : Ω = Existsᵖ {ℓu_1} α s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  propext {a = s5} {b = s7} (λ x. ∃ᵖ_intro {ℓu_1, 0} α s6 (λ x1. (s8 l x1) × ◌≡◌ {0} {A = Bool}
+  (p x1) true) (λ x1 x2. ∧ᵖ_intro (s3 l x1) (Eqᵖ {0} Bool (p x1) true) x2.0.out (≡ᵖ_intro {0} Bool (p
+  x1) true x2.1)) ((List-any-eq_true {ℓu_1} α cα p l).0 (≡ᵖ_elim {0} Bool Bool-coded s4 true x)), λ x. ≡ᵖ_intro {0}
+  Bool s4 true ((List-any-eq_true {ℓu_1} α cα p l).1 (∃ᵖ_elim {ℓu_1, 0} α s6 (λ x1. (s8 l x1) × ◌≡◌ {0}
+  {A = Bool} (p x1) true) (λ x1 x2.
+  let s9 : Ω = s3 l x1 in
+  let s10 : Ω = Eqᵖ {0} Bool (p x1) true in
+  (record { out = ∧ᵖ_left s9 s10 x2 }, ≡ᵖ_elim {0} Bool Bool-coded (p x1) true (∧ᵖ_right s9 s10 x2)))
+  x)))
+
+abbrev pub named_proofs_at-eq_1 : (r : Bible-Canon-Ref) → ◌≡◌ {0} {A = Bool} (named_proofs_at r) (direct_at-match_1 {0}
+    (λ _. Bool) (lookup Bible-Canon-library r) (λ _. false) (λ v. names_covered v (arguments r)))
+named_proofs_at-eq_1 r = λ _. named_proofs_at r
+
+pub subject_at_indexed : (r : Bible-Canon-Ref) (h : ◌≡◌ {0} {A = Bool} (named_proofs_at r) true) {key : Bible-Canon-Key}
+    (hk : ◌≡◌ {0} {A = Bool} (Key-is_subject key) true) (hn : Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name
+    Bible-Canon-library key) r) → ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0}
+    {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄
+    (direct_at key r) item) × Reading-Claim item))
+subject_at_indexed r h {key} hk hn =
+  let s1 = List {0} Bible-Canon-Key in
+  let s2 : Membership {0, 0} Bible-Canon-Key s1 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s3 = List {0} Bible-Register-Reading in
+  let s4 : Membership {0, 0} Bible-Register-Reading s3 = List-inst_membership {0} {α = Bible-Register-Reading} in
+  let s5 = (item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s3} ⦃i = s4⦄
+  (direct_at key r) item) × Reading-Claim item) in
+  let s6 = ∥◌∥₁ {0} s5 in
+  let s7 = trunc-prop {0} s5 in
+  let s8 : s3 = arguments r in
+  let s9 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s10 : Bool = Bool-not (Key-is_subject key) in
+  let s11 : Bool = List-any {0} {α = Bible-Register-Reading} ⦃cα = Bible-Register-Reading-coded⦄ s8 (λ item. Bool-beq
+  (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s9⦄ key item.keys) true) in
+  let s12 : Bool = Bool-or s10 s11 in
+  ex_rec {0, 0, 0} Verse (λ line. (◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library r) (Option-some-con
+  line)) × Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s1} ⦃i = s2⦄ line.names key) s6 s7 ((mem-by_name
+  Bible-Canon-library key r).0 hn) (λ v h1. (let a : ◌≡◌ {0} {A = Bool} (direct_at-match_1 {0} (λ _. Bool)
+  (Option-some-con v) (λ _. false) (λ v1. names_covered v1 s8)) true → s6 = λ h2. ex_rec {0, 0, 0} Bible-Register-Reading
+  (λ item. El (Andᵖ (s4.mem s8 item) (s2.mem item.keys key))) s6 s7 (coe 0 1 (i. ∥◌∥₁ {0} ((x : Bible-Register-Reading) ×
+  El (Andᵖ (s4.mem s8 x) (decide-eq_true_eq (s2.mem x.keys key) (List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Key}
+  ⦃cα = Bible-Canon-Key-coded⦄ ⦃i1 = s9⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key Bible-Canon-Key-coded
+  inst_decidable_eq_key⦄ key x.keys) i)))) (∃ᵖ_elim {0, 0} Bible-Register-Reading (λ item. Andᵖ (s4.mem
+  s8 item) (Eqᵖ {0} Bool (Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s9⦄ key item.keys) true) true))
+  (λ item. El (Andᵖ (s4.mem s8 item) (Eqᵖ {0} Bool (Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s9⦄
+  key item.keys) true) true))) (λ _ x. x) (coe 0 1 (i. El (subject_at_indexed-simp_1_2 {0} Bible-Register-Reading
+  Bible-Register-Reading-coded (λ item. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s9⦄ key item.keys)
+  true) s8 i)) (coe 0 1 (i. El (Eqᵖ {0} Bool ((coe 0 1 (i1. ◌≡◌ {0} {A = Bool} s12 (Bool-false_or s11 i1))
+  (λ i1. Bool-or ((coe 0 1 (i2. ◌≡◌ {0} {A = Bool} s10 (Bool-not_true i2)) (λ i2. Bool-not (hk i2))) i1)
+  s11)) i) true)) (≡ᵖ_intro {0} Bool s12 true ((List-all-eq_true {0} Bible-Canon-Key Bible-Canon-Key-coded (λ key1. Bool-or
+  (Bool-not (Key-is_subject key1)) (List-any {0} {α = Bible-Register-Reading} ⦃cα = Bible-Register-Reading-coded⦄
+  s8 (λ item. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s9⦄ key1 item.keys) true))) v.names).0 h2
+  key h1.1)))))) (λ item h3.
+  let s13 : Ω = s4.mem s8 item in
+  let s14 : Ω = s2.mem item.keys key in
+  ∣◌∣₁ (item, ((direct_at_iff key r item).1 ((direct_named_iff key r item).1 (hn, (record { out = ∧ᵖ_left
+  s13 s14 h3 }, record { out = ∧ᵖ_right s13 s14 h3 }))), record { out = item.proof }))) in a) (coe 0 1 (i. ◌≡◌ {0}
+  {A = Bool} (direct_at-match_1 {0} (λ _. Bool) (h1.0 i) (λ _. false) (λ v1. names_covered v1 s8)) true) (coe 0 1 (i. ◌≡◌ {0}
+  {A = Bool} (named_proofs_at-eq_1 r i) true) h)))
+
+pub named_proofs_at_iff : (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (named_proofs_at
+    r) true) (∥◌∥₁ {0} ((v : Verse) × ◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library
+    r) (Option-some-con v)))
+named_proofs_at_iff r =
+  let s1 = Option {0} Verse in
+  let s2 : s1 = lookup Bible-Canon-library r in
+  let s3 : Bool = named_proofs_at r in
+  let s4 = ◌≡◌ {0} {A = Bool} s3 true in
+  let s5 : Verse → Ω = λ v. Eqᵖ {0} s1 Option-none-con (Option-some-con v) in
+  let s6 : Coded {0} s1 = Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄ in
+  let s7 : Ω = Eqᵖ {0} Bool s3 true in
+  let s8 : Ω = Existsᵖ {0} Verse s5 in
+  Option-cases_on {0, 0} {α = Verse} {motive = λ t. ◌≡◌ {0} {A = s1} s2 t → ◌↔◌ {0, 0} s4 (∥◌∥₁ {0}
+  ((v : Verse) × ◌≡◌ {0} {A = s1} s2 (Option-some-con v)))} s2 (λ h. (coe 1 0 (i. ◌≡◌ {0} {A = s1}
+  s2 (h i) → ◌↔◌ {0, 0} s4 (∥◌∥₁ {0} ((v : Verse) × ◌≡◌ {0} {A = s1} (h i) (Option-some-con
+  v)))) (λ h1.
+  let s9 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s7 (Bool-false_eq_true i1)) (λ i1. Eqᵖ {0}
+  Bool (direct_at-match_1 {0} (λ _. Bool) (h1 i1) (λ _. false) (λ v. names_covered v (arguments r))) true)) i)
+  ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s8 (exists_false-simp_1 {0} Verse i1)) (λ i1. Existsᵖ {0} Verse (λ v. eq_false
+  {p = Eqᵖ {0} s1 Option-none-con (Option-some-con v)} (λ h2. ⊥ᵖ_elim (no_confusion_of_nat {0} {α = s1}
+  (Option-ctor_idx {0} {α = Verse}) {a = Option-none-con} {b = Option-some-con v} (≡ᵖ_elim {0} s1 s6 Option-none-con
+  (Option-some-con v) h2))) i1))) i))) (coe 1 0 (i. El (iff_self Falseᵖ i)) ⊤ᵖ_intro) in
+  (λ x. ∃ᵖ_elim {0, 0} Verse s5 (λ v. ◌≡◌ {0} {A = s1} Option-none-con (Option-some-con v)) (λ v. ≡ᵖ_elim {0}
+  s1 s6 Option-none-con (Option-some-con v)) (↔ᵖ_mp s7 s8 s9 (≡ᵖ_intro {0} Bool s3 true x)), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s3 true (↔ᵖ_mpr s7 s8 s9 (∃ᵖ_intro {0, 0} Verse s5 (λ v. ◌≡◌ {0} {A = s1} Option-none-con
+  (Option-some-con v)) (λ v. ≡ᵖ_intro {0} s1 Option-none-con (Option-some-con v)) x))))) (λ _. s2)) (λ v h.
+  let s9 = ∥◌∥₁ {0} ((v1 : Verse) × ◌≡◌ {0} {A = s1} (Option-some-con v) (Option-some-con v1)) in
+  (coe 1 0 (i. ◌≡◌ {0} {A = s1} s2 (h i) → ◌↔◌ {0, 0} s4 (∥◌∥₁ {0} ((v1 : Verse) × ◌≡◌ {0}
+  {A = s1} (h i) (Option-some-con v1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (named_proofs_at-eq_1
+  r i) true) s9) (coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (direct_at-match_1 {0} (λ _. Bool) (h1
+  i) (λ _. false) (λ v1. names_covered v1 (arguments r))) true) s9) (λ _. ∣◌∣₁ (v, λ _. Option-some-con
+  v), λ _. covers_lookup Bible-Register-table Bible-Canon-library Bible-Register-aligned Bible-Register-covered
+  r v h1)))) (λ _. s2)) (λ _. s2)
+
+pub subject_coverage : {key : Bible-Canon-Key} (hk : ◌≡◌ {0} {A = Bool} (Key-is_subject key) true) (r : Bible-Canon-Ref) →
+    ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library key) r) (∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄
+    (direct_named key) (record { 0 = r; 1 = item })) × Reading-Claim item)))
+subject_coverage {key} hk r =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = Membership-mem {0, 0} {α = s1} {γ = List {0} s1} ⦃i = List-inst_membership {0} {α = s1}⦄ in
+  let s3 = (item : Bible-Register-Reading) × ((s2 (direct_named key) (record { 0 = r; 1 = item })) × Reading-Claim
+  item) in
+  let s4 = ∥◌∥₁ {0} s3 in
+  let s5 = trunc-prop {0} s3 in
+  (λ hn. ex_rec {0, 0, 0} Verse (λ v. (◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library r) (Option-some-con
+  v)) × Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Key}⦄ v.names key) s4 s5 ((mem-by_name Bible-Canon-library key r).0 hn) (λ v h. ex_rec {0, 0, 0}
+  Bible-Register-Reading (λ item. (Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+  ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (direct_at key r) item) × Reading-Claim item)
+  s4 s5 (subject_at_indexed r ((named_proofs_at_iff r).1 (∣◌∣₁ (v, h.0))) {key = key} hk hn) (λ item h1. ∣◌∣₁
+  (item, ((direct_at_iff key r item).0 h1.0, h1.1)))), λ a. ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s2
+  (direct_named key) (record { 0 = r; 1 = item })) × Reading-Claim item) (Membership-mem {0, 0} {α = Bible-Canon-Ref}
+  {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name
+  Bible-Canon-library key) r) (λ x _ _. x) a (λ item h. ((direct_named_iff key r item).0 h.0).0))
+
+pub maritime_iff : (topic' : Topic) (r : Bible-Canon-Ref) (item : Bible-Register-Reading) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (maritime topic')
+    (record { 0 = r; 1 = item })) ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_water Bible-Canon-library topic')
+    r) × Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item)
+maritime_iff topic' r item = mem-on_passages (Bible-Canon-by_water Bible-Canon-library topic') r item
+
+abbrev pub same_direct-argument-simp_1_3 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (p : α → Bool) → (as' : s1) →
+    let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+    (x : α) →
+    let s4 : Ω = s2.mem s3 x in
+    let s5 : Ω = s2.mem as' x in
+    let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+    let s7 : Ω = Andᵖ s5 s6 in
+    ◌≡◌ {0} {A = Ω} s4 s7
+same_direct-argument-simp_1_3 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ p. λ as'.
+  let s3 : s1 = List-filter {ℓu_1} {α = α} ⦃cα = cα⦄ p as' in
+  λ x.
+  let s4 : Ω = s2.mem s3 x in
+  let s5 : Ω = s2.mem as' x in
+  let s6 : Ω = Eqᵖ {0} Bool (p x) true in
+  let s7 : Ω = Andᵖ s5 s6 in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ in
+  let s9 : ◌↔◌ {0, 0} (s8 s3 x) ((s8 as' x) × ◌≡◌ {0} {A = Bool} (p x) true) = List-mem-filter {ℓu_1}
+  α cα p as' x in
+  propext {a = s4} {b = s7} (λ x1.
+  let s10 = s9.0 (record { out = x1 }) in
+  ∧ᵖ_intro s5 s6 s10.0.out (≡ᵖ_intro {0} Bool (p x) true s10.1), λ x1. (s9.1 (record { out = ∧ᵖ_left
+  s5 s6 x1 }, ≡ᵖ_elim {0} Bool Bool-coded (p x) true (∧ᵖ_right s5 s6 x1))).out)
+
+abbrev pub named_at_water-eq_1 : (key : Bible-Canon-Key) (topic' : Topic) → ◌≡◌ {0} {A = closed-5d49204b28da}
+    (named_at_water key topic') (on_passages (at_water Bible-Canon-library key topic'))
+named_at_water-eq_1 key topic' = λ _. named_at_water key topic'
+
+abbrev pub same_argument-match_1_2 : (key : Bible-Canon-Key) (topic' : Topic) (r : Bible-Canon-Ref) (item : Bible-Register-Reading)
+    (motive : El (Andᵖ (Andᵖ ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library
+    key) r) ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic')
+    r)) ((List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item)) → Ω) (x : ((Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Bible-Canon-by_name Bible-Canon-library key) r) × Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_water Bible-Canon-library
+    topic') r) × Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item) (h_1 : (a : Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name
+    Bible-Canon-library key) r) → (b : Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_water Bible-Canon-library topic')
+    r) → (c : Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item) → El (motive (∧ᵖ_intro (Andᵖ ((List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r) ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem
+    (Bible-Canon-by_water Bible-Canon-library topic') r)) ((List-inst_membership {0} {α = Bible-Register-Reading}).mem
+    (arguments r) item) (And-intro {a = Andᵖ ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name
+    Bible-Canon-library key) r) ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library
+    topic') r)} {b = (List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item} (∧ᵖ_intro
+    ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r) ((List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic') r) (And-intro {a = (List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r} {b = (List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic') r} a.out b.out).0 (And-intro {a = (List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r} {b = (List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic') r} a.out b.out).1) c.out).0 (And-intro
+    {a = Andᵖ ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library
+    key) r) ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic')
+    r)} {b = (List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item} (∧ᵖ_intro ((List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r) ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem
+    (Bible-Canon-by_water Bible-Canon-library topic') r) (And-intro {a = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem
+    (Bible-Canon-by_name Bible-Canon-library key) r} {b = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem
+    (Bible-Canon-by_water Bible-Canon-library topic') r} a.out b.out).0 (And-intro {a = (List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r} {b = (List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic') r} a.out b.out).1) c.out).1))) →
+    El (motive (∧ᵖ_intro (Andᵖ ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name
+    Bible-Canon-library key) r) ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library
+    topic') r)) ((List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item) (∧ᵖ_intro
+    ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r) ((List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic') r) x.0.0.out x.0.1.out) x.1.out))
+same_argument-match_1_2 key topic' r item motive x h_1 = h_1 x.0.0 x.0.1 x.1
+
+abbrev pub same_argument-match_1_4 : (key : Bible-Canon-Key) (topic' : Topic) (r : Bible-Canon-Ref) (item : Bible-Register-Reading)
+    (motive : El (Andᵖ (Andᵖ ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library
+    key) r) ((List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item)) (Andᵖ ((List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic') r) ((List-inst_membership {0}
+    {α = Bible-Register-Reading}).mem (arguments r) item))) → Ω) (x : ((Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name
+    Bible-Canon-library key) r) × Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+    ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (arguments r) item) × ((Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (Bible-Canon-by_water Bible-Canon-library topic') r) × Membership-mem {0, 0} {α = Bible-Register-Reading}
+    {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (arguments
+    r) item)) (h_1 :
+    let s1 = List {0} Bible-Canon-Ref in
+    let s2 : Membership {0, 0} Bible-Canon-Ref s1 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+    let s3 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s1} ⦃i = s2⦄ in
+    let s4 : s1 = Bible-Canon-by_name Bible-Canon-library key in
+    let s5 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item in
+    let s6 : s1 = Bible-Canon-by_water Bible-Canon-library topic' in
+    let s7 : Ω = s2.mem s4 r in
+    let s8 : Ω = (List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item in
+    let s9 : Ω = Andᵖ s7 s8 in
+    let s10 : Ω = s2.mem s6 r in
+    let s11 : Ω = Andᵖ s10 s8 in
+    let s12 = El s8 in
+    (a : s3 s4 r) → (c : s5) →
+    let s13 : (El s7) × s12 = And-intro {a = s7} {b = s8} a.out c.out in
+    (b : s3 s6 r) → (right : s5) →
+    let s14 : (El s10) × s12 = And-intro {a = s10} {b = s8} b.out right.out in
+    let s15 : (El s9) × El s11 = And-intro {a = s9} {b = s11} (∧ᵖ_intro s7 s8 s13.0 s13.1) (∧ᵖ_intro s10
+    s8 s14.0 s14.1) in
+    El (motive (∧ᵖ_intro s9 s11 s15.0 s15.1))) → El (motive (∧ᵖ_intro (Andᵖ ((List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r) ((List-inst_membership {0} {α = Bible-Register-Reading}).mem
+    (arguments r) item)) (Andᵖ ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library
+    topic') r) ((List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item)) (∧ᵖ_intro
+    ((List-inst_membership {0} {α = Bible-Canon-Ref}).mem (Bible-Canon-by_name Bible-Canon-library key) r) ((List-inst_membership {0}
+    {α = Bible-Register-Reading}).mem (arguments r) item) x.0.0.out x.0.1.out) (∧ᵖ_intro ((List-inst_membership {0}
+    {α = Bible-Canon-Ref}).mem (Bible-Canon-by_water Bible-Canon-library topic') r) ((List-inst_membership {0}
+    {α = Bible-Register-Reading}).mem (arguments r) item) x.1.0.out x.1.1.out)))
+same_argument-match_1_4 key topic' r item motive x h_1 = h_1 x.0.0 x.0.1 x.1.0 x.1.1
+
+pub same_argument : (key : Bible-Canon-Key) (topic' : Topic) (r : Bible-Canon-Ref) (item : Bible-Register-Reading) →
+    ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0}
+    (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref
+    Bible-Register-Reading}⦄ (named_at_water key topic') (record { 0 = r; 1 = item })) ((Membership-mem {0, 0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (Bible-Register-named
+    key) (record { 0 = r; 1 = item })) × Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}
+    {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading}⦄ (maritime topic') (record { 0 = r; 1 = item }))
+same_argument key topic' r item =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = List {0} s1 in
+  let s3 : Membership {0, 0} s1 s2 = List-inst_membership {0} {α = s1} in
+  let s4 = Membership-mem {0, 0} {α = s1} {γ = s2} ⦃i = s3⦄ in
+  let s5 : s2 = Bible-Register-named key in
+  let s6 = s4 (maritime topic') (record { 0 = r; 1 = item }) in
+  let s7 : Ω = s3.mem s5 (record { 0 = r; 1 = item }) in
+  let s8 : Ω = s3.mem (maritime topic') (record { 0 = r; 1 = item }) in
+  let s9 = List {0} Bible-Canon-Ref in
+  let s10 : s9 = at_water Bible-Canon-library key topic' in
+  let s11 : s2 = on_passages s10 in
+  let s12 : Ω = s3.mem s11 (record { 0 = r; 1 = item }) in
+  let s13 : Ω = Andᵖ s7 s8 in
+  let s14 = λ (a : Ω) (b : Ω). propext {a = a} {b = b} in
+  let s15 : Membership {0, 0} Bible-Canon-Ref s9 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s16 : Ω = s15.mem s10 r in
+  let s17 : Ω = (List-inst_membership {0} {α = Bible-Register-Reading}).mem (arguments r) item in
+  let s18 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s9} ⦃i = s15⦄ in
+  let s19 = s18 s10 r in
+  let s20 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+  {α = Bible-Register-Reading}⦄ (arguments r) item in
+  let s21 : ◌↔◌ {0, 0} (s4 s11 (record { 0 = r; 1 = item })) (s19 × s20) = mem-on_passages s10 r item in
+  let s22 : s9 = Bible-Canon-by_name Bible-Canon-library key in
+  let s23 : Ω = s15.mem s22 r in
+  let s24 : s9 = Bible-Canon-by_water Bible-Canon-library topic' in
+  let s25 : Ω = s15.mem s24 r in
+  let s26 : Ω = Andᵖ s23 s25 in
+  let s27 = s18 s24 r in
+  let s28 : ◌↔◌ {0, 0} s19 ((s18 s22 r) × s27) = same_verse Bible-Canon-library key topic' r in
+  let s29 : Ω = Andᵖ s26 s17 in
+  let s30 : Ω = Andᵖ s23 s17 in
+  let s31 : Ω = Andᵖ s25 s17 in
+  let s32 : ◌↔◌ {0, 0} s6 (s27 × s20) = maritime_iff topic' r item in
+  let s33 : Ω = Andᵖ s30 s31 in
+  let s34 = coe 1 0 (i. El (Iffᵖ (s14 s12 (Andᵖ s16 s17) (λ x.
+  let s35 = s21.0 (record { out = x }) in
+  ∧ᵖ_intro s16 s17 s35.0.out s35.1.out, λ x. (s21.1 (record { out = ∧ᵖ_left s16 s17 x }, record { out = ∧ᵖ_right
+  s16 s17 x })).out) i) s13)) (coe 1 0 (i. El (Iffᵖ (Andᵖ (s14 s16 s26 (λ x.
+  let s35 = s28.0 (record { out = x }) in
+  ∧ᵖ_intro s23 s25 s35.0.out s35.1.out, λ x. (s28.1 (record { out = ∧ᵖ_left s23 s25 x }, record { out = ∧ᵖ_right
+  s23 s25 x })).out) i) s17) s13)) (coe 1 0 (i. El (Iffᵖ s29 (Andᵖ (s14 s7 s30 (λ x.
+  let s35 = (named_iff key r item).0 (record { out = x }) in
+  ∧ᵖ_intro s23 s17 s35.0.out s35.1.out, λ x. ((named_iff key r item).1 (record { out = ∧ᵖ_left s23 s17
+  x }, record { out = ∧ᵖ_right s23 s17 x })).out) i) s8))) (coe 1 0 (i. El (Iffᵖ s29 (Andᵖ s30 (s14 s8 s31
+  (λ x.
+  let s35 = s32.0 (record { out = x }) in
+  ∧ᵖ_intro s25 s17 s35.0.out s35.1.out, λ x. (s32.1 (record { out = ∧ᵖ_left s25 s17 x }, record { out = ∧ᵖ_right
+  s25 s17 x })).out) i)))) (↔ᵖ_intro s29 s33 (λ x.
+  let s35 = ∧ᵖ_left s26 s17 x in
+  same_argument-match_1_2 key topic' r item (λ _. s33) ((record { out = ∧ᵖ_left s23 s25 s35 }, record { out = ∧ᵖ_right
+  s23 s25 s35 }), record { out = ∧ᵖ_right s26 s17 x }) (λ a b c. ∧ᵖ_intro s30 s31 (∧ᵖ_intro s23 s17
+  a.out c.out) (∧ᵖ_intro s25 s17 b.out c.out))) (λ x.
+  let s35 = ∧ᵖ_left s30 s31 x in
+  let s36 = ∧ᵖ_right s30 s31 x in
+  same_argument-match_1_4 key topic' r item (λ _. s29) ((record { out = ∧ᵖ_left s23 s17 s35 }, record { out = ∧ᵖ_right
+  s23 s17 s35 }), (record { out = ∧ᵖ_left s25 s17 s36 }, record { out = ∧ᵖ_right s25 s17 s36 })) (λ a c b _. ∧ᵖ_intro
+  s26 s17 (∧ᵖ_intro s23 s25 a.out b.out) c.out)))))) in
+  coe 1 0 (i. ◌↔◌ {0, 0} (s4 (named_at_water-eq_1 key topic' i) (record { 0 = r; 1 = item })) ((s4 s5 (record {
+  0 = r; 1 = item })) × s6)) (λ x.
+  let s35 = ↔ᵖ_mp s12 s13 s34 x.out in
+  (record { out = ∧ᵖ_left s7 s8 s35 }, record { out = ∧ᵖ_right s7 s8 s35 }), λ x. record { out = ↔ᵖ_mpr
+  s12 s13 s34 (∧ᵖ_intro s7 s8 x.0.out x.1.out) })
+
+abbrev pub same_direct-argument-simp_1_4 : (key : Bible-Canon-Key) →
+    let s1 : closed-5d49204b28da = Bible-Register-named key in
+    (topic' : Topic) → (r : Bible-Canon-Ref) → (item : Bible-Register-Reading) →
+    let s2 : Ω = (closed-8b648a3c9ef6).mem (named_at_water key topic') (record { 0 = r; 1 = item }) in
+    let s3 : Ω = (closed-8b648a3c9ef6).mem s1 (record { 0 = r; 1 = item }) in
+    let s4 : Ω = (closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item }) in
+    let s5 : Ω = Andᵖ s3 s4 in
+    ◌≡◌ {0} {A = Ω} s2 s5
+same_direct-argument-simp_1_4 = λ key.
+  let s1 : closed-5d49204b28da = Bible-Register-named key in
+  λ topic'. λ r. λ item.
+  let s2 : Ω = (closed-8b648a3c9ef6).mem (named_at_water key topic') (record { 0 = r; 1 = item }) in
+  let s3 : Ω = (closed-8b648a3c9ef6).mem s1 (record { 0 = r; 1 = item }) in
+  let s4 : Ω = (closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item }) in
+  let s5 : Ω = Andᵖ s3 s4 in
+  let s6 = Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef} {γ = closed-5d49204b28da} ⦃i = closed-8b648a3c9ef6⦄ in
+  let s7 : ◌↔◌ {0, 0} (s6 (named_at_water key topic') (record { 0 = r; 1 = item })) ((s6 s1 (record { 0 = r;
+  1 = item })) × s6 (maritime topic') (record { 0 = r; 1 = item })) = same_argument key topic' r item in
+  propext {a = s2} {b = s5} (λ x.
+  let s8 = s7.0 (record { out = x }) in
+  ∧ᵖ_intro s3 s4 s8.0.out s8.1.out, λ x. (s7.1 (record { out = ∧ᵖ_left s3 s4 x }, record { out = ∧ᵖ_right
+  s3 s4 x })).out)
+
+abbrev pub same_direct-argument-match_1_5 : (key : Bible-Canon-Key) (topic' : Topic) (r : Bible-Canon-Ref) (item : Bible-Register-Reading)
+    (motive : El (Andᵖ (Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item }))
+    ((closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item }))) ((List-inst_membership {0} {α = Bible-Canon-Key}).mem
+    item.keys key)) → Ω) (x : ((Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef} {γ = closed-5d49204b28da} ⦃i = closed-8b648a3c9ef6⦄
+    (Bible-Register-named key) (record { 0 = r; 1 = item })) × Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef}
+    {γ = closed-5d49204b28da} ⦃i = closed-8b648a3c9ef6⦄ (maritime topic') (record { 0 = r; 1 = item })) ×
+    Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Key}⦄ item.keys key) (h_1 : (n : Membership-mem {0, 0} {α = closed-ae8fd4b6f6ef} {γ = closed-5d49204b28da}
+    ⦃i = closed-8b648a3c9ef6⦄ (Bible-Register-named key) (record { 0 = r; 1 = item })) → (t : Membership-mem {0, 0}
+    {α = closed-ae8fd4b6f6ef} {γ = closed-5d49204b28da} ⦃i = closed-8b648a3c9ef6⦄ (maritime topic') (record {
+    0 = r; 1 = item })) → (d : Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Key}⦄ item.keys key) → El (motive (∧ᵖ_intro (Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named
+    key) (record { 0 = r; 1 = item })) ((closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item })))
+    ((List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key) (And-intro {a = Andᵖ ((closed-8b648a3c9ef6).mem
+    (Bible-Register-named key) (record { 0 = r; 1 = item })) ((closed-8b648a3c9ef6).mem (maritime topic') (record {
+    0 = r; 1 = item }))} {b = (List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key} (∧ᵖ_intro
+    ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item })) ((closed-8b648a3c9ef6).mem
+    (maritime topic') (record { 0 = r; 1 = item })) (And-intro {a = (closed-8b648a3c9ef6).mem (Bible-Register-named
+    key) (record { 0 = r; 1 = item })} {b = (closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item })}
+    n.out t.out).0 (And-intro {a = (closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item })}
+    {b = (closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item })} n.out t.out).1) d.out).0 (And-intro
+    {a = Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item })) ((closed-8b648a3c9ef6).mem
+    (maritime topic') (record { 0 = r; 1 = item }))} {b = (List-inst_membership {0} {α = Bible-Canon-Key}).mem
+    item.keys key} (∧ᵖ_intro ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record { 0 = r; 1 = item }))
+    ((closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item })) (And-intro {a = (closed-8b648a3c9ef6).mem
+    (Bible-Register-named key) (record { 0 = r; 1 = item })} {b = (closed-8b648a3c9ef6).mem (maritime topic') (record {
+    0 = r; 1 = item })} n.out t.out).0 (And-intro {a = (closed-8b648a3c9ef6).mem (Bible-Register-named key) (record {
+    0 = r; 1 = item })} {b = (closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item })} n.out t.out).1)
+    d.out).1))) → El (motive (∧ᵖ_intro (Andᵖ ((closed-8b648a3c9ef6).mem (Bible-Register-named key) (record {
+    0 = r; 1 = item })) ((closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item }))) ((List-inst_membership {0}
+    {α = Bible-Canon-Key}).mem item.keys key) (∧ᵖ_intro ((closed-8b648a3c9ef6).mem (Bible-Register-named key)
+    (record { 0 = r; 1 = item })) ((closed-8b648a3c9ef6).mem (maritime topic') (record { 0 = r; 1 = item })) x.0.0.out
+    x.0.1.out) x.1.out))
+same_direct-argument-match_1_5 key topic' r item motive x h_1 = h_1 x.0.0 x.0.1 x.1
+
+pub same_direct-argument : (key : Bible-Canon-Key) (topic' : Topic) (r : Bible-Canon-Ref) (item : Bible-Register-Reading) →
+    ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0}
+    (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref
+    Bible-Register-Reading}⦄ (direct_at_water key topic') (record { 0 = r; 1 = item })) ((Membership-mem {0, 0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_named key)
+    (record { 0 = r; 1 = item })) × Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}
+    {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading}⦄ (maritime topic') (record { 0 = r; 1 = item }))
+same_direct-argument key topic' r item =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = List {0} s1 in
+  let s3 : s2 → s1 → Ω = (List-inst_membership {0} {α = s1}).mem in
+  let s4 : Ω = s3 (direct_named key) (record { 0 = r; 1 = item }) in
+  let s5 : Ω = s3 (maritime topic') (record { 0 = r; 1 = item }) in
+  let s6 : Ω = s3 (direct_at_water key topic') (record { 0 = r; 1 = item }) in
+  let s7 : Ω = Andᵖ s4 s5 in
+  let s8 : Coded {0} s1 = Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading
+  ⦃cβ = Bible-Register-Reading-coded⦄ in
+  let s9 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s10 : s1 → Bool = λ hit. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s9⦄ key hit.1.keys) true in
+  let s11 : s2 = Bible-Register-named key in
+  let s12 : Ω = s3 s11 (record { 0 = r; 1 = item }) in
+  let s13 : Ω = Andᵖ s12 s5 in
+  let s14 : Ω = (List-inst_membership {0} {α = Bible-Canon-Key}).mem item.keys key in
+  let s15 : Ω = Andᵖ s13 s14 in
+  let s16 : ◌≡◌ {0} {A = Ω} (Eqᵖ {0} Bool (Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s9⦄
+  key item.keys) true) true) s14 = decide-eq_true_eq s14 (List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Key}
+  ⦃cα = Bible-Canon-Key-coded⦄ ⦃i1 = s9⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key Bible-Canon-Key-coded
+  inst_decidable_eq_key⦄ key item.keys) in
+  let s17 : Ω = Andᵖ s12 s14 in
+  let s18 : Ω = Andᵖ s17 s5 in
+  let s19 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s3 (List-filter {0} {α = s1} ⦃cα = s8⦄
+  s10 (named_at_water key topic')) (record { 0 = r; 1 = item })) (Andᵖ (same_direct-argument-simp_1_4 key topic'
+  r item i1) (s16 i1))) (same_direct-argument-simp_1_3 {0} s1 s8 s10 (named_at_water key topic') (record { 0 = r;
+  1 = item }))) i) (Andᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (s3 (List-filter {0} {α = s1} ⦃cα = s8⦄ s10
+  s11) (record { 0 = r; 1 = item })) (Andᵖ s12 (s16 i1))) (same_direct-argument-simp_1_3 {0} s1 s8 s10 s11 (record {
+  0 = r; 1 = item }))) i) s5))) (↔ᵖ_intro s15 s18 (λ x.
+  let s20 = ∧ᵖ_left s13 s14 x in
+  same_direct-argument-match_1_5 key topic' r item (λ _. s18) ((record { out = ∧ᵖ_left s12 s5 s20 }, record {
+  out = ∧ᵖ_right s12 s5 s20 }), record { out = ∧ᵖ_right s13 s14 x }) (λ n t d. ∧ᵖ_intro s17 s5 (∧ᵖ_intro
+  s12 s14 n.out d.out) t.out)) (λ x.
+  let s20 = ∧ᵖ_left s17 s5 x in
+  same_direct-argument-match_1_7 key topic' r item (λ _. s15) ((record { out = ∧ᵖ_left s12 s14 s20 }, record {
+  out = ∧ᵖ_right s12 s14 s20 }), record { out = ∧ᵖ_right s17 s5 x }) (λ n d t. ∧ᵖ_intro s13 s14 (∧ᵖ_intro
+  s12 s5 n.out t.out) d.out))) in
+  (λ x.
+  let s20 = ↔ᵖ_mp s6 s7 s19 x.out in
+  (record { out = ∧ᵖ_left s4 s5 s20 }, record { out = ∧ᵖ_right s4 s5 s20 }), λ x. record { out = ↔ᵖ_mpr
+  s6 s7 s19 (∧ᵖ_intro s4 s5 x.0.out x.1.out) })
+
+pub subject_water_coverage : {key : Bible-Canon-Key} (hk : ◌≡◌ {0} {A = Bool} (Key-is_subject key) true) (topic' : Topic)
+    (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (at_water Bible-Canon-library key topic') r) (∥◌∥₁ {0}
+    ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}
+    {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_at_water key topic') (record { 0 = r; 1 = item })) × Reading-Claim
+    item)))
+subject_water_coverage {key} hk topic' r =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = List {0} s1 in
+  let s3 : Membership {0, 0} s1 s2 = List-inst_membership {0} {α = s1} in
+  let s4 : s2 = direct_at_water key topic' in
+  let s5 : Bible-Register-Reading → Ω = λ item. Andᵖ (s3.mem s4 (record { 0 = r; 1 = item })) item.claim in
+  let s6 = Membership-mem {0, 0} {α = s1} {γ = s2} ⦃i = s3⦄ in
+  let s7 = List {0} Bible-Canon-Ref in
+  let s8 : Membership {0, 0} Bible-Canon-Ref s7 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s9 : s7 = at_water Bible-Canon-library key topic' in
+  let s10 : Ω = s8.mem s9 r in
+  let s11 : Ω = Existsᵖ {0} Bible-Register-Reading s5 in
+  let s12 : s7 = Bible-Canon-by_name Bible-Canon-library key in
+  let s13 : Ω = s8.mem s12 r in
+  let s14 : s7 = Bible-Canon-by_water Bible-Canon-library topic' in
+  let s15 : Ω = s8.mem s14 r in
+  let s16 : Ω = Andᵖ s13 s15 in
+  let s17 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s7} ⦃i = s8⦄ in
+  let s18 : ◌↔◌ {0, 0} (s17 s9 r) ((s17 s12 r) × s17 s14 r) = same_verse Bible-Canon-library key topic' r in
+  let s19 = coe 1 0 (i. El (Iffᵖ (propext {a = s10} {b = s16} (λ x.
+  let s20 = s18.0 (record { out = x }) in
+  ∧ᵖ_intro s13 s15 s20.0.out s20.1.out, λ x. (s18.1 (record { out = ∧ᵖ_left s13 s15 x }, record { out = ∧ᵖ_right
+  s13 s15 x })).out) i) s11)) (↔ᵖ_intro s16 s11 (λ x. ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s6
+  (direct_named key) (record { 0 = r; 1 = item })) × Reading-Claim item) (El s11) (λ x1 _ _. x1) ((subject_coverage
+  {key = key} hk r).0 (record { out = ∧ᵖ_left s13 s15 x })) (λ item h. ∃ᵖ_of {0} Bible-Register-Reading
+  s5 item (∧ᵖ_intro (s3.mem s4 (record { 0 = r; 1 = item })) item.claim ((same_direct-argument key topic' r
+  item).1 (h.0, (maritime_iff topic' r item).1 (record { out = ∧ᵖ_right s13 s15 x }, ((direct_named_iff key
+  r item).0 h.0).1.0))).out h.1.out))) (λ a. ex_recᵖ {0, 0} Bible-Register-Reading s5 (El s16) (λ x _ _. x)
+  a (λ item h.
+  let s20 : (s6 (direct_named key) (record { 0 = r; 1 = item })) × s6 (maritime topic') (record { 0 = r; 1 = item }) = (same_direct-argument
+  key topic' r item).0 (record { out = ∧ᵖ_left (s3.mem s4 (record { 0 = r; 1 = item })) item.claim h }) in
+  ∧ᵖ_intro s13 s15 ((direct_named_iff key r item).0 s20.0).0.out ((maritime_iff topic' r item).0 s20.1).0.out))) in
+  (λ x. ∃ᵖ_elim {0, 0} Bible-Register-Reading s5 (λ item. (s6 s4 (record { 0 = r; 1 = item })) × Reading-Claim
+  item) (λ item x1.
+  let s20 : Ω = s3.mem s4 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s20 item.claim x1 }, record { out = ∧ᵖ_right s20 item.claim x1 })) (↔ᵖ_mp
+  s10 s11 s19 x.out), λ x. record { out = ↔ᵖ_mpr s10 s11 s19 (∃ᵖ_intro {0, 0} Bible-Register-Reading s5
+  (λ item. (s6 s4 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x1. ∧ᵖ_intro (s3.mem s4 (record {
+  0 = r; 1 = item })) item.claim x1.0.out x1.1.out) x) })
+
+pub direct_water_coverage : {key : Bible-Canon-Key} (hk : ◌≡◌ {0} {A = Bool} (geographic_or_personal key)
+    true) (topic' : Topic) (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (at_water Bible-Canon-library
+    key topic') r) (∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_at_water
+    key topic') (record { 0 = r; 1 = item })) × Reading-Claim item)))
+direct_water_coverage {key} hk topic' r = subject_water_coverage {key = key} (personal_is_subject key hk) topic'
+  r
+
+pub direct_at_indexed : (r : Bible-Canon-Ref) (h : ◌≡◌ {0} {A = Bool} (named_proofs_at r) true) {key : Bible-Canon-Key}
+    (hk : ◌≡◌ {0} {A = Bool} (geographic_or_personal key) true) (hn : Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name
+    Bible-Canon-library key) r) → ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0}
+    {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄
+    (direct_at key r) item) × Reading-Claim item))
+direct_at_indexed r h {key} hk hn = subject_at_indexed r h {key = key} (personal_is_subject key hk) hn
+
+abbrev pub argument_iff-simp_1_2 :
+    let s1 = Option {0} Verse in
+    (corpus : Corpus) → (r : Bible-Canon-Ref) →
+    let s2 : s1 = lookup corpus r in
+    (line : Verse) →
+    let s3 : Ω = (List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Verse}).mem (Bible-Canon-rows corpus)
+    (record { 0 = r; 1 = line }) in
+    let s4 : Ω = Eqᵖ {0} s1 s2 (Option-some-con line) in
+    ◌≡◌ {0} {A = Ω} s3 s4
+argument_iff-simp_1_2 =
+  let s1 = Option {0} Verse in
+  λ corpus. λ r.
+  let s2 : s1 = lookup corpus r in
+  λ line.
+  let s3 : Ω = (List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Verse}).mem (Bible-Canon-rows corpus)
+  (record { 0 = r; 1 = line }) in
+  let s4 : Ω = Eqᵖ {0} s1 s2 (Option-some-con line) in
+  propext {a = s3} {b = s4} (λ x. ≡ᵖ_intro {0} s1 s2 (Option-some-con line) ((mem-rows corpus r line).0 (record {
+  out = x })), λ x. ((mem-rows corpus r line).1 (≡ᵖ_elim {0} s1 (Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄)
+  s2 (Option-some-con line) x)).out)
+
+pub episodes_have_named-proofs : ◌≡◌ {0} {A = Bool} (List-all {0} {α = List {0} Bible-Canon-Ref} ⦃cα = List-coded {0}
+    {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄⦄ episodes (λ passage. List-all {0} {α = Bible-Canon-Ref}
+    ⦃cα = Bible-Canon-Ref-coded⦄ passage named_proofs_at)) true
+episodes_have_named-proofs = (List-all-eq_true {0} (List {0} Bible-Canon-Ref) (List-coded {0} {α = Bible-Canon-Ref}
+  ⦃cα = Bible-Canon-Ref-coded⦄) (λ passage. List-all {0} {α = Bible-Canon-Ref} ⦃cα = Bible-Canon-Ref-coded⦄
+  passage named_proofs_at) episodes).1 (λ passage hp. (List-all-eq_true {0} Bible-Canon-Ref Bible-Canon-Ref-coded
+  named_proofs_at passage).1 (λ r hr. ex_rec {0, 0, 0} Verse (λ v. (◌≡◌ {0} {A = Option {0} Verse} (lookup
+  Bible-Canon-library r) (Option-some-con v)) × Membership-mem {0, 0} {α = Topic} {γ = List {0} Topic} ⦃i = List-inst_membership {0}
+  {α = Topic}⦄ v.waters Topic-story_passages-con) (◌≡◌ {0} {A = Bool} (named_proofs_at r) true) (path-prop {0}
+  Bool Bool-coded (named_proofs_at r) true) ((mem-by_water Bible-Canon-library Topic-story_passages-con r).0 ((episode_tag
+  passage hp).1 r hr)) (λ v h. (named_proofs_at_iff r).1 (∣◌∣₁ (v, h.0)))))
+
+pub direct_coverage : {key : Bible-Canon-Key} (hk : ◌≡◌ {0} {A = Bool} (geographic_or_personal key) true)
+    (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library key) r) (∥◌∥₁ {0}
+    ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}
+    {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_named key) (record { 0 = r; 1 = item })) × Reading-Claim
+    item)))
+direct_coverage {key} hk r = subject_coverage {key = key} (personal_is_subject key hk) r
+
+pub name-witness : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name
+    Bible-Canon-library key) r) (◌∨₁◌ {0, 0} (∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_named key)
+    (record { 0 = r; 1 = item })) × Reading-Claim item))) (◌∨₁◌ {0, 0} (PrintedAt key r) (TitleAt key r)))
+name-witness key r =
+  let s1 : Bool = Key-is_subject key in
+  let s2 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s3 = List {0} s2 in
+  let s4 = Membership-mem {0, 0} {α = s2} {γ = s3} ⦃i = List-inst_membership {0} {α = s2}⦄ in
+  let s5 : s3 = direct_named key in
+  let s6 = ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((s4 s5 (record { 0 = r; 1 = item })) × Reading-Claim
+  item)) in
+  let s7 = PrintedAt key r in
+  let s8 = TitleAt key r in
+  let s9 = ◌∨₁◌ {0, 0} s7 s8 in
+  let s10 = ◌∨₁◌ {0, 0} s6 s9 in
+  let s11 = (List-inst_membership {0} {α = s2}).mem in
+  let s12 : Bible-Register-Reading → Ω = λ item. Andᵖ (s11 s5 (record { 0 = r; 1 = item })) item.claim in
+  let s13 : Ω = Existsᵖ {0} Bible-Register-Reading s12 in
+  let s14 : Ω = PrintedAtᵖ key r in
+  let s15 : Ω = TitleAtᵖ key r in
+  let s16 : Ω = Orᵖ s14 s15 in
+  let s17 = El s13 in
+  let s18 = El s16 in
+  let s19 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library key) r in
+  (λ h. Bool-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bool} s1 t → s10} s1 (λ h1. (coe 1 0 (i. ◌≡◌ {0}
+  {A = Bool} s1 (h1 i) → s10) (λ h2. ∨ᵖ_elim {0, 0} s13 s16 s6 s9 (λ x. ∃ᵖ_elim {0, 0} Bible-Register-Reading
+  s12 (λ item. (s4 s5 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x1.
+  let s20 : Ω = s11 s5 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s20 item.claim x1 }, record { out = ∧ᵖ_right s20 item.claim x1 })) x) (λ x. ∨ᵖ_elim {0, 0}
+  s14 s15 s7 s8 (λ x1. record { out = x1 }) (λ x1. record { out = x1 }) x) (∨ᵖ_intro {0, 0} s13 s16 s17 s18
+  (λ x. x) (λ x. x) (Or-inr {a = s13} {b = s16} (∨ᵖ_intro {0, 0} s14 s15 s7 s8 (λ x. x.out) (λ x. x.out)
+  ((lexical_iff key r).0 (h, h2))))))) (λ _. s1)) (λ h1. (coe 1 0 (i. ◌≡◌ {0} {A = Bool} s1 (h1 i) → s10)
+  (λ h2. ∨ᵖ_elim {0, 0} s13 s16 s6 s9 (λ x. ∃ᵖ_elim {0, 0} Bible-Register-Reading s12 (λ item. (s4 s5
+  (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x1.
+  let s20 : Ω = s11 s5 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s20 item.claim x1 }, record { out = ∧ᵖ_right s20 item.claim x1 })) x) (λ x. ∨ᵖ_elim {0, 0}
+  s14 s15 s7 s8 (λ x1. record { out = x1 }) (λ x1. record { out = x1 }) x) (∨ᵖ_intro {0, 0} s13 s16 s17 s18
+  (λ x. x) (λ x. x) (Or-inl {a = s13} {b = s16} (∃ᵖ_intro {0, 0} Bible-Register-Reading s12 (λ item. (s4
+  s5 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x. ∧ᵖ_intro (s11 s5 (record { 0 = r; 1 = item }))
+  item.claim x.0.out x.1.out) ((subject_coverage {key = key} h2 r).0 h)))))) (λ _. s1)) (λ _. s1), λ a. or_rec {0, 0, 0}
+  s6 s9 s19 (λ x _ _. x) a (λ h. ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s4 s5 (record { 0 = r; 1 = item })) ×
+  Reading-Claim item) s19 (λ x _ _. x) h (λ item h1. ((direct_named_iff key r item).0 h1.0).0)) (λ other. ((lexical_iff
+  key r).1 other).0))
+
+pub argument_iff : (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading} ⦃i = List-inst_membership {0}
+    {α = Bible-Register-Reading}⦄ (arguments r) item) × Reading-Claim item))) (∥◌∥₁ {0} ((v : Verse) ×
+    ◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library r) (Option-some-con v)))
+argument_iff r =
+  let s1 = Option {0} Verse in
+  let s2 : s1 = lookup Bible-Canon-library r in
+  let s3 : Verse → Ω = λ v. Eqᵖ {0} s1 s2 (Option-some-con v) in
+  let s4 = Bible-Register-Reading → Ω in
+  let s5 = List {0} Bible-Register-Reading in
+  let s6 : Membership {0, 0} Bible-Register-Reading s5 = List-inst_membership {0} {α = Bible-Register-Reading} in
+  let s7 : s5 = arguments r in
+  let s8 : s4 = λ item. Andᵖ (s6.mem s7 item) item.claim in
+  let s9 : Ω = Existsᵖ {0} Bible-Register-Reading s8 in
+  let s10 : Ω = Existsᵖ {0} Verse s3 in
+  let s11 : s5 = Bible-Register-readings Bible-Register-table r in
+  let s12 : s4 = λ item. Andᵖ (s6.mem s11 item) item.claim in
+  let s13 : Ω = Existsᵖ {0} Bible-Register-Reading s12 in
+  let s14 = Prod {0, 0} Bible-Canon-Ref Verse in
+  let s15 = List {0} s14 in
+  let s16 : s15 = Bible-Canon-rows Bible-Canon-library in
+  let s17 : Verse → Ω = λ v. (List-inst_membership {0} {α = s14}).mem s16 (record { 0 = r; 1 = v }) in
+  let s18 = Membership-mem {0, 0} {α = s14} {γ = s15} ⦃i = List-inst_membership {0} {α = s14}⦄ in
+  let s19 = Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = s5} ⦃i = s6⦄ in
+  let s20 = coe 1 0 (i. El (Iffᵖ ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s13 (Existsᵖ {0} Verse (funext {0, 0}
+  {α = Verse} {β = λ _. Ω} {f = s17} {g = s3} (argument_iff-simp_1_2 Bible-Canon-library r) i1))) (propext {a = s13}
+  {b = Existsᵖ {0} Verse s17} (λ x. ∃ᵖ_intro {0, 0} Verse s17 (λ v. s18 s16 (record { 0 = r; 1 = v })) (λ _ x1. x1.out)
+  ((readings_iff Bible-Register-table Bible-Canon-library Bible-Register-aligned r).0 (∃ᵖ_elim {0, 0} Bible-Register-Reading
+  s12 (λ item. (s19 s11 item) × Reading-Claim item) (λ item x1.
+  let s21 : Ω = s6.mem s11 item in
+  (record { out = ∧ᵖ_left s21 item.claim x1 }, record { out = ∧ᵖ_right s21 item.claim x1 })) x)), λ x. ∃ᵖ_intro {0, 0}
+  Bible-Register-Reading s12 (λ item. (s19 s11 item) × Reading-Claim item) (λ item x1. ∧ᵖ_intro (s6.mem s11
+  item) item.claim x1.0.out x1.1.out) ((readings_iff Bible-Register-table Bible-Canon-library Bible-Register-aligned
+  r).1 (∃ᵖ_elim {0, 0} Verse s17 (λ v. s18 s16 (record { 0 = r; 1 = v })) (λ v x1. record { out = x1 }) x)))))
+  i) s10)) (coe 1 0 (i. El (iff_self s10 i)) ⊤ᵖ_intro) in
+  (λ x. ∃ᵖ_elim {0, 0} Verse s3 (λ v. ◌≡◌ {0} {A = s1} s2 (Option-some-con v)) (λ v. ≡ᵖ_elim {0}
+  s1 (Option-coded {0} {α = Verse} ⦃cα = Verse-coded⦄) s2 (Option-some-con v)) (↔ᵖ_mp s9 s10 s20 (∃ᵖ_intro {0, 0}
+  Bible-Register-Reading s8 (λ item. (s19 s7 item) × Reading-Claim item) (λ item x1. ∧ᵖ_intro (s6.mem s7
+  item) item.claim x1.0.out x1.1.out) x)), λ x. ∃ᵖ_elim {0, 0} Bible-Register-Reading s8 (λ item. (s19 s7
+  item) × Reading-Claim item) (λ item x1.
+  let s21 : Ω = s6.mem s7 item in
+  (record { out = ∧ᵖ_left s21 item.claim x1 }, record { out = ∧ᵖ_right s21 item.claim x1 })) (↔ᵖ_mpr
+  s9 s10 s20 (∃ᵖ_intro {0, 0} Verse s3 (λ v. ◌≡◌ {0} {A = s1} s2 (Option-some-con v)) (λ v. ≡ᵖ_intro {0}
+  s1 s2 (Option-some-con v)) x)))
+
+pub maritime_coverage : (topic' : Topic) (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄
+    (maritime topic') (record { 0 = r; 1 = item })) × Reading-Claim item))) (Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_water
+    Bible-Canon-library topic') r)
+maritime_coverage topic' r =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = Membership-mem {0, 0} {α = s1} {γ = List {0} s1} ⦃i = List-inst_membership {0} {α = s1}⦄ in
+  let s3 = (item : Bible-Register-Reading) × ((s2 (maritime topic') (record { 0 = r; 1 = item })) × Reading-Claim
+  item) in
+  let s4 = ∥◌∥₁ {0} s3 in
+  let s5 = trunc-prop {0} s3 in
+  (λ a. ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s2 (maritime topic') (record { 0 = r; 1 = item })) ×
+  Reading-Claim item) (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_water Bible-Canon-library topic') r) (λ x _ _. x) a (λ item h. ((maritime_iff
+  topic' r item).0 h.0).0), λ h. ex_rec {0, 0, 0} Verse (λ v. (◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library
+  r) (Option-some-con v)) × Membership-mem {0, 0} {α = Topic} {γ = List {0} Topic} ⦃i = List-inst_membership {0}
+  {α = Topic}⦄ v.waters topic') s4 s5 ((mem-by_water Bible-Canon-library topic' r).0 h) (λ line h1. ex_rec {0, 0, 0}
+  Bible-Register-Reading (λ item. (Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+  ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (arguments r) item) × Reading-Claim item) s4
+  s5 ((argument_iff r).1 (∣◌∣₁ (line, h1.0))) (λ item h2. ∣◌∣₁ (item, ((maritime_iff topic' r item).1
+  (h, h2.0), h2.1)))))
+
+pub named_coverage : (key : Bible-Canon-Key) (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄
+    (Bible-Register-named key) (record { 0 = r; 1 = item })) × Reading-Claim item))) (Membership-mem {0, 0} {α = Bible-Canon-Ref}
+    {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name
+    Bible-Canon-library key) r)
+named_coverage key r =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = List {0} s1 in
+  let s3 = Membership-mem {0, 0} {α = s1} {γ = s2} ⦃i = List-inst_membership {0} {α = s1}⦄ in
+  let s4 : s2 = Bible-Register-named key in
+  let s5 = (item : Bible-Register-Reading) × ((s3 s4 (record { 0 = r; 1 = item })) × Reading-Claim item) in
+  let s6 = ∥◌∥₁ {0} s5 in
+  let s7 = trunc-prop {0} s5 in
+  (λ a. ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s3 s4 (record { 0 = r; 1 = item })) × Reading-Claim
+  item) (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library key) r) (λ x _ _. x) a (λ item h. ((named_iff
+  key r item).0 h.0).0), λ h. ex_rec {0, 0, 0} Verse (λ v. (◌≡◌ {0} {A = Option {0} Verse} (lookup Bible-Canon-library
+  r) (Option-some-con v)) × Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = List {0} Bible-Canon-Key} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Key}⦄ v.names key) s6 s7 ((mem-by_name Bible-Canon-library key r).0 h) (λ line h1. ex_rec {0, 0, 0}
+  Bible-Register-Reading (λ item. (Membership-mem {0, 0} {α = Bible-Register-Reading} {γ = List {0} Bible-Register-Reading}
+  ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ (arguments r) item) × Reading-Claim item) s6
+  s7 ((argument_iff r).1 (∣◌∣₁ (line, h1.0))) (λ item h2. ∣◌∣₁ (item, ((named_iff key r item).1
+  (h, h2.0), h2.1)))))
+
+abbrev pub direct_at_water-eq_1 : (key : Bible-Canon-Key) (topic' : Topic) → ◌≡◌ {0} {A = closed-5d49204b28da}
+    (direct_at_water key topic') (List-filter {0} {α = closed-ae8fd4b6f6ef} ⦃cα = Prod-coded {0, 0} Bible-Canon-Ref
+    ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading ⦃cβ = Bible-Register-Reading-coded⦄⦄ (λ hit. Bool-beq
+    (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄⦄
+    key hit.1.keys) true) (named_at_water key topic'))
+direct_at_water-eq_1 key topic' = λ _. direct_at_water key topic'
+
+pub episode_subject_coverage : {key : Bible-Canon-Key} (hk : ◌≡◌ {0} {A = Bool} (Key-is_subject key) true)
+    {passage : List {0} Bible-Canon-Ref} (hp : Membership-mem {0, 0} {α = List {0} Bible-Canon-Ref} {γ = List {0}
+    (List {0} Bible-Canon-Ref)} ⦃i = List-inst_membership {0} {α = List {0} Bible-Canon-Ref}⦄ episodes passage)
+    {r : Bible-Canon-Ref} (hr : Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ passage r) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library
+    key) r) (∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref
+    Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_at_water key Topic-story_passages-con)
+    (record { 0 = r; 1 = item })) × Reading-Claim item)))
+episode_subject_coverage {key} hk {passage} hp {r} hr =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = (List-inst_membership {0} {α = s1}).mem in
+  let s3 = List {0} s1 in
+  let s4 : s3 = direct_at_water key Topic-story_passages-con in
+  let s5 : Bible-Register-Reading → Ω = λ item. Andᵖ (s2 s4 (record { 0 = r; 1 = item })) item.claim in
+  let s6 = Membership-mem {0, 0} {α = s1} {γ = s3} ⦃i = List-inst_membership {0} {α = s1}⦄ in
+  let s7 = List {0} Bible-Canon-Ref in
+  let s8 : Membership {0, 0} Bible-Canon-Ref s7 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s9 : s7 = Bible-Canon-by_name Bible-Canon-library key in
+  let s10 : Ω = s8.mem s9 r in
+  let s11 : Ω = Existsᵖ {0} Bible-Register-Reading s5 in
+  let s12 = λ (a : Ω) (b : Ω). propext {a = a} {b = b} in
+  let s13 : s7 = at_water Bible-Canon-library key Topic-story_passages-con in
+  let s14 : Ω = s8.mem s13 r in
+  let s15 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s7} ⦃i = s8⦄ in
+  let s16 = s15 s13 r in
+  let s17 : ◌↔◌ {0, 0} s16 (∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((s6 s4 (record { 0 = r;
+  1 = item })) × Reading-Claim item))) = subject_water_coverage {key = key} hk Topic-story_passages-con r in
+  let s18 : s7 = Bible-Canon-by_water Bible-Canon-library Topic-story_passages-con in
+  let s19 : Ω = s8.mem s18 r in
+  let s20 : Ω = Andᵖ s10 s19 in
+  let s21 : ◌↔◌ {0, 0} s16 ((s15 s9 r) × s15 s18 r) = same_verse Bible-Canon-library key Topic-story_passages-con
+  r in
+  let s22 = El s10 in
+  let s23 : ◌↔◌ {0, 0} (s22 × El s19) s22 = and_iff_left s19 s10 ((episode_tag passage hp).1 r hr).out in
+  let s24 = coe 0 1 (i. El (Iffᵖ s10 (s12 s14 s11 (λ x. ∃ᵖ_intro {0, 0} Bible-Register-Reading s5 (λ item. (s6
+  s4 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x1. ∧ᵖ_intro (s2 s4 (record { 0 = r; 1 = item }))
+  item.claim x1.0.out x1.1.out) (s17.0 (record { out = x })), λ x. (s17.1 (∃ᵖ_elim {0, 0} Bible-Register-Reading
+  s5 (λ item. (s6 s4 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x1.
+  let s25 : Ω = s2 s4 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s25 item.claim x1 }, record { out = ∧ᵖ_right s25 item.claim x1 })) x)).out) i)))
+  (coe 1 0 (i. El (Iffᵖ s10 (s12 s14 s20 (λ x.
+  let s25 = s21.0 (record { out = x }) in
+  ∧ᵖ_intro s10 s19 s25.0.out s25.1.out, λ x. (s21.1 (record { out = ∧ᵖ_left s10 s19 x }, record { out = ∧ᵖ_right
+  s10 s19 x })).out) i))) (coe 1 0 (i. El (Iffᵖ s10 (s12 s20 s10 (λ x. s23.0 (∧ᵖ_left s10 s19 x, ∧ᵖ_right
+  s10 s19 x), λ x.
+  let s25 = s23.1 x in
+  ∧ᵖ_intro s10 s19 s25.0 s25.1) i))) (↔ᵖ_intro s10 s10 (Iff-rfl {a = s10}).0 (Iff-rfl {a = s10}).1))) in
+  (λ x. ∃ᵖ_elim {0, 0} Bible-Register-Reading s5 (λ item. (s6 s4 (record { 0 = r; 1 = item })) × Reading-Claim
+  item) (λ item x1.
+  let s25 : Ω = s2 s4 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s25 item.claim x1 }, record { out = ∧ᵖ_right s25 item.claim x1 })) (↔ᵖ_mp
+  s10 s11 s24 x.out), λ x. record { out = ↔ᵖ_mpr s10 s11 s24 (∃ᵖ_intro {0, 0} Bible-Register-Reading s5
+  (λ item. (s6 s4 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x1. ∧ᵖ_intro (s2 s4 (record {
+  0 = r; 1 = item })) item.claim x1.0.out x1.1.out) x) })
+
+pub destination_on_board :
+    let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+    let s2 = List {0} s1 in
+    let s3 = Membership-mem {0, 0} {α = s1} {γ = s2} ⦃i = List-inst_membership {0} {α = s1}⦄ in
+    let s4 : s2 = direct_at_water Key-jonah Topic-ships_&_boats-con in
+    let s5 : Char = Char-of_nat 105 in
+    let s6 : Char = Char-of_nat 101 in
+    let s7 : String = String-of_list (List-cons-con (Char-of_nat 66) (List-cons-con s5 (List-cons-con (Char-of_nat
+    98) (List-cons-con (Char-of_nat 108) (List-cons-con s6 List-nil-con))))) in
+    let s8 : Char = Char-of_nat 97 in
+    let s9 : Char = Char-of_nat 115 in
+    let s10 : Char = Char-of_nat 116 in
+    let s11 : Char = Char-of_nat 110 in
+    let s12 = Bool → Entry in
+    let s13 = Person → Bool → Ω in
+    let s14 : s12 → Ω = λ route. Existsᵖ {0} s13 (λ aboard. Andᵖ (Eqᵖ {0} Entry (route true) Bible-Catalog-tarshish)
+    (Andᵖ (Eqᵖ {0} Entry (route false) Bible-Catalog-tarshish) (Andᵖ (aboard Bible-Catalog-jonah true) (Notᵖ
+    (aboard Bible-Catalog-jonah false))))) in
+    (s3 s4 (record { 0 = record { book = Book-jon-con; chapter = 1; verse = 3 }; 1 = Bible-Register-evidence (Name-mk_str3
+    s7 (String-of_list (List-cons-con (Char-of_nat 83) (List-cons-con (Char-of_nat 104) (List-cons-con s5 (List-cons-con
+    (Char-of_nat 112) (List-cons-con (Char-of_nat 78) (List-cons-con s8 (List-cons-con (Char-of_nat 109) (List-cons-con
+    s6 (List-cons-con s9 List-nil-con)))))))))) (String-of_list (List-cons-con (Char-of_nat 100) (List-cons-con
+    s6 (List-cons-con s9 (List-cons-con s10 (List-cons-con s5 (List-cons-con s11 (List-cons-con s8 (List-cons-con
+    s10 (List-cons-con s5 (List-cons-con (Char-of_nat 111) (List-cons-con s11 List-nil-con))))))))))))) (List-cons-con
+    (Key-entry-con Bible-Catalog-tarshish) (List-cons-con (Key-person-con (String-of_list (List-cons-con (Char-of_nat
+    106) (List-cons-con (Char-of_nat 111) (List-cons-con s11 (List-cons-con s8 (List-cons-con (Char-of_nat 104)
+    List-nil-con)))))) Bible-Catalog-jonah) List-nil-con)) List-nil-con {P = Existsᵖ {0} s12 s14} (∃ᵖ_intro {0, 0}
+    s12 s14 (λ route. ∥◌∥₁ {0} ((aboard : s13) × ((◌≡◌ {0} {A = Entry} (route true) Bible-Catalog-tarshish) ×
+    ((◌≡◌ {0} {A = Entry} (route false) Bible-Catalog-tarshish) × ((El (aboard Bible-Catalog-jonah true)) ×
+    (El (aboard Bible-Catalog-jonah false) → ⊥)))))) (λ route x.
+    let s15 : Ω = Eqᵖ {0} Entry (route true) Bible-Catalog-tarshish in
+    let s16 : Ω = Eqᵖ {0} Entry (route false) Bible-Catalog-tarshish in
+    ∃ᵖ_intro {0, 0} s13 (λ aboard. Andᵖ s15 (Andᵖ s16 (Andᵖ (aboard Bible-Catalog-jonah true) (Notᵖ
+    (aboard Bible-Catalog-jonah false))))) (λ aboard. (◌≡◌ {0} {A = Entry} (route true) Bible-Catalog-tarshish) ×
+    ((◌≡◌ {0} {A = Entry} (route false) Bible-Catalog-tarshish) × ((El (aboard Bible-Catalog-jonah true)) ×
+    (El (aboard Bible-Catalog-jonah false) → ⊥)))) (λ aboard x1.
+    let s17 : Ω = aboard Bible-Catalog-jonah true in
+    let s18 : Ω = aboard Bible-Catalog-jonah false in
+    let s19 : Ω = Notᵖ s18 in
+    let s20 : Ω = Andᵖ s17 s19 in
+    ∧ᵖ_intro s15 (Andᵖ s16 s20) (≡ᵖ_intro {0} Entry (route true) Bible-Catalog-tarshish x1.0) (∧ᵖ_intro
+    s16 s20 (≡ᵖ_intro {0} Entry (route false) Bible-Catalog-tarshish x1.1.0) (∧ᵖ_intro s17 s19 x1.1.1.0
+    (¬ᵖ_intro s18 x1.1.1.1)))) x) Bible-ShipNames-destination) })) × (s3 s4 (record { 0 = record { book = Book-jon-con;
+    chapter = 1; verse = 3 }; 1 = Bible-Register-evidence (Name-mk_str3 s7 (String-of_list (List-cons-con (Char-of_nat
+    70) (List-cons-con (Char-of_nat 108) (List-cons-con s6 (List-cons-con s6 (List-cons-con s10 (List-cons-con s9
+    List-nil-con))))))) (String-of_list (List-cons-con (Char-of_nat 102) (List-cons-con s8 (List-cons-con (Char-of_nat
+    114) (List-cons-con s6 List-nil-con)))))) List-nil-con List-nil-con {P = Allᵖ {0} Ω (λ paid. Allᵖ {0}
+    Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0}
+    (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger))))))))} (∀ᵖ_intro {0}
+    Ω (λ paid. Allᵖ {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El
+    boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger))))))))
+    (λ paid. ∀ᵖ_intro {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0}
+    (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ
+    danger))))))) (λ boarded.
+    let s15 = El (Andᵖ paid boarded) in
+    ∀ᵖ_intro {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0} (El danger)
+    (λ _. Notᵖ (Allᵖ {0} s15 (λ _. Notᵖ danger)))))) (λ danger.
+    let s16 : Ω = Allᵖ {0} s15 (λ _. Notᵖ danger) in
+    let s17 : Ω = Notᵖ s16 in
+    let s18 : Ω = Allᵖ {0} (El danger) (λ _. s17) in
+    ∀ᵖ_intro {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. s18)) (λ fare. ∀ᵖ_intro {0} (El boarded)
+    (λ _. s18) (λ passage. ∀ᵖ_intro {0} (El danger) (λ _. s17) (λ alarm. ¬ᵖ_intro s16 (λ x. Bible-Fleets-fare
+    paid boarded danger fare passage alarm (λ a. ¬ᵖ_elim danger (∀ᵖ_elim {0} s15 (λ _. Notᵖ danger) x
+    (∧ᵖ_intro paid boarded a.0 a.1))))))))))) }) → ⊥)
+destination_on_board =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = List {0} s1 in
+  let s3 : Membership {0, 0} s1 s2 = List-inst_membership {0} {α = s1} in
+  let s4 = Membership-mem {0, 0} {α = s1} {γ = s2} ⦃i = s3⦄ in
+  let s5 = List {0} Char in
+  let s6 : Char = Char-of_nat 105 in
+  let s7 : Char = Char-of_nat 108 in
+  let s8 : Char = Char-of_nat 101 in
+  let s9 : String = String-of_list (List-cons-con (Char-of_nat 66) (List-cons-con s6 (List-cons-con (Char-of_nat
+  98) (List-cons-con s7 (List-cons-con s8 List-nil-con))))) in
+  let s10 : Char = Char-of_nat 83 in
+  let s11 : Char = Char-of_nat 104 in
+  let s12 : Char = Char-of_nat 97 in
+  let s13 : Char = Char-of_nat 109 in
+  let s14 : Char = Char-of_nat 115 in
+  let s15 : s5 = List-cons-con s8 (List-cons-con s14 List-nil-con) in
+  let s16 : Char = Char-of_nat 116 in
+  let s17 : Char = Char-of_nat 110 in
+  let s18 : Char = Char-of_nat 111 in
+  let s19 : s5 = List-cons-con s16 (List-cons-con s6 (List-cons-con s18 (List-cons-con s17 List-nil-con))) in
+  let s20 = List {0} Bible-Canon-Key in
+  let s21 : s5 = List-cons-con s18 (List-cons-con s17 (List-cons-con s12 (List-cons-con s11 List-nil-con))) in
+  let s22 : Bible-Canon-Key = Key-person-con (String-of_list (List-cons-con (Char-of_nat 106) s21)) Bible-Catalog-jonah in
+  let s23 = Bool → Entry in
+  let s24 = Person → Bool → Ω in
+  let s25 : s23 → Ω = λ route. Existsᵖ {0} s24 (λ aboard. Andᵖ (Eqᵖ {0} Entry (route true) Bible-Catalog-tarshish)
+  (Andᵖ (Eqᵖ {0} Entry (route false) Bible-Catalog-tarshish) (Andᵖ (aboard Bible-Catalog-jonah true) (Notᵖ
+  (aboard Bible-Catalog-jonah false))))) in
+  let s26 : Bible-Register-Reading = Bible-Register-evidence (Name-mk_str3 s9 (String-of_list (List-cons-con s10
+  (List-cons-con s11 (List-cons-con s6 (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat 78) (List-cons-con
+  s12 (List-cons-con s13 s15)))))))) (String-of_list (List-cons-con (Char-of_nat 100) (List-cons-con s8 (List-cons-con
+  s14 (List-cons-con s16 (List-cons-con s6 (List-cons-con s17 (List-cons-con s12 s19))))))))) (List-cons-con (Key-entry-con
+  Bible-Catalog-tarshish) (List-cons-con s22 List-nil-con)) List-nil-con {P = Existsᵖ {0} s23 s25} (∃ᵖ_intro {0, 0}
+  s23 s25 (λ route. ∥◌∥₁ {0} ((aboard : s24) × ((◌≡◌ {0} {A = Entry} (route true) Bible-Catalog-tarshish) ×
+  ((◌≡◌ {0} {A = Entry} (route false) Bible-Catalog-tarshish) × ((El (aboard Bible-Catalog-jonah true)) ×
+  (El (aboard Bible-Catalog-jonah false) → ⊥)))))) (λ route x.
+  let s27 : Ω = Eqᵖ {0} Entry (route true) Bible-Catalog-tarshish in
+  let s28 : Ω = Eqᵖ {0} Entry (route false) Bible-Catalog-tarshish in
+  ∃ᵖ_intro {0, 0} s24 (λ aboard. Andᵖ s27 (Andᵖ s28 (Andᵖ (aboard Bible-Catalog-jonah true) (Notᵖ (aboard
+  Bible-Catalog-jonah false))))) (λ aboard. (◌≡◌ {0} {A = Entry} (route true) Bible-Catalog-tarshish) ×
+  ((◌≡◌ {0} {A = Entry} (route false) Bible-Catalog-tarshish) × ((El (aboard Bible-Catalog-jonah true)) ×
+  (El (aboard Bible-Catalog-jonah false) → ⊥)))) (λ aboard x1.
+  let s29 : Ω = aboard Bible-Catalog-jonah true in
+  let s30 : Ω = aboard Bible-Catalog-jonah false in
+  let s31 : Ω = Notᵖ s30 in
+  let s32 : Ω = Andᵖ s29 s31 in
+  ∧ᵖ_intro s27 (Andᵖ s28 s32) (≡ᵖ_intro {0} Entry (route true) Bible-Catalog-tarshish x1.0) (∧ᵖ_intro
+  s28 s32 (≡ᵖ_intro {0} Entry (route false) Bible-Catalog-tarshish x1.1.0) (∧ᵖ_intro s29 s31 x1.1.1.0 (¬ᵖ_intro
+  s30 x1.1.1.1)))) x) Bible-ShipNames-destination) in
+  let s27 : s1 = record { 0 = record { book = Book-jon-con; chapter = 1; verse = 3 }; 1 = s26 } in
+  let s28 : Coded {0} s1 = Prod-coded {0, 0} Bible-Canon-Ref ⦃cα = Bible-Canon-Ref-coded⦄ Bible-Register-Reading
+  ⦃cβ = Bible-Register-Reading-coded⦄ in
+  let s29 : BEq {0} Bible-Canon-Key = inst_b_eq_of_decidable_eq {0} {α = Bible-Canon-Key} ⦃i1 = inst_decidable_eq_key⦄ in
+  let s30 : s1 → Bool = λ hit. Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s29⦄ Key-jonah hit.1.keys)
+  true in
+  let s31 : s2 = named_at_water Key-jonah Topic-ships_&_boats-con in
+  let s32 : s2 = List-filter {0} {α = s1} ⦃cα = s28⦄ s30 s31 in
+  let s33 : Ω = s3.mem s31 s27 in
+  let s34 : s20 = s26.keys in
+  let s35 : Bool = Bool-beq (List-elem {0} {α = Bible-Canon-Key} ⦃i1 = s29⦄ Key-jonah s34) true in
+  let s36 : Ω = Eqᵖ {0} Bool s35 true in
+  let s37 = s4 s31 s27 in
+  let s38 : ◌↔◌ {0, 0} (s4 s32 s27) (s37 × ◌≡◌ {0} {A = Bool} s35 true) = List-mem-filter {0} s1 s28
+  s30 s31 s27 in
+  let s39 : Membership {0, 0} Bible-Canon-Key s20 = List-inst_membership {0} {α = Bible-Canon-Key} in
+  let s40 = Membership-mem {0, 0} {α = Bible-Canon-Key} {γ = s20} ⦃i = s39⦄ s34 Key-jonah in
+  let s41 = List {0} Bible-Register-Reading in
+  let s42 = λ (y : Bible-Register-Reading) (a : Bible-Register-Reading) (l : s41). List-mem-cons_of_mem {0} Bible-Register-Reading
+  y a l in
+  let s43 = Array {0} Bundle in
+  let s44 : Array {0} s43 = Bible-Register-table Book-jon-con in
+  let s45 : s43 = Array-get_internal {0} {α = s43} ⦃cα = Array-coded {0} {α = Bundle} ⦃cα = Bundle-coded⦄⦄
+  s44 0 (record { out = (Nat-dec_lt 0 (Array-size {0} {α = s43} s44)).reflects_decide.out }) in
+  let s46 : Bundle = Array-get_internal {0} {α = Bundle} ⦃cα = Bundle-coded⦄ s45 2 (record { out = (Nat-dec_lt
+  2 (Array-size {0} {α = Bundle} s45)).reflects_decide.out }) in
+  let s47 : Char = Char-of_nat 114 in
+  let s48 : Char = Char-of_nat 99 in
+  let s49 : s5 = List-cons-con s16 (List-cons-con s14 List-nil-con) in
+  let s50 = Person → Entry → Ω in
+  let s51 : Bible-Register-Reading = Bible-Register-evidence (Name-mk_str3 s9 (String-of_list (List-cons-con s10
+  (List-cons-con s11 (List-cons-con s6 (List-cons-con (Char-of_nat 112) (List-cons-con (Char-of_nat 65) (List-cons-con
+  s48 (List-cons-con s48 (List-cons-con s18 (List-cons-con (Char-of_nat 117) (List-cons-con s17 s49))))))))))) (String-of_list
+  (List-cons-con s7 (List-cons-con s18 (List-cons-con s16 List-nil-con))))) (List-cons-con s22 (List-cons-con (Key-entry-con
+  joppa) (List-cons-con (Key-entry-con hebrews) List-nil-con))) List-nil-con {P = Allᵖ {0} Person (λ a. Allᵖ {0}
+  s50 (λ boarded. Allᵖ {0} s50 (λ identifies'. Allᵖ {0} (El (Eqᵖ {0} Person a Bible-Catalog-jonah)) (λ _. Allᵖ {0}
+  (El (boarded Bible-Catalog-jonah joppa)) (λ _. Allᵖ {0} (El (identifies' Bible-Catalog-jonah hebrews)) (λ _. Andᵖ
+  (boarded a joppa) (identifies' a hebrews)))))))} (∀ᵖ_intro {0} Person (λ a. Allᵖ {0} s50 (λ boarded. Allᵖ {0}
+  s50 (λ identifies'. Allᵖ {0} (El (Eqᵖ {0} Person a Bible-Catalog-jonah)) (λ _. Allᵖ {0} (El (boarded Bible-Catalog-jonah
+  joppa)) (λ _. Allᵖ {0} (El (identifies' Bible-Catalog-jonah hebrews)) (λ _. Andᵖ (boarded a joppa) (identifies'
+  a hebrews))))))) (λ a.
+  let s52 = El (Eqᵖ {0} Person a Bible-Catalog-jonah) in
+  ∀ᵖ_intro {0} s50 (λ boarded. Allᵖ {0} s50 (λ identifies'. Allᵖ {0} s52 (λ _. Allᵖ {0} (El (boarded
+  Bible-Catalog-jonah joppa)) (λ _. Allᵖ {0} (El (identifies' Bible-Catalog-jonah hebrews)) (λ _. Andᵖ (boarded
+  a joppa) (identifies' a hebrews)))))) (λ boarded.
+  let s53 = El (boarded Bible-Catalog-jonah joppa) in
+  ∀ᵖ_intro {0} s50 (λ identifies'. Allᵖ {0} s52 (λ _. Allᵖ {0} s53 (λ _. Allᵖ {0} (El (identifies'
+  Bible-Catalog-jonah hebrews)) (λ _. Andᵖ (boarded a joppa) (identifies' a hebrews))))) (λ identifies'.
+  let s54 = El (identifies' Bible-Catalog-jonah hebrews) in
+  let s55 : Ω = Andᵖ (boarded a joppa) (identifies' a hebrews) in
+  let s56 : Ω = Allᵖ {0} s54 (λ _. s55) in
+  ∀ᵖ_intro {0} s52 (λ _. Allᵖ {0} s53 (λ _. s56)) (λ choice. ∀ᵖ_intro {0} s53 (λ _. s56) (λ port. ∀ᵖ_intro {0}
+  s54 (λ _. s55) (λ reply.
+  let s57 = Bible-ShipAccounts-lot a boarded identifies' (≡ᵖ_elim {0} Person Person-coded a Bible-Catalog-jonah
+  choice) port reply in
+  ∧ᵖ_intro (boarded a joppa) (identifies' a hebrews) s57.0 s57.1))))))) in
+  let s52 = ◌≢ᵖ◌ {0} {A = Person} in
+  let s53 = ◌≢ᵖ◌ {0} {A = Entry} in
+  let s54 : Ω = s53 Bible-Catalog-nineveh Bible-Catalog-tarshish in
+  let s55 = Person → ℕ → Entry in
+  let s56 : s41 = List-cons-con (Bible-Register-evidence (Name-mk_str3 s9 (String-of_list (List-cons-con s10 (List-cons-con
+  s16 (List-cons-con s18 (List-cons-con s47 (List-cons-con s13 (List-cons-con (Char-of_nat 87) (List-cons-con s6
+  (List-cons-con s16 (List-cons-con s17 (List-cons-con s8 (List-cons-con s14 (List-cons-con s14 s15)))))))))))))
+  (String-of_list (List-cons-con s48 (List-cons-con s11 (List-cons-con s12 (List-cons-con s47 (List-cons-con (Char-of_nat
+  103) (List-cons-con s8 List-nil-con)))))))) (List-cons-con s22 (List-cons-con (Key-entry-con Bible-Catalog-nineveh)
+  (List-cons-con (Key-entry-con Bible-Catalog-tarshish) (List-cons-con (Key-person-con (String-of_list (List-cons-con
+  s12 (List-cons-con s13 (List-cons-con s6 (List-cons-con s16 (List-cons-con s16 (List-cons-con s12 (List-cons-con
+  s6 List-nil-con)))))))) amittai) List-nil-con)))) List-nil-con {P = Allᵖ {0} s50 (λ sent. Allᵖ {0} s50 (λ boarded. Allᵖ {0}
+  (El (sent Bible-Catalog-jonah Bible-Catalog-nineveh)) (λ _. Allᵖ {0} (El (boarded Bible-Catalog-jonah Bible-Catalog-tarshish))
+  (λ _. Existsᵖ {0} Person (λ p. Andᵖ (s52 p amittai) (Andᵖ (sent p Bible-Catalog-nineveh) (Andᵖ (boarded
+  p Bible-Catalog-tarshish) s54)))))))} (∀ᵖ_intro {0} s50 (λ sent. Allᵖ {0} s50 (λ boarded. Allᵖ {0} (El
+  (sent Bible-Catalog-jonah Bible-Catalog-nineveh)) (λ _. Allᵖ {0} (El (boarded Bible-Catalog-jonah Bible-Catalog-tarshish))
+  (λ _. Existsᵖ {0} Person (λ p. Andᵖ (s52 p amittai) (Andᵖ (sent p Bible-Catalog-nineveh) (Andᵖ (boarded
+  p Bible-Catalog-tarshish) s54))))))) (λ sent.
+  let s57 = El (sent Bible-Catalog-jonah Bible-Catalog-nineveh) in
+  ∀ᵖ_intro {0} s50 (λ boarded. Allᵖ {0} s57 (λ _. Allᵖ {0} (El (boarded Bible-Catalog-jonah Bible-Catalog-tarshish))
+  (λ _. Existsᵖ {0} Person (λ p. Andᵖ (s52 p amittai) (Andᵖ (sent p Bible-Catalog-nineveh) (Andᵖ (boarded
+  p Bible-Catalog-tarshish) s54)))))) (λ boarded.
+  let s58 = El (boarded Bible-Catalog-jonah Bible-Catalog-tarshish) in
+  let s59 : Person → Ω = λ p. Andᵖ (s52 p amittai) (Andᵖ (sent p Bible-Catalog-nineveh) (Andᵖ (boarded
+  p Bible-Catalog-tarshish) s54)) in
+  let s60 : Ω = Existsᵖ {0} Person s59 in
+  ∀ᵖ_intro {0} s57 (λ _. Allᵖ {0} s58 (λ _. s60)) (λ order. ∀ᵖ_intro {0} s58 (λ _. s60) (λ flight. ∃ᵖ_intro {0, 0}
+  Person s59 (λ p. (◌≡◌ {0} {A = Person} p amittai → ⊥) × ((El (sent p Bible-Catalog-nineveh)) × ((El
+  (boarded p Bible-Catalog-tarshish)) × (◌≡◌ {0} {A = Entry} Bible-Catalog-nineveh Bible-Catalog-tarshish →
+  ⊥)))) (λ p x.
+  let s61 : Ω = sent p Bible-Catalog-nineveh in
+  let s62 : Ω = boarded p Bible-Catalog-tarshish in
+  let s63 : Ω = Andᵖ s62 s54 in
+  ∧ᵖ_intro (s52 p amittai) (Andᵖ s61 s63) (¬ᵖ_intro (Eqᵖ {0} Person p amittai) (λ x1. x.0 (≡ᵖ_elim {0}
+  Person Person-coded p amittai x1))) (∧ᵖ_intro s61 s63 x.1.0 (∧ᵖ_intro s62 s54 x.1.1.0 (¬ᵖ_intro (Eqᵖ {0}
+  Entry Bible-Catalog-nineveh Bible-Catalog-tarshish) (λ x1. x.1.1.1 (≡ᵖ_elim {0} Entry Entry-coded Bible-Catalog-nineveh
+  Bible-Catalog-tarshish x1)))))) (Bible-StormWitnesses-charge sent boarded order flight))))))) (List-cons-con (Bible-Register-evidence
+  (Name-mk_str3 s9 (String-of_list (List-cons-con (Char-of_nat 84) (List-cons-con (Char-of_nat 119) (List-cons-con
+  s18 (List-cons-con (Char-of_nat 87) (List-cons-con s12 (List-cons-con s47 (List-cons-con s17 (List-cons-con s6
+  (List-cons-con s17 (List-cons-con (Char-of_nat 103) (List-cons-con s14 List-nil-con)))))))))))) (String-of_list
+  (List-cons-con s16 (List-cons-con (Char-of_nat 117) (List-cons-con s47 (List-cons-con s17 List-nil-con)))))) (List-cons-con
+  s22 (List-cons-con (Key-entry-con Bible-Catalog-nineveh) (List-cons-con (Key-entry-con Bible-Catalog-tarshish)
+  List-nil-con))) List-nil-con {P = Allᵖ {0} s55 (λ sent.
+  let s57 : Entry = sent Bible-Catalog-jonah 1 in
+  let s58 : Entry = sent Bible-Catalog-jonah 2 in
+  Allᵖ {0} s55 (λ heads.
+  let s59 : Entry = heads Bible-Catalog-jonah 1 in
+  let s60 : Entry = heads Bible-Catalog-jonah 2 in
+  Allᵖ {0} (El (Eqᵖ {0} Entry s57 Bible-Catalog-nineveh)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Entry s58 Bible-Catalog-nineveh))
+  (λ _. Allᵖ {0} (El (Eqᵖ {0} Entry s59 Bible-Catalog-tarshish)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Entry s60
+  Bible-Catalog-nineveh)) (λ _. Andᵖ (Eqᵖ {0} Entry s57 s58) (Andᵖ (s53 s59 s57) (Andᵖ (Eqᵖ {0} Entry
+  s60 s58) (s53 s59 s60)))))))))} (∀ᵖ_intro {0} s55 (λ sent.
+  let s57 : Entry = sent Bible-Catalog-jonah 1 in
+  let s58 : Entry = sent Bible-Catalog-jonah 2 in
+  Allᵖ {0} s55 (λ heads.
+  let s59 : Entry = heads Bible-Catalog-jonah 1 in
+  let s60 : Entry = heads Bible-Catalog-jonah 2 in
+  Allᵖ {0} (El (Eqᵖ {0} Entry s57 Bible-Catalog-nineveh)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Entry s58 Bible-Catalog-nineveh))
+  (λ _. Allᵖ {0} (El (Eqᵖ {0} Entry s59 Bible-Catalog-tarshish)) (λ _. Allᵖ {0} (El (Eqᵖ {0} Entry s60
+  Bible-Catalog-nineveh)) (λ _. Andᵖ (Eqᵖ {0} Entry s57 s58) (Andᵖ (s53 s59 s57) (Andᵖ (Eqᵖ {0} Entry
+  s60 s58) (s53 s59 s60))))))))) (λ sent.
+  let s57 : Entry = sent Bible-Catalog-jonah 1 in
+  let s58 = El (Eqᵖ {0} Entry s57 Bible-Catalog-nineveh) in
+  let s59 : Entry = sent Bible-Catalog-jonah 2 in
+  let s60 = El (Eqᵖ {0} Entry s59 Bible-Catalog-nineveh) in
+  let s61 : Ω = Eqᵖ {0} Entry s57 s59 in
+  ∀ᵖ_intro {0} s55 (λ heads.
+  let s62 : Entry = heads Bible-Catalog-jonah 1 in
+  let s63 : Entry = heads Bible-Catalog-jonah 2 in
+  Allᵖ {0} s58 (λ _. Allᵖ {0} s60 (λ _. Allᵖ {0} (El (Eqᵖ {0} Entry s62 Bible-Catalog-tarshish)) (λ _. Allᵖ {0}
+  (El (Eqᵖ {0} Entry s63 Bible-Catalog-nineveh)) (λ _. Andᵖ s61 (Andᵖ (s53 s62 s57) (Andᵖ (Eqᵖ {0} Entry
+  s63 s59) (s53 s62 s63)))))))) (λ heads.
+  let s62 : Entry = heads Bible-Catalog-jonah 1 in
+  let s63 = El (Eqᵖ {0} Entry s62 Bible-Catalog-tarshish) in
+  let s64 : Entry = heads Bible-Catalog-jonah 2 in
+  let s65 = El (Eqᵖ {0} Entry s64 Bible-Catalog-nineveh) in
+  let s66 : Ω = s53 s62 s57 in
+  let s67 : Ω = Eqᵖ {0} Entry s64 s59 in
+  let s68 : Ω = s53 s62 s64 in
+  let s69 : Ω = Andᵖ s67 s68 in
+  let s70 : Ω = Andᵖ s66 s69 in
+  let s71 : Ω = Andᵖ s61 s70 in
+  let s72 : Ω = Allᵖ {0} s65 (λ _. s71) in
+  let s73 : Ω = Allᵖ {0} s63 (λ _. s72) in
+  ∀ᵖ_intro {0} s58 (λ _. Allᵖ {0} s60 (λ _. s73)) (λ first. ∀ᵖ_intro {0} s60 (λ _. s73) (λ second. ∀ᵖ_intro {0}
+  s63 (λ _. s72) (λ flight. ∀ᵖ_intro {0} s65 (λ _. s71) (λ visit.
+  let s74 = Bible-TwoWarnings-turn sent heads (≡ᵖ_elim {0} Entry Entry-coded s57 Bible-Catalog-nineveh first)
+  (≡ᵖ_elim {0} Entry Entry-coded s59 Bible-Catalog-nineveh second) (≡ᵖ_elim {0} Entry Entry-coded s62 Bible-Catalog-tarshish
+  flight) (≡ᵖ_elim {0} Entry Entry-coded s64 Bible-Catalog-nineveh visit) in
+  let s75 = s74.1 in
+  let s76 = s75.1 in
+  ∧ᵖ_intro s61 s70 (≡ᵖ_intro {0} Entry s57 s59 s74.0) (∧ᵖ_intro s66 s69 (¬ᵖ_intro (Eqᵖ {0} Entry
+  s62 s57) (λ x. s75.0 (≡ᵖ_elim {0} Entry Entry-coded s62 s57 x))) (∧ᵖ_intro s67 s68 (≡ᵖ_intro {0}
+  Entry s64 s59 s76.0) (¬ᵖ_intro (Eqᵖ {0} Entry s62 s64) (λ x. s76.1 (≡ᵖ_elim {0} Entry Entry-coded s62
+  s64 x))))))))))))) List-nil-con) in
+  let s57 : s41 = List-cons-con s26 s56 in
+  let s58 : Ω = s39.mem s34 Key-jonah in
+  let s59 = List-inst_decidable_mem_of_lawful_b_eq {0} {α = Bible-Canon-Key} ⦃cα = Bible-Canon-Key-coded⦄
+  ⦃i1 = s29⦄ ⦃i2 = inst_lawful_b_eq {0} Bible-Canon-Key Bible-Canon-Key-coded inst_decidable_eq_key⦄ in
+  let s60 : Decidable s58 = s59 Key-jonah s34 in
+  let s61 : s37 × s40 = coe 1 0 (i. (s4 (named_at_water-eq_1 Key-jonah Topic-ships_&_boats-con i) s27) × s40)
+  ((mem-on_passages (at_water Bible-Canon-library Key-jonah Topic-ships_&_boats-con) (record { book = Book-jon-con;
+  chapter = 1; verse = 3 }) s26).1 (Bible-Canon-embarkation, s42 s46.first s26 s46.further (s42 (Bible-Register-evidence
+  (Name-mk_str3 s9 (String-of_list (List-cons-con (Char-of_nat 74) s21)) (String-of_list (List-cons-con (Char-of_nat
+  100) (List-cons-con s6 (List-cons-con s47 (List-cons-con s8 (List-cons-con s48 s19))))))) List-nil-con List-nil-con
+  {P = Allᵖ {1} (U {0}) (λ City.
+  let s62 = ◌≢ᵖ◌ {0} {A = City.carrier} in
+  Allᵖ {0} City.carrier (λ nineveh. Allᵖ {0} City.carrier (λ tharsis'. Allᵖ {0} City.carrier (λ first. Allᵖ {0}
+  City.carrier (λ second.
+  let s63 : Ω = Eqᵖ {0} City.carrier second nineveh in
+  Allᵖ {0} (El (s62 tharsis' nineveh)) (λ _. Allᵖ {0} (El (Eqᵖ {0} City.carrier first tharsis')) (λ _. Allᵖ {0}
+  (El s63) (λ _. Andᵖ (s62 first nineveh) (Andᵖ s63 (s62 first second))))))))))} (∀ᵖ_intro {1} (U {0})
+  (λ City.
+  let s62 = ◌≢ᵖ◌ {0} {A = City.carrier} in
+  Allᵖ {0} City.carrier (λ nineveh. Allᵖ {0} City.carrier (λ tharsis'. Allᵖ {0} City.carrier (λ first. Allᵖ {0}
+  City.carrier (λ second.
+  let s63 : Ω = Eqᵖ {0} City.carrier second nineveh in
+  Allᵖ {0} (El (s62 tharsis' nineveh)) (λ _. Allᵖ {0} (El (Eqᵖ {0} City.carrier first tharsis')) (λ _. Allᵖ {0}
+  (El s63) (λ _. Andᵖ (s62 first nineveh) (Andᵖ s63 (s62 first second)))))))))) (λ City.
+  let s62 = ◌≢ᵖ◌ {0} {A = City.carrier} in
+  ∀ᵖ_intro {0} City.carrier (λ nineveh. Allᵖ {0} City.carrier (λ tharsis'. Allᵖ {0} City.carrier (λ first. Allᵖ {0}
+  City.carrier (λ second.
+  let s63 : Ω = Eqᵖ {0} City.carrier second nineveh in
+  Allᵖ {0} (El (s62 tharsis' nineveh)) (λ _. Allᵖ {0} (El (Eqᵖ {0} City.carrier first tharsis')) (λ _. Allᵖ {0}
+  (El s63) (λ _. Andᵖ (s62 first nineveh) (Andᵖ s63 (s62 first second))))))))) (λ nineveh. ∀ᵖ_intro {0}
+  City.carrier (λ tharsis'. Allᵖ {0} City.carrier (λ first. Allᵖ {0} City.carrier (λ second.
+  let s63 : Ω = Eqᵖ {0} City.carrier second nineveh in
+  Allᵖ {0} (El (s62 tharsis' nineveh)) (λ _. Allᵖ {0} (El (Eqᵖ {0} City.carrier first tharsis')) (λ _. Allᵖ {0}
+  (El s63) (λ _. Andᵖ (s62 first nineveh) (Andᵖ s63 (s62 first second)))))))) (λ tharsis'.
+  let s63 = El (s62 tharsis' nineveh) in
+  ∀ᵖ_intro {0} City.carrier (λ first. Allᵖ {0} City.carrier (λ second.
+  let s64 : Ω = Eqᵖ {0} City.carrier second nineveh in
+  Allᵖ {0} s63 (λ _. Allᵖ {0} (El (Eqᵖ {0} City.carrier first tharsis')) (λ _. Allᵖ {0} (El s64) (λ _. Andᵖ
+  (s62 first nineveh) (Andᵖ s64 (s62 first second))))))) (λ first.
+  let s64 = El (Eqᵖ {0} City.carrier first tharsis') in
+  let s65 : Ω = s62 first nineveh in
+  ∀ᵖ_intro {0} City.carrier (λ second.
+  let s66 : Ω = Eqᵖ {0} City.carrier second nineveh in
+  Allᵖ {0} s63 (λ _. Allᵖ {0} s64 (λ _. Allᵖ {0} (El s66) (λ _. Andᵖ s65 (Andᵖ s66 (s62 first second))))))
+  (λ second.
+  let s66 : Ω = Eqᵖ {0} City.carrier second nineveh in
+  let s67 = El s66 in
+  let s68 : Ω = s62 first second in
+  let s69 : Ω = Andᵖ s66 s68 in
+  let s70 : Ω = Andᵖ s65 s69 in
+  let s71 : Ω = Allᵖ {0} s67 (λ _. s70) in
+  ∀ᵖ_intro {0} s63 (λ _. Allᵖ {0} s64 (λ _. s71)) (λ different'. ∀ᵖ_intro {0} s64 (λ _. s71) (λ flight. ∀ᵖ_intro {0}
+  s67 (λ _. s70) (λ visit.
+  let s72 = (let a : (City1 : U {0}) → (nineveh1 : City1.carrier) → (tharsis'1 : City1.carrier) → (first1 : City1.carrier) →
+  (second1 : City1.carrier) →
+  let s73 = ◌≡◌ {0} {A = City1.carrier} second1 nineveh1 in
+  (◌≡◌ {0} {A = City1.carrier} tharsis'1 nineveh1 → ⊥) → ◌≡◌ {0} {A = City1.carrier} first1 tharsis'1 →
+  s73 → (◌≡◌ {0} {A = City1.carrier} first1 nineveh1 → ⊥) × (s73 × (◌≡◌ {0} {A = City1.carrier}
+  first1 second1 → ⊥)) = λ City1. Bible-Jonah-direction City1.carrier in a) City nineveh tharsis' first second
+  (λ x. ¬ᵖ_elim (Eqᵖ {0} City.carrier tharsis' nineveh) different' (≡ᵖ_intro {0} City.carrier tharsis'
+  nineveh x)) (≡ᵖ_elim {0} City.carrier City.coded first tharsis' flight) (≡ᵖ_elim {0} City.carrier City.coded
+  second nineveh visit) in
+  let s73 = s72.1 in
+  ∧ᵖ_intro s65 s69 (¬ᵖ_intro (Eqᵖ {0} City.carrier first nineveh) (λ x. s72.0 (≡ᵖ_elim {0} City.carrier
+  City.coded first nineveh x))) (∧ᵖ_intro s66 s68 (≡ᵖ_intro {0} City.carrier second nineveh s73.0) (¬ᵖ_intro
+  (Eqᵖ {0} City.carrier first second) (λ x. s73.1 (≡ᵖ_elim {0} City.carrier City.coded first second x))))))))))))))
+  s26 (List-cons-con s51 s57) (s42 s51 s26 s57 (List-mem-cons_self {0} Bible-Register-Reading s26 s56)))), record {
+  out = of_decide-eq_true s58 s60 (Eq-refl {0} {α = Bool} s35) }) in
+  let s62 : Bible-Register-Reading = Bible-Register-evidence (Name-mk_str3 s9 (String-of_list (List-cons-con (Char-of_nat
+  70) (List-cons-con s7 (List-cons-con s8 (List-cons-con s8 s49))))) (String-of_list (List-cons-con (Char-of_nat
+  102) (List-cons-con s12 (List-cons-con s47 (List-cons-con s8 List-nil-con)))))) List-nil-con List-nil-con {P = Allᵖ {0}
+  Ω (λ paid. Allᵖ {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded)
+  (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger))))))))}
+  (∀ᵖ_intro {0} Ω (λ paid. Allᵖ {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0}
+  (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ
+  danger)))))))) (λ paid. ∀ᵖ_intro {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0}
+  (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ
+  danger))))))) (λ boarded.
+  let s63 = El (Andᵖ paid boarded) in
+  ∀ᵖ_intro {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0} (El danger)
+  (λ _. Notᵖ (Allᵖ {0} s63 (λ _. Notᵖ danger)))))) (λ danger.
+  let s64 : Ω = Allᵖ {0} s63 (λ _. Notᵖ danger) in
+  let s65 : Ω = Notᵖ s64 in
+  let s66 : Ω = Allᵖ {0} (El danger) (λ _. s65) in
+  ∀ᵖ_intro {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. s66)) (λ fare. ∀ᵖ_intro {0} (El boarded)
+  (λ _. s66) (λ passage. ∀ᵖ_intro {0} (El danger) (λ _. s65) (λ alarm. ¬ᵖ_intro s64 (λ x. Bible-Fleets-fare
+  paid boarded danger fare passage alarm (λ a. ¬ᵖ_elim danger (∀ᵖ_elim {0} s63 (λ _. Notᵖ danger) x (∧ᵖ_intro
+  paid boarded a.0 a.1))))))))))) in
+  let s63 : s20 = s62.keys in
+  let s64 : Ω = s39.mem s63 Key-jonah in
+  (coe 1 0 (i. s4 (direct_at_water-eq_1 Key-jonah Topic-ships_&_boats-con i) s27) (record { out = coe 1 0 (i. El
+  (propext {a = s3.mem s32 s27} {b = Andᵖ s33 s36} (λ x.
+  let s65 = s38.0 (record { out = x }) in
+  ∧ᵖ_intro s33 s36 s65.0.out (≡ᵖ_intro {0} Bool s35 true s65.1), λ x. (s38.1 (record { out = ∧ᵖ_left
+  s33 s36 x }, ≡ᵖ_elim {0} Bool Bool-coded s35 true (∧ᵖ_right s33 s36 x))).out) i)) (∧ᵖ_intro s33 s36
+  s61.0.out (coe 1 0 (i. El (decide-eq_true_eq s58 s60 i)) s61.1.out)) }), λ h. ⊥ᵖ_elim (∀ᵖ_elim {0} (El
+  s64) (λ _. Falseᵖ) (of_decide-eq_true (Notᵖ s64) (inst_decidable_not {p = s64} ⦃dp = s59 Key-jonah s63⦄)
+  (λ _. true)) ((direct_named_iff Key-jonah (record { book = Book-jon-con; chapter = 1; verse = 3 }) s62).0 ((same_direct-argument
+  Key-jonah Topic-ships_&_boats-con (record { book = Book-jon-con; chapter = 1; verse = 3 }) s62).0 h).0).1.1.out))
+
+pub fare_on_board : Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0}
+    (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref
+    Bible-Register-Reading}⦄ (named_at_water Key-jonah Topic-ships_&_boats-con) (record { 0 = record { book = Book-jon-con;
+    chapter = 1; verse = 3 }; 1 = Bible-Register-evidence (Name-mk_str3 (String-of_list (List-cons-con (Char-of_nat
+    66) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con
+    (Char-of_nat 101) List-nil-con)))))) (String-of_list (List-cons-con (Char-of_nat 70) (List-cons-con (Char-of_nat
+    108) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 101) (List-cons-con (Char-of_nat 116) (List-cons-con
+    (Char-of_nat 115) List-nil-con))))))) (String-of_list (List-cons-con (Char-of_nat 102) (List-cons-con (Char-of_nat
+    97) (List-cons-con (Char-of_nat 114) (List-cons-con (Char-of_nat 101) List-nil-con)))))) List-nil-con List-nil-con
+    {P = Allᵖ {0} Ω (λ paid. Allᵖ {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0}
+    (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ
+    danger))))))))} (∀ᵖ_intro {0} Ω (λ paid. Allᵖ {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0}
+    (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ
+    paid boarded)) (λ _. Notᵖ danger)))))))) (λ paid. ∀ᵖ_intro {0} Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0}
+    (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ
+    paid boarded)) (λ _. Notᵖ danger))))))) (λ boarded. ∀ᵖ_intro {0} Ω (λ danger. Allᵖ {0} (El paid)
+    (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded))
+    (λ _. Notᵖ danger)))))) (λ danger. ∀ᵖ_intro {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0}
+    (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger))))) (λ fare. ∀ᵖ_intro {0}
+    (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ
+    danger)))) (λ passage. ∀ᵖ_intro {0} (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ
+    danger))) (λ alarm. ¬ᵖ_intro (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger)) (λ x. Bible-Fleets-fare
+    paid boarded danger fare passage alarm (λ a. ¬ᵖ_elim danger (∀ᵖ_elim {0} (El (Andᵖ paid boarded))
+    (λ _. Notᵖ danger) x (∧ᵖ_intro paid boarded a.0 a.1))))))))))) })
+fare_on_board =
+  let s1 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s2 = List {0} s1 in
+  let s3 = Membership-mem {0, 0} {α = s1} {γ = s2} ⦃i = List-inst_membership {0} {α = s1}⦄ in
+  let s4 : Char = Char-of_nat 101 in
+  let s5 : Bible-Register-Reading = Bible-Register-evidence (Name-mk_str3 (String-of_list (List-cons-con (Char-of_nat
+  66) (List-cons-con (Char-of_nat 105) (List-cons-con (Char-of_nat 98) (List-cons-con (Char-of_nat 108) (List-cons-con
+  s4 List-nil-con)))))) (String-of_list (List-cons-con (Char-of_nat 70) (List-cons-con (Char-of_nat 108) (List-cons-con
+  s4 (List-cons-con s4 (List-cons-con (Char-of_nat 116) (List-cons-con (Char-of_nat 115) List-nil-con))))))) (String-of_list
+  (List-cons-con (Char-of_nat 102) (List-cons-con (Char-of_nat 97) (List-cons-con (Char-of_nat 114) (List-cons-con
+  s4 List-nil-con)))))) List-nil-con List-nil-con {P = Allᵖ {0} Ω (λ paid. Allᵖ {0} Ω (λ boarded. Allᵖ {0}
+  Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0} (El danger) (λ _. Notᵖ
+  (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger))))))))} (∀ᵖ_intro {0} Ω (λ paid. Allᵖ {0}
+  Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0}
+  (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger)))))))) (λ paid. ∀ᵖ_intro {0}
+  Ω (λ boarded. Allᵖ {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0}
+  (El danger) (λ _. Notᵖ (Allᵖ {0} (El (Andᵖ paid boarded)) (λ _. Notᵖ danger))))))) (λ boarded.
+  let s6 = El (Andᵖ paid boarded) in
+  ∀ᵖ_intro {0} Ω (λ danger. Allᵖ {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. Allᵖ {0} (El danger)
+  (λ _. Notᵖ (Allᵖ {0} s6 (λ _. Notᵖ danger)))))) (λ danger.
+  let s7 : Ω = Allᵖ {0} s6 (λ _. Notᵖ danger) in
+  let s8 : Ω = Notᵖ s7 in
+  let s9 : Ω = Allᵖ {0} (El danger) (λ _. s8) in
+  ∀ᵖ_intro {0} (El paid) (λ _. Allᵖ {0} (El boarded) (λ _. s9)) (λ fare. ∀ᵖ_intro {0} (El boarded)
+  (λ _. s9) (λ passage. ∀ᵖ_intro {0} (El danger) (λ _. s8) (λ alarm. ¬ᵖ_intro s7 (λ x. Bible-Fleets-fare
+  paid boarded danger fare passage alarm (λ a. ¬ᵖ_elim danger (∀ᵖ_elim {0} s6 (λ _. Notᵖ danger) x (∧ᵖ_intro
+  paid boarded a.0 a.1))))))))))) in
+  let s6 : s1 = record { 0 = record { book = Book-jon-con; chapter = 1; verse = 3 }; 1 = s5 } in
+  let s7 = List {0} Bible-Canon-Ref in
+  let s8 : s7 = at_water Bible-Canon-library Key-jonah Topic-ships_&_boats-con in
+  let s9 : s2 = on_passages s8 in
+  let s10 : Ω = (List-inst_membership {0} {α = Bible-Canon-Ref}).mem s8 (record { book = Book-jon-con; chapter = 1;
+  verse = 3 }) in
+  let s11 = List {0} Bible-Register-Reading in
+  let s12 : s11 = arguments (record { book = Book-jon-con; chapter = 1; verse = 3 }) in
+  let s13 : Ω = (List-inst_membership {0} {α = Bible-Register-Reading}).mem s12 s5 in
+  let s14 : ◌↔◌ {0, 0} (s3 s9 s6) ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s7} ⦃i = List-inst_membership {0}
+  {α = Bible-Canon-Ref}⦄ s8 (record { book = Book-jon-con; chapter = 1; verse = 3 })) × Membership-mem {0, 0}
+  {α = Bible-Register-Reading} {γ = s11} ⦃i = List-inst_membership {0} {α = Bible-Register-Reading}⦄ s12
+  s5) = mem-on_passages s8 (record { book = Book-jon-con; chapter = 1; verse = 3 }) s5 in
+  let s15 = Array {0} Bundle in
+  let s16 : Array {0} s15 = Bible-Register-table Book-jon-con in
+  let s17 : s15 = Array-get_internal {0} {α = s15} ⦃cα = Array-coded {0} {α = Bundle} ⦃cα = Bundle-coded⦄⦄
+  s16 0 (record { out = (Nat-dec_lt 0 (Array-size {0} {α = s15} s16)).reflects_decide.out }) in
+  let s18 : Bundle = Array-get_internal {0} {α = Bundle} ⦃cα = Bundle-coded⦄ s17 2 (record { out = (Nat-dec_lt
+  2 (Array-size {0} {α = Bundle} s17)).reflects_decide.out }) in
+  coe 1 0 (i. s3 (named_at_water-eq_1 Key-jonah Topic-ships_&_boats-con i) s6) (record { out = coe 1 0 (i. El (propext
+  {a = (List-inst_membership {0} {α = s1}).mem s9 s6} {b = Andᵖ s10 s13} (λ x.
+  let s19 = s14.0 (record { out = x }) in
+  ∧ᵖ_intro s10 s13 s19.0.out s19.1.out, λ x. (s14.1 (record { out = ∧ᵖ_left s10 s13 x }, record { out = ∧ᵖ_right
+  s10 s13 x })).out) i)) (∧ᵖ_intro s10 s13 (Bible-Canon-embarkation).out (List-mem-cons_self {0} Bible-Register-Reading
+  s18.first s18.further).out) })
+
+pub episode_named_coverage : {key : Bible-Canon-Key} (hk : ◌≡◌ {0} {A = Bool} (geographic_or_personal key)
+    true) {passage : List {0} Bible-Canon-Ref} (hp : Membership-mem {0, 0} {α = List {0} Bible-Canon-Ref} {γ = List {0}
+    (List {0} Bible-Canon-Ref)} ⦃i = List-inst_membership {0} {α = List {0} Bible-Canon-Ref}⦄ episodes passage)
+    {r : Bible-Canon-Ref} (hr : Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0}
+    {α = Bible-Canon-Ref}⦄ passage r) → ◌↔◌ {0, 0} (Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0}
+    Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_name Bible-Canon-library
+    key) r) (∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref
+    Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0}
+    {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_at_water key Topic-story_passages-con)
+    (record { 0 = r; 1 = item })) × Reading-Claim item)))
+episode_named_coverage {key} hk {passage} hp {r} hr = episode_subject_coverage {key = key} (personal_is_subject
+  key hk) {passage = passage} hp {r = r} hr
+
+pub episode_coverage : (key : Bible-Canon-Key) (passage : List {0} Bible-Canon-Ref) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = List {0} Bible-Canon-Ref} {γ = List {0} (List {0} Bible-Canon-Ref)} ⦃i = List-inst_membership {0} {α = List {0}
+    Bible-Canon-Ref}⦄ (episodes_for key) passage) ((Membership-mem {0, 0} {α = List {0} Bible-Canon-Ref} {γ = List {0}
+    (List {0} Bible-Canon-Ref)} ⦃i = List-inst_membership {0} {α = List {0} Bible-Canon-Ref}⦄ episodes passage) ×
+    ∥◌∥₁ {0} ((r : Bible-Canon-Ref) × ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ passage r) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+    ((Membership-mem {0, 0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading)} ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄
+    (named_at_water key Topic-story_passages-con) (record { 0 = r; 1 = item })) × Reading-Claim item)))))
+episode_coverage key passage =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 : Membership {0, 0} s1 (List {0} s1) = List-inst_membership {0} {α = s1} in
+  let s3 : Ω = s2.mem episodes passage in
+  let s4 = Bible-Canon-Ref → Ω in
+  let s5 : Membership {0, 0} Bible-Canon-Ref s1 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s6 : s1 → s4 = s5.mem in
+  let s7 = Bible-Register-Reading → Ω in
+  let s8 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s9 = List {0} s8 in
+  let s10 : Membership {0, 0} s8 s9 = List-inst_membership {0} {α = s8} in
+  let s11 : s9 = named_at_water key Topic-story_passages-con in
+  let s12 : s4 = λ r. Andᵖ (s6 passage r) (Existsᵖ {0} Bible-Register-Reading (λ item. Andᵖ (s10.mem s11
+  (record { 0 = r; 1 = item })) item.claim)) in
+  let s13 : Ω = Existsᵖ {0} Bible-Canon-Ref s12 in
+  let s14 : Ω = s2.mem (episodes_for key) passage in
+  let s15 : Ω = Andᵖ s3 s13 in
+  let s16 : s1 = at_water Bible-Canon-library key Topic-story_passages-con in
+  let s17 : s4 = λ r. Andᵖ (s6 passage r) (s6 s16 r) in
+  let s18 : Ω = Existsᵖ {0} Bible-Canon-Ref s17 in
+  let s19 : Ω = Andᵖ s3 s18 in
+  let s20 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s1} ⦃i = s5⦄ in
+  let s21 = El s15 in
+  let s22 = Membership-mem {0, 0} {α = s8} {γ = s9} ⦃i = s10⦄ in
+  let s23 = El s19 in
+  let s24 = coe 1 0 (i. El (Iffᵖ (propext {a = s14} {b = s19} (λ x.
+  let s25 = (name_in_story key passage).0 (record { out = x }) in
+  ∧ᵖ_intro s3 s18 s25.0.out (∃ᵖ_intro {0, 0} Bible-Canon-Ref s17 (λ r. (s20 passage r) × s20 s16 r) (λ r x1. ∧ᵖ_intro
+  (s6 passage r) (s6 s16 r) x1.0.out x1.1.out) s25.1), λ x. ((name_in_story key passage).1 (record { out = ∧ᵖ_left
+  s3 s18 x }, ∃ᵖ_elim {0, 0} Bible-Canon-Ref s17 (λ r. (s20 passage r) × s20 s16 r) (λ r x1.
+  let s25 : Ω = s6 passage r in
+  let s26 : Ω = s6 s16 r in
+  (record { out = ∧ᵖ_left s25 s26 x1 }, record { out = ∧ᵖ_right s25 s26 x1 })) (∧ᵖ_right s3 s18 x))).out)
+  i) s15)) (↔ᵖ_intro s19 s15 (λ x. ex_recᵖ {0, 0} Bible-Canon-Ref s17 s21 (λ x1 _ _. x1) (∧ᵖ_right s3
+  s18 x) (λ r h.
+  let s25 : Ω = s6 passage r in
+  let s26 : Ω = s6 s16 r in
+  let s27 : s7 = λ item. Andᵖ (s10.mem s11 (record { 0 = r; 1 = item })) item.claim in
+  let s28 : s20 s16 r = record { out = ∧ᵖ_right s25 s26 h } in
+  ex_rec {0, 0, 0} Bible-Register-Reading (λ item. (s22 (Bible-Register-named key) (record { 0 = r; 1 = item })) ×
+  Reading-Claim item) s21 (λ x1 _ _. x1) ((named_coverage key r).1 ((same_verse Bible-Canon-library key Topic-story_passages-con
+  r).0 s28).0) (λ item h1. ∧ᵖ_intro s3 s13 (∧ᵖ_left s3 s18 x) (∃ᵖ_of {0} Bible-Canon-Ref s12 r (∧ᵖ_intro
+  s25 (Existsᵖ {0} Bible-Register-Reading s27) (∧ᵖ_left s25 s26 h) (∃ᵖ_of {0} Bible-Register-Reading s27
+  item (∧ᵖ_intro (s10.mem s11 (record { 0 = r; 1 = item })) item.claim ((mem-on_passages s16 r item).1 (s28,
+  ((named_iff key r item).0 h1.0).1)).out h1.1.out))))))) (λ a. ex_recᵖ {0, 0} Bible-Canon-Ref s12 s23 (λ x _ _. x)
+  (∧ᵖ_right s3 s13 a) (λ r h.
+  let s25 : s7 = λ item. Andᵖ (s10.mem s11 (record { 0 = r; 1 = item })) item.claim in
+  let s26 : Ω = s6 passage r in
+  let s27 : Ω = Existsᵖ {0} Bible-Register-Reading s25 in
+  ex_recᵖ {0, 0} Bible-Register-Reading s25 s23 (λ x _ _. x) (∧ᵖ_right s26 s27 h) (λ item h1. ∧ᵖ_intro
+  s3 s18 (∧ᵖ_left s3 s13 a) (∃ᵖ_of {0} Bible-Canon-Ref s17 r (∧ᵖ_intro s26 (s6 s16 r) (∧ᵖ_left s26
+  s27 h) ((mem-on_passages s16 r item).0 (record { out = ∧ᵖ_left (s10.mem s11 (record { 0 = r; 1 = item }))
+  item.claim h1 })).0.out)))))) in
+  (λ x.
+  let s25 = ↔ᵖ_mp s14 s15 s24 x.out in
+  (record { out = ∧ᵖ_left s3 s13 s25 }, ∃ᵖ_elim {0, 0} Bible-Canon-Ref s12 (λ r. (s20 passage r) × ∥◌∥₁ {0}
+  ((item : Bible-Register-Reading) × ((s22 s11 (record { 0 = r; 1 = item })) × Reading-Claim item))) (λ r x1.
+  let s26 : Ω = s6 passage r in
+  let s27 : s7 = λ item. Andᵖ (s10.mem s11 (record { 0 = r; 1 = item })) item.claim in
+  let s28 : Ω = Existsᵖ {0} Bible-Register-Reading s27 in
+  (record { out = ∧ᵖ_left s26 s28 x1 }, ∃ᵖ_elim {0, 0} Bible-Register-Reading s27 (λ item. (s22 s11 (record {
+  0 = r; 1 = item })) × Reading-Claim item) (λ item x2.
+  let s29 : Ω = s10.mem s11 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s29 item.claim x2 }, record { out = ∧ᵖ_right s29 item.claim x2 })) (∧ᵖ_right
+  s26 s28 x1))) (∧ᵖ_right s3 s13 s25)), λ x. record { out = ↔ᵖ_mpr s14 s15 s24 (∧ᵖ_intro s3 s13 x.0.out
+  (∃ᵖ_intro {0, 0} Bible-Canon-Ref s12 (λ r. (s20 passage r) × ∥◌∥₁ {0} ((item : Bible-Register-Reading) ×
+  ((s22 s11 (record { 0 = r; 1 = item })) × Reading-Claim item))) (λ r x1.
+  let s25 : s7 = λ item. Andᵖ (s10.mem s11 (record { 0 = r; 1 = item })) item.claim in
+  ∧ᵖ_intro (s6 passage r) (Existsᵖ {0} Bible-Register-Reading s25) x1.0.out (∃ᵖ_intro {0, 0} Bible-Register-Reading
+  s25 (λ item. (s22 s11 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x2. ∧ᵖ_intro (s10.mem
+  s11 (record { 0 = r; 1 = item })) item.claim x2.0.out x2.1.out) x1.1)) x.1)) })
+
+pub water_name-witness : (key : Bible-Canon-Key) (topic' : Topic) (r : Bible-Canon-Ref) → ◌↔◌ {0, 0} (Membership-mem {0, 0}
+    {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref} ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄
+    (at_water Bible-Canon-library key topic') r) ((Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = List {0} Bible-Canon-Ref}
+    ⦃i = List-inst_membership {0} {α = Bible-Canon-Ref}⦄ (Bible-Canon-by_water Bible-Canon-library topic')
+    r) × ◌∨₁◌ {0, 0} (∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((Membership-mem {0, 0} {α = Prod {0, 0}
+    Bible-Canon-Ref Bible-Register-Reading} {γ = List {0} (Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading)}
+    ⦃i = List-inst_membership {0} {α = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading}⦄ (direct_at_water
+    key topic') (record { 0 = r; 1 = item })) × Reading-Claim item))) (◌∨₁◌ {0, 0} (PrintedAt key r) (TitleAt
+    key r)))
+water_name-witness key topic' r =
+  let s1 = List {0} Bible-Canon-Ref in
+  let s2 : Membership {0, 0} Bible-Canon-Ref s1 = List-inst_membership {0} {α = Bible-Canon-Ref} in
+  let s3 = Membership-mem {0, 0} {α = Bible-Canon-Ref} {γ = s1} ⦃i = s2⦄ in
+  let s4 : s1 = Bible-Canon-by_water Bible-Canon-library topic' in
+  let s5 : Ω = s2.mem s4 r in
+  let s6 = Bible-Register-Reading → Ω in
+  let s7 = Prod {0, 0} Bible-Canon-Ref Bible-Register-Reading in
+  let s8 = List {0} s7 in
+  let s9 : s8 → s7 → Ω = (List-inst_membership {0} {α = s7}).mem in
+  let s10 : s8 = direct_at_water key topic' in
+  let s11 : s6 = λ item. Andᵖ (s9 s10 (record { 0 = r; 1 = item })) item.claim in
+  let s12 : Ω = Existsᵖ {0} Bible-Register-Reading s11 in
+  let s13 : Ω = PrintedAtᵖ key r in
+  let s14 : Ω = TitleAtᵖ key r in
+  let s15 : Ω = Orᵖ s13 s14 in
+  let s16 : Ω = Orᵖ s12 s15 in
+  let s17 : s1 = at_water Bible-Canon-library key topic' in
+  let s18 : Ω = s2.mem s17 r in
+  let s19 : Ω = Andᵖ s5 s16 in
+  let s20 : s1 = Bible-Canon-by_name Bible-Canon-library key in
+  let s21 : Ω = s2.mem s20 r in
+  let s22 : ◌↔◌ {0, 0} (s3 s17 r) ((s3 s20 r) × s3 s4 r) = same_verse Bible-Canon-library key topic' r in
+  let s23 : s8 = direct_named key in
+  let s24 : s6 = λ item. Andᵖ (s9 s23 (record { 0 = r; 1 = item })) item.claim in
+  let s25 : Ω = Existsᵖ {0} Bible-Register-Reading s24 in
+  let s26 : Ω = Orᵖ s25 s15 in
+  let s27 = Membership-mem {0, 0} {α = s7} {γ = s8} ⦃i = List-inst_membership {0} {α = s7}⦄ in
+  let s28 = ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((s27 s23 (record { 0 = r; 1 = item })) × Reading-Claim
+  item)) in
+  let s29 = PrintedAt key r in
+  let s30 = TitleAt key r in
+  let s31 = ◌∨₁◌ {0, 0} s29 s30 in
+  let s32 : Ω = Andᵖ s26 s5 in
+  let s33 = El s19 in
+  let s34 = El s5 in
+  let s35 = El s32 in
+  let s36 = coe 1 0 (i. El (Iffᵖ (propext {a = s18} {b = Andᵖ s21 s5} (λ x.
+  let s37 = s22.0 (record { out = x }) in
+  ∧ᵖ_intro s21 s5 s37.0.out s37.1.out, λ x. (s22.1 (record { out = ∧ᵖ_left s21 s5 x }, record { out = ∧ᵖ_right
+  s21 s5 x })).out) i) s19)) (coe 1 0 (i. El (Iffᵖ (Andᵖ (propext {a = s21} {b = s26} (λ x. ∨ᵖ_intro {0, 0}
+  s25 s15 s28 s31 (λ x1. ∃ᵖ_intro {0, 0} Bible-Register-Reading s24 (λ item. (s27 s23 (record { 0 = r; 1 = item })) ×
+  Reading-Claim item) (λ item x2. ∧ᵖ_intro (s9 s23 (record { 0 = r; 1 = item })) item.claim x2.0.out x2.1.out)
+  x1) (λ x1. ∨ᵖ_intro {0, 0} s13 s14 s29 s30 (λ x2. x2.out) (λ x2. x2.out) x1) ((name-witness key r).0 (record {
+  out = x })), λ x. ((name-witness key r).1 (∨ᵖ_elim {0, 0} s25 s15 s28 s31 (λ x1. ∃ᵖ_elim {0, 0} Bible-Register-Reading
+  s24 (λ item. (s27 s23 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x2.
+  let s37 : Ω = s9 s23 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s37 item.claim x2 }, record { out = ∧ᵖ_right s37 item.claim x2 })) x1) (λ x1. ∨ᵖ_elim {0, 0}
+  s13 s14 s29 s30 (λ x2. record { out = x2 }) (λ x2. record { out = x2 }) x1) x)).out) i) s5) s19)) (↔ᵖ_intro
+  s32 s19 (λ a.
+  let s37 : s34 = ∧ᵖ_right s26 s5 a in
+  or_recᵖ {0} s25 s15 s33 (λ x _ _. x) (∧ᵖ_left s26 s5 a) (λ h. ex_recᵖ {0, 0} Bible-Register-Reading
+  s24 s33 (λ x _ _. x) h (λ item h1.
+  let s38 : Ω = s9 s23 (record { 0 = r; 1 = item }) in
+  let s39 : s27 s23 (record { 0 = r; 1 = item }) = record { out = ∧ᵖ_left s38 item.claim h1 } in
+  ∧ᵖ_intro s5 s16 s37 (∨ᵖ_left s12 s15 (∃ᵖ_of {0} Bible-Register-Reading s11 item (∧ᵖ_intro (s9
+  s10 (record { 0 = r; 1 = item })) item.claim ((same_direct-argument key topic' r item).1 (s39, (maritime_iff topic'
+  r item).1 (record { out = s37 }, ((direct_named_iff key r item).0 s39).1.0))).out (∧ᵖ_right s38 item.claim
+  h1)))))) (λ other. ∧ᵖ_intro s5 s16 s37 (∨ᵖ_right s12 s15 other))) (λ a.
+  let s37 : s34 = ∧ᵖ_left s5 s16 a in
+  or_recᵖ {0} s12 s15 s35 (λ x _ _. x) (∧ᵖ_right s5 s16 a) (λ h. ex_recᵖ {0, 0} Bible-Register-Reading
+  s11 s35 (λ x _ _. x) h (λ item h1.
+  let s38 : Ω = s9 s10 (record { 0 = r; 1 = item }) in
+  ∧ᵖ_intro s26 s5 (∨ᵖ_left s25 s15 (∃ᵖ_of {0} Bible-Register-Reading s24 item (∧ᵖ_intro (s9 s23
+  (record { 0 = r; 1 = item })) item.claim ((same_direct-argument key topic' r item).0 (record { out = ∧ᵖ_left
+  s38 item.claim h1 })).0.out (∧ᵖ_right s38 item.claim h1)))) s37)) (λ other. ∧ᵖ_intro s26 s5 (∨ᵖ_right
+  s25 s15 other) s37)))) in
+  let s37 = ∥◌∥₁ {0} ((item : Bible-Register-Reading) × ((s27 s10 (record { 0 = r; 1 = item })) × Reading-Claim
+  item)) in
+  (λ x.
+  let s38 = ↔ᵖ_mp s18 s19 s36 x.out in
+  (record { out = ∧ᵖ_left s5 s16 s38 }, ∨ᵖ_elim {0, 0} s12 s15 s37 s31 (λ x1. ∃ᵖ_elim {0, 0} Bible-Register-Reading
+  s11 (λ item. (s27 s10 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x2.
+  let s39 : Ω = s9 s10 (record { 0 = r; 1 = item }) in
+  (record { out = ∧ᵖ_left s39 item.claim x2 }, record { out = ∧ᵖ_right s39 item.claim x2 })) x1) (λ x1. ∨ᵖ_elim {0, 0}
+  s13 s14 s29 s30 (λ x2. record { out = x2 }) (λ x2. record { out = x2 }) x1) (∧ᵖ_right s5 s16 s38)), λ x. record {
+  out = ↔ᵖ_mpr s18 s19 s36 (∧ᵖ_intro s5 s16 x.0.out (∨ᵖ_intro {0, 0} s12 s15 s37 s31 (λ x1. ∃ᵖ_intro {0, 0}
+  Bible-Register-Reading s11 (λ item. (s27 s10 (record { 0 = r; 1 = item })) × Reading-Claim item) (λ item x2. ∧ᵖ_intro
+  (s9 s10 (record { 0 = r; 1 = item })) item.claim x2.0.out x2.1.out) x1) (λ x1. ∨ᵖ_intro {0, 0} s13 s14 s29
+  s30 (λ x2. x2.out) (λ x2. x2.out) x1) x.1)) })

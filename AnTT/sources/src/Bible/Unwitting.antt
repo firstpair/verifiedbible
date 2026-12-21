@@ -1,0 +1,1644 @@
+from ml.Base.Cases use by_contra, or-prop, or_rec, or_recᵖ, void
+from ml.Base.Codes use Ω-coded
+from ml.Base.Data use Bool, Bool-coded, false, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Falseᵖ, Iffᵖ, Notᵖ, Orᵖ, Trueᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∀ᵖ_elim, ∀ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ∨ᵖ_elim, ∨ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim, ⊥ᵖ_intro
+from ml.Base.Inductive use ind_nil, ind_tag, same_apart, same_refl
+from ml.Base.Iter use Coded, V⁰
+from ml.Base.Lemmas use Eq-symm, Iff-rfl, eq_false, eq_self, eq_true, no_confusion_of_nat
+from ml.Base.Logic use ◌≢ᵖ◌
+from ml.Base.Nat use Nat-ble
+from ml.Base.Primitives use And-intro, propext
+from ml.Base.Prop use El, Prf, Ω
+from ml.Init.Core use inst_decidable_iff
+from ml.Init.Data.Bool use Bool-false_eq_true
+from ml.Init.Data.Option.Basic use Option-inst_decidable_eq
+from ml.Init.Grind.Lemmas use and_eq_of_eq_false_left, and_eq_of_eq_false_right, and_eq_of_eq_true_left, and_eq_of_eq_true_right, eq_false_of_or_eq_false_right, eq_true_of_and_eq_true_right, not_eq_of_eq_true, of_eq-eq_true, or_eq_of_eq_false_left, or_eq_of_eq_false_right
+from ml.Init.Grind.Norm use Lean-Grind-not_and, Lean-Grind-not_or, Lean-Grind-simp_1, iff_eq, not_eq_prop, not_not
+from ml.Init.Prelude use Decidable, Decidable-is_false, Decidable-is_true, DecidableEq, Option, Option-coded, Option-none-con, Option-some-con, dite', inst_decidable_and, inst_decidable_eq_bool, inst_decidable_eq_nat, inst_decidable_not, inst_decidable_or, of_decide-eq_true
+from ml.Init.SimpLemmas use iff_self
+from std.Logic use ◌↔◌, ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub data Victim : Type 0 where
+  Victim-calf-con : Victim
+  Victim-buck-con : Victim
+  Victim-she_goat-con : Victim
+  Victim-lamb-con : Victim
+
+abbrev pub Victim-vcode : Victim → V⁰ {0}
+Victim-vcode = λ x. elim x as (λ _. V⁰ {0}) [ Victim-calf-con ↦ ind_tag {0} 0 (ind_nil {0}) | Victim-buck-con ↦ ind_tag {0}
+  1 (ind_nil {0}) | Victim-she_goat-con ↦ ind_tag {0} 2 (ind_nil {0}) | Victim-lamb-con ↦ ind_tag {0} 3 (ind_nil {0}) ]
+
+abbrev pub Victim-vinj : (x : Victim) → (x1 : Victim) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Victim-vcode
+    x) (Victim-vcode x1)) → Id {0} Victim x x1
+Victim-vinj = λ x. elim x as (λ x1. (x2 : Victim) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Victim-vcode x1)
+  (Victim-vcode x2)) → Id {0} Victim x1 x2) [ Victim-calf-con ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1}
+  {A = V⁰ {0}} (Victim-vcode Victim-calf-con) (Victim-vcode x2)) → Id {0} Victim Victim-calf-con x2) [ Victim-calf-con ↦ λ _. same_refl {0}
+  Victim Victim-calf-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Victim-buck-con ↦ λ x1. elim x1 as (λ x2. Prf {1}
+  (◌≡◌ {1} {A = V⁰ {0}} (Victim-vcode Victim-buck-con) (Victim-vcode x2)) → Id {0} Victim Victim-buck-con
+  x2) [ Victim-buck-con ↦ λ _. same_refl {0} Victim Victim-buck-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ]
+  | Victim-she_goat-con ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Victim-vcode Victim-she_goat-con)
+  (Victim-vcode x2)) → Id {0} Victim Victim-she_goat-con x2) [ Victim-she_goat-con ↦ λ _. same_refl {0} Victim
+  Victim-she_goat-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Victim-lamb-con ↦ λ x1. elim x1 as (λ x2. Prf {1}
+  (◌≡◌ {1} {A = V⁰ {0}} (Victim-vcode Victim-lamb-con) (Victim-vcode x2)) → Id {0} Victim Victim-lamb-con
+  x2) [ Victim-lamb-con ↦ λ _. same_refl {0} Victim Victim-lamb-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] ]
+
+abbrev pub Victim-coded : Coded {0} Victim
+Victim-coded = record { code = Victim-vcode; inj = Victim-vinj }
+
+pub record Reading : Type 0 where
+  pub animal : Victim
+  pub elders : Bool
+  pub veil_count : Option {0} ℕ
+  pub inner_altar : Bool
+  pub outside : Bool
+  pub learned : Bool
+  pub pardon : Bool
+
+pub data Bible-Unwitting-Case : Type 0 where
+  Case-priest-con : Bible-Unwitting-Case
+  Case-assembly-con : Bible-Unwitting-Case
+  Case-prince-con : Bible-Unwitting-Case
+  Case-goat-con : Bible-Unwitting-Case
+  Case-ewe-con : Bible-Unwitting-Case
+
+abbrev pub Bible-Unwitting-Case-vcode : Bible-Unwitting-Case → V⁰ {0}
+Bible-Unwitting-Case-vcode = λ x. elim x as (λ _. V⁰ {0}) [ Case-priest-con ↦ ind_tag {0} 0 (ind_nil {0})
+  | Case-assembly-con ↦ ind_tag {0} 1 (ind_nil {0}) | Case-prince-con ↦ ind_tag {0} 2 (ind_nil {0}) | Case-goat-con ↦ ind_tag {0}
+  3 (ind_nil {0}) | Case-ewe-con ↦ ind_tag {0} 4 (ind_nil {0}) ]
+
+abbrev pub Bible-Unwitting-Case-vinj : (x : Bible-Unwitting-Case) → (x1 : Bible-Unwitting-Case) → Prf {1} (◌≡◌ {1}
+    {A = V⁰ {0}} (Bible-Unwitting-Case-vcode x) (Bible-Unwitting-Case-vcode x1)) → Id {0} Bible-Unwitting-Case
+    x x1
+Bible-Unwitting-Case-vinj = λ x. elim x as (λ x1. (x2 : Bible-Unwitting-Case) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}}
+  (Bible-Unwitting-Case-vcode x1) (Bible-Unwitting-Case-vcode x2)) → Id {0} Bible-Unwitting-Case x1 x2) [ Case-priest-con ↦ λ x1. elim x1 as
+  (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Bible-Unwitting-Case-vcode Case-priest-con) (Bible-Unwitting-Case-vcode
+  x2)) → Id {0} Bible-Unwitting-Case Case-priest-con x2) [ Case-priest-con ↦ λ _. same_refl {0} Bible-Unwitting-Case
+  Case-priest-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Case-assembly-con ↦ λ x1. elim x1 as (λ x2. Prf {1}
+  (◌≡◌ {1} {A = V⁰ {0}} (Bible-Unwitting-Case-vcode Case-assembly-con) (Bible-Unwitting-Case-vcode x2)) →
+  Id {0} Bible-Unwitting-Case Case-assembly-con x2) [ Case-assembly-con ↦ λ _. same_refl {0} Bible-Unwitting-Case
+  Case-assembly-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Case-prince-con ↦ λ x1. elim x1 as (λ x2. Prf {1}
+  (◌≡◌ {1} {A = V⁰ {0}} (Bible-Unwitting-Case-vcode Case-prince-con) (Bible-Unwitting-Case-vcode x2)) →
+  Id {0} Bible-Unwitting-Case Case-prince-con x2) [ Case-prince-con ↦ λ _. same_refl {0} Bible-Unwitting-Case
+  Case-prince-con | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Case-goat-con ↦ λ x1. elim x1 as (λ x2. Prf {1}
+  (◌≡◌ {1} {A = V⁰ {0}} (Bible-Unwitting-Case-vcode Case-goat-con) (Bible-Unwitting-Case-vcode x2)) →
+  Id {0} Bible-Unwitting-Case Case-goat-con x2) [ Case-goat-con ↦ λ _. same_refl {0} Bible-Unwitting-Case Case-goat-con
+  | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] | Case-ewe-con ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1}
+  {A = V⁰ {0}} (Bible-Unwitting-Case-vcode Case-ewe-con) (Bible-Unwitting-Case-vcode x2)) → Id {0} Bible-Unwitting-Case
+  Case-ewe-con x2) [ Case-ewe-con ↦ λ _. same_refl {0} Bible-Unwitting-Case Case-ewe-con | _ ↦ λ p. same_apart
+  _ _ _ _ _ p tt ] ]
+
+abbrev pub Bible-Unwitting-Case-coded : Coded {0} Bible-Unwitting-Case
+Bible-Unwitting-Case-coded = record { code = Bible-Unwitting-Case-vcode; inj = Bible-Unwitting-Case-vinj }
+
+abbrev pub Bible-Unwitting-Case-cases_on {ℓu} : {motive : Bible-Unwitting-Case → Type ℓu} (t : Bible-Unwitting-Case)
+    (priest : motive Case-priest-con) (assembly : motive Case-assembly-con) (prince : motive Case-prince-con) (goat : motive
+    Case-goat-con) (ewe : motive Case-ewe-con) → motive t
+Bible-Unwitting-Case-cases_on {motive} t priest assembly prince goat ewe = elim t as (λ t1. motive t1) [ Case-priest-con ↦ priest
+  | Case-assembly-con ↦ assembly | Case-prince-con ↦ prince | Case-goat-con ↦ goat | Case-ewe-con ↦ ewe ]
+
+abbrev pub Bible-Unwitting-read : (a : Bible-Unwitting-Case) → Reading
+Bible-Unwitting-read a = elim a as (λ _. Reading) [ Case-priest-con ↦ record { animal = Victim-calf-con; elders = false;
+  veil_count = Option-some-con 7; inner_altar = true; outside = true; learned = false; pardon = false } | Case-assembly-con ↦ record {
+  animal = Victim-calf-con; elders = true; veil_count = Option-some-con 7; inner_altar = true; outside = true; learned = true;
+  pardon = true } | Case-prince-con ↦ record { animal = Victim-buck-con; elders = false; veil_count = Option-none-con;
+  inner_altar = false; outside = false; learned = true; pardon = true } | Case-goat-con ↦ record { animal = Victim-she_goat-con;
+  elders = false; veil_count = Option-none-con; inner_altar = false; outside = false; learned = true; pardon = true }
+  | Case-ewe-con ↦ record { animal = Victim-lamb-con; elders = false; veil_count = Option-none-con; inner_altar = false;
+  outside = false; learned = false; pardon = true } ]
+
+abbrev pub Victim-cases_on {ℓu} : {motive : Victim → Type ℓu} (t : Victim) (calf : motive Victim-calf-con)
+    (buck : motive Victim-buck-con) (sheGoat : motive Victim-she_goat-con) (lamb : motive Victim-lamb-con) → motive
+    t
+Victim-cases_on {motive} t calf buck sheGoat lamb = elim t as (λ t1. motive t1) [ Victim-calf-con ↦ calf | Victim-buck-con ↦ buck
+  | Victim-she_goat-con ↦ sheGoat | Victim-lamb-con ↦ lamb ]
+
+abbrev pub Victim-ctor_idx : (x : Victim) → ℕ
+Victim-ctor_idx x = elim x as (λ _. ℕ) [ Victim-calf-con ↦ 0 | Victim-buck-con ↦ 1 | Victim-she_goat-con ↦ 2
+  | Victim-lamb-con ↦ 3 ]
+
+abbrev pub Victim-of_nat : (x : ℕ) → Victim
+Victim-of_nat x = elim (Nat-ble x 1) as (λ _. Victim) [ false ↦ elim (Nat-ble x 2) as (λ _. Victim) [ false ↦ Victim-lamb-con
+  | true ↦ Victim-she_goat-con ] | true ↦ elim (Nat-ble x 0) as (λ _. Victim) [ false ↦ Victim-buck-con | true ↦ Victim-calf-con ] ]
+
+abbrev pub Victim-of_nat_ctor_idx : (x : Victim) → ◌≡◌ {0} {A = Victim} (Victim-of_nat (Victim-ctor_idx
+    x)) x
+Victim-of_nat_ctor_idx = λ x. Victim-cases_on {0} {motive = λ x1. ◌≡◌ {0} {A = Victim} (Victim-of_nat (Victim-ctor_idx
+  x1)) x1} x (λ _. Victim-calf-con) (λ _. Victim-buck-con) (λ _. Victim-she_goat-con) (λ _. Victim-lamb-con)
+
+abbrev pub inst_decidable_eq_victim-proof_2 : (x : Victim) →
+    let s1 : ℕ = Victim-ctor_idx x in
+    (y : Victim) → (h : ◌≡◌ {0} {A = ℕ} s1 (Victim-ctor_idx y) → ⊥) → ◌≡◌ {0} {A = Victim}
+    x y → El Falseᵖ
+inst_decidable_eq_victim-proof_2 = λ x.
+  let s1 : ℕ = Victim-ctor_idx x in
+  λ y. λ h. λ h1. ⊥ᵖ_intro ((coe 0 1 (i. (◌≡◌ {0} {A = ℕ} s1 (Victim-ctor_idx (h1 i)) → ⊥) →
+  ⊥) (λ h2. h2 (λ _. s1))) h)
+
+abbrev pub inst_decidable_eq_victim : DecidableEq {0} Victim
+inst_decidable_eq_victim = λ x y.
+  let s1 : ℕ = Victim-ctor_idx x in
+  let s2 : Ω = Eqᵖ {0} Victim x y in
+  let s3 : ℕ = Victim-ctor_idx y in
+  let s4 : Ω = Eqᵖ {0} ℕ s1 s3 in
+  let s5 : Victim = Victim-of_nat s3 in
+  dite' {0} {α = Decidable s2} s4 ⦃h = inst_decidable_eq_nat s1 s3⦄ (λ h. Decidable-is_true {p = s2} (coe 0 1 (i. El
+  (Eqᵖ {0} Victim x (Victim-of_nat_ctor_idx y i))) (coe 0 1 (i. El (Eqᵖ {0} Victim (Victim-of_nat_ctor_idx x
+  i) s5)) (≡ᵖ_intro {0} Victim (Victim-of_nat s1) s5 (λ i. Victim-of_nat (≡ᵖ_elim {0} ℕ ℕ_coded s1
+  s3 h i)))))) (λ h. Decidable-is_false {p = s2} (λ h1. ⊥ᵖ_elim (inst_decidable_eq_victim-proof_2 x y (λ x1. ¬ᵖ_elim
+  s4 h (≡ᵖ_intro {0} ℕ s1 s3 x1)) (≡ᵖ_elim {0} Victim Victim-coded x y h1))))
+
+pub locations : (c : Bible-Unwitting-Case) → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} (Bible-Unwitting-read
+    c).inner_altar true) × ◌≡◌ {0} {A = Bool} (Bible-Unwitting-read c).outside true) (◌≡◌ {0} {A = Victim}
+    (Bible-Unwitting-read c).animal Victim-calf-con)
+locations c =
+  let s1 : Reading = Bible-Unwitting-read c in
+  let s2 : Reading = Bible-Unwitting-read Case-priest-con in
+  let s3 : Victim = s2.animal in
+  let s4 : Bool = s2.inner_altar in
+  let s5 : Ω = Eqᵖ {0} Bool s4 true in
+  let s6 : Bool = s2.outside in
+  let s7 : Ω = Eqᵖ {0} Bool s6 true in
+  let s8 : Ω = Andᵖ s5 s7 in
+  let s9 : Ω = Eqᵖ {0} Victim s3 Victim-calf-con in
+  let s10 : Ω = Iffᵖ s8 s9 in
+  let s11 : El s10 = of_decide-eq_true s10 (inst_decidable_iff {p = s8} {q = s9} ⦃dp = inst_decidable_and {p = s5}
+  {q = s7} ⦃dp = inst_decidable_eq_bool s4 true⦄ ⦃dq = inst_decidable_eq_bool s6 true⦄⦄ ⦃dq = inst_decidable_eq_victim
+  s3 Victim-calf-con⦄) (λ _. true) in
+  let s12 : Reading = Bible-Unwitting-read Case-assembly-con in
+  let s13 : Victim = s12.animal in
+  let s14 : Bool = s12.inner_altar in
+  let s15 : Ω = Eqᵖ {0} Bool s14 true in
+  let s16 : Bool = s12.outside in
+  let s17 : Ω = Eqᵖ {0} Bool s16 true in
+  let s18 : Ω = Andᵖ s15 s17 in
+  let s19 : Ω = Eqᵖ {0} Victim s13 Victim-calf-con in
+  let s20 : Ω = Iffᵖ s18 s19 in
+  let s21 : El s20 = of_decide-eq_true s20 (inst_decidable_iff {p = s18} {q = s19} ⦃dp = inst_decidable_and {p = s15}
+  {q = s17} ⦃dp = inst_decidable_eq_bool s14 true⦄ ⦃dq = inst_decidable_eq_bool s16 true⦄⦄ ⦃dq = inst_decidable_eq_victim
+  s13 Victim-calf-con⦄) (λ _. true) in
+  let s22 : Reading = Bible-Unwitting-read Case-prince-con in
+  let s23 : Victim = s22.animal in
+  let s24 : Bool = s22.inner_altar in
+  let s25 : Ω = Eqᵖ {0} Bool s24 true in
+  let s26 : Bool = s22.outside in
+  let s27 : Ω = Eqᵖ {0} Bool s26 true in
+  let s28 : Ω = Andᵖ s25 s27 in
+  let s29 : Ω = Eqᵖ {0} Victim s23 Victim-calf-con in
+  let s30 : Ω = Iffᵖ s28 s29 in
+  let s31 : El s30 = of_decide-eq_true s30 (inst_decidable_iff {p = s28} {q = s29} ⦃dp = inst_decidable_and {p = s25}
+  {q = s27} ⦃dp = inst_decidable_eq_bool s24 true⦄ ⦃dq = inst_decidable_eq_bool s26 true⦄⦄ ⦃dq = inst_decidable_eq_victim
+  s23 Victim-calf-con⦄) (λ _. true) in
+  let s32 : Reading = Bible-Unwitting-read Case-goat-con in
+  let s33 : Victim = s32.animal in
+  let s34 : Bool = s32.inner_altar in
+  let s35 : Ω = Eqᵖ {0} Bool s34 true in
+  let s36 : Bool = s32.outside in
+  let s37 : Ω = Eqᵖ {0} Bool s36 true in
+  let s38 : Ω = Andᵖ s35 s37 in
+  let s39 : Ω = Eqᵖ {0} Victim s33 Victim-calf-con in
+  let s40 : Ω = Iffᵖ s38 s39 in
+  let s41 : El s40 = of_decide-eq_true s40 (inst_decidable_iff {p = s38} {q = s39} ⦃dp = inst_decidable_and {p = s35}
+  {q = s37} ⦃dp = inst_decidable_eq_bool s34 true⦄ ⦃dq = inst_decidable_eq_bool s36 true⦄⦄ ⦃dq = inst_decidable_eq_victim
+  s33 Victim-calf-con⦄) (λ _. true) in
+  let s42 : Reading = Bible-Unwitting-read Case-ewe-con in
+  let s43 : Victim = s42.animal in
+  let s44 : Bool = s42.inner_altar in
+  let s45 : Ω = Eqᵖ {0} Bool s44 true in
+  let s46 : Bool = s42.outside in
+  let s47 : Ω = Eqᵖ {0} Bool s46 true in
+  let s48 : Ω = Andᵖ s45 s47 in
+  let s49 : Ω = Eqᵖ {0} Victim s43 Victim-calf-con in
+  let s50 : Ω = Iffᵖ s48 s49 in
+  let s51 : El s50 = of_decide-eq_true s50 (inst_decidable_iff {p = s48} {q = s49} ⦃dp = inst_decidable_and {p = s45}
+  {q = s47} ⦃dp = inst_decidable_eq_bool s44 true⦄ ⦃dq = inst_decidable_eq_bool s46 true⦄⦄ ⦃dq = inst_decidable_eq_victim
+  s43 Victim-calf-con⦄) (λ _. true) in
+  Bible-Unwitting-Case-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} c t → ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Bool} s1.inner_altar true) × ◌≡◌ {0} {A = Bool} s1.outside true) (◌≡◌ {0} {A = Victim}
+  s1.animal Victim-calf-con)} c (λ h. coe 1 0 (i.
+  let s52 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} s52.inner_altar true) × ◌≡◌ {0} {A = Bool} s52.outside true)
+  (◌≡◌ {0} {A = Victim} s52.animal Victim-calf-con)) (λ x. ≡ᵖ_elim {0} Victim Victim-coded s3 Victim-calf-con
+  (↔ᵖ_mp s8 s9 s11 (∧ᵖ_intro s5 s7 (≡ᵖ_intro {0} Bool s4 true x.0) (≡ᵖ_intro {0} Bool s6 true x.1))),
+  λ x.
+  let s52 = ↔ᵖ_mpr s8 s9 s11 (≡ᵖ_intro {0} Victim s3 Victim-calf-con x) in
+  (≡ᵖ_elim {0} Bool Bool-coded s4 true (∧ᵖ_left s5 s7 s52), ≡ᵖ_elim {0} Bool Bool-coded s6 true (∧ᵖ_right
+  s5 s7 s52)))) (λ h. coe 1 0 (i.
+  let s52 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} s52.inner_altar true) × ◌≡◌ {0} {A = Bool} s52.outside true)
+  (◌≡◌ {0} {A = Victim} s52.animal Victim-calf-con)) (λ x. ≡ᵖ_elim {0} Victim Victim-coded s13 Victim-calf-con
+  (↔ᵖ_mp s18 s19 s21 (∧ᵖ_intro s15 s17 (≡ᵖ_intro {0} Bool s14 true x.0) (≡ᵖ_intro {0} Bool s16 true
+  x.1))), λ x.
+  let s52 = ↔ᵖ_mpr s18 s19 s21 (≡ᵖ_intro {0} Victim s13 Victim-calf-con x) in
+  (≡ᵖ_elim {0} Bool Bool-coded s14 true (∧ᵖ_left s15 s17 s52), ≡ᵖ_elim {0} Bool Bool-coded s16 true
+  (∧ᵖ_right s15 s17 s52)))) (λ h. coe 1 0 (i.
+  let s52 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} s52.inner_altar true) × ◌≡◌ {0} {A = Bool} s52.outside true)
+  (◌≡◌ {0} {A = Victim} s52.animal Victim-calf-con)) (λ x. ≡ᵖ_elim {0} Victim Victim-coded s23 Victim-calf-con
+  (↔ᵖ_mp s28 s29 s31 (∧ᵖ_intro s25 s27 (≡ᵖ_intro {0} Bool s24 true x.0) (≡ᵖ_intro {0} Bool s26 true
+  x.1))), λ x.
+  let s52 = ↔ᵖ_mpr s28 s29 s31 (≡ᵖ_intro {0} Victim s23 Victim-calf-con x) in
+  (≡ᵖ_elim {0} Bool Bool-coded s24 true (∧ᵖ_left s25 s27 s52), ≡ᵖ_elim {0} Bool Bool-coded s26 true
+  (∧ᵖ_right s25 s27 s52)))) (λ h. coe 1 0 (i.
+  let s52 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} s52.inner_altar true) × ◌≡◌ {0} {A = Bool} s52.outside true)
+  (◌≡◌ {0} {A = Victim} s52.animal Victim-calf-con)) (λ x. ≡ᵖ_elim {0} Victim Victim-coded s33 Victim-calf-con
+  (↔ᵖ_mp s38 s39 s41 (∧ᵖ_intro s35 s37 (≡ᵖ_intro {0} Bool s34 true x.0) (≡ᵖ_intro {0} Bool s36 true
+  x.1))), λ x.
+  let s52 = ↔ᵖ_mpr s38 s39 s41 (≡ᵖ_intro {0} Victim s33 Victim-calf-con x) in
+  (≡ᵖ_elim {0} Bool Bool-coded s34 true (∧ᵖ_left s35 s37 s52), ≡ᵖ_elim {0} Bool Bool-coded s36 true
+  (∧ᵖ_right s35 s37 s52)))) (λ h. coe 1 0 (i.
+  let s52 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Bool} s52.inner_altar true) × ◌≡◌ {0} {A = Bool} s52.outside true)
+  (◌≡◌ {0} {A = Victim} s52.animal Victim-calf-con)) (λ x. ≡ᵖ_elim {0} Victim Victim-coded s43 Victim-calf-con
+  (↔ᵖ_mp s48 s49 s51 (∧ᵖ_intro s45 s47 (≡ᵖ_intro {0} Bool s44 true x.0) (≡ᵖ_intro {0} Bool s46 true
+  x.1))), λ x.
+  let s52 = ↔ᵖ_mpr s48 s49 s51 (≡ᵖ_intro {0} Victim s43 Victim-calf-con x) in
+  (≡ᵖ_elim {0} Bool Bool-coded s44 true (∧ᵖ_left s45 s47 s52), ≡ᵖ_elim {0} Bool Bool-coded s46 true
+  (∧ᵖ_right s45 s47 s52)))) (λ _. c)
+
+abbrev pub Bible-Unwitting-Case-ctor_idx : (x : Bible-Unwitting-Case) → ℕ
+Bible-Unwitting-Case-ctor_idx x = elim x as (λ _. ℕ) [ Case-priest-con ↦ 0 | Case-assembly-con ↦ 1 | Case-prince-con ↦ 2
+  | Case-goat-con ↦ 3 | Case-ewe-con ↦ 4 ]
+
+abbrev pub inst_decidable_eq_case-proof_2 : (x : Bible-Unwitting-Case) →
+    let s1 : ℕ = Bible-Unwitting-Case-ctor_idx x in
+    (y : Bible-Unwitting-Case) → (h : ◌≡◌ {0} {A = ℕ} s1 (Bible-Unwitting-Case-ctor_idx y) → ⊥) →
+    ◌≡◌ {0} {A = Bible-Unwitting-Case} x y → El Falseᵖ
+inst_decidable_eq_case-proof_2 = λ x.
+  let s1 : ℕ = Bible-Unwitting-Case-ctor_idx x in
+  λ y. λ h. λ h1. ⊥ᵖ_intro ((coe 0 1 (i. (◌≡◌ {0} {A = ℕ} s1 (Bible-Unwitting-Case-ctor_idx (h1 i)) →
+  ⊥) → ⊥) (λ h2. h2 (λ _. s1))) h)
+
+pub transfer : (Part : Type 0) ⦃cPart : Coded {0} Part⦄ (first second outsidePart : Part → Ω) (patternRule : (p : Part) →
+    ◌↔◌ {0, 0} (El (second p)) (El (first p))) (division : (p : Part) → ◌↔◌ {0, 0} (El (outsidePart
+    p)) (El (first p) → ⊥)) (p : Part) → ◌↔◌ {0, 0} (El (outsidePart p)) (El (second p) → ⊥)
+transfer Part ⦃cPart⦄ first second outsidePart patternRule division p =
+  let s1 : Ω = Notᵖ (first p) in
+  coe 1 0 (i. ◌↔◌ {0, 0} (El (outsidePart p)) (El (propext {a = second p} {b = first p} (patternRule p) i) →
+  ⊥)) (coe 1 0 (i. ◌↔◌ {0, 0} (El (propext {a = outsidePart p} {b = s1} (λ x. ¬ᵖ_intro (first p) ((division
+  p).0 x), λ x. (division p).1 (¬ᵖ_elim (first p) x)) i)) (El (first p) → ⊥)) (λ x. ¬ᵖ_elim (first p)
+  ((Iff-rfl {a = s1}).0 x), λ x. (Iff-rfl {a = s1}).1 (¬ᵖ_intro (first p) x)))
+
+pub alternatives : (◌≡◌ {0} {A = Victim} (Bible-Unwitting-read Case-goat-con).animal (Bible-Unwitting-read
+    Case-ewe-con).animal → ⊥) × ((◌≡◌ {0} {A = Bool} (Bible-Unwitting-read Case-goat-con).inner_altar
+    (Bible-Unwitting-read Case-ewe-con).inner_altar) × ((◌≡◌ {0} {A = Bool} (Bible-Unwitting-read Case-goat-con).pardon
+    (Bible-Unwitting-read Case-ewe-con).pardon) × ◌≡◌ {0} {A = Option {0} ℕ} (Bible-Unwitting-read Case-goat-con).veil_count
+    (Bible-Unwitting-read Case-ewe-con).veil_count))
+alternatives =
+  let s1 : Reading = Bible-Unwitting-read Case-goat-con in
+  let s2 : Victim = s1.animal in
+  let s3 : Reading = Bible-Unwitting-read Case-ewe-con in
+  let s4 : Victim = s3.animal in
+  let s5 : Ω = Eqᵖ {0} Victim s2 s4 in
+  let s6 : Ω = ◌≢ᵖ◌ {0} {A = Victim} s2 s4 in
+  let s7 : Bool = s1.inner_altar in
+  let s8 : Bool = s3.inner_altar in
+  let s9 : Ω = Eqᵖ {0} Bool s7 s8 in
+  let s10 : Bool = s1.pardon in
+  let s11 : Bool = s3.pardon in
+  let s12 : Ω = Eqᵖ {0} Bool s10 s11 in
+  let s13 = Option {0} ℕ in
+  let s14 : s13 = s1.veil_count in
+  let s15 : s13 = s3.veil_count in
+  let s16 : Ω = Eqᵖ {0} s13 s14 s15 in
+  let s17 : Ω = Andᵖ s12 s16 in
+  let s18 : Ω = Andᵖ s9 s17 in
+  let s19 : Ω = Andᵖ s6 s18 in
+  let s20 : El s19 = of_decide-eq_true s19 (inst_decidable_and {p = s6} {q = s18} ⦃dp = inst_decidable_not {p = s5}
+  ⦃dp = inst_decidable_eq_victim s2 s4⦄⦄ ⦃dq = inst_decidable_and {p = s9} {q = s17} ⦃dp = inst_decidable_eq_bool
+  s7 s8⦄ ⦃dq = inst_decidable_and {p = s12} {q = s16} ⦃dp = inst_decidable_eq_bool s10 s11⦄ ⦃dq = Option-inst_decidable_eq {0}
+  {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = inst_decidable_eq_nat⦄ s14 s15⦄⦄⦄) (λ _. true) in
+  let s21 = ∧ᵖ_right s6 s18 s20 in
+  let s22 = ∧ᵖ_right s9 s17 s21 in
+  (λ x. ¬ᵖ_elim s5 (∧ᵖ_left s6 s18 s20) (≡ᵖ_intro {0} Victim s2 s4 x), (≡ᵖ_elim {0} Bool Bool-coded
+  s7 s8 (∧ᵖ_left s9 s17 s21), (≡ᵖ_elim {0} Bool Bool-coded s10 s11 (∧ᵖ_left s12 s16 s22), ≡ᵖ_elim {0}
+  s13 (Option-coded {0} {α = ℕ} ⦃cα = ℕ_coded⦄) s14 s15 (∧ᵖ_right s12 s16 s22))))
+
+pub representatives : (c : Bible-Unwitting-Case) (animal : ◌≡◌ {0} {A = Victim} (Bible-Unwitting-read c).animal
+    Victim-calf-con) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read c).elders true) (◌≡◌ {0}
+    {A = Bible-Unwitting-Case} c Case-assembly-con)
+representatives c animal =
+  let s1 : Bool = (Bible-Unwitting-read Case-priest-con).elders in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  let s3 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con in
+  let s4 = coe 1 0 (i. El (Iffᵖ (Bool-false_eq_true i) (eq_false {p = s3} (λ h. ⊥ᵖ_elim (no_confusion_of_nat {0}
+  {α = Bible-Unwitting-Case} Bible-Unwitting-Case-ctor_idx {a = Case-priest-con} {b = Case-assembly-con} (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con h))) i))) (coe 1 0 (i. El (iff_self
+  Falseᵖ i)) ⊤ᵖ_intro) in
+  let s5 : Bool = (Bible-Unwitting-read Case-assembly-con).elders in
+  let s6 : Ω = Eqᵖ {0} Bool s5 true in
+  let s7 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-assembly-con in
+  let s8 = coe 1 0 (i. El (Iffᵖ (eq_self {0} {α = Bool} true i) (eq_self {0} {α = Bible-Unwitting-Case} Case-assembly-con
+  i))) (coe 1 0 (i. El (iff_self Trueᵖ i)) ⊤ᵖ_intro) in
+  let s9 = λ (f : Victim → ℕ) (a : Victim) (b : Victim). no_confusion_of_nat {0} {α = Victim} f {a = a} {b = b} in
+  Bible-Unwitting-Case-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} c t → ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read c).elders true) (◌≡◌ {0} {A = Bible-Unwitting-Case} c Case-assembly-con)}
+  c (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).elders true) (◌≡◌ {0}
+  {A = Bible-Unwitting-Case} (h i) Case-assembly-con)) (λ x. ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-priest-con Case-assembly-con (↔ᵖ_mp s2 s3 s4 (≡ᵖ_intro {0} Bool s1 true x)), λ x. ≡ᵖ_elim {0}
+  Bool Bool-coded s1 true (↔ᵖ_mpr s2 s3 s4 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con
+  x)))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).elders true)
+  (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con)) (λ x. ≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-assembly-con Case-assembly-con (↔ᵖ_mp s6 s7 s8 (≡ᵖ_intro {0} Bool s5 true
+  x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded s5 true (↔ᵖ_mpr s6 s7 s8 (≡ᵖ_intro {0} Bible-Unwitting-Case
+  Case-assembly-con Case-assembly-con x)))) (λ h. (coe 1 0 (i.
+  let s10 = Bible-Unwitting-read (h i) in
+  ◌≡◌ {0} {A = Victim} s10.animal Victim-calf-con → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} s10.elders
+  true) (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con)) (λ animal1. void {0} (◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read Case-prince-con).elders true) (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-prince-con Case-assembly-con)) (⊥ᵖ_elim (s9 Victim-ctor_idx Victim-buck-con Victim-calf-con animal1))))
+  animal) (λ h. (coe 1 0 (i.
+  let s10 = Bible-Unwitting-read (h i) in
+  ◌≡◌ {0} {A = Victim} s10.animal Victim-calf-con → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} s10.elders
+  true) (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con)) (λ animal1. void {0} (◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read Case-goat-con).elders true) (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-goat-con Case-assembly-con)) (⊥ᵖ_elim (s9 Victim-ctor_idx Victim-she_goat-con Victim-calf-con animal1))))
+  animal) (λ h. (coe 1 0 (i.
+  let s10 = Bible-Unwitting-read (h i) in
+  ◌≡◌ {0} {A = Victim} s10.animal Victim-calf-con → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} s10.elders
+  true) (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con)) (λ animal1. void {0} (◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read Case-ewe-con).elders true) (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-ewe-con Case-assembly-con)) (⊥ᵖ_elim (s9 Victim-ctor_idx Victim-lamb-con Victim-calf-con animal1))))
+  animal) (λ _. c)
+
+pub opening : (ignorance breach group ruler : Ω) → ◌↔◌ {0, 0} (◌∨₁◌ {0, 0} ((El ignorance) × ((El
+    breach) × El group)) (◌∨₁◌ {0, 0} ((El ignorance) × ((El breach) × El ruler)) ((El ignorance) ×
+    ((El breach) × ((El group → ⊥) × (El ruler → ⊥)))))) ((El ignorance) × El breach)
+opening ignorance breach group ruler =
+  let s1 : Ω = Andᵖ breach group in
+  let s2 : Ω = Andᵖ ignorance s1 in
+  let s3 : Ω = Andᵖ breach ruler in
+  let s4 : Ω = Andᵖ ignorance s3 in
+  let s5 : Ω = Andᵖ (Notᵖ group) (Notᵖ ruler) in
+  let s6 : Ω = Andᵖ breach s5 in
+  let s7 : Ω = Andᵖ ignorance s6 in
+  let s8 : Ω = Orᵖ s4 s7 in
+  let s9 : Ω = Orᵖ s2 s8 in
+  let s10 : Ω = Andᵖ ignorance breach in
+  let s11 = (El ignorance) × ((El breach) × El group) in
+  let s12 = (El ignorance) × ((El breach) × El ruler) in
+  let s13 = (El ignorance) × ((El breach) × ((El group → ⊥) × (El ruler → ⊥))) in
+  let s14 = ◌∨₁◌ {0, 0} s12 s13 in
+  let s15 = ◌↔◌ {0, 0} (◌∨₁◌ {0, 0} s11 s14) ((El ignorance) × El breach) in
+  let s16 : Ω = Orᵖ (Notᵖ ignorance) (Notᵖ breach) in
+  let s17 = El s9 in
+  let s18 = El s16 in
+  let s19 = λ (ignorance1 : Ω). eq_true {p = ignorance1} in
+  let s20 = λ (ignorance1 : Ω) (breach1 : Ω). or_eq_of_eq_false_left ignorance1 breach1 in
+  let s21 = λ (ignorance1 : Ω) (breach1 : Ω). and_eq_of_eq_false_left ignorance1 breach1 in
+  let s22 = not_eq_of_eq_true breach in
+  let s23 : Ω = Orᵖ (Notᵖ breach) (Orᵖ group ruler) in
+  let s24 : Ω = Orᵖ (Notᵖ ignorance) s23 in
+  let s25 : Ω = Andᵖ s24 s10 in
+  let s26 : Ω = Orᵖ (Notᵖ ignorance) (Orᵖ (Notᵖ breach) (Notᵖ ruler)) in
+  let s27 : Ω = Orᵖ (Notᵖ ignorance) (Orᵖ (Notᵖ breach) (Notᵖ group)) in
+  let s28 : Ω = Andᵖ s26 s24 in
+  let s29 : Ω = Andᵖ s28 s10 in
+  let s30 : Ω = Notᵖ s2 in
+  let s31 : Ω = Notᵖ s8 in
+  let s32 : Ω = Notᵖ s4 in
+  let s33 : Ω = Notᵖ s7 in
+  let s34 : Ω = Notᵖ (Notᵖ ignorance) in
+  let s35 : Ω = Notᵖ (Notᵖ breach) in
+  let s36 = λ (ignorance1 : Ω) (breach1 : Ω). or_eq_of_eq_false_right ignorance1 breach1 in
+  let s37 = eq_false_of_or_eq_false_right s2 s8 in
+  let s38 = λ (ignorance1 : Ω) (breach1 : Ω). and_eq_of_eq_true_left ignorance1 breach1 in
+  let s39 : s15 = by_contra {0} s15 (λ u v i. (u.0, λ x. or-prop {0, 0} s11 s14 (u.1 x) (v.1 x) i)) (λ x.
+  let h : ◌≡◌ {0} {A = Ω} s9 s16 = coe 0 1 (i. ◌≡◌ {0} {A = Ω} s9 (Lean-Grind-not_and ignorance breach
+  i)) (≡ᵖ_elim {0} Ω Ω-coded s9 (Notᵖ s10) (coe 0 1 (i. El (not_eq_prop s9 s10 i)) (∀ᵖ_intro {0} (El
+  (Eqᵖ {0} Ω s9 s10)) (λ _. Falseᵖ) (λ x1.
+  let s40 = coe 1 0 (i. El (iff_eq s9 s10 i)) x1 in
+  ⊥ᵖ_intro (x (λ x2.
+  let s41 = ↔ᵖ_mp s9 s10 s40 (∨ᵖ_intro {0, 0} s2 s8 s11 s14 (λ x3. ∧ᵖ_intro ignorance s1 x3.0 (∧ᵖ_intro
+  breach group x3.1.0 x3.1.1)) (λ x3. ∨ᵖ_intro {0, 0} s4 s7 s12 s13 (λ x4. ∧ᵖ_intro ignorance s3 x4.0
+  (∧ᵖ_intro breach ruler x4.1.0 x4.1.1)) (λ x4. ∧ᵖ_intro ignorance s6 x4.0 (∧ᵖ_intro breach s5 x4.1.0
+  (∧ᵖ_intro (Notᵖ group) (Notᵖ ruler) (¬ᵖ_intro group x4.1.1.0) (¬ᵖ_intro ruler x4.1.1.1)))) x3) x2) in
+  (∧ᵖ_left ignorance breach s41, ∧ᵖ_right ignorance breach s41), λ x2. ∨ᵖ_elim {0, 0} s2 s8 s11 s14
+  (λ x3.
+  let s41 = ∧ᵖ_right ignorance s1 x3 in
+  (∧ᵖ_left ignorance s1 x3, (∧ᵖ_left breach group s41, ∧ᵖ_right breach group s41))) (λ x3. ∨ᵖ_elim {0, 0}
+  s4 s7 s12 s13 (λ x4.
+  let s41 = ∧ᵖ_right ignorance s3 x4 in
+  (∧ᵖ_left ignorance s3 x4, (∧ᵖ_left breach ruler s41, ∧ᵖ_right breach ruler s41))) (λ x4.
+  let s41 = ∧ᵖ_right ignorance s6 x4 in
+  let s42 = ∧ᵖ_right breach s5 s41 in
+  (∧ᵖ_left ignorance s6 x4, (∧ᵖ_left breach s5 s41, (¬ᵖ_elim group (∧ᵖ_left (Notᵖ group) (Notᵖ
+  ruler) s42), ¬ᵖ_elim ruler (∧ᵖ_right (Notᵖ group) (Notᵖ ruler) s42))))) x3) (↔ᵖ_mpr s9 s10 s40
+  (∧ᵖ_intro ignorance breach x2.0 x2.1)))))))) in or_rec {0, 0, 0} (s17 × s18) ((s17 → ⊥) × (s18 → ⊥))
+  ⊥ (λ x1 _ _. x1) (of_eq-eq_true s9 s16 (s19 (Eqᵖ {0} Ω s9 s16) (≡ᵖ_intro {0} Ω s9 s16 h))) (λ h_1. or_recᵖ {0}
+  (Notᵖ ignorance) (Notᵖ breach) ⊥ (λ x1 _ _. x1) (coe 0 1 (i. El (h i)) h_1.0) (λ h_2.
+  let s40 : ◌≡◌ {0} {A = Ω} ignorance Falseᵖ = eq_false {p = ignorance} (¬ᵖ_elim ignorance h_2) in
+  let s41 = s21 ignorance s1 s40 in
+  let s42 = s21 ignorance s3 s40 in
+  ⊥ᵖ_elim (∀ᵖ_elim {0} (El ignorance) (λ _. Falseᵖ) h_2 (coe 0 1 (i. El (and_eq_of_eq_true_right ignorance
+  s6 (eq_true_of_and_eq_true_right ignorance s6 (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s7 (s19 s9 h_1.0 i1)) (coe 1 0 (i1. ◌≡◌ {0}
+  {A = Ω} s7 (s20 s2 s8 s41 i1)) (Eq-symm {0} {α = Ω} {a = s8} {b = s7} (s20 s4 s7 s42))))) i)) (coe 0 1 (i. El
+  (s20 s4 s7 s42 i)) (coe 0 1 (i. El (s20 s2 s8 s41 i)) h_1.0))))) (λ h_2.
+  let s40 : ◌≡◌ {0} {A = Ω} breach Falseᵖ = eq_false {p = breach} (¬ᵖ_elim breach h_2) in
+  let s41 = coe 0 1 (i. ◌≡◌ {0} {A = Ω} s7 (s19 s9 h_1.0 i)) (coe 1 0 (i. ◌≡◌ {0} {A = Ω} s7 (s20
+  s2 s8 (and_eq_of_eq_false_right ignorance s1 (s21 breach group s40)) i)) (Eq-symm {0} {α = Ω} {a = s8} {b = s7}
+  (s20 s4 s7 (and_eq_of_eq_false_right ignorance s3 (s21 breach ruler s40))))) in
+  ⊥ᵖ_elim (∀ᵖ_elim {0} (El breach) (λ _. Falseᵖ) h_2 (coe 0 1 (i. El (and_eq_of_eq_true_right breach
+  s5 (eq_true_of_and_eq_true_right breach s5 (eq_true_of_and_eq_true_right ignorance s6 s41)) i)) (coe 1 0 (i. El
+  (eq_true_of_and_eq_true_right ignorance s6 s41 i)) ⊤ᵖ_intro))))) (λ x1.
+  let s40 : El (Andᵖ s30 s31) = coe 0 1 (i. El (Lean-Grind-not_or s2 s8 i)) (¬ᵖ_intro s9 x1.0) in
+  let s41 : El (Andᵖ s32 s33) = coe 0 1 (i. El (Lean-Grind-not_or s4 s7 i)) (∧ᵖ_right s30 s31 s40) in
+  let s42 : El (Andᵖ s34 s35) = coe 0 1 (i. El (Lean-Grind-not_or (Notᵖ ignorance) (Notᵖ breach) i)) (¬ᵖ_intro
+  s16 x1.1) in
+  let s43 : El (Andᵖ s27 s29) = coe 0 1 (i. El (Lean-Grind-simp_1 s27 s28 s10 i)) (∧ᵖ_intro (Andᵖ s27 s28)
+  s10 (∧ᵖ_intro s27 s28 (coe 0 1 (i. El (Orᵖ (Notᵖ ignorance) (Lean-Grind-not_and breach group i))) (coe 0 1 (i. El
+  (Lean-Grind-not_and ignorance s1 i)) (∧ᵖ_left s30 s31 s40))) (∧ᵖ_intro s26 s24 (coe 0 1 (i. El (Orᵖ
+  (Notᵖ ignorance) (Lean-Grind-not_and breach ruler i))) (coe 0 1 (i. El (Lean-Grind-not_and ignorance s3 i))
+  (∧ᵖ_left s32 s33 s41))) (coe 0 1 (i. El (Orᵖ (Notᵖ ignorance) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Notᵖ
+  s6) (Orᵖ (Notᵖ breach) ((coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Notᵖ s5) (Orᵖ (not_not group i2) (not_not
+  ruler i2))) (Lean-Grind-not_and (Notᵖ group) (Notᵖ ruler))) i1))) (Lean-Grind-not_and breach s5)) i))) (coe 0 1 (i. El
+  (Lean-Grind-not_and ignorance s6 i)) (∧ᵖ_right s32 s33 s41))))) (∧ᵖ_intro ignorance breach (coe 0 1 (i. El
+  (not_not ignorance i)) (∧ᵖ_left s34 s35 s42)) (coe 0 1 (i. El (not_not breach i)) (∧ᵖ_right s34 s35 s42)))) in
+  let s44 : El s25 = ∧ᵖ_right s26 s25 (And-intro {a = s27} {b = Andᵖ s26 s25} (∧ᵖ_left s27 s29 s43) (coe 0 1 (i. El
+  (Lean-Grind-simp_1 s26 s24 s10 i)) (∧ᵖ_right s27 s29 s43))).1 in
+  let s45 : El s10 = ∧ᵖ_right s24 s10 s44 in
+  let s46 : ◌≡◌ {0} {A = Ω} breach Trueᵖ = s19 breach (∧ᵖ_right ignorance breach s45) in
+  let s47 : ◌≡◌ {0} {A = Ω} ignorance Trueᵖ = s19 ignorance (∧ᵖ_left ignorance breach s45) in
+  let s48 : ◌≡◌ {0} {A = Ω} (Notᵖ ignorance) Falseᵖ = not_eq_of_eq_true ignorance s47 in
+  let s49 = coe 0 1 (i. ◌≡◌ {0} {A = Ω} s9 (s22 s46 i)) (coe 0 1 (i. ◌≡◌ {0} {A = Ω} s9 (s20 (Notᵖ
+  ignorance) (Notᵖ breach) s48 i)) h) in
+  let s50 : ◌≡◌ {0} {A = Ω} s8 Falseᵖ = s37 s49 in
+  ⊥ᵖ_elim (coe 0 1 (i. El (s22 s46 i)) (coe 0 1 (i. El (s20 (Notᵖ ignorance) (Notᵖ breach) s48 i)) (coe 0 1 (i. El
+  (h i)) (coe 1 0 (i. El (s36 s2 s8 s50 i)) (coe 1 0 (i. El (s38 ignorance s1 s47 i)) (coe 1 0 (i. El (s38 breach
+  group s46 i)) (coe 0 1 (i. El (s36 group ruler (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} ruler (s37 s49 i1)) (coe 1 0 (i1. ◌≡◌ {0}
+  {A = Ω} ruler (s36 s4 s7 (eq_false_of_or_eq_false_right s4 s7 s50) i1)) (coe 1 0 (i1. ◌≡◌ {0} {A = Ω}
+  ruler (s38 ignorance s3 s47 i1)) (Eq-symm {0} {α = Ω} {a = s3} {b = ruler} (s38 breach ruler s46))))) i)) (coe 0 1 (i. El
+  (s20 (Notᵖ breach) (Orᵖ group ruler) (s22 s46) i)) (coe 0 1 (i. El (s20 (Notᵖ ignorance) s23 s48 i)) (∧ᵖ_left
+  s24 s10 s44)))))))))))) in
+  let s40 : El (Iffᵖ s9 s10) = ↔ᵖ_intro s9 s10 (λ x.
+  let s41 = s39.0 (∨ᵖ_elim {0, 0} s2 s8 s11 s14 (λ x1.
+  let s42 = ∧ᵖ_right ignorance s1 x1 in
+  (∧ᵖ_left ignorance s1 x1, (∧ᵖ_left breach group s42, ∧ᵖ_right breach group s42))) (λ x1. ∨ᵖ_elim {0, 0}
+  s4 s7 s12 s13 (λ x2.
+  let s42 = ∧ᵖ_right ignorance s3 x2 in
+  (∧ᵖ_left ignorance s3 x2, (∧ᵖ_left breach ruler s42, ∧ᵖ_right breach ruler s42))) (λ x2.
+  let s42 = ∧ᵖ_right ignorance s6 x2 in
+  let s43 = ∧ᵖ_right breach s5 s42 in
+  (∧ᵖ_left ignorance s6 x2, (∧ᵖ_left breach s5 s42, (¬ᵖ_elim group (∧ᵖ_left (Notᵖ group) (Notᵖ
+  ruler) s43), ¬ᵖ_elim ruler (∧ᵖ_right (Notᵖ group) (Notᵖ ruler) s43))))) x1) x) in
+  ∧ᵖ_intro ignorance breach s41.0 s41.1) (λ x. ∨ᵖ_intro {0, 0} s2 s8 s11 s14 (λ x1. ∧ᵖ_intro ignorance
+  s1 x1.0 (∧ᵖ_intro breach group x1.1.0 x1.1.1)) (λ x1. ∨ᵖ_intro {0, 0} s4 s7 s12 s13 (λ x2. ∧ᵖ_intro
+  ignorance s3 x2.0 (∧ᵖ_intro breach ruler x2.1.0 x2.1.1)) (λ x2. ∧ᵖ_intro ignorance s6 x2.0 (∧ᵖ_intro
+  breach s5 x2.1.0 (∧ᵖ_intro (Notᵖ group) (Notᵖ ruler) (¬ᵖ_intro group x2.1.1.0) (¬ᵖ_intro ruler x2.1.1.1))))
+  x1) (s39.1 (∧ᵖ_left ignorance breach x, ∧ᵖ_right ignorance breach x))) in
+  (λ x.
+  let s41 = ↔ᵖ_mp s9 s10 s40 (∨ᵖ_intro {0, 0} s2 s8 s11 s14 (λ x1. ∧ᵖ_intro ignorance s1 x1.0 (∧ᵖ_intro
+  breach group x1.1.0 x1.1.1)) (λ x1. ∨ᵖ_intro {0, 0} s4 s7 s12 s13 (λ x2. ∧ᵖ_intro ignorance s3 x2.0
+  (∧ᵖ_intro breach ruler x2.1.0 x2.1.1)) (λ x2. ∧ᵖ_intro ignorance s6 x2.0 (∧ᵖ_intro breach s5 x2.1.0
+  (∧ᵖ_intro (Notᵖ group) (Notᵖ ruler) (¬ᵖ_intro group x2.1.1.0) (¬ᵖ_intro ruler x2.1.1.1)))) x1) x) in
+  (∧ᵖ_left ignorance breach s41, ∧ᵖ_right ignorance breach s41), λ x. ∨ᵖ_elim {0, 0} s2 s8 s11 s14
+  (λ x1.
+  let s41 = ∧ᵖ_right ignorance s1 x1 in
+  (∧ᵖ_left ignorance s1 x1, (∧ᵖ_left breach group s41, ∧ᵖ_right breach group s41))) (λ x1. ∨ᵖ_elim {0, 0}
+  s4 s7 s12 s13 (λ x2.
+  let s41 = ∧ᵖ_right ignorance s3 x2 in
+  (∧ᵖ_left ignorance s3 x2, (∧ᵖ_left breach ruler s41, ∧ᵖ_right breach ruler s41))) (λ x2.
+  let s41 = ∧ᵖ_right ignorance s6 x2 in
+  let s42 = ∧ᵖ_right breach s5 s41 in
+  (∧ᵖ_left ignorance s6 x2, (∧ᵖ_left breach s5 s41, (¬ᵖ_elim group (∧ᵖ_left (Notᵖ group) (Notᵖ
+  ruler) s42), ¬ᵖ_elim ruler (∧ᵖ_right (Notᵖ group) (Notᵖ ruler) s42))))) x1) (↔ᵖ_mpr s9 s10 s40
+  (∧ᵖ_intro ignorance breach x.0 x.1)))
+
+abbrev pub Bible-Unwitting-Case-of_nat : (x : ℕ) → Bible-Unwitting-Case
+Bible-Unwitting-Case-of_nat x = elim (Nat-ble x 1) as (λ _. Bible-Unwitting-Case) [ false ↦ elim (Nat-ble x 2) as
+  (λ _. Bible-Unwitting-Case) [ false ↦ elim (Nat-ble x 3) as (λ _. Bible-Unwitting-Case) [ false ↦ Case-ewe-con
+  | true ↦ Case-goat-con ] | true ↦ Case-prince-con ] | true ↦ elim (Nat-ble x 0) as (λ _. Bible-Unwitting-Case)
+  [ false ↦ Case-assembly-con | true ↦ Case-priest-con ] ]
+
+abbrev pub Bible-Unwitting-Case-of_nat_ctor_idx : (x : Bible-Unwitting-Case) → ◌≡◌ {0} {A = Bible-Unwitting-Case}
+    (Bible-Unwitting-Case-of_nat (Bible-Unwitting-Case-ctor_idx x)) x
+Bible-Unwitting-Case-of_nat_ctor_idx = λ x. Bible-Unwitting-Case-cases_on {0} {motive = λ x1. ◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (Bible-Unwitting-Case-of_nat (Bible-Unwitting-Case-ctor_idx x1)) x1} x (λ _. Case-priest-con) (λ _. Case-assembly-con)
+  (λ _. Case-prince-con) (λ _. Case-goat-con) (λ _. Case-ewe-con)
+
+abbrev pub inst_decidable_eq_case : DecidableEq {0} Bible-Unwitting-Case
+inst_decidable_eq_case = λ x y.
+  let s1 : ℕ = Bible-Unwitting-Case-ctor_idx x in
+  let s2 : Ω = Eqᵖ {0} Bible-Unwitting-Case x y in
+  let s3 : ℕ = Bible-Unwitting-Case-ctor_idx y in
+  let s4 : Ω = Eqᵖ {0} ℕ s1 s3 in
+  let s5 : Bible-Unwitting-Case = Bible-Unwitting-Case-of_nat s3 in
+  dite' {0} {α = Decidable s2} s4 ⦃h = inst_decidable_eq_nat s1 s3⦄ (λ h. Decidable-is_true {p = s2} (coe 0 1 (i. El
+  (Eqᵖ {0} Bible-Unwitting-Case x (Bible-Unwitting-Case-of_nat_ctor_idx y i))) (coe 0 1 (i. El (Eqᵖ {0} Bible-Unwitting-Case
+  (Bible-Unwitting-Case-of_nat_ctor_idx x i) s5)) (≡ᵖ_intro {0} Bible-Unwitting-Case (Bible-Unwitting-Case-of_nat
+  s1) s5 (λ i. Bible-Unwitting-Case-of_nat (≡ᵖ_elim {0} ℕ ℕ_coded s1 s3 h i)))))) (λ h. Decidable-is_false
+  {p = s2} (λ h1. ⊥ᵖ_elim (inst_decidable_eq_case-proof_2 x y (λ x1. ¬ᵖ_elim s4 h (≡ᵖ_intro {0} ℕ
+  s1 s3 x1)) (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded x y h1))))
+
+pub same_animal : (a b : Bible-Unwitting-Case) → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim} (Bible-Unwitting-read
+    a).animal (Bible-Unwitting-read b).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case} a b → ⊥)) (◌∨₁◌ {0, 0}
+    ((◌≡◌ {0} {A = Bible-Unwitting-Case} a Case-priest-con) × ◌≡◌ {0} {A = Bible-Unwitting-Case} b
+    Case-assembly-con) ((◌≡◌ {0} {A = Bible-Unwitting-Case} a Case-assembly-con) × ◌≡◌ {0} {A = Bible-Unwitting-Case}
+    b Case-priest-con))
+same_animal a b =
+  let s1 : Victim = (Bible-Unwitting-read b).animal in
+  let s2 = ◌≡◌ {0} {A = Bible-Unwitting-Case} b Case-assembly-con in
+  let s3 = ◌≡◌ {0} {A = Bible-Unwitting-Case} b Case-priest-con in
+  let s4 : Victim = (Bible-Unwitting-read Case-priest-con).animal in
+  let s5 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-priest-con Case-priest-con in
+  let s6 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-priest-con Case-assembly-con in
+  let s7 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-priest-con in
+  let s8 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con in
+  let s9 : Ω = Andᵖ s7 s8 in
+  let s10 : Ω = Andᵖ s8 s7 in
+  let s11 = s5 × s6 in
+  let s12 = s6 × s5 in
+  let s13 : Ω = Eqᵖ {0} Victim s4 s4 in
+  let s14 = ◌≢ᵖ◌ {0} {A = Bible-Unwitting-Case} in
+  let s15 : Ω = s14 Case-priest-con Case-priest-con in
+  let s16 : Ω = Andᵖ s13 s15 in
+  let s17 : Ω = Orᵖ s9 s10 in
+  let s18 : Ω = Iffᵖ s16 s17 in
+  let s19 : Decidable s7 = inst_decidable_eq_case Case-priest-con Case-priest-con in
+  let s20 : Decidable s8 = inst_decidable_eq_case Case-priest-con Case-assembly-con in
+  let s21 : El s18 = of_decide-eq_true s18 (inst_decidable_iff {p = s16} {q = s17} ⦃dp = inst_decidable_and {p = s13}
+  {q = s15} ⦃dp = inst_decidable_eq_victim s4 s4⦄ ⦃dq = inst_decidable_not {p = s7} ⦃dp = s19⦄⦄⦄ ⦃dq = inst_decidable_or
+  {p = s9} {q = s10} ⦃dp = inst_decidable_and {p = s7} {q = s8} ⦃dp = s19⦄ ⦃dq = s20⦄⦄ ⦃dq = inst_decidable_and
+  {p = s8} {q = s7} ⦃dp = s20⦄ ⦃dq = s19⦄⦄⦄) (λ _. true) in
+  let s22 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-assembly-con in
+  let s23 : Ω = Andᵖ s7 s22 in
+  let s24 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con in
+  let s25 : Ω = Andᵖ s8 s24 in
+  let s26 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-assembly-con Case-assembly-con in
+  let s27 = s5 × s26 in
+  let s28 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-assembly-con Case-priest-con in
+  let s29 = s6 × s28 in
+  let s30 : Victim = (Bible-Unwitting-read Case-assembly-con).animal in
+  let s31 : Ω = Eqᵖ {0} Victim s4 s30 in
+  let s32 : Ω = s14 Case-priest-con Case-assembly-con in
+  let s33 : Ω = Andᵖ s31 s32 in
+  let s34 : Ω = Orᵖ s23 s25 in
+  let s35 : Ω = Iffᵖ s33 s34 in
+  let s36 : Decidable s22 = inst_decidable_eq_case Case-assembly-con Case-assembly-con in
+  let s37 : Decidable s24 = inst_decidable_eq_case Case-assembly-con Case-priest-con in
+  let s38 : El s35 = of_decide-eq_true s35 (inst_decidable_iff {p = s33} {q = s34} ⦃dp = inst_decidable_and {p = s31}
+  {q = s32} ⦃dp = inst_decidable_eq_victim s4 s30⦄ ⦃dq = inst_decidable_not {p = s8} ⦃dp = s20⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s23} {q = s25} ⦃dp = inst_decidable_and {p = s7} {q = s22} ⦃dp = s19⦄ ⦃dq = s36⦄⦄
+  ⦃dq = inst_decidable_and {p = s8} {q = s24} ⦃dp = s20⦄ ⦃dq = s37⦄⦄⦄) (λ _. true) in
+  let s39 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con in
+  let s40 : Ω = Andᵖ s7 s39 in
+  let s41 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-priest-con in
+  let s42 : Ω = Andᵖ s8 s41 in
+  let s43 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-prince-con Case-assembly-con in
+  let s44 = s5 × s43 in
+  let s45 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-prince-con Case-priest-con in
+  let s46 = s6 × s45 in
+  let s47 : Victim = (Bible-Unwitting-read Case-prince-con).animal in
+  let s48 : Ω = Eqᵖ {0} Victim s4 s47 in
+  let s49 : Ω = s14 Case-priest-con Case-prince-con in
+  let s50 : Ω = Andᵖ s48 s49 in
+  let s51 : Ω = Orᵖ s40 s42 in
+  let s52 : Ω = Iffᵖ s50 s51 in
+  let s53 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-prince-con in
+  let s54 : Decidable s39 = inst_decidable_eq_case Case-prince-con Case-assembly-con in
+  let s55 : Decidable s41 = inst_decidable_eq_case Case-prince-con Case-priest-con in
+  let s56 : El s52 = of_decide-eq_true s52 (inst_decidable_iff {p = s50} {q = s51} ⦃dp = inst_decidable_and {p = s48}
+  {q = s49} ⦃dp = inst_decidable_eq_victim s4 s47⦄ ⦃dq = inst_decidable_not {p = s53} ⦃dp = inst_decidable_eq_case
+  Case-priest-con Case-prince-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s40} {q = s42} ⦃dp = inst_decidable_and
+  {p = s7} {q = s39} ⦃dp = s19⦄ ⦃dq = s54⦄⦄ ⦃dq = inst_decidable_and {p = s8} {q = s41} ⦃dp = s20⦄
+  ⦃dq = s55⦄⦄⦄) (λ _. true) in
+  let s57 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con in
+  let s58 : Ω = Andᵖ s7 s57 in
+  let s59 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-priest-con in
+  let s60 : Ω = Andᵖ s8 s59 in
+  let s61 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-goat-con Case-assembly-con in
+  let s62 = s5 × s61 in
+  let s63 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-goat-con Case-priest-con in
+  let s64 = s6 × s63 in
+  let s65 : Victim = (Bible-Unwitting-read Case-goat-con).animal in
+  let s66 : Ω = Eqᵖ {0} Victim s4 s65 in
+  let s67 : Ω = s14 Case-priest-con Case-goat-con in
+  let s68 : Ω = Andᵖ s66 s67 in
+  let s69 : Ω = Orᵖ s58 s60 in
+  let s70 : Ω = Iffᵖ s68 s69 in
+  let s71 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-goat-con in
+  let s72 : Decidable s57 = inst_decidable_eq_case Case-goat-con Case-assembly-con in
+  let s73 : Decidable s59 = inst_decidable_eq_case Case-goat-con Case-priest-con in
+  let s74 : El s70 = of_decide-eq_true s70 (inst_decidable_iff {p = s68} {q = s69} ⦃dp = inst_decidable_and {p = s66}
+  {q = s67} ⦃dp = inst_decidable_eq_victim s4 s65⦄ ⦃dq = inst_decidable_not {p = s71} ⦃dp = inst_decidable_eq_case
+  Case-priest-con Case-goat-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s58} {q = s60} ⦃dp = inst_decidable_and
+  {p = s7} {q = s57} ⦃dp = s19⦄ ⦃dq = s72⦄⦄ ⦃dq = inst_decidable_and {p = s8} {q = s59} ⦃dp = s20⦄
+  ⦃dq = s73⦄⦄⦄) (λ _. true) in
+  let s75 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con in
+  let s76 : Ω = Andᵖ s7 s75 in
+  let s77 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con in
+  let s78 : Ω = Andᵖ s8 s77 in
+  let s79 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-ewe-con Case-assembly-con in
+  let s80 = s5 × s79 in
+  let s81 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-ewe-con Case-priest-con in
+  let s82 = s6 × s81 in
+  let s83 : Victim = (Bible-Unwitting-read Case-ewe-con).animal in
+  let s84 : Ω = Eqᵖ {0} Victim s4 s83 in
+  let s85 : Ω = s14 Case-priest-con Case-ewe-con in
+  let s86 : Ω = Andᵖ s84 s85 in
+  let s87 : Ω = Orᵖ s76 s78 in
+  let s88 : Ω = Iffᵖ s86 s87 in
+  let s89 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-ewe-con in
+  let s90 : Decidable s75 = inst_decidable_eq_case Case-ewe-con Case-assembly-con in
+  let s91 : Decidable s77 = inst_decidable_eq_case Case-ewe-con Case-priest-con in
+  let s92 : El s88 = of_decide-eq_true s88 (inst_decidable_iff {p = s86} {q = s87} ⦃dp = inst_decidable_and {p = s84}
+  {q = s85} ⦃dp = inst_decidable_eq_victim s4 s83⦄ ⦃dq = inst_decidable_not {p = s89} ⦃dp = inst_decidable_eq_case
+  Case-priest-con Case-ewe-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s76} {q = s78} ⦃dp = inst_decidable_and
+  {p = s7} {q = s75} ⦃dp = s19⦄ ⦃dq = s90⦄⦄ ⦃dq = inst_decidable_and {p = s8} {q = s77} ⦃dp = s20⦄
+  ⦃dq = s91⦄⦄⦄) (λ _. true) in
+  let s93 : Ω = Andᵖ s24 s8 in
+  let s94 : Ω = Andᵖ s22 s7 in
+  let s95 = s28 × s6 in
+  let s96 = s26 × s5 in
+  let s97 : Ω = Eqᵖ {0} Victim s30 s4 in
+  let s98 : Ω = s14 Case-assembly-con Case-priest-con in
+  let s99 : Ω = Andᵖ s97 s98 in
+  let s100 : Ω = Orᵖ s93 s94 in
+  let s101 : Ω = Iffᵖ s99 s100 in
+  let s102 : El s101 = of_decide-eq_true s101 (inst_decidable_iff {p = s99} {q = s100} ⦃dp = inst_decidable_and
+  {p = s97} {q = s98} ⦃dp = inst_decidable_eq_victim s30 s4⦄ ⦃dq = inst_decidable_not {p = s24} ⦃dp = s37⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s93} {q = s94} ⦃dp = inst_decidable_and {p = s24} {q = s8} ⦃dp = s37⦄ ⦃dq = s20⦄⦄
+  ⦃dq = inst_decidable_and {p = s22} {q = s7} ⦃dp = s36⦄ ⦃dq = s19⦄⦄⦄) (λ _. true) in
+  let s103 : Ω = Andᵖ s24 s22 in
+  let s104 : Ω = Andᵖ s22 s24 in
+  let s105 = s28 × s26 in
+  let s106 = s26 × s28 in
+  let s107 : Ω = Eqᵖ {0} Victim s30 s30 in
+  let s108 : Ω = s14 Case-assembly-con Case-assembly-con in
+  let s109 : Ω = Andᵖ s107 s108 in
+  let s110 : Ω = Orᵖ s103 s104 in
+  let s111 : Ω = Iffᵖ s109 s110 in
+  let s112 : El s111 = of_decide-eq_true s111 (inst_decidable_iff {p = s109} {q = s110} ⦃dp = inst_decidable_and
+  {p = s107} {q = s108} ⦃dp = inst_decidable_eq_victim s30 s30⦄ ⦃dq = inst_decidable_not {p = s22} ⦃dp = s36⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s103} {q = s104} ⦃dp = inst_decidable_and {p = s24} {q = s22} ⦃dp = s37⦄
+  ⦃dq = s36⦄⦄ ⦃dq = inst_decidable_and {p = s22} {q = s24} ⦃dp = s36⦄ ⦃dq = s37⦄⦄⦄) (λ _. true) in
+  let s113 : Ω = Andᵖ s24 s39 in
+  let s114 : Ω = Andᵖ s22 s41 in
+  let s115 = s28 × s43 in
+  let s116 = s26 × s45 in
+  let s117 : Ω = Eqᵖ {0} Victim s30 s47 in
+  let s118 : Ω = s14 Case-assembly-con Case-prince-con in
+  let s119 : Ω = Andᵖ s117 s118 in
+  let s120 : Ω = Orᵖ s113 s114 in
+  let s121 : Ω = Iffᵖ s119 s120 in
+  let s122 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-prince-con in
+  let s123 : El s121 = of_decide-eq_true s121 (inst_decidable_iff {p = s119} {q = s120} ⦃dp = inst_decidable_and
+  {p = s117} {q = s118} ⦃dp = inst_decidable_eq_victim s30 s47⦄ ⦃dq = inst_decidable_not {p = s122} ⦃dp = inst_decidable_eq_case
+  Case-assembly-con Case-prince-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s113} {q = s114} ⦃dp = inst_decidable_and
+  {p = s24} {q = s39} ⦃dp = s37⦄ ⦃dq = s54⦄⦄ ⦃dq = inst_decidable_and {p = s22} {q = s41} ⦃dp = s36⦄
+  ⦃dq = s55⦄⦄⦄) (λ _. true) in
+  let s124 : Ω = Andᵖ s24 s57 in
+  let s125 : Ω = Andᵖ s22 s59 in
+  let s126 = s28 × s61 in
+  let s127 = s26 × s63 in
+  let s128 : Ω = Eqᵖ {0} Victim s30 s65 in
+  let s129 : Ω = s14 Case-assembly-con Case-goat-con in
+  let s130 : Ω = Andᵖ s128 s129 in
+  let s131 : Ω = Orᵖ s124 s125 in
+  let s132 : Ω = Iffᵖ s130 s131 in
+  let s133 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-goat-con in
+  let s134 : El s132 = of_decide-eq_true s132 (inst_decidable_iff {p = s130} {q = s131} ⦃dp = inst_decidable_and
+  {p = s128} {q = s129} ⦃dp = inst_decidable_eq_victim s30 s65⦄ ⦃dq = inst_decidable_not {p = s133} ⦃dp = inst_decidable_eq_case
+  Case-assembly-con Case-goat-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s124} {q = s125} ⦃dp = inst_decidable_and
+  {p = s24} {q = s57} ⦃dp = s37⦄ ⦃dq = s72⦄⦄ ⦃dq = inst_decidable_and {p = s22} {q = s59} ⦃dp = s36⦄
+  ⦃dq = s73⦄⦄⦄) (λ _. true) in
+  let s135 : Ω = Andᵖ s24 s75 in
+  let s136 : Ω = Andᵖ s22 s77 in
+  let s137 = s28 × s79 in
+  let s138 = s26 × s81 in
+  let s139 : Ω = Eqᵖ {0} Victim s30 s83 in
+  let s140 : Ω = s14 Case-assembly-con Case-ewe-con in
+  let s141 : Ω = Andᵖ s139 s140 in
+  let s142 : Ω = Orᵖ s135 s136 in
+  let s143 : Ω = Iffᵖ s141 s142 in
+  let s144 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-ewe-con in
+  let s145 : El s143 = of_decide-eq_true s143 (inst_decidable_iff {p = s141} {q = s142} ⦃dp = inst_decidable_and
+  {p = s139} {q = s140} ⦃dp = inst_decidable_eq_victim s30 s83⦄ ⦃dq = inst_decidable_not {p = s144} ⦃dp = inst_decidable_eq_case
+  Case-assembly-con Case-ewe-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s135} {q = s136} ⦃dp = inst_decidable_and
+  {p = s24} {q = s75} ⦃dp = s37⦄ ⦃dq = s90⦄⦄ ⦃dq = inst_decidable_and {p = s22} {q = s77} ⦃dp = s36⦄
+  ⦃dq = s91⦄⦄⦄) (λ _. true) in
+  let s146 : Ω = Andᵖ s41 s8 in
+  let s147 : Ω = Andᵖ s39 s7 in
+  let s148 = s45 × s6 in
+  let s149 = s43 × s5 in
+  let s150 : Ω = Eqᵖ {0} Victim s47 s4 in
+  let s151 : Ω = s14 Case-prince-con Case-priest-con in
+  let s152 : Ω = Andᵖ s150 s151 in
+  let s153 : Ω = Orᵖ s146 s147 in
+  let s154 : Ω = Iffᵖ s152 s153 in
+  let s155 : El s154 = of_decide-eq_true s154 (inst_decidable_iff {p = s152} {q = s153} ⦃dp = inst_decidable_and
+  {p = s150} {q = s151} ⦃dp = inst_decidable_eq_victim s47 s4⦄ ⦃dq = inst_decidable_not {p = s41} ⦃dp = s55⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s146} {q = s147} ⦃dp = inst_decidable_and {p = s41} {q = s8} ⦃dp = s55⦄ ⦃dq = s20⦄⦄
+  ⦃dq = inst_decidable_and {p = s39} {q = s7} ⦃dp = s54⦄ ⦃dq = s19⦄⦄⦄) (λ _. true) in
+  let s156 : Ω = Andᵖ s41 s22 in
+  let s157 : Ω = Andᵖ s39 s24 in
+  let s158 = s45 × s26 in
+  let s159 = s43 × s28 in
+  let s160 : Ω = Eqᵖ {0} Victim s47 s30 in
+  let s161 : Ω = s14 Case-prince-con Case-assembly-con in
+  let s162 : Ω = Andᵖ s160 s161 in
+  let s163 : Ω = Orᵖ s156 s157 in
+  let s164 : Ω = Iffᵖ s162 s163 in
+  let s165 : El s164 = of_decide-eq_true s164 (inst_decidable_iff {p = s162} {q = s163} ⦃dp = inst_decidable_and
+  {p = s160} {q = s161} ⦃dp = inst_decidable_eq_victim s47 s30⦄ ⦃dq = inst_decidable_not {p = s39} ⦃dp = s54⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s156} {q = s157} ⦃dp = inst_decidable_and {p = s41} {q = s22} ⦃dp = s55⦄
+  ⦃dq = s36⦄⦄ ⦃dq = inst_decidable_and {p = s39} {q = s24} ⦃dp = s54⦄ ⦃dq = s37⦄⦄⦄) (λ _. true) in
+  let s166 : Ω = Andᵖ s41 s39 in
+  let s167 : Ω = Andᵖ s39 s41 in
+  let s168 = s45 × s43 in
+  let s169 = s43 × s45 in
+  let s170 : Ω = Eqᵖ {0} Victim s47 s47 in
+  let s171 : Ω = s14 Case-prince-con Case-prince-con in
+  let s172 : Ω = Andᵖ s170 s171 in
+  let s173 : Ω = Orᵖ s166 s167 in
+  let s174 : Ω = Iffᵖ s172 s173 in
+  let s175 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-prince-con in
+  let s176 : El s174 = of_decide-eq_true s174 (inst_decidable_iff {p = s172} {q = s173} ⦃dp = inst_decidable_and
+  {p = s170} {q = s171} ⦃dp = inst_decidable_eq_victim s47 s47⦄ ⦃dq = inst_decidable_not {p = s175} ⦃dp = inst_decidable_eq_case
+  Case-prince-con Case-prince-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s166} {q = s167} ⦃dp = inst_decidable_and
+  {p = s41} {q = s39} ⦃dp = s55⦄ ⦃dq = s54⦄⦄ ⦃dq = inst_decidable_and {p = s39} {q = s41} ⦃dp = s54⦄
+  ⦃dq = s55⦄⦄⦄) (λ _. true) in
+  let s177 : Ω = Andᵖ s41 s57 in
+  let s178 : Ω = Andᵖ s39 s59 in
+  let s179 = s45 × s61 in
+  let s180 = s43 × s63 in
+  let s181 : Ω = Eqᵖ {0} Victim s47 s65 in
+  let s182 : Ω = s14 Case-prince-con Case-goat-con in
+  let s183 : Ω = Andᵖ s181 s182 in
+  let s184 : Ω = Orᵖ s177 s178 in
+  let s185 : Ω = Iffᵖ s183 s184 in
+  let s186 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-goat-con in
+  let s187 : El s185 = of_decide-eq_true s185 (inst_decidable_iff {p = s183} {q = s184} ⦃dp = inst_decidable_and
+  {p = s181} {q = s182} ⦃dp = inst_decidable_eq_victim s47 s65⦄ ⦃dq = inst_decidable_not {p = s186} ⦃dp = inst_decidable_eq_case
+  Case-prince-con Case-goat-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s177} {q = s178} ⦃dp = inst_decidable_and
+  {p = s41} {q = s57} ⦃dp = s55⦄ ⦃dq = s72⦄⦄ ⦃dq = inst_decidable_and {p = s39} {q = s59} ⦃dp = s54⦄
+  ⦃dq = s73⦄⦄⦄) (λ _. true) in
+  let s188 : Ω = Andᵖ s41 s75 in
+  let s189 : Ω = Andᵖ s39 s77 in
+  let s190 = s45 × s79 in
+  let s191 = s43 × s81 in
+  let s192 : Ω = Eqᵖ {0} Victim s47 s83 in
+  let s193 : Ω = s14 Case-prince-con Case-ewe-con in
+  let s194 : Ω = Andᵖ s192 s193 in
+  let s195 : Ω = Orᵖ s188 s189 in
+  let s196 : Ω = Iffᵖ s194 s195 in
+  let s197 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-ewe-con in
+  let s198 : El s196 = of_decide-eq_true s196 (inst_decidable_iff {p = s194} {q = s195} ⦃dp = inst_decidable_and
+  {p = s192} {q = s193} ⦃dp = inst_decidable_eq_victim s47 s83⦄ ⦃dq = inst_decidable_not {p = s197} ⦃dp = inst_decidable_eq_case
+  Case-prince-con Case-ewe-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s188} {q = s189} ⦃dp = inst_decidable_and
+  {p = s41} {q = s75} ⦃dp = s55⦄ ⦃dq = s90⦄⦄ ⦃dq = inst_decidable_and {p = s39} {q = s77} ⦃dp = s54⦄
+  ⦃dq = s91⦄⦄⦄) (λ _. true) in
+  let s199 : Ω = Andᵖ s59 s8 in
+  let s200 : Ω = Andᵖ s57 s7 in
+  let s201 = s63 × s6 in
+  let s202 = s61 × s5 in
+  let s203 : Ω = Eqᵖ {0} Victim s65 s4 in
+  let s204 : Ω = s14 Case-goat-con Case-priest-con in
+  let s205 : Ω = Andᵖ s203 s204 in
+  let s206 : Ω = Orᵖ s199 s200 in
+  let s207 : Ω = Iffᵖ s205 s206 in
+  let s208 : El s207 = of_decide-eq_true s207 (inst_decidable_iff {p = s205} {q = s206} ⦃dp = inst_decidable_and
+  {p = s203} {q = s204} ⦃dp = inst_decidable_eq_victim s65 s4⦄ ⦃dq = inst_decidable_not {p = s59} ⦃dp = s73⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s199} {q = s200} ⦃dp = inst_decidable_and {p = s59} {q = s8} ⦃dp = s73⦄ ⦃dq = s20⦄⦄
+  ⦃dq = inst_decidable_and {p = s57} {q = s7} ⦃dp = s72⦄ ⦃dq = s19⦄⦄⦄) (λ _. true) in
+  let s209 : Ω = Andᵖ s59 s22 in
+  let s210 : Ω = Andᵖ s57 s24 in
+  let s211 = s63 × s26 in
+  let s212 = s61 × s28 in
+  let s213 : Ω = Eqᵖ {0} Victim s65 s30 in
+  let s214 : Ω = s14 Case-goat-con Case-assembly-con in
+  let s215 : Ω = Andᵖ s213 s214 in
+  let s216 : Ω = Orᵖ s209 s210 in
+  let s217 : Ω = Iffᵖ s215 s216 in
+  let s218 : El s217 = of_decide-eq_true s217 (inst_decidable_iff {p = s215} {q = s216} ⦃dp = inst_decidable_and
+  {p = s213} {q = s214} ⦃dp = inst_decidable_eq_victim s65 s30⦄ ⦃dq = inst_decidable_not {p = s57} ⦃dp = s72⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s209} {q = s210} ⦃dp = inst_decidable_and {p = s59} {q = s22} ⦃dp = s73⦄
+  ⦃dq = s36⦄⦄ ⦃dq = inst_decidable_and {p = s57} {q = s24} ⦃dp = s72⦄ ⦃dq = s37⦄⦄⦄) (λ _. true) in
+  let s219 : Ω = Andᵖ s59 s39 in
+  let s220 : Ω = Andᵖ s57 s41 in
+  let s221 = s63 × s43 in
+  let s222 = s61 × s45 in
+  let s223 : Ω = Eqᵖ {0} Victim s65 s47 in
+  let s224 : Ω = s14 Case-goat-con Case-prince-con in
+  let s225 : Ω = Andᵖ s223 s224 in
+  let s226 : Ω = Orᵖ s219 s220 in
+  let s227 : Ω = Iffᵖ s225 s226 in
+  let s228 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-prince-con in
+  let s229 : El s227 = of_decide-eq_true s227 (inst_decidable_iff {p = s225} {q = s226} ⦃dp = inst_decidable_and
+  {p = s223} {q = s224} ⦃dp = inst_decidable_eq_victim s65 s47⦄ ⦃dq = inst_decidable_not {p = s228} ⦃dp = inst_decidable_eq_case
+  Case-goat-con Case-prince-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s219} {q = s220} ⦃dp = inst_decidable_and
+  {p = s59} {q = s39} ⦃dp = s73⦄ ⦃dq = s54⦄⦄ ⦃dq = inst_decidable_and {p = s57} {q = s41} ⦃dp = s72⦄
+  ⦃dq = s55⦄⦄⦄) (λ _. true) in
+  let s230 : Ω = Andᵖ s59 s57 in
+  let s231 : Ω = Andᵖ s57 s59 in
+  let s232 = s63 × s61 in
+  let s233 = s61 × s63 in
+  let s234 : Ω = Eqᵖ {0} Victim s65 s65 in
+  let s235 : Ω = s14 Case-goat-con Case-goat-con in
+  let s236 : Ω = Andᵖ s234 s235 in
+  let s237 : Ω = Orᵖ s230 s231 in
+  let s238 : Ω = Iffᵖ s236 s237 in
+  let s239 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-goat-con in
+  let s240 : El s238 = of_decide-eq_true s238 (inst_decidable_iff {p = s236} {q = s237} ⦃dp = inst_decidable_and
+  {p = s234} {q = s235} ⦃dp = inst_decidable_eq_victim s65 s65⦄ ⦃dq = inst_decidable_not {p = s239} ⦃dp = inst_decidable_eq_case
+  Case-goat-con Case-goat-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s230} {q = s231} ⦃dp = inst_decidable_and
+  {p = s59} {q = s57} ⦃dp = s73⦄ ⦃dq = s72⦄⦄ ⦃dq = inst_decidable_and {p = s57} {q = s59} ⦃dp = s72⦄
+  ⦃dq = s73⦄⦄⦄) (λ _. true) in
+  let s241 : Ω = Andᵖ s59 s75 in
+  let s242 : Ω = Andᵖ s57 s77 in
+  let s243 = s63 × s79 in
+  let s244 = s61 × s81 in
+  let s245 : Ω = Eqᵖ {0} Victim s65 s83 in
+  let s246 : Ω = s14 Case-goat-con Case-ewe-con in
+  let s247 : Ω = Andᵖ s245 s246 in
+  let s248 : Ω = Orᵖ s241 s242 in
+  let s249 : Ω = Iffᵖ s247 s248 in
+  let s250 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-ewe-con in
+  let s251 : El s249 = of_decide-eq_true s249 (inst_decidable_iff {p = s247} {q = s248} ⦃dp = inst_decidable_and
+  {p = s245} {q = s246} ⦃dp = inst_decidable_eq_victim s65 s83⦄ ⦃dq = inst_decidable_not {p = s250} ⦃dp = inst_decidable_eq_case
+  Case-goat-con Case-ewe-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s241} {q = s242} ⦃dp = inst_decidable_and
+  {p = s59} {q = s75} ⦃dp = s73⦄ ⦃dq = s90⦄⦄ ⦃dq = inst_decidable_and {p = s57} {q = s77} ⦃dp = s72⦄
+  ⦃dq = s91⦄⦄⦄) (λ _. true) in
+  let s252 : Ω = Andᵖ s77 s8 in
+  let s253 : Ω = Andᵖ s75 s7 in
+  let s254 = s81 × s6 in
+  let s255 = s79 × s5 in
+  let s256 : Ω = Eqᵖ {0} Victim s83 s4 in
+  let s257 : Ω = s14 Case-ewe-con Case-priest-con in
+  let s258 : Ω = Andᵖ s256 s257 in
+  let s259 : Ω = Orᵖ s252 s253 in
+  let s260 : Ω = Iffᵖ s258 s259 in
+  let s261 : El s260 = of_decide-eq_true s260 (inst_decidable_iff {p = s258} {q = s259} ⦃dp = inst_decidable_and
+  {p = s256} {q = s257} ⦃dp = inst_decidable_eq_victim s83 s4⦄ ⦃dq = inst_decidable_not {p = s77} ⦃dp = s91⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s252} {q = s253} ⦃dp = inst_decidable_and {p = s77} {q = s8} ⦃dp = s91⦄ ⦃dq = s20⦄⦄
+  ⦃dq = inst_decidable_and {p = s75} {q = s7} ⦃dp = s90⦄ ⦃dq = s19⦄⦄⦄) (λ _. true) in
+  let s262 : Ω = Andᵖ s77 s22 in
+  let s263 : Ω = Andᵖ s75 s24 in
+  let s264 = s81 × s26 in
+  let s265 = s79 × s28 in
+  let s266 : Ω = Eqᵖ {0} Victim s83 s30 in
+  let s267 : Ω = s14 Case-ewe-con Case-assembly-con in
+  let s268 : Ω = Andᵖ s266 s267 in
+  let s269 : Ω = Orᵖ s262 s263 in
+  let s270 : Ω = Iffᵖ s268 s269 in
+  let s271 : El s270 = of_decide-eq_true s270 (inst_decidable_iff {p = s268} {q = s269} ⦃dp = inst_decidable_and
+  {p = s266} {q = s267} ⦃dp = inst_decidable_eq_victim s83 s30⦄ ⦃dq = inst_decidable_not {p = s75} ⦃dp = s90⦄⦄⦄
+  ⦃dq = inst_decidable_or {p = s262} {q = s263} ⦃dp = inst_decidable_and {p = s77} {q = s22} ⦃dp = s91⦄
+  ⦃dq = s36⦄⦄ ⦃dq = inst_decidable_and {p = s75} {q = s24} ⦃dp = s90⦄ ⦃dq = s37⦄⦄⦄) (λ _. true) in
+  let s272 : Ω = Andᵖ s77 s39 in
+  let s273 : Ω = Andᵖ s75 s41 in
+  let s274 = s81 × s43 in
+  let s275 = s79 × s45 in
+  let s276 : Ω = Eqᵖ {0} Victim s83 s47 in
+  let s277 : Ω = s14 Case-ewe-con Case-prince-con in
+  let s278 : Ω = Andᵖ s276 s277 in
+  let s279 : Ω = Orᵖ s272 s273 in
+  let s280 : Ω = Iffᵖ s278 s279 in
+  let s281 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-prince-con in
+  let s282 : El s280 = of_decide-eq_true s280 (inst_decidable_iff {p = s278} {q = s279} ⦃dp = inst_decidable_and
+  {p = s276} {q = s277} ⦃dp = inst_decidable_eq_victim s83 s47⦄ ⦃dq = inst_decidable_not {p = s281} ⦃dp = inst_decidable_eq_case
+  Case-ewe-con Case-prince-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s272} {q = s273} ⦃dp = inst_decidable_and
+  {p = s77} {q = s39} ⦃dp = s91⦄ ⦃dq = s54⦄⦄ ⦃dq = inst_decidable_and {p = s75} {q = s41} ⦃dp = s90⦄
+  ⦃dq = s55⦄⦄⦄) (λ _. true) in
+  let s283 : Ω = Andᵖ s77 s57 in
+  let s284 : Ω = Andᵖ s75 s59 in
+  let s285 = s81 × s61 in
+  let s286 = s79 × s63 in
+  let s287 : Ω = Eqᵖ {0} Victim s83 s65 in
+  let s288 : Ω = s14 Case-ewe-con Case-goat-con in
+  let s289 : Ω = Andᵖ s287 s288 in
+  let s290 : Ω = Orᵖ s283 s284 in
+  let s291 : Ω = Iffᵖ s289 s290 in
+  let s292 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-goat-con in
+  let s293 : El s291 = of_decide-eq_true s291 (inst_decidable_iff {p = s289} {q = s290} ⦃dp = inst_decidable_and
+  {p = s287} {q = s288} ⦃dp = inst_decidable_eq_victim s83 s65⦄ ⦃dq = inst_decidable_not {p = s292} ⦃dp = inst_decidable_eq_case
+  Case-ewe-con Case-goat-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s283} {q = s284} ⦃dp = inst_decidable_and
+  {p = s77} {q = s57} ⦃dp = s91⦄ ⦃dq = s72⦄⦄ ⦃dq = inst_decidable_and {p = s75} {q = s59} ⦃dp = s90⦄
+  ⦃dq = s73⦄⦄⦄) (λ _. true) in
+  let s294 : Ω = Andᵖ s77 s75 in
+  let s295 : Ω = Andᵖ s75 s77 in
+  let s296 = s81 × s79 in
+  let s297 = s79 × s81 in
+  let s298 : Ω = Eqᵖ {0} Victim s83 s83 in
+  let s299 : Ω = s14 Case-ewe-con Case-ewe-con in
+  let s300 : Ω = Andᵖ s298 s299 in
+  let s301 : Ω = Orᵖ s294 s295 in
+  let s302 : Ω = Iffᵖ s300 s301 in
+  let s303 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-ewe-con in
+  let s304 : El s302 = of_decide-eq_true s302 (inst_decidable_iff {p = s300} {q = s301} ⦃dp = inst_decidable_and
+  {p = s298} {q = s299} ⦃dp = inst_decidable_eq_victim s83 s83⦄ ⦃dq = inst_decidable_not {p = s303} ⦃dp = inst_decidable_eq_case
+  Case-ewe-con Case-ewe-con⦄⦄⦄ ⦃dq = inst_decidable_or {p = s294} {q = s295} ⦃dp = inst_decidable_and
+  {p = s77} {q = s75} ⦃dp = s91⦄ ⦃dq = s90⦄⦄ ⦃dq = inst_decidable_and {p = s75} {q = s77} ⦃dp = s90⦄
+  ⦃dq = s91⦄⦄⦄) (λ _. true) in
+  Bible-Unwitting-Case-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} a t → ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} (Bible-Unwitting-read a).animal s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  a b → ⊥)) (◌∨₁◌ {0, 0} ((◌≡◌ {0} {A = Bible-Unwitting-Case} a Case-priest-con) × s2) ((◌≡◌ {0}
+  {A = Bible-Unwitting-Case} a Case-assembly-con) × s3))} a (λ h. coe 1 0 (i. ◌↔◌ {0, 0} ((◌≡◌ {0}
+  {A = Victim} (Bible-Unwitting-read (h i)).animal s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) b →
+  ⊥)) (◌∨₁◌ {0, 0} ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con) × s2) ((◌≡◌ {0}
+  {A = Bible-Unwitting-Case} (h i) Case-assembly-con) × s3))) (Bible-Unwitting-Case-cases_on {0} {motive = λ t. ◌≡◌ {0}
+  {A = Bible-Unwitting-Case} b t → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim} s4 s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-priest-con b → ⊥)) (◌∨₁◌ {0, 0} (s5 × s2) (s6 × s3))} b (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s4 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-priest-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s5 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s6 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s9 s10 s11
+  s12 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_left
+  s7 s8 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con (∧ᵖ_right
+  s7 s8 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con
+  (∧ᵖ_left s8 s7 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con
+  (∧ᵖ_right s8 s7 x1))) (↔ᵖ_mp s16 s17 s21 (∧ᵖ_intro s13 s15 (≡ᵖ_intro {0} Victim s4 s4 x.0) (¬ᵖ_intro
+  s7 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con
+  x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s16 s17 s21 (∨ᵖ_intro {0, 0} s9 s10 s11 s12 (λ x1. ∧ᵖ_intro s7 s8 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-priest-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s8 s7 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s4 s4 (∧ᵖ_left s13 s15 s305), λ x1. ¬ᵖ_elim s7 (∧ᵖ_right s13
+  s15 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-priest-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s4 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-priest-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s5 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s6 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s23 s25 s27
+  s29 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_left
+  s7 s22 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-assembly-con
+  (∧ᵖ_right s7 s22 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con
+  Case-assembly-con (∧ᵖ_left s8 s24 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_right s8 s24 x1))) (↔ᵖ_mp s33 s34 s38 (∧ᵖ_intro s31 s32 (≡ᵖ_intro {0} Victim
+  s4 s30 x.0) (¬ᵖ_intro s8 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con
+  Case-assembly-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s33 s34 s38 (∨ᵖ_intro {0, 0} s23 s25 s27 s29 (λ x1. ∧ᵖ_intro s7 s22 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-priest-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s8 s24 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s4 s30 (∧ᵖ_left s31 s32 s305), λ x1. ¬ᵖ_elim s8 (∧ᵖ_right s31
+  s32 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s4 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-priest-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s5 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s6 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s40 s42 s44
+  s46 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_left
+  s7 s39 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-assembly-con
+  (∧ᵖ_right s7 s39 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con
+  Case-assembly-con (∧ᵖ_left s8 s41 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-priest-con (∧ᵖ_right s8 s41 x1))) (↔ᵖ_mp s50 s51 s56 (∧ᵖ_intro s48 s49 (≡ᵖ_intro {0} Victim
+  s4 s47 x.0) (¬ᵖ_intro s53 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con
+  Case-prince-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s50 s51 s56 (∨ᵖ_intro {0, 0} s40 s42 s44 s46 (λ x1. ∧ᵖ_intro s7 s39 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-priest-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s8 s41 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s4 s47 (∧ᵖ_left s48 s49 s305), λ x1. ¬ᵖ_elim s53 (∧ᵖ_right s48
+  s49 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-prince-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s4 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-priest-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s5 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s6 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s58 s60 s62
+  s64 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_left
+  s7 s57 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-assembly-con (∧ᵖ_right
+  s7 s57 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con
+  (∧ᵖ_left s8 s59 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-priest-con
+  (∧ᵖ_right s8 s59 x1))) (↔ᵖ_mp s68 s69 s74 (∧ᵖ_intro s66 s67 (≡ᵖ_intro {0} Victim s4 s65 x.0) (¬ᵖ_intro
+  s71 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-goat-con
+  x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s68 s69 s74 (∨ᵖ_intro {0, 0} s58 s60 s62 s64 (λ x1. ∧ᵖ_intro s7 s57 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-priest-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s8 s59 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s4 s65 (∧ᵖ_left s66 s67 s305), λ x1. ¬ᵖ_elim s71 (∧ᵖ_right s66
+  s67 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-goat-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s4 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-priest-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s5 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s6 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s76 s78 s80
+  s82 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_left
+  s7 s75 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-assembly-con (∧ᵖ_right
+  s7 s75 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con
+  (∧ᵖ_left s8 s77 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con
+  (∧ᵖ_right s8 s77 x1))) (↔ᵖ_mp s86 s87 s92 (∧ᵖ_intro s84 s85 (≡ᵖ_intro {0} Victim s4 s83 x.0) (¬ᵖ_intro
+  s89 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-ewe-con
+  x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s86 s87 s92 (∨ᵖ_intro {0, 0} s76 s78 s80 s82 (λ x1. ∧ᵖ_intro s7 s75 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-priest-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s8 s77 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s4 s83 (∧ᵖ_left s84 s85 s305), λ x1. ¬ᵖ_elim s89 (∧ᵖ_right s84
+  s85 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-ewe-con x1)))) (λ _. b))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} (Bible-Unwitting-read (h i)).animal s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) b → ⊥)) (◌∨₁◌ {0, 0} ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con) × s2)
+  ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con) × s3))) (Bible-Unwitting-Case-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} b t → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim}
+  s30 s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-assembly-con b → ⊥)) (◌∨₁◌ {0, 0} (s28 ×
+  s2) (s26 × s3))} b (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim} s30 (Bible-Unwitting-read
+  (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-assembly-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0}
+  (s28 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con) (s26 × ◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s93 s94 s95 s96 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-assembly-con Case-priest-con (∧ᵖ_left s24 s8 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con (∧ᵖ_right s24 s8 x1))) (λ x1. (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-assembly-con (∧ᵖ_left s22 s7 x1), ≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_right s22 s7 x1))) (↔ᵖ_mp
+  s99 s100 s102 (∧ᵖ_intro s97 s98 (≡ᵖ_intro {0} Victim s30 s4 x.0) (¬ᵖ_intro s24 (λ x1. x.1 (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-priest-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s99 s100 s102 (∨ᵖ_intro {0, 0} s93 s94 s95 s96 (λ x1. ∧ᵖ_intro s24 s8 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s22 s7 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s30 s4 (∧ᵖ_left s97 s98 s305), λ x1. ¬ᵖ_elim s24 (∧ᵖ_right s97
+  s98 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s30 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-assembly-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s28 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s26 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s103 s104 s105 s106 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_left s24 s22 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-assembly-con (∧ᵖ_right s24 s22 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-assembly-con (∧ᵖ_left s22 s24 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-priest-con (∧ᵖ_right s22 s24 x1))) (↔ᵖ_mp s109 s110 s112 (∧ᵖ_intro s107 s108
+  (≡ᵖ_intro {0} Victim s30 s30 x.0) (¬ᵖ_intro s22 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-assembly-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s109 s110 s112 (∨ᵖ_intro {0, 0} s103 s104 s105 s106 (λ x1. ∧ᵖ_intro s24 s22 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s22 s24 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s30 s30 (∧ᵖ_left s107 s108 s305), λ x1. ¬ᵖ_elim s22 (∧ᵖ_right
+  s107 s108 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-assembly-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s30 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-assembly-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s28 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s26 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s113 s114 s115 s116 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_left s24 s39 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-assembly-con (∧ᵖ_right s24 s39 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-assembly-con (∧ᵖ_left s22 s41 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-prince-con Case-priest-con (∧ᵖ_right s22 s41 x1))) (↔ᵖ_mp s119 s120 s123 (∧ᵖ_intro s117 s118
+  (≡ᵖ_intro {0} Victim s30 s47 x.0) (¬ᵖ_intro s122 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-prince-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s119 s120 s123 (∨ᵖ_intro {0, 0} s113 s114 s115 s116 (λ x1. ∧ᵖ_intro s24 s39 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s22 s41 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s30 s47 (∧ᵖ_left s117 s118 s305), λ x1. ¬ᵖ_elim s122 (∧ᵖ_right
+  s117 s118 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-prince-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s30 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-assembly-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s28 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s26 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s124 s125 s126 s127 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_left s24 s57 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-assembly-con (∧ᵖ_right s24 s57 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-assembly-con (∧ᵖ_left s22 s59 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-priest-con (∧ᵖ_right s22 s59 x1))) (↔ᵖ_mp s130 s131 s134 (∧ᵖ_intro s128 s129 (≡ᵖ_intro {0}
+  Victim s30 s65 x.0) (¬ᵖ_intro s133 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-goat-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s130 s131 s134 (∨ᵖ_intro {0, 0} s124 s125 s126 s127 (λ x1. ∧ᵖ_intro s24 s57 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s22 s59 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s30 s65 (∧ᵖ_left s128 s129 s305), λ x1. ¬ᵖ_elim s133 (∧ᵖ_right
+  s128 s129 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-goat-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s30 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-assembly-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s28 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s26 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s135 s136 s137 s138 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_left s24 s75 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-assembly-con (∧ᵖ_right s24 s75 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-assembly-con (∧ᵖ_left s22 s77 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-ewe-con Case-priest-con (∧ᵖ_right s22 s77 x1))) (↔ᵖ_mp s141 s142 s145 (∧ᵖ_intro s139 s140 (≡ᵖ_intro {0}
+  Victim s30 s83 x.0) (¬ᵖ_intro s144 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-ewe-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s141 s142 s145 (∨ᵖ_intro {0, 0} s135 s136 s137 s138 (λ x1. ∧ᵖ_intro s24 s75 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s22 s77 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s30 s83 (∧ᵖ_left s139 s140 s305), λ x1. ¬ᵖ_elim s144 (∧ᵖ_right
+  s139 s140 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-ewe-con x1)))) (λ _. b))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} (Bible-Unwitting-read (h i)).animal s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) b → ⊥)) (◌∨₁◌ {0, 0} ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con) × s2)
+  ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con) × s3))) (Bible-Unwitting-Case-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} b t → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim}
+  s47 s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-prince-con b → ⊥)) (◌∨₁◌ {0, 0} (s45 ×
+  s2) (s43 × s3))} b (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim} s47 (Bible-Unwitting-read
+  (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-prince-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0}
+  (s45 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con) (s43 × ◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s146 s147 s148 s149 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-prince-con Case-priest-con (∧ᵖ_left s41 s8 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con (∧ᵖ_right s41 s8 x1))) (λ x1. (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-assembly-con (∧ᵖ_left s39 s7 x1), ≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_right s39 s7 x1))) (↔ᵖ_mp
+  s152 s153 s155 (∧ᵖ_intro s150 s151 (≡ᵖ_intro {0} Victim s47 s4 x.0) (¬ᵖ_intro s41 (λ x1. x.1 (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-priest-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s152 s153 s155 (∨ᵖ_intro {0, 0} s146 s147 s148 s149 (λ x1. ∧ᵖ_intro s41 s8 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-prince-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s39 s7 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s47 s4 (∧ᵖ_left s150 s151 s305), λ x1. ¬ᵖ_elim s41 (∧ᵖ_right
+  s150 s151 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-priest-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s47 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-prince-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s45 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s43 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s156 s157 s158 s159 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-priest-con
+  (∧ᵖ_left s41 s22 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-assembly-con
+  (∧ᵖ_right s41 s22 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-assembly-con (∧ᵖ_left s39 s24 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_right s39 s24 x1))) (↔ᵖ_mp s162 s163 s165 (∧ᵖ_intro s160 s161 (≡ᵖ_intro {0}
+  Victim s47 s30 x.0) (¬ᵖ_intro s39 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-prince-con Case-assembly-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s162 s163 s165 (∨ᵖ_intro {0, 0} s156 s157 s158 s159 (λ x1. ∧ᵖ_intro s41 s22 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-prince-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s39 s24 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s47 s30 (∧ᵖ_left s160 s161 s305), λ x1. ¬ᵖ_elim s39 (∧ᵖ_right
+  s160 s161 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s47 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-prince-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s45 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s43 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s166 s167 s168 s169 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-priest-con
+  (∧ᵖ_left s41 s39 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-assembly-con
+  (∧ᵖ_right s41 s39 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-assembly-con (∧ᵖ_left s39 s41 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-priest-con (∧ᵖ_right s39 s41 x1))) (↔ᵖ_mp s172 s173 s176 (∧ᵖ_intro s170 s171 (≡ᵖ_intro {0}
+  Victim s47 s47 x.0) (¬ᵖ_intro s175 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-prince-con Case-prince-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s172 s173 s176 (∨ᵖ_intro {0, 0} s166 s167 s168 s169 (λ x1. ∧ᵖ_intro s41 s39 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-prince-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s39 s41 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s47 s47 (∧ᵖ_left s170 s171 s305), λ x1. ¬ᵖ_elim s175 (∧ᵖ_right
+  s170 s171 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-prince-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s47 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-prince-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s45 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s43 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s177 s178 s179 s180 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-priest-con
+  (∧ᵖ_left s41 s57 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-assembly-con
+  (∧ᵖ_right s41 s57 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-assembly-con (∧ᵖ_left s39 s59 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-priest-con (∧ᵖ_right s39 s59 x1))) (↔ᵖ_mp s183 s184 s187 (∧ᵖ_intro s181 s182 (≡ᵖ_intro {0}
+  Victim s47 s65 x.0) (¬ᵖ_intro s186 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-prince-con Case-goat-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s183 s184 s187 (∨ᵖ_intro {0, 0} s177 s178 s179 s180 (λ x1. ∧ᵖ_intro s41 s57 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-prince-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s39 s59 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s47 s65 (∧ᵖ_left s181 s182 s305), λ x1. ¬ᵖ_elim s186 (∧ᵖ_right
+  s181 s182 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-goat-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s47 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-prince-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s45 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i)
+  Case-assembly-con) (s43 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0}
+  s188 s189 s190 s191 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-priest-con
+  (∧ᵖ_left s41 s75 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-assembly-con
+  (∧ᵖ_right s41 s75 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-assembly-con (∧ᵖ_left s39 s77 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-priest-con (∧ᵖ_right s39 s77 x1))) (↔ᵖ_mp s194 s195 s198 (∧ᵖ_intro s192 s193 (≡ᵖ_intro {0}
+  Victim s47 s83 x.0) (¬ᵖ_intro s197 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-prince-con Case-ewe-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s194 s195 s198 (∨ᵖ_intro {0, 0} s188 s189 s190 s191 (λ x1. ∧ᵖ_intro s41 s75 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-prince-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s39 s77 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s47 s83 (∧ᵖ_left s192 s193 s305), λ x1. ¬ᵖ_elim s197 (∧ᵖ_right
+  s192 s193 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-ewe-con x1)))) (λ _. b))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} (Bible-Unwitting-read (h i)).animal s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) b → ⊥)) (◌∨₁◌ {0, 0} ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con) × s2)
+  ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con) × s3))) (Bible-Unwitting-Case-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} b t → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim}
+  s65 s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-goat-con b → ⊥)) (◌∨₁◌ {0, 0} (s63 × s2)
+  (s61 × s3))} b (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim} s65 (Bible-Unwitting-read (h1
+  i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-goat-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s63 ×
+  ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con) (s61 × ◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s199 s200 s201 s202 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-goat-con Case-priest-con (∧ᵖ_left s59 s8 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con (∧ᵖ_right s59 s8 x1))) (λ x1. (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-assembly-con (∧ᵖ_left s57 s7 x1), ≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_right s57 s7 x1))) (↔ᵖ_mp
+  s205 s206 s208 (∧ᵖ_intro s203 s204 (≡ᵖ_intro {0} Victim s65 s4 x.0) (¬ᵖ_intro s59 (λ x1. x.1 (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-priest-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s205 s206 s208 (∨ᵖ_intro {0, 0} s199 s200 s201 s202 (λ x1. ∧ᵖ_intro s59 s8 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-goat-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s57 s7 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s65 s4 (∧ᵖ_left s203 s204 s305), λ x1. ¬ᵖ_elim s59 (∧ᵖ_right
+  s203 s204 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-priest-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s65 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-goat-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s63 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s61 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s209 s210
+  s211 s212 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-priest-con
+  (∧ᵖ_left s59 s22 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-assembly-con
+  (∧ᵖ_right s59 s22 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-assembly-con (∧ᵖ_left s57 s24 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_right s57 s24 x1))) (↔ᵖ_mp s215 s216 s218 (∧ᵖ_intro s213 s214 (≡ᵖ_intro {0}
+  Victim s65 s30 x.0) (¬ᵖ_intro s57 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-assembly-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s215 s216 s218 (∨ᵖ_intro {0, 0} s209 s210 s211 s212 (λ x1. ∧ᵖ_intro s59 s22 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-goat-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s57 s24 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s65 s30 (∧ᵖ_left s213 s214 s305), λ x1. ¬ᵖ_elim s57 (∧ᵖ_right
+  s213 s214 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s65 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-goat-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s63 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s61 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s219 s220
+  s221 s222 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-priest-con
+  (∧ᵖ_left s59 s39 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-assembly-con
+  (∧ᵖ_right s59 s39 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-assembly-con (∧ᵖ_left s57 s41 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-priest-con (∧ᵖ_right s57 s41 x1))) (↔ᵖ_mp s225 s226 s229 (∧ᵖ_intro s223 s224 (≡ᵖ_intro {0}
+  Victim s65 s47 x.0) (¬ᵖ_intro s228 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-prince-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s225 s226 s229 (∨ᵖ_intro {0, 0} s219 s220 s221 s222 (λ x1. ∧ᵖ_intro s59 s39 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-goat-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s57 s41 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s65 s47 (∧ᵖ_left s223 s224 s305), λ x1. ¬ᵖ_elim s228 (∧ᵖ_right
+  s223 s224 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-prince-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s65 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-goat-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s63 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s61 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s230 s231
+  s232 s233 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-priest-con
+  (∧ᵖ_left s59 s57 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-assembly-con
+  (∧ᵖ_right s59 s57 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-assembly-con (∧ᵖ_left s57 s59 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-priest-con (∧ᵖ_right s57 s59 x1))) (↔ᵖ_mp s236 s237 s240 (∧ᵖ_intro s234 s235 (≡ᵖ_intro {0}
+  Victim s65 s65 x.0) (¬ᵖ_intro s239 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-goat-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s236 s237 s240 (∨ᵖ_intro {0, 0} s230 s231 s232 s233 (λ x1. ∧ᵖ_intro s59 s57 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-goat-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s57 s59 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s65 s65 (∧ᵖ_left s234 s235 s305), λ x1. ¬ᵖ_elim s239 (∧ᵖ_right
+  s234 s235 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-goat-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s65 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-goat-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s63 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s61 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s241 s242
+  s243 s244 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-priest-con
+  (∧ᵖ_left s59 s75 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-assembly-con
+  (∧ᵖ_right s59 s75 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-assembly-con (∧ᵖ_left s57 s77 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-priest-con (∧ᵖ_right s57 s77 x1))) (↔ᵖ_mp s247 s248 s251 (∧ᵖ_intro s245 s246 (≡ᵖ_intro {0}
+  Victim s65 s83 x.0) (¬ᵖ_intro s250 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-ewe-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s247 s248 s251 (∨ᵖ_intro {0, 0} s241 s242 s243 s244 (λ x1. ∧ᵖ_intro s59 s75 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-goat-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con
+  x1.1)) (λ x1. ∧ᵖ_intro s57 s77 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con x1.0)
+  (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s65 s83 (∧ᵖ_left s245 s246 s305), λ x1. ¬ᵖ_elim s250 (∧ᵖ_right
+  s245 s246 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-ewe-con x1)))) (λ _. b))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} (Bible-Unwitting-read (h i)).animal s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) b → ⊥)) (◌∨₁◌ {0, 0} ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con) × s2)
+  ((◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con) × s3))) (Bible-Unwitting-Case-cases_on {0}
+  {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} b t → ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim}
+  s83 s1) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-ewe-con b → ⊥)) (◌∨₁◌ {0, 0} (s81 × s2)
+  (s79 × s3))} b (λ h1. coe 1 0 (i. ◌↔◌ {0, 0} ((◌≡◌ {0} {A = Victim} s83 (Bible-Unwitting-read (h1
+  i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case} Case-ewe-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s81 ×
+  ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con) (s79 × ◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s252 s253 s254 s255 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con (∧ᵖ_left s77 s8 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con (∧ᵖ_right s77 s8 x1))) (λ x1. (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-assembly-con (∧ᵖ_left s75 s7 x1), ≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con (∧ᵖ_right s75 s7 x1))) (↔ᵖ_mp
+  s258 s259 s261 (∧ᵖ_intro s256 s257 (≡ᵖ_intro {0} Victim s83 s4 x.0) (¬ᵖ_intro s77 (λ x1. x.1 (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s258 s259 s261 (∨ᵖ_intro {0, 0} s252 s253 s254 s255 (λ x1. ∧ᵖ_intro s77 s8 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s75 s7 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s83 s4 (∧ᵖ_left s256 s257 s305), λ x1. ¬ᵖ_elim s77 (∧ᵖ_right
+  s256 s257 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s83 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-ewe-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s81 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s79 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s262 s263
+  s264 s265 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con
+  (∧ᵖ_left s77 s22 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-assembly-con
+  (∧ᵖ_right s77 s22 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-assembly-con (∧ᵖ_left s75 s24 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-priest-con (∧ᵖ_right s75 s24 x1))) (↔ᵖ_mp s268 s269 s271 (∧ᵖ_intro s266 s267 (≡ᵖ_intro {0}
+  Victim s83 s30 x.0) (¬ᵖ_intro s75 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-ewe-con Case-assembly-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s268 s269 s271 (∨ᵖ_intro {0, 0} s262 s263 s264 s265 (λ x1. ∧ᵖ_intro s77 s22 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s75 s24 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s83 s30 (∧ᵖ_left s266 s267 s305), λ x1. ¬ᵖ_elim s75 (∧ᵖ_right
+  s266 s267 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s83 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-ewe-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s81 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s79 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s272 s273
+  s274 s275 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con
+  (∧ᵖ_left s77 s39 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-assembly-con
+  (∧ᵖ_right s77 s39 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-assembly-con (∧ᵖ_left s75 s41 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con
+  Case-priest-con (∧ᵖ_right s75 s41 x1))) (↔ᵖ_mp s278 s279 s282 (∧ᵖ_intro s276 s277 (≡ᵖ_intro {0}
+  Victim s83 s47 x.0) (¬ᵖ_intro s281 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-ewe-con Case-prince-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s278 s279 s282 (∨ᵖ_intro {0, 0} s272 s273 s274 s275 (λ x1. ∧ᵖ_intro s77 s39 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con
+  Case-assembly-con x1.1)) (λ x1. ∧ᵖ_intro s75 s41 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con
+  x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s83 s47 (∧ᵖ_left s276 s277 s305), λ x1. ¬ᵖ_elim s281 (∧ᵖ_right
+  s276 s277 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-prince-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s83 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-ewe-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s81 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s79 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s283 s284
+  s285 s286 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con
+  (∧ᵖ_left s77 s57 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con Case-assembly-con
+  (∧ᵖ_right s77 s57 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-assembly-con (∧ᵖ_left s75 s59 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-priest-con (∧ᵖ_right s75 s59 x1))) (↔ᵖ_mp s289 s290 s293 (∧ᵖ_intro s287 s288 (≡ᵖ_intro {0}
+  Victim s83 s65 x.0) (¬ᵖ_intro s292 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-ewe-con Case-goat-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s289 s290 s293 (∨ᵖ_intro {0, 0} s283 s284 s285 s286 (λ x1. ∧ᵖ_intro s77 s57 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con
+  x1.1)) (λ x1. ∧ᵖ_intro s75 s59 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con x1.0)
+  (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s83 s65 (∧ᵖ_left s287 s288 s305), λ x1. ¬ᵖ_elim s292 (∧ᵖ_right
+  s287 s288 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-goat-con x1)))) (λ h1. coe 1 0 (i. ◌↔◌ {0, 0}
+  ((◌≡◌ {0} {A = Victim} s83 (Bible-Unwitting-read (h1 i)).animal) × (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  Case-ewe-con (h1 i) → ⊥)) (◌∨₁◌ {0, 0} (s81 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-assembly-con)
+  (s79 × ◌≡◌ {0} {A = Bible-Unwitting-Case} (h1 i) Case-priest-con))) (λ x. ∨ᵖ_elim {0, 0} s294 s295
+  s296 s297 (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con
+  (∧ᵖ_left s77 s75 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-assembly-con
+  (∧ᵖ_right s77 s75 x1))) (λ x1. (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-assembly-con (∧ᵖ_left s75 s77 x1), ≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con
+  Case-priest-con (∧ᵖ_right s75 s77 x1))) (↔ᵖ_mp s300 s301 s304 (∧ᵖ_intro s298 s299 (≡ᵖ_intro {0}
+  Victim s83 s83 x.0) (¬ᵖ_intro s303 (λ x1. x.1 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-ewe-con Case-ewe-con x1))))), λ x.
+  let s305 = ↔ᵖ_mpr s300 s301 s304 (∨ᵖ_intro {0, 0} s294 s295 s296 s297 (λ x1. ∧ᵖ_intro s77 s75 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.0) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con
+  x1.1)) (λ x1. ∧ᵖ_intro s75 s77 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con x1.0)
+  (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con x1.1)) x) in
+  (≡ᵖ_elim {0} Victim Victim-coded s83 s83 (∧ᵖ_left s298 s299 s305), λ x1. ¬ᵖ_elim s303 (∧ᵖ_right
+  s298 s299 s305) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-ewe-con x1)))) (λ _. b))) (λ _. a)
+
+pub Bible-Unwitting-veil : (c : Bible-Unwitting-Case) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Option {0} ℕ} (Bible-Unwitting-read
+    c).veil_count (Option-some-con 7)) (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read c).inner_altar true)
+Bible-Unwitting-veil c =
+  let s1 = Option {0} ℕ in
+  let s2 : Reading = Bible-Unwitting-read c in
+  let s3 : Reading = Bible-Unwitting-read Case-priest-con in
+  let s4 : Bool = s3.inner_altar in
+  let s5 : s1 = s3.veil_count in
+  let s6 : Ω = Eqᵖ {0} s1 s5 (Option-some-con 7) in
+  let s7 : Ω = Eqᵖ {0} Bool s4 true in
+  let s8 : Ω = Iffᵖ s6 s7 in
+  let s9 = Option-inst_decidable_eq {0} {α = ℕ} ⦃cα = ℕ_coded⦄ ⦃i1 = inst_decidable_eq_nat⦄ in
+  let s10 : El s8 = of_decide-eq_true s8 (inst_decidable_iff {p = s6} {q = s7} ⦃dp = s9 s5 (Option-some-con 7)⦄
+  ⦃dq = inst_decidable_eq_bool s4 true⦄) (λ _. true) in
+  let s11 : Coded {0} s1 = Option-coded {0} {α = ℕ} ⦃cα = ℕ_coded⦄ in
+  let s12 : Reading = Bible-Unwitting-read Case-assembly-con in
+  let s13 : Bool = s12.inner_altar in
+  let s14 : s1 = s12.veil_count in
+  let s15 : Ω = Eqᵖ {0} s1 s14 (Option-some-con 7) in
+  let s16 : Ω = Eqᵖ {0} Bool s13 true in
+  let s17 : Ω = Iffᵖ s15 s16 in
+  let s18 : El s17 = of_decide-eq_true s17 (inst_decidable_iff {p = s15} {q = s16} ⦃dp = s9 s14 (Option-some-con
+  7)⦄ ⦃dq = inst_decidable_eq_bool s13 true⦄) (λ _. true) in
+  let s19 : Reading = Bible-Unwitting-read Case-prince-con in
+  let s20 : Bool = s19.inner_altar in
+  let s21 : s1 = s19.veil_count in
+  let s22 : Ω = Eqᵖ {0} s1 s21 (Option-some-con 7) in
+  let s23 : Ω = Eqᵖ {0} Bool s20 true in
+  let s24 : Ω = Iffᵖ s22 s23 in
+  let s25 : El s24 = of_decide-eq_true s24 (inst_decidable_iff {p = s22} {q = s23} ⦃dp = s9 s21 (Option-some-con
+  7)⦄ ⦃dq = inst_decidable_eq_bool s20 true⦄) (λ _. true) in
+  let s26 : Reading = Bible-Unwitting-read Case-goat-con in
+  let s27 : Bool = s26.inner_altar in
+  let s28 : s1 = s26.veil_count in
+  let s29 : Ω = Eqᵖ {0} s1 s28 (Option-some-con 7) in
+  let s30 : Ω = Eqᵖ {0} Bool s27 true in
+  let s31 : Ω = Iffᵖ s29 s30 in
+  let s32 : El s31 = of_decide-eq_true s31 (inst_decidable_iff {p = s29} {q = s30} ⦃dp = s9 s28 (Option-some-con
+  7)⦄ ⦃dq = inst_decidable_eq_bool s27 true⦄) (λ _. true) in
+  let s33 : Reading = Bible-Unwitting-read Case-ewe-con in
+  let s34 : Bool = s33.inner_altar in
+  let s35 : s1 = s33.veil_count in
+  let s36 : Ω = Eqᵖ {0} s1 s35 (Option-some-con 7) in
+  let s37 : Ω = Eqᵖ {0} Bool s34 true in
+  let s38 : Ω = Iffᵖ s36 s37 in
+  let s39 : El s38 = of_decide-eq_true s38 (inst_decidable_iff {p = s36} {q = s37} ⦃dp = s9 s35 (Option-some-con
+  7)⦄ ⦃dq = inst_decidable_eq_bool s34 true⦄) (λ _. true) in
+  Bible-Unwitting-Case-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} c t → ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = s1} s2.veil_count (Option-some-con 7)) (◌≡◌ {0} {A = Bool} s2.inner_altar true)} c (λ h. coe 1 0 (i.
+  let s40 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} (◌≡◌ {0} {A = s1} s40.veil_count (Option-some-con 7)) (◌≡◌ {0} {A = Bool} s40.inner_altar
+  true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded s4 true (↔ᵖ_mp s6 s7 s10 (≡ᵖ_intro {0} s1 s5 (Option-some-con
+  7) x)), λ x. ≡ᵖ_elim {0} s1 s11 s5 (Option-some-con 7) (↔ᵖ_mpr s6 s7 s10 (≡ᵖ_intro {0} Bool s4 true
+  x)))) (λ h. coe 1 0 (i.
+  let s40 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} (◌≡◌ {0} {A = s1} s40.veil_count (Option-some-con 7)) (◌≡◌ {0} {A = Bool} s40.inner_altar
+  true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded s13 true (↔ᵖ_mp s15 s16 s18 (≡ᵖ_intro {0} s1 s14 (Option-some-con
+  7) x)), λ x. ≡ᵖ_elim {0} s1 s11 s14 (Option-some-con 7) (↔ᵖ_mpr s15 s16 s18 (≡ᵖ_intro {0} Bool s13
+  true x)))) (λ h. coe 1 0 (i.
+  let s40 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} (◌≡◌ {0} {A = s1} s40.veil_count (Option-some-con 7)) (◌≡◌ {0} {A = Bool} s40.inner_altar
+  true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded s20 true (↔ᵖ_mp s22 s23 s25 (≡ᵖ_intro {0} s1 s21 (Option-some-con
+  7) x)), λ x. ≡ᵖ_elim {0} s1 s11 s21 (Option-some-con 7) (↔ᵖ_mpr s22 s23 s25 (≡ᵖ_intro {0} Bool s20
+  true x)))) (λ h. coe 1 0 (i.
+  let s40 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} (◌≡◌ {0} {A = s1} s40.veil_count (Option-some-con 7)) (◌≡◌ {0} {A = Bool} s40.inner_altar
+  true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded s27 true (↔ᵖ_mp s29 s30 s32 (≡ᵖ_intro {0} s1 s28 (Option-some-con
+  7) x)), λ x. ≡ᵖ_elim {0} s1 s11 s28 (Option-some-con 7) (↔ᵖ_mpr s29 s30 s32 (≡ᵖ_intro {0} Bool s27
+  true x)))) (λ h. coe 1 0 (i.
+  let s40 = Bible-Unwitting-read (h i) in
+  ◌↔◌ {0, 0} (◌≡◌ {0} {A = s1} s40.veil_count (Option-some-con 7)) (◌≡◌ {0} {A = Bool} s40.inner_altar
+  true)) (λ x. ≡ᵖ_elim {0} Bool Bool-coded s34 true (↔ᵖ_mp s36 s37 s39 (≡ᵖ_intro {0} s1 s35 (Option-some-con
+  7) x)), λ x. ≡ᵖ_elim {0} s1 s11 s35 (Option-some-con 7) (↔ᵖ_mpr s36 s37 s39 (≡ᵖ_intro {0} Bool s34
+  true x)))) (λ _. c)
+
+pub closing : (c : Bible-Unwitting-Case) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read c).pardon
+    true) (◌≡◌ {0} {A = Bible-Unwitting-Case} c Case-priest-con → ⊥)
+closing c =
+  let s1 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-priest-con in
+  let s2 : Bool = (Bible-Unwitting-read Case-priest-con).pardon in
+  let s3 : Ω = Eqᵖ {0} Bool s2 true in
+  let s4 = ◌≢ᵖ◌ {0} {A = Bible-Unwitting-Case} in
+  let s5 : Ω = s4 Case-priest-con Case-priest-con in
+  let s6 : Ω = Iffᵖ s3 s5 in
+  let s7 : El s6 = of_decide-eq_true s6 (inst_decidable_iff {p = s3} {q = s5} ⦃dp = inst_decidable_eq_bool s2
+  true⦄ ⦃dq = inst_decidable_not {p = s1} ⦃dp = inst_decidable_eq_case Case-priest-con Case-priest-con⦄⦄)
+  (λ _. true) in
+  let s8 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con in
+  let s9 : Bool = (Bible-Unwitting-read Case-assembly-con).pardon in
+  let s10 : Ω = Eqᵖ {0} Bool s9 true in
+  let s11 : Ω = s4 Case-assembly-con Case-priest-con in
+  let s12 : Ω = Iffᵖ s10 s11 in
+  let s13 : El s12 = of_decide-eq_true s12 (inst_decidable_iff {p = s10} {q = s11} ⦃dp = inst_decidable_eq_bool
+  s9 true⦄ ⦃dq = inst_decidable_not {p = s8} ⦃dp = inst_decidable_eq_case Case-assembly-con Case-priest-con⦄⦄)
+  (λ _. true) in
+  let s14 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-priest-con in
+  let s15 : Bool = (Bible-Unwitting-read Case-prince-con).pardon in
+  let s16 : Ω = Eqᵖ {0} Bool s15 true in
+  let s17 : Ω = s4 Case-prince-con Case-priest-con in
+  let s18 : Ω = Iffᵖ s16 s17 in
+  let s19 : El s18 = of_decide-eq_true s18 (inst_decidable_iff {p = s16} {q = s17} ⦃dp = inst_decidable_eq_bool
+  s15 true⦄ ⦃dq = inst_decidable_not {p = s14} ⦃dp = inst_decidable_eq_case Case-prince-con Case-priest-con⦄⦄)
+  (λ _. true) in
+  let s20 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-priest-con in
+  let s21 : Bool = (Bible-Unwitting-read Case-goat-con).pardon in
+  let s22 : Ω = Eqᵖ {0} Bool s21 true in
+  let s23 : Ω = s4 Case-goat-con Case-priest-con in
+  let s24 : Ω = Iffᵖ s22 s23 in
+  let s25 : El s24 = of_decide-eq_true s24 (inst_decidable_iff {p = s22} {q = s23} ⦃dp = inst_decidable_eq_bool
+  s21 true⦄ ⦃dq = inst_decidable_not {p = s20} ⦃dp = inst_decidable_eq_case Case-goat-con Case-priest-con⦄⦄)
+  (λ _. true) in
+  let s26 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-priest-con in
+  let s27 : Bool = (Bible-Unwitting-read Case-ewe-con).pardon in
+  let s28 : Ω = Eqᵖ {0} Bool s27 true in
+  let s29 : Ω = s4 Case-ewe-con Case-priest-con in
+  let s30 : Ω = Iffᵖ s28 s29 in
+  let s31 : El s30 = of_decide-eq_true s30 (inst_decidable_iff {p = s28} {q = s29} ⦃dp = inst_decidable_eq_bool
+  s27 true⦄ ⦃dq = inst_decidable_not {p = s26} ⦃dp = inst_decidable_eq_case Case-ewe-con Case-priest-con⦄⦄)
+  (λ _. true) in
+  Bible-Unwitting-Case-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} c t → ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read c).pardon true) (◌≡◌ {0} {A = Bible-Unwitting-Case} c Case-priest-con →
+  ⊥)} c (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).pardon true)
+  (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con → ⊥)) (λ x x1. ¬ᵖ_elim s1 (↔ᵖ_mp s3
+  s5 s7 (≡ᵖ_intro {0} Bool s2 true x)) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-priest-con
+  x1), λ x. ≡ᵖ_elim {0} Bool Bool-coded s2 true (↔ᵖ_mpr s3 s5 s7 (¬ᵖ_intro s1 (λ x1. x (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-priest-con x1)))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).pardon true) (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) Case-priest-con → ⊥)) (λ x x1. ¬ᵖ_elim s8 (↔ᵖ_mp s10 s11 s13 (≡ᵖ_intro {0} Bool s9 true
+  x)) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-priest-con x1), λ x. ≡ᵖ_elim {0} Bool Bool-coded
+  s9 true (↔ᵖ_mpr s10 s11 s13 (¬ᵖ_intro s8 (λ x1. x (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-assembly-con Case-priest-con x1)))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read
+  (h i)).pardon true) (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con → ⊥)) (λ x x1. ¬ᵖ_elim
+  s14 (↔ᵖ_mp s16 s17 s19 (≡ᵖ_intro {0} Bool s15 true x)) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con
+  Case-priest-con x1), λ x. ≡ᵖ_elim {0} Bool Bool-coded s15 true (↔ᵖ_mpr s16 s17 s19 (¬ᵖ_intro s14 (λ x1. x
+  (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-priest-con x1)))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).pardon true) (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) Case-priest-con → ⊥)) (λ x x1. ¬ᵖ_elim s20 (↔ᵖ_mp s22 s23 s25 (≡ᵖ_intro {0} Bool s21 true
+  x)) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-priest-con x1), λ x. ≡ᵖ_elim {0} Bool Bool-coded
+  s21 true (↔ᵖ_mpr s22 s23 s25 (¬ᵖ_intro s20 (λ x1. x (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-priest-con x1)))))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read
+  (h i)).pardon true) (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-priest-con → ⊥)) (λ x x1. ¬ᵖ_elim
+  s26 (↔ᵖ_mp s28 s29 s31 (≡ᵖ_intro {0} Bool s27 true x)) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con
+  Case-priest-con x1), λ x. ≡ᵖ_elim {0} Bool Bool-coded s27 true (↔ᵖ_mpr s28 s29 s31 (¬ᵖ_intro s26 (λ x1. x
+  (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-priest-con x1)))))) (λ _. c)
+
+pub discovery : (c : Bible-Unwitting-Case) → ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read
+    c).learned true) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case} c Case-assembly-con) (◌∨₁◌ {0, 0}
+    (◌≡◌ {0} {A = Bible-Unwitting-Case} c Case-prince-con) (◌≡◌ {0} {A = Bible-Unwitting-Case} c Case-goat-con)))
+discovery c =
+  let s1 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-assembly-con in
+  let s2 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-prince-con in
+  let s3 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-priest-con Case-goat-con in
+  let s4 : Ω = Orᵖ s2 s3 in
+  let s5 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-priest-con Case-assembly-con in
+  let s6 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-priest-con Case-prince-con in
+  let s7 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-priest-con Case-goat-con in
+  let s8 = ◌∨₁◌ {0, 0} s6 s7 in
+  let s9 : Bool = (Bible-Unwitting-read Case-priest-con).learned in
+  let s10 : Ω = Eqᵖ {0} Bool s9 true in
+  let s11 : Ω = Orᵖ s1 s4 in
+  let s12 : Ω = Iffᵖ s10 s11 in
+  let s13 : El s12 = of_decide-eq_true s12 (inst_decidable_iff {p = s10} {q = s11} ⦃dp = inst_decidable_eq_bool
+  s9 true⦄ ⦃dq = inst_decidable_or {p = s1} {q = s4} ⦃dp = inst_decidable_eq_case Case-priest-con Case-assembly-con⦄
+  ⦃dq = inst_decidable_or {p = s2} {q = s3} ⦃dp = inst_decidable_eq_case Case-priest-con Case-prince-con⦄
+  ⦃dq = inst_decidable_eq_case Case-priest-con Case-goat-con⦄⦄⦄) (λ _. true) in
+  let s14 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-assembly-con in
+  let s15 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-prince-con in
+  let s16 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-assembly-con Case-goat-con in
+  let s17 : Ω = Orᵖ s15 s16 in
+  let s18 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-assembly-con Case-assembly-con in
+  let s19 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-assembly-con Case-prince-con in
+  let s20 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-assembly-con Case-goat-con in
+  let s21 = ◌∨₁◌ {0, 0} s19 s20 in
+  let s22 : Bool = (Bible-Unwitting-read Case-assembly-con).learned in
+  let s23 : Ω = Eqᵖ {0} Bool s22 true in
+  let s24 : Ω = Orᵖ s14 s17 in
+  let s25 : Ω = Iffᵖ s23 s24 in
+  let s26 : El s25 = of_decide-eq_true s25 (inst_decidable_iff {p = s23} {q = s24} ⦃dp = inst_decidable_eq_bool
+  s22 true⦄ ⦃dq = inst_decidable_or {p = s14} {q = s17} ⦃dp = inst_decidable_eq_case Case-assembly-con Case-assembly-con⦄
+  ⦃dq = inst_decidable_or {p = s15} {q = s16} ⦃dp = inst_decidable_eq_case Case-assembly-con Case-prince-con⦄
+  ⦃dq = inst_decidable_eq_case Case-assembly-con Case-goat-con⦄⦄⦄) (λ _. true) in
+  let s27 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con in
+  let s28 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-prince-con in
+  let s29 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-prince-con Case-goat-con in
+  let s30 : Ω = Orᵖ s28 s29 in
+  let s31 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-prince-con Case-assembly-con in
+  let s32 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-prince-con Case-prince-con in
+  let s33 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-prince-con Case-goat-con in
+  let s34 = ◌∨₁◌ {0, 0} s32 s33 in
+  let s35 : Bool = (Bible-Unwitting-read Case-prince-con).learned in
+  let s36 : Ω = Eqᵖ {0} Bool s35 true in
+  let s37 : Ω = Orᵖ s27 s30 in
+  let s38 : Ω = Iffᵖ s36 s37 in
+  let s39 : El s38 = of_decide-eq_true s38 (inst_decidable_iff {p = s36} {q = s37} ⦃dp = inst_decidable_eq_bool
+  s35 true⦄ ⦃dq = inst_decidable_or {p = s27} {q = s30} ⦃dp = inst_decidable_eq_case Case-prince-con Case-assembly-con⦄
+  ⦃dq = inst_decidable_or {p = s28} {q = s29} ⦃dp = inst_decidable_eq_case Case-prince-con Case-prince-con⦄
+  ⦃dq = inst_decidable_eq_case Case-prince-con Case-goat-con⦄⦄⦄) (λ _. true) in
+  let s40 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-assembly-con in
+  let s41 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-prince-con in
+  let s42 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-goat-con Case-goat-con in
+  let s43 : Ω = Orᵖ s41 s42 in
+  let s44 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-goat-con Case-assembly-con in
+  let s45 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-goat-con Case-prince-con in
+  let s46 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-goat-con Case-goat-con in
+  let s47 = ◌∨₁◌ {0, 0} s45 s46 in
+  let s48 : Bool = (Bible-Unwitting-read Case-goat-con).learned in
+  let s49 : Ω = Eqᵖ {0} Bool s48 true in
+  let s50 : Ω = Orᵖ s40 s43 in
+  let s51 : Ω = Iffᵖ s49 s50 in
+  let s52 : El s51 = of_decide-eq_true s51 (inst_decidable_iff {p = s49} {q = s50} ⦃dp = inst_decidable_eq_bool
+  s48 true⦄ ⦃dq = inst_decidable_or {p = s40} {q = s43} ⦃dp = inst_decidable_eq_case Case-goat-con Case-assembly-con⦄
+  ⦃dq = inst_decidable_or {p = s41} {q = s42} ⦃dp = inst_decidable_eq_case Case-goat-con Case-prince-con⦄
+  ⦃dq = inst_decidable_eq_case Case-goat-con Case-goat-con⦄⦄⦄) (λ _. true) in
+  let s53 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con in
+  let s54 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-prince-con in
+  let s55 : Ω = Eqᵖ {0} Bible-Unwitting-Case Case-ewe-con Case-goat-con in
+  let s56 : Ω = Orᵖ s54 s55 in
+  let s57 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-ewe-con Case-assembly-con in
+  let s58 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-ewe-con Case-prince-con in
+  let s59 = ◌≡◌ {0} {A = Bible-Unwitting-Case} Case-ewe-con Case-goat-con in
+  let s60 = ◌∨₁◌ {0, 0} s58 s59 in
+  let s61 : Bool = (Bible-Unwitting-read Case-ewe-con).learned in
+  let s62 : Ω = Eqᵖ {0} Bool s61 true in
+  let s63 : Ω = Orᵖ s53 s56 in
+  let s64 : Ω = Iffᵖ s62 s63 in
+  let s65 : El s64 = of_decide-eq_true s64 (inst_decidable_iff {p = s62} {q = s63} ⦃dp = inst_decidable_eq_bool
+  s61 true⦄ ⦃dq = inst_decidable_or {p = s53} {q = s56} ⦃dp = inst_decidable_eq_case Case-ewe-con Case-assembly-con⦄
+  ⦃dq = inst_decidable_or {p = s54} {q = s55} ⦃dp = inst_decidable_eq_case Case-ewe-con Case-prince-con⦄ ⦃dq = inst_decidable_eq_case
+  Case-ewe-con Case-goat-con⦄⦄⦄) (λ _. true) in
+  Bible-Unwitting-Case-cases_on {0} {motive = λ t. ◌≡◌ {0} {A = Bible-Unwitting-Case} c t → ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read c).learned true) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  c Case-assembly-con) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case} c Case-prince-con) (◌≡◌ {0}
+  {A = Bible-Unwitting-Case} c Case-goat-con)))} c (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool}
+  (Bible-Unwitting-read (h i)).learned true) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i)
+  Case-assembly-con) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-prince-con) (◌≡◌ {0}
+  {A = Bible-Unwitting-Case} (h i) Case-goat-con)))) (λ x. ∨ᵖ_elim {0, 0} s1 s4 s5 s8 (≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-priest-con Case-assembly-con) (∨ᵖ_elim {0, 0} s2 s3 s6 s7 (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-priest-con Case-prince-con) (≡ᵖ_elim {0} Bible-Unwitting-Case
+  Bible-Unwitting-Case-coded Case-priest-con Case-goat-con)) (↔ᵖ_mp s10 s11 s13 (≡ᵖ_intro {0} Bool s9 true
+  x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded s9 true (↔ᵖ_mpr s10 s11 s13 (∨ᵖ_intro {0, 0} s1 s4 s5 s8 (≡ᵖ_intro {0}
+  Bible-Unwitting-Case Case-priest-con Case-assembly-con) (∨ᵖ_intro {0, 0} s2 s3 s6 s7 (≡ᵖ_intro {0} Bible-Unwitting-Case
+  Case-priest-con Case-prince-con) (≡ᵖ_intro {0} Bible-Unwitting-Case Case-priest-con Case-goat-con)) x))))
+  (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).learned true) (◌∨₁◌ {0, 0}
+  (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) Case-prince-con) (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-goat-con)))) (λ x. ∨ᵖ_elim {0, 0}
+  s14 s17 s18 s21 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-assembly-con)
+  (∨ᵖ_elim {0, 0} s15 s16 s19 s20 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con
+  Case-prince-con) (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-assembly-con Case-goat-con))
+  (↔ᵖ_mp s23 s24 s26 (≡ᵖ_intro {0} Bool s22 true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded s22 true (↔ᵖ_mpr
+  s23 s24 s26 (∨ᵖ_intro {0, 0} s14 s17 s18 s21 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-assembly-con)
+  (∨ᵖ_intro {0, 0} s15 s16 s19 s20 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-prince-con)
+  (≡ᵖ_intro {0} Bible-Unwitting-Case Case-assembly-con Case-goat-con)) x)))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).learned true) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) Case-assembly-con) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-prince-con)
+  (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-goat-con)))) (λ x. ∨ᵖ_elim {0, 0} s27 s30 s31 s34 (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-assembly-con) (∨ᵖ_elim {0, 0} s28 s29
+  s32 s33 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-prince-con) (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-prince-con Case-goat-con)) (↔ᵖ_mp s36 s37 s39 (≡ᵖ_intro {0}
+  Bool s35 true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded s35 true (↔ᵖ_mpr s36 s37 s39 (∨ᵖ_intro {0, 0}
+  s27 s30 s31 s34 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-assembly-con) (∨ᵖ_intro {0, 0}
+  s28 s29 s32 s33 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-prince-con Case-prince-con) (≡ᵖ_intro {0} Bible-Unwitting-Case
+  Case-prince-con Case-goat-con)) x)))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0} (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read
+  (h i)).learned true) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-assembly-con) (◌∨₁◌ {0, 0}
+  (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-prince-con) (◌≡◌ {0} {A = Bible-Unwitting-Case} (h
+  i) Case-goat-con)))) (λ x. ∨ᵖ_elim {0, 0} s40 s43 s44 s47 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-assembly-con) (∨ᵖ_elim {0, 0} s41 s42 s45 s46 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded
+  Case-goat-con Case-prince-con) (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-goat-con
+  Case-goat-con)) (↔ᵖ_mp s49 s50 s52 (≡ᵖ_intro {0} Bool s48 true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded
+  s48 true (↔ᵖ_mpr s49 s50 s52 (∨ᵖ_intro {0, 0} s40 s43 s44 s47 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con
+  Case-assembly-con) (∨ᵖ_intro {0, 0} s41 s42 s45 s46 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-prince-con)
+  (≡ᵖ_intro {0} Bible-Unwitting-Case Case-goat-con Case-goat-con)) x)))) (λ h. coe 1 0 (i. ◌↔◌ {0, 0}
+  (◌≡◌ {0} {A = Bool} (Bible-Unwitting-read (h i)).learned true) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case}
+  (h i) Case-assembly-con) (◌∨₁◌ {0, 0} (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-prince-con)
+  (◌≡◌ {0} {A = Bible-Unwitting-Case} (h i) Case-goat-con)))) (λ x. ∨ᵖ_elim {0, 0} s53 s56 s57 s60 (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-assembly-con) (∨ᵖ_elim {0, 0} s54 s55 s58
+  s59 (≡ᵖ_elim {0} Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-prince-con) (≡ᵖ_elim {0}
+  Bible-Unwitting-Case Bible-Unwitting-Case-coded Case-ewe-con Case-goat-con)) (↔ᵖ_mp s62 s63 s65 (≡ᵖ_intro {0}
+  Bool s61 true x)), λ x. ≡ᵖ_elim {0} Bool Bool-coded s61 true (↔ᵖ_mpr s62 s63 s65 (∨ᵖ_intro {0, 0}
+  s53 s56 s57 s60 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-assembly-con) (∨ᵖ_intro {0, 0} s54
+  s55 s58 s59 (≡ᵖ_intro {0} Bible-Unwitting-Case Case-ewe-con Case-prince-con) (≡ᵖ_intro {0} Bible-Unwitting-Case
+  Case-ewe-con Case-goat-con)) x)))) (λ _. c)

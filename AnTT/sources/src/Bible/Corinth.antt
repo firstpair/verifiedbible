@@ -1,0 +1,390 @@
+from ml.Base.Cases use by_contra, ex_rec, or_rec, or_recᵖ
+from ml.Base.Classes use Membership-mem
+from ml.Base.Codes use U
+from ml.Base.Data use Bool, Bool-coded, true, ℕ
+from ml.Base.Explicit use El-coded', Eqᵖ, Falseᵖ, Orᵖ, Trueᵖ, Π_coded', ∀ᵖ_elim, ∧ᵖ_intro, ∨ᵖ_elim, ∨ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim, ⊥ᵖ_intro
+from ml.Base.Inductive use ind_field, ind_tag, same_apart, same_field, same_refl, same_untag
+from ml.Base.Int use ℤ
+from ml.Base.Iter use Coded, V⁰
+from ml.Base.Lemmas use Eq-symm, eq_false, eq_self, le_of_le_of_eq, no_confusion_of_nat
+from ml.Base.Logic use Allᵖ
+from ml.Base.Nat use Nat-add
+from ml.Base.Notation use Membership, ◌<◌, ◌≤◌
+from ml.Base.Primitives use Eq-ndrec, Eq-ndrec⁰, propext
+from ml.Base.Prop use El, Prf, Ω
+from ml.Bible.Catalog use achaicus, crispus, fortunatus, gaius, stephanas
+from ml.Init.Core use Eq-prop_intro
+from ml.Init.Data.Cast use Nat-cast
+from ml.Init.Data.Int.Basic use Int-add, Int-inst_le_int, Int-neg, Int-sub, inst_nat_cast_int
+from ml.Init.Data.Int.Lemmas use Int-nat_cast-add
+from ml.Init.Data.Int.Order use Int-add-one-le_of_lt, Int-sub_nonneg_of_le
+from ml.Init.Data.List.Basic use List-inst_membership
+from ml.Init.Data.List.Lemmas use List-mem-cons, List-mem-cons-simp_1, List-not_mem-nil, List-not_mem-nil-simp_1
+from ml.Init.Data.Nat.Basic use Nat-le_of_not_lt, Nat-zero-add
+from ml.Init.Data.Nat.Gcd use Nat-gcd
+from ml.Init.Omega.Coeffs use Coeffs-of_list
+from ml.Init.Omega.Constraint use Constraint, Constraint-add_inequality_sat, Constraint-combine-sat', Constraint-is_impossible, Constraint-not_sat'_of_is_impossible, tidy-sat
+from ml.Init.Omega.Int use Int-of_nat-le_of_le, Int-of_nat-lt_of_lt
+from ml.Init.Omega.LinearCombo use LinearCombo, LinearCombo-add, LinearCombo-add-eval, LinearCombo-coordinate, LinearCombo-coordinate-eval_0, LinearCombo-eval, LinearCombo-sub, LinearCombo-sub-eval
+from ml.Init.Prelude use List, List-append, List-cons-con, List-length, List-nil-con, Nat-lt_of_not_le, Option-none-con, Option-some-con, id, inst_decidable_eq_bool, inst_le_nat, inst_lt_nat, of_decide-eq_true
+from ml.Init.PropLemmas use forall_eq-simp_1, forall_eq_or_imp-simp_1
+from ml.Init.SimpLemmas use or_false, or_self, or_true, true_or
+from ml.VerifiedTalmud.Person use Person, Person-coded
+from std.Logic use ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub data Recipient : Type 0 where
+  Recipient-individual-con : Person → Recipient
+  Recipient-household-con : Person → Recipient
+
+abbrev pub Recipient-vcode : Recipient → V⁰ {0}
+Recipient-vcode = λ x. elim x as (λ _. V⁰ {0}) [ Recipient-individual-con who ↦ ind_tag {0} 0 (ind_field {0, 0}
+  Person Person-coded who) | Recipient-household-con who ↦ ind_tag {0} 1 (ind_field {0, 0} Person Person-coded
+  who) ]
+
+abbrev pub Recipient-vinj : (x : Recipient) → (x1 : Recipient) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Recipient-vcode
+    x) (Recipient-vcode x1)) → Id {0} Recipient x x1
+Recipient-vinj = λ x. elim x as (λ x1. (x2 : Recipient) → Prf {1} (◌≡◌ {1} {A = V⁰ {0}} (Recipient-vcode
+  x1) (Recipient-vcode x2)) → Id {0} Recipient x1 x2) [ Recipient-individual-con who ↦ λ x1. elim x1 as (λ x2. Prf {1}
+  (◌≡◌ {1} {A = V⁰ {0}} (Recipient-vcode (Recipient-individual-con who)) (Recipient-vcode x2)) → Id {0}
+  Recipient (Recipient-individual-con who) x2) [ Recipient-individual-con who1 ↦ λ p. J {0, 0} Person who (λ w _. Id {0}
+  Recipient (Recipient-individual-con who) (Recipient-individual-con w)) (same_refl {0} Recipient (Recipient-individual-con
+  who)) who1 (same_field {0, 0} Person Person-coded who who1 (same_untag {0} _ _ _ p)) | _ ↦ λ p. same_apart
+  _ _ _ _ _ p tt ] | Recipient-household-con who ↦ λ x1. elim x1 as (λ x2. Prf {1} (◌≡◌ {1} {A = V⁰ {0}}
+  (Recipient-vcode (Recipient-household-con who)) (Recipient-vcode x2)) → Id {0} Recipient (Recipient-household-con
+  who) x2) [ Recipient-household-con who1 ↦ λ p. J {0, 0} Person who (λ w _. Id {0} Recipient (Recipient-household-con
+  who) (Recipient-household-con w)) (same_refl {0} Recipient (Recipient-household-con who)) who1 (same_field {0, 0}
+  Person Person-coded who who1 (same_untag {0} _ _ _ p)) | _ ↦ λ p. same_apart _ _ _ _ _ p tt ] ]
+
+abbrev pub Recipient-coded : Coded {0} Recipient
+Recipient-coded = record { code = Recipient-vcode; inj = Recipient-vinj }
+
+abbrev pub Recipient-rec {ℓu} : {motive : Recipient → Type ℓu} (individual : (who : Person) → motive (Recipient-individual-con
+    who)) (household' : (who : Person) → motive (Recipient-household-con who)) (t : Recipient) → motive t
+Recipient-rec {motive} individual household' t = elim t as (λ t1. motive t1) [ Recipient-individual-con who ↦ individual
+  who | Recipient-household-con who ↦ household' who ]
+
+abbrev pub Recipient-cases_on {ℓu} : {motive : Recipient → Type ℓu} (t : Recipient) (individual : (who : Person) →
+    motive (Recipient-individual-con who)) (household' : (who : Person) → motive (Recipient-household-con who)) →
+    motive t
+Recipient-cases_on {motive} t individual household' = elim t as (λ t1. motive t1) [ Recipient-individual-con who ↦ individual
+  who | Recipient-household-con who ↦ household' who ]
+
+abbrev pub Recipient-NoConfusionType {ℓu} : (P : Type ℓu) ⦃cP : Coded {ℓu} P⦄ (t t' : Recipient) → Type ℓu
+Recipient-NoConfusionType P ⦃cP⦄ t t' = (Recipient-rec {ℓu + 1} {motive = λ _. U {ℓu}} (λ who. Recipient-rec {ℓu + 1}
+  {motive = λ _. U {ℓu}} (λ who1.
+  let s1 : Ω = Eqᵖ {0} Person who who1 in
+  let s2 = El s1 in
+  let s3 = s2 → P in
+  record { carrier = s3 → P; coded = Π_coded' {ℓu, ℓu} s3 (λ _. P) (Π_coded' {0, ℓu} s2 (λ _. P) (El-coded'
+  s1) (λ _. cP)) (λ _. cP) }) (λ _. record { carrier = P; coded = cP }) t') (λ who. Recipient-rec {ℓu + 1}
+  {motive = λ _. U {ℓu}} (λ _. record { carrier = P; coded = cP }) (λ who1.
+  let s1 : Ω = Eqᵖ {0} Person who who1 in
+  let s2 = El s1 in
+  let s3 = s2 → P in
+  record { carrier = s3 → P; coded = Π_coded' {ℓu, ℓu} s3 (λ _. P) (Π_coded' {0, ℓu} s2 (λ _. P) (El-coded'
+  s1) (λ _. cP)) (λ _. cP) }) t') t).carrier
+
+abbrev pub Recipient-no_confusion {ℓu} : {P : Type ℓu} ⦃cP : Coded {ℓu} P⦄ {t t' : Recipient} (eq' : El
+    (Eqᵖ {0} Recipient t t')) → Recipient-NoConfusionType {ℓu} P ⦃cP = cP⦄ t t'
+Recipient-no_confusion {P} ⦃cP⦄ {t} {t'} eq' =
+  let s1 = Recipient-NoConfusionType {ℓu} P ⦃cP = cP⦄ in
+  Eq-ndrec {ℓu, 0} {α = Recipient} ⦃cα = Recipient-coded⦄ {a = t} {motive = λ t'1. s1 t t'1} (Recipient-cases_on {ℓu}
+  {motive = λ t1. s1 t1 t1} t (λ who k. k (≡ᵖ_intro {0} Person who who (λ _. who))) (λ who k. k (≡ᵖ_intro {0}
+  Person who who (λ _. who)))) {b = t'} eq'
+
+abbrev pub Recipient-individual-no_confusion {ℓu} : {P : Type ℓu} ⦃cP : Coded {ℓu} P⦄ {who who' : Person}
+    (eq' : El (Eqᵖ {0} Recipient (Recipient-individual-con who) (Recipient-individual-con who'))) (k : El (Eqᵖ {0}
+    Person who who') → P) → P
+Recipient-individual-no_confusion {P} ⦃cP⦄ {who} {who'} eq' k = id {ℓu} {α = P} (Recipient-no_confusion {ℓu}
+  {P = P} ⦃cP = cP⦄ {t = Recipient-individual-con who} {t' = Recipient-individual-con who'} eq' k)
+
+abbrev pub Recipient-individual-inj : (who : Person) → (who' : Person) → (x : ◌≡◌ {0} {A = Recipient}
+    (Recipient-individual-con who) (Recipient-individual-con who')) → ◌≡◌ {0} {A = Person} who who'
+Recipient-individual-inj = λ who. λ who'. λ x.
+  let s1 : Ω = Eqᵖ {0} Person who who' in
+  ≡ᵖ_elim {0} Person Person-coded who who' (Recipient-individual-no_confusion {0} {P = El s1} ⦃cP = El-coded'
+  s1⦄ {who = who} {who' = who'} (≡ᵖ_intro {0} Recipient (Recipient-individual-con who) (Recipient-individual-con
+  who') x) (λ who_eq. who_eq))
+
+abbrev pub Bible-Corinth-first : List {0} Recipient
+Bible-Corinth-first = List-cons-con (Recipient-individual-con crispus) (List-cons-con (Recipient-individual-con
+  gaius) List-nil-con)
+
+abbrev pub revised : List {0} Recipient
+revised = List-append {0} {α = Recipient} ⦃cα = Recipient-coded⦄ Bible-Corinth-first (List-cons-con (Recipient-household-con
+  stephanas) List-nil-con)
+
+pub open_count-proof_1_2 : (household' : ℕ) → (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (Nat-add 2 household')
+    (Nat-add (Nat-add 2 household') 1) → ⊥) → El Falseᵖ
+unfolding Nat-gcd
+open_count-proof_1_2 household' =
+  let s1 = ℤ.of_nat 1 in
+  let s2 = ℤ.of_nat 0 in
+  let s3 : Constraint = record { lower_bound = Option-some-con s1; upper_bound = Option-some-con s2 } in
+  let s4 : Bool = Constraint-is_impossible s3 in
+  let s5 = Nat-cast {0} {R = ℤ} ⦃i1 = inst_nat_cast_int⦄ in
+  let s6 : ℤ = s5 household' in
+  let s7 : List {0} ℤ = Coeffs-of_list (List-cons-con s6 List-nil-con) in
+  let s8 : ℕ = Nat-add 2 household' in
+  let s9 : ℤ = s5 s8 in
+  let s10 : ℕ = Nat-add s8 1 in
+  let s11 : ℤ = s5 s10 in
+  let s12 : ℤ = Int-sub s9 s11 in
+  let s13 = ℤ.of_nat 2 in
+  let s14 : LinearCombo = record { const = s13; coeffs = List-cons-con s1 List-nil-con } in
+  let s15 : LinearCombo = record { const = ℤ.of_nat 3; coeffs = List-cons-con s1 List-nil-con } in
+  let s16 : LinearCombo = record { const = s2; coeffs = List-cons-con s1 List-nil-con } in
+  let s17 : ℤ = LinearCombo-eval (LinearCombo-add (record { const = s13; coeffs = List-nil-con }) s16) s7 in
+  let s18 : ℤ = s5 2 in
+  let s19 : ◌≡◌ {0} {A = ℤ} s9 s17 = coe 1 0 (i. ◌≡◌ {0} {A = ℤ} (Int-nat_cast-add 2 household'
+  i) s17) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} (Int-add s18 s6) (LinearCombo-add-eval (record { const = s13; coeffs = List-nil-con })
+  s16 s7 i)) (λ i. Int-add s18 (Eq-symm {0} {α = ℤ} {a = LinearCombo-eval (LinearCombo-coordinate 0) s7} {b = s6}
+  (LinearCombo-coordinate-eval_0 s6 List-nil-con) i))) in
+  let s20 : ℤ = s5 1 in
+  λ a. ⊥ᵖ_intro (Constraint-not_sat'_of_is_impossible s3 (≡ᵖ_elim {0} Bool Bool-coded s4 true (of_decide-eq_true
+  (Eqᵖ {0} Bool s4 true) (inst_decidable_eq_bool s4 true) (λ _. true))) (List-cons-con s2 List-nil-con) s7 (tidy-sat
+  (record { lower_bound = Option-some-con s1; upper_bound = Option-none-con }) (List-cons-con s2 List-nil-con) s7
+  (Constraint-add_inequality_sat (Int-neg s1) (List-cons-con s2 List-nil-con) s7 (record { out = (le_of_le_of_eq {0}
+  {α = ℤ} {a = s2} {b = s12} {c = LinearCombo-eval (LinearCombo-sub s14 s15) s7} ⦃i = Int-inst_le_int⦄ (Int-sub_nonneg_of_le
+  s9 s11 (Int-of_nat-le_of_le s10 s8 (Nat-le_of_not_lt s8 s10 a))) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ} s12 (LinearCombo-sub-eval
+  s14 s15 s7 i)) (λ i. Int-sub (s19 i) ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} (Int-nat_cast-add s8 1 i1) (LinearCombo-eval
+  (LinearCombo-add s14 (record { const = s1; coeffs = List-nil-con })) s7)) (coe 1 0 (i1. ◌≡◌ {0} {A = ℤ}
+  (Int-add s9 s20) (LinearCombo-add-eval s14 (record { const = s1; coeffs = List-nil-con }) s7 i1)) (λ i1. Int-add
+  (s19 i1) s20))) i)))).out }))))
+
+abbrev pub Recipient-ctor_idx : (x : Recipient) → ℕ
+Recipient-ctor_idx x = elim x as (λ _. ℕ) [ Recipient-individual-con _ ↦ 0 | Recipient-household-con _ ↦ 1 ]
+
+pub Bible-Corinth-body : {Member : Type 0} ⦃cMember : Coded {0} Member⦄ {Body : Type 0} ⦃cBody : Coded {0}
+    Body⦄ (belongs : Member → Body) (one : Body) (same : (m : Member) → ◌≡◌ {0} {A = Body} (belongs
+    m) one) (a b : Member) (different : ◌≡◌ {0} {A = Member} a b → ⊥) → ((x : Member) → (m : Member) →
+    ◌≡◌ {0} {A = Body} (belongs x) (belongs m) → ◌≡◌ {0} {A = Member} x m) → ⊥
+Bible-Corinth-body {Member} ⦃cMember⦄ {Body} ⦃cBody⦄ belongs one same a b different = λ rule. different
+  (rule a b (coe 1 0 (i. ◌≡◌ {0} {A = Body} (belongs a) (same b i)) (same a)))
+
+abbrev pub workers-simp_1_1 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+    (cα : Coded {ℓu_1} α) → (b : α) → (l : s1) → (a : α) →
+    let s3 : Ω = s2.mem (List-cons-con b l) a in
+    let s4 : Ω = Eqᵖ {ℓu_1} α a b in
+    let s5 : Ω = s2.mem l a in
+    let s6 : Ω = Orᵖ s4 s5 in
+    ◌≡◌ {0} {A = Ω} s3 s6
+workers-simp_1_1 = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 : Membership {ℓu_1, ℓu_1} α s1 = List-inst_membership {ℓu_1} {α = α} in
+  λ cα. λ b. λ l. λ a.
+  let s3 : Ω = s2.mem (List-cons-con b l) a in
+  let s4 : Ω = Eqᵖ {ℓu_1} α a b in
+  let s5 : Ω = s2.mem l a in
+  let s6 : Ω = Orᵖ s4 s5 in
+  let s7 = ◌≡◌ {ℓu_1} {A = α} a b in
+  let s8 = Membership-mem {ℓu_1, ℓu_1} {α = α} {γ = s1} ⦃i = s2⦄ l a in
+  propext {a = s3} {b = s6} (λ x. ∨ᵖ_intro {ℓu_1, 0} s4 s5 s7 s8 (≡ᵖ_intro {ℓu_1} α a b) (λ x1. x1.out)
+  ((List-mem-cons {ℓu_1} α cα b l a).0 (record { out = x })), λ x. ((List-mem-cons {ℓu_1} α cα b l a).1
+  (∨ᵖ_elim {ℓu_1, 0} s4 s5 s7 s8 (≡ᵖ_elim {ℓu_1} α cα a b) (λ x1. record { out = x1 }) x)).out)
+
+abbrev pub Recipient-individual-inj_eq : (who : Person) → (who' : Person) →
+    let s1 : Ω = Eqᵖ {0} Recipient (Recipient-individual-con who) (Recipient-individual-con who') in
+    let s2 : Ω = Eqᵖ {0} Person who who' in
+    ◌≡◌ {0} {A = Ω} s1 s2
+Recipient-individual-inj_eq = λ who. λ who'.
+  let s1 : Ω = Eqᵖ {0} Recipient (Recipient-individual-con who) (Recipient-individual-con who') in
+  let s2 : Ω = Eqᵖ {0} Person who who' in
+  Eq-prop_intro s1 s2 (λ a. ≡ᵖ_intro {0} Person who who' (Recipient-individual-inj who who' (≡ᵖ_elim {0}
+  Recipient Recipient-coded (Recipient-individual-con who) (Recipient-individual-con who') a))) (λ a. Eq-ndrec⁰ {0}
+  {α = Person} {a = who} {motive = λ who'1. Eqᵖ {0} Recipient (Recipient-individual-con who) (Recipient-individual-con
+  who'1)} (≡ᵖ_intro {0} Recipient (Recipient-individual-con who) (Recipient-individual-con who) (λ _. Recipient-individual-con
+  who)) {b = who'} (≡ᵖ_elim {0} Person Person-coded who who' a))
+
+pub revision : (◌≡◌ {0} {A = ℕ} (List-length {0} {α = Recipient} Bible-Corinth-first) 2) × ((◌≡◌ {0}
+    {A = ℕ} (List-length {0} {α = Recipient} revised) 3) × (((r : Recipient) → Membership-mem {0, 0} {α = Recipient}
+    {γ = List {0} Recipient} ⦃i = List-inst_membership {0} {α = Recipient}⦄ Bible-Corinth-first r → Membership-mem {0, 0}
+    {α = Recipient} {γ = List {0} Recipient} ⦃i = List-inst_membership {0} {α = Recipient}⦄ revised r) ×
+    ((Membership-mem {0, 0} {α = Recipient} {γ = List {0} Recipient} ⦃i = List-inst_membership {0} {α = Recipient}⦄
+    Bible-Corinth-first (Recipient-household-con stephanas) → ⊥) × Membership-mem {0, 0} {α = Recipient} {γ = List {0}
+    Recipient} ⦃i = List-inst_membership {0} {α = Recipient}⦄ revised (Recipient-household-con stephanas))))
+revision =
+  let s1 = List {0} Recipient in
+  let s2 = λ (r : Recipient) (l : s1) (a : Recipient). List-mem-cons-simp_1 {0} Recipient Recipient-coded r l a in
+  let s3 : s1 = List-cons-con (Recipient-household-con stephanas) List-nil-con in
+  let s4 : s1 = List-cons-con (Recipient-individual-con gaius) s3 in
+  let s5 : s1 → Recipient → Ω = (List-inst_membership {0} {α = Recipient}).mem in
+  let s6 : Ω = Eqᵖ {0} Recipient (Recipient-individual-con crispus) (Recipient-household-con stephanas) in
+  let s7 : Ω = Orᵖ (Eqᵖ {0} Recipient (Recipient-individual-con crispus) (Recipient-individual-con gaius))
+  s6 in
+  let s8 : Ω = Eqᵖ {0} Person crispus gaius in
+  let s9 = λ (p : Ω). eq_false {p = p} in
+  let s10 = λ (f : Recipient → ℕ) (a : Recipient) (a1 : Recipient). no_confusion_of_nat {0} {α = Recipient}
+  f {a = a} {b = a1} in
+  let s11 : Ω = Eqᵖ {0} Recipient (Recipient-individual-con gaius) (Recipient-household-con stephanas) in
+  let s12 : s1 = List-cons-con (Recipient-individual-con gaius) List-nil-con in
+  let s13 : Ω = Eqᵖ {0} Recipient (Recipient-household-con stephanas) (Recipient-individual-con crispus) in
+  let s14 : Ω = Eqᵖ {0} Recipient (Recipient-household-con stephanas) (Recipient-individual-con gaius) in
+  let s15 : Ω = s5 List-nil-con (Recipient-household-con stephanas) in
+  let s16 : ◌≡◌ {0} {A = Ω} s15 Falseᵖ = List-not_mem-nil-simp_1 {0} Recipient Recipient-coded (Recipient-household-con
+  stephanas) in
+  (coe 1 0 (i. ◌≡◌ {0} {A = ℕ} (Nat-add (Nat-zero-add 1 i) 1) 2) (λ _. 2), (coe 1 0 (i. ◌≡◌ {0} {A = ℕ}
+  (Nat-add (Nat-add (Nat-zero-add 1 i) 1) 1) 3) (λ _. 3), (λ r a.
+  let s17 : Ω = Eqᵖ {0} Recipient r (Recipient-individual-con crispus) in
+  let s18 : Ω = Eqᵖ {0} Recipient r (Recipient-individual-con gaius) in
+  let s19 : Ω = Eqᵖ {0} Recipient r (Recipient-household-con stephanas) in
+  let s20 : Ω = s5 List-nil-con r in
+  let s21 : ◌≡◌ {0} {A = Ω} s20 Falseᵖ = List-not_mem-nil-simp_1 {0} Recipient Recipient-coded r in
+  record { out = coe 1 0 (i. El (s2 (Recipient-individual-con crispus) s4 r i)) (coe 1 0 (i. El (Orᵖ s17 ((coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} (s5 s4 r) (Orᵖ s18 ((coe 1 0 (i2. ◌≡◌ {0} {A = Ω} (s2 (Recipient-household-con stephanas) List-nil-con
+  r i2) s19) (coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Orᵖ s19 s20) (or_false s19 i2)) (λ i2. Orᵖ s19 (s21 i2))))
+  i1))) (s2 (Recipient-individual-con gaius) s3 r)) i))) (∀ᵖ_elim {0} (El (Orᵖ s17 s18)) (λ _. Orᵖ s17
+  (Orᵖ s18 s19)) (∀ᵖ_elim {0} Recipient (λ r1.
+  let s22 : Ω = Eqᵖ {0} Recipient r1 (Recipient-individual-con crispus) in
+  let s23 : Ω = Eqᵖ {0} Recipient r1 (Recipient-individual-con gaius) in
+  Allᵖ {0} (El (Orᵖ s22 s23)) (λ _. Orᵖ s22 (Orᵖ s23 (Eqᵖ {0} Recipient r1 (Recipient-household-con stephanas)))))
+  (coe 1 0 (i. El (forall_eq_or_imp-simp_1 {0} Recipient Recipient-coded (Recipient-individual-con crispus) (λ r1. Orᵖ
+  (Eqᵖ {0} Recipient r1 (Recipient-individual-con crispus)) (Orᵖ (Eqᵖ {0} Recipient r1 (Recipient-individual-con
+  gaius)) (Eqᵖ {0} Recipient r1 (Recipient-household-con stephanas)))) (λ r1. Eqᵖ {0} Recipient r1 (Recipient-individual-con
+  gaius)) i)) (∧ᵖ_intro (Orᵖ (Eqᵖ {0} Recipient (Recipient-individual-con crispus) (Recipient-individual-con
+  crispus)) s7) (Allᵖ {0} Recipient (λ r1.
+  let s22 : Ω = Eqᵖ {0} Recipient r1 (Recipient-individual-con gaius) in
+  Allᵖ {0} (El s22) (λ _. Orᵖ (Eqᵖ {0} Recipient r1 (Recipient-individual-con crispus)) (Orᵖ s22 (Eqᵖ {0}
+  Recipient r1 (Recipient-household-con stephanas)))))) (coe 1 0 (i. El (Orᵖ (eq_self {0} {α = Recipient} (Recipient-individual-con
+  crispus) i) ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s7 (or_false s8 i1)) (λ i1. Orᵖ (Recipient-individual-inj_eq
+  crispus gaius i1) (s9 s6 (λ h. ⊥ᵖ_elim (s10 Recipient-ctor_idx (Recipient-individual-con crispus) (Recipient-household-con
+  stephanas) (≡ᵖ_elim {0} Recipient Recipient-coded (Recipient-individual-con crispus) (Recipient-household-con
+  stephanas) h))) i1))) i))) (coe 1 0 (i. El (true_or s8 i)) ⊤ᵖ_intro)) (coe 1 0 (i. El (forall_eq-simp_1 {0}
+  Recipient Recipient-coded (λ r1. Orᵖ (Eqᵖ {0} Recipient r1 (Recipient-individual-con crispus)) (Orᵖ (Eqᵖ {0}
+  Recipient r1 (Recipient-individual-con gaius)) (Eqᵖ {0} Recipient r1 (Recipient-household-con stephanas))))
+  (Recipient-individual-con gaius) i)) (coe 1 0 (i. El (Orᵖ (Recipient-individual-inj_eq gaius crispus i) ((coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} (Orᵖ (Eqᵖ {0} Recipient (Recipient-individual-con gaius) (Recipient-individual-con gaius)) s11) (or_false
+  Trueᵖ i1)) (λ i1. Orᵖ (eq_self {0} {α = Recipient} (Recipient-individual-con gaius) i1) (s9 s11 (λ h. ⊥ᵖ_elim
+  (s10 Recipient-ctor_idx (Recipient-individual-con gaius) (Recipient-household-con stephanas) (≡ᵖ_elim {0}
+  Recipient Recipient-coded (Recipient-individual-con gaius) (Recipient-household-con stephanas) h))) i1))) i)))
+  (coe 1 0 (i. El (or_true (Eqᵖ {0} Person gaius crispus) i)) ⊤ᵖ_intro))))) r) (coe 0 1 (i. El (Orᵖ s17
+  ((coe 1 0 (i1. ◌≡◌ {0} {A = Ω} (s2 (Recipient-individual-con gaius) List-nil-con r i1) s18) (coe 0 1 (i1. ◌≡◌ {0}
+  {A = Ω} (Orᵖ s18 s20) (or_false s18 i1)) (λ i1. Orᵖ s18 (s21 i1)))) i))) (coe 0 1 (i. El (s2 (Recipient-individual-con
+  crispus) s12 r i)) a.out)))) }, (λ x. ⊥ᵖ_elim (coe 0 1 (i. El (or_self Falseᵖ i)) (coe 0 1 (i. El (Orᵖ
+  (s9 s13 (λ h. ⊥ᵖ_elim (s10 Recipient-ctor_idx (Recipient-household-con stephanas) (Recipient-individual-con
+  crispus) (≡ᵖ_elim {0} Recipient Recipient-coded (Recipient-household-con stephanas) (Recipient-individual-con
+  crispus) h))) i) ((coe 1 0 (i1. ◌≡◌ {0} {A = Ω} (s2 (Recipient-individual-con gaius) List-nil-con (Recipient-household-con
+  stephanas) i1) Falseᵖ) (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Orᵖ s14 s15) (or_self Falseᵖ i1)) (λ i1. Orᵖ
+  (s9 s14 (λ h. ⊥ᵖ_elim (s10 Recipient-ctor_idx (Recipient-household-con stephanas) (Recipient-individual-con
+  gaius) (≡ᵖ_elim {0} Recipient Recipient-coded (Recipient-household-con stephanas) (Recipient-individual-con
+  gaius) h))) i1) (s16 i1)))) i))) (coe 0 1 (i. El (s2 (Recipient-individual-con crispus) s12 (Recipient-household-con
+  stephanas) i)) x.out))), record { out = coe 1 0 (i. El (s2 (Recipient-individual-con crispus) s4 (Recipient-household-con
+  stephanas) i)) (coe 1 0 (i. El (Orᵖ (s9 s13 (λ h. ⊥ᵖ_elim (s10 Recipient-ctor_idx (Recipient-household-con
+  stephanas) (Recipient-individual-con crispus) (≡ᵖ_elim {0} Recipient Recipient-coded (Recipient-household-con
+  stephanas) (Recipient-individual-con crispus) h))) i) ((coe 1 0 (i1. ◌≡◌ {0} {A = Ω} (s2 (Recipient-individual-con
+  gaius) s3 (Recipient-household-con stephanas) i1) Trueᵖ) (coe 0 1 (i1. ◌≡◌ {0} {A = Ω} (Orᵖ s14 (s5
+  s3 (Recipient-household-con stephanas))) (or_true Falseᵖ i1)) (λ i1. Orᵖ (s9 s14 (λ h. ⊥ᵖ_elim (s10
+  Recipient-ctor_idx (Recipient-household-con stephanas) (Recipient-individual-con gaius) (≡ᵖ_elim {0} Recipient
+  Recipient-coded (Recipient-household-con stephanas) (Recipient-individual-con gaius) h))) i1) ((coe 1 0 (i2. ◌≡◌ {0}
+  {A = Ω} (s2 (Recipient-household-con stephanas) List-nil-con (Recipient-household-con stephanas) i2) Trueᵖ)
+  (coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Orᵖ (Eqᵖ {0} Recipient (Recipient-household-con stephanas) (Recipient-household-con
+  stephanas)) s15) (or_false Trueᵖ i2)) (λ i2. Orᵖ (eq_self {0} {α = Recipient} (Recipient-household-con stephanas)
+  i2) (s16 i2)))) i1)))) i))) (coe 1 0 (i. El (or_true Falseᵖ i)) ⊤ᵖ_intro)) }))))
+
+pub slogans : {Person' : Type 0} ⦃cPerson' : Coded {0} Person'⦄ {Leader : Type 0} ⦃cLeader : Coded {0} Leader⦄
+    (claims : Person' → Leader) (a b : Person') (paul apollo : Leader) (apart : ◌≡◌ {0} {A = Leader} paul
+    apollo → ⊥) (first : ◌≡◌ {0} {A = Leader} (claims a) paul) (second : ◌≡◌ {0} {A = Leader} (claims
+    b) apollo) → ∥◌∥₁ {0} ((common : Leader) × ((b1 : Person') → ◌≡◌ {0} {A = Leader} (claims
+    b1) common)) → ⊥
+slogans {Person'} ⦃cPerson'⦄ {Leader} ⦃cLeader⦄ claims a b paul apollo apart first second = λ a1. ex_rec {0, 0, 0}
+  Leader (λ common. (b1 : Person') → ◌≡◌ {0} {A = Leader} (claims b1) common) ⊥ (λ x _ _. x) a1 (λ w h. apart
+  (coe 0 1 (i. ◌≡◌ {0} {A = Leader} (first i) apollo) (coe 1 0 (i. ◌≡◌ {0} {A = Leader} (h a i) apollo)
+  (coe 0 1 (i. ◌≡◌ {0} {A = Leader} w (second i)) (Eq-symm {0} {α = Leader} {a = claims b} {b = w} (h b))))))
+
+abbrev pub workers-simp_1_2 {ℓu_1} : (α : Type ℓu_1) → (cα : Coded {ℓu_1} α) → (a : α) →
+    let s1 : Ω = (List-inst_membership {ℓu_1} {α = α}).mem List-nil-con a in
+    ◌≡◌ {0} {A = Ω} s1 Falseᵖ
+workers-simp_1_2 = λ α. λ cα. λ a.
+  let s1 : Ω = (List-inst_membership {ℓu_1} {α = α}).mem List-nil-con a in
+  eq_false {p = s1} (λ x. List-not_mem-nil {ℓu_1} α cα a (record { out = x }))
+
+pub workers : (serves acknowledge : Person → Ω) (appeal : (x : Person) → El (serves x) → El (acknowledge
+    x)) (service : (El (serves stephanas)) × ((El (serves fortunatus)) × El (serves achaicus))) (x : Person) (a : Membership-mem {0, 0}
+    {α = Person} {γ = List {0} Person} ⦃i = List-inst_membership {0} {α = Person}⦄ (List-cons-con stephanas
+    (List-cons-con fortunatus (List-cons-con achaicus List-nil-con))) x) → El (acknowledge x)
+workers serves acknowledge appeal service x a =
+  let s1 = ◌≡◌ {0} {A = Person} x stephanas in
+  let s2 : Ω = Eqᵖ {0} Person x fortunatus in
+  let s3 : Ω = Eqᵖ {0} Person x achaicus in
+  let s4 = List {0} Person in
+  let s5 : s4 → Person → Ω = (List-inst_membership {0} {α = Person}).mem in
+  let s6 : s4 = List-cons-con fortunatus (List-cons-con achaicus List-nil-con) in
+  let s7 : Ω = s5 s6 x in
+  let s8 = λ (a1 : Person) (l : s4) (x1 : Person). workers-simp_1_1 {0} Person Person-coded a1 l x1 in
+  or_rec {0, 0, 0} s1 (El (Orᵖ s2 s3)) (El (acknowledge x)) (λ x1 _ _. x1) (coe 0 1 (i. ◌∨₁◌ {0, 0} s1
+  (El ((coe 0 1 (i1. ◌≡◌ {0} {A = Ω} s7 (Orᵖ s2 ((coe 1 0 (i2. ◌≡◌ {0} {A = Ω} (s8 achaicus List-nil-con
+  x i2) s3) (coe 0 1 (i2. ◌≡◌ {0} {A = Ω} (Orᵖ s3 (s5 List-nil-con x)) (or_false s3 i2)) (λ i2. Orᵖ
+  s3 (workers-simp_1_2 {0} Person Person-coded x i2)))) i1))) (s8 fortunatus (List-cons-con achaicus List-nil-con)
+  x)) i))) (∨ᵖ_elim {0, 0} (Eqᵖ {0} Person x stephanas) s7 s1 (El s7) (≡ᵖ_elim {0} Person Person-coded
+  x stephanas) (λ x1. x1) (coe 0 1 (i. El (s8 stephanas s6 x i)) a.out))) (λ h. coe 1 0 (i. El (acknowledge (h
+  i))) (appeal stephanas service.0)) (λ h. or_recᵖ {0} s2 s3 (El (acknowledge x)) (λ x1 _ _. x1) h (λ h1. coe 1 0 (i. El
+  (acknowledge (≡ᵖ_elim {0} Person Person-coded x fortunatus h1 i))) (appeal fortunatus service.1.0)) (λ h1. coe 1 0 (i. El
+  (acknowledge (≡ᵖ_elim {0} Person Person-coded x achaicus h1 i))) (appeal achaicus service.1.1)))
+
+pub agent : (performed invoked : Person → Ω) (crispus' : El (performed crispus)) (denial : El (invoked crispus) →
+    ⊥) → ((x : Person) → El (performed x) → El (invoked x)) → ⊥
+agent performed invoked crispus' denial = λ rule. denial (rule crispus crispus')
+
+pub mission : (sent acted : Ω) (purpose : El sent → ⊥) (h : El acted) → (El acted → El sent) → ⊥
+mission sent acted purpose h = λ rule. purpose (rule h)
+
+pub open_count-proof_1_1 : (household' : ℕ) (occupied : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ 0 household') →
+    (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ 3 (Nat-add 2 household') → ⊥) → El Falseᵖ
+unfolding Nat-gcd
+open_count-proof_1_1 household' occupied =
+  let s1 = ℤ.of_nat 1 in
+  let s2 = ℤ.of_nat 0 in
+  let s3 : Constraint = record { lower_bound = Option-some-con s1; upper_bound = Option-some-con s2 } in
+  let s4 : Bool = Constraint-is_impossible s3 in
+  let s5 = Nat-cast {0} {R = ℤ} ⦃i1 = inst_nat_cast_int⦄ in
+  let s6 : ℤ = s5 household' in
+  let s7 : List {0} ℤ = Coeffs-of_list (List-cons-con s6 List-nil-con) in
+  let s8 : ℤ = Int-neg s1 in
+  let s9 : ℤ = s5 3 in
+  let s10 : ℕ = Nat-add 2 household' in
+  let s11 : ℤ = s5 s10 in
+  let s12 : ℤ = Int-add s11 s1 in
+  let s13 : ℤ = Int-sub s9 s12 in
+  let s14 = ℤ.of_nat 3 in
+  let s15 : LinearCombo = record { const = s14; coeffs = List-cons-con s1 List-nil-con } in
+  let s16 = ℤ.of_nat 2 in
+  let s17 : LinearCombo = record { const = s2; coeffs = List-cons-con s1 List-nil-con } in
+  let s18 : ℤ = s5 2 in
+  let s19 = Eq-symm {0} {α = ℤ} {a = LinearCombo-eval (LinearCombo-coordinate 0) s7} {b = s6} in
+  let s20 = LinearCombo-coordinate-eval_0 s6 List-nil-con in
+  let s21 : ℤ = s5 0 in
+  let s22 : ℤ = Int-add s21 s1 in
+  let s23 : ℤ = Int-sub s6 s22 in
+  λ a. ⊥ᵖ_intro (Constraint-not_sat'_of_is_impossible s3 (≡ᵖ_elim {0} Bool Bool-coded s4 true (of_decide-eq_true
+  (Eqᵖ {0} Bool s4 true) (inst_decidable_eq_bool s4 true) (λ _. true))) (List-cons-con s1 List-nil-con) s7 (Constraint-combine-sat'
+  (record { lower_bound = Option-none-con; upper_bound = Option-some-con s2 }) (record { lower_bound = Option-some-con
+  s1; upper_bound = Option-none-con }) (List-cons-con s1 List-nil-con) s7 (tidy-sat (record { lower_bound = Option-some-con
+  s2; upper_bound = Option-none-con }) (List-cons-con s8 List-nil-con) s7 (Constraint-add_inequality_sat s2 (List-cons-con
+  s8 List-nil-con) s7 (record { out = (le_of_le_of_eq {0} {α = ℤ} {a = s2} {b = s13} {c = LinearCombo-eval (LinearCombo-sub
+  (record { const = s14; coeffs = List-nil-con }) s15) s7} ⦃i = Int-inst_le_int⦄ (Int-sub_nonneg_of_le s9 s12
+  (Int-add-one-le_of_lt s11 s9 (Int-of_nat-lt_of_lt s10 3 (Nat-lt_of_not_le 3 s10 a)))) (coe 1 0 (i. ◌≡◌ {0}
+  {A = ℤ} s13 (LinearCombo-sub-eval (record { const = s14; coeffs = List-nil-con }) s15 s7 i)) (λ i. Int-sub
+  s9 ((coe 1 0 (i1. ◌≡◌ {0} {A = ℤ} s12 (LinearCombo-add-eval (record { const = s16; coeffs = List-cons-con
+  s1 List-nil-con }) (record { const = s1; coeffs = List-nil-con }) s7 i1)) (λ i1. Int-add ((coe 1 0 (i2. ◌≡◌ {0}
+  {A = ℤ} (Int-nat_cast-add 2 household' i2) (LinearCombo-eval (LinearCombo-add (record { const = s16; coeffs = List-nil-con })
+  s17) s7)) (coe 1 0 (i2. ◌≡◌ {0} {A = ℤ} (Int-add s18 s6) (LinearCombo-add-eval (record { const = s16;
+  coeffs = List-nil-con }) s17 s7 i2)) (λ i2. Int-add s18 (s19 s20 i2)))) i1) s1)) i)))).out }))) (Constraint-add_inequality_sat
+  s8 (List-cons-con s1 List-nil-con) s7 (record { out = (le_of_le_of_eq {0} {α = ℤ} {a = s2} {b = s23} {c = LinearCombo-eval
+  (LinearCombo-sub s17 (record { const = s1; coeffs = List-nil-con })) s7} ⦃i = Int-inst_le_int⦄ (Int-sub_nonneg_of_le
+  s6 s22 (Int-add-one-le_of_lt s21 s6 (Int-of_nat-lt_of_lt 0 household' occupied))) (coe 1 0 (i. ◌≡◌ {0} {A = ℤ}
+  s23 (LinearCombo-sub-eval s17 (record { const = s1; coeffs = List-nil-con }) s7 i)) (λ i. Int-sub (s19 s20 i)
+  s22))).out }))))
+
+pub open_count : (household' : ℕ) (occupied : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ 0 household') → ∥◌∥₁ {0}
+    ((a : ℕ) × ∥◌∥₁ {0} ((b : ℕ) × ((◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ 3 a) × ((◌<◌ {0}
+    {α = ℕ} ⦃i = inst_lt_nat⦄ a b) × ((◌≡◌ {0} {A = ℕ} a (Nat-add 2 household')) × ◌≡◌ {0}
+    {A = ℕ} b (Nat-add (Nat-add 2 household') 1))))))
+open_count household' occupied =
+  let s1 : ℕ = Nat-add 2 household' in
+  let s2 : ℕ = Nat-add s1 1 in
+  ∣◌∣₁ (s1, ∣◌∣₁ (s2, (by_contra {0} (◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ 3 s1) (λ x _ _. x)
+  (λ a. ⊥ᵖ_elim (open_count-proof_1_1 household' occupied a)), (by_contra {0} (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄
+  s1 s2) (λ x _ _. x) (λ a. ⊥ᵖ_elim (open_count-proof_1_2 household' a)), (λ _. s1, λ _. s2)))))

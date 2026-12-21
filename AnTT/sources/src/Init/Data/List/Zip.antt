@@ -1,0 +1,584 @@
+from ml.Base.Cases use ex_recᵖ
+from ml.Base.Data use Prod, Prod-coded, Prod-mk, ℕ
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Existsᵖ, Falseᵖ, Iffᵖ, ↔ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∃ᵖ_elim, ∃ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use eq_false, no_confusion_of_nat
+from ml.Base.Nat use Nat-add
+from ml.Base.Primitives use propext
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∃ᵖ_of
+from ml.Init.Core use Option-some-inj_eq, Prod-mk-inj_eq
+from ml.Init.Data.List.Basic use List-zip, List-zip-eq_1, List-zip_with, List-zip_with-nil_right
+from ml.Init.Data.Nat.Basic use Nat-cases_aux_on, Nat-lt_irrefl-simp_1, Nat-not_lt-zero-simp_1, Nat-zero-lt-succ-simp_1
+from ml.Init.GetElem use GetElem?, LawfulGetElem, List-get?internal, List-inst_get_elem?nat_lt_length, List-inst_lawful_get_elem_nat_lt_length, get_elem?-neg, get_elem?_pos
+from ml.Init.Prelude use List, List-cases_on, List-cons-con, List-length, List-nil-con, List-rec, Option, Option-coded, Option-ctor_idx, Option-none-con, Option-some-con, inst_lt_nat
+from ml.Init.PropLemmas use exists_and_left-simp_1, exists_eq_left'-simp_1, exists_false-simp_1
+from ml.Init.SimpLemmas use and_false, false_and, iff_self
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+abbrev pub List-get_elem?-zip_with-eq-some {ℓu_1 ℓu_2 ℓu_3} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    let s2 = Option {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) →
+    let s3 = List-get?internal {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (β : Type ℓu_2) →
+    let s4 = List {ℓu_2} β in
+    let s5 = Option {ℓu_2} β in
+    (cβ : Coded {ℓu_2} β) →
+    let s6 = List-get?internal {ℓu_2} {α = β} ⦃cα = cβ⦄ in
+    (γ : Type ℓu_3) →
+    let s7 = Option {ℓu_3} γ in
+    (cγ : Coded {ℓu_3} γ) →
+    let s8 = List-get?internal {ℓu_3} {α = γ} ⦃cα = cγ⦄ in
+    let s9 = List-zip_with {ℓu_1, ℓu_2, ℓu_3} {α = α} {β = β} ⦃cβ = cβ⦄ {γ = γ} ⦃cγ = cγ⦄ in
+    (f : α → β → γ) → (l₁ : s1) → (l₂ : s4) → (z : γ) → (i : ℕ) → ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+    (◌≡◌ {ℓu_3} {A = s7} (s8 (s9 f l₁ l₂) i) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+    ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} (s3 l₁
+    i) (Option-some-con x)) × ((◌≡◌ {ℓu_2} {A = s5} (s6 l₂ i) (Option-some-con y)) × ◌≡◌ {ℓu_3}
+    {A = γ} (f x y) z)))))
+List-get_elem?-zip_with-eq-some = λ α.
+  let s1 = List {ℓu_1} α in
+  let s2 = Option {ℓu_1} α in
+  λ cα.
+  let s3 = List-get?internal {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ β.
+  let s4 = List {ℓu_2} β in
+  let s5 = Option {ℓu_2} β in
+  λ cβ.
+  let s6 = List-get?internal {ℓu_2} {α = β} ⦃cα = cβ⦄ in
+  λ γ.
+  let s7 = Option {ℓu_3} γ in
+  λ cγ.
+  let s8 = List-get?internal {ℓu_3} {α = γ} ⦃cα = cγ⦄ in
+  let s9 = List-zip_with {ℓu_1, ℓu_2, ℓu_3} {α = α} {β = β} ⦃cβ = cβ⦄ {γ = γ} ⦃cγ = cγ⦄ in
+  λ f. λ l₁. λ l₂. λ z. λ i.
+  let s10 = λ (p : Ω). eq_false {p = p} in
+  let s11 = ℕ → Ω in
+  let s12 : ℕ → s11 = (inst_lt_nat).lt in
+  let s13 : El (Iffᵖ Falseᵖ Falseᵖ) = coe 1 0 (i1. El (iff_self Falseᵖ i1)) ⊤ᵖ_intro in
+  let s14 = α → Ω in
+  let s15 : ◌≡◌ {0} {A = Ω} (Existsᵖ {ℓu_1} α (λ _. Falseᵖ)) Falseᵖ = exists_false-simp_1 {ℓu_1}
+  α in
+  let s16 = List-length {ℓu_1} {α = α} in
+  let s17 : s1 → s11 = λ as' i1. s12 i1 (s16 as') in
+  let s18 : Coded {ℓu_1} s2 = Option-coded {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  let s19 : GetElem? {ℓu_1, 0, ℓu_1} s1 ℕ α s17 = List-inst_get_elem?nat_lt_length {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  let s20 = β → Ω in
+  let s21 : ◌≡◌ {0} {A = Ω} (Existsᵖ {ℓu_2} β (λ _. Falseᵖ)) Falseᵖ = exists_false-simp_1 {ℓu_2}
+  β in
+  let s22 : s5 → ℕ = Option-ctor_idx {ℓu_2} {α = β} in
+  let s23 : s4 → s11 = λ as' i1. s12 i1 (List-length {ℓu_2} {α = β} as') in
+  let s24 = λ (p : s20) (b : Ω). exists_and_left-simp_1 {ℓu_2} β p b in
+  let s25 : Coded {ℓu_2} s5 = Option-coded {ℓu_2} {α = β} ⦃cα = cβ⦄ in
+  let s26 : s5 = s6 List-nil-con 0 in
+  let s27 : GetElem? {ℓu_2, 0, ℓu_2} s4 ℕ β s23 = List-inst_get_elem?nat_lt_length {ℓu_2} {α = β} ⦃cα = cβ⦄ in
+  let s28 : LawfulGetElem {ℓu_2, 0, ℓu_2} s4 ℕ β s23 ⦃ge = s27⦄ = List-inst_lawful_get_elem_nat_lt_length {ℓu_2}
+  β cβ in
+  let s29 = List {ℓu_3} γ in
+  let s30 : s29 → s11 = λ as' i1. s12 i1 (List-length {ℓu_3} {α = γ} as') in
+  let s31 : Coded {ℓu_3} s7 = Option-coded {ℓu_3} {α = γ} ⦃cα = cγ⦄ in
+  let s32 : GetElem? {ℓu_3, 0, ℓu_3} s29 ℕ γ s30 = List-inst_get_elem?nat_lt_length {ℓu_3} {α = γ} ⦃cα = cγ⦄ in
+  let s33 : Ω = Eqᵖ {ℓu_3} s7 Option-none-con (Option-some-con z) in
+  let s34 = no_confusion_of_nat {ℓu_3} {α = s7} (Option-ctor_idx {ℓu_3} {α = γ}) {a = Option-none-con} {b = Option-some-con
+  z} in
+  List-rec {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3, ℓu_1} {α = α} {motive = λ l₁1. (l₂1 : s4) → (i1 : ℕ) →
+  ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3} {A = s7} (s8 (s9 f l₁1 l₂1) i1) (Option-some-con
+  z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) ×
+  ((◌≡◌ {ℓu_1} {A = s2} (s3 l₁1 i1) (Option-some-con x)) × ((◌≡◌ {ℓu_2} {A = s5} (s6 l₂1 i1)
+  (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x y) z)))))} (λ l₂1 i1.
+  let s35 : s2 = s3 List-nil-con i1 in
+  let s36 : s5 = s6 l₂1 i1 in
+  let s37 : s14 = λ x. Existsᵖ {ℓu_2} β (λ y. Andᵖ (Eqᵖ {ℓu_1} s2 s35 (Option-some-con x)) (Andᵖ
+  (Eqᵖ {ℓu_2} s5 s36 (Option-some-con y)) (Eqᵖ {ℓu_3} γ (f x y) z))) in
+  let s38 : s7 = s8 (s9 f List-nil-con l₂1) i1 in
+  let s39 : Ω = Eqᵖ {ℓu_3} s7 s38 (Option-some-con z) in
+  let s40 : Ω = Existsᵖ {ℓu_1} α s37 in
+  let s41 = coe 1 0 (i2. El (Iffᵖ ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω} s39 (s10 s33 (λ h. ⊥ᵖ_elim (s34 (≡ᵖ_elim {ℓu_3}
+  s7 s31 Option-none-con (Option-some-con z) h))) i3)) (λ i3. Eqᵖ {ℓu_3} s7 (get_elem?-neg {ℓu_3, 0, ℓu_3}
+  s29 ℕ γ cγ s30 s32 (List-inst_lawful_get_elem_nat_lt_length {ℓu_3} γ cγ) List-nil-con i1 (λ x. ⊥ᵖ_elim
+  (coe 0 1 (i4. El (Nat-not_lt-zero-simp_1 i1 i4)) x)) i3) (Option-some-con z))) i2) ((coe 0 1 (i3. ◌≡◌ {0}
+  {A = Ω} s40 (s15 i3)) (λ i3. Existsᵖ {ℓu_1} α (λ x.
+  let s42 : Ω = Eqᵖ {ℓu_1} s2 s35 (Option-some-con x) in
+  (coe 0 1 (i4. ◌≡◌ {0} {A = Ω} (Existsᵖ {ℓu_2} β (λ y. Andᵖ s42 (Andᵖ (Eqᵖ {ℓu_2} s5 s36 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x y) z)))) (s21 i4)) (λ i4. Existsᵖ {ℓu_2} β (λ y.
+  let s43 : Ω = Andᵖ (Eqᵖ {ℓu_2} s5 s36 (Option-some-con y)) (Eqᵖ {ℓu_3} γ (f x y) z) in
+  (coe 0 1 (i5. ◌≡◌ {0} {A = Ω} (Andᵖ s42 s43) (false_and s43 i5)) (λ i5. Andᵖ ((coe 0 1 (i6. ◌≡◌ {0}
+  {A = Ω} s42 (s10 (Eqᵖ {ℓu_1} s2 Option-none-con (Option-some-con x)) (λ h. ⊥ᵖ_elim (no_confusion_of_nat {ℓu_1}
+  {α = s2} (Option-ctor_idx {ℓu_1} {α = α}) {a = Option-none-con} {b = Option-some-con x} (≡ᵖ_elim {ℓu_1}
+  s2 s18 Option-none-con (Option-some-con x) h))) i6)) (λ i6. Eqᵖ {ℓu_1} s2 (get_elem?-neg {ℓu_1, 0, ℓu_1}
+  s1 ℕ α cα s17 s19 (List-inst_lawful_get_elem_nat_lt_length {ℓu_1} α cα) List-nil-con i1 (λ x1. ⊥ᵖ_elim
+  (coe 0 1 (i7. El (Nat-not_lt-zero-simp_1 i1 i7)) x1)) i6) (Option-some-con x))) i5) s43)) i4))) i3))) i2))) s13 in
+  (λ x. ∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s37 (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s35 (Option-some-con x1)) × ((◌≡◌ {ℓu_2} {A = s5} s36 (Option-some-con
+  y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)))) (λ x1 x2.
+  let s42 : Ω = Eqᵖ {ℓu_1} s2 s35 (Option-some-con x1) in
+  ∃ᵖ_elim {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y. Andᵖ s42 (Andᵖ (Eqᵖ {ℓu_2} s5 s36 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x1 y) z))) (λ y. (◌≡◌ {ℓu_1} {A = s2} s35 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s36 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)) (λ y x3.
+  let s43 : Ω = Eqᵖ {ℓu_2} s5 s36 (Option-some-con y) in
+  let s44 : Ω = Eqᵖ {ℓu_3} γ (f x1 y) z in
+  let s45 : Ω = Andᵖ s43 s44 in
+  let s46 = ∧ᵖ_right s42 s45 x3 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s35 (Option-some-con x1) (∧ᵖ_left s42 s45 x3), (≡ᵖ_elim {ℓu_2} s5 s25 s36
+  (Option-some-con y) (∧ᵖ_left s43 s44 s46), ≡ᵖ_elim {ℓu_3} γ cγ (f x1 y) z (∧ᵖ_right s43 s44 s46))))
+  x2) (↔ᵖ_mp s39 s40 s41 (≡ᵖ_intro {ℓu_3} s7 s38 (Option-some-con z) x)), λ x. ≡ᵖ_elim {ℓu_3} s7
+  s31 s38 (Option-some-con z) (↔ᵖ_mpr s39 s40 s41 (∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s37
+  (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s35 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s5} s36 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)))) (λ x1 x2.
+  let s42 : Ω = Eqᵖ {ℓu_1} s2 s35 (Option-some-con x1) in
+  ∃ᵖ_intro {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y. Andᵖ s42 (Andᵖ (Eqᵖ {ℓu_2} s5 s36 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x1 y) z))) (λ y. (◌≡◌ {ℓu_1} {A = s2} s35 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s36 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)) (λ y x3.
+  let s43 : Ω = Eqᵖ {ℓu_2} s5 s36 (Option-some-con y) in
+  let s44 : Ω = Eqᵖ {ℓu_3} γ (f x1 y) z in
+  ∧ᵖ_intro s42 (Andᵖ s43 s44) (≡ᵖ_intro {ℓu_1} s2 s35 (Option-some-con x1) x3.0) (∧ᵖ_intro s43 s44
+  (≡ᵖ_intro {ℓu_2} s5 s36 (Option-some-con y) x3.1.0) (≡ᵖ_intro {ℓu_3} γ (f x1 y) z x3.1.1))) x2) x))))
+  (λ head tail tail_ih l₂1 i1.
+  let s35 : s29 = s9 f (List-cons-con head tail) List-nil-con in
+  let s36 : s2 = s3 (List-cons-con head tail) 0 in
+  let s37 : s14 = λ x. Existsᵖ {ℓu_2} β (λ y. Andᵖ (Eqᵖ {ℓu_1} s2 s36 (Option-some-con x)) (Andᵖ
+  (Eqᵖ {ℓu_2} s5 s26 (Option-some-con y)) (Eqᵖ {ℓu_3} γ (f x y) z))) in
+  let s38 : s7 = s8 s35 0 in
+  let s39 : Ω = Eqᵖ {ℓu_3} s7 s38 (Option-some-con z) in
+  let s40 : Ω = Existsᵖ {ℓu_1} α s37 in
+  let s41 : ◌≡◌ {ℓu_3} {A = s29} s35 List-nil-con = List-zip_with-nil_right {ℓu_1, ℓu_2, ℓu_3} α
+  cα β cβ γ cγ (List-cons-con head tail) f in
+  let s42 : El (s12 0 (s16 (List-cons-con head tail))) = coe 1 0 (i2. El (Nat-zero-lt-succ-simp_1 (s16 tail) i2))
+  ⊤ᵖ_intro in
+  let s43 = coe 1 0 (i2. El (Iffᵖ ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω} s39 (s10 s33 (λ h. ⊥ᵖ_elim (s34 (≡ᵖ_elim {ℓu_3}
+  s7 s31 Option-none-con (Option-some-con z) h))) i3)) (λ i3. Eqᵖ {ℓu_3} s7 ((coe 0 1 (i4. ◌≡◌ {ℓu_3}
+  {A = s7} s38 (get_elem?-neg {ℓu_3, 0, ℓu_3} s29 ℕ γ cγ s30 s32 (List-inst_lawful_get_elem_nat_lt_length {ℓu_3}
+  γ cγ) List-nil-con 0 (λ x. ⊥ᵖ_elim (coe 0 1 (i5. El (Nat-lt_irrefl-simp_1 0 i5)) x)) i4)) (λ i4. s8 (s41
+  i4) 0)) i3) (Option-some-con z))) i2) ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω} s40 (s15 i3)) (λ i3. Existsᵖ {ℓu_1}
+  α (λ x.
+  let s44 : Ω = Eqᵖ {ℓu_1} s2 s36 (Option-some-con x) in
+  (coe 0 1 (i4. ◌≡◌ {0} {A = Ω} (Existsᵖ {ℓu_2} β (λ y. Andᵖ s44 (Andᵖ (Eqᵖ {ℓu_2} s5 s26 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x y) z)))) (s21 i4)) (λ i4. Existsᵖ {ℓu_2} β (λ y.
+  let s45 : Ω = Eqᵖ {ℓu_2} s5 s26 (Option-some-con y) in
+  let s46 : Ω = Eqᵖ {ℓu_3} γ (f x y) z in
+  let s47 : Ω = Andᵖ s45 s46 in
+  (coe 0 1 (i5. ◌≡◌ {0} {A = Ω} (Andᵖ s44 s47) (and_false (Eqᵖ {ℓu_1} α head x) i5)) (λ i5. Andᵖ
+  ((coe 0 1 (i6. ◌≡◌ {0} {A = Ω} s44 (Option-some-inj_eq {ℓu_1} α cα head x i6)) (λ i6. Eqᵖ {ℓu_1}
+  s2 (get_elem?_pos {ℓu_1, 0, ℓu_1} s1 ℕ α cα s17 s19 (List-inst_lawful_get_elem_nat_lt_length {ℓu_1}
+  α cα) (List-cons-con head tail) 0 s42 i6) (Option-some-con x))) i5) ((coe 0 1 (i6. ◌≡◌ {0} {A = Ω} s47
+  (false_and s46 i6)) (λ i6. Andᵖ ((coe 0 1 (i7. ◌≡◌ {0} {A = Ω} s45 (s10 (Eqᵖ {ℓu_2} s5 Option-none-con
+  (Option-some-con y)) (λ h. ⊥ᵖ_elim (no_confusion_of_nat {ℓu_2} {α = s5} s22 {a = Option-none-con} {b = Option-some-con
+  y} (≡ᵖ_elim {ℓu_2} s5 s25 Option-none-con (Option-some-con y) h))) i7)) (λ i7. Eqᵖ {ℓu_2} s5 (get_elem?-neg {ℓu_2, 0, ℓu_2}
+  s4 ℕ β cβ s23 s27 s28 List-nil-con 0 (λ x1. ⊥ᵖ_elim (coe 0 1 (i8. El (Nat-lt_irrefl-simp_1 0 i8)) x1))
+  i7) (Option-some-con y))) i6) s46)) i5))) i4))) i3))) i2))) s13 in
+  let s44 : s2 = s3 (List-cons-con head tail) i1 in
+  List-cases_on {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3, ℓu_2} {α = β} {motive = λ t. ◌≡◌ {ℓu_2} {A = s4} l₂1
+  t → ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3} {A = s7} (s8 (s9 f (List-cons-con head
+  tail) l₂1) i1) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s44 (Option-some-con x)) × ((◌≡◌ {ℓu_2} {A = s5} (s6 l₂1
+  i1) (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x y) z)))))} l₂1 (λ h. coe 1 0 (i2. ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  (◌≡◌ {ℓu_3} {A = s7} (s8 (s9 f (List-cons-con head tail) (h i2)) i1) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s44 (Option-some-con
+  x)) × ((◌≡◌ {ℓu_2} {A = s5} (s6 (h i2) i1) (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x y)
+  z)))))) (Nat-cases_aux_on {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} {motive = λ a. ◌≡◌ {0} {A = ℕ} i1 a → ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  (◌≡◌ {ℓu_3} {A = s7} (s8 s35 i1) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x : α) ×
+  ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s44 (Option-some-con x)) ×
+  ((◌≡◌ {ℓu_2} {A = s5} (s6 List-nil-con i1) (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x y)
+  z)))))} i1 (λ h1. coe 1 0 (i2. ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3} {A = s7}
+  (s8 s35 (h1 i2)) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} (s3 (List-cons-con head tail) (h1 i2)) (Option-some-con x)) × ((◌≡◌ {ℓu_2}
+  {A = s5} (s6 List-nil-con (h1 i2)) (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x y) z)))))) (λ x. ∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  α s37 (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s5} s26 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)))) (λ x1 x2.
+  let s45 : Ω = Eqᵖ {ℓu_1} s2 s36 (Option-some-con x1) in
+  ∃ᵖ_elim {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y. Andᵖ s45 (Andᵖ (Eqᵖ {ℓu_2} s5 s26 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x1 y) z))) (λ y. (◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s26 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)) (λ y x3.
+  let s46 : Ω = Eqᵖ {ℓu_2} s5 s26 (Option-some-con y) in
+  let s47 : Ω = Eqᵖ {ℓu_3} γ (f x1 y) z in
+  let s48 : Ω = Andᵖ s46 s47 in
+  let s49 = ∧ᵖ_right s45 s48 x3 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s36 (Option-some-con x1) (∧ᵖ_left s45 s48 x3), (≡ᵖ_elim {ℓu_2} s5 s25 s26
+  (Option-some-con y) (∧ᵖ_left s46 s47 s49), ≡ᵖ_elim {ℓu_3} γ cγ (f x1 y) z (∧ᵖ_right s46 s47 s49))))
+  x2) (↔ᵖ_mp s39 s40 s43 (≡ᵖ_intro {ℓu_3} s7 s38 (Option-some-con z) x)), λ x. ≡ᵖ_elim {ℓu_3} s7
+  s31 s38 (Option-some-con z) (↔ᵖ_mpr s39 s40 s43 (∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s37
+  (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s5} s26 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)))) (λ x1 x2.
+  let s45 : Ω = Eqᵖ {ℓu_1} s2 s36 (Option-some-con x1) in
+  ∃ᵖ_intro {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y. Andᵖ s45 (Andᵖ (Eqᵖ {ℓu_2} s5 s26 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x1 y) z))) (λ y. (◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s26 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)) (λ y x3.
+  let s46 : Ω = Eqᵖ {ℓu_2} s5 s26 (Option-some-con y) in
+  let s47 : Ω = Eqᵖ {ℓu_3} γ (f x1 y) z in
+  ∧ᵖ_intro s45 (Andᵖ s46 s47) (≡ᵖ_intro {ℓu_1} s2 s36 (Option-some-con x1) x3.0) (∧ᵖ_intro s46 s47
+  (≡ᵖ_intro {ℓu_2} s5 s26 (Option-some-con y) x3.1.0) (≡ᵖ_intro {ℓu_3} γ (f x1 y) z x3.1.1))) x2) x))))
+  (λ a h1.
+  let s45 : ℕ = Nat-add a 1 in
+  let s46 : s2 = s3 (List-cons-con head tail) s45 in
+  let s47 : s5 = s6 List-nil-con s45 in
+  let s48 : s14 = λ x. Existsᵖ {ℓu_2} β (λ y. Andᵖ (Eqᵖ {ℓu_1} s2 s46 (Option-some-con x)) (Andᵖ
+  (Eqᵖ {ℓu_2} s5 s47 (Option-some-con y)) (Eqᵖ {ℓu_3} γ (f x y) z))) in
+  let s49 : s7 = s8 s35 s45 in
+  let s50 : Ω = Eqᵖ {ℓu_3} s7 s49 (Option-some-con z) in
+  let s51 : Ω = Existsᵖ {ℓu_1} α s48 in
+  let s52 = coe 1 0 (i2. El (Iffᵖ ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω} s50 (s10 s33 (λ h2. ⊥ᵖ_elim (s34
+  (≡ᵖ_elim {ℓu_3} s7 s31 Option-none-con (Option-some-con z) h2))) i3)) (λ i3. Eqᵖ {ℓu_3} s7 ((coe 0 1 (i4. ◌≡◌ {ℓu_3}
+  {A = s7} s49 (get_elem?-neg {ℓu_3, 0, ℓu_3} s29 ℕ γ cγ s30 s32 (List-inst_lawful_get_elem_nat_lt_length {ℓu_3}
+  γ cγ) List-nil-con s45 (λ x. ⊥ᵖ_elim (coe 0 1 (i5. El (Nat-not_lt-zero-simp_1 s45 i5)) x)) i4)) (λ i4. s8
+  (s41 i4) s45)) i3) (Option-some-con z))) i2) ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω} s51 (s15 i3)) (λ i3. Existsᵖ {ℓu_1}
+  α (λ x.
+  let s53 : Ω = Eqᵖ {ℓu_1} s2 (s3 tail a) (Option-some-con x) in
+  (coe 0 1 (i4. ◌≡◌ {0} {A = Ω} (Existsᵖ {ℓu_2} β (λ y. Andᵖ (Eqᵖ {ℓu_1} s2 s46 (Option-some-con
+  x)) (Andᵖ (Eqᵖ {ℓu_2} s5 s47 (Option-some-con y)) (Eqᵖ {ℓu_3} γ (f x y) z)))) (s21 i4)) (λ i4. Existsᵖ {ℓu_2}
+  β (λ y.
+  let s54 : Ω = Eqᵖ {ℓu_2} s5 s47 (Option-some-con y) in
+  let s55 : Ω = Eqᵖ {ℓu_3} γ (f x y) z in
+  let s56 : Ω = Andᵖ s54 s55 in
+  (coe 0 1 (i5. ◌≡◌ {0} {A = Ω} (Andᵖ s53 s56) (and_false s53 i5)) (λ i5. Andᵖ s53 ((coe 0 1 (i6. ◌≡◌ {0}
+  {A = Ω} s56 (false_and s55 i6)) (λ i6. Andᵖ ((coe 0 1 (i7. ◌≡◌ {0} {A = Ω} s54 (s10 (Eqᵖ {ℓu_2}
+  s5 Option-none-con (Option-some-con y)) (λ h2. ⊥ᵖ_elim (no_confusion_of_nat {ℓu_2} {α = s5} s22 {a = Option-none-con}
+  {b = Option-some-con y} (≡ᵖ_elim {ℓu_2} s5 s25 Option-none-con (Option-some-con y) h2))) i7)) (λ i7. Eqᵖ {ℓu_2}
+  s5 (get_elem?-neg {ℓu_2, 0, ℓu_2} s4 ℕ β cβ s23 s27 s28 List-nil-con s45 (λ x1. ⊥ᵖ_elim (coe 0 1 (i8. El
+  (Nat-not_lt-zero-simp_1 s45 i8)) x1)) i7) (Option-some-con y))) i6) s55)) i5))) i4))) i3))) i2))) s13 in
+  coe 1 0 (i2. ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3} {A = s7} (s8 s35 (h1 i2)) (Option-some-con
+  z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) ×
+  ((◌≡◌ {ℓu_1} {A = s2} (s3 (List-cons-con head tail) (h1 i2)) (Option-some-con x)) × ((◌≡◌ {ℓu_2}
+  {A = s5} (s6 List-nil-con (h1 i2)) (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x y) z)))))) (λ x. ∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  α s48 (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s46 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s5} s47 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)))) (λ x1 x2.
+  let s53 : Ω = Eqᵖ {ℓu_1} s2 s46 (Option-some-con x1) in
+  ∃ᵖ_elim {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y. Andᵖ s53 (Andᵖ (Eqᵖ {ℓu_2} s5 s47 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x1 y) z))) (λ y. (◌≡◌ {ℓu_1} {A = s2} s46 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s47 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)) (λ y x3.
+  let s54 : Ω = Eqᵖ {ℓu_2} s5 s47 (Option-some-con y) in
+  let s55 : Ω = Eqᵖ {ℓu_3} γ (f x1 y) z in
+  let s56 : Ω = Andᵖ s54 s55 in
+  let s57 = ∧ᵖ_right s53 s56 x3 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s46 (Option-some-con x1) (∧ᵖ_left s53 s56 x3), (≡ᵖ_elim {ℓu_2} s5 s25 s47
+  (Option-some-con y) (∧ᵖ_left s54 s55 s57), ≡ᵖ_elim {ℓu_3} γ cγ (f x1 y) z (∧ᵖ_right s54 s55 s57))))
+  x2) (↔ᵖ_mp s50 s51 s52 (≡ᵖ_intro {ℓu_3} s7 s49 (Option-some-con z) x)), λ x. ≡ᵖ_elim {ℓu_3} s7
+  s31 s49 (Option-some-con z) (↔ᵖ_mpr s50 s51 s52 (∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s48
+  (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y : β) × ((◌≡◌ {ℓu_1} {A = s2} s46 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s5} s47 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)))) (λ x1 x2.
+  let s53 : Ω = Eqᵖ {ℓu_1} s2 s46 (Option-some-con x1) in
+  ∃ᵖ_intro {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y. Andᵖ s53 (Andᵖ (Eqᵖ {ℓu_2} s5 s47 (Option-some-con
+  y)) (Eqᵖ {ℓu_3} γ (f x1 y) z))) (λ y. (◌≡◌ {ℓu_1} {A = s2} s46 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s47 (Option-some-con y)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y) z)) (λ y x3.
+  let s54 : Ω = Eqᵖ {ℓu_2} s5 s47 (Option-some-con y) in
+  let s55 : Ω = Eqᵖ {ℓu_3} γ (f x1 y) z in
+  ∧ᵖ_intro s53 (Andᵖ s54 s55) (≡ᵖ_intro {ℓu_1} s2 s46 (Option-some-con x1) x3.0) (∧ᵖ_intro s54 s55
+  (≡ᵖ_intro {ℓu_2} s5 s47 (Option-some-con y) x3.1.0) (≡ᵖ_intro {ℓu_3} γ (f x1 y) z x3.1.1))) x2) x))))
+  (λ _. i1))) (λ y tail1 h.
+  let s45 : s29 = s9 f (List-cons-con head tail) (List-cons-con y tail1) in
+  let s46 : s5 = s6 (List-cons-con y tail1) 0 in
+  let s47 : s14 = λ x. Existsᵖ {ℓu_2} β (λ y1. Andᵖ (Eqᵖ {ℓu_1} s2 s36 (Option-some-con x)) (Andᵖ
+  (Eqᵖ {ℓu_2} s5 s46 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x y1) z))) in
+  let s48 : s7 = s8 s45 0 in
+  let s49 : Ω = Eqᵖ {ℓu_3} s7 s48 (Option-some-con z) in
+  let s50 : Ω = Existsᵖ {ℓu_1} α s47 in
+  let s51 : s29 = s9 f tail tail1 in
+  let s52 = coe 1 0 (i2. El (Iffᵖ ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω} s49 (Option-some-inj_eq {ℓu_3} γ cγ
+  (f head y) z i3)) (λ i3. Eqᵖ {ℓu_3} s7 (get_elem?_pos {ℓu_3, 0, ℓu_3} s29 ℕ γ cγ s30 s32 (List-inst_lawful_get_elem_nat_lt_length {ℓu_3}
+  γ cγ) (List-cons-con (f head y) s51) 0 (coe 1 0 (i4. El (Nat-zero-lt-succ-simp_1 (List-length {ℓu_3} {α = γ}
+  s51) i4)) ⊤ᵖ_intro) i3) (Option-some-con z))) i2) ((coe 0 1 (i3. ◌≡◌ {0} {A = Ω} s50 (exists_eq_left'-simp_1 {ℓu_1}
+  α cα (λ x. Eqᵖ {ℓu_3} γ (f x y) z) head i3)) (λ i3. Existsᵖ {ℓu_1} α (λ x.
+  let s53 : Ω = Eqᵖ {ℓu_1} s2 s36 (Option-some-con x) in
+  let s54 : Ω = Existsᵖ {ℓu_2} β (λ y1. Andᵖ s53 (Andᵖ (Eqᵖ {ℓu_2} s5 s46 (Option-some-con y1)) (Eqᵖ {ℓu_3}
+  γ (f x y1) z))) in
+  let s55 : Ω = Eqᵖ {ℓu_1} α head x in
+  (coe 0 1 (i4. ◌≡◌ {0} {A = Ω} s54 (Andᵖ s55 (exists_eq_left'-simp_1 {ℓu_2} β cβ (λ y1. Eqᵖ {ℓu_3}
+  γ (f x y1) z) y i4))) (coe 0 1 (i4. ◌≡◌ {0} {A = Ω} s54 (s24 (λ y1. Andᵖ (Eqᵖ {ℓu_2} β y y1) (Eqᵖ {ℓu_3}
+  γ (f x y1) z)) s55 i4)) (λ i4. Existsᵖ {ℓu_2} β (λ y1. Andᵖ ((coe 0 1 (i5. ◌≡◌ {0} {A = Ω} s53
+  (Option-some-inj_eq {ℓu_1} α cα head x i5)) (λ i5. Eqᵖ {ℓu_1} s2 (get_elem?_pos {ℓu_1, 0, ℓu_1} s1
+  ℕ α cα s17 s19 (List-inst_lawful_get_elem_nat_lt_length {ℓu_1} α cα) (List-cons-con head tail) 0 s42 i5)
+  (Option-some-con x))) i4) (Andᵖ ((coe 0 1 (i5. ◌≡◌ {0} {A = Ω} (Eqᵖ {ℓu_2} s5 s46 (Option-some-con
+  y1)) (Option-some-inj_eq {ℓu_2} β cβ y y1 i5)) (λ i5. Eqᵖ {ℓu_2} s5 (get_elem?_pos {ℓu_2, 0, ℓu_2}
+  s4 ℕ β cβ s23 s27 s28 (List-cons-con y tail1) 0 (coe 1 0 (i6. El (Nat-zero-lt-succ-simp_1 (List-length {ℓu_2}
+  {α = β} tail1) i6)) ⊤ᵖ_intro) i5) (Option-some-con y1))) i4) (Eqᵖ {ℓu_3} γ (f x y1) z)))))) i3))) i2)))
+  (coe 1 0 (i2. El (iff_self (Eqᵖ {ℓu_3} γ (f head y) z) i2)) ⊤ᵖ_intro) in
+  coe 1 0 (i2. ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3} {A = s7} (s8 (s9 f (List-cons-con
+  head tail) (h i2)) i1) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s44 (Option-some-con x)) × ((◌≡◌ {ℓu_2} {A = s5} (s6 (h i2)
+  i1) (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x y1) z)))))) (Nat-cases_aux_on {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  {motive = λ x. ◌≡◌ {0} {A = ℕ} i1 x → ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3}
+  {A = s7} (s8 s45 i1) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x1 : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s44 (Option-some-con x1)) × ((◌≡◌ {ℓu_2} {A = s5} (s6 (List-cons-con
+  y tail1) i1) (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y1) z)))))} i1 (λ h1. coe 1 0 (i2. ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  (◌≡◌ {ℓu_3} {A = s7} (s8 s45 (h1 i2)) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((x : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} (s3 (List-cons-con
+  head tail) (h1 i2)) (Option-some-con x)) × ((◌≡◌ {ℓu_2} {A = s5} (s6 (List-cons-con y tail1) (h1 i2))
+  (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x y1) z)))))) (λ x. ∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  α s47 (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s5} s46 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y1) z))))
+  (λ x1 x2.
+  let s53 : Ω = Eqᵖ {ℓu_1} s2 s36 (Option-some-con x1) in
+  ∃ᵖ_elim {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y1. Andᵖ s53 (Andᵖ (Eqᵖ {ℓu_2} s5 s46 (Option-some-con
+  y1)) (Eqᵖ {ℓu_3} γ (f x1 y1) z))) (λ y1. (◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s46 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y1) z)) (λ y1 x3.
+  let s54 : Ω = Eqᵖ {ℓu_2} s5 s46 (Option-some-con y1) in
+  let s55 : Ω = Eqᵖ {ℓu_3} γ (f x1 y1) z in
+  let s56 : Ω = Andᵖ s54 s55 in
+  let s57 = ∧ᵖ_right s53 s56 x3 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s36 (Option-some-con x1) (∧ᵖ_left s53 s56 x3), (≡ᵖ_elim {ℓu_2} s5 s25 s46
+  (Option-some-con y1) (∧ᵖ_left s54 s55 s57), ≡ᵖ_elim {ℓu_3} γ cγ (f x1 y1) z (∧ᵖ_right s54 s55
+  s57)))) x2) (↔ᵖ_mp s49 s50 s52 (≡ᵖ_intro {ℓu_3} s7 s48 (Option-some-con z) x)), λ x. ≡ᵖ_elim {ℓu_3}
+  s7 s31 s48 (Option-some-con z) (↔ᵖ_mpr s49 s50 s52 (∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α
+  s47 (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s5} s46 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y1) z))))
+  (λ x1 x2.
+  let s53 : Ω = Eqᵖ {ℓu_1} s2 s36 (Option-some-con x1) in
+  ∃ᵖ_intro {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y1. Andᵖ s53 (Andᵖ (Eqᵖ {ℓu_2} s5 s46 (Option-some-con
+  y1)) (Eqᵖ {ℓu_3} γ (f x1 y1) z))) (λ y1. (◌≡◌ {ℓu_1} {A = s2} s36 (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s46 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y1) z)) (λ y1 x3.
+  let s54 : Ω = Eqᵖ {ℓu_2} s5 s46 (Option-some-con y1) in
+  let s55 : Ω = Eqᵖ {ℓu_3} γ (f x1 y1) z in
+  ∧ᵖ_intro s53 (Andᵖ s54 s55) (≡ᵖ_intro {ℓu_1} s2 s36 (Option-some-con x1) x3.0) (∧ᵖ_intro s54 s55
+  (≡ᵖ_intro {ℓu_2} s5 s46 (Option-some-con y1) x3.1.0) (≡ᵖ_intro {ℓu_3} γ (f x1 y1) z x3.1.1))) x2)
+  x)))) (λ x h1.
+  let s53 : ℕ = Nat-add x 1 in
+  let s54 : s2 = s3 (List-cons-con head tail) s53 in
+  let s55 : s5 = s6 (List-cons-con y tail1) s53 in
+  let s56 : s14 = λ x1. Existsᵖ {ℓu_2} β (λ y1. Andᵖ (Eqᵖ {ℓu_1} s2 s54 (Option-some-con x1)) (Andᵖ
+  (Eqᵖ {ℓu_2} s5 s55 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x1 y1) z))) in
+  let s57 : s7 = s8 s45 s53 in
+  let s58 : Ω = Eqᵖ {ℓu_3} s7 s57 (Option-some-con z) in
+  let s59 : Ω = Existsᵖ {ℓu_1} α s56 in
+  let s60 : s7 = s8 s51 x in
+  let s61 : s2 = s3 tail x in
+  let s62 : s5 = s6 tail1 x in
+  let s63 : s14 = λ x1. Andᵖ (Eqᵖ {ℓu_1} s2 s61 (Option-some-con x1)) (Existsᵖ {ℓu_2} β (λ y1. Andᵖ
+  (Eqᵖ {ℓu_2} s5 s62 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x1 y1) z))) in
+  let s64 : Ω = Existsᵖ {ℓu_1} α s63 in
+  let s65 : ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3} {A = s7} s60 (Option-some-con z))
+  (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x1 : α) × ((◌≡◌ {ℓu_1} {A = s2} s61 (Option-some-con
+  x1)) × ∥◌∥₁ {ℓu_2 ⊔ ℓu_3} ((y1 : β) × ((◌≡◌ {ℓu_2} {A = s5} s62 (Option-some-con y1)) ×
+  ◌≡◌ {ℓu_3} {A = γ} (f x1 y1) z))))) = (let a : (l₂2 : s4) → (i2 : ℕ) → ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  (◌≡◌ {ℓu_3} {A = s7} (s8 (s9 f tail l₂2) i2) (Option-some-con z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((x1 : α) × ((◌≡◌ {ℓu_1} {A = s2} (s3 tail i2) (Option-some-con x1)) × ∥◌∥₁ {ℓu_2 ⊔ ℓu_3}
+  ((y1 : β) × ((◌≡◌ {ℓu_2} {A = s5} (s6 l₂2 i2) (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ}
+  (f x1 y1) z))))) = λ l₂2 i2.
+  let s66 : s2 = s3 tail i2 in
+  let s67 : s5 = s6 l₂2 i2 in
+  let s68 : s14 = λ x1. Andᵖ (Eqᵖ {ℓu_1} s2 s66 (Option-some-con x1)) (Existsᵖ {ℓu_2} β (λ y1. Andᵖ
+  (Eqᵖ {ℓu_2} s5 s67 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x1 y1) z))) in
+  let s69 : s7 = s8 (s9 f tail l₂2) i2 in
+  let s70 : Ω = Eqᵖ {ℓu_3} s7 s69 (Option-some-con z) in
+  let s71 : Ω = Existsᵖ {ℓu_1} α s68 in
+  let s72 : s14 = λ x1. Existsᵖ {ℓu_2} β (λ y1. Andᵖ (Eqᵖ {ℓu_1} s2 s66 (Option-some-con x1)) (Andᵖ
+  (Eqᵖ {ℓu_2} s5 s67 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x1 y1) z))) in
+  let s73 = coe 0 1 (i3. El (Iffᵖ s70 (Existsᵖ {ℓu_1} α (λ x1. s24 (λ y1. Andᵖ (Eqᵖ {ℓu_2} s5 s67
+  (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x1 y1) z)) (Eqᵖ {ℓu_1} s2 s66 (Option-some-con x1)) i3)))) (↔ᵖ_intro
+  s70 (Existsᵖ {ℓu_1} α s72) (λ x1. ∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s72 (λ x2. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s66 (Option-some-con x2)) × ((◌≡◌ {ℓu_2} {A = s5} s67 (Option-some-con
+  y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z)))) (λ x2 x3.
+  let s74 : Ω = Eqᵖ {ℓu_1} s2 s66 (Option-some-con x2) in
+  ∃ᵖ_intro {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y1. Andᵖ s74 (Andᵖ (Eqᵖ {ℓu_2} s5 s67 (Option-some-con
+  y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z))) (λ y1. (◌≡◌ {ℓu_1} {A = s2} s66 (Option-some-con x2)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s67 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z)) (λ y1 x4.
+  let s75 : Ω = Eqᵖ {ℓu_2} s5 s67 (Option-some-con y1) in
+  let s76 : Ω = Eqᵖ {ℓu_3} γ (f x2 y1) z in
+  ∧ᵖ_intro s74 (Andᵖ s75 s76) (≡ᵖ_intro {ℓu_1} s2 s66 (Option-some-con x2) x4.0) (∧ᵖ_intro s75 s76
+  (≡ᵖ_intro {ℓu_2} s5 s67 (Option-some-con y1) x4.1.0) (≡ᵖ_intro {ℓu_3} γ (f x2 y1) z x4.1.1))) x3)
+  ((tail_ih l₂2 i2).0 (≡ᵖ_elim {ℓu_3} s7 s31 s69 (Option-some-con z) x1))) (λ x1. ≡ᵖ_intro {ℓu_3}
+  s7 s69 (Option-some-con z) ((tail_ih l₂2 i2).1 (∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s72 (λ x2. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s66 (Option-some-con x2)) × ((◌≡◌ {ℓu_2} {A = s5} s67 (Option-some-con
+  y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z)))) (λ x2 x3.
+  let s74 : Ω = Eqᵖ {ℓu_1} s2 s66 (Option-some-con x2) in
+  ∃ᵖ_elim {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y1. Andᵖ s74 (Andᵖ (Eqᵖ {ℓu_2} s5 s67 (Option-some-con
+  y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z))) (λ y1. (◌≡◌ {ℓu_1} {A = s2} s66 (Option-some-con x2)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s67 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z)) (λ y1 x4.
+  let s75 : Ω = Eqᵖ {ℓu_2} s5 s67 (Option-some-con y1) in
+  let s76 : Ω = Eqᵖ {ℓu_3} γ (f x2 y1) z in
+  let s77 : Ω = Andᵖ s75 s76 in
+  let s78 = ∧ᵖ_right s74 s77 x4 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s66 (Option-some-con x2) (∧ᵖ_left s74 s77 x4), (≡ᵖ_elim {ℓu_2} s5 s25 s67
+  (Option-some-con y1) (∧ᵖ_left s75 s76 s78), ≡ᵖ_elim {ℓu_3} γ cγ (f x2 y1) z (∧ᵖ_right s75 s76
+  s78)))) x3) x1)))) in
+  (λ x1. ∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s68 (λ x2. (◌≡◌ {ℓu_1} {A = s2} s66 (Option-some-con
+  x2)) × ∥◌∥₁ {ℓu_2 ⊔ ℓu_3} ((y1 : β) × ((◌≡◌ {ℓu_2} {A = s5} s67 (Option-some-con y1)) ×
+  ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z))) (λ x2 x3.
+  let s74 : Ω = Eqᵖ {ℓu_1} s2 s66 (Option-some-con x2) in
+  let s75 : s20 = λ y1. Andᵖ (Eqᵖ {ℓu_2} s5 s67 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z) in
+  let s76 : Ω = Existsᵖ {ℓu_2} β s75 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s66 (Option-some-con x2) (∧ᵖ_left s74 s76 x3), ∃ᵖ_elim {ℓu_2, ℓu_2 ⊔ ℓu_3}
+  β s75 (λ y1. (◌≡◌ {ℓu_2} {A = s5} s67 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1)
+  z) (λ y1 x4.
+  let s77 : Ω = Eqᵖ {ℓu_2} s5 s67 (Option-some-con y1) in
+  let s78 : Ω = Eqᵖ {ℓu_3} γ (f x2 y1) z in
+  (≡ᵖ_elim {ℓu_2} s5 s25 s67 (Option-some-con y1) (∧ᵖ_left s77 s78 x4), ≡ᵖ_elim {ℓu_3} γ cγ (f
+  x2 y1) z (∧ᵖ_right s77 s78 x4))) (∧ᵖ_right s74 s76 x3))) (↔ᵖ_mp s70 s71 s73 (≡ᵖ_intro {ℓu_3}
+  s7 s69 (Option-some-con z) x1)), λ x1. ≡ᵖ_elim {ℓu_3} s7 s31 s69 (Option-some-con z) (↔ᵖ_mpr s70 s71
+  s73 (∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s68 (λ x2. (◌≡◌ {ℓu_1} {A = s2} s66 (Option-some-con
+  x2)) × ∥◌∥₁ {ℓu_2 ⊔ ℓu_3} ((y1 : β) × ((◌≡◌ {ℓu_2} {A = s5} s67 (Option-some-con y1)) ×
+  ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z))) (λ x2 x3.
+  let s74 : s20 = λ y1. Andᵖ (Eqᵖ {ℓu_2} s5 s67 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z) in
+  ∧ᵖ_intro (Eqᵖ {ℓu_1} s2 s66 (Option-some-con x2)) (Existsᵖ {ℓu_2} β s74) (≡ᵖ_intro {ℓu_1} s2
+  s66 (Option-some-con x2) x3.0) (∃ᵖ_intro {ℓu_2, ℓu_2 ⊔ ℓu_3} β s74 (λ y1. (◌≡◌ {ℓu_2} {A = s5}
+  s67 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z) (λ y1 x4. ∧ᵖ_intro (Eqᵖ {ℓu_2}
+  s5 s67 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z) (≡ᵖ_intro {ℓu_2} s5 s67 (Option-some-con y1)
+  x4.0) (≡ᵖ_intro {ℓu_3} γ (f x2 y1) z x4.1)) x3.1)) x1))) in a) tail1 x in
+  let s66 = coe 1 0 (i2. El (Iffᵖ (propext {a = Eqᵖ {ℓu_3} s7 s60 (Option-some-con z)} {b = s64} (λ x1. ∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  α s63 (λ x2. (◌≡◌ {ℓu_1} {A = s2} s61 (Option-some-con x2)) × ∥◌∥₁ {ℓu_2 ⊔ ℓu_3} ((y1 : β) ×
+  ((◌≡◌ {ℓu_2} {A = s5} s62 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z))) (λ x2 x3.
+  let s67 : s20 = λ y1. Andᵖ (Eqᵖ {ℓu_2} s5 s62 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z) in
+  ∧ᵖ_intro (Eqᵖ {ℓu_1} s2 s61 (Option-some-con x2)) (Existsᵖ {ℓu_2} β s67) (≡ᵖ_intro {ℓu_1} s2
+  s61 (Option-some-con x2) x3.0) (∃ᵖ_intro {ℓu_2, ℓu_2 ⊔ ℓu_3} β s67 (λ y1. (◌≡◌ {ℓu_2} {A = s5}
+  s62 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z) (λ y1 x4. ∧ᵖ_intro (Eqᵖ {ℓu_2}
+  s5 s62 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z) (≡ᵖ_intro {ℓu_2} s5 s62 (Option-some-con y1)
+  x4.0) (≡ᵖ_intro {ℓu_3} γ (f x2 y1) z x4.1)) x3.1)) (s65.0 (≡ᵖ_elim {ℓu_3} s7 s31 s60 (Option-some-con
+  z) x1)), λ x1. ≡ᵖ_intro {ℓu_3} s7 s60 (Option-some-con z) (s65.1 (∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  α s63 (λ x2. (◌≡◌ {ℓu_1} {A = s2} s61 (Option-some-con x2)) × ∥◌∥₁ {ℓu_2 ⊔ ℓu_3} ((y1 : β) ×
+  ((◌≡◌ {ℓu_2} {A = s5} s62 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z))) (λ x2 x3.
+  let s67 : Ω = Eqᵖ {ℓu_1} s2 s61 (Option-some-con x2) in
+  let s68 : s20 = λ y1. Andᵖ (Eqᵖ {ℓu_2} s5 s62 (Option-some-con y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z) in
+  let s69 : Ω = Existsᵖ {ℓu_2} β s68 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s61 (Option-some-con x2) (∧ᵖ_left s67 s69 x3), ∃ᵖ_elim {ℓu_2, ℓu_2 ⊔ ℓu_3}
+  β s68 (λ y1. (◌≡◌ {ℓu_2} {A = s5} s62 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1)
+  z) (λ y1 x4.
+  let s70 : Ω = Eqᵖ {ℓu_2} s5 s62 (Option-some-con y1) in
+  let s71 : Ω = Eqᵖ {ℓu_3} γ (f x2 y1) z in
+  (≡ᵖ_elim {ℓu_2} s5 s25 s62 (Option-some-con y1) (∧ᵖ_left s70 s71 x4), ≡ᵖ_elim {ℓu_3} γ cγ (f
+  x2 y1) z (∧ᵖ_right s70 s71 x4))) (∧ᵖ_right s67 s69 x3))) x1))) i2) (Existsᵖ {ℓu_1} α (λ x1. s24
+  (λ x2. Andᵖ (Eqᵖ {ℓu_2} s5 s62 (Option-some-con x2)) (Eqᵖ {ℓu_3} γ (f x1 x2) z)) (Eqᵖ {ℓu_1} s2
+  s61 (Option-some-con x1)) i2)))) (coe 1 0 (i2. El (iff_self s64 i2)) ⊤ᵖ_intro) in
+  coe 1 0 (i2. ◌↔◌ {ℓu_3, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} (◌≡◌ {ℓu_3} {A = s7} (s8 s45 (h1 i2)) (Option-some-con
+  z)) (∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((x1 : α) × ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y1 : β) ×
+  ((◌≡◌ {ℓu_1} {A = s2} (s3 (List-cons-con head tail) (h1 i2)) (Option-some-con x1)) × ((◌≡◌ {ℓu_2}
+  {A = s5} (s6 (List-cons-con y tail1) (h1 i2)) (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x1 y1) z))))))
+  (λ x1. ∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α s56 (λ x2. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3}
+  ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s54 (Option-some-con x2)) × ((◌≡◌ {ℓu_2} {A = s5} s55 (Option-some-con
+  y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z)))) (λ x2 x3.
+  let s67 : Ω = Eqᵖ {ℓu_1} s2 s54 (Option-some-con x2) in
+  ∃ᵖ_elim {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y1. Andᵖ s67 (Andᵖ (Eqᵖ {ℓu_2} s5 s55 (Option-some-con
+  y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z))) (λ y1. (◌≡◌ {ℓu_1} {A = s2} s54 (Option-some-con x2)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s55 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z)) (λ y1 x4.
+  let s68 : Ω = Eqᵖ {ℓu_2} s5 s55 (Option-some-con y1) in
+  let s69 : Ω = Eqᵖ {ℓu_3} γ (f x2 y1) z in
+  let s70 : Ω = Andᵖ s68 s69 in
+  let s71 = ∧ᵖ_right s67 s70 x4 in
+  (≡ᵖ_elim {ℓu_1} s2 s18 s54 (Option-some-con x2) (∧ᵖ_left s67 s70 x4), (≡ᵖ_elim {ℓu_2} s5 s25 s55
+  (Option-some-con y1) (∧ᵖ_left s68 s69 s71), ≡ᵖ_elim {ℓu_3} γ cγ (f x2 y1) z (∧ᵖ_right s68 s69
+  s71)))) x3) (↔ᵖ_mp s58 s59 s66 (≡ᵖ_intro {ℓu_3} s7 s57 (Option-some-con z) x1)), λ x1. ≡ᵖ_elim {ℓu_3}
+  s7 s31 s57 (Option-some-con z) (↔ᵖ_mpr s58 s59 s66 (∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} α
+  s56 (λ x2. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} ((y1 : β) × ((◌≡◌ {ℓu_1} {A = s2} s54 (Option-some-con
+  x2)) × ((◌≡◌ {ℓu_2} {A = s5} s55 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z))))
+  (λ x2 x3.
+  let s67 : Ω = Eqᵖ {ℓu_1} s2 s54 (Option-some-con x2) in
+  ∃ᵖ_intro {ℓu_2, ℓu_1 ⊔ ℓu_2 ⊔ ℓu_3} β (λ y1. Andᵖ s67 (Andᵖ (Eqᵖ {ℓu_2} s5 s55 (Option-some-con
+  y1)) (Eqᵖ {ℓu_3} γ (f x2 y1) z))) (λ y1. (◌≡◌ {ℓu_1} {A = s2} s54 (Option-some-con x2)) × ((◌≡◌ {ℓu_2}
+  {A = s5} s55 (Option-some-con y1)) × ◌≡◌ {ℓu_3} {A = γ} (f x2 y1) z)) (λ y1 x4.
+  let s68 : Ω = Eqᵖ {ℓu_2} s5 s55 (Option-some-con y1) in
+  let s69 : Ω = Eqᵖ {ℓu_3} γ (f x2 y1) z in
+  ∧ᵖ_intro s67 (Andᵖ s68 s69) (≡ᵖ_intro {ℓu_1} s2 s54 (Option-some-con x2) x4.0) (∧ᵖ_intro s68 s69
+  (≡ᵖ_intro {ℓu_2} s5 s55 (Option-some-con y1) x4.1.0) (≡ᵖ_intro {ℓu_3} γ (f x2 y1) z x4.1.1))) x3)
+  x1)))) (λ _. i1))) (λ _. l₂1)) l₁ l₂ i
+
+abbrev pub List-get_elem?-zip-eq-some {ℓu_1 ℓu_2} : (α : Type ℓu_1) →
+    let s1 = Option {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) → (β : Type ℓu_2) →
+    let s2 = Prod {ℓu_1, ℓu_2} α β in
+    let s3 = Option {ℓu_1 ⊔ ℓu_2} s2 in
+    let s4 = Option {ℓu_2} β in
+    (cβ : Coded {ℓu_2} β) →
+    let s5 : Coded {ℓu_1 ⊔ ℓu_2} s2 = Prod-coded {ℓu_1, ℓu_2} α ⦃cα = cα⦄ β ⦃cβ = cβ⦄ in
+    let s6 = List-get?internal {ℓu_1 ⊔ ℓu_2} {α = s2} ⦃cα = s5⦄ in
+    (l₁ : List {ℓu_1} α) → (l₂ : List {ℓu_2} β) → (z : s2) → (i : ℕ) →
+    let s7 : s3 = s6 (List-zip {ℓu_1, ℓu_2} {α = α} ⦃cα = cα⦄ {β = β} ⦃cβ = cβ⦄ l₁ l₂) i in
+    let s8 : s1 = List-get?internal {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ i in
+    let s9 : s4 = List-get?internal {ℓu_2} {α = β} ⦃cα = cβ⦄ l₂ i in
+    let s10 = (◌≡◌ {ℓu_1} {A = s1} s8 (Option-some-con z.0)) × ◌≡◌ {ℓu_2} {A = s4} s9 (Option-some-con
+    z.1) in
+    ◌↔◌ {ℓu_1 ⊔ ℓu_2, ℓu_1 ⊔ ℓu_2} (◌≡◌ {ℓu_1 ⊔ ℓu_2} {A = s3} s7 (Option-some-con
+    z)) s10
+List-get_elem?-zip-eq-some = λ α.
+  let s1 = Option {ℓu_1} α in
+  λ cα. λ β.
+  let s2 = Prod {ℓu_1, ℓu_2} α β in
+  let s3 = Option {ℓu_1 ⊔ ℓu_2} s2 in
+  let s4 = Option {ℓu_2} β in
+  λ cβ.
+  let s5 : Coded {ℓu_1 ⊔ ℓu_2} s2 = Prod-coded {ℓu_1, ℓu_2} α ⦃cα = cα⦄ β ⦃cβ = cβ⦄ in
+  let s6 = List-get?internal {ℓu_1 ⊔ ℓu_2} {α = s2} ⦃cα = s5⦄ in
+  λ l₁. λ l₂. λ z. λ i.
+  let s7 : s3 = s6 (List-zip {ℓu_1, ℓu_2} {α = α} ⦃cα = cα⦄ {β = β} ⦃cβ = cβ⦄ l₁ l₂) i in
+  let s8 : s1 = List-get?internal {ℓu_1} {α = α} ⦃cα = cα⦄ l₁ i in
+  let s9 : s4 = List-get?internal {ℓu_2} {α = β} ⦃cα = cβ⦄ l₂ i in
+  let s10 = (◌≡◌ {ℓu_1} {A = s1} s8 (Option-some-con z.0)) × ◌≡◌ {ℓu_2} {A = s4} s9 (Option-some-con
+  z.1) in
+  let s11 : Coded {ℓu_1} s1 = Option-coded {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  let s12 : α → β → s2 = Prod-mk {ℓu_1, ℓu_2} {α = α} {β = β} in
+  let s13 : Coded {ℓu_1 ⊔ ℓu_2} s3 = Option-coded {ℓu_1 ⊔ ℓu_2} {α = s2} ⦃cα = s5⦄ in
+  let s14 : Coded {ℓu_2} s4 = Option-coded {ℓu_2} {α = β} ⦃cα = cβ⦄ in
+  let s15 : Ω = Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = z.0; 1 = z.1 }) (record { 0 = z.0; 1 = z.1 }) in
+  let s16 : Ω = Eqᵖ {ℓu_1} s1 s8 (Option-some-con z.0) in
+  let s17 : Ω = Eqᵖ {ℓu_2} s4 s9 (Option-some-con z.1) in
+  let s18 : s3 = s6 (List-zip_with {ℓu_1, ℓu_2, ℓu_1 ⊔ ℓu_2} {α = α} {β = β} ⦃cβ = cβ⦄ {γ = s2}
+  ⦃cγ = s5⦄ s12 l₁ l₂) i in
+  let s19 : Ω = Eqᵖ {ℓu_1 ⊔ ℓu_2} s3 s18 (Option-some-con (record { 0 = z.0; 1 = z.1 })) in
+  let s20 : Ω = Andᵖ s16 s17 in
+  let s21 : α → Ω = λ x. Existsᵖ {ℓu_2} β (λ y. Andᵖ (Eqᵖ {ℓu_1} s1 s8 (Option-some-con x)) (Andᵖ
+  (Eqᵖ {ℓu_2} s4 s9 (Option-some-con y)) (Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = x; 1 = y }) (record { 0 = z.0;
+  1 = z.1 })))) in
+  let s22 : Ω = Existsᵖ {ℓu_1} α s21 in
+  let s23 = El s20 in
+  let s24 = coe 1 0 (i1. El (Iffᵖ (propext {a = s19} {b = s22} (λ x. ∃ᵖ_intro {ℓu_1, ℓu_1 ⊔ ℓu_2}
+  α s21 (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2} ((y : β) × ((◌≡◌ {ℓu_1} {A = s1} s8 (Option-some-con
+  x1)) × ((◌≡◌ {ℓu_2} {A = s4} s9 (Option-some-con y)) × ◌≡◌ {ℓu_1 ⊔ ℓu_2} {A = s2} (record {
+  0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 }))))) (λ x1 x2.
+  let s25 : Ω = Eqᵖ {ℓu_1} s1 s8 (Option-some-con x1) in
+  ∃ᵖ_intro {ℓu_2, ℓu_1 ⊔ ℓu_2} β (λ y. Andᵖ s25 (Andᵖ (Eqᵖ {ℓu_2} s4 s9 (Option-some-con y))
+  (Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 })))) (λ y. (◌≡◌ {ℓu_1}
+  {A = s1} s8 (Option-some-con x1)) × ((◌≡◌ {ℓu_2} {A = s4} s9 (Option-some-con y)) × ◌≡◌ {ℓu_1 ⊔ ℓu_2}
+  {A = s2} (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 }))) (λ y x3.
+  let s26 : Ω = Eqᵖ {ℓu_2} s4 s9 (Option-some-con y) in
+  let s27 : Ω = Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 }) in
+  ∧ᵖ_intro s25 (Andᵖ s26 s27) (≡ᵖ_intro {ℓu_1} s1 s8 (Option-some-con x1) x3.0) (∧ᵖ_intro s26 s27
+  (≡ᵖ_intro {ℓu_2} s4 s9 (Option-some-con y) x3.1.0) (≡ᵖ_intro {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = x1;
+  1 = y }) (record { 0 = z.0; 1 = z.1 }) x3.1.1))) x2) ((List-get_elem?-zip_with-eq-some {ℓu_1, ℓu_2, ℓu_1 ⊔ ℓu_2}
+  α cα β cβ s2 s5 s12 l₁ l₂ (record { 0 = z.0; 1 = z.1 }) i).0 (≡ᵖ_elim {ℓu_1 ⊔ ℓu_2} s3 s13 s18
+  (Option-some-con (record { 0 = z.0; 1 = z.1 })) x)), λ x. ≡ᵖ_intro {ℓu_1 ⊔ ℓu_2} s3 s18 (Option-some-con
+  (record { 0 = z.0; 1 = z.1 })) ((List-get_elem?-zip_with-eq-some {ℓu_1, ℓu_2, ℓu_1 ⊔ ℓu_2} α cα β
+  cβ s2 s5 s12 l₁ l₂ (record { 0 = z.0; 1 = z.1 }) i).1 (∃ᵖ_elim {ℓu_1, ℓu_1 ⊔ ℓu_2} α s21 (λ x1. ∥◌∥₁ {ℓu_1 ⊔ ℓu_2}
+  ((y : β) × ((◌≡◌ {ℓu_1} {A = s1} s8 (Option-some-con x1)) × ((◌≡◌ {ℓu_2} {A = s4} s9 (Option-some-con
+  y)) × ◌≡◌ {ℓu_1 ⊔ ℓu_2} {A = s2} (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 }))))) (λ x1 x2.
+  let s25 : Ω = Eqᵖ {ℓu_1} s1 s8 (Option-some-con x1) in
+  ∃ᵖ_elim {ℓu_2, ℓu_1 ⊔ ℓu_2} β (λ y. Andᵖ s25 (Andᵖ (Eqᵖ {ℓu_2} s4 s9 (Option-some-con y))
+  (Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 })))) (λ y. (◌≡◌ {ℓu_1}
+  {A = s1} s8 (Option-some-con x1)) × ((◌≡◌ {ℓu_2} {A = s4} s9 (Option-some-con y)) × ◌≡◌ {ℓu_1 ⊔ ℓu_2}
+  {A = s2} (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 }))) (λ y x3.
+  let s26 : Ω = Eqᵖ {ℓu_2} s4 s9 (Option-some-con y) in
+  let s27 : Ω = Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 }) in
+  let s28 : Ω = Andᵖ s26 s27 in
+  let s29 = ∧ᵖ_right s25 s28 x3 in
+  (≡ᵖ_elim {ℓu_1} s1 s11 s8 (Option-some-con x1) (∧ᵖ_left s25 s28 x3), (≡ᵖ_elim {ℓu_2} s4 s14 s9
+  (Option-some-con y) (∧ᵖ_left s26 s27 s29), ≡ᵖ_elim {ℓu_1 ⊔ ℓu_2} s2 s5 (record { 0 = x1; 1 = y })
+  (record { 0 = z.0; 1 = z.1 }) (∧ᵖ_right s26 s27 s29)))) x2) x))) i1) s20)) (↔ᵖ_intro s22 s20 (λ x. ex_recᵖ {ℓu_1, 0}
+  α s21 s23 (λ x1 _ _. x1) x (λ x1 h.
+  let s25 : Ω = Eqᵖ {ℓu_1} s1 s8 (Option-some-con x1) in
+  let s26 : Ω = Eqᵖ {ℓu_1} α x1 z.0 in
+  ex_recᵖ {ℓu_2, 0} β (λ y. Andᵖ s25 (Andᵖ (Eqᵖ {ℓu_2} s4 s9 (Option-some-con y)) (Eqᵖ {ℓu_1 ⊔ ℓu_2}
+  s2 (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 })))) s23 (λ x2 _ _. x2) h (λ y h1.
+  let s27 : Ω = Eqᵖ {ℓu_2} s4 s9 (Option-some-con y) in
+  let s28 : Ω = Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = x1; 1 = y }) (record { 0 = z.0; 1 = z.1 }) in
+  let s29 : Ω = Andᵖ s27 s28 in
+  let s30 : Ω = Eqᵖ {ℓu_2} β y z.1 in
+  let s31 : El s29 = ∧ᵖ_right s25 s29 h1 in
+  let s32 : El (Andᵖ s26 s30) = coe 0 1 (i1. El (Prod-mk-inj_eq {ℓu_1, ℓu_2} α cα β cβ x1 y z.0 z.1 i1))
+  (∧ᵖ_right s27 s28 s31) in
+  ∧ᵖ_intro s16 s17 (coe 1 0 (i1. El (Eqᵖ {ℓu_1} s1 (≡ᵖ_elim {ℓu_1} s1 s11 s8 (Option-some-con x1)
+  (∧ᵖ_left s25 s29 h1) i1) (Option-some-con z.0))) (coe 1 0 (i1. El (Option-some-inj_eq {ℓu_1} α cα x1 z.0
+  i1)) (∧ᵖ_left s26 s30 s32))) (coe 1 0 (i1. El (Eqᵖ {ℓu_2} s4 (≡ᵖ_elim {ℓu_2} s4 s14 s9 (Option-some-con
+  y) (∧ᵖ_left s27 s28 s31) i1) (Option-some-con z.1))) (coe 1 0 (i1. El (Option-some-inj_eq {ℓu_2} β cβ
+  y z.1 i1)) (∧ᵖ_right s26 s30 s32)))))) (λ a. ∃ᵖ_of {ℓu_1} α s21 z.0 (∃ᵖ_of {ℓu_2} β (λ y. Andᵖ
+  s16 (Andᵖ (Eqᵖ {ℓu_2} s4 s9 (Option-some-con y)) (Eqᵖ {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = z.0; 1 = y })
+  (record { 0 = z.0; 1 = z.1 })))) z.1 (∧ᵖ_intro s16 (Andᵖ s17 s15) (∧ᵖ_left s16 s17 a) (∧ᵖ_intro
+  s17 s15 (∧ᵖ_right s16 s17 a) (≡ᵖ_intro {ℓu_1 ⊔ ℓu_2} s2 (record { 0 = z.0; 1 = z.1 }) (record {
+  0 = z.0; 1 = z.1 }) (λ _. record { 0 = z.0; 1 = z.1 }))))))) in
+  coe 1 0 (i1.
+  let s25 = (let a : ◌≡◌ {ℓu_1 ⊔ ℓu_2} {A = s2} z (record { 0 = z.0; 1 = z.1 }) = λ _. z in a) i1 in
+  ◌↔◌ {ℓu_1 ⊔ ℓu_2, ℓu_1 ⊔ ℓu_2} (◌≡◌ {ℓu_1 ⊔ ℓu_2} {A = s3} s7 (Option-some-con s25))
+  ((◌≡◌ {ℓu_1} {A = s1} s8 (Option-some-con s25.0)) × ◌≡◌ {ℓu_2} {A = s4} s9 (Option-some-con s25.1)))
+  (coe 1 0 (i1. ◌↔◌ {ℓu_1 ⊔ ℓu_2, ℓu_1 ⊔ ℓu_2} (◌≡◌ {ℓu_1 ⊔ ℓu_2} {A = s3} (s6 (List-zip-eq_1 {ℓu_1, ℓu_2}
+  α cα β cβ i1 l₁ l₂) i) (Option-some-con (record { 0 = z.0; 1 = z.1 }))) s10) (λ x.
+  let s25 = ↔ᵖ_mp s19 s20 s24 (≡ᵖ_intro {ℓu_1 ⊔ ℓu_2} s3 s18 (Option-some-con (record { 0 = z.0; 1 = z.1 }))
+  x) in
+  (≡ᵖ_elim {ℓu_1} s1 s11 s8 (Option-some-con z.0) (∧ᵖ_left s16 s17 s25), ≡ᵖ_elim {ℓu_2} s4 s14 s9
+  (Option-some-con z.1) (∧ᵖ_right s16 s17 s25)), λ x. ≡ᵖ_elim {ℓu_1 ⊔ ℓu_2} s3 s13 s18 (Option-some-con
+  (record { 0 = z.0; 1 = z.1 })) (↔ᵖ_mpr s19 s20 s24 (∧ᵖ_intro s16 s17 (≡ᵖ_intro {ℓu_1} s1 s8 (Option-some-con
+  z.0) x.0) (≡ᵖ_intro {ℓu_2} s4 s9 (Option-some-con z.1) x.1)))))

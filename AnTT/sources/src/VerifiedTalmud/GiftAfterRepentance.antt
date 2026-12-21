@@ -1,0 +1,24 @@
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Falseᵖ, Notᵖ, ¬ᵖ_intro, ∀ᵖ_elim, ∧ᵖ_left, ∧ᵖ_right, ⊥ᵖ_elim
+from ml.Base.Logic use Allᵖ
+from ml.Base.Prop use El, Ω
+from ml.Init.Classical use by_contradiction
+from ml.VerifiedTalmud.Catalog use Talmud-Catalog-rava
+from ml.VerifiedTalmud.Person use Person
+
+abbrev pub Neededᵖ : (p : Person) (repent accepted forgiven : Ω) → Ω
+Neededᵖ p repent accepted forgiven = Andᵖ (Eqᵖ {0} Person p Talmud-Catalog-rava) (Andᵖ (Allᵖ {0} (El (Notᵖ
+  repent)) (λ _. Notᵖ accepted)) (Allᵖ {0} (El repent) (λ _. forgiven)))
+
+pub record Needed (p : Person) (repent accepted forgiven : Ω) : Type 0 where
+  pub out : El (Neededᵖ p repent accepted forgiven)
+
+abbrev pub Talmud-GiftAfterRepentance-alternatives : (r : Ω) → (a : Ω) → (f : Ω) → (h : Needed Talmud-Catalog-rava
+    r a f) → (ha : El a) → (El r) × El f
+Talmud-GiftAfterRepentance-alternatives = λ r. λ a. λ f. λ h. λ ha.
+  let s1 : Ω = Allᵖ {0} (El (Notᵖ r)) (λ _. Notᵖ a) in
+  let s2 : Ω = Allᵖ {0} (El r) (λ _. f) in
+  let s3 : Ω = Andᵖ s1 s2 in
+  let s4 : El s3 = ∧ᵖ_right (Eqᵖ {0} Person Talmud-Catalog-rava Talmud-Catalog-rava) s3 h.out in
+  let hr : El r = by_contradiction r (λ e. ⊥ᵖ_elim (∀ᵖ_elim {0} (El a) (λ _. Falseᵖ) (∀ᵖ_elim {0}
+  (El (Notᵖ r)) (λ _. Notᵖ a) (∧ᵖ_left s1 s2 s4) (¬ᵖ_intro r e)) ha)) in (hr, ∀ᵖ_elim {0} (El r)
+  (λ _. f) (∧ᵖ_right s1 s2 s4) hr)
